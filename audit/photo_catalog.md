@@ -274,3 +274,14 @@ lm_p_mleiha_national_park-1 | wielka zwietrzała skała (Fossil Rock) na czerwon
 market-4 | nocny targ pod lampionami, stragany i tłum przy stolikach
 padel-2 | korty padla z niebieską nawierzchnią przed europejskim kamiennym budynkiem (nie ZEA – WYŁĄCZONE 29.11)
 snow-2 | stok w hali Ski Dubai, narciarz, wyciąg krzesełkowy, lampy na suficie
+theatre-2 | obsada musicalu na scenie w kolorowych reflektorach, jeden z gitarą, aktorzy w pozach
+theatre-4 | bogato zdobiona europejska opera: czerwona kurtyna ze złotymi ornamentami, kanał orkiestry
+xmas-4 | jarmark świąteczny nocą: drewniane stragany z girlandami, światełka na palmach, przechodnie
+talk-2 | sala wykładowa z niebieskimi fotelami, prelegent przy biurku, slajd na ekranie, słuchacze od tyłu
+lm_p_alserkal_avenue-1 | prawdziwe zdjęcie: uliczka Alserkal Avenue z magazynami i białymi daszkami-żaglami, dzień
+lm_p_al_qawasim_corniche-1 | prawdziwe zdjęcie: nabrzeże Al Qawasim Corniche (RAK) z łodziami rybackimi, bloki, dzień
+dolphin-1 | trzy delfiny wyskakują z basenu delfinarium, trener w wodzie, skały w tle
+lm_expo_city-2 | (zdjęcie zdalne Unsplash, opis z Unsplash) budynek z wieloma okręgami na fasadzie, Expo City
+lm_expo_city-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) kopuła i plac Al Wasl, Expo City
+lm_expo_city-11 | (zdjęcie zdalne Unsplash, opis z Unsplash) kopuła i plac Al Wasl, Expo City
+lm_yas_marina_circuit-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) tor Yas Marina z lotu ptaka z samochodami

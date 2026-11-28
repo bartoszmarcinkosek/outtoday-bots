@@ -38,4 +38,8 @@ export const PHOTO_OFF = new Set<string>([
   'd1383628-d71d-4cb8-858d-c4c9b3a4d589', // Arcade Card Top-Up Bonus – doładowanie karty do automatów (arcade), a dostawało zespół grający w pubie (QC 29.11)
   '854b43dc-4779-4b74-b3bc-a8ffae3da5e6', // Al Khor Kayak (Al Rafisah Dam) – kajaki na górskiej zaporze, a dostawały namorzyny (QC 29.11)
   '97b4e2a8-0f79-4318-b9b3-47665581f3b6', // Festive Market at Reform – jarmark świąteczny, a dostawał stół z indykiem (QC 29.11)
+  'a02e6a7f-a3ac-4e82-9f2e-3d61c5a890ff', // Winter Camp 2026 (Al Ain Adventure) – obóz z raftingiem i kajakami, a dostawał krytą salę zabaw (tester B 29.11)
+  'd327966d-07fb-46c6-9f2c-e852a4dcc64d', // Nature Tots at Terra Garden – zajęcia przyrodnicze dla maluchów w ogrodzie, a dostawały kopułę Al Wasl (tester B 29.11)
+  'c5ebfc86-5c0e-4e6e-bff6-f7a645c15af0', // The Ripe Market at Abu Dhabi Grand Prix – stragany z rękodziełem, a dostawał bolid F1 na torze (tester B 29.11)
+  '8b62547c-9901-4a2a-b7e5-03c3f4e43843', // Sound Bath & Manifestation Bonfire – wieczór przy ognisku w stajni, a dostawał jogę na plaży o wschodzie (tester B 29.11)
 ]);

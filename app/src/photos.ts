@@ -283,6 +283,8 @@ const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera
 const RULES: [RegExp, string][] = [
   // gala wręczenia nagród (IIFA Awards w Etihad Arena) to nie sala kinowa – wnętrze areny albo ikonka (kontrola 28.11)
   [/\bawards\b/i, 'awards'],
+  // pokaz dronów nocą (Free Drone Shows at The Beach JBR) dostawał pustą plażę o zachodzie (tester B 29.11) – ikonka do zdjęcia 365
+  [/drone (light )?shows?|drone display|drones? light/i, 'droneshow'],
   // DJ-e bez słowa „DJ” (Keinemusik w Pacha) i pianiści klasyczni (Denis Matsuev, Minsoo Sohn) – kontrola 28.11
   [/keinemusik|&me\b/i, 'dj'],
   // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
@@ -447,6 +449,8 @@ const RULES: [RegExp, string][] = [
   [/(christmas|xmas|festive)\b.*\bconcert\b/i, 'concert'],
   [/santa|christmas|xmas|\bnatale\b|\bno[eë]l\b/i, 'xmas'],  // brunch z Mikołajem → zdjęcie świąteczne (zgłoszenie 26.11)
   [/\bbrunch\b(?! that burns)/i, 'brunch'],
+  // pieczeń w evencie (Festive Roast at Toad in the Hole) dostawała stek w steakhousie (tester B 29.11)
+  [/sunday roast|\broast\b|carvery/i, 'roast'],
   [/breakfast/i, 'breakfast'],
   [/dinner|buffet|\blunch\b|sunday roast|\broast\b|tasting menu|by the course|set menu|thanksgiving|turkey|iftar|suhoor/i, 'dinner'],
   [/christmas|xmas|santa|festive|\badvent\b|gingerbread/i, 'xmas'],
@@ -505,7 +509,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian']);
+const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -619,6 +623,8 @@ function allowed(f: number, item: Item, text: string): boolean {
   // zdjęcie nocne przy wydarzeniu/ofercie w dzień (Sunday Roast od 12:30 z księżycem na zdjęciu – zgłoszenie Agi 27.11)
   // day pass / basen to zawsze dzień: nocne zdjęcie Palmy z lotu ptaka przy Weekend Day Pass w Anantara (tester B 28.11)
   if (NIGHT.has(n) && item.kind === 'deal' && item.catKey === 'day_pass') return false;
+  // pchli targ / targ rolniczy to dzień: bez godziny wieczornej nie dostaje nocnego targu z lampionami (Dubai Flea Market – tester B 29.11)
+  if (NIGHT.has(n) && /\bflea\b|car ?boot|farmers'? market/i.test(text) && !/(1[6-9]|2\d):\d{2}/.test(item.whenFull ?? item.when ?? '')) return false;
   if (NIGHT.has(n)) {
     const t = /(\d{1,2}):\d{2}/.exec(item.whenFull ?? item.when ?? '');
     if (t && Number(t[1]) >= 6 && Number(t[1]) < 16) return false;
@@ -676,6 +682,10 @@ function pool(item: Item): number[] {
   if (/afternoon tea|high tea|le go[uû]ter/i.test(item.rawTitle ?? item.title)) return [...(PHOTO_FILES.afternoon_tea ?? [])];
   // świąteczny posiłek (kategoria food) z DJ-em albo w beach clubie: świąteczny stół, nie konsola DJ-a (Christmas Eve at Bab Al Bahr with DJ – tester A 29.11)
   if (item.kind === 'event' && item.catKey === 'food' && /christmas|xmas|\bnoel\b|santa/i.test(item.rawTitle ?? item.title) && !/market|concert|carols?\b|tree/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.xmas) return [...PHOTO_FILES.xmas];
+  // świąteczny posiłek bez słowa Christmas w tytule (Jungle Bell Brunch w Amazónico – opis: Christmas brunch) dostawał sushi (tester B 29.11)
+  if (item.kind === 'event' && item.catKey === 'food' && /\bchristmas (day|eve|brunch|lunch|dinner|feast)|\bxmas\b/i.test(item.description ?? '') && !/market|concert|carols?\b|tree|new year|\bnye\b/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.xmas) return [...PHOTO_FILES.xmas];
+  // bufet emiracki/arabski w evencie (UAE National Day Dinner Buffet, Qasr Al Bahar) dostawał stek z makaronem (tester B 29.11)
+  if (item.kind === 'event' && item.catKey === 'food' && /\b(emirati|arabic|lebanese|levantine)\b/i.test(`${item.rawTitle ?? item.title} ${item.description ?? ''}`) && !/christmas|xmas|brunch|new year|\bnye\b/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.arabic_food?.length) return [...PHOTO_FILES.arabic_food];
   // Staycation w hotelu przy plaży („Beach Resort”, Al Aqah, Fujairah): zdjęcie resortu z basenem i plażą (day pass),
   // a nie pokój – zgłoszenie testerki 26.11.2026 (Fairmont Fujairah Beach Resort).
   if (item.kind === 'deal' && item.catKey === 'staycation' && /beach (resort|hotel|club)|resort (&|and) spa|al aqah|beachfront/i.test(placeText) && PHOTO_FILES.day_pass) {

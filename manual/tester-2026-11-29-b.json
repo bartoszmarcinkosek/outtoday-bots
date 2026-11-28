@@ -1,0 +1,95 @@
+{
+ "update_event_ids": [
+  {
+   "id": "703e2d61-6a1f-45a0-a569-0a3cf2e8f135",
+   "set": {
+    "description": "Dreamspeak is a one-night show at The Junction, Alserkal Avenue's small black box theatre for local plays, comedy, improv, music and poetry. Tickets via The Junction's box office."
+   }
+  },
+  {
+   "id": "71be1942-edc0-4d31-b7c4-db1093177fbc",
+   "set": {
+    "start_time": "22:00",
+    "description": "Old School Jam brings its old school R&B night to WHITE Abu Dhabi for the F1 race weekend, with R&B DJs, live performances and some Afro and reggaeton. Doors 10 PM."
+   }
+  },
+  {
+   "id": "7ab35343-f485-4dcf-a60c-abda8b2d1b0b",
+   "set": {
+    "end_date": "2026-12-25",
+    "start_time": "21:00",
+    "description": "Arabic pop star Haifa Wehbe and singer Adam perform live at Space42 Arena on 25 December. Doors 7:30 PM, show 9 PM."
+   }
+  },
+  {
+   "id": "83b7ee1a-6883-4db0-8e28-657bbdc7a564",
+   "set": {
+    "title": "House Rules with Omri (Collecting Dots) at The Penthouse"
+   }
+  },
+  {
+   "id": "8b62547c-9901-4a2a-b7e5-03c3f4e43843",
+   "set": {
+    "description": "An evening at Crystalline Equine: meet the horses, an hour-long sound bath with crystal bowls and gong (7:30–8:30 PM), then a guided manifestation ritual around a bonfire under the desert sky."
+   }
+  },
+  {
+   "id": "9770ab09-82e2-4f6c-aab5-aac748ed54eb",
+   "set": {
+    "description": "A concert marking 50 years since the passing of Abdel Halim Hafez, with Egyptian singer Khaled Selim performing his best-loved songs at the Cultural Foundation."
+   }
+  },
+  {
+   "id": "ab6b346d-438c-42fa-94e6-7e669273ce3f",
+   "set": {
+    "description": "Afternoon brunch for the Abu Dhabi Grand Prix weekend at Bar Du Port, Yas Marina: sharing-style menu, three hours of unlimited drinks, DJ sets and live acts, followed by an after-party. 1–4 PM."
+   }
+  },
+  {
+   "id": "b2c68334-009c-40a2-b287-548007b1977f",
+   "set": {
+    "description": "A night for the trading community at Emirates Golf Club with networking, entertainment and a card of boxing bouts between well-known traders. Doors 6 PM."
+   }
+  },
+  {
+   "id": "81a01d16-d0a6-44d0-97fd-1fde19d8b653",
+   "set": {
+    "description": "Football match between Sharjah FC and Khorfakkan FC at Sharjah Football Stadium."
+   }
+  },
+  {
+   "id": "84bcc8e8-649e-460a-871c-f84b048d1823",
+   "set": {
+    "description": "Football match between Ajman FC and United FC at Rashid Bin Saeed Stadium, Ajman."
+   }
+  },
+  {
+   "id": "96531a30-8064-44f1-b1f5-b48f5fe9ea40",
+   "set": {
+    "description": "Football match between Al Dhafra FC and Baniyas FC at Hamdan Bin Zayed Stadium."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "54e1d87a-6918-43bf-a8c5-f0e3ce46b960",
+  "de68c732-4c94-4350-93ec-add335d1632a",
+  "c57f5d1d-234e-419f-b5e7-cf37a4c5eaef",
+  "ad48481c-f3af-4547-81dc-8236bf9059de",
+  "489189f3-1c4e-467f-862e-32914ecaf921",
+  "5e3619d0-cb74-4c1a-abd6-67d826ee70e1",
+  "9f38e145-cca5-4754-abd2-8efdecc65676",
+  "dff8cffc-6b62-4c5d-bc89-7156eb95985e",
+  "567f9b02-0227-4cf6-9b3a-51f1246fcb29",
+  "8bdc3ab8-8054-44d1-afc7-dfda42f906b6",
+  "e2919d29-85bf-44df-b7b7-6ff19fde4945",
+  "8d83f3d7-5303-4b89-b113-c692302031dc",
+  "8d2ddc64-aa0a-47c0-a9c5-aac166a81212",
+  "6836c503-03e4-47a0-bc59-041bdad5047b",
+  "97b4e2a8-0f79-4318-b9b3-47665581f3b6",
+  "79f468ba-e735-479f-93e9-66b1ab293210",
+  "8b3cd925-c872-4dad-b372-e1fefd6095f5",
+  "e014e300-22d9-4a5b-a80f-29f3acf8fade",
+  "e2801704-73d9-438d-8975-4c865e0abfff",
+  "d6903dfe-8daa-442a-ab58-d712fe702fed"
+ ]
+}

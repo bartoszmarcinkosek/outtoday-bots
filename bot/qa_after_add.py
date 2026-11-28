@@ -247,6 +247,13 @@ for e in {x["id"]: x for x in events}.values():
     # jedzenie na wynos / produkt, pakiet, godziny otwarcia – to nie wyjście (Turkey Takeaway, Extended Park Hours – tester A 29.11.2026)
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
+    # część większego wydarzenia jako osobna karta: sesje i turnieje „GITEX Global” (miejsce = targi), Pit Lane Walk tylko dla posiadaczy biletów GP (tester B 29.11.2026)
+    _bigev = re.search(r",\s*(gitex global|abu dhabi grand prix|world art dubai|art dubai)\b", e.get("venue") or "", re.I)
+    if (_bigev and _bigev.group(1).lower() not in e["title"].lower()) or re.search(r"\b(available|open|exclusive) (only )?to (all )?[\w\s-]{0,25}ticket[- ]?holders\b|\b(main|cyber|conference)[- ]stage (session|talk)", e.get("description") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "część większego wydarzenia (sesja/turniej na targach, atrakcja tylko z biletem) – jedna karta głównego wydarzenia")
+    # oferta / nowe menu / otwarcie lokalu jako wydarzenie (Edge Walk Offer for UAE Nationals, Wagyu Menu Launch, House 49 Opening – tester B 29.11.2026)
+    if re.search(r"\boffers?\b|menu launch|\bnew menu\b|\b(grand )?opening$", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "oferta / menu / otwarcie lokalu, nie wydarzenie – oferta do deals, lokal do places")
     # nazwa portalu biletowego albo powtórzona nazwa w polu miejsca („Umm Al Emarat Park, Virgin Megastore Tickets”) – tester A 29.11.2026
     if re.search(r"virgin megastore|platinumlist|ticketmaster|tickets?\b", e.get("venue") or "", re.I):
         out("WARN", "event", e["id"], e["title"], f"portal biletowy w polu miejsca: '{e.get('venue')}'")
