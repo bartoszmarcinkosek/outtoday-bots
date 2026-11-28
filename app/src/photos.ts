@@ -96,6 +96,14 @@ const LANDMARKS: [RegExp, string][] = [
   [/al hamra golf/i, 'lm_p_al_hamra_golf'],
   [/khor ?fakkan old souq|old souq khor ?fakkan/i, 'lm_p_khorfakkan_old_souq'],
   [/the view at the palm/i, 'lm_p_view_palm'],
+  // 28.11 partia 12
+  [/^sunset beach\b(?! club)|sunset beach (jumeirah|dubai)/i, 'lm_p_sunset_beach'],
+  [/khor kalba mangrove/i, 'lm_p_khor_kalba_mangrove'],
+  [/^(?!.*water ?park).*(legoland dubai|^legoland\b)/i, 'lm_p_legoland'],
+  [/dubai autodrome/i, 'lm_p_autodrome'],
+  [/^masdar park/i, 'lm_p_masdar_park'],
+  [/mirfa (public )?beach/i, 'lm_p_mirfa'],
+  [/hero balloon/i, 'lm_p_hero_balloon'],
   // 28.11 partia 11 – miejsca pod gołym niebem
   [/etihad towers/i, 'lm_p_etihad_towers'],
   [/^khalifa park\b|khalifa park,? abu dhabi/i, 'lm_p_khalifa_park'],

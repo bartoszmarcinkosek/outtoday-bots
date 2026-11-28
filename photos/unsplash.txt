@@ -73,3 +73,8 @@ chess-1 | hayc4n2dI-k | center
 chess-2 | do0Rc14PZi0 | center
 chess-3 | jEw3CV66COk | center
 lm_p_etihad_towers-3 | ijwjHeCCGOE | center
+lm_p_sunset_beach-2 | rvGZIqGy1s4 | center
+lm_p_sunset_beach-3 | cU4ZtZHbLB0 | center
+lm_p_autodrome-2 | s7rJ-kac5S4 | center
+lm_p_hero_balloon-1 | HZbCJumdnEk | center
+lm_p_hero_balloon-2 | MJ8uLgDZ610 | center
