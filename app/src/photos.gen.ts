@@ -1245,6 +1245,8 @@ export const PHOTO_CREDIT = new Map<number, string>([
   [require('../assets/photos/full/lm_p_shees_park-2.jpg'), "Inaayam, CC0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_sheikh_zayed_mosque_fujairah-1.jpg'), "Mansour mohsen, CC BY-SA 4.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_sheikh_zayed_mosque_fujairah-2.jpg'), "Mansour mohsen, CC BY-SA 4.0, Wikimedia Commons"],
+  [require('../assets/photos/full/lm_p_skydive-1.jpg'), ""],
+  [require('../assets/photos/full/lm_p_skydive-2.jpg'), ""],
   [require('../assets/photos/full/lm_p_skydive-3.jpg'), "Dubai Tourism, CC BY 3.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_snoopy_island-1.jpg'), "AdinaCo, CC BY-SA 4.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_snoopy_island-2.jpg'), "Flounder Lee, CC BY-SA 4.0, Wikimedia Commons"],
