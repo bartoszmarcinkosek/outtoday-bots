@@ -72,6 +72,8 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-5$/))];      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
   F.karaoke ??= [...new Set(pick('night_out', /^night_out-5$/))];    // śpiewanie karaoke
+  // Aga 28.11: karta Al Fahidi Historical Neighbourhood ma w opisie wieże wiatrowe – tylko zdjęcia z wieżą
+  F.lm_al_fahidi_wt ??= [...new Set(pick('lm_al_fahidi', /^lm_al_fahidi-(2|3|4|10|13)$/))];
 }
 
 // Konkretne miejsca (najważniejsze): event/miejsce/oferta w tym miejscu dostaje zdjęcie tego miejsca (klucz lm_*).
@@ -227,6 +229,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/twiggy/i, 'day_pass'],
   [/xline|zip ?line/i, 'zipline'],
   [/madame tussauds|wax museum/i, 'waxmuseum'],
+  [/^al fahidi historical (neighbourhood|district)\b/i, 'lm_al_fahidi_wt'],
   [/sheikh mohammed centre for cultural|\bsmccu\b|coffee museum|al fahidi|al bastakiya|bastakiya/i, 'lm_al_fahidi'],
   [/sharjah mosque/i, 'lm_sharjah_mosque'],
   [/sheikh khalifa (bin zayed )?(al nahyan )?mosque|al ain grand mosque/i, 'lm_khalifa_mosque'],
