@@ -4,5 +4,3 @@
 # 28.11 partia 11
 # 28.11 partia 12
 # 28.11 partia 13
-lm_p_saqr_park-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sunset_in_saqr_park.jpg/1920px-Sunset_in_saqr_park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Khanaemi, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_masafi_market-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Masafi_Friday_Market.jpg/1920px-Masafi_Friday_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Alexandermcnabb, CC BY-SA 3.0, Wikimedia Commons | center
