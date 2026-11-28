@@ -68,7 +68,7 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.japanese ??= [...new Set(pick('dinner', /^dinner-8$/))];         // sushi / bento (Sushi Sunday w Cargo dostawał stek z makaronem)
   F.indian ??= [...new Set(pick('dinner', /^dinner-7$/))];           // Indian Lunch (Centro Sharjah) dostawał rybę
   // kontrola 28.11 (wieczór): pizza/makaron dostawały stek, „Arabic Night” stek, dim sum w Hutong sałatkę, karaoke pub z zespołem
-  F.italian ??= [...new Set(pick('dinner', /^dinner-6$/))];          // pizza i makaron na tarasie
+  F.italian ??= [...new Set(pick('italian', /^italian-\d+$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-5$/))];      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
   F.karaoke ??= [...new Set(pick('night_out', /^night_out-5$/))];    // śpiewanie karaoke
@@ -496,7 +496,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['chess', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow']);
+const NO_FALLBACK = new Set(['chess', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -530,7 +530,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // panie śpiewające na scenie: nie dla after party z DJ-em (Mama's Brunch After Party – tester A 28.11)
   ['night_out-1', /karaoke|open mic|live (music|band)|band|singer|gig|after ?dark|night shift|raise a mic/i],
   ['dinner-5', /arab|leban|mezze|emirati|turkish|shawarma|middle east|oriental|syrian|iftar|sultan|levant|majlis|persian|moroccan|dawat|journey to the orient/i],
-  ['dinner-6', /italian|pizza|pasta|trattoria|tuscan|paparazzi|serata/i],
+  ['dinner-6', /(?!)/],  // Florencja w tle – to nie ZEA (29.11)
   ['lunch-5', /dim sum|chinese|cantonese|yum cha|asian|teahouse/i],
   // stek / grill w barze na plaży to nie owoce morza (Josper Grill Steak, Mixed Grill Monday – kontrola 28.11)
   ['dinner-3', /seafood|fish|crab|ceviche|lobster|oyster|prawn|surf (and|&) turf|^(?![\s\S]*(steak|grill|mangal|meat|tomahawk|burger|wings))[\s\S]*beach/i],
@@ -723,7 +723,7 @@ function pool(item: Item): number[] {
       : (/\bsushi\b|\bbento\b|japanese|teppanyaki|gyoza|hiru gozen|ebisu/i.test(t) || /^(lunch|dinner)$/.test(item.catKey ?? '') && /\bzuma\b|izakaya|benihana/i.test(`${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`)) && item.catKey !== 'brunch' ? 'japanese'
       : /dim sum|yum cha/i.test(t) && item.catKey !== 'brunch' ? 'dimsum'
       : /karaoke/i.test(t) && item.catKey !== 'brunch' ? 'karaoke'
-      : /pizza|pasta|italian|serata/i.test(t) && /^(dinner|night_out)$/.test(item.catKey ?? '') ? 'italian'
+      : /pizza|pasta|italian|serata/i.test(t) && /^(lunch|dinner|night_out)$/.test(item.catKey ?? '') ? 'italian'
       : /arabic (theme )?night|arabian (theme )?night|turkish night|lebanese night|emirati night|arabian night/i.test(t) && /^(dinner|night_out|ladies_night)$/.test(item.catKey ?? '') ? 'arabic_food'
       // staycation z pustynią / obozem (Eco Lodge Private Camp, Staycation with Desert Safari) dostawał pokój z widokiem na morze
       : item.catKey === 'staycation' && /desert|safari|\bcamp\b|eco lodge|glamping/i.test(t) ? 'desert'

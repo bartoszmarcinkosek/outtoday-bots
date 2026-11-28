@@ -1,3 +1,5 @@
+360 | italian-2 | Italian lunch on a shaded restaurant terrace by a sandy beach in Abu Dhabi: wood-fired pizza and a bowl of pasta, glasses of sparkling water and lemonade, calm turquoise sea and low modern resort buildings in the background, daylight, real-looking photo, no text, no logos
+359 | italian-1 | Wood-fired pizza and fresh pasta on a restaurant table on a terrace overlooking a modern Dubai marina with yachts and glass towers, warm early-evening light, real-looking photo, no text, no logos
 358 | boatshow-1 | Outdoor boat show on a sunny marina: rows of white luxury motor yachts moored at floating pontoons, visitors walking along the docks, modern city skyline behind, real-looking photo, no text, no logos
 355 | roast-1 | British Sunday roast on a pub table: sliced roast beef, Yorkshire puddings, roast potatoes, vegetables and gravy boat, a pint of beer, daylight from a window, real-looking photo, no text, no logos
 356 | surfpark-1 | Surfer riding a clean artificial wave in a large outdoor wave pool, palm trees and low modern clubhouse in the background, sunny day, real-looking photo, no text, no logos
