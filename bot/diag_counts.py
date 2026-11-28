@@ -1,17 +1,14 @@
-"""Tylko odczyt: stan bazy – liczby zatwierdzonych / oczekujących pozycji na miasto (CT|)."""
-import os, sys, collections
+"""Tylko odczyt: ile jest teraz wpisów w bazie (zatwierdzone / oczekujące), eventy przyszłe."""
+import os, sys, datetime as dt, collections
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-t = R.today_uae().isoformat()
-ev = db.get("events", {"select": "city,status,start_date,end_date,official_url,start_time", "or": f"(end_date.gte.{t},and(end_date.is.null,start_date.gte.{t}))", "limit": "30000"})
-dl = db.get("deals", {"select": "city,status", "limit": "10000"})
-pl = db.get("places", {"select": "city,status", "limit": "10000"})
-for name, rows in (("events", ev), ("deals", dl), ("places", pl)):
-    c = collections.Counter((r["city"], r["status"]) for r in rows)
-    st = collections.Counter(r["status"] for r in rows)
-    print(f"CT|{name}|" + " ".join(f"{k}:{v}" for k, v in st.items()))
-    for city in sorted({r["city"] for r in rows if r.get("city")}):
-        print(f"CT|{name}|{city}|approved {c[(city,'approved')]}|pending {c[(city,'pending')]}")
-a = [e for e in ev if e["status"] == "approved"]
-print(f"CT|events approved upcoming {len(a)}|no link {sum(1 for e in a if not e.get('official_url'))}|no time {sum(1 for e in a if not e.get('start_time'))}")
+today = dt.date.today().isoformat()
+ev = db.get("events", {"select": "status,city,start_date,end_date", "limit": "20000"})
+fut = [e for e in ev if (e.get("end_date") or e["start_date"]) >= today]
+c = collections.Counter(e["status"] for e in fut)
+print(f"CNT|eventy (dziś i później): {dict(c)}")
+print("CNT|zatwierdzone wg miasta: " + str(collections.Counter(e["city"] for e in fut if e["status"] == "approved").most_common()))
+for t in ("places", "deals"):
+    r = db.get(t, {"select": "status", "limit": "20000"})
+    print(f"CNT|{t}: {dict(collections.Counter(x['status'] for x in r))}")
