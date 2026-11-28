@@ -1,3 +1,4 @@
+358 | boatshow-1 | Outdoor boat show on a sunny marina: rows of white luxury motor yachts moored at floating pontoons, visitors walking along the docks, modern city skyline behind, real-looking photo, no text, no logos
 355 | roast-1 | British Sunday roast on a pub table: sliced roast beef, Yorkshire puddings, roast potatoes, vegetables and gravy boat, a pint of beer, daylight from a window, real-looking photo, no text, no logos
 356 | surfpark-1 | Surfer riding a clean artificial wave in a large outdoor wave pool, palm trees and low modern clubhouse in the background, sunny day, real-looking photo, no text, no logos
 349 | zipline-1 | Person in a harness flying down a long urban zipline high between modern skyscrapers above a marina with yachts, real-looking photo, no text, no logos
