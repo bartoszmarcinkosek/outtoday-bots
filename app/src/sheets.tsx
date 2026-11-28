@@ -238,23 +238,22 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
           <Image source={REMOTE.has(props.photo) ? photoSource(props.photo, true) : PHOTO_FULL.get(props.photo) ?? props.photo} resizeMode="cover"
             onError={() => setPhotoFailed(true)}
             style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }} />
+          {/* 28.11 (Bartosz): podpis zdjęcia mały i półprzezroczysty w rogu zdjęcia, jak w Pexels – nie pod zdjęciem.
+              Unsplash i Wikimedia (CC BY/BY-SA) wymagają podpisu autora, więc zostaje, tylko dyskretny. */}
+          {(() => {
+            const rc = remoteCredit(props.photo);
+            const cr = PHOTO_CREDIT.get(props.photo);
+            const text = rc ? `${rc.author} / Unsplash` : cr ? (cr.startsWith('by ') ? `Photo ${cr}` : cr) : null;
+            if (!text) return null;
+            return (
+              <Pressable onPress={rc ? () => Linking.openURL(rc.unsplashUrl) : undefined} hitSlop={6}
+                style={{ position: 'absolute', right: 6, bottom: 6, maxWidth: '85%', backgroundColor: 'rgba(0,0,0,0.35)', borderRadius: 6, paddingHorizontal: 5, paddingVertical: 1 }}>
+                <Text numberOfLines={1} style={{ color: 'rgba(255,255,255,0.8)', fontSize: 9 }}>{text}</Text>
+              </Pressable>
+            );
+          })()}
         </View>
       )}
-      {/* podpis autora prawdziwego zdjęcia (licencja Wikimedia Commons) */}
-      {/* zdjęcia od testerów: podpis „by Aga” -> „Photo by Aga” (Bartosz 28.11); pusty podpis = bez podpisu */}
-      {!!props.photo && !photoFailed && !!PHOTO_CREDIT.get(props.photo) && (
-        <Text style={{ color: colors.muted, fontSize: 11, textAlign: 'center', marginTop: -6, marginBottom: 8 }}>{PHOTO_CREDIT.get(props.photo)!.startsWith('by ') ? `Photo ${PHOTO_CREDIT.get(props.photo)}` : `Photo: ${PHOTO_CREDIT.get(props.photo)}`}</Text>
-      )}
-      {/* Unsplash: „Photo by X on Unsplash” z linkami do autora i do Unsplash (wymóg Unsplash API) */}
-      {!!props.photo && !photoFailed && (() => {
-        const rc = remoteCredit(props.photo);
-        return rc ? (
-          <Text style={{ color: colors.muted, fontSize: 11, textAlign: 'center', marginTop: -6, marginBottom: 8 }}>
-            Photo by <Text style={{ textDecorationLine: 'underline' }} onPress={() => Linking.openURL(rc.authorUrl)}>{rc.author}</Text> on{' '}
-            <Text style={{ textDecorationLine: 'underline' }} onPress={() => Linking.openURL(rc.unsplashUrl)}>Unsplash</Text>
-          </Text>
-        ) : null;
-      })()}
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginBottom: 8 }}>
         <Pill text={c.label} color={c.accent} />
         {item.free && <Pill text="FREE" color={colors.free} solid />}
