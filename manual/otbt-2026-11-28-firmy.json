@@ -1,0 +1,31 @@
+{
+ "places": [
+  {
+   "name": "The Royal Stables",
+   "category": "active",
+   "area": "Al Mushrif, Al Karamah Street",
+   "city": "Abu Dhabi",
+   "official_url": "https://www.theroyalstables.ae/en/",
+   "is_free": false,
+   "description": "Historic riding school founded in 1969 on a 32-hectare green estate in Al Mushrif. Riding lessons are for women only; children from 6 (boys up to 11) ride at the Pony Club. All levels from complete beginner. Book lessons in advance.",
+   "hours_text": "Sat–Thu 6:00–10:00 and 16:00–19:00, closed Fri",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "OutToday (official site)",
+   "status": "approved"
+  },
+  {
+   "name": "Bee Garden – Beekeepers Foundation",
+   "category": "kids",
+   "area": "The Sustainable City",
+   "city": "Dubai",
+   "official_url": "https://www.beekeepersfoundation.ae/",
+   "is_free": false,
+   "description": "Public bee garden run by the non-profit Beekeepers Foundation in The Sustainable City. Weekend hands-on workshops let adults and children learn how bees live and work; places are limited, so book ahead. The foundation also runs beginners' beekeeping courses and holiday camps for kids.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "OutToday (official site)",
+   "status": "approved"
+  }
+ ]
+}
