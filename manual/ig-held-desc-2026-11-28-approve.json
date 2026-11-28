@@ -1,0 +1,66 @@
+{
+ "note": "28.11: zatwierdzenie 41 wydarzeń po dopisaniu opisów; 3 opisy skrócone do faktów z posta.",
+ "update_event_ids": [
+  {
+   "id": "0deb16bd-4f4e-4dd1-9c61-da854ff08e14",
+   "set": {
+    "description": "Jennifer Lopez headlines the After-Race Concert on Friday, 4 December, during the Abu Dhabi Grand Prix weekend on Yas Island."
+   }
+  },
+  {
+   "id": "905fb095-a18a-45c8-a823-efc501a4884b",
+   "set": {
+    "description": "Brunch themed on the TV show The Traitors at McGettigan's JLT on 5 December, with a premium drinks package for AED 379."
+   }
+  },
+  {
+   "id": "32d7c744-57e1-4cb3-8433-b3a3105830aa",
+   "set": {
+    "description": "Have your photo taken with a falcon at Mercato Mall on 2 December, a family activity for UAE National Day."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "75f6cffa-b317-4697-9d20-4a1665a27757",
+  "08a10755-0659-4611-ac8b-42c0afe15988",
+  "3be86176-1356-40db-a75f-c4858027a96e",
+  "945dee04-52d6-483d-93c7-1b3219232ddf",
+  "cb9e3e0f-9ba0-40d7-b381-e26d835da58d",
+  "5e3619d0-cb74-4c1a-abd6-67d826ee70e1",
+  "8bdf228a-77ea-4b0a-b9be-a0318b43b137",
+  "5cfe4e96-2761-4429-9200-9dfeb194b443",
+  "3fba4982-d78f-4542-92ba-3e1d507a6d6f",
+  "88ee778f-d0b1-4a8a-a2a8-265b84bd37a9",
+  "8962de17-ac97-4e9b-9a98-7fe8cbd9467a",
+  "1f5089e4-fe1b-441b-ac66-59d0af17362b",
+  "0deb16bd-4f4e-4dd1-9c61-da854ff08e14",
+  "32d7c744-57e1-4cb3-8433-b3a3105830aa",
+  "9b288c04-707a-427d-8310-d8cbdc27f0ef",
+  "3b2b8c2b-db99-49d9-be2c-7a1214cf000e",
+  "bc9e91ec-d40d-4385-9eb8-70810e315b89",
+  "83ae20b3-ccab-4433-b80d-138f4e5ac395",
+  "5f56d18e-db9b-4c4e-98b4-76aad1a13bb9",
+  "358cd9f0-85e4-439f-b0d7-ea94ab607815",
+  "617aa8ef-d191-4a98-91ad-0e1307ce5c7c",
+  "09eba138-e49c-49d8-9f06-ec8ce498adca",
+  "13b102c0-b33c-45c6-b4c9-f395d6bf48da",
+  "52c3d63c-fe84-40f0-88ae-a90b690655be",
+  "5ddebc7d-0e91-4c7a-94e4-08c2843c6e0b",
+  "386f4e3c-509c-49e2-86e4-4b7e8f860f6b",
+  "8becaf9a-1c4c-4643-9285-98d5b0a0bca8",
+  "142b5ba7-7b86-415d-afb3-3e538450f731",
+  "3b311a73-1aa8-4b3d-a546-772beb2ca071",
+  "422a5fbe-5a40-4ccf-a956-a9f83f82947f",
+  "b5675f62-acb6-4df3-be1a-e6c95e847a75",
+  "905fb095-a18a-45c8-a823-efc501a4884b",
+  "b77c4d6f-fd6d-48fa-b72b-3e2744348e8b",
+  "da93f26a-e078-47ee-a3b2-c70082a1fcd0",
+  "dff8cffc-6b62-4c5d-bc89-7156eb95985e",
+  "ebadf8b1-696b-4f3b-81e4-2f76d47fce2a",
+  "ed72007b-15d0-4896-a264-e78cfd251250",
+  "edb15c65-2b1a-4d4a-a709-7c19c4192a3f",
+  "f0c0a587-5692-4f43-a041-29f3d8ee0b64",
+  "f9198cee-6ff9-4473-bc3b-a818e9a8b36a",
+  "fb451528-75ed-4312-98d6-058dee9af117"
+ ]
+}
