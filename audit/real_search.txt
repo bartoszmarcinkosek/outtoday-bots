@@ -1,17 +1,3 @@
-# Partia 13 (28.11 noc)
-lm_p_rams | Al Rams Ras Al Khaimah
-lm_p_bin_sultan_mosque | Bin Sultan Mosque Ajman
-lm_p_madame_tussauds | Madame Tussauds Dubai Bluewaters
-lm_p_ain_madhab | Ain Al Madhab Fujairah
-lm_p_jimi_oasis | Al Jimi Oasis Al Ain
-lm_p_qattara_oasis | Al Qattara Oasis Al Ain
-lm_p_kalba_gardens | Kalba Hanging Gardens
-lm_p_saqr_park | Saqr Park Ras Al Khaimah
-lm_p_masafi_market | Masafi Friday Market
-lm_p_jebel_ali_beach | Jebel Ali Beach Dubai
-lm_p_ajman_dhow | Ajman dhow building yard
-lm_p_rak_creek | Ras Al Khaimah creek abra
-lm_p_hamriyah | Al Hamriyah beach Sharjah
-lm_p_umbrella_beach | Umbrella Beach Fujairah
-lm_p_khalidiyah_park | Khalidiyah Park Abu Dhabi
-lm_p_capital_garden | Capital Garden Abu Dhabi
+# 29.11: Rosewood Abu Dhabi (day pass GLO) – prawdziwe zdjęcie zamiast AI
+lm_rosewood_ad | Rosewood Abu Dhabi Al Maryah Island
+lm_maryah | Al Maryah Island Abu Dhabi
