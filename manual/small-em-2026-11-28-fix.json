@@ -1,0 +1,7 @@
+{
+ "note": "28.11: poprawki po QA – Christmas Lunch (za krótki opis), NYE w Ajman Saray to inny hotel niż Fairmont Ajman (fałszywy duplikat) – nowy tytuł.",
+ "update_event_ids": [
+  {"id": "36378df4-d4d1-4444-ab33-293c5248da18", "set": {"description": "Christmas Day lunch buffet at the resort's beachfront all-day restaurant, with a choice of soft or house drinks packages.", "status": "approved"}},
+  {"id": "96e65fb1-6ec8-406e-870a-0d68bd842f72", "set": {"title": "Ajman Saray NYE Party with Live Band, DJ & Dancers", "status": "approved"}}
+ ]
+}
