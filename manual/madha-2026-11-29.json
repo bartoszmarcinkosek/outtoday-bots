@@ -1,0 +1,18 @@
+{
+ "places": [
+  {
+   "name": "Madha & Nahwa (Omani exclave)",
+   "category": "daytrips",
+   "area": "Between Fujairah and Khor Fakkan",
+   "city": "Fujairah",
+   "official_url": "https://www.google.com/maps/search/?api=1&query=25.2833,56.3167",
+   "is_free": true,
+   "price_text": "Free",
+   "description": "A curious border day trip: Madha is a small piece of Oman surrounded by the UAE, and inside it lies Nahwa, a village that belongs to Sharjah. There is no border control, so you simply drive in along a mountain road past farms, a small park with an artificial waterfall and villages flying the Omani flag. Combine it with Khor Fakkan or Al Rafisah Dam.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "OutToday (Rough Guides, The National, Wikipedia)",
+   "status": "approved"
+  }
+ ]
+}
