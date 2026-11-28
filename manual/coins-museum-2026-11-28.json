@@ -1,0 +1,11 @@
+{
+ "note": "28.11: Coins Museum (Al Fahidi) – zdjęcie od Agi już jest (lm_p_coins_museum-1). Godziny wg The National (09.2026), opis wg dubaiculture.gov.ae.",
+ "places": [
+  {"name": "Coins Museum", "category": "museums", "area": "Al Fahidi Historical Neighbourhood, Bur Dubai", "city": "Dubai",
+   "official_url": "https://dubaiculture.gov.ae/en/attractions/museums/coins-museum", "is_free": true, "price_text": "Free",
+   "hours_text": "Daily 8am–5pm",
+   "description": "Small museum in a traditional coral-stone house near the Ruler's Diwan in Al Fahidi, with more than 470 rare coins from the early Islamic caliphates to the UAE, shown in eight rooms with magnifiers and touch screens.",
+   "kid_friendly": true, "is_indoor": true, "lat": 25.264554, "lng": 55.29983,
+   "source_name": "OutToday (official site)", "status": "approved"}
+ ]
+}
