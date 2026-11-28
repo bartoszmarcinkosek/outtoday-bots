@@ -241,7 +241,8 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         </View>
       )}
       {/* podpis autora prawdziwego zdjęcia (licencja Wikimedia Commons) */}
-      {!!props.photo && !photoFailed && PHOTO_CREDIT.has(props.photo) && (
+      {/* pusty podpis = zdjęcie własne (np. od testerów) – liczy się jako prawdziwe, ale bez podpisu (Bartosz 28.11) */}
+      {!!props.photo && !photoFailed && !!PHOTO_CREDIT.get(props.photo) && (
         <Text style={{ color: colors.muted, fontSize: 11, textAlign: 'center', marginTop: -6, marginBottom: 8 }}>Photo: {PHOTO_CREDIT.get(props.photo)}</Text>
       )}
       {/* Unsplash: „Photo by X on Unsplash” z linkami do autora i do Unsplash (wymóg Unsplash API) */}
