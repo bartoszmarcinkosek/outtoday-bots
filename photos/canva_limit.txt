@@ -27,3 +27,4 @@
 2026-11-28T12:37:09Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (beaches-3)
 2026-11-28T14:07:54Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (beaches-4)
 2026-11-28T15:37:38Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (attractions-3)
+2026-11-28T17:07:16Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (books-2)
