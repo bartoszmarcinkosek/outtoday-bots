@@ -88,6 +88,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/motiongate/i, 'lm_p_motiongate_dubai'],
   [/sharjah fort|al hisn sharjah/i, 'lm_p_sharjah_fort_al_hisn'],
   [/ras al khor/i, 'lm_p_ras_al_khor_wildlife_sanctua'],
+  [/coins? museum/i, 'lm_p_coins_museum'],  // Coins Museum, Al Fahidi – zdjęcie od Agi (28.11)
   [/^al ain zoo/i, 'lm_p_al_ain_zoo'],
   [/Green Mubazzarah/i, 'lm_p_green_mubazzarah'],
   [/Souk Al Bahar/i, 'lm_p_souk_al_bahar'],
