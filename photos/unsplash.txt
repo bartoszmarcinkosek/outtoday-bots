@@ -68,3 +68,7 @@ lm_p_emirates_palace_public_areas-1 | VfJfCwhg-5U | entropy
 # 28.11 – schroniska dla psów (zgłoszenie Agi; audit/real_search/shelter.jpg nr 2 i 3)
 shelter-1 | 9oYVq7vCoXg | center
 shelter-2 | BLaXAI922FI | center
+# 28.11 – szachy (Dubai Social Chess Club dostawał Catan; audit/real_search/chess.jpg nr 0, 3, 5)
+chess-1 | hayc4n2dI-k | center
+chess-2 | do0Rc14PZi0 | center
+chess-3 | jEw3CV66COk | center
