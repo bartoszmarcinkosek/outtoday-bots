@@ -1,0 +1,54 @@
+{
+ "update_event_ids": [
+  {
+   "id": "d0c01384-2afd-46f4-a7f1-441a65e044eb",
+   "set": {
+    "start_date": "2026-12-11",
+    "start_time": "19:00",
+    "venue": "Dubai World Trade Centre, Halls 6 & 7",
+    "price_text": "From AED 129",
+    "price_min_aed": 129,
+    "official_url": "https://dubai.platinumlist.net/event-tickets/108446/one-stage-bamboo-x-cup-of-joe",
+    "description": "Filipino OPM night with Bamboo and Cup of Joe live on one stage at Dubai World Trade Centre. Doors open at 18:00."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "d0c01384-2afd-46f4-a7f1-441a65e044eb",
+  "39bb42fb-f9d2-4bfb-afaa-abbf04a8e803"
+ ],
+ "approve_place_ids": [
+  "ba49757a-ecfb-4b75-b120-dfcc79c88d24"
+ ],
+ "reject_event_ids": [
+  "58db45af-d2cb-4f64-9c63-9c7b35724f5a",
+  "7a2e794d-a407-4527-813e-1cf00503250b",
+  "d33e2ea9-d06f-4f92-997f-dac1e3cdb4fc",
+  "fb8d5642-3591-4715-8549-870662a3c909",
+  "0f0d3a54-5f55-4564-8dbf-31074d531381",
+  "c9e0f241-2e3e-4db0-baf2-d3cbe676c36e",
+  "2509c99c-ef8c-4149-9b19-b598302277b3",
+  "dd5570ab-683a-4281-94af-0faaa1f70337",
+  "b3a2e3e5-bc4f-4f79-918e-87b0c7945f1a",
+  "f8ef0846-2d1b-43e3-90ba-d34e925633c4",
+  "178d479d-49f5-4617-94c2-989faa2cea53",
+  "5322a4c7-64f5-4172-bff0-a1a7a708f955",
+  "a89eb67b-9127-44b6-80f9-22efcde532a5",
+  "cb11d4d2-7faa-4386-b7f0-8f0d847df0db",
+  "14a9b3a3-c96d-44a5-9b1d-ce5ecf8fc5a2",
+  "a62f6d1c-2f99-4ebb-9f5a-2ab0cb149442",
+  "d9907180-7b52-479e-8ae0-0c4c7a8bf745",
+  "de04f5be-e226-413c-9dcd-fcb398c5b4bc",
+  "d94cf91d-febd-47e3-a3aa-37e48a5b957b",
+  "b9effa32-f7f5-4481-a05b-aba803f646df",
+  "1f94f451-da5a-4748-8c0d-a06e6b3be7d6",
+  "893cf564-1715-476d-be59-a5a82f29343a",
+  "124877cd-c5a3-4fd1-989a-db3fd46a7a57",
+  "9f921813-c570-4a6b-aebd-292c05e500c2",
+  "6bffd61d-b75a-4198-9fa0-3728c29f1ad3",
+  "d013f6fc-91cb-4a4a-a95d-2fae3a4097b2",
+  "291ff9d5-b6bf-4cca-b4c6-ae7233a6774f",
+  "72b74d5f-d181-4397-9b8f-30005bd67f8c",
+  "01545fb2-8386-4882-b694-5fbbe1f58691"
+ ]
+}
