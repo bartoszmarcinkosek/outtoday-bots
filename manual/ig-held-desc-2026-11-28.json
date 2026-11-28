@@ -1,0 +1,261 @@
+{
+ "note": "28.11: opisy do wydarzeń z bota IG wstrzymanych przez QA (za krótki opis). Odrzucone: wyprzedaże/losowania w centrach handlowych, oferty cenowe, zestawienie tygodnia, pakiet pobytowy, impreza tylko na zaproszenie.",
+ "update_event_ids": [
+  {
+   "id": "75f6cffa-b317-4697-9d20-4a1665a27757",
+   "set": {
+    "description": "Free family festival along the Lagoon Walk at Mina Al Arab to mark UAE National Day, open every afternoon and evening from 2 to 5 December."
+   }
+  },
+  {
+   "id": "08a10755-0659-4611-ac8b-42c0afe15988",
+   "set": {
+    "description": "An evening with American TV host and comedian Steve Harvey at Al Majaz Amphitheatre, presented by Sharjah tourism as part of the UAE's national celebrations."
+   }
+  },
+  {
+   "id": "3be86176-1356-40db-a75f-c4858027a96e",
+   "set": {
+    "description": "Free heritage celebration for UAE National Day at Mleiha National Park, marking 55 years of the union with traditional activities over two evenings."
+   }
+  },
+  {
+   "id": "945dee04-52d6-483d-93c7-1b3219232ddf",
+   "set": {
+    "description": "Belgian DJ and producer Lost Frequencies plays a night at The Penthouse in Dubai in the last week of the year."
+   }
+  },
+  {
+   "id": "cb9e3e0f-9ba0-40d7-b381-e26d835da58d",
+   "set": {
+    "description": "Emirati and Arabic dinner buffet at Arabesque, Danat Al Ain Resort, over the Eid Al Etihad holiday. AED 139 per adult and AED 65 per child."
+   }
+  },
+  {
+   "id": "5e3619d0-cb74-4c1a-abd6-67d826ee70e1",
+   "set": {
+    "description": "Main-stage session at GITEX Global on how AI is changing cybersecurity and what happens when security is no longer controlled only by people."
+   }
+  },
+  {
+   "id": "8bdf228a-77ea-4b0a-b9be-a0318b43b137",
+   "set": {
+    "description": "Week-long winter music camp at Expo City Dubai, weekday mornings from 9:00 to 14:00. Price includes lunch, a band T-shirt and all activities."
+   }
+  },
+  {
+   "id": "5cfe4e96-2761-4429-9200-9dfeb194b443",
+   "set": {
+    "description": "Winter camps for children run by the Abu Dhabi Department of Culture and Tourism during the school holidays, 14 to 25 December."
+   }
+  },
+  {
+   "id": "3fba4982-d78f-4542-92ba-3e1d507a6d6f",
+   "set": {
+    "description": "Christmas Day roast lunch with all the trimmings at Goose Island Tap House in JBR, from AED 249 per person."
+   }
+  },
+  {
+   "id": "88ee778f-d0b1-4a8a-a2a8-265b84bd37a9",
+   "set": {
+    "description": "Live screening of the Joshua vs Fury heavyweight fight at COCO Restaurant & Shisha Lounge, Al Murooj Complex, opposite Dubai Mall."
+   }
+  },
+  {
+   "id": "8962de17-ac97-4e9b-9a98-7fe8cbd9467a",
+   "set": {
+    "description": "Eid Al Etihad celebrations at City Walk with a Heritage Village showcasing Emirati traditions, 1 to 3 December."
+   }
+  },
+  {
+   "id": "1f5089e4-fe1b-441b-ac66-59d0af17362b",
+   "set": {
+    "description": "Beyond Borders art exhibition by Noor Royal Collection at World Art Dubai, open for its final two days after the opening night."
+   }
+  },
+  {
+   "id": "0deb16bd-4f4e-4dd1-9c61-da854ff08e14",
+   "set": {
+    "description": "Jennifer Lopez headlines the After-Race Concert on Friday of the Abu Dhabi Grand Prix weekend on Yas Island. Concert access comes with a race ticket."
+   }
+  },
+  {
+   "id": "32d7c744-57e1-4cb3-8433-b3a3105830aa",
+   "set": {
+    "description": "Have your photo taken with a falcon at Mercato Mall on 2 December, a free family activity for UAE National Day."
+   }
+  },
+  {
+   "id": "9b288c04-707a-427d-8310-d8cbdc27f0ef",
+   "set": {
+    "description": "Eid Al Etihad celebrations at IMG Worlds of Adventure, the indoor theme park, running from late November to 6 December."
+   }
+  },
+  {
+   "id": "3b2b8c2b-db99-49d9-be2c-7a1214cf000e",
+   "set": {
+    "description": "All-day general access for AED 55 at all Air Maniax trampoline and play parks on 2 December only, for Eid Al Etihad."
+   }
+  },
+  {
+   "id": "bc9e91ec-d40d-4385-9eb8-70810e315b89",
+   "set": {
+    "description": "Free festive market on Level 1 of ICD Brookfield Place in DIFC with local vendors and an outdoor bar serving festive drinks from 4:30 PM."
+   }
+  },
+  {
+   "id": "83ae20b3-ccab-4433-b80d-138f4e5ac395",
+   "set": {
+    "description": "Christmas Day dinner at Qasr Al Bahar, Waldorf Astoria Ras Al Khaimah, 6 to 10 PM, from AED 450 per person."
+   }
+  },
+  {
+   "id": "5f56d18e-db9b-4c4e-98b4-76aad1a13bb9",
+   "set": {
+    "description": "Christmas Day brunch at Lexington Grill & Bar, Waldorf Astoria Ras Al Khaimah, 12:30 to 3:30 PM, from AED 520 per person."
+   }
+  },
+  {
+   "id": "358cd9f0-85e4-439f-b0d7-ea94ab607815",
+   "set": {
+    "description": "Christmas special of One Day Choir at The Fridge in Dubai: learn and sing festive songs together with a big group in one session."
+   }
+  },
+  {
+   "id": "617aa8ef-d191-4a98-91ad-0e1307ce5c7c",
+   "set": {
+    "description": "Thanksgiving feast at CLAW BBQ, Hampton by Hilton Marjan Island, from noon onwards. AED 149 per person."
+   }
+  },
+  {
+   "id": "09eba138-e49c-49d8-9f06-ec8ce498adca",
+   "set": {
+    "description": "Abu Dhabi House Movement hosts its only party of the Formula 1 weekend at Stardeck, with house music DJs."
+   }
+  },
+  {
+   "id": "13b102c0-b33c-45c6-b4c9-f395d6bf48da",
+   "set": {
+    "description": "New Year's Eve at Salero Tapas & Bodega, Kempinski Mall of the Emirates: tapas, live Spanish entertainment and twelve lucky grapes at midnight."
+   }
+  },
+  {
+   "id": "52c3d63c-fe84-40f0-88ae-a90b690655be",
+   "set": {
+    "description": "Daily international parades with performers from many countries at Sheikh Zayed Festival in Al Wathba, 1 to 5 December."
+   }
+  },
+  {
+   "id": "5ddebc7d-0e91-4c7a-94e4-08c2843c6e0b",
+   "set": {
+    "description": "Installation of locally grown tulips between Buildings 4 and 6 at Dubai Design District for Eid Al Etihad, open late afternoons."
+   }
+  },
+  {
+   "id": "386f4e3c-509c-49e2-86e4-4b7e8f860f6b",
+   "set": {
+    "description": "Emirati rapper DYSTINCT1 performs on New Year's Eve at Mother of the Nation Festival on the Abu Dhabi Corniche. Festival entry from AED 35."
+   }
+  },
+  {
+   "id": "8becaf9a-1c4c-4643-9285-98d5b0a0bca8",
+   "set": {
+    "description": "Photography exhibition by Emirati photographer Reem Saeed at Mazmi Coffee & More in Al Fahidi Historical District, 28 November to 6 December."
+   }
+  },
+  {
+   "id": "142b5ba7-7b86-415d-afb3-3e538450f731",
+   "set": {
+    "description": "Live screening of the Formula 1 Qatar Grand Prix main race at Fanzone Sports Bar, Mileo The Palm Hotel on West Beach, from 8 PM."
+   }
+  },
+  {
+   "id": "3b311a73-1aa8-4b3d-a546-772beb2ca071",
+   "set": {
+    "description": "The &FRIENDS collective takes over Vagabond at Surf Club Dubai for one night of music."
+   }
+  },
+  {
+   "id": "422a5fbe-5a40-4ccf-a956-a9f83f82947f",
+   "set": {
+    "description": "National Day market on The Terrace at Amwaj Rotana, JBR, with local stalls from noon to 5 PM, 1 to 3 December."
+   }
+  },
+  {
+   "id": "b5675f62-acb6-4df3-be1a-e6c95e847a75",
+   "set": {
+    "description": "New Year's Eve countdown with an international buffet by the rooftop pool on the 20th floor of Nour Arjaan by Rotana. AED 149 per person."
+   }
+  },
+  {
+   "id": "905fb095-a18a-45c8-a823-efc501a4884b",
+   "set": {
+    "description": "Brunch themed on the TV show The Traitors at McGettigan's JLT, with games and a premium drinks package for AED 379."
+   }
+  },
+  {
+   "id": "b77c4d6f-fd6d-48fa-b72b-3e2744348e8b",
+   "set": {
+    "description": "Free drone light shows over The Beach JBR at 8 PM and 10 PM on 2 and 3 December, for UAE National Day."
+   }
+  },
+  {
+   "id": "da93f26a-e078-47ee-a3b2-c70082a1fcd0",
+   "set": {
+    "description": "New Year's Eve dinner at Basilico or Cinnamon restaurants at The Cove Rotana Resort, Ras Al Khaimah, packages from AED 550."
+   }
+  },
+  {
+   "id": "dff8cffc-6b62-4c5d-bc89-7156eb95985e",
+   "set": {
+    "description": "Panel at GITEX Global's Conference Arena on whether artificial intelligence can make cities more liveable and people-centred."
+   }
+  },
+  {
+   "id": "ebadf8b1-696b-4f3b-81e4-2f76d47fce2a",
+   "set": {
+    "description": "Meet Santa at his Grotto in Wafi City, open daily from 6 to 24 December, a festive stop for families with young children."
+   }
+  },
+  {
+   "id": "ed72007b-15d0-4896-a264-e78cfd251250",
+   "set": {
+    "description": "Italian techno producer Anyma brings his audiovisual live show to Yas Gateway Park on the Abu Dhabi Grand Prix weekend."
+   }
+  },
+  {
+   "id": "edb15c65-2b1a-4d4a-a709-7c19c4192a3f",
+   "set": {
+    "description": "Christmas Eve dinner at Qasr Al Bahar, Waldorf Astoria Ras Al Khaimah, 6 to 10 PM, from AED 450 per person."
+   }
+  },
+  {
+   "id": "f0c0a587-5692-4f43-a041-29f3d8ee0b64",
+   "set": {
+    "description": "The Al Ain edition of the Abu Dhabi International Hunting and Equestrian Exhibition, with falconry, horses, hunting gear and heritage displays."
+   }
+  },
+  {
+   "id": "f9198cee-6ff9-4473-bc3b-a818e9a8b36a",
+   "set": {
+    "description": "Free UAE National Day celebration in the historic fishing village of Al Rams, Ras Al Khaimah, from 4 to 10 PM."
+   }
+  },
+  {
+   "id": "fb451528-75ed-4312-98d6-058dee9af117",
+   "set": {
+    "description": "Christmas Day family afternoon at BŌTA Cafe, Jumeirah Golf Estates, from 12:30 to 4:30 PM."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "0455590b-c2ac-4aca-9524-6a47ff557dca",
+  "cd5f2c54-b3c0-4e10-b715-2e5b4fbbd92e",
+  "3f0b529c-0c59-45f2-ba07-4cdce4595456",
+  "03af0cdc-cc1c-418a-afd8-2e229da52e00",
+  "93bedff2-65a5-42c2-bd2d-1a851a46a183",
+  "aba68d56-32de-47de-a8a5-c95d11521298",
+  "7d4ece32-b34d-4b01-b89c-1bc57f741d5f",
+  "20caf891-5125-46d6-b94b-d40950e15071"
+ ]
+}
