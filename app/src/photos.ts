@@ -723,7 +723,7 @@ function pool(item: Item): number[] {
       : (/\bsushi\b|\bbento\b|japanese|teppanyaki|gyoza|hiru gozen|ebisu/i.test(t) || /^(lunch|dinner)$/.test(item.catKey ?? '') && /\bzuma\b|izakaya|benihana/i.test(`${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`)) && item.catKey !== 'brunch' ? 'japanese'
       : /dim sum|yum cha/i.test(t) && item.catKey !== 'brunch' ? 'dimsum'
       : /karaoke/i.test(t) && item.catKey !== 'brunch' ? 'karaoke'
-      : /pizza|pasta|italian|serata/i.test(t) && /^(lunch|dinner|night_out|happy_hour)$/.test(item.catKey ?? '') ? 'italian'
+      : /pizza|pasta|italian|serata/i.test(t) && /^(dinner|night_out)$/.test(item.catKey ?? '') ? 'italian'
       : /arabic (theme )?night|arabian (theme )?night|turkish night|lebanese night|emirati night|arabian night/i.test(t) && /^(dinner|night_out|ladies_night)$/.test(item.catKey ?? '') ? 'arabic_food'
       // staycation z pustynią / obozem (Eco Lodge Private Camp, Staycation with Desert Safari) dostawał pokój z widokiem na morze
       : item.catKey === 'staycation' && /desert|safari|\bcamp\b|eco lodge|glamping/i.test(t) ? 'desert'
