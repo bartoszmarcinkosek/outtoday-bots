@@ -1,0 +1,20 @@
+{
+ "deals": [
+  {
+   "title": "Fi'lia Business Lunch",
+   "deal_type": "lunch",
+   "venue": "Fi'lia, SLS Dubai Hotel & Residences",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "official_url": "https://slshotels.com/dubai/restaurants-and-bars/filia-dubai/",
+   "days_of_week": [0, 1, 2, 3, 4, 5, 6],
+   "start_time": "12:30",
+   "end_time": "15:00",
+   "price_text": "From AED 105",
+   "details": "Daily business lunch at the female-led Italian restaurant on the 70th floor of SLS Dubai, with views over Downtown and Burj Khalifa.",
+   "valid_until": "2026-12-31",
+   "status": "approved",
+   "source_name": "slshotels.com"
+  }
+ ]
+}
