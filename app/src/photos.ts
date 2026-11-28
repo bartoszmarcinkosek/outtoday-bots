@@ -285,6 +285,10 @@ const RULES: [RegExp, string][] = [
   [/\bawards\b/i, 'awards'],
   // DJ-e bez słowa „DJ” (Keinemusik w Pacha) i pianiści klasyczni (Denis Matsuev, Minsoo Sohn) – kontrola 28.11
   [/keinemusik|&me\b/i, 'dj'],
+  // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
+  [/harbiya|ayy?ala|dabke|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
+  // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
+  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|dressage/i, 'showjumping'],
   [/matsuev|minsoo sohn/i, 'orchestra'],
   // obóz dla dzieci (Expo City Winter Camp): dzieci, nie scena teatralna z opisu (przegląd 28.11)
   [/\b(winter|summer|spring|holiday|kids'?|children'?s) camp\b/i, 'kids'],
@@ -358,7 +362,7 @@ const RULES: [RegExp, string][] = [
   // Deep Dive Dubai (najgłębszy basen w hali) i kitesurfing to nie paddleboard wśród namorzynów (kontrola 28.11) – ikonka do czasu zdjęcia
   [/deep dive|scuba|\bdiving\b|freediv/i, 'diving'],
   [/kite ?surf/i, 'kitesurf'],
-  [/kayak|paddle ?board|\bsup\b|jet ?ski|wakeboard|kite ?surf|\bsurf(ing|board)?\b(?! club)|scuba|diving|deep dive|snorkel|flyboard|regatta|sailing (?!the)|rowing/i, 'watersports'],
+  [/kayak|paddle ?board|\bsup\b|jet ?ski|wakeboard|kite ?surf|\bsurf(ing|board)?\b(?! club| ?(&|and) ?turf)|scuba|diving|deep dive|snorkel|flyboard|regatta|sailing (?!the)|rowing/i, 'watersports'],
   // koncert filmowy (Disney's Frozen Live in Concert, Home Alone 2 in Concert): ekran + orkiestra, nie scena rockowa (przegląd 27.11)
   [/(disney|home alone|harry potter|film|movie)\b.*\bin concert\b|film concert/i, 'cinema_indoor'],
   // zdjęcie świec tylko dla koncertów Candlelight; orkiestra, opera, recital: własne zdjęcie (albo ikonka) – przegląd 27.11
@@ -372,7 +376,7 @@ const RULES: [RegExp, string][] = [
   [/comic ?con\b/i, 'expo'],  // Film & Comic Con to targi, nie kino
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
-  [/\bdj\b|\btechno\b|afro ?house|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
+  [/\bdj\b|\btechno\b|afro ?house|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
@@ -408,7 +412,7 @@ const RULES: [RegExp, string][] = [
   [/\bcamels?\b/i, 'camel'],
   [/karaoke/i, 'night_out'],
   [/\bquiz\b/i, 'quiz'],
-  [/\bbooks?\b|book (club|fair|launch|presentation)|library|reading|poetry/i, 'books'],
+  [/\bbooks?\b|warraqeen|book (club|fair|launch|presentation|market)|library|reading|poetry/i, 'books'],
   [/\btalk\b|lecture|panel|in conversation|seminar/i, 'talk'],
   // wycieczka z przewodnikiem po souku to nie nocny targ z lampionami (Biennial guided walking tours, Souq Al Mina – tester A 27.11)
   [/guided (walking )?tours?|walking tours?/i, 'walking_tour'],
@@ -472,6 +476,9 @@ function ruleFor(text: string): [RegExp, string] | undefined {
   // ale brunch/kolacja „z baleriną” to posiłek (Prima Ballerina Brunch) – kontrola 28.11
   const show = /ballet|ballerina|riverdance|dance (show|performance|gala|company|theatre)|music,? dance (&|and)|variety (show|night)/i;
   if (show.test(text) && !/\b(brunch|soir[ée]e|dinner|lunch|feast|class(es)?|lessons?)\b/i.test(text)) return [show, 'theatre'];
+  // tradycyjny taniec emiracki (Ayala, Harbiya, Dabke) wygrywa z „dance” (para salsy) – tester A 29.11
+  const folk = RULES.find(([, k]) => k === 'folklore');
+  if (folk && folk[0].test(text)) return folk;
   return RULES.find(([re, k]) => ACTIVITY.has(k) && re.test(text)) ?? RULES.find(([re]) => re.test(text));
 }
 
@@ -496,7 +503,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['chess', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian']);
+const NO_FALLBACK = new Set(['chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -560,7 +567,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['day_pass-7', /^(?![\s\S]*(beach|sun ?lounger|sunbed))[\s\S]*(\bspa\b|indoor|wellness|hammam)/i],
   // pancakes i kawa: nie dla brunchu wieczornego (Bella's Friday Late Brunch od 18:30 – tester B 28.11)
   ['brunch-2', /^(?![\s\S]*(late brunch|after dark|evening|night|aperitivo|sundowner|\bpm\b))/i],
-  ['brunch-10', /yashoku|buranchi|tempura|dai pai dong|mekong|akira back|roka\b|boldly asian|shang palace|asian|japanese|chinese|dim sum|sushi|zuma|thai|korean|vietnam|izakaya|yum cha|baikingu|cantonese|nobu|hakkasan|shanghai|noodle|ramen|sake|nikkei|peking|bao\b/i],
+  ['brunch-10', /tokyo|sut[eē]ki|yashoku|buranchi|tempura|dai pai dong|mekong|akira back|roka\b|boldly asian|shang palace|asian|japanese|chinese|dim sum|sushi|zuma|thai|korean|vietnam|izakaya|yum cha|baikingu|cantonese|nobu|hakkasan|shanghai|noodle|ramen|sake|nikkei|peking|bao\b/i],
   // kontrola 28.11: bar sportowy z ekranami tylko dla pubów/sportu (nie „Rosé Piscine” na plaży); kran z piwem nie przy aperitivo;
   // piwo i skrzydełka tylko przy pubie; zespół w pubie nie przy DJ/after party/karaoke; pełna orkiestra nie przy recitalu;
   // dhow tylko przy wyścigu dhow, katamaran SailGP tylko przy SailGP
@@ -595,7 +602,9 @@ const DISABLED = new Set([
   // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
   'lm_khorfakkan_amph-1', 'lm_khorfakkan_amph-2',
   // Al Marjan Island: AI narysowało wyspy innego kształtu (zgłoszenie właściciela 27.11)
-  'lm_marjan-1']);
+  'lm_marjan-1',
+  // padel-2: korty przed europejskim kamiennym budynkiem (nie wygląda jak ZEA); al_dhaid_fort-2: plac budowy z gruzem (tester A 29.11)
+  'padel-2', 'lm_p_al_dhaid_fort-2']);
 const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
@@ -663,6 +672,8 @@ function pool(item: Item): number[] {
   if (lm && hotelDeal && AREAS.has(lm[1])) return [...PHOTO_FILES[lm[1]], ...(PHOTO_FILES[item.catKey] ?? [])];
   // Afternoon tea (bywało oznaczone jako staycation/lunch): własne zdjęcie, a do czasu jego zrobienia ikonka (zgłoszenie 26.11.2026)
   if (/afternoon tea|high tea|le go[uû]ter/i.test(item.rawTitle ?? item.title)) return [...(PHOTO_FILES.afternoon_tea ?? [])];
+  // świąteczny posiłek (kategoria food) z DJ-em albo w beach clubie: świąteczny stół, nie konsola DJ-a (Christmas Eve at Bab Al Bahr with DJ – tester A 29.11)
+  if (item.kind === 'event' && item.catKey === 'food' && /christmas|xmas|\bnoel\b|santa/i.test(item.rawTitle ?? item.title) && !/market|concert|carols?\b|tree/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.xmas) return [...PHOTO_FILES.xmas];
   // Staycation w hotelu przy plaży („Beach Resort”, Al Aqah, Fujairah): zdjęcie resortu z basenem i plażą (day pass),
   // a nie pokój – zgłoszenie testerki 26.11.2026 (Fairmont Fujairah Beach Resort).
   if (item.kind === 'deal' && item.catKey === 'staycation' && /beach (resort|hotel|club)|resort (&|and) spa|al aqah|beachfront/i.test(placeText) && PHOTO_FILES.day_pass) {
@@ -716,7 +727,7 @@ function pool(item: Item): number[] {
       : item.catKey === 'brunch' && /\bwings\b/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'pubfood'
       : /seafood|\bfish\b|lobster|\bcrab|oyster|prawn/i.test(t) && !/^(brunch|staycation|day_pass)$/.test(item.catKey ?? '') ? 'seafood'
       // + nazwa lokalu: Zuma, Hakkasan, ROKA, Akira Back, Shang Palace, „Boldly Asian”, Yashoku/Buranchi (kontrola 28.11)
-      : item.catKey === 'brunch' && /dim sum|cantonese|yum cha|chinese|japanese|asian|sushi|thai|korean|yashoku|buranchi|baikingu|tempura|peking|dai pai dong|mekong|zuma|hakkasan|roka\b|akira back|shang palace|nobu|clap\b/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'brunch_asian'
+      : item.catKey === 'brunch' && /dim sum|cantonese|yum cha|chinese|japanese|tokyo|sut[eē]ki|asian|sushi|thai|korean|yashoku|buranchi|baikingu|tempura|peking|dai pai dong|mekong|zuma|hakkasan|roka\b|akira back|shang palace|nobu|clap\b/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'brunch_asian'
       : /fitness (challenge|session|class)|bootcamp|\bhiit\b/i.test(t) ? 'fitness' : /\bcomedy\b|stand[- ]?up/i.test(t) ? 'comedy'
       : /run club|\bparkrun\b|\bcommunity run\b/i.test(t) ? 'running' : /yoga|pilates|wellness morning|sound ?bath|meditation/i.test(t) ? 'yoga'
       : /mixology|cocktail (class|masterclass)/i.test(t) && PHOTO_FILES.cocktails?.length ? 'cocktails'
@@ -732,7 +743,9 @@ function pool(item: Item): number[] {
       : /\bindian\b|biryani|\bcurry\b|tandoor|dawat/i.test(t) && /^(lunch|dinner|night_out)$/.test(item.catKey ?? '') ? 'indian'
       : /gingerbread/i.test(t) ? 'xmas'
       : /masterclass|cooking class|workshop|decorating/i.test(t) ? 'classes' : /\bquiz\b|\bbingo\b/i.test(t) ? 'quiz'
-      : /trampoline|flip (out|junior)|flipped park|bounce/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'trampoline'
+      : /trampoline|flip (out|junior)|flipped park|bounce|maniax/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'trampoline'
+      // gokarty (Al Ain Raceway) dostawały brodzik z fontannami (tester A 29.11) – ikonka do czasu zdjęcia
+      : /karting|go-?karts?|kartdrome|raceway/i.test(`${t} ${item.where ?? ''}`) ? 'karting'
       // day pass w pustynnym resorcie (Al Wathba Desert Resort) dostawał basen nad morzem (tester B 28.11)
       : item.catKey === 'day_pass' && /desert (resort|spa|camp|retreat)|bab al shams|al maha|qasr al sarab|telal/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'day_pass_desert'
       : /^(night_out|happy_hour|ladies_night)$/.test(item.catKey ?? '') && !/ladies|happy|\bhour\b|sundowner|cocktail/i.test(t) && /steak|sushi|paella|pintxo|patties|mixed grill|greek|italian|arabic night|filipino night|mangal|wine and cheese|charcuterie|bbq|barbecue|wings|pizza|taco|burger|moules|seafood|crab|tapas|pasta|curry|ramen|noodle|roast|tomahawk|brisket|slider|gyoza|grill night|theme night|buffet/i.test(t) ? 'dinner' : undefined;

@@ -1,0 +1,169 @@
+{
+ "note": "Tester A 29.11: duplikaty (WHITE Abu Dhabi 5.12 ×7, Laughter Factory per lokal ×3, Harbiya w Reem Mall ×4, Air Maniax 2.12 ×3, Al Wahda Day 2/Day 3, Kino ×2, Arodes/Mestiza z nazwą konta IG, Stardeck jako event i oferta), nie-wyjścia (Turkey Takeaway, Surf & Turf Platter, pop-up sklepów, godziny parku IMG), tytuły (UNION CUP, HOUSE RULES, @, arabski dopisek), miejsca (J.Lo bez miejsca, portal biletów w miejscu, podwójny hotel)",
+ "update_event_ids": [
+  {
+   "id": "0636b581-a002-4f40-8888-e76fae99fb49",
+   "set": {
+    "title": "Traditional Harbiya Performance at Reem Mall",
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-03",
+    "category": "culture",
+    "description": "Traditional Emirati Harbiya performances in Reem Mall's Heritage Courtyard for Eid Al Etihad, with several sessions each day from 16:00 on 2 and 3 December."
+   }
+  },
+  {
+   "id": "342baffc-74e1-43fa-8f98-728bc0b06958",
+   "set": {
+    "title": "Eid Al Etihad Celebrations at Al Wahda Mall",
+    "end_date": "2026-12-03",
+    "description": "Two days of Eid Al Etihad celebrations in the Main Atrium of Al Wahda Mall (16:00–22:00): sand art, a golden living statue, Dabke, Ayala and Al Habban dances, a mascot parade and a falcon show."
+   }
+  },
+  {
+   "id": "2148aaa8-4f7a-4d86-a240-b55bc3a01fcb",
+   "set": {
+    "description": "All-day general access for AED 55 at all Air Maniax trampoline and play parks on 2 December only, for Eid Al Etihad: trampolines, inflatables, racing and goal games. Booking through the Air Maniax app is encouraged."
+   }
+  },
+  {
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "set": {
+    "description": "Race-weekend electronic music night at WHITE Abu Dhabi with CamelPhat, Shimza and Darque on Saturday 5 December from 21:00."
+   }
+  },
+  {
+   "id": "09eba138-e49c-49d8-9f06-ec8ce498adca",
+   "set": {
+    "start_time": "20:00",
+    "price_text": "AED 150, includes 1 drink",
+    "description": "Abu Dhabi House Movement hosts its only party of the Formula 1 weekend on the Stardeck terrace in Yas Marina, with house music DJs. AED 150 including one drink; no race ticket needed."
+   }
+  },
+  {
+   "id": "0774f8c3-68eb-431a-bf06-96c679e6ecd2",
+   "set": {
+    "title": "Union Cup – Al Ain International Show Jumping (December leg)",
+    "venue": "Al Ain Equestrian, Shooting & Golf Club"
+   }
+  },
+  {
+   "id": "57707f7c-4fd5-48be-a300-754c2fe3b6aa",
+   "set": {
+    "title": "Union Cup – Al Ain International Show Jumping",
+    "venue": "Al Ain Equestrian, Shooting & Golf Club"
+   }
+  },
+  {
+   "id": "00dbe8e1-e67d-4557-8ede-bf05342e8324",
+   "set": {
+    "title": "House Rules with Skream"
+   }
+  },
+  {
+   "id": "0c8d373a-87bd-4641-9cb7-32949c2d2918",
+   "set": {
+    "title": "House Rules with cometobutch"
+   }
+  },
+  {
+   "id": "3ea5090a-82c3-42f5-bfe4-7281c42cc198",
+   "set": {
+    "title": "&ME (Keinemusik) at Pacha ICONS"
+   }
+  },
+  {
+   "id": "0deb16bd-4f4e-4dd1-9c61-da854ff08e14",
+   "set": {
+    "venue": "Etihad Park, Yas Island"
+   }
+  },
+  {
+   "id": "3db46fcb-6ac6-467c-a8de-16e1f2a3b71b",
+   "set": {
+    "title": "Ahmed Saad at Arabian Days Festival",
+    "venue": "Umm Al Emarat Park"
+   }
+  },
+  {
+   "id": "221f2aa8-6e1d-4589-b4fc-cb4416b5e2b5",
+   "set": {
+    "venue": "Levant and Grill, InterContinental Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "4f5cdb7d-7eac-40b9-9161-bb51f5aefbb8",
+   "set": {
+    "title": "Launch of Little Heroes' Quest"
+   }
+  },
+  {
+   "id": "0c287570-5a1c-463e-ae45-aa19fc0eeb4d",
+   "set": {
+    "category": "community"
+   }
+  },
+  {
+   "id": "50fdc3f0-9b70-432e-9d82-a20f2b1c3912",
+   "set": {
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "id": "e6256792-33da-4d6d-b685-1bd5f80dd85f",
+   "set": {
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "id": "c2b86a08-c501-41c9-9883-6580a148bfd1",
+   "set": {
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "id": "d090370f-7ba6-4714-aaae-ad4f0fb4adbf",
+   "set": {
+    "price_text": "From AED 140"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "8679efc3-00ae-4ba3-8925-e53ba4b32f81",
+  "b7ba51c2-47aa-46e6-88cd-2daf79830ec8",
+  "1f2e3b77-6432-4414-8495-e00587f7517b",
+  "2ea5616e-b1e7-4131-912a-eb2e6387f9be",
+  "0aba221f-b602-4bb9-acd9-0ef8aa1f58f6",
+  "3b2b8c2b-db99-49d9-be2c-7a1214cf000e",
+  "c98d1703-85c4-4603-af2f-cd488e1f70f6",
+  "744164b8-3c52-4702-890a-0339231a5d83",
+  "4a21a58d-5cd2-445a-bae6-1d9b483a7f41",
+  "c303dbdb-2a66-4195-b9ba-349ee0ffa1af",
+  "fa05c811-8590-4215-b31c-05a9c2b67de6",
+  "50473855-f6e9-474c-b219-b436b77b99c4",
+  "f73b9881-595e-421d-955e-d6255649e1ff",
+  "283ba593-c5dd-4f26-a30c-de4153d4a0c8",
+  "2ae85497-fbb0-4d9c-a475-f0f25f3f109e",
+  "35876d39-280d-482b-be80-7592cf308540",
+  "3151899a-f2ce-4792-9261-6111a0d48ee6",
+  "0485175c-e4a4-46e7-bd3a-4a50bf941e0b",
+  "31b8945d-4529-4fa8-be41-449ab28c8406",
+  "2d90fe0f-800d-4348-b5c0-9ee8ddb356d3",
+  "55ef4f2c-ca2a-4c2d-88cb-e9cce2f00ffd",
+  "41be39d6-c808-44de-946f-36febd7bc046",
+  "420b2b53-a5b4-4142-80a0-10c4db35799d",
+  "2f1e4f88-b543-4c04-82a3-2c2983226182",
+  "39f6da15-03e9-4601-8d0e-fd2feba64775",
+  "10ce70e7-1bd0-4176-aa13-587f70e87caf"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "0bf8de25-2411-4941-af57-a5caf5e9d25f",
+   "set": {
+    "deal_type": "dinner"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "34379eb1-4ddc-47bc-a35d-576443c2b228"
+ ]
+}

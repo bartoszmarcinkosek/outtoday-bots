@@ -262,3 +262,15 @@ surfpark-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 tennis-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 trail_mountain-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 zipline-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
+books-3 | półki pełne książek (arabskie tytuły) w księgarni/na targach książki
+dance-2 | para tańczy salsę (kobieta w czerwonej sukience, mężczyzna w brązowej koszuli), parkiet w sali
+festivals-3 | fajerwerki nad wielką sceną festiwalu EDM z laserami, tłum nocą
+lm_p_al_dhaid_fort-2 | mury fortu Al Dhaid w remoncie, gruz i plac budowy na pierwszym planie (WYŁĄCZONE 29.11)
+lm_p_al_noor_island-1 | drewniana kładka wśród gęstej zieleni (Al Noor Island), dzień
+lm_p_coins_museum-1 | wejście do Coins Museum: kamienny dom z drewnianymi drzwiami i napisem, Al Fahidi
+lm_p_dubai_safari-2 | słonie na wybiegu z piaskiem pod drzewami (Dubai Safari Park)
+lm_p_img_worlds_of_adventure-1 | czerwony roller coaster na żółtych podporach, niebo
+lm_p_mleiha_national_park-1 | wielka zwietrzała skała (Fossil Rock) na czerwonym piasku, błękitne niebo
+market-4 | nocny targ pod lampionami, stragany i tłum przy stolikach
+padel-2 | korty padla z niebieską nawierzchnią przed europejskim kamiennym budynkiem (nie ZEA – WYŁĄCZONE 29.11)
+snow-2 | stok w hali Ski Dubai, narciarz, wyciąg krzesełkowy, lampy na suficie

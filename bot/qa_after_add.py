@@ -241,6 +241,15 @@ for e in {x["id"]: x for x in events}.values():
     # godzina w tytule („Board game night …, 6 PM”) – godzina należy do pola start_time (tester B 27.11.2026)
     if re.search(r",?\s\d{1,2}(:\d{2})?\s?(am|pm)\s*$", e["title"], re.I):
         out("WARN", "event", e["id"], e["title"], "godzina w tytule – przenieś do start_time")
+    # nazwa konta Instagram zamiast nazwy artysty („arodes_ofc Race Weekend”, „mestiza.music”, „Camelphatmusic”) – tester A 29.11.2026
+    if re.search(r"(?<![\w.])[a-z][a-z0-9]*[._][a-z0-9._]*[a-z]\b|\b[A-Za-z]{3,}(music|official|ofc)\b", e["title"]) and not re.search(r"\bvol\.|\bst\.|\bno\.|\bft\.|\bfeat\.", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "nazwa konta Instagram w tytule – wpisz nazwę artysty/wydarzenia")
+    # jedzenie na wynos / produkt, pakiet, godziny otwarcia – to nie wyjście (Turkey Takeaway, Extended Park Hours – tester A 29.11.2026)
+    if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
+        out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
+    # nazwa portalu biletowego albo powtórzona nazwa w polu miejsca („Umm Al Emarat Park, Virgin Megastore Tickets”) – tester A 29.11.2026
+    if re.search(r"virgin megastore|platinumlist|ticketmaster|tickets?\b", e.get("venue") or "", re.I):
+        out("WARN", "event", e["id"], e["title"], f"portal biletowy w polu miejsca: '{e.get('venue')}'")
     # brak opisu = nie wiadomo, o co chodzi (Ghostly Kisses, zgłoszenie 27.11.2026). Nowe pozycje: FAIL (ukryte do uzupełnienia), stare: WARN
     if len((e.get("description") or "").strip()) < 40:
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak opisu albo za krótki (<40 znaków) – dopisz 1–2 zdania ze strony organizatora")
