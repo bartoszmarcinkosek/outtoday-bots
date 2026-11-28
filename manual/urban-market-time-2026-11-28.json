@@ -1,0 +1,6 @@
+{
+ "note": "28.11: Urban Market (Manarat Al Saadiyat) bez godzin – wg strony Abu Dhabi Culture 28.11 od 14:00 do 22:00 (zgłoszenie Bartosza).",
+ "update_event_ids": [
+  {"id": "53e498db-4ce1-46f2-aa93-bd3a279188ed", "set": {"start_time": "14:00:00", "end_time": "22:00:00"}}
+ ]
+}
