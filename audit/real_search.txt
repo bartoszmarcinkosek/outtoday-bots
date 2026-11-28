@@ -1,25 +1,33 @@
-# Partia 10 (28.11): miejsca w Places bez prawdziwego zdjęcia (diag_place_real), najpierw Top 10
-lm_jazeera_hamra | Jazirat Al Hamra Ras Al Khaimah
-lm_rams | Al Rams Ras Al Khaimah
-lm_rak_museum | National Museum of Ras Al Khaimah
-lm_rafisah | Al Rafisah Dam
-lm_khorfakkan_beach | Khor Fakkan beach
-lm_p_al_montazah | Al Montazah Sharjah
-lm_p_abra_creek | abra Dubai Creek
-lm_p_etihad_towers | Etihad Towers Abu Dhabi
-lm_p_teamlab_phenomena | teamLab Phenomena Abu Dhabi
-lm_p_jameel_arts | Jameel Arts Centre
-lm_p_kite_beach_dubai | Kite Beach Dubai
-lm_p_la_mer | La Mer Dubai
-lm_p_hisn_khorfakkan | Khor Fakkan fort
-lm_p_dibba_hisn | Dibba Al Hisn fort
-lm_p_shimal | Shimal archaeological site Ras Al Khaimah
-lm_p_snoopy_island | Snoopy Island Fujairah
-lm_p_dalma | Dalma Island
-lm_p_ain_madhab | Ain Al Madhab Fujairah
+# Partia 11 (28.11 wieczór): miejsca pod gołym niebem bez prawdziwego zdjęcia (diag_place_real)
+lm_p_etihad_towers | Etihad Towers
 lm_p_khalifa_park | Khalifa Park Abu Dhabi
 lm_p_umm_emarat_park | Umm Al Emarat Park
-lm_p_mamzar | Al Mamzar Beach Park
-lm_p_sharjah_aquarium | Sharjah Aquarium
-lm_p_al_qudra_cycle | Al Qudra cycle track
-lm_p_masfout | Masfout Ajman
+lm_p_sheikha_fatima_park | Sheikha Fatima Park Abu Dhabi
+lm_p_al_bateen_beach | Al Bateen beach Abu Dhabi
+lm_p_hudayriyat | Hudayriyat Island
+lm_p_national_aquarium | National Aquarium Abu Dhabi
+lm_p_mina_zayed | Mina Zayed Abu Dhabi port market
+lm_p_al_hili_oasis | Al Hili oasis Al Ain
+lm_p_al_jimi_oasis | Al Jimi oasis
+lm_p_qattara | Al Qattara oasis Al Ain
+lm_p_bida_bint_saud | Bida Bint Saud
+lm_p_hisn_khorfakkan | Khorfakkan Portuguese fort
+lm_p_dibba_hisn | Dibba Al Hisn
+lm_p_kalba | Kalba Sharjah corniche
+lm_p_hamriyah | Hamriyah Sharjah
+lm_p_uaq_ghost | Al Jazirah Al Hamra Umm Al Quwain old town
+lm_p_uaq_mangrove | Umm Al Quwain mangroves
+lm_p_aqah | Al Aqah beach Fujairah
+lm_p_dibba_fujairah | Dibba Fujairah
+lm_p_masafi | Masafi market
+lm_p_ajman_dhow | Ajman dhow building yard
+lm_p_dubai_safari | Dubai Safari Park
+lm_p_barsha_pond | Al Barsha Pond Park
+lm_p_hindi_lane | Bur Dubai Hindu temple street
+lm_p_sky_views | Sky Views Dubai
+lm_p_xline | XLine Dubai Marina zipline
+lm_p_skydive | Skydive Dubai Palm
+lm_p_wild_wadi | Wild Wadi Waterpark
+lm_p_aquaventure | Aquaventure Atlantis Dubai
+lm_p_rak_creek | Ras Al Khaimah creek
+lm_p_saqr_park | Saqr Park Ras Al Khaimah
