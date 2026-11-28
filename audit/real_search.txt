@@ -1,2 +1,25 @@
-# Partia 9 (28.11): szachy – Dubai Social Chess Club dostawał Catan
-chess | chess board game cafe players
+# Partia 10 (28.11): miejsca w Places bez prawdziwego zdjęcia (diag_place_real), najpierw Top 10
+lm_jazeera_hamra | Jazirat Al Hamra Ras Al Khaimah
+lm_rams | Al Rams Ras Al Khaimah
+lm_rak_museum | National Museum of Ras Al Khaimah
+lm_rafisah | Al Rafisah Dam
+lm_khorfakkan_beach | Khor Fakkan beach
+lm_p_al_montazah | Al Montazah Sharjah
+lm_p_abra_creek | abra Dubai Creek
+lm_p_etihad_towers | Etihad Towers Abu Dhabi
+lm_p_teamlab_phenomena | teamLab Phenomena Abu Dhabi
+lm_p_jameel_arts | Jameel Arts Centre
+lm_p_kite_beach_dubai | Kite Beach Dubai
+lm_p_la_mer | La Mer Dubai
+lm_p_hisn_khorfakkan | Khor Fakkan fort
+lm_p_dibba_hisn | Dibba Al Hisn fort
+lm_p_shimal | Shimal archaeological site Ras Al Khaimah
+lm_p_snoopy_island | Snoopy Island Fujairah
+lm_p_dalma | Dalma Island
+lm_p_ain_madhab | Ain Al Madhab Fujairah
+lm_p_khalifa_park | Khalifa Park Abu Dhabi
+lm_p_umm_emarat_park | Umm Al Emarat Park
+lm_p_mamzar | Al Mamzar Beach Park
+lm_p_sharjah_aquarium | Sharjah Aquarium
+lm_p_al_qudra_cycle | Al Qudra cycle track
+lm_p_masfout | Masfout Ajman
