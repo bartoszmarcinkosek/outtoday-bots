@@ -1,0 +1,11 @@
+{
+ "update_place_ids": [
+  {"id": "0e10e40e-352d-431a-8a9b-945b6be18b71", "set": {
+   "official_url": "https://www.theroyalstables.ae/",
+   "area": "Al Mushrif (entrance via Gate 2, Yarf Al Mishrif Road)",
+   "hours_text": "Reception Tue–Sun 8:00–19:00",
+   "description": "Historic riding school founded in 1969 on a green estate in Al Mushrif, with indoor air-conditioned and outdoor arenas. Boys and girls up to 11 can ride; from age 12 lessons are for ladies only. All levels from first lesson to advanced. Use Gate 2 while the main gate is being refurbished."
+  }}
+ ],
+ "approve_place_ids": ["0e10e40e-352d-431a-8a9b-945b6be18b71"]
+}
