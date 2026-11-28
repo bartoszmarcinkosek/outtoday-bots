@@ -1,3 +1,28 @@
-# 29.11: Rosewood Abu Dhabi (day pass GLO) – prawdziwe zdjęcie zamiast AI
-lm_rosewood_ad | Rosewood Abu Dhabi Al Maryah Island
-lm_maryah | Al Maryah Island Abu Dhabi
+# 29.11: miejsca, które mają tylko zdjęcia z AI
+lm_ain_dubai | Ain Dubai Bluewaters wheel
+lm_aura | Aura Skypool Palm Jumeirah
+lm_burj_al_arab | Burj Al Arab
+lm_coca_cola_arena_in | Coca-Cola Arena Dubai
+lm_corniche | Abu Dhabi Corniche
+lm_creek | Dubai Creek abra
+lm_downtown | Downtown Dubai Burj Khalifa
+lm_dubai_frame | Dubai Frame
+lm_etihad_arena | Etihad Arena Yas Bay
+lm_expo_city | Expo 2020 Al Wasl Plaza
+lm_jebel_hafeet | Jebel Hafeet road
+lm_jebel_jais | Jebel Jais Ras Al Khaimah
+lm_khorfakkan_amph | Khor Fakkan Amphitheatre
+lm_louvre | Louvre Abu Dhabi
+lm_madinat | Madinat Jumeirah
+lm_marina | Dubai Marina
+lm_marjan | Al Marjan Island Ras Al Khaimah
+lm_miracle_garden | Dubai Miracle Garden
+lm_museum_future | Museum of the Future Dubai
+lm_nyuad | New York University Abu Dhabi campus
+lm_palm | Palm Jumeirah
+lm_qasr_al_watan | Qasr Al Watan
+lm_rams | Ras Al Khaimah corniche
+lm_reem | Al Reem Island Abu Dhabi
+lm_sharjah_water | Al Majaz Waterfront Sharjah
+lm_yas | Yas Island Abu Dhabi
+lm_yas_marina_circuit | Yas Marina Circuit
