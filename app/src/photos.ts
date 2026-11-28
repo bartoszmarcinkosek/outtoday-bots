@@ -92,6 +92,8 @@ const LANDMARKS: [RegExp, string][] = [
   // 28.11 partia 10: prawdziwe zdjęcia miejsc z Places (Wikimedia Commons)
   // zdjęcia od Agi (28.11)
   [/al wadi desert/i, 'lm_p_ritz_al_wadi'],
+  [/^la perle\b|la perle by dragone/i, 'lm_p_la_perle'],
+  [/al hamra golf/i, 'lm_p_al_hamra_golf'],
   [/khor ?fakkan old souq|old souq khor ?fakkan/i, 'lm_p_khorfakkan_old_souq'],
   [/the view at the palm/i, 'lm_p_view_palm'],
   [/al montazah/i, 'lm_p_al_montazah'],
