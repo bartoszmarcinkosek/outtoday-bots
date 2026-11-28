@@ -89,6 +89,16 @@ const LANDMARKS: [RegExp, string][] = [
   [/sharjah fort|al hisn sharjah/i, 'lm_p_sharjah_fort_al_hisn'],
   [/ras al khor/i, 'lm_p_ras_al_khor_wildlife_sanctua'],
   [/coins? museum/i, 'lm_p_coins_museum'],  // Coins Museum, Al Fahidi – zdjęcie od Agi (28.11)
+  // 28.11 partia 10: prawdziwe zdjęcia miejsc z Places (Wikimedia Commons)
+  [/al montazah/i, 'lm_p_al_montazah'],
+  [/^abra creek crossing|dubai creek abra|abra (ride|crossing) (on|across) (the )?dubai creek/i, 'lm_p_abra_creek'],
+  [/^kite beach\b(?! cent)/i, 'lm_p_kite_beach_dubai'],
+  [/^la mer\b|\bat la mer\b|la mer (beach|dubai)/i, 'lm_p_la_mer'],
+  [/snoopy island/i, 'lm_p_snoopy_island'],
+  [/\bdalma island\b|\bdelma island\b|^dalma\b/i, 'lm_p_dalma'],
+  [/mamzar/i, 'lm_p_mamzar'],
+  [/sharjah aquarium/i, 'lm_p_sharjah_aquarium'],
+  [/al qudra cycl/i, 'lm_p_al_qudra_cycle'],
   [/^al ain zoo/i, 'lm_p_al_ain_zoo'],
   [/Green Mubazzarah/i, 'lm_p_green_mubazzarah'],
   [/Souk Al Bahar/i, 'lm_p_souk_al_bahar'],
