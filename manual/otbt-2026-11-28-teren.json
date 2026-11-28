@@ -1,0 +1,25 @@
+{
+ "note": "28.11 wieczór (OTBT, miejsca w terenie) – każde potwierdzone w min. 2 źródłach (oficjalne + media).",
+ "places": [
+  {"name": "King Hamad Bin Isa Al Khalifa Park", "category": "parks", "area": "Al Mushrif", "city": "Abu Dhabi",
+   "official_url": "https://www.dmt.gov.ae/en/Media-Centre/News/King-Hamad-Bin-Isa-Al-Khalifa-Park-opens",
+   "is_free": true, "price_text": "Free",
+   "description": "Park in Al Mushrif opened in December 2025 among more than 1,100 mature ghaf trees, with a 700-metre air-conditioned walkway, elevated trails, a pump track, cycle path, play areas, yoga decks and a café with a cooled terrace.",
+   "kid_friendly": true, "is_indoor": false, "source_name": "OutToday (official site)", "status": "approved"},
+  {"name": "Lake of Expo", "category": "daytrips", "area": "Al Qudra Road, near Al Maktoum International Airport", "city": "Dubai",
+   "official_url": "https://www.visitdubai.com/en/places-to-visit/lake-of-expo",
+   "is_free": true, "price_text": "Free",
+   "description": "Free desert lake off Al Qudra Road shaped like the Expo 2020 logo, with trees, sand and an observation deck – a quieter alternative to the Love Lakes, best at sunset.",
+   "kid_friendly": true, "is_indoor": false, "source_name": "visitdubai.com", "status": "approved"},
+  {"name": "Jebel Ali Public Beach", "category": "beaches", "area": "Jebel Ali", "city": "Dubai",
+   "official_url": "https://www.google.com/maps/search/?api=1&query=Jebel+Ali+Public+Beach+Dubai",
+   "is_free": true, "price_text": "Free",
+   "description": "Quiet free public beach in the far south of Dubai, inside the Jebel Ali Wildlife Sanctuary area, open around the clock. Facilities are basic while it is being developed into Dubai's longest public beach.",
+   "kid_friendly": true, "is_indoor": false, "source_name": "Dubai Municipality / Gulf News", "status": "approved"},
+  {"name": "Al Dhaid Oasis", "category": "daytrips", "area": "Al Dhaid, Central Region", "city": "Sharjah",
+   "official_url": "https://www.google.com/maps/search/?api=1&query=Al+Dhaid+Oasis+Sharjah",
+   "is_free": true, "price_text": "Free",
+   "description": "Palm-grove oasis in Sharjah's Central Region with ancient falaj water channels, listed with Al Dhaid Fort on the Islamic World Heritage List. Walk along the channels between the fort, the souq and the restored Al Mudarissa Tower.",
+   "kid_friendly": true, "is_indoor": false, "source_name": "The National / glimpsesofuae", "status": "approved"}
+ ]
+}
