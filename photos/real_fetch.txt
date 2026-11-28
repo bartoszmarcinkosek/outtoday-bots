@@ -5,5 +5,3 @@
 # 28.11 partia 12
 # 28.11 partia 13
 # 29.11 Al Maryah Island (Rosewood itp.) – zamiast nocnej panoramy z AI
-lm_maryah-2 | https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cityview_from_Al_Maryah_Island.jpg/1920px-Cityview_from_Al_Maryah_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Vprime g, CC BY-SA 4.0, Wikimedia Commons | center
-lm_maryah-3 | https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Al_Mariah_Island-_Abudhabi.jpg/1920px-Al_Mariah_Island-_Abudhabi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | MAVARIZ, CC BY-SA 4.0, Wikimedia Commons | center
