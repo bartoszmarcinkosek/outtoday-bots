@@ -1,0 +1,172 @@
+# OffTheBeatenTrack – lista restauracji/kawiarni (zrzuty z 28.11, zip 12.30.31). nazwa|miasto|typ OTBT|zniżka OTBT (tylko dla członków OTBT – NIE jest ofertą publiczną)
+One Life Kitchen JVC|Dubai|Casual
+Little Neighborhood|Dubai|Casual
+Marasi House JVC|Dubai|Casual
+Village Hangout|Dubai|Casual
+Woodish JVC|Dubai|Casual
+Cloud 10 JVC|Dubai|Casual
+Dalia Bagel and coffee|Dubai|Casual
+Al Toot Al Abyad|Dubai|Casual
+Efie Gallery, Rekord|Dubai|Coffee/Pastries
+Book Hero (Umm Suqeim)|Dubai|Casual
+Odeon|Dubai|Casual
+Subko|Dubai|Casual
+Laughing Bread|Dubai|Coffee/Pastries
+Kneaded|Dubai|Coffee/Pastries
+Scarlet's German Bakery|Dubai|Coffee/Pastries
+Stella's coffee house|Dubai|Casual
+Vitor Castro|Dubai|Casual
+Bageri Form|Dubai|Casual
+Mondoux Bluewaters|Dubai|Casual
+Ollie's by DRVN|Dubai|Street Food
+Houd|Dubai|Foreign
+Piehaus|Dubai|Coffee/Pastries
+Artisan Bakers, Art...|Dubai|Coffee/Pastries
+The Growhouse by ...|Dubai|Casual
+Artisan Bakers|Dubai|Coffee/Pastries
+Al Embratoor|Dubai|Foreign
+Tomorrow Morning|Dubai|Coffee/Pastries
+Vicolo|Dubai|Casual
+Al Wasl Cafe Expo City|Dubai|Coffee/Pastries
+Gerbou|Dubai|Fine Dining
+Le Petit Cafe|Dubai|Casual
+Fouquet's|Dubai|Fine Dining
+Peaq|Dubai|Coffee/Pastries
+Alica|Dubai|Coffee/Pastries
+Lila Molino|Dubai|Casual|10% discount (OTBT)
+Lazy Cat|Dubai|Casual
+Local House|Dubai|Foreign
+Beurre|Dubai|Coffee/Pastries
+Villa Margot|Dubai|Coffee/Pastries
+Thea Restaurant|Dubai|Casual
+Arte Tea Bar|Dubai|Coffee/Pastries
+Halm Collective|Dubai|Coffee/Pastries
+Otaku|Dubai|Casual
+Bkry Space|Dubai|Coffee/Pastries
+The Lolohouse|Dubai|Casual|10% discount (OTBT)
+Stories Lounge|Dubai|Foreign
+Bishette Bakery|Dubai|Coffee/Pastries
+Cafe du port|Dubai|Casual
+Barreya Hatta|Dubai, Hatta|Casual
+Huqabaaz MOE|Dubai|Casual
+Pedja's Kraft Koffee|Dubai|Casual
+The Surf House|Dubai|Casual
+The Coffee Lab|Dubai|Casual
+Live Juntas|Dubai|Coffee/Pastries
+Angel Cakes|Dubai|Healthy
+Sanderson's Police ...|Dubai|Casual
+Yava|Dubai|Foreign
+Common Grounds K...|Dubai|Healthy
+Bazlama Kahvalti|Dubai|Foreign
+Dukkan El Baba|Dubai|Foreign
+Birch Bakery|Dubai|Coffee/Pastries
+ZouZou|Dubai|Foreign
+To the moon and back|Dubai|Coffee/Pastries
+Navat|Dubai|Foreign
+Ivy's secret garden|Dubai|
+Bait Jafra|Dubai|Foreign
+Planet Terra WTC|Dubai|Vegetarian/Vegan|10% discount (OTBT)
+Rumailah Farm Dubai|Dubai|Coffee/Pastries
+Seven Seeds|Dubai|Casual
+Poseidon Cafe Atlantis|Dubai|Coffee/Pastries
+Bayt Al Wakeel|Dubai|Foreign
+New Earth Cafe|Dubai|Vegetarian/Vegan
+Splendour Fields JLT|Dubai|Casual
+Foodtrucks Damac ...|Dubai|Street Food
+My Speciality Coffee|Dubai|Coffee/Pastries
+The Barnyard|Dubai|Casual
+Toby's estate (Coffee...)|Dubai|Coffee/Pastries
+Earth Roastery|Dubai|Coffee/Pastries
+Arabian Fish House|Dubai|Foreign
+The Bohox|Dubai|Casual
+Feels by the beach|Dubai|Healthy
+Jones the Grocer W...|Dubai|Casual
+Seezn|Dubai|Coffee/Pastries
+Sereni-Tea|Dubai|Healthy
+Ka'ak Al Manara|Dubai|Foreign
+Cafe Peloton|Dubai|Cycling
+XVA Cafe|Dubai|Casual
+Villa 515|Dubai|Casual
+Two Neighbors|Dubai|Healthy
+This is Hotdog|Dubai|Street Food
+The Haus|Dubai|Coffee/Pastries
+Cassette DXB|Dubai|Casual
+Boston Lane|Dubai|Casual
+The Burrow|Dubai|Coffee/Pastries
+The Barn|Dubai|Coffee/Pastries
+Terra Eatery|Dubai|Healthy
+Sultan Saray Dubai|Dubai|Foreign
+Sticky Rice|Dubai|Foreign
+Zinc Coffee Lounge|Dubai|Casual
+Spill The Bean|Dubai|Healthy|15% discount (OTBT)
+Joe & The Juice|Dubai|Healthy
+Pekoe|Dubai|Casual
+Mum's Table|Dubai|Foreign
+Hatta Wild Speciality|Dubai, Hatta|Coffee/Pastries
+Vibe Cafe|Dubai|Healthy
+Project Chaiwala|Dubai|Street Food
+Rumba|Dubai|Fine Dining
+Roseleaf Cafe|Dubai|Casual|15% discount (OTBT)
+Bounty Beets|Dubai|Vegetarian/Vegan
+Planet Terra|Dubai|Vegetarian/Vegan|10% discount (OTBT)
+Paus Cafe & Community|Dubai|Healthy|10% discount (OTBT)
+Nad Al Hamar Bakery|Dubai|Street Food
+Moreish|Dubai|Vegetarian/Vegan
+Mazmi Old Souqs|Dubai|Casual
+Nette in Matcha DXB|Dubai|Healthy
+Mama'esh|Dubai|Foreign
+Maisan 15|Dubai|Casual
+Mado|Dubai|Foreign
+Leen's Emirates Towers|Dubai|Casual
+La Nena|Dubai|Coffee/Pastries|20% discount weekdays (OTBT)
+Snaffles pastries|Dubai|Casual
+Sansation Motorcity|Dubai|
+Sandersons Sustainable City|Dubai|Healthy
+RAW Coffee Company|Dubai|Coffee/Pastries
+Raju Omlet|Dubai|Casual
+Al Hajarain|Dubai, Hatta|Foreign
+Harvest & co|Dubai|Casual
+Hapi|Dubai|Healthy
+Hampstead Bakery|Dubai|Casual|20% discount (OTBT)
+Friends Avenue|Dubai|Casual
+Forever Rose Cafe|Dubai|Casual
+Filia SLS|Dubai|Fine Dining
+East West|Dubai|Coffee/Pastries
+Mondoux|Dubai|Casual
+Daughter and Dad|Dubai|Vegetarian/Vegan|10-15% discount (OTBT)
+Damasco|Dubai|Foreign
+The Cars Cafe|Dubai|Casual
+Blended|Dubai|Casual
+Bake My Day|Dubai|Casual
+Bab Al Mansour|Dubai|Foreign
+Mazmi Coffee Shop|Dubai|Coffee/Pastries
+Arabian Teahouse Bastakiya|Dubai|Foreign
+Arabian Teahouse JBR|Dubai|Foreign
+Le Guepard|Dubai|Fine Dining
+KAVE|Dubai|Casual
+La Fabbrica|Dubai|Foreign
+Kulture House|Dubai|Casual
+Koko Bay West Beach|Dubai|Casual
+Shores|Dubai|Street Food
+Hide Out Cafe|Dubai|Coffee/Pastries
+Al Khaymah Heritage|Dubai|Foreign
+Al Fanar Barsha Pond|Dubai|Foreign
+Al Beiruti Seaside|Dubai|Foreign
+Seva Table|Dubai|Vegetarian/Vegan
+Karak Khel|Abu Dhabi|Street Food
+Ethr Al Ain Oasis|Al Ain|Casual
+Therapie|Abu Dhabi|Coffee/Pastries
+Nuwa Sweets|Al Ain|Casual
+Marmellata|Abu Dhabi|Casual
+Alto|Abu Dhabi|Casual
+Cave|Abu Dhabi|Casual
+Ritual|Al Ain|Casual
+Notes|Al Ain|Casual
+Dialogue|Abu Dhabi|Coffee/Pastries
+Al Fanar Al Seef|Dubai|Foreign
+Al Meshwar|Dubai|Foreign
+Fil Florist & Cafe|Abu Dhabi|Casual
+Art Market Cafe|Abu Dhabi|Casual
+Zoi Al Qattara|Al Ain|Casual
+Mazaara Farm Cafe|Abu Dhabi|Coffee/Pastries
+Coya|Abu Dhabi|Fine Dining
