@@ -90,6 +90,9 @@ const LANDMARKS: [RegExp, string][] = [
   [/ras al khor/i, 'lm_p_ras_al_khor_wildlife_sanctua'],
   [/coins? museum/i, 'lm_p_coins_museum'],  // Coins Museum, Al Fahidi – zdjęcie od Agi (28.11)
   // 28.11 partia 10: prawdziwe zdjęcia miejsc z Places (Wikimedia Commons)
+  // zdjęcia od Agi (28.11)
+  [/al wadi desert/i, 'lm_p_ritz_al_wadi'],
+  [/the view at the palm/i, 'lm_p_view_palm'],
   [/al montazah/i, 'lm_p_al_montazah'],
   [/^abra creek crossing|dubai creek abra|abra (ride|crossing) (on|across) (the )?dubai creek/i, 'lm_p_abra_creek'],
   [/^kite beach\b(?! cent)/i, 'lm_p_kite_beach_dubai'],
