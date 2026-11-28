@@ -1,0 +1,101 @@
+{
+ "note": "28.11 wieczór: przegląd oczekujących wydarzeń. Odrzucone: wyprzedaże w centrach, oferty jako wydarzenia, duplikaty (KINO, ODC, Yas Bay, Guiragossian, XXL, Traces of Home, Arabian Days = festiwal), sesja mindset (online, odrzucana wcześniej), wycieczka do Salali (Oman), minione 28.11. Zatwierdzone: wydarzenia z oficjalnym linkiem + DSF (4.12–17.01, mydsf.ae).",
+ "update_event_ids": [
+  {
+   "id": "163fe664-0a3f-4154-97b4-169d49e94f62",
+   "set": {
+    "description": "Bongo's Bingo 90s special at Lock, Stock & Barrel Abu Dhabi: a bingo night mixed with a party, music, games and prizes."
+   }
+  },
+  {
+   "id": "1672ace7-55e8-40f6-bcce-e45a3c5be3c7",
+   "set": {
+    "description": "Family science show at the Theatre of Digital Art (TODA) in Dubai, with live experiments on stage inspired by Nikola Tesla."
+   }
+  },
+  {
+   "id": "3735b58c-5a79-41ab-9576-be1850103d24",
+   "set": {
+    "description": "Free community parade in Jumeirah Lakes Towers to celebrate Eid Al Adha, from Cluster D to JLT Park in Cluster Q."
+   }
+  },
+  {
+   "id": "c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f",
+   "set": {
+    "description": "Eid Al Etihad celebrations at the Majalis of Abu Dhabi, starting at Majlis Al Bateen, with traditional hospitality and activities."
+   }
+  },
+  {
+   "id": "e90a9622-954c-4ee3-8955-b48c0ffd2b13",
+   "set": {
+    "description": "Nitro Circus freestyle motocross and BMX riders perform their stunt show in the dunes of Liwa, Al Dhafra."
+   }
+  },
+  {
+   "id": "765c1804-aa97-4a2f-a6e3-23285bf20e77",
+   "set": {
+    "description": "Social evening of board games at Table Top Tavern, a medieval-themed board game café in Abu Dhabi, open to newcomers."
+   }
+  },
+  {
+   "id": "28982b38-0347-48c9-af3c-3b904e7ea8a0",
+   "set": {
+    "description": "Reading circle at Dubai Internet City discussing Rumi's Masnavi, open to new members; free to join on Meetup."
+   }
+  },
+  {
+   "id": "78a1213a-3f5f-4d10-b6e6-786f60b1d3ec",
+   "set": {
+    "venue": "Citywide, Dubai",
+    "official_url": "https://www.mydsf.ae",
+    "end_date": "2027-01-17",
+    "description": "The 32nd Dubai Shopping Festival runs for 45 days across the city with mall promotions, concerts, a nightly light show, fireworks and raffles."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "03e9fe08-a0bc-4556-be3e-7333895525e0",
+  "7be597ef-6098-4f7b-b137-99ab12c908a5",
+  "86eb5cb8-95a4-401a-9682-c58b397bcda8",
+  "d6eabbf3-4c6a-4ccc-b357-b7eacaaa41bb",
+  "163fe664-0a3f-4154-97b4-169d49e94f62",
+  "1672ace7-55e8-40f6-bcce-e45a3c5be3c7",
+  "4dd9ffe9-1e37-4ddf-a58a-2da6f5b56472",
+  "dda586fa-78bf-40d9-a0bc-ec7a2b726f76",
+  "3735b58c-5a79-41ab-9576-be1850103d24",
+  "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+  "c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f",
+  "e90a9622-954c-4ee3-8955-b48c0ffd2b13",
+  "f2c52197-8f1d-4b68-8289-dde4026c0cee",
+  "91905d4e-08ac-4356-8e6a-182e1f2a7864",
+  "9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1",
+  "bd31de13-7bd8-4e69-a52d-74433b4218be",
+  "28982b38-0347-48c9-af3c-3b904e7ea8a0",
+  "765c1804-aa97-4a2f-a6e3-23285bf20e77",
+  "fd5383da-1d61-4cb5-ae50-a30e95fd48e7",
+  "78a1213a-3f5f-4d10-b6e6-786f60b1d3ec"
+ ],
+ "reject_event_ids": [
+  "0cb99658-7111-41cc-bbbd-5d84023d4500",
+  "6f47e206-fbc1-47c8-bd0b-ea2fc8a15c70",
+  "5ebf63b5-6155-41ab-847d-f71114d13a0b",
+  "aabfce39-589c-4ab1-9c3a-abb4de2e3508",
+  "ac7045cf-bfae-4cf4-86b5-88226a8bdce1",
+  "a02e96a7-f521-47ec-a0a4-6599971a209d",
+  "d5029807-430e-4c3c-afbf-58b6c387ab33",
+  "d64464f4-3f14-48f7-8dab-f75468091be6",
+  "74cc5819-7899-4931-9fd2-8a7d9bcb1bf9",
+  "95bd2227-1d7e-48c1-a28c-c90be3159dd6",
+  "a89b5f07-99e7-45e2-8d7d-715931076286",
+  "d19ed70e-7f5e-4548-aca2-a63f69673771",
+  "8f3466af-51a0-4883-89ab-7b672e781a04",
+  "ac3f76f8-be1e-4eca-ab96-aed5cff26f54",
+  "bb8ab96e-c2e9-48e8-bfbe-2293e5e57577",
+  "d54ea8d2-fefd-4f96-9106-a6789dde81c6",
+  "6acbc95b-7a68-433d-a446-76f16c538315",
+  "54374a44-3cb5-48b3-a139-1836f6dcbac0",
+  "cfa9a7cd-6464-4c96-9fd0-86517026f418",
+  "e3e14805-fdd0-41ff-a9fa-ac66459edfb4",
+  "6e9cea35-b8f1-4988-8899-0a396c1c6e4d"
+ ]
+}
