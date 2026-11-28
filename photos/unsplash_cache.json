@@ -565,5 +565,32 @@
   "authorUrl": "https://unsplash.com/@12photography",
   "link": "https://unsplash.com/photos/a-black-and-brown-dog-standing-behind-a-metal-fence-BLaXAI922FI",
   "dl": 200
+ },
+ "hayc4n2dI-k": {
+  "raw": "https://images.unsplash.com/photo-1695480542225-bc22cac128d0?ixid=M3wxMTQ3MDgwfDB8MXxhbGx8fHx8fHx8fHwxNzk1ODY5ODI3fA&ixlib=rb-4.1.0",
+  "w": 2497,
+  "h": 3669,
+  "author": "Daniel Stiel",
+  "authorUrl": "https://unsplash.com/@danielstiel",
+  "link": "https://unsplash.com/photos/a-wooden-chess-board-with-chess-pieces-on-it-hayc4n2dI-k",
+  "dl": 200
+ },
+ "do0Rc14PZi0": {
+  "raw": "https://images.unsplash.com/photo-1764105720554-695f1673fb50?ixid=M3wxMTQ3MDgwfDB8MXxhbGx8fHx8fHx8fHwxNzk1ODY5ODI3fA&ixlib=rb-4.1.0",
+  "w": 2160,
+  "h": 3840,
+  "author": "Callum Mullin",
+  "authorUrl": "https://unsplash.com/@cmbgraphicdesign",
+  "link": "https://unsplash.com/photos/chess-pieces-arranged-on-a-wooden-board-do0Rc14PZi0",
+  "dl": 200
+ },
+ "jEw3CV66COk": {
+  "raw": "https://images.unsplash.com/photo-1649622716282-bd031e43038e?ixid=M3wxMTQ3MDgwfDB8MXxhbGx8fHx8fHx8fHwxNzk1ODY5ODI4fA&ixlib=rb-4.1.0",
+  "w": 2160,
+  "h": 3840,
+  "author": "Ahmad Matar",
+  "authorUrl": "https://unsplash.com/@ahmadmatar_",
+  "link": "https://unsplash.com/photos/a-close-up-of-a-set-of-chess-pieces-jEw3CV66COk",
+  "dl": 200
  }
 }
