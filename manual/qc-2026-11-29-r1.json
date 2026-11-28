@@ -1,0 +1,182 @@
+{
+ "note": "QC night 1 (29.11.2026): duplicates merged (Audi Experience at ILIOS, Laughter Factory, Hurricane Heat, Times Square, IMG, Triennial), menus/dishes rejected, descriptions and times checked against official pages",
+ "reject_event_ids": [
+  "84c11172-22f1-4f64-ab87-4efd9e0170d9",
+  "8828620c-2512-4032-b317-7175651235db",
+  "24ed6a17-9dfe-4422-a8fc-1796deed7a38",
+  "28982b38-0347-48c9-af3c-3b904e7ea8a0",
+  "4d1ebc71-8619-4f3c-8e16-927d1781ab4d",
+  "64a65e06-f47a-4b78-a298-2e1a61ac1b86",
+  "863455d4-4d9b-47df-8453-742eec4b2a83",
+  "03001308-6d9b-4078-9457-06b6153376e2",
+  "813ccc83-684c-48df-867b-eeaf1c6964b3",
+  "eaf5c5a0-8c54-4a85-b00b-2ac742985dc0",
+  "388f4782-0896-45a3-89bf-99af71ab8c43",
+  "03b98374-f6d1-4461-a811-ca2c57017685",
+  "3e92618f-348d-428e-a530-9ac58f1af5c8",
+  "b4452a19-033c-448c-87a5-c96e5927ec14",
+  "a3356553-21b8-404d-995f-4aa8782e2700",
+  "5e7028c5-1eaf-4aed-b259-1de1e23ba511",
+  "2839f385-d630-49f9-92b5-29a3225acfac",
+  "6398ddd7-7146-4259-9b1c-1e3869d1209c",
+  "7f54fc62-7569-41ab-872f-eb58c935fa19",
+  "5fed1269-64c5-41d5-a8f8-94da7f6a53d8",
+  "5c5c1a7c-5e45-4f50-8e42-a8cd96938a08",
+  "bdd3a643-1704-4106-b75e-3d5a3b2f9054",
+  "f84cc5dd-27c5-4f67-8a67-193889486e86",
+  "da983401-e1fe-49e7-b375-b493849377d3"
+ ],
+ "update_event_ids": [
+  {
+   "id": "0f7c6dfe-64d4-493a-b38a-608ded8a520c",
+   "set": {
+    "title": "The Audi Experience at ILIOS (Race Weekend)",
+    "end_date": "2026-12-06",
+    "venue": "ILIOS, Hudayriyat Island",
+    "category": "music",
+    "description": "Three days of race-weekend entertainment by the pool at ILIOS on Hudayriyat Island. Friday: GHENWA live (17:00), DJ Kaya and Ladies Night. Saturday: brunch with Alejandro Lobo, practice session viewing (14:30), Lera Omra and Andre Soueid live (21:00). Sunday, race day: DJ Kaya and Mary K live."
+   }
+  },
+  {
+   "id": "689a7d3c-7b6f-490a-b0b7-f960c6efe079",
+   "set": {
+    "venue": "Cultural Foundation"
+   }
+  },
+  {
+   "id": "402f2a34-cb1c-4b58-bb57-0075276ec8e4",
+   "set": {
+    "price_text": "From AED 5,995 (4-day ticket)",
+    "description": "Guest DJ sets at 16/360, the trackside hospitality venue at Turn 16 of Yas Marina Circuit: Shimza on Friday, CamelPhat on Saturday and Black Coffee on Sunday. Entry is with a 16/360 Grand Prix ticket."
+   }
+  },
+  {
+   "id": "96d86049-8eed-4e93-9c2b-ce3adfe8942a",
+   "set": {
+    "start_time": "22:00:00"
+   }
+  },
+  {
+   "id": "42ee84c2-f7f7-42ba-bd76-7eb21494a1b4",
+   "set": {
+    "end_time": "09:00:00",
+    "price_text": "AED 40 (2 for AED 60)",
+    "description": "A sunrise session on the shore at Marsana with gentle stretches, flow sequences and breathwork. Held on two Sundays only, 6 and 13 December, 7:00 to 9:00."
+   }
+  },
+  {
+   "id": "7853a1ac-ff64-4e4f-b5ea-e6711abace6e",
+   "set": {
+    "description": "A mystery comedy play at The Junction on Alserkal Avenue. This is the final performance of the run; limited seats remain."
+   }
+  },
+  {
+   "id": "8b3cd925-c872-4dad-b372-e1fefd6095f5",
+   "set": {
+    "price_text": "AED 225 for UAE Nationals (usually AED 499)"
+   }
+  },
+  {
+   "id": "8962de17-ac97-4e9b-9a98-7fe8cbd9467a",
+   "set": {
+    "description": "Eid Al Etihad celebrations at City Walk with a Heritage Village showcasing Emirati traditions and an evening concert by Arabic singer Yara, 1 to 3 December."
+   }
+  },
+  {
+   "id": "39bb42fb-f9d2-4bfb-afaa-abbf04a8e803",
+   "set": {
+    "description": "UAE National Day and Eid Al Etihad celebrations in the mountains at Hatta Wadi Hub from 2 December, with food and entertainment and a free-entry Candlelight concert of patriotic music (65 minutes)."
+   }
+  },
+  {
+   "id": "78a1213a-3f5f-4d10-b6e6-786f60b1d3ec",
+   "set": {
+    "description": "Dubai Shopping Festival takes over the city from 4 December to 17 January with free live concerts at Festival Bay, light shows above Bluewaters and The Beach JBR, prizes and experiences across Dubai."
+   }
+  },
+  {
+   "id": "50fdc3f0-9b70-432e-9d82-a20f2b1c3912",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas – Radisson DAMAC Hills",
+    "description": "Stand-up comedy night from The Laughter Factory with British comedian Mark Maier and Saaniya Abbas on the bill. Over 21s only; seating is limited."
+   }
+  },
+  {
+   "id": "e6256792-33da-4d6d-b685-1bd5f80dd85f",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas – Studio One Hotel",
+    "description": "Stand-up comedy night from The Laughter Factory with British comedian Mark Maier and Saaniya Abbas on the bill. Over 21s only; seating is limited."
+   }
+  },
+  {
+   "id": "c2b86a08-c501-41c9-9883-6580a148bfd1",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas – Jumeirah Golf Estates",
+    "description": "Stand-up comedy night from The Laughter Factory with British comedian Mark Maier and Saaniya Abbas on the bill. Over 21s only; seating is limited."
+   }
+  },
+  {
+   "id": "d090370f-7ba6-4714-aaae-ad4f0fb4adbf",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas – Dukes The Palm",
+    "description": "Stand-up comedy night from The Laughter Factory with British comedian Mark Maier and Saaniya Abbas on the bill. Over 21s only; seating is limited."
+   }
+  },
+  {
+   "id": "2e821709-0cac-4a6a-944e-b509ed17266a",
+   "set": {
+    "description": "The Bolshoi Ballet performs Tchaikovsky's The Nutcracker with the Bolshoi Theatre Orchestra in Dubai Opera's Main Auditorium, 4 to 6 December. Shows at 2:00 PM, 7:00 PM or 8:00 PM depending on the day."
+   }
+  },
+  {
+   "id": "5f465cec-aa7a-41c3-b390-744bb617dffe",
+   "set": {
+    "venue": "West Beach, Palm Jumeirah"
+   }
+  },
+  {
+   "id": "e13b520f-bfa8-4a01-8daa-a19041c61b42",
+   "set": {
+    "official_url": "https://arabia.spartan.com/en/race/hurricane-heat"
+   }
+  },
+  {
+   "id": "5e078111-e26a-4196-ac31-7aa14d2631b2",
+   "set": {
+    "price_text": "Combo AED 79"
+   }
+  },
+  {
+   "id": "8ab8341d-af9e-4d98-b36b-a7c05f60d330",
+   "set": {
+    "description": "The resort's annual Christmas tree lighting with carol singing."
+   }
+  },
+  {
+   "id": "b2c68334-009c-40a2-b287-548007b1977f",
+   "set": {
+    "start_time": "18:00:00"
+   }
+  },
+  {
+   "id": "a69070cb-11f7-4ffb-948d-af4bfdf290e1",
+   "set": {
+    "start_time": "16:30:00",
+    "end_time": "21:20:00"
+   }
+  },
+  {
+   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+   "set": {
+    "start_date": "2026-12-31",
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "422a5fbe-5a40-4ccf-a956-a9f83f82947f",
+   "set": {
+    "venue": "Amwaj Rotana, JBR"
+   }
+  }
+ ]
+}

@@ -11,3 +11,23 @@
 2026-11-28 | event | 84876f6a-256e-4bd2-bb41-e80ffccb4a92 | Run for Everyone by Emirates Bodybuilding & Fitness Federation | got running-3 | should show runners on a coastal track
 2026-11-28 | event | cfe4be7b-6abe-46a1-860e-0f371e1308ab | Wild Winter Camp | got kids-2 | should show children with animals at a safari park
 2026-11-28 | event | ac6dc233-20b2-46c3-8dad-85bc101ebc15 | Sharjah Architecture Triennial: Architecture Otherwise | got lm_p_sharjah_museum_of_islamic_ci-2 | should show an architecture exhibition (several venues)
+2026-11-29 | event | 96e65fb1-6ec8-406e-870a-0d68bd842f72 | Ajman Saray NYE Party with Live Band, DJ & Dancers | got dance-2 | should show a New Year's Eve party
+2026-11-29 | deal | bb5b678d-be21-4838-aa94-5d3cbe9ba8cf | Junior Fun At Skyfall | got day_pass-3 | should show an indoor kids play area
+2026-11-29 | deal | 8d4dafb7-f791-41a4-8ddc-d2e3fc6745e2 | Private Sailboat Experience | got day_pass-6 | should show a sailboat
+2026-11-29 | deal | 0bf8de25-2411-4941-af57-a5caf5e9d25f | Lost in Shanghai | got dinner-1 | should show Chinese food
+2026-11-29 | deal | dd22361a-0264-4eef-b649-a21d08d413a6 | Taco Tuesday | got dinner-1 | should show tacos
+2026-11-29 | event | edb8fcfe-0f34-4708-b12c-8a8f35b0ba2e | Eid Al Etihad Lunch Buffet Offer at Salt & Pepper | got dinner-2 | should show a daytime lunch buffet
+2026-11-29 | event | 3fb592c6-6302-4b8f-bfb2-5c9a81b40c02 | Chinese New Year | got festivals-3 | should show Chinese New Year family celebration in a park
+2026-11-29 | event | fb451528-75ed-4312-98d6-058dee9af117 | Christmas Day at Jumeirah Golf Estates | got golf-1 | should show a Christmas family day
+2026-11-29 | event | dc92c33b-22f7-4792-9ac4-7662d09eece6 | Fujairah International Arabian Horse Championship | got horse-1 | should show Arabian show horses
+2026-11-29 | event | 94452f84-3d5b-47a5-b147-80c01ee7cec4 | Etihad Museum Winter Camp (Week 2) | got kids-1 | should show children at a museum workshop
+2026-11-29 | event | 6483a98e-924e-4719-b3af-8651474c4e53 | The Young Travellers' Trail: From Desert to Oasis (Winter Camp, Week 2 | got kids-2 | should show children at a museum workshop
+2026-11-29 | deal | 94558efc-fca6-4e01-aa21-d03e9f88b8c3 | Wagyu & Fries Tuesdays | got night_out-3 | should show wagyu steak and fries
+2026-11-29 | deal | 96ca965a-d0fd-446b-8bdb-e2488c61363d | Salsa Social | got night_out-3 | should show salsa dancing
+2026-11-29 | deal | d1383628-d71d-4cb8-858d-c4c9b3a4d589 | Arcade Card Top-Up Bonus | got night_out-4 | should show arcade games
+2026-11-29 | place | 854b43dc-4779-4b74-b3bc-a8ffae3da5e6 | Al Khor Kayak (Al Rafisah Dam) | got watersports-1 | should show kayaks on a mountain dam lake
+2026-11-29 | event | 97b4e2a8-0f79-4318-b9b3-47665581f3b6 | Festive Market at Reform | got xmas-1 | should show a festive market
+2026-11-29 | event | 142b5ba7-7b86-415d-afb3-3e538450f731 | Formula 1 Qatar Grand Prix 2026 Screening at Fanzone Sports Bar | got cinema_indoor-1 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
+2026-11-29 | event | 2fefe0a3-7968-46d7-b177-c78edd0b8c0e | Qatar Grand Prix Race Weekend Live Screening | got cinema_indoor-1 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
+2026-11-29 | event | 51b120e0-c941-4b97-ba1c-6e32d0bf2bd2 | Arsenal vs Manchester City Live Screening at Buffalo Wings & Rings | got cinema_indoor-2 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
+2026-11-29 | event | f1e39f95-473c-44c7-b8a2-75ae45f1c049 | Nations Championship Rugby Final Screening | got cinema_indoor-2 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
