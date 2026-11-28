@@ -79,3 +79,10 @@ Farm cafe Fujairah | prawdopodobnie Rumailah Farm (JEST) – bez zrzutu nie da s
 Abandoned Souqs UAQ | stare miasto UAQ w przebudowie/rozbiórce – nie dodaję (jest UAQ Fort & Museum)
 Hatta Ponds | wyniki wskazują Hatta Rock Pools w Omanie (granica) – nie dodaję
 Suhaila Dam / Suhaila Rest Area, Pedestal walkway, Ruins Fujairah, Farm walk Khorfakkan, Sunrise Beach, Ghaf Tree Forest RAK, camping spot RAK, Santorini (Fujairah), The Warehouse, Flower Farm Al Hiyar | BRAK 2 źródeł z położeniem – potrzebne zrzuty OTBT z koordynatami
+
+## 28.11 wieczór – oferty restauracji OTBT
+- Lista 171 lokali → audit/otbt_restaurants.txt (zniżki OTBT 10–20% są tylko dla członków – NIE dodajemy jako ofert).
+- W bazie ofert jest 5 z nich (To the moon and back, Jones the Grocer, Bab Al Mansour, Ritual, Coya).
+- Dodano: Fi'lia Business Lunch (slshotels.com, codziennie 12:30–15:00, od AED 105).
+- Do sprawdzenia na oficjalnych stronach (prasa podaje oferty): Gerbou business lunch (pn–pt 12–15, AED 140 wg prasy), Coya Abu Dhabi Saturday brunch, Koko Bay (happy hour/brunch), Rumba (Saturday lunch), Fouquet's business lunch.
+- Większość listy to małe kawiarnie bez publicznych ofert.
