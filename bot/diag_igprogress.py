@@ -9,4 +9,5 @@ print(f"IGP|posty przeczytane od 10:50 UTC: {len(bp)}; ostatni: {bp[0]['last_fet
 for t in ("events", "deals", "places"):
     r = db.get(t, {"select": "title" if t != "places" else "name", "source_name": "like.*Instagram bot*", "created_at": f"gte.{since}", "limit": "2000"}) if t != "places" else []
     if t != "places":
-        print(f"IGP|{t}: nowe od bota {len(r)}")
+        r2 = db.get(t, {"select": "created_at", "source_name": "like.*Instagram bot*", "created_at": f"gte.{since}", "order": "created_at.desc", "limit": "1"})
+        print(f"IGP|{t}: nowe od bota {len(r)}; ostatni {r2[0]['created_at'] if r2 else '-'}")
