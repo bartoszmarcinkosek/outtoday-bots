@@ -1,8 +1,7 @@
-RS|shelter|0|File:Military police and Civil Affairs Soldiers volunteer at Vilnius animal shelter (9876959).jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Military_police_and_Civil_Affairs_Soldiers_volunteer_at_Vilnius_animal_shelter_%289876959%29.jpg/1920px-Military_police_and_Civil_Affairs_Soldiers_volunteer_at_Vilnius_animal_shelter_%289876959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6678x3339|Public domain|U.S. Army photo by Sgt. Max Elliott
-RS|shelter|1|Unsplash: a brown and white dog behind a metal fence|unsplash:QSoYOsSiiQA|6016x4016|Unsplash License|12photostory (https://unsplash.com/@12photography)
-RS|shelter|2|Unsplash: a small dog sitting behind a metal fence|unsplash:9oYVq7vCoXg|4016x6016|Unsplash License|12photostory (https://unsplash.com/@12photography)
-RS|shelter|3|Unsplash: a black and brown dog standing behind a metal fence|unsplash:BLaXAI922FI|4016x6016|Unsplash License|12photostory (https://unsplash.com/@12photography)
-RS|shelter|4|Unsplash: Two puppies resting inside a wooden doghouse|unsplash:oAcSSRV0H60|3323x4984|Unsplash License|Khanh Do (https://unsplash.com/@donguyenkhanhs)
-RS|shelter|5|Unsplash: A blue wooden pet house covered in snow|unsplash:c8Ys-pmM3KE|5050x3367|Unsplash License|X F (https://unsplash.com/@aizerd)
-RS|shelter|6|Unsplash: French bulldog lies next to a modern wooden dog house|unsplash:bWu_Tj_4Ge4|2315x3473|Unsplash License|Kailun Zhang (https://unsplash.com/@kailun2019)
-RS|shelter|found 7
+RS|chess|0|Unsplash: a wooden chess board with chess pieces on it|unsplash:hayc4n2dI-k|2497x3669|Unsplash License|Daniel Stiel (https://unsplash.com/@danielstiel)
+RS|chess|1|Unsplash: black and white chess piece on brown wooden chess board|unsplash:nO3tLupMjzY|2589x3884|Unsplash License|Eugene Chystiakov (https://unsplash.com/@eugenechystiakov)
+RS|chess|2|Unsplash: brown and white chess board game|unsplash:BVM9Q6Qfy00|3072x4608|Unsplash License|Jeet Dhanoa (https://unsplash.com/@jeetdhanoa)
+RS|chess|3|Unsplash: Chess pieces arranged on a wooden board|unsplash:do0Rc14PZi0|2160x3840|Unsplash License|Callum Mullin (https://unsplash.com/@cmbgraphicdesign)
+RS|chess|4|Unsplash: chess pieces on chess board|unsplash:scFS7bxEBCs|7952x5304|Unsplash License|Shannon Potter (https://unsplash.com/@cifilter)
+RS|chess|5|Unsplash: a close up of a set of chess pieces|unsplash:jEw3CV66COk|2160x3840|Unsplash License|Ahmad Matar (https://unsplash.com/@ahmadmatar_)
+RS|chess|found 6
