@@ -839,6 +839,21 @@ function TodayScreen(props: {
   if (onToday.length === 0 && tonight.length === 0 && dealsSorted.length === 0) {
     const openRank = (i: Item) => { const o = placeOpen(i.place); return o?.open === true ? 0 : o?.open === false ? 2 : 1; };
     const places = byInterest(sortItems(props.local.filter((i) => i.kind === 'place'), 'default').sort((a, b) => openRank(a) - openRank(b)));
+    // 28.11.2026 (Bartosz): wyraźna informacja, że dziś nic nie ma, i skrót do Places / nadchodzących wydarzeń
+    blocks.unshift(
+      <View key="nothing-today" style={[styles.strip, { marginBottom: 12 }]}>
+        <Text style={[styles.secTitle, { marginBottom: 4 }]}>Nothing on today in this area</Text>
+        <Text style={{ color: colors.muted, marginBottom: 10 }}>No events or deals listed for today. Check out places worth a visit or see what's coming up.</Text>
+        <View style={{ flexDirection: 'row', gap: 10 }}>
+          <Pressable onPress={() => props.jump({ tab: 'places' })} style={[styles.stripBtn, { flex: 1, paddingVertical: 10, backgroundColor: colors.chip, borderWidth: 1, borderColor: colors.border }]} accessibilityLabel="Browse places">
+            <Text style={[styles.stripLabel, { fontWeight: '700', fontSize: 14, marginTop: 0, color: colors.primary }]}>Browse places</Text>
+          </Pressable>
+          <Pressable onPress={() => props.jump({ tab: 'events', day: 'all' })} style={[styles.stripBtn, { flex: 1, paddingVertical: 10, backgroundColor: colors.chip, borderWidth: 1, borderColor: colors.border }]} accessibilityLabel="Upcoming events">
+            <Text style={[styles.stripLabel, { fontWeight: '700', fontSize: 14, marginTop: 0, color: colors.primary }]}>Upcoming events</Text>
+          </Pressable>
+        </View>
+      </View>,
+    );
     const sec = section('Places to visit', places, 6, () => props.jump({ tab: 'places' }));
     if (sec) blocks.push(sec);
   }
@@ -872,7 +887,7 @@ function TodayScreen(props: {
           <Text style={styles.seeAll}>{props.interests.length ? 'For you ✓' : 'Personalise'}</Text>
         </Pressable>
       </View>
-      {blocks.length > 0 ? blocks : <Empty text="Nothing listed for today in this area. Try a wider area or check the Events tab." />}
+      {blocks.length > 0 ? blocks : <Empty text="Nothing listed for today in this area. Check the Places tab, try a wider area or see upcoming events." />}
     </ScrollView>
   );
 }
