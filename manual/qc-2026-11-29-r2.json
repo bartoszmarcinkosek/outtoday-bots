@@ -1,0 +1,252 @@
+{
+ "note": "QC night 2 (29.11.2026, run 2): duplicates rejected (Miraculous show, Audi Experience single days, Nic Fanciulli after-party, Trident Run, Reform carols, Winter Garden), promotions/auditions/generic meetups rejected, cities and times fixed from official pages; 36 deals verified at source",
+ "reject_event_ids": [
+  "fedb23a3-d28d-40dc-a59e-fd670eaf17a6",
+  "e08fe3a3-e832-4eb4-b067-9825e6808a68",
+  "ccc3b642-31a7-4eed-aaf6-b10da7915e9a",
+  "dee7f774-677a-4558-8c18-ef0e5189cb7e",
+  "c8db2327-7aa3-4d32-ac74-429ba7d00b80",
+  "b59bcce9-0f61-451b-a227-a76b0da27f8d",
+  "c7a8ce7d-bd85-46fb-a8b9-dfce87e73869",
+  "ed12d38e-0bc0-4071-8b06-a4074f413f68",
+  "edb8fcfe-0f34-4708-b12c-8a8f35b0ba2e",
+  "a907d52f-5056-4bcd-8a66-834f4050df8c",
+  "fa914aa2-303c-41e6-b45f-116d6cc3f0a2",
+  "a2df7ecd-de29-4bd9-bc98-2c7e0c365e64",
+  "efd1649b-0886-456f-ad03-788f42f43a42"
+ ],
+ "update_event_ids": [
+  {
+   "id": "a69070cb-11f7-4ffb-948d-af4bfdf290e1",
+   "set": {
+    "title": "Miraculous: Ladybug and Cat Noir Live Stage Show",
+    "venue": "Deerfields Mall, Level 2",
+    "start_time": "16:00",
+    "end_time": "21:30",
+    "description": "Live stage show with Ladybug and Cat Noir at Deerfields Mall (Level 2) on 2 and 3 December, 4 PM to 9:30 PM."
+   }
+  },
+  {
+   "id": "cef27ea0-4bed-4741-aff0-7eab48bbfac5",
+   "set": {
+    "title": "F1 After-Party with Nic Fanciulli at CÉ LA VI Abu Dhabi Pop-up",
+    "city": "Abu Dhabi",
+    "venue": "CÉ LA VI Abu Dhabi pop-up, Luna Lounge",
+    "price_text": "AED 295 incl. two drinks",
+    "description": "Grand Prix finale after-party at the CÉ LA VI Abu Dhabi pop-up (Luna Lounge) with a DJ set by Nic Fanciulli and Godwin Pereira opening, 8:30 PM to 2 AM. Ticket includes two drinks (wine or beer)."
+   }
+  },
+  {
+   "id": "c1cd6770-e8cd-43af-9c20-6f538dbc6a8d",
+   "set": {
+    "title": "Race Week at Amazónico (Yas Marina)",
+    "city": "Abu Dhabi",
+    "venue": "Amazónico pop-up, Yas Marina",
+    "description": "Amazónico's Race Week pop-up at Yas Marina from 1 to 6 December, with its food, signature drinks and late nights. Reservations by phone or email."
+   }
+  },
+  {
+   "id": "bd2a5898-fc09-4b99-b7b0-dbafac6ff955",
+   "set": {
+    "title": "One Day Choir DXB: All I Want For Xmas Is You (Morning Session)",
+    "start_time": "10:00",
+    "price_text": "Sold out",
+    "description": "Learn, rehearse and perform Mariah Carey's Christmas classic in one day with 150 voices and a live band. Doors 9:00, start 10:00. The morning session is sold out; an afternoon session is listed separately on Platinumlist."
+   }
+  },
+  {
+   "id": "df811299-5689-4534-9c4c-f945f0074272",
+   "set": {
+    "venue": "Academy Park"
+   }
+  },
+  {
+   "id": "e2a36dcd-b4b7-4d3c-89f9-37fe24e4f775",
+   "set": {
+    "venue": "The Soho Club, Soho Garden Meydan"
+   }
+  },
+  {
+   "id": "ad5b9a1b-d2df-46ff-a211-d145cff69af4",
+   "set": {
+    "title": "Christmas Tree Lighting at Fairmont Dubai"
+   }
+  },
+  {
+   "id": "dac3739c-fed0-4aaa-ab2a-2a36e8ec4672",
+   "set": {
+    "price_text": "From AED 31"
+   }
+  },
+  {
+   "id": "09ef6dc5-4ac3-424b-bc49-7bbb607c459a",
+   "set": {
+    "price_text": "From AED 495"
+   }
+  },
+  {
+   "id": "ab6b346d-438c-42fa-94e6-7e669273ce3f",
+   "set": {
+    "price_text": "From AED 450"
+   }
+  },
+  {
+   "id": "0558dacf-fc6e-4dc3-a560-0bb772df3e7f",
+   "set": {
+    "price_text": "From AED 110"
+   }
+  },
+  {
+   "id": "055ad75a-7a32-46dd-941f-d07a8a33ee25",
+   "set": {
+    "price_text": "From AED 800"
+   }
+  },
+  {
+   "id": "14e0a6a8-082b-443c-9b1c-5b49a35b6bd7",
+   "set": {
+    "price_text": "From AED 160"
+   }
+  },
+  {
+   "id": "05c52f3f-534e-4a84-850b-6a20191bcc0b",
+   "set": {
+    "price_text": "From AED 550"
+   }
+  },
+  {
+   "id": "0ffcac37-e270-4935-9d74-15c5c5a073fe",
+   "set": {
+    "price_text": "From AED 100"
+   }
+  },
+  {
+   "id": "13511412-06c6-4b57-abe8-96d6283cbc07",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "id": "de68c732-4c94-4350-93ec-add335d1632a",
+   "set": {
+    "price_text": "From AED 49"
+   }
+  },
+  {
+   "id": "c24498c6-9c20-4716-8bf0-da8199563e9f",
+   "set": {
+    "price_text": "From AED 15"
+   }
+  },
+  {
+   "id": "e4166484-e2c9-46da-8f70-6ec0d7919fb2",
+   "set": {
+    "price_text": "From AED 20"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "f5de9851-a05f-4e2d-b9df-74b92760e78d",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "details": "A different dinner theme each evening, from Silk Road and Arabian Nights to Flame, Smoke & Spice and Global Flavors. Daily, 6 PM to 10 PM."
+   }
+  },
+  {
+   "id": "8d09cdcc-e03f-4b4a-a6d6-18aac5ced4e1",
+   "set": {
+    "price_text": "AED 25 per glass",
+    "details": "Daily happy hour at the British pub in Le Méridien Village: selected drinks at AED 25 per glass, with bar bites available à la carte."
+   }
+  },
+  {
+   "id": "e2c4d2af-fbef-45f6-aaa5-bc43c500f768",
+   "set": {
+    "details": "Two hotel nights at a choice of 20 hotels with breakfast, three hours of gameplay and access to selected pools and beaches."
+   }
+  },
+  {
+   "id": "8d4dafb7-f791-41a4-8ddc-d2e3fc6745e2",
+   "set": {
+    "details": "A private sailboat with sun loungers and a dining table for up to six guests, booked against a minimum spend."
+   }
+  },
+  {
+   "id": "b894ef47-12f1-46b4-85c2-a0cb3a321896",
+   "set": {
+    "details": "A sun lounger and a welcome martini for ladies on Tuesdays and Thursdays."
+   }
+  },
+  {
+   "id": "9e286afb-5ea0-41c5-9360-a77928bf3b3a",
+   "set": {
+    "details": "Three hours of unlimited food, drinks and arcade access, plus 50% off bowling, every Saturday."
+   }
+  },
+  {
+   "id": "f5f955cd-fd5d-4d18-818b-6cf3235ce0d3",
+   "set": {
+    "details": "Saturday nightlife evening with house beats, live entertainment and unlimited drinks packages. Ladies drink free from 8 PM to 11 PM. Strictly glam dress code."
+   }
+  },
+  {
+   "id": "3d68af20-a22c-47f1-a748-a7faa110978e",
+   "set": {
+    "price_text": "AED 129"
+   }
+  },
+  {
+   "id": "bb5b678d-be21-4838-aa94-5d3cbe9ba8cf",
+   "set": {
+    "price_text": "AED 85"
+   }
+  }
+ ],
+ "verified_deal_ids": [
+  "5d8cc6ad-7f26-4427-bcac-e38e4fb68901",
+  "81b8af65-8340-4a26-a8a2-efc817cf4e81",
+  "393e884f-4176-4c67-90d9-0e7d2d58baa7",
+  "3200063e-e6c0-449e-8f75-03c33307445a",
+  "e2c4d2af-fbef-45f6-aaa5-bc43c500f768",
+  "439d58a8-9efa-4002-8e46-c4631277cbb1",
+  "91f22363-9e7f-4b43-a3a0-d00e0532c12e",
+  "fc0bb7f1-ef8c-4f68-9190-693bf2483e79",
+  "26d98647-5d02-4250-9998-45415332f359",
+  "94558efc-fca6-4e01-aa21-d03e9f88b8c3",
+  "96ca965a-d0fd-446b-8bdb-e2488c61363d",
+  "f5f955cd-fd5d-4d18-818b-6cf3235ce0d3",
+  "60800b6e-e6e0-4994-a581-757231e32c34",
+  "eb9c38a7-fa96-43e8-8251-b0d7fbff7e4b",
+  "bd98a832-32ce-4ff9-af2a-7d1c1554ec48",
+  "6a28e660-b89a-4d0a-8b09-4efa4203d979",
+  "51e4c34a-f608-454e-8149-73035e02f425",
+  "8d4dafb7-f791-41a4-8ddc-d2e3fc6745e2",
+  "424dccfa-eb5a-44c7-9c84-faccf420dd6c",
+  "b894ef47-12f1-46b4-85c2-a0cb3a321896",
+  "0bf8de25-2411-4941-af57-a5caf5e9d25f",
+  "9dc7045d-cf1a-4186-a29e-366105f41ccb",
+  "ed48d777-461e-41ac-b0b3-d83d8ef6328a",
+  "3d68af20-a22c-47f1-a748-a7faa110978e",
+  "edb961a9-35cd-4e0f-a329-bbc401c84dd6",
+  "3af33282-0ec1-4bda-82b0-cdd19dbea963",
+  "bb5b678d-be21-4838-aa94-5d3cbe9ba8cf",
+  "9e286afb-5ea0-41c5-9360-a77928bf3b3a",
+  "dd22361a-0264-4eef-b649-a21d08d413a6",
+  "d1383628-d71d-4cb8-858d-c4c9b3a4d589",
+  "f5de9851-a05f-4e2d-b9df-74b92760e78d",
+  "55be2ef0-d5ad-4be5-944c-79a6f24801c9",
+  "4f4e7c64-8202-4ce7-9bc9-340ae1430acc",
+  "161710e7-194c-414a-b232-9034434c1d19",
+  "8d09cdcc-e03f-4b4a-a6d6-18aac5ced4e1",
+  "90c8ea77-3625-4284-a425-0b280489d771"
+ ]
+}
