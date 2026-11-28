@@ -107,7 +107,6 @@ const LANDMARKS: [RegExp, string][] = [
   [/mirfa (public )?beach/i, 'lm_p_mirfa'],
   [/hero balloon/i, 'lm_p_hero_balloon'],
   // 28.11 partia 13
-  [/^saqr park/i, 'lm_p_saqr_park'],
   [/masafi friday market/i, 'lm_p_masafi_market'],
   // 28.11 partia 11 – miejsca pod gołym niebem
   [/etihad towers/i, 'lm_p_etihad_towers'],
