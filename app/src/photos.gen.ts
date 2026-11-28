@@ -1369,6 +1369,7 @@ export const PHOTO_CREDIT = new Map<number, string>([
   [require('../assets/photos/full/lm_p_zabeel_park-2.jpg'), "Radosław Botev, CC BY 3.0 pl, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_zayed_national_museum-1.jpg'), "Artem.G, CC BY 4.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_p_zayed_national_museum-2.jpg'), "Artem.G, CC BY 4.0, Wikimedia Commons"],
+  [require('../assets/photos/full/lm_polonia-1.jpg'), ""],
   [require('../assets/photos/full/lm_rafisah-2.jpg'), "Richard Moses Y, CC BY-SA 4.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_rafisah-3.jpg'), "Avi047, CC BY-SA 4.0, Wikimedia Commons"],
   [require('../assets/photos/full/lm_rafisah-4.jpg'), "Hayamaryam, CC0, Wikimedia Commons"],
