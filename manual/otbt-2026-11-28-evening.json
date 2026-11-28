@@ -1,0 +1,11 @@
+{
+ "note": "28.11 wieczór (OTBT): Mushrif Mountain Bike Trail (dm.gov.ae). Odrzucony duplikat AAIHEX z Instagrama (jest wpis z aaihex.com).",
+ "places": [
+  {"name": "Mushrif Mountain Bike Trail", "category": "active", "area": "Mushrif National Park", "city": "Dubai",
+   "official_url": "https://www.dm.gov.ae/mushrif-hub-launched-in-mushrif-national-park/",
+   "price_text": "Trails free; park entry AED 10 per car or AED 3 per person",
+   "description": "Around 50 km of mountain bike trails through the forest of Mushrif National Park, split into green (beginner), blue (intermediate) and red (advanced) routes, plus a skills area. Bring your own bike or rent one at Mushrif Hub.",
+   "kid_friendly": true, "is_indoor": false, "source_name": "OutToday (official site)", "status": "approved"}
+ ],
+ "reject_event_ids": ["f0c0a587-5692-4f43-a041-29f3d8ee0b64"]
+}

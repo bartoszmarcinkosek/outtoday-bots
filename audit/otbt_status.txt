@@ -56,3 +56,14 @@ ULA Al Marjan Island | restauracja (Mövenpick) – tylko oferty, nie Places
 Mikoko UAQ | restauracja/kawiarnia – tylko oferty, nie Places
 Flower Farm Abu Dhabi (Ajban) | IG the.flowerfarm.ad – do sprawdzenia w API
 Touch of Clay, Montys Rowing, Kayak Aquatech, Al Samhah Greenhouse, Sustainable City farm | brak oficjalnej strony/IG – czekają
+
+# 28.11 21:30 – drugi przebieg firm (okno 3):
+Mountain Biking Mushrif | DODANE jako miejsce „Mushrif Mountain Bike Trail” (dm.gov.ae)
+Kayak Questforadventure (Ajman) | DUPLIKAT – jest „Al Zorah Mangrove Kayaking” (Quest for Adventure prowadzi te wycieczki)
+Kayak Jubail | DUPLIKAT – jest Jubail Mangrove Park (kajaki na miejscu)
+RAK Fine Arts Festival | JEST – „RAK Art Festival 2027” (22.01–14.02.2027, rakart.ae)
+Al Bidyah Mosque | JEST – „Al Bidya Mosque” (tourism.fujairah.ae)
+Flower Farm Abu Dhabi (Ajban) | konto IG dodane do źródeł; farma otwiera się na początku 2027 → miejsce po otwarciu
+The Royal Stables (AD) | brak oficjalnej strony/IG (tylko katalog BHS i Etihad) – czeka; tylko kobiety i dzieci
+Beekeepers (Sustainable City) | Beekeepers Association UAE – brak oficjalnej strony/IG w wynikach – czeka
+Bliss Yachting | tylko portale (Platinumlist, Boatbooker) – brak oficjalnej strony/IG – czeka
