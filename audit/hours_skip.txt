@@ -22,3 +22,8 @@ cf59e64c-f665-4f90-9885-2dfc466159a5 | MOTIONGATE Dubai | official DPR park-hour
 c73a7995-0dec-47ea-8044-7580d74d2e56 | Hili Archaeological Park | official/tourism pages give no hours | 2026-11-28
 124e0e93-622f-4591-8d14-7061174c6fc8 | Masdar Park | official page gives no hours | 2026-11-28
 a096643f-552a-4118-8121-df117e7232b8 | Tashkeel | current site lists Alserkal and Nad Al Sheba only, Al Fahidi hours not current | 2026-11-28
+360f78cf-d004-4d5a-b6f5-d87def359de5 | Emirates National Auto Museum | visitabudhabi says daily 9–17, news says closed Tue / 9–18, official site not reachable | 2026-11-30
+78299e3b-ef73-4b65-8b02-9f191a0acd30 | Sheikh Mohammed Centre for Cultural Understanding | site gives only office timing, visits are booked programmes | 2026-11-30
+6462cdad-9a0f-4b47-ac63-b8cf8f4d3926 | Arabia's Wildlife Centre | only secondary sources (2023/undated), disagree on Sunday hours | 2026-11-30
+b8ef7e38-85e6-466a-ac19-0bb4e01591e8 | Children's Farm (Sharjah Desert Park) | only undated secondary park hours, no own hours | 2026-11-30
+f462f73d-ce0d-4134-9951-e1ac85987bf4 | Fun City | chain of many mall branches, no single opening hours | 2026-11-30
