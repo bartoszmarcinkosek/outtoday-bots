@@ -1,0 +1,144 @@
+{
+ "note": "29.11 – pool day passy z posta @dubaidailydeals, potwierdzone na oficjalnych stronach hoteli (6 z 17; reszta bez oficjalnej ceny)",
+ "deals": [
+  {
+   "title": "Pool Day Pass – Vida Emirates Hills",
+   "deal_type": "day_pass",
+   "venue": "Origins, Vida Emirates Hills",
+   "area": "Emirates Hills",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "AED 149 pp, fully redeemable on food & drinks; kids 12 and under free",
+   "details": "A day by the Vida Emirates Hills pool overlooking the golf course; the whole fee can be spent at Origins. Booking recommended.",
+   "official_url": "https://www.vidahotels.com/en/offers/the-hills-are-calling-a-poolcation",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)",
+   "start_time": "09:00",
+   "end_time": "18:00"
+  },
+  {
+   "title": "Pool Day Pass – Palazzo Versace Dubai",
+   "deal_type": "day_pass",
+   "venue": "Palazzo Versace Dubai",
+   "area": "Al Jaddaf",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "West Pool: AED 150 adult / AED 75 child Mon–Fri, AED 200 / AED 100 Sat–Sun; Central Pool AED 200 / AED 100 – fully redeemable on F&B",
+   "details": "Sunbed and access to the resort's pools; the family-friendly West Pool takes children, the Central Pool does not admit under-6s. The entrance fee is spent on food and drinks.",
+   "official_url": "https://www.palazzoversace.ae/en/services/pools.html",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)",
+   "start_time": "08:00",
+   "end_time": "19:00"
+  },
+  {
+   "title": "Pool & Beach Day Pass – Marriott Resort Palm Jumeirah",
+   "deal_type": "day_pass",
+   "venue": "Bal Harbour Beach, Marriott Resort Palm Jumeirah",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "Weekdays from AED 150, weekends & holidays from AED 250; kids 6–11 AED 75, under 6 free – fully redeemable on F&B",
+   "details": "Walk-in beach and pool day at Bal Harbour Beach, with the fee redeemable there and at MYAMI. Subject to availability; beach only when the pool is full.",
+   "official_url": "https://marriott.com/en-us/hotels/dxbpj-marriott-resort-palm-jumeirah-dubai/experiences",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)"
+  },
+  {
+   "title": "Pool & Beach Day Pass – Hilton Dubai Jumeirah",
+   "deal_type": "day_pass",
+   "venue": "Wavebreaker, Hilton Dubai Jumeirah",
+   "area": "JBR",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "Adults AED 129, kids 6+ AED 65 – fully redeemable on F&B",
+   "details": "Pool and beach access at the Wavebreaker beach club on JBR, with the fee going towards food and drinks.",
+   "official_url": "https://www.hilton.com/en/hotels/dxbjbhi-hilton-dubai-jumeirah/dining/wavebreaker",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)"
+  },
+  {
+   "title": "Pool & Beach Pass with Breakfast – Taj Exotica The Palm",
+   "deal_type": "day_pass",
+   "venue": "Taj Exotica Resort & Spa, The Palm",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "AED 300 for 1 adult / AED 499 for 2 adults incl. buffet breakfast; child 6–12 AED 99",
+   "details": "Buy online: buffet breakfast at Palm Kitchen (7–11am), then the 70-metre pool until 8pm and the private beach until sunset.",
+   "official_url": "https://www.exoticadubai.tajhotels.com/offer/pool-beach-pass",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)",
+   "start_time": "07:00",
+   "end_time": "20:00"
+  },
+  {
+   "title": "Pool & Beach Day Pass – Sheraton Jumeirah Beach Resort",
+   "deal_type": "day_pass",
+   "venue": "Azure Pool Bar & Restaurant, Sheraton Jumeirah Beach Resort",
+   "area": "JBR",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "Mon–Thu: AED 149 adult / AED 79 child (6–12), fully redeemable; Fri–Sun: AED 189 / AED 95, 50% redeemable; under 6 free",
+   "details": "Pool and private beach at the Sheraton on JBR with food and drink credit; family package for 2+2 from AED 449. Booking: 04 315 3854.",
+   "official_url": "https://www.marriott.com/en-us/hotels/dxbjs-sheraton-jumeirah-beach-resort/dining/dining-experiences/our-offers",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "official hotel page (hint: @dubaidailydeals)",
+   "valid_until": "2026-12-30"
+  }
+ ]
+}
