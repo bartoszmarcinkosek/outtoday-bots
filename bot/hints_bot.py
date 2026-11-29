@@ -109,6 +109,8 @@ def main():
              "venue": x.get("venue") or f"{h['venue']}, {h['where']}", "official_url": url, "kid_friendly": bool(x.get("kid_friendly")), "is_free": bool(x.get("is_free")),
              "description": x.get("description"), "status": "approved" if ok else "pending", "source_name": host,
              "note": f"wskazówka z konta z okazjami; dowód ze strony: {str(x.get('proof') or '')[:160]}"}
+        if not re.search(r"\b" + re.escape(key.split(" (")[0].split(" / ")[0]) + r"\b", R.norm(e["title"])):
+            e["title"] = (e["title"] + " at " + h["venue"])[:110]
         for k in ("end_date", "start_time", "end_time", "price_text"):
             v = x.get(k)
             if v and str(v).lower() != "null" and (k not in ("start_time", "end_time") or re.match(r"^\d\d:\d\d$", str(v))):
