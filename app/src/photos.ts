@@ -156,6 +156,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/wadi al helo/i, 'lm_p_wadi_helo'],
   // 29.11: zdjęcia Julii dopasowane po GPS
   [/jais viewing deck/i, 'lm_p_jais_viewing_deck'],
+  [/king hamad bin isa/i, 'lm_p_king_hamad_park'],
   [/^sky views\b/i, 'lm_p_sky_views'],
   [/^hindi lane/i, 'lm_p_hindi_lane'],
   [/emirates bio farm/i, 'lm_p_emirates_bio_farm'],
@@ -911,6 +912,7 @@ const VENUE_PHOTO: [RegExp, string][] = [
   [/conrad abu dhabi|etihad towers/i, 'lm_v_conrad_etihad'],
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
   [/bar du port beach/i, 'lm_v_bar_du_port_rak'],  // zdjęcia Julii z GPS (Bar du Port Beach, RAK); miasto pilnuje photo_city
+  [/rove al marjan/i, 'lm_v_rove_marjan'], [/anantara mina/i, 'lm_v_anantara_mina'], [/25 minutes to tulum/i, 'lm_v_tulum'], [/hampton by hilton marjan/i, 'lm_v_hampton_marjan'],  // zdjęcia Julii po GPS
 ];
 
 /** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */

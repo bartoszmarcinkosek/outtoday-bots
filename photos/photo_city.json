@@ -129,6 +129,7 @@
  "lm_p_khor_kalba_mangrove": "Sharjah",
  "lm_p_khorfakkan_amphitheatre_and_waterfall": "Sharjah",
  "lm_p_khorfakkan_old_souq": "Sharjah",
+ "lm_p_king_hamad_park": "Abu Dhabi",
  "lm_p_kite_beach_center": "Umm Al Quwain",
  "lm_p_kite_beach_dubai": "Dubai",
  "lm_p_la_mer": "Dubai",
@@ -204,9 +205,13 @@
  "lm_sharjah_mosque": "Sharjah",
  "lm_sharjah_water": "Sharjah",
  "lm_suhub": "Sharjah",
+ "lm_v_anantara_mina": "Ras Al Khaimah",
  "lm_v_bab_al_qasr": "Abu Dhabi",
  "lm_v_bar_du_port_rak": "Ras Al Khaimah",
  "lm_v_conrad_etihad": "Abu Dhabi",
+ "lm_v_hampton_marjan": "Ras Al Khaimah",
+ "lm_v_rove_marjan": "Ras Al Khaimah",
+ "lm_v_tulum": "Abu Dhabi",
  "lm_yas": "Abu Dhabi",
  "lm_yas_marina_circuit": "Abu Dhabi"
 }
