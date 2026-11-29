@@ -101,7 +101,11 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   // tester B 28.11: Mixology Class (Ritz-Carlton) dostawała biuro z laptopami (classes-2) – lekcja drinków = bar z koktajlami
   F.day_pass_desert ??= [...new Set(pick('day_pass', /^day_pass-8$/))]; // basen wśród wydm
   F.cocktails ??= [...new Set(pick('happy_hour', /^happy_hour-1$/))];
-  F.japanese ??= [...new Set(pick('dinner', /^dinner-8$/))];         // sushi / bento (Sushi Sunday w Cargo dostawał stek z makaronem)
+  F.japanese ??= [...new Set(pick('dinner', /^dinner-8$/))];
+  // 29.11: nowe z Canvy – sushi (dinner-10), kuchnia azjatycka (dinner-11), meksykańska (dinner-13)
+  F.japanese = [...new Set([...(F.japanese ?? []), ...pick('dinner', /^dinner-10$/)])];
+  F.asian ??= [...new Set(pick('dinner', /^dinner-11$/))];
+  F.mexican ??= [...new Set(pick('dinner', /^dinner-13$/))];         // sushi / bento (Sushi Sunday w Cargo dostawał stek z makaronem)
   F.indian ??= [...new Set(pick('dinner', /^dinner-7$/))];           // Indian Lunch (Centro Sharjah) dostawał rybę
   // kontrola 28.11 (wieczór): pizza/makaron dostawały stek, „Arabic Night” stek, dim sum w Hutong sałatkę, karaoke pub z zespołem
   F.italian ??= [...new Set(pick('italian', /^italian-\d+$/))];
@@ -620,8 +624,8 @@ const CITY_ONLY = new Map<number, string>([
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
   // 29.11 nowe z Canvy: kuchnie tylko przy swojej kuchni, ring tylko przy walkach, wieczorny brunch tylko wieczorem, sprzątanie plaży tylko przy akcjach eko
-  ['dinner-10', /sushi|japanese|omakase|izakaya|teppan/i], ['dinner-11', /asian|chinese|thai|ramen|dim ?sum|noodle|korean|vietnam|shanghai|five spice|cantonese/i],
-  ['dinner-12', /italian|pizza|pasta|trattoria|osteria/i], ['dinner-13', /mexican|taco|tex.?mex|latin|cantina/i],
+  ['dinner-10', /sushi|japanese|omakase|izakaya|teppan|bento|gyoza|ebisu|hiru gozen|baoli|karma/i], ['dinner-11', /asian|chinese|thai|ramen|dim ?sum|noodle|korean|vietnam|shanghai|five spice|cantonese/i],
+  ['dinner-12', /italian|pizza|pasta|trattoria|osteria/i], ['dinner-13', /mexican|taco|tex.?mex|latin|cantina|margarita/i],
   ['sport-4', /box|fight|\bmma\b|combat|muay|kickbox|wrestl|\bufc\b/i], ['brunch-11', /night|evening|sundown|sunset|after dark|\bpm\b/i],
   ['community-5', /clean|litter|eco\b|sustainab|plastic|beach day/i],
   // porządna kontrola 29.11: kort pod gołym niebem nie dla zajęć „(Indoor)”; dzienny targ nie dla nocnego; buggy nie dla pokazu motocross;
@@ -906,6 +910,9 @@ function pool(item: Item): number[] {
       : /mixology|cocktail (class|masterclass)/i.test(t) && PHOTO_FILES.cocktails?.length ? 'cocktails'
       : (/\bsushi\b|\bbento\b|japanese|teppanyaki|gyoza|hiru gozen|ebisu/i.test(t) || /^(lunch|dinner)$/.test(item.catKey ?? '') && /\bzuma\b|izakaya|benihana/i.test(`${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`)) && item.catKey !== 'brunch' ? 'japanese'
       : /dim sum|yum cha/i.test(t) && item.catKey !== 'brunch' ? 'dimsum'
+      : /shanghai|chinese|\bthai\b|pan.?asian|asian|noodle|ramen|korean|vietnam/i.test(t) && /^(lunch|dinner|night_out)$/.test(item.catKey ?? '') ? 'asian'
+      : /\btaco|mexican|margarita|tex.?mex|cantina/i.test(t) && /^(lunch|dinner|night_out|happy_hour)$/.test(item.catKey ?? '') ? 'mexican'
+      : /salsa|bachata|kizomba/i.test(t) && item.kind === 'deal' ? 'dance'
       : /karaoke/i.test(t) && item.catKey !== 'brunch' ? 'karaoke'
       : /pizza|pasta|italian|serata/i.test(t) && /^(lunch|dinner|night_out)$/.test(item.catKey ?? '') ? 'italian'
       : /arabic (theme )?night|arabian (theme )?night|turkish night|lebanese night|emirati night|arabian night/i.test(t) && /^(dinner|night_out|ladies_night)$/.test(item.catKey ?? '') ? 'arabic_food'
