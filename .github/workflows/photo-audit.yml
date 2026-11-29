@@ -10,7 +10,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   audit:
@@ -30,6 +30,24 @@ jobs:
         env:
           DAYS: ${{ inputs.days }}
           POOL: "1"
-        run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts
+        run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts | tee /tmp/pa.txt
+      # Mapa „karta → zdjęcie” dla strony WWW (bot/site_pages.py), żeby strona pokazywała dokładnie to samo co apka (29.11.2026)
+      - name: Photo map for the website
+        if: ${{ inputs.days == '' }}
+        working-directory: .
+        run: |
+          python3 - <<'PY'
+          import json
+          m = {}
+          for l in open('/tmp/pa.txt', encoding='utf-8'):
+              p = l.rstrip('\n').split('|')
+              if p[0] == 'PA' and len(p) > 5:
+                  m[f"{p[1]}:{p[2]}"] = p[5]
+          if len(m) > 500:
+              json.dump(m, open('audit/photo_map.json', 'w'), sort_keys=True, indent=0)
+          PY
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/photo_map.json
+          git diff --cached --quiet || (git commit -qm "photo map (auto)" && (git push -q || (git pull -q --rebase && git push -q)))
       - name: Recommender test (For you, 5 person)
         run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/rec_test.ts

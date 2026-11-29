@@ -54,7 +54,18 @@ def fnv(s: str) -> int:  # to samo co hash() w photos.ts
     return h
 
 
+# Mapa z apki (audit/photo_map.json, robi ją workflow photo-audit tą samą logiką co telefon): strona pokazuje to samo zdjęcie co apka.
+# Karta spoza mapy (dodana po ostatnim audycie) – uproszczone reguły poniżej.
+try:
+    PMAP = json.load(open(os.path.join(ROOT, "audit/photo_map.json"), encoding="utf-8"))
+except Exception:
+    PMAP = {}
+
+
 def photo_for(kind: str, key: str, title: str, place_text: str, cat: str, city: str, avoid: str | None = None) -> str | None:
+    if key in PMAP:
+        f = PMAP[key] + ".jpg"
+        return f if f in files else None
     lm = next((k for r, k in LANDMARKS if r.search(place_text)), None)
     if lm and lm in FILES:
         pool = FILES[lm]
