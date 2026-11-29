@@ -1,0 +1,10 @@
+{
+ "note": "Test filtrów 29.11: Meetup – cena 'Free to join'; rodzinne wydarzenia do Kids. Plaże Corniche/Al Bateen to fałszywy alarm (wstęp darmowy, płatne tylko sekcje).",
+ "update_event_ids": [
+  {"id": "b8248f0f-db56-4129-803e-91ffc69f0135", "set": {"price_text": "Free to join on Meetup; venue or activity costs may apply"}},
+  {"id": "50d48013-3301-4a9b-beac-b00d1c33a36b", "set": {"kid_friendly": true}},
+  {"id": "5c2f08ac-4cd0-4ed5-bb2e-96bc6fd87cdf", "set": {"kid_friendly": true}}
+ ],
+ "update_deal_ids": [],
+ "update_place_ids": []
+}
