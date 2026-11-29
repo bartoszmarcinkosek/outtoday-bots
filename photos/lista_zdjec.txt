@@ -1,3 +1,5 @@
+384 | lightfest-1 | Outdoor light art festival at night in Sharjah: glowing illuminated installations and light sculptures in a desert-edge plaza, families walking between them, real-looking photo, no readable text, no logos
+383 | darts-1 | Darts night in a pub in Dubai: a dartboard on a wooden wall with darts in it, people at the oche with soft drinks, warm light, real-looking photo, no readable text, no logos
 382 | fireworks-1 | Fireworks over the sea in the UAE at night, families watching from a beach promenade with palm trees, no champagne, no alcohol, real-looking photo, no text, no logos
 381 | nationalday-2 | UAE National Day celebration in daytime: families in a park waving small UAE flags, children with flag face paint, palm trees, festive green-white-red-black decorations, real-looking photo, no readable text, no logos
 380 | nationalday-1 | UAE National Day evening celebration on a waterfront promenade in the UAE: crowds with small UAE flags, buildings lit in green, white, red and black, festive lights, real-looking photo, no readable text, no logos

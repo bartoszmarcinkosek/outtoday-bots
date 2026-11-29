@@ -32,7 +32,9 @@ const DISABLED = new Set([
   // Al Marjan Island: AI narysowało wyspy innego kształtu (zgłoszenie właściciela 27.11)
   'lm_marjan-1',
   // padel-2: korty przed europejskim kamiennym budynkiem (nie wygląda jak ZEA); al_dhaid_fort-2: plac budowy z gruzem (tester A 29.11)
-  'padel-2', 'lm_p_al_dhaid_fort-2']);
+  'padel-2', 'lm_p_al_dhaid_fort-2',
+  // kontrola 29.11: ten sam plik z Wikimedia trafił do dwóch różnych miejsc (Al Gurm Corniche Park i Eastern Mangroves) – nie wiadomo, które to
+  'lm_p_al_gurm_corniche_park-1', 'lm_p_eastern_mangroves_boardwalk-1']);
 export const REMOTE = new Map<number, RemotePhoto>();
 {
   const F = PHOTO_FILES as Record<string, number[]>;
@@ -93,7 +95,8 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   const F = PHOTO_FILES as Record<string, number[]>;
   F.pubfood ??= [...new Set(pick('happy_hour', /^happy_hour-7$/))];   // piwo i skrzydełka w pubie: wings, burgery, slidery
   F.seafood ??= [...new Set(pick('dinner', /^dinner-3$/))];          // owoce morza na tarasie
-  F.brunch_asian ??= [...new Set(pick('brunch', /^brunch-10$/))];    // azjatycki brunch (dim sum)
+  F.brunch_asian ??= [...new Set(pick('brunch', /^brunch-10$/))];
+  F.brunch_seafood ??= [...new Set(pick('brunch', /^brunch-(1|3)$/))];  // bufety z owocami morza (kontrola 29.11)    // azjatycki brunch (dim sum)
   // tester B 28.11: Mixology Class (Ritz-Carlton) dostawała biuro z laptopami (classes-2) – lekcja drinków = bar z koktajlami
   F.day_pass_desert ??= [...new Set(pick('day_pass', /^day_pass-8$/))]; // basen wśród wydm
   F.cocktails ??= [...new Set(pick('happy_hour', /^happy_hour-1$/))];
@@ -487,6 +490,8 @@ const RULES: [RegExp, string][] = [
   [/desert challenge|\brally\b|\bbaja\b|dakar rally|rally dakar|off-?road|dune bash|drift(?! beach)/i, 'rally'],
   [/car show|motor show|auto show|car and bike|bike week|custom show|car meet/i, 'carshow'],
   [/nitro circus|motocross|freestyle ?mx/i, 'rally'],  // pokaz motocross, nie bolid F1 (przegląd 27.11)
+  [/light village|light festival|festival of lights|lantern festival/i, 'lightfest'],  // instalacje świetlne (The Light Village) – ikonka do czasu zdjęcia (kontrola 29.11)
+  [/(f1|grand prix|race) (weekend )?(after-?)?party|house movement/i, 'dj'],  // impreza w weekend F1 to impreza, nie bolid (kontrola 29.11)
   [/grand prix|formula|\bf1\b|motor|karting|kartdrome|autodrome|driving experience/i, 'motorsport'],
   [/\bcamels?\b/i, 'camel'],
   [/karaoke/i, 'night_out'],
@@ -584,7 +589,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu']);
+const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -751,6 +756,8 @@ function allowed(f: number, item: Item, text: string): boolean {
   if (NIGHT.has(n) && item.kind === 'deal' && item.catKey === 'day_pass') return false;
   // pchli targ / targ rolniczy to dzień: bez godziny wieczornej nie dostaje nocnego targu z lampionami (Dubai Flea Market – tester B 29.11)
   if (NIGHT.has(n) && /\bflea\b|car ?boot|farmers'? market/i.test(text) && !/(1[6-9]|2\d):\d{2}/.test(item.whenFull ?? item.when ?? '')) return false;
+  // kontrola 29.11: posiłek w dzień (Christmas Day Brunch, New Year's Day Lunch) bez godziny dostawał nocną choinkę / kolację przy księżycu
+  if (NIGHT.has(n) && /\b(brunch|lunch|breakfast|christmas day|new year'?s day)\b/i.test(item.rawTitle ?? item.title) && !/night|evening|\beve\b|after ?dark|late|sundown|sunset/i.test(item.rawTitle ?? item.title)) return false;
   if (NIGHT.has(n)) {
     const t = /(\d{1,2}):\d{2}/.exec(item.whenFull ?? item.when ?? '');
     if (t && Number(t[1]) >= 6 && Number(t[1]) < 16) return false;
@@ -852,8 +859,9 @@ function pool(item: Item): number[] {
   if (typeHit && NO_FALLBACK.has(typeHit[1]) && !(lm && VENUES.has(lm[1]) && PHOTO_FILES[`${lm[1]}_in`])) return [];
   // koncert w muzeum / w parku Expo City (Dhafer Youssef w Luwrze, Wasla Festival w Jubilee Park): scena koncertowa,
   // nie sala z rzeźbami ani kopuła Al Wasl (tester A 27.11)
+  // kontrola 29.11: koncert w parku / muzeum z prawdziwym zdjęciem miejsca (Namma UAE w Khalifa Park, Hamad Alameri w Al Ain Museum) – scena, nie brama parku
   if (lm && item.kind === 'event' && item.catKey === 'music' && PHOTO_FILES.concert
-    && (lm[1] === 'lm_louvre' || lm[1] === 'lm_museum_future' || lm[1] === 'lm_nyuad' || (lm[1] === 'lm_expo_city' && !/al wasl/i.test(placeText)))) return [...PHOTO_FILES.concert];
+    && (lm[1].startsWith('lm_p_') || lm[1] === 'lm_louvre' || lm[1] === 'lm_museum_future' || lm[1] === 'lm_nyuad' || (lm[1] === 'lm_expo_city' && !/al wasl/i.test(placeText)))) return [...PHOTO_FILES.concert];
   // event w arenie bez rozpoznanego rodzaju: wnętrze tej areny (lm_<arena>_in) + jej zdjęcia z zewnątrz
   if (lm && item.kind === 'event' && VENUES.has(lm[1])) {
     // mecz / walka w arenie (koszykówka, boks, darts): nie wnętrze z koncertu (kontrola zdjęć 27.11)
@@ -875,6 +883,10 @@ function pool(item: Item): number[] {
       // brunch w lokalu ze skrzydełkami (Buffalo Wings & Rings: „unlimited wings”) dostawał wypieki w ogrodzie (tester B 28.11)
       : item.catKey === 'brunch' && /\bwings\b/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'pubfood'
       : /seafood|\bfish\b|lobster|\bcrab|oyster|prawn/i.test(t) && !/^(brunch|staycation|day_pass)$/.test(item.catKey ?? '') ? 'seafood'
+      // kontrola 29.11: Seafood Brunch at Feast dostawał wypieki – brunch z owocami morza = bufet z owocami morza
+      : item.catKey === 'brunch' && /seafood|lobster|oyster/i.test(t) && PHOTO_FILES.brunch_seafood?.length ? 'brunch_seafood'
+      // kontrola 29.11: turniej darta dostawał toast koktajlami – ikonka do czasu zdjęcia
+      : /\bdarts?\b/i.test(t) ? 'darts'
       // + nazwa lokalu: Zuma, Hakkasan, ROKA, Akira Back, Shang Palace, „Boldly Asian”, Yashoku/Buranchi (kontrola 28.11)
       : item.catKey === 'brunch' && /dim sum|cantonese|yum cha|chinese|japanese|tokyo|sut[eē]ki|asian|sushi|thai|korean|yashoku|buranchi|baikingu|tempura|peking|dai pai dong|mekong|zuma|hakkasan|roka\b|akira back|shang palace|nobu|clap\b/i.test(`${t} ${item.where ?? ''} ${(item.deal as any)?.venue ?? ''}`) ? 'brunch_asian'
       : /fitness (challenge|session|class)|bootcamp|\bhiit\b/i.test(t) ? 'fitness' : /\bcomedy\b|stand[- ]?up/i.test(t) ? 'comedy'
