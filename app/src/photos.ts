@@ -582,7 +582,7 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai',
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -611,6 +611,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['dinner-30', /seafood|calamari|fish|squid|fritto/i], ['dinner-31', /arab|leban|turkish|levant|manakish|manousheh|pide|mezze/i],
   ['desert-33', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-34', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-35', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['dinner-32', /arab|leban|levant|falafel|mezze|syrian|middle east/i],
   ['happy_hour-30', /pool|beach|aperol|spritz|aperitivo|sunset|sundown/i],
+  ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-35', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
   // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
   ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
   ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
