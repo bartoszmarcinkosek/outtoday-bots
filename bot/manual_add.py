@@ -117,6 +117,16 @@ def main() -> int:
                 if row["status"] != "rejected":
                     db.update("events", {"id": row["id"]}, {"status": "rejected", "updated_at": now})
                     print(f"- odrzucone: {row['title']} ({r['start_date']})")
+        # "fix_ids": [{"table": "events|deals|places", "id": "...", "set": {...}}] – poprawki pól po kontroli jakości (bot treści).
+        for r in data.get("fix_ids", []):
+            if r.get("table") not in ("events", "deals", "places"):
+                continue
+            fix = {k: v for k, v in (r.get("set") or {}).items() if k in (
+                "title", "name", "venue", "area", "city", "category", "deal_type", "price_text", "is_free", "kid_friendly", "ladies_only",
+                "start_date", "end_date", "start_time", "end_time", "days_of_week", "description", "details", "hours_text", "valid_until")}
+            if fix and db.get(r["table"], {"select": "id", "id": f"eq.{r['id']}"}):
+                db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
+                print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
         # "update_deals": [{"title":..., "venue":..., "set": {...}}] – poprawki z oficjalnej strony.
         for r in data.get("update_deals", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("price_text", "details", "official_url", "start_time", "end_time", "days_of_week")}

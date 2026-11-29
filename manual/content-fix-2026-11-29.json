@@ -1,0 +1,236 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "72fbcd20-52cc-4522-886f-742624a6ba80",
+   "set": {
+    "is_free": true
+   },
+   "note": "Saturday Board Gaming at South Market (Gate Avenue, DIFC)"
+  },
+  {
+   "table": "events",
+   "id": "fd5383da-1d61-4cb5-ae50-a30e95fd48e7",
+   "set": {
+    "is_free": true
+   },
+   "note": "البرنامج الصباحي- كتاب \" لمعان النجوم \"- نادية هاشمي (In Ara"
+  },
+  {
+   "table": "events",
+   "id": "765c1804-aa97-4a2f-a6e3-23285bf20e77",
+   "set": {
+    "is_free": true
+   },
+   "note": "Social Games in a Medieval Tavern"
+  },
+  {
+   "table": "events",
+   "id": "6adaa426-9238-4366-a6fe-4bb22da1eaeb",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Mansour Festival"
+  },
+  {
+   "table": "events",
+   "id": "628223ae-63fd-44f1-8c79-bb98d38b8179",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Candlelight: Vivaldi's Four Seasons"
+  },
+  {
+   "table": "events",
+   "id": "e3896129-423d-45dc-9ef7-4bbff17b1476",
+   "set": {
+    "is_free": true
+   },
+   "note": "Meet and meditate"
+  },
+  {
+   "table": "events",
+   "id": "429835e8-769c-40ef-b371-1cd26f263d1c",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Liwa International Festival"
+  },
+  {
+   "table": "events",
+   "id": "7fb85e90-64cf-4c12-a7f7-4119a023f247",
+   "set": {
+    "is_free": true
+   },
+   "note": "Tuesday Padel Tennis Social (Indoor)"
+  },
+  {
+   "table": "events",
+   "id": "eba12564-03cc-41d0-b0e5-1307313f1f5d",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "F1H20 Sharjah World Championship Week"
+  },
+  {
+   "table": "events",
+   "id": "fb63fb09-350f-48e5-9f54-8c424b1d7a68",
+   "set": {
+    "is_free": true
+   },
+   "note": "Step of Life Marathon"
+  },
+  {
+   "table": "events",
+   "id": "dc1339b7-9080-40ed-993c-721fb70c96a9",
+   "set": {
+    "is_free": true
+   },
+   "note": "Heels & Chair (Ladies Only)"
+  },
+  {
+   "table": "events",
+   "id": "03057c2e-a90a-4513-a4ee-7eedd6d9e267",
+   "set": {
+    "is_free": true
+   },
+   "note": "Salsa Level 2 & 3 Classes"
+  },
+  {
+   "table": "events",
+   "id": "d7b414e4-afd6-47a9-b12a-6fbeb785a033",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Carols In The Desert 2026"
+  },
+  {
+   "table": "events",
+   "id": "46b1f3e0-1db8-4b4d-889c-ca6581c759b5",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Christmas Day Brunch at Logs & Embers Smokehouse by the Beac"
+  },
+  {
+   "table": "events",
+   "id": "ec02ca8f-42a8-461c-9a22-8ad3d2eedc7d",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Nautiluna Seafood Night Brunch in Marriott Marquis Dubai Cre"
+  },
+  {
+   "table": "deals",
+   "id": "03b1c0a5-7e1f-4c40-8d0c-e244eb81e554",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Day pass: Yas Acres Golf & Country Club"
+  },
+  {
+   "table": "deals",
+   "id": "32ab0874-e09a-4a34-971a-0fac30ed60b3",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Serpenti Beach Club day pass – weekdays (fully redeemable)"
+  },
+  {
+   "table": "deals",
+   "id": "b24caa82-7edf-41a8-94d4-471afbaba25d",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Serpenti Beach Club day pass – weekends"
+  },
+  {
+   "table": "deals",
+   "id": "6386e8e7-814c-428b-9809-1712fb9a5d89",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Weekend Beach & Pool Pass"
+  },
+  {
+   "table": "deals",
+   "id": "681d4b04-729a-4805-81ac-b8145a914c50",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Daydream Saturday Brunch"
+  },
+  {
+   "table": "deals",
+   "id": "54c4f745-44ce-4f14-80e0-e4ec1c36836b",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Sunday Family Day Pass"
+  },
+  {
+   "table": "deals",
+   "id": "051d601e-acd7-4b08-a93d-faf264733674",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Amazing Sundays Brunch"
+  },
+  {
+   "table": "deals",
+   "id": "4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff",
+   "set": {
+    "kid_friendly": true
+   },
+   "note": "Weekday Beach & Pool Pass"
+  },
+  {
+   "table": "places",
+   "id": "6e702850-4de0-4f5a-ab81-1969c2772b20",
+   "set": {
+    "is_free": true
+   },
+   "note": "Riverland Dubai"
+  },
+  {
+   "table": "places",
+   "id": "f96a5025-f89a-4380-b2e5-ddb3b9979635",
+   "set": {
+    "is_free": true
+   },
+   "note": "Al Wathba Fossil Dunes"
+  },
+  {
+   "table": "places",
+   "id": "e0e95d4f-8153-4afb-950c-a76f1f0dacaf",
+   "set": {
+    "is_free": true
+   },
+   "note": "Flamingo Beach"
+  },
+  {
+   "table": "places",
+   "id": "781d3018-ceec-4c87-aec4-954c7d8667b7",
+   "set": {
+    "is_free": true
+   },
+   "note": "Flag Fort (Tayybah)"
+  },
+  {
+   "table": "places",
+   "id": "70ba4532-70f8-4807-a34e-25b6f3cba571",
+   "set": {
+    "is_free": true
+   },
+   "note": "Al Jimi Oasis"
+  },
+  {
+   "table": "places",
+   "id": "ead8daca-663f-41bb-94c9-e400fdf69d3d",
+   "set": {
+    "is_free": true
+   },
+   "note": "Al Aqah Heritage Village and Car Museum"
+  }
+ ]
+}
