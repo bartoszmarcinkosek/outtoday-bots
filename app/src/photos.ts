@@ -109,6 +109,9 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.exhibition ??= [...new Set([...pick('culture', /^culture-(1|2|4)$/), ...pick('artfair', /^artfair-1$/), ...pick('museums', /^museums-2$/)])];
   F.nationalday ??= [...new Set(pick('festivals', /^festivals-1$/))];
   F.kids_camp ??= [...new Set(pick('kids', /^kids-3$/))];
+  // 29.11: kolędy – jedyny plik carols-1 (kościół) wyłączony; chór na scenie + choinka wieczorem. Warsztaty – do czasu workshop-1 z Canvy: zajęcia plastyczne
+  F.carols = [...new Set([...(F.carols ?? []), ...pick('choir', /^choir-1$/), ...pick('xmas', /^xmas-3$/)])];
+  if (!(F.workshop ?? []).length) F.workshop = [...new Set(pick('classes', /^classes-1$/))];
   F.basketball ??= [...new Set(pick('sport', /^sport-2$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-(5|31|32|33|34|35)$/))];  // + zdjęcia Agi i Julii (29.11)      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
