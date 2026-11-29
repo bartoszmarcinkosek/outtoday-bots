@@ -1,2 +1,11 @@
-# 29.11 Coffee Museum
-lm_p_coffee_museum | Coffee Museum Dubai Al Fahidi
+# 29.11 kontrola dzienna: miejsca z ikonką (do 10)
+lm_p_cultural_foundation | Cultural Foundation Abu Dhabi
+lm_p_sharjah_maritime | Sharjah Maritime Museum
+lm_p_sharjah_archaeology | Sharjah Archaeology Museum
+lm_p_jameel_arts | Jameel Arts Centre Dubai
+lm_p_crossroads_civ | Crossroads of Civilizations Museum Dubai
+lm_p_shimal | Shimal archaeological site Ras Al Khaimah
+lm_p_hisn_khorfakkan | Hisn Khor Fakkan fort
+lm_p_dibba_hisn_fort | Dibba Al Hisn fort
+lm_p_umm_al_emarat_park | Umm Al Emarat Park Abu Dhabi
+lm_p_bait_mohammed_khalifa | Bait Mohammed bin Khalifa Al Ain
