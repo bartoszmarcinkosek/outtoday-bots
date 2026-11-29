@@ -30,5 +30,12 @@ for f in files:
     if f[:-4] in _cred:
         out.append(f"  [require('../assets/photos/{src(f)}'), {_json.dumps(_cred[f[:-4]], ensure_ascii=False)}],")
 out.append(']);')
+# Miasto zdjęć konkretnych miejsc (photos/photo_city.json): apka nie pokaże takiego zdjęcia przy karcie z innego miasta.
+_pc = os.path.join(root, '..', 'photos', 'photo_city.json')
+_city = _json.load(open(_pc)) if os.path.exists(_pc) else {}
+out.append('export const PHOTO_CITY: Record<string, string> = ' + _json.dumps(_city, ensure_ascii=False, sort_keys=True) + ';')
+_nocity = sorted(k for k in g if k.startswith('lm_') and k not in _city and k not in ('lm_camel_race',))
+if _nocity:
+    print('UWAGA – brak miasta w photos/photo_city.json dla:', ', '.join(_nocity))
 open(os.path.join(root, 'src/photos.gen.ts'), 'w').write('\n'.join(out) + '\n')
 print(len(files), 'zdjęć,', len(g), 'kluczy')

@@ -5,7 +5,7 @@
 // 5) sąsiednie karty dostają różne wersje, gdy jest z czego wybierać.
 import { Item } from './logic';
 import { PHOTO_OFF } from './photoOff';
-import { PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES } from './photos.gen';
+import { PHOTO_CITY, PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES } from './photos.gen';
 import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 
 // Zdjęcia z Unsplash (photos/unsplash.txt): aplikacja ładuje je z Unsplash, nie z paczki (wymóg Unsplash API).
@@ -657,6 +657,11 @@ const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'spor
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
+/** Zdjęcie miejsca z innego miasta niż karta (photos/photo_city.json). */
+function wrongCity(name: string, city?: string | null): boolean {
+  const c = PHOTO_CITY[name.replace(/-\d+$/, '')];
+  return !!c && !!city && c !== city;
+}
 function allowed(f: number, item: Item, text: string): boolean {
   const n = PHOTO_NAMES.get(f);
   if (!n) return true;
@@ -673,6 +678,8 @@ function allowed(f: number, item: Item, text: string): boolean {
   // panorama jednego miasta też na ścieżce rodzaju z tytułu (Saturday Run – Khorfakkan Beach dostawał Burj Khalifę – tester A 27.11)
   const only = CITY_ONLY.get(f);
   if (only && only !== item.city) return false;
+  // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
+  if (wrongCity(n, item.city)) return false;
   const re = ONLY_IF.get(n);
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
@@ -847,7 +854,7 @@ export function photoFor(item: Item, avoid?: number | null): number | null {
   const vtext = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.deal?.venue ?? ''} ${item.event?.venue ?? ''}`;
   for (const [re, key] of VENUE_PHOTO) {
     const vp = PHOTO_FILES[key];
-    if (re.test(vtext) && vp?.length) {
+    if (re.test(vtext) && vp?.length && !wrongCity(key, item.city)) {
       let j = hash(item.key) % vp.length;
       if (vp.length > 1 && vp[j] === avoid) j = (j + 1) % vp.length;
       return vp[j];
