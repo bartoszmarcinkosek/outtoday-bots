@@ -332,7 +332,7 @@ const RULES: [RegExp, string][] = [
   // zjazd na linie i skoki to nie samolot nad wydmami (XLine Dubai Marina – Aga 27.11)
   [/zip ?line|xline|jais flight|jais sledder/i, 'zipline'],
   // iFLY = tunel aerodynamiczny w hali, nie skok nad Palmą (kontrola 28.11) – ikonka do czasu zdjęcia
-  [/\bifly\b|indoor skydiving|wind tunnel/i, 'indoor_skydive'],
+  [/\bifly\b|indoor skydiv|wind tunnel|skydive arena|\bclymb\b/i, 'indoor_skydive'],
   [/skydiv|parachut/i, 'skydive'],
   [/hot air balloon|balloon (flight|ride)/i, 'balloon'],
   [/aviation|skydiv|parachut|paraglid|paramotor|gyrocopter|balloon flight|hot air balloon|seaplane|helicopter|microlight|zip ?line|xline|\bifly\b|jais flight|aerobatic|air ?show|flying (lesson|experience)|scenic flight/i, 'flying'],
