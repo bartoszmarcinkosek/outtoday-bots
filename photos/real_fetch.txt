@@ -9,8 +9,3 @@
 # 29.11 partia 14: miejsca z ikonką
 # 29.11 partia 15
 # 29.11 partia 16 (ostatnie szukanie darmowych)
-lm_p_smccu-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/SMCCU_Front_Picture.jpg/1920px-SMCCU_Front_Picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Lyleham, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_smccu-2 | https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shaikh_Mohammad_Centre_for_Cultural_Understanding%2CDubai.jpg/1920px-Shaikh_Mohammad_Centre_for_Cultural_Understanding%2CDubai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Nagsdear, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_sir_bani_yas-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Giraffe_sir_bani_yas.jpg/1920px-Giraffe_sir_bani_yas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | GopikaSarath, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_masfout_tower-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Masfut_-_Al_Bomah_Tower_-_Watchtower_-_Dominating_the_pass_between_Masfut_and_Hatta.jpg/1920px-Masfut_-_Al_Bomah_Tower_-_Watchtower_-_Dominating_the_pass_between_Masfut_and_Hatta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | IbrahimKumar, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_kalba_gardens-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Hanging_Garden_Kalba.jpg/1920px-Hanging_Garden_Kalba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Lovelyhyejin, CC BY 4.0, Wikimedia Commons | center
