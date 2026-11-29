@@ -58,4 +58,6 @@ export const PHOTO_OFF = new Set<string>([
   'a7d8db20-f4d0-46bc-9a35-58d3daaa4c15', // Skyline Pool Escape at Level 47 – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'fa3053fc-4598-431a-878c-87b4857e2d44', // Kanpai Hours – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'b4195768-be79-40c4-8a52-18c686185475', // Al Waraa Lake (Masfut) – mały staw z drzewami, a dostawał wielką betonową zaporę w górach (dam-1) – tester A 30.11
+  'b645768d-cc7d-4118-a870-6efcd0f88b54', // Archaeology of the UAE Conference 2026 – konferencja w sali muzeum, a dostawała uliczkę starej wioski (nocna kontrola 30.11)
+  '386f4e3c-509c-49e2-86e4-4b7e8f860f6b', // DYSTINCT1 New Year's Eve Concert at MOTN Festival – koncert na festiwalu, a dostawał stół sylwestrowy (nocna kontrola 30.11)
 ]);
