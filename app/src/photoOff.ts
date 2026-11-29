@@ -3,6 +3,9 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  'a2c0488f-a8ee-4042-aa65-a1b1fa84f67a', // Mushrif Mountain Bike Trail – trasa rowerowa MTB, a dostawała bieg górski (kontrola 29.11)
+  '8d0dc0a1-e975-42c2-991b-2959a468c0f0', // Adventure Pass – rafting / park linowy, a dostawał basen z leżakami (kontrola 29.11)
+  'b0b05d58-0931-42e6-9e1f-fb2ac0419d99', // Adult Adventure Pass – rafting / park linowy, a dostawał basen z leżakami (kontrola 29.11)
   'e4c3816a-f278-4aad-915c-a5bb0ff762b7', // Orange Wheels – sala zabaw, a dostawała zdjęcie tańca (przegląd 26.11)
   '8f9d6d1c-82fb-434e-8665-291eefc4bec3', // Al Ain Adventure – park raftingu, a dostawał widok góry
   '35eb6532-27ab-47ad-abe4-edd5957234bd', // Storytelling Tours – oprowadzanie po muzeum, a dostawało scenę teatru
