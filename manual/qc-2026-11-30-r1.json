@@ -1,0 +1,288 @@
+{
+ "note": "QC night 1 (30.11.2026): duplicates rejected (Bluewaters Ayala, Birds of Mind, Anyma, J.Lo after-race), set menu / enrolment programmes / package buffet rejected; dates, times, prices and descriptions corrected against official pages",
+ "reject_event_ids": [
+  "8c49b7c1-04b5-4ef5-8870-b106c9a412df",
+  "88900a21-ec57-4d44-8bc6-81392202c25f",
+  "ed72007b-15d0-4896-a264-e78cfd251250",
+  "0deb16bd-4f4e-4dd1-9c61-da854ff08e14",
+  "85bf1c35-041f-4e08-9568-fb0cd9ea8120",
+  "27914c38-cd40-47e9-be7d-8ece5fabe415",
+  "7f2f3e15-2409-47b1-aff4-7f5272d5dd1e",
+  "71075383-4f70-43f9-b400-6a68ca8ad279"
+ ],
+ "update_event_ids": [
+  {
+   "id": "5bb54907-6ded-49d7-b40a-9de4fe04ba1b",
+   "set": {
+    "title": "Mother of the Nation Festival – Al Dhafra",
+    "venue": "Al Mugheirah Bay, Al Dhafra",
+    "description": "The Al Dhafra edition of the MOTN winter festival at Al Mugheirah Bay, with rides, immersive adventures, global food, live music, entertainment and shopping. The Al Ain edition at Al Jahili Park is listed separately."
+   }
+  },
+  {
+   "id": "5430c46d-786b-4640-831b-99d6be625050",
+   "set": {
+    "start_date": "2026-12-11",
+    "end_date": "2027-01-29",
+    "description": "Friday-night jazz and Latin music at Flashback Speakeasy Bar & Lounge: live duo Anabel & Alejandro open with soulful jazz and move on to Latin rhythms. Every Friday 21:30 to midnight; the ticket includes three house beverages. 21+."
+   }
+  },
+  {
+   "id": "3e309bca-b28d-4cd2-afd7-f32676a7a7a7",
+   "set": {
+    "end_time": "21:00:00",
+    "description": "Two-day bar and beverage show at Madinat Jumeirah with 100+ international and regional exhibitors, expert-led seminars and tasting sessions. Open 12:00 to 21:00 on both days."
+   }
+  },
+  {
+   "id": "5f0d4037-6820-4cb8-8cae-98d4358b8469",
+   "set": {
+    "description": "Three days of Eid Al Etihad celebrations at Bluewaters: traditional Ayala and Harbiya performances on 1–3 December from 16:00 to 21:30, and drone shows on 2 and 3 December at 20:00 and 22:00."
+   }
+  },
+  {
+   "id": "8451e674-5520-4947-ad97-37fe63e213cf",
+   "set": {
+    "price_text": "From AED 25 (adult AED 35, family of four AED 100)"
+   }
+  },
+  {
+   "id": "33413af4-72ec-49b4-a2b3-439870f56199",
+   "set": {
+    "price_text": "Sold out"
+   }
+  },
+  {
+   "id": "59bf7033-a109-4ebd-97e4-9e44ef926471",
+   "set": {
+    "is_free": false,
+    "price_text": "Included with park ticket (AED 25 for UAE residents on 2 December)"
+   }
+  },
+  {
+   "id": "5defc02a-3779-456c-88cc-517344f33bc1",
+   "set": {
+    "start_time": "22:30:00",
+    "description": "A live concert by Rashed Al Majed at Coca-Cola Arena, with the Arabic singer known for poetic lyrics and emotionally rich songs from nearly 40 albums. Doors open at 20:30, show at 22:30."
+   }
+  },
+  {
+   "id": "87224852-48fa-4d47-9bcc-14d7112f4ce1",
+   "set": {
+    "price_text": "From AED 50",
+    "description": "A concert celebrating five decades of music by composer Ouseppachan, with singers Vijay Yesudas and Nithya Mammen and an ensemble of performers. Doors open at 16:00, show at 18:00."
+   }
+  },
+  {
+   "id": "16c7d6a5-b7bc-48be-978f-abfba96c053b",
+   "set": {
+    "description": "A festive stage show in English at Theatre by QE2, performed at 2pm on 28 November and 5, 6 and 12 December."
+   }
+  },
+  {
+   "id": "5ab50f2b-4c7a-486e-bc52-2f9c3e64591f",
+   "set": {
+    "venue": "Sheikh Mohammed bin Saud bin Saqr Al Qasimi Village, Al Rams",
+    "description": "National Day celebration in Al Rams from 4:00 PM: folk arts inspired by Ras Al Khaimah's sea and mountain heritage, and traditional Emirati cuisine."
+   }
+  },
+  {
+   "id": "6d32917f-240a-4ecb-b3af-a0f1044b2f63",
+   "set": {
+    "description": "Traditional Al Ayala and Al Harbiya performances at Al Qasba for Eid Al Etihad, 1–4 December, at 17:05, 18:25 and 20:30. Part of the Sharjah-wide Eid Al Etihad celebrations."
+   }
+  },
+  {
+   "id": "6b338ba3-2992-4091-8bf2-59984a0a77d7",
+   "set": {
+    "end_date": "2027-03-31",
+    "venue": "Deerfields Mall (Garden Area), Al Bahia",
+    "description": "Deerfields Mall's outdoor winter season in the Garden Area: food stalls, cafés, an outdoor cinema and inflatable attractions for children. Runs until 31 March 2027."
+   }
+  },
+  {
+   "id": "1f4c18ca-f89a-4069-8139-ad184f3f7b93",
+   "set": {
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "description": "A 60-minute equestrian performance at Abu Dhabi Royal Equestrian Arts on Al Jubail Island, with horses and riders performing to an original score. Gates open at 18:00, show at 19:00. The next show is on Saturday 9 January at 18:00."
+   }
+  },
+  {
+   "id": "e1400cc7-268c-4360-ad2a-c7681c2076fa",
+   "set": {
+    "start_time": "19:30:00",
+    "description": "Grammy-winning Senegalese singer Youssou N'Dour and his band Le Super Étoile de Dakar play mbalax mixed with Cuban rumba, hip-hop, jazz and soul at The Red Theater. Opening act: Lewah Maritime Ensemble."
+   }
+  },
+  {
+   "id": "18f6bf53-c3ed-4043-9c1a-be7db8fd8e9f",
+   "set": {
+    "start_time": "20:00:00",
+    "end_time": "23:00:00",
+    "venue": "Raffles Hotel, Wafi City",
+    "description": "An intimate 22-seat fine dining experience by Chef Nimish Bhatia: 13 or 19-course tasting menus through India's culinary heritage, with tableside presentations. Daily 20:00 to 23:00; 13 courses AED 799, 19 courses AED 1,099."
+   }
+  },
+  {
+   "id": "50113f46-697d-4e7d-a51b-34c859389db7",
+   "set": {
+    "title": "Pluma Circus Show",
+    "end_date": "2026-12-20",
+    "category": "family",
+    "description": "A modern circus show in a tent at Dubai Festival City Mall: the story of a young girl who wants to fly, told through trapeze and aerial acts with a soundtrack and 3D projections. Shows Thursday 19:00, Friday and Saturday 17:00 and 20:00, Sunday 16:00 and 19:00."
+   }
+  },
+  {
+   "id": "877d7b78-b10e-4bd4-9f43-201b1639b8bd",
+   "set": {
+    "description": "Gentle yoga and Pilates beside the horses at Crystalline Equine, Thursdays and Saturdays 9:00 to 10:00. Ground-based, no riding; mats, tea and coffee are included. Small groups of up to 15."
+   }
+  },
+  {
+   "id": "176b7ffb-f2dc-4df0-8b44-c839b757663f",
+   "set": {
+    "description": "A panel discussion at Hisn Khorfakkan on the adornment of Emirati women in past times, their jewellery and accessories, and the goldsmith's craft."
+   }
+  },
+  {
+   "id": "715fbe2c-d0aa-4da6-a9d8-b3edc0996d69",
+   "set": {
+    "description": "An exhibition of 165 photographs and archival documents from the collection of the Ruler of Sharjah, showing how photography recorded the history and culture of the Gulf. Saturday to Thursday 9:00 to 21:00, Friday 16:00 to 21:00."
+   }
+  },
+  {
+   "id": "1f53274e-6ccf-4f40-807c-bf405bd0e436",
+   "set": {
+    "start_time": "07:30:00",
+    "description": "A road cycling race in Umm Al Quwain under the patronage of the Presidential Guard, with 54 km and 36 km categories. Start at 7:30 AM; registration closes on 2 December."
+   }
+  },
+  {
+   "id": "7311686c-af14-413f-b937-1663f22dc3f9",
+   "set": {
+    "title": "Hudayriyat Women's Cycling Series – Final Race",
+    "start_date": "2026-12-06",
+    "end_date": "2026-12-06",
+    "price_text": "From AED 65",
+    "description": "The fourth and final race day of the women's cycling series at Hudayriyat Cycling Track. Competitive race starts at 06:45; non-competitive community rides of 10 km and 20 km start at 08:15. Community entry AED 65, competitive AED 105."
+   }
+  },
+  {
+   "id": "b8248f0f-db56-4129-803e-91ffc69f0135",
+   "set": {
+    "price_text": "Free",
+    "end_time": "21:00:00"
+   }
+  },
+  {
+   "id": "9a82760b-db8c-49bb-8336-5973f4f4ba6d",
+   "set": {
+    "is_free": false,
+    "price_text": null
+   }
+  },
+  {
+   "id": "40af3235-5a2e-4445-a255-427e9e542a9c",
+   "set": {
+    "description": "The Union Parade at Sheikh Zayed Festival in Al Wathba on Monday 7 December 2026."
+   }
+  },
+  {
+   "id": "39055a65-a002-46cc-8405-4cb6a608a585",
+   "set": {
+    "price_text": "AED 524"
+   }
+  },
+  {
+   "id": "83597b9b-a007-4a69-9f0c-663f724a4e48",
+   "set": {
+    "price_text": "From AED 300"
+   }
+  },
+  {
+   "id": "7cfad5c2-953a-425b-81ac-2a4209f3da23",
+   "set": {
+    "price_text": "From AED 180"
+   }
+  },
+  {
+   "id": "3e1dd749-5e11-4092-a0ea-7f5c2f08e36d",
+   "set": {
+    "price_text": "From AED 10"
+   }
+  },
+  {
+   "id": "904f7733-e889-4626-b138-e6d76eea55a2",
+   "set": {
+    "price_text": "From AED 15"
+   }
+  },
+  {
+   "id": "6b0307b5-17e7-4f3e-8805-93dc0b551424",
+   "set": {
+    "price_text": "From AED 359"
+   }
+  },
+  {
+   "id": "0686576c-ad94-493b-b26a-2e34cdcd3e04",
+   "set": {
+    "price_text": "From AED 375 (soft package)"
+   }
+  },
+  {
+   "id": "338df020-12be-441d-a923-387b59b39b13",
+   "set": {
+    "price_text": "From AED 75"
+   }
+  },
+  {
+   "id": "68501f40-bb1f-49ea-8a28-ea8f7c9bb152",
+   "set": {
+    "price_text": "AED 249"
+   }
+  },
+  {
+   "id": "50abccb0-baa6-4438-8a39-2b648d2e8071",
+   "set": {
+    "venue": "WH 3, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "31672408-12c2-46e2-adf6-ddffb0a24b83",
+   "set": {
+    "venue": "WH 10, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "657af6b3-3fff-4862-8c63-515e4b9df8b8",
+   "set": {
+    "venue": "Studio 9, WH 51, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "4cb11f58-570b-482e-a114-1b8958d39569",
+   "set": {
+    "venue": "WH 84, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "1b384d60-d1fb-4fb9-af30-5b29f942749e",
+   "set": {
+    "venue": "WH 17, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "5e709d3c-f076-4547-982e-2c824d2f1e5f",
+   "set": {
+    "venue": "WH 11, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "6dc0f4f6-5cf5-4c2e-922e-27d1576c9134",
+   "set": {
+    "venue": "1x1 Art Gallery, Alserkal Avenue"
+   }
+  }
+ ]
+}
