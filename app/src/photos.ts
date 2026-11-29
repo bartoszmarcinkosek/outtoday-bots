@@ -96,6 +96,7 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.pubfood ??= [...new Set(pick('happy_hour', /^happy_hour-7$/))];   // piwo i skrzydełka w pubie: wings, burgery, slidery
   F.seafood ??= [...new Set(pick('dinner', /^dinner-3$/))];          // owoce morza na tarasie
   F.brunch_asian ??= [...new Set(pick('brunch', /^brunch-10$/))];
+  F.cropfarm_plants ??= [...new Set(pick('cropfarm', /^cropfarm-1$/))];  // szklarnia z grządkami
   F.brunch_seafood ??= [...new Set(pick('brunch', /^brunch-(1|3)$/))];  // bufety z owocami morza (kontrola 29.11)    // azjatycki brunch (dim sum)
   // tester B 28.11: Mixology Class (Ritz-Carlton) dostawała biuro z laptopami (classes-2) – lekcja drinków = bar z koktajlami
   F.day_pass_desert ??= [...new Set(pick('day_pass', /^day_pass-8$/))]; // basen wśród wydm
@@ -757,7 +758,7 @@ function allowed(f: number, item: Item, text: string): boolean {
   // pchli targ / targ rolniczy to dzień: bez godziny wieczornej nie dostaje nocnego targu z lampionami (Dubai Flea Market – tester B 29.11)
   if (NIGHT.has(n) && /\bflea\b|car ?boot|farmers'? market/i.test(text) && !/(1[6-9]|2\d):\d{2}/.test(item.whenFull ?? item.when ?? '')) return false;
   // kontrola 29.11: posiłek w dzień (Christmas Day Brunch, New Year's Day Lunch) bez godziny dostawał nocną choinkę / kolację przy księżycu
-  if (NIGHT.has(n) && /\b(brunch|lunch|breakfast|christmas day|new year'?s day)\b/i.test(item.rawTitle ?? item.title) && !/night|evening|\beve\b|after ?dark|late|sundown|sunset/i.test(item.rawTitle ?? item.title)) return false;
+  if (NIGHT.has(n) && /\b(brunch|lunch|breakfast|christmas day|new year'?s day)\b/i.test(item.rawTitle ?? item.title) && !/night|evening|\beve\b|after|party|late|sundown|sunset/i.test(item.rawTitle ?? item.title)) return false;
   if (NIGHT.has(n)) {
     const t = /(\d{1,2}):\d{2}/.exec(item.whenFull ?? item.when ?? '');
     if (t && Number(t[1]) >= 6 && Number(t[1]) < 16) return false;
@@ -978,7 +979,7 @@ export function photoPoolFor(item: Item): number[] {
 
 const PLACE_ACTIVITY: [RegExp, string][] = [
   [/board games?|game cafe|\bkefi\b/i, 'boardgames'],
-  [/quiz room/i, 'quiz'],
+  // Quiz Room (gra w pokoju z teleturniejem, rodziny) – nie quiz w pubie z piwem (kontrola 29.11): ikonka
   [/^(?!hili)(.*fun ?city)|funworks|adventure zone|madcap|oli ?oli|splash 'n' party|play ?(area|zone|land)|soft play/i, 'kids'],
   [/^snow abu dhabi|snow cinema|ski dubai/i, 'snow'],
   [/aquarium/i, 'aquarium'],
@@ -989,7 +990,8 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
   [/bungee/i, 'bungee'],
   [/trampoline|bounce|flip ?out|air maniax/i, 'trampoline'],
   [/ice rink/i, 'ice_rink'],
-  [/strawberry farm|organic farm|mazaraa|flower farm|cactus farm|bee garden/i, 'cropfarm'],
+  [/flower farm|cactus farm|strawberry farm/i, 'cropfarm_plants'],  // uprawy, nie kozy i kury (UAE Flower Farm dostawał zagrodę – kontrola 29.11)
+  [/organic farm|mazaraa|bee garden/i, 'cropfarm'],
   [/infinity des lumi|theatre of digital art|\btoda\b|arte museum|aya universe/i, 'immersive'],
   [/^(?!.*(hanging|dolphin|safari|adventure|fun|theme|water|aqua|national park|mountain))(.*\bpark\b|.*gardens?\b)/i, 'parks'],
   [/cycle track|bike trail|cycling/i, 'cycling'],
