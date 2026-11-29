@@ -328,3 +328,37 @@ xmas-33 | prawdziwe zdjęcie: choinka z pomarańczowymi bombkami i misiami w hot
 xmas-34 | prawdziwe zdjęcie: oświetlona choinka nocą na piasku, palma z lampkami, słupki z czerwoną taśmą
 xmas-35 | prawdziwe zdjęcie: choinka z wielkich bombek w złotym atrium hotelu z balkonami
 xmas-5 | prawdziwe zdjęcie: choinka ze srebrno-złotymi bombkami w hotelowym lobby, dziadek do orzechów, prezenty
+brunch-11 | nocny bufet brunchowy w eleganckiej sali, okna na panoramę z Burj Khalifą, koktajle na stoliku (tylko Dubaj, wieczór)
+camel-5 | żywy wielbłąd przywiązany do słupka na piasku w zagrodzie, girlanda żarówek, dzień
+candlelight-3 | pianista przy fortepianie wśród setek świec w sali z łukami
+candlelight-4 | skrzypek i wiolonczelistka wśród świec, publiczność od tyłu
+comedy-3 | komik z mikrofonem przy ceglanej ścianie, widownia przy stolikach ze świecami
+cricket-3 | rzucający (bowler) w niebieskim stroju na stadionie nocą, pełne trybuny
+cricket-4 | stadion krykietowy w dzień, zadaszone trybuny, mecz na boisku
+culture-4 | jasna biała galeria sztuki, duże obrazy abstrakcyjne, kilku zwiedzających
+dinner-11 | kuchnia azjatycka: ramen, dim sum, zielone curry, makaron stir-fry na drewnianym stole
+dj-2 | DJ przy konsoli od tyłu, tłum w fioletowych światłach, nocna panorama miasta z wieżowcami
+kids-3 | troje dzieci w okularach ochronnych przy eksperymencie chemicznym (pieniąca się kolba), laboratorium
+lm_al_fahidi-9 | prawdziwe zdjęcie: drzwi Coins Museum w Al Fahidi, kamienny mur, napis po arabsku i angielsku
+lm_expo_city-30 | prawdziwe zdjęcie: kopuła Al Wasl i budynek obok, pasiasty plac, dzień
+lm_louvre_in-12 | prawdziwe zdjęcie: schody nad wodą pod kopułą Luwru Abu Zabi, kilka osób, dzień
+lm_marina-34 | prawdziwe zdjęcie: wieżowce Dubai Marina, palma, jachty w kanale, dzień
+lm_p_al_hosn_grounds_and_house_of_artisans-1 | prawdziwe zdjęcie: dziedziniec Al Hosn z arkadami i palmami, szklane wieżowce Abu Zabi w tle, dzień
+lm_p_autodrome-2 | zdalne (Unsplash): samochody wyścigowe w poślizgu na zakręcie toru
+lm_p_dubai_desert_conservation_re-1 | prawdziwe zdjęcie: pustynia z palmą i akacjami, oryks w trawie, wydmy w tle
+lm_p_eastern_mangroves_boardwalk-2 | prawdziwe zdjęcie: zielone namorzyny nad wodą, czapla
+lm_p_emirates_park_zoo-1 | prawdziwe zdjęcie: dziecko karmi żyrafy przy wybiegu (twarz zamazana)
+lm_p_hili_archaeological_park-1 | prawdziwe zdjęcie: kamienny grobowiec Hili z płaskorzeźbami i wejściem
+lm_p_kite_beach_center-30 | prawdziwe zdjęcie: wejście do Kite Beach Center z drewnianym szyldem, chaty z liści palmowych, piasek
+lm_p_legoland-2 | prawdziwe zdjęcie: kolejka ze smokiem przy zamku LEGO, czerwono-biały namiot, dzień
+lm_qasr_al_watan-11 | zdalne (Unsplash): biały budynek z kopułą w dzień (Qasr Al Watan)
+lm_v_rove_marjan-30 | prawdziwe zdjęcie: zadaszony taras restauracji z fotelami i oliwkami, dzień
+museums-4 | ciemna gablota muzealna z glinianymi naczyniami w ciepłym świetle
+nightlife-2 | DJ na wielkiej scenie z kratownicą i laserami, tłum z rękami w górze
+nightlife-3 | impreza na drewnianym tarasie nad plażą o zachodzie, lampiony z wikliny, tańczący ludzie
+orchestra-2 | pusta sala koncertowa z czarnym fortepianem Steinway i organami
+quiz-2 | ludzie piszą odpowiedzi quizu przy drewnianych stolikach w pubie, piwo
+rally-3 | niebieski buggy (UTV) na wydmach, błękitne niebo
+theatre-3 | tancerka w fioletowej sukience z tiulem na scenie, kula dyskotekowa, kolorowe światła
+xmas-31 | prawdziwe zdjęcie: panettone na desce przy świątecznym bufecie, choinka w tle (posiłek)
+xmas-32 | prawdziwe zdjęcie: choinka ze srebrno-złotymi bombkami i stos prezentów w hotelowym lobby

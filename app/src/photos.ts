@@ -508,7 +508,7 @@ const RULES: [RegExp, string][] = [
   [/light village|light festival|festival of lights|lantern festival/i, 'lightfest'],  // instalacje świetlne (The Light Village) – ikonka do czasu zdjęcia (kontrola 29.11)
   [/(f1|grand prix|race) (weekend )?(after-?)?party|house movement/i, 'dj'],  // impreza w weekend F1 to impreza, nie bolid (kontrola 29.11)
   [/grand prix|formula|\bf1\b|motor|karting|kartdrome|autodrome|driving experience/i, 'motorsport'],
-  [/\bcamels?\b/i, 'camel'],
+  [/^(?![\s\S]*(exhibition|museum))[\s\S]*\bcamels?\b/i, 'camel'],  // wystawa o wielbłądach w muzeum ≠ żywy wielbłąd na uwięzi (Tracks Through Time, ZNM – tester B 30.11)
   [/karaoke/i, 'night_out'],
   [/\bquiz\b/i, 'quiz'],
   [/\bbooks?\b|warraqeen|book (club|fair|launch|presentation|market)|library|reading|poetry/i, 'books'],
@@ -555,6 +555,7 @@ const RULES: [RegExp, string][] = [
   // na samym końcu, tylko gdy nic innego nie pasuje (koncert na plaży to koncert)
   // farma pereł i rejsy łodzią mają własne zdjęcia (albo ikonkę) – nie gaj palmowy
   [/pearl (farm|diving|journey)|\bpearls?\b.*\b(farm|tour|trip)/i, 'pearl'],
+  [/speed ?boat|yellow ?boats?|\brib (tour|ride|boat)/i, 'speedboat'],  // szybka łódź (The Yellow Boats) ≠ dhow pod klifami Musandam (tester B 30.11)
   [/\babra\b|\bdhow\b|boat (ride|trip|tour|cruise)|creek cruise|ferry/i, 'boat'],
   [/oasis/i, 'farm'],          // zdjęcie 'farm' to gaj palmowy z falajem = oaza
   [/\bfarm\b/i, 'cropfarm'],  // prawdziwa farma: szklarnie, grządki, zwierzęta
@@ -604,7 +605,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
+const NO_FALLBACK = new Set(['speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -657,6 +658,8 @@ const ONLY_IF = new Map<string, RegExp>([
   ...['staycation-1', 'staycation-2', 'staycation-5'].map((n) => [n, /^(?![\s\S]*(urban|city getaway|downtown))/i] as [string, RegExp]),  // widok na morze nie dla hotelu w centrum
   ['boardgames-1', /^(?![\s\S]*chess)/i], ['boardgames-2', /^(?![\s\S]*chess)/i],
   // 29.11 (Bartosz): plaże z AI wyglądające na Karaiby/Florydę/Morze Śródziemne – to nie ZEA; zdjęcie obrócone o 90°
+  // tester B 30.11: abra przy wieżach wiatrowych tylko dla abry/zatoki; dhow pod klifami tylko dla dhow/rejsu (Abra w RAK Creek i speedboat na Yas dostawały Musandam)
+  ['boat-1', /abra|creek|heritage|wind ?tower/i], ['boat-2', /dhow|musandam|khasab|cruise|sail|fjord/i],
   ['beaches-1', /(?!)/],
   ['beaches-3', /(?!)/],
   ['beaches-4', /(?!)/],
@@ -743,6 +746,9 @@ const ONLY_IF = new Map<string, RegExp>([
 
 // Zdjęcia z wieżowcami w ogólnej puli: tylko w miastach z wieżowcami (Ain Al Madhab Gardens w Fudżajrze dostawał park z wieżowcami – tester 27.11)
 const TOWERS = new Set(['Dubai', 'Abu Dhabi', 'Sharjah']);
+// Zdjęcia z górami w tle: tylko emiraty z górami albo miejsca na wschodnim wybrzeżu / w Hajar (Drift Beach Dubai i Ajman Corniche dostawały plażę z górami – tester B 30.11)
+const MOUNTAIN_FILES = new Set(['beaches-7']);
+const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
 const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
@@ -801,9 +807,14 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   const re = chosen ? undefined : ONLY_IF.get(n);  // chosen: plik wybrany ręcznie dla tego rodzaju miejsca (PLACE_TYPE)
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
+  if (MOUNTAIN_FILES.has(n) && !MOUNTAIN_CITIES.has(item.city) && !/khor ?fakkan|kalba|dibba|hatta|masfout|manama|hajar/i.test(text)) return false;
   // świąteczny event z kategorii jedzenie (Christmas Day at Nikki Beach): stół, nie choinka ani jarmark (tester A 27.11)
   // tester A 30.11: nowe prawdziwe zdjęcia choinek w lobby (xmas-5, xmas-30…35) trafiały do Christmas Day Brunch – posiłek dostaje tylko stół (xmas-1, xmas-2)
-  if (/^xmas-\d+$/.test(n) && n !== 'xmas-1' && n !== 'xmas-2' && item.catKey === 'food') return false;
+  // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
+  // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
+  const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-31'].includes(n)) return false;
+  if (n === 'xmas-31' && !meal) return false;
   return true;
 }
 

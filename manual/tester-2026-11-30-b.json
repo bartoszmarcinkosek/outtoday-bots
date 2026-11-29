@@ -1,0 +1,99 @@
+{
+ "note": "Tester B 30.11.2026: przegląd 140 kart (87 wydarzeń bez przeglądu w 7 dniach + 53 oferty/miejsca). Tytuły z kodem fazy turnieju, pakiet pobytu jako wydarzenie, event = oferta (Asado Domingo), Meetup jako free, opisy Candlelight, typ oferty, oferty bez potwierdzenia u lokalu.",
+ "update_event_ids": [
+  {
+   "id": "eba35a87-4959-4ced-b885-2cd53fe79b4e",
+   "set": {
+    "title": "DP World ILT20 Final",
+    "description": "The final of the DP World ILT20 cricket season at Dubai International Stadium, between the winners of the two qualifiers. The evening match starts at 18:30."
+   }
+  },
+  {
+   "id": "f700372f-e5ec-4a28-abe3-79bf6f84b4ad",
+   "set": {
+    "title": "DP World ILT20 Qualifier 1",
+    "description": "DP World ILT20 cricket: Qualifier 1 between the top two teams of the league stage, at Zayed Cricket Stadium in Abu Dhabi. The winner goes straight to the final."
+   }
+  },
+  {
+   "id": "cb7b36de-6d79-49f1-92d5-3dc7dc49e2e0",
+   "set": {
+    "title": "Bohemia Presents: Avangart Tabldot"
+   }
+  },
+  {
+   "id": "fd5383da-1d61-4cb5-ae50-a30e95fd48e7",
+   "set": {
+    "title": "Morning Book Programme: 'Stars Shine' by Nadia Hashemi (in Arabic)",
+    "is_free": false,
+    "description": "A morning Arabic-language reading and discussion of the book 'Stars Shine' by Nadia Hashemi, organised by the Multaqa Al Raweyat reading group at Al Safa Art & Design Library. Sign-up is on Meetup."
+   }
+  },
+  {
+   "id": "e2a18e3c-bd67-4fa8-80c1-59b6f241bf8e",
+   "set": {
+    "description": "A Candlelight concert by Fever at Emirates Palace Mandarin Oriental in Abu Dhabi: live musicians play arrangements of songs by Fairuz in a hall lit by hundreds of candles. Tickets from AED 245."
+   }
+  },
+  {
+   "id": "c7772950-3765-42ac-b36c-ab8f13ac405f",
+   "set": {
+    "description": "A Candlelight concert by Fever at Emirates Palace Mandarin Oriental in Abu Dhabi: live musicians play instrumental arrangements of Michael Jackson's hits in a hall lit by hundreds of candles. Tickets from AED 245."
+   }
+  },
+  {
+   "id": "c592ee13-cc7e-416a-8369-d0d44a543333",
+   "set": {
+    "description": "A Candlelight concert by Fever at Emirates Palace Mandarin Oriental in Abu Dhabi: live musicians play Christmas classics and carols in a hall lit by hundreds of candles. Tickets from AED 245."
+   }
+  },
+  {
+   "id": "fd01ef91-4dda-4a38-aa13-6378833719df",
+   "set": {
+    "description": "A Candlelight concert by Fever at Emirates Palace Mandarin Oriental in Abu Dhabi: live musicians play instrumental arrangements of hits by Queen and ABBA in a hall lit by hundreds of candles. Tickets from AED 245."
+   }
+  },
+  {
+   "id": "c719799e-acf5-4c9e-832c-034f22b80a07",
+   "set": {
+    "description": "Christmas tree lighting at The WB Abu Dhabi on Yas Island, opening the hotel's festive season. Free entry."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "f808c8cb-7db5-47b9-a70b-b36c9a3e8102",
+  "e19bfc34-2b79-43e9-801a-53b2c77c2248"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "c5c3bc6f-d9dc-4d38-b998-c924d408c4b3",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "c270293c-0f45-4409-895e-acc1c074c8d6",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "cad49a3a-a126-4082-928c-89d5f9320d40",
+   "set": {
+    "details": "Saturday brunch at McCafferty's Irish Pub, Hilton Abu Dhabi Yas Island, from 1 PM, with a soft-drinks or a house-drinks package."
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "c51fba5a-fe65-4467-9a33-c29be628bc19",
+  "cdca53c4-5429-4db4-8768-cdfa1a60ab7b"
+ ],
+ "update_place_ids": [
+  {
+   "id": "cd13eb94-4b5e-497d-9de4-9f6b9bc92888",
+   "set": {
+    "description": "The art gallery of NYU Abu Dhabi on Saadiyat Island, showing free exhibitions of contemporary art from the region and beyond."
+   }
+  }
+ ]
+}

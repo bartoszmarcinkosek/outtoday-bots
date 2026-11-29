@@ -246,6 +246,12 @@ for e in {x["id"]: x for x in events}.values():
     # separator „|” albo „\” w tytule (Alserkal „Faris Alshafar | Everybody…”, „Saturday Run \ Al Heera Beach” – tester B 27.11.2026)
     if re.search(r"\s[|\\]\s|\s[|\\]|[|\\]\s", e["title"]):
         out("FAIL", "event", e["id"], e["title"], "separator „|” lub „\\” w tytule – wstaw „ – ”")
+    # kod fazy turnieju zamiast nazwy („Final: Winner of Q1 v Winner of Q2”, „Qualifier 1: Seed 1 vs Seed 2”) – tester B 30.11.2026
+    if re.search(r"\bwinner of (q|sf|qf|match)\s?\d|\bseed \d+ vs\.? seed \d+|\bloser of (q|match)\s?\d", e["title"], re.I):
+        out("WARN", "event", e["id"], e["title"], "tytuł z kodem fazy turnieju – wpisz nazwę turnieju (np. „DP World ILT20 Final”)")
+    # pakiet pobytu w hotelu jako wydarzenie („National Day Stay with …”) – tester B 30.11.2026
+    if re.search(r"\b(stay|staycation|room package|night stay)\b", e["title"], re.I) and re.search(r"\bbook (a|your) stay|\bper night\b|\broom\b", e.get("description") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "pakiet pobytu w hotelu – to oferta (staycation), nie wydarzenie")
     # godzina w tytule („Board game night …, 6 PM”) – godzina należy do pola start_time (tester B 27.11.2026)
     if re.search(r",?\s\d{1,2}(:\d{2})?\s?(am|pm)\s*$", e["title"], re.I):
         out("WARN", "event", e["id"], e["title"], "godzina w tytule – przenieś do start_time")
