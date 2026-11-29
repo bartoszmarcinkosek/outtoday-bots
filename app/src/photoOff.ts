@@ -39,4 +39,13 @@ export const PHOTO_OFF = new Set<string>([
   'c5ebfc86-5c0e-4e6e-bff6-f7a645c15af0', // The Ripe Market at Abu Dhabi Grand Prix – stragany z rękodziełem, a dostawał bolid F1 na torze (tester B 29.11)
   '8b62547c-9901-4a2a-b7e5-03c3f4e43843', // Sound Bath & Manifestation Bonfire – wieczór przy ognisku w stajni, a dostawał jogę na plaży o wschodzie (tester B 29.11)
   'e1ef4108-d4ce-4a86-aadc-5df16bb3e96e', // Hala Mohanlal – The Complete Lalettan Show – dostawał harbiyę (folklor emiracki)
+  '10fbc772-0bb4-4c0c-83ad-1cbc795d5727', // Family Sundays at the Jameel: Artist Rooms and Worlds – AI 2026-11-29: Science lab experiment doesn't fit a family art session at an arts centre. (było kids-3)
+  '5ddebc7d-0e91-4c7a-94e4-08c2843c6e0b', // Tulip Installation for Eid Al Etihad – AI 2026-11-29: Night scene for a late-afternoon tulip installation; no tulips or daytime setting. (było festivals-1)
+  '8bdf228a-77ea-4b0a-b9be-a0318b43b137', // SOPM Winter Music Camp – AI 2026-11-29: Science experiment photo for a music camp; wrong kind of activity. (było kids-3)
+  '6e59028c-fcb7-4638-9b76-717e02cc9506', // UAE Flower Farm – AI 2026-11-29: Shows a vegetable crop farm in desert, not a mountain flower farm with blooms. (było cropfarm-1)
+  '70f9ea87-dde6-4bfa-a7eb-3561bfa77457', // Co Chocolat Factory & Cafe – AI 2026-11-29: Pasta-making class, not chocolate factory; wrong kind of thing. (było cooking-1)
+  '6a28e660-b89a-4d0a-8b09-4efa4203d979', // Lunch Set Menu – AI 2026-11-29: Shows Levantine mezze and a seaside town, not modern Asian dishes or Burj Khalifa views. (było lunch-6)
+  '81b8af65-8340-4a26-a8a2-efc817cf4e81', // Sundown at Turtle Bay – AI 2026-11-29: Shows nachos, but the deal is for sushi rolls, so the cuisine is wrong. (było happy_hour-9)
+  'd1033c8e-ee94-4e12-8097-08827a46c465', // December Ladies' Happy Hours – free shisha for ladies – AI 2026-11-29: Ladies-only shisha deal shows a man and sushi dining, not shisha. (było ladies_night-8)
+  'fc0bb7f1-ef8c-4f68-9190-693bf2483e79', // Papas Ladies' Night – AI 2026-11-29: Ladies-only Italian night, but photo shows a man and sushi. (było ladies_night-8)
 ]);

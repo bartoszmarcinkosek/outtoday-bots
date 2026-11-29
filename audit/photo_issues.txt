@@ -31,3 +31,12 @@
 2026-11-29 | event | 2fefe0a3-7968-46d7-b177-c78edd0b8c0e | Qatar Grand Prix Race Weekend Live Screening | got cinema_indoor-1 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
 2026-11-29 | event | 51b120e0-c941-4b97-ba1c-6e32d0bf2bd2 | Arsenal vs Manchester City Live Screening at Buffalo Wings & Rings | got cinema_indoor-2 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
 2026-11-29 | event | f1e39f95-473c-44c7-b8a2-75ae45f1c049 | Nations Championship Rugby Final Screening | got cinema_indoor-2 | should show a sports bar with a match on screens (rule sportscreen in photos.ts)
+2026-11-29 | event | 10fbc772-0bb4-4c0c-83ad-1cbc795d5727 | Family Sundays at the Jameel: Artist Rooms and Worlds | got kids-3 | AI: Science lab experiment doesn't fit a family art session at an arts centre.
+2026-11-29 | event | 5ddebc7d-0e91-4c7a-94e4-08c2843c6e0b | Tulip Installation for Eid Al Etihad | got festivals-1 | AI: Night scene for a late-afternoon tulip installation; no tulips or daytime setting.
+2026-11-29 | event | 8bdf228a-77ea-4b0a-b9be-a0318b43b137 | SOPM Winter Music Camp | got kids-3 | AI: Science experiment photo for a music camp; wrong kind of activity.
+2026-11-29 | place | 6e59028c-fcb7-4638-9b76-717e02cc9506 | UAE Flower Farm | got cropfarm-1 | AI: Shows a vegetable crop farm in desert, not a mountain flower farm with blooms.
+2026-11-29 | place | 70f9ea87-dde6-4bfa-a7eb-3561bfa77457 | Co Chocolat Factory & Cafe | got cooking-1 | AI: Pasta-making class, not chocolate factory; wrong kind of thing.
+2026-11-29 | deal | 6a28e660-b89a-4d0a-8b09-4efa4203d979 | Lunch Set Menu | got lunch-6 | AI: Shows Levantine mezze and a seaside town, not modern Asian dishes or Burj Khalifa views.
+2026-11-29 | deal | 81b8af65-8340-4a26-a8a2-efc817cf4e81 | Sundown at Turtle Bay | got happy_hour-9 | AI: Shows nachos, but the deal is for sushi rolls, so the cuisine is wrong.
+2026-11-29 | deal | d1033c8e-ee94-4e12-8097-08827a46c465 | December Ladies' Happy Hours – free shisha for ladies | got ladies_night-8 | AI: Ladies-only shisha deal shows a man and sushi dining, not shisha.
+2026-11-29 | deal | fc0bb7f1-ef8c-4f68-9190-693bf2483e79 | Papas Ladies' Night | got ladies_night-8 | AI: Ladies-only Italian night, but photo shows a man and sushi.
