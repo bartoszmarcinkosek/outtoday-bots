@@ -29,4 +29,5 @@ jobs:
       - name: Photo audit
         env:
           DAYS: ${{ inputs.days }}
+          POOL: "1"
         run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts

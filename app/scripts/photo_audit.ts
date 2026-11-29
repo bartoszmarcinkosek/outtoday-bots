@@ -1,7 +1,7 @@
 // Kontrola zdjęć (darmowa, tylko odczyt): dla każdej karty wypisuje, jakie zdjęcie dostaje w apce.
 // Linie: PA|rodzaj|id|miasto|kategoria|zdjęcie|tytuł|miejsce   oraz   PC|zdjęcie|ile kart   (zdjęcie "-" = ikonka)
 import { buildItems } from '../src/logic';
-import { photoFor } from '../src/photos';
+import { photoFor, photoPoolFor } from '../src/photos';
 import { PHOTO_NAMES } from '../src/photos.gen';
 import { SUPABASE_KEY, SUPABASE_URL } from '../src/config';
 
@@ -38,6 +38,8 @@ const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' 
     const name = nameOf(p);
     count[name] = (count[name] ?? 0) + 1;
     const row: any = i.event ?? i.deal ?? i.place ?? {};
+    // PP|rodzaj|id|cała pula zdjęć karty (do kontroli: każde z nich może się pokazać)
+    if (process.env.POOL) console.log(`PP|${i.kind}|${row.id}|${photoPoolFor(i).map((f) => nameOf(f)).join(',')}`);
     if (!since || String(row.created_at ?? '') >= since) console.log(`PA|${i.kind}|${row.id}|${clean(row.city)}|${clean(i.catKey)}|${name}|${clean((i as any).rawTitle ?? i.title)}|${clean(i.where)}`);
   }
   for (const [k, n] of Object.entries(count).sort((a, b) => b[1] - a[1])) console.log(`PC|${k}|${n}`);

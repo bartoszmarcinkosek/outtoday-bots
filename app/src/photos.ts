@@ -871,18 +871,15 @@ const VENUE_PHOTO: [RegExp, string][] = [
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
 ];
 
-export function photoFor(item: Item, avoid?: number | null): number | null {
+/** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */
+export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
-  if (row?.id && PHOTO_OFF.has(String(row.id))) return null;
+  if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
   // Hotel z ofertą (day pass, happy hour…): prawdziwe zdjęcie tego hotelu, także dla ofert (zgłoszenie właściciela 28.11).
   const vtext = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.deal?.venue ?? ''} ${item.event?.venue ?? ''}`;
   for (const [re, key] of VENUE_PHOTO) {
     const vp = PHOTO_FILES[key];
-    if (re.test(vtext) && vp?.length && !wrongCity(key, item.city)) {
-      let j = hash(item.key) % vp.length;
-      if (vp.length > 1 && vp[j] === avoid) j = (j + 1) % vp.length;
-      return vp[j];
-    }
+    if (re.test(vtext) && vp?.length && !wrongCity(key, item.city)) return vp;
   }
   // + miejsce oferty: day pass w Telal Resort (Al Ain, puste „where”) tracił zdjęcie pustyni (tester B 28.11)
   const text = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
@@ -892,6 +889,11 @@ export function photoFor(item: Item, avoid?: number | null): number | null {
   if (item.kind === 'place' && STRICT_PLACE.has(item.catKey)) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
   // Nowe miejsce (jeszcze nieobejrzane w przeglądzie zdjęć): tylko zdjęcie tego konkretnego miejsca, inaczej ikonka (photoReview.ts).
   if (item.kind === 'place' && item.created && item.created > PHOTO_REVIEWED_AT) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
+  return p;
+}
+
+export function photoFor(item: Item, avoid?: number | null): number | null {
+  const p = photoPoolFor(item);
   if (!p.length) return null;
   let i = hash(item.key) % p.length;
   if (p.length > 1 && p[i] === avoid) i = (i + 1) % p.length;
