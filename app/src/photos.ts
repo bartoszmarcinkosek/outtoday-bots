@@ -617,6 +617,9 @@ const DISABLED = new Set([
   'happy_hour-3', 'happy_hour-4',
   // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
   // azjatycka uliczka w deszczu, Mikołaj w śniegu, meksykański taniec, sprzątanie plaży w kurtkach
+  // prawdziwe zdjęcia spoza ZEA albo słabe (przegląd 402 prawdziwych zdjęć 29.11): kort przy kościele w Anglii, paralotnia nad Europą, joga w Oregonie,
+  // basen w tropikach, kajak w lesie, golf w Tajlandii, szyld klubu z Nowego Orleanu; krzywy kadr, ciemne nocne plaże, powtórki
+  'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'golf-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
   'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
   // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
