@@ -538,12 +538,16 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
+const CITY_BY_NAME: Record<string, string> = { 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai' };
 const CITY_ONLY = new Map<number, string>([
   [PHOTO_FILES.running?.[1], 'Dubai'],  // running-2
   // bungee-1 to Dubai Marina z wieżowcami – nie dla Bungee at Yas Bay (Abu Zabi, tester B 28.11)
   ...(PHOTO_FILES.bungee ?? []).filter((f) => PHOTO_NAMES.get(f) === 'bungee-1').map((f) => [f, 'Dubai'] as [number, string]),
   // tennis-1: kort z Burj Khalifą w tle – tylko Dubaj (kontrola 28.11)
   ...(PHOTO_FILES.tennis ?? []).filter((f) => PHOTO_NAMES.get(f) === 'tennis-1').map((f) => [f, 'Dubai'] as [number, string]),
+  // widok jednego miasta w ogólnej puli – po nazwie pliku (Yas SkyDive Arena dostała skok nad Palmą – Bartosz 29.11)
+  ...Object.values(PHOTO_FILES as Record<string, number[]>).flat().filter((f) => CITY_BY_NAME[PHOTO_NAMES.get(f) ?? ''])
+    .map((f) => [f, CITY_BY_NAME[PHOTO_NAMES.get(f) ?? '']] as [number, string]),
 ].filter(([f]) => f != null) as [number, string][]);
 
 // Zdjęcia o bardzo konkretnej treści w ogólnej puli kategorii (oferty biorą zdjęcie z puli typu oferty):
