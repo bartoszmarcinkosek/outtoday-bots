@@ -1146,7 +1146,7 @@ function photoPoolStrict(item: Item): number[] {
     const tt = item.rawTitle ?? item.title;
     const kc = `${item.kind}:${item.catKey ?? ''}`;
     const fb = FALLBACK_TYPE.find(([re, kinds]) => re.test(tt) && kinds.test(kc));
-    if (fb) p = fb[2].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, text, true));
+    if (fb) p = fb[2].flatMap((nm) => /-\d+$/.test(nm) ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm) : [...(PHOTO_FILES[nm] ?? [])]).filter((f) => allowed(f, item, text, true));
   }
   return p;
 }
