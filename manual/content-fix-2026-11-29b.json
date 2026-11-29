@@ -1,0 +1,855 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2987faab-e28c-40da-bba5-02b6c32f7d72",
+   "set": {
+    "is_free": true
+   },
+   "note": "Experience the Thrill of Dragon Boating"
+  },
+  {
+   "table": "events",
+   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+   "set": {
+    "description": "New Year's Eve celebration at Burj Park, Downtown Dubai, on 31 December 2026."
+   },
+   "note": "Emaar NYE 2027 at Burj Park"
+  },
+  {
+   "table": "events",
+   "id": "0c6ca209-6402-471e-80bf-008e50d8cf71",
+   "set": {
+    "description": "A Bohemia Presents night at Bohemia Beach Club on FIVE Palm Jumeirah in Dubai, with DJs John Bowtie, Paul Svenson, Kori Hall and more. The lineup mixes melodic house, underground and Afro-house music for a Saturday night of dancing on the beachfront."
+   },
+   "note": "Bohemia Presents: John Bowtie, Paul Svenson, Kori Hall & mor"
+  },
+  {
+   "table": "events",
+   "id": "615a9348-5b73-4700-bfe5-fb4a0e6fe9fb",
+   "set": {
+    "description": "A fashion runway show at Palazzo Versace Dubai on 12 December 2026."
+   },
+   "note": "FP Runway Show at Palazzo Versace Dubai"
+  },
+  {
+   "table": "events",
+   "id": "3cf05b0e-e81e-4f72-9d40-8becaa3f565c",
+   "set": {
+    "description": "A school matinee performance of Face Aux Murs by Cie Hors Surface, presented at The Arts Center at NYU Abu Dhabi with support from Dance Reflections by Van Cleef and Arpels."
+   },
+   "note": "Face Aux Murs: Cie Hors Surface"
+  },
+  {
+   "table": "events",
+   "id": "3ceccc18-d3cf-446f-b9bd-48a80b1e0d09",
+   "set": {
+    "description": "A New Year's Eve dinner at villamoredubai, the Kempinski Palm Jumeirah restaurant, with an international buffet, live music and a midnight countdown. It is suitable for the whole family, and registration is required."
+   },
+   "note": "See out 2026 by the sea at villamoredubai (New Year's Eve)"
+  },
+  {
+   "table": "events",
+   "id": "5cfd7cac-bd9a-4520-9254-3d4b35bc1a62",
+   "set": {
+    "description": "Stargazing night to watch the Geminids meteor shower from Mleiha National Park, away from city lights. Booking is required before attending."
+   },
+   "note": "Geminids Meteor Shower Stargazing at Mleiha National Park"
+  },
+  {
+   "table": "events",
+   "id": "76a88dd2-88c3-4505-81cf-305daf050adb",
+   "set": {
+    "description": "Santa visits the Sharkeys lawn, followed by a Christmas brunch at Mozaique at Fujairah Rotana Resort & Spa on Christmas Day."
+   },
+   "note": "Santa on Sharkeys Lawn and Christmas Brunch"
+  },
+  {
+   "table": "events",
+   "id": "83927376-5c0b-4ce4-8de3-3955935a56d6",
+   "set": {
+    "description": "Andrea Bocelli performs live in concert at Etihad Arena on Yas Island, Abu Dhabi, as part of the Yasalam Classics series, marking his 30th anniversary. Doors open at 18:00."
+   },
+   "note": "Yasalam Classics: Andrea Bocelli"
+  },
+  {
+   "table": "events",
+   "id": "44239fcb-2ef4-4b66-98b5-fa4fcee95dbf",
+   "set": {
+    "venue": "Expo Al Dhaid"
+   },
+   "note": "Al Dhaid Agriculture Exhibition"
+  },
+  {
+   "table": "events",
+   "id": "5ccaba6d-f54c-4762-93a7-a2a4a90080b1",
+   "set": {
+    "description": "A beginner-friendly workshop introducing basic brush lettering strokes and pressure control, held at Bassam Freiha Art Foundation in Abu Dhabi."
+   },
+   "note": "Brush Lettering Workshop"
+  },
+  {
+   "table": "events",
+   "id": "bead78b6-e0b6-455c-8edc-a43d848e8525",
+   "set": {
+    "description": "A Havana-themed night at Tap & Grill with a tropical dress code. Advance booking is required."
+   },
+   "note": "A Night in Havana"
+  },
+  {
+   "table": "events",
+   "id": "5ca055ed-cbe4-48ed-88a6-e0861d03d7f8",
+   "set": {
+    "description": "Try Risograph printing, an eco-friendly hybrid of screen printing and photocopying, to make multilayered, colourful images at this Sharjah Art Foundation event. Runs 11–13 December 2026, 5:00pm–10:00pm, at Bait Obaid Al Shamsi."
+   },
+   "note": "RISO Station"
+  },
+  {
+   "table": "events",
+   "id": "8229077f-5ddc-4c1f-bca1-bf8f537bfbd8",
+   "set": {
+    "description": "A DIY postcard station at Bait Obaid Al Shamsi in Sharjah, running 11 to 13 December 2026 from 17:00 to 22:00."
+   },
+   "note": "DIY Postcard Station"
+  },
+  {
+   "table": "events",
+   "id": "2e760bdb-6e43-4f0e-984e-96b75b15d159",
+   "set": {
+    "description": "Final round of the Emirates Villages Run Series, starting and finishing at Al Shuwaib Family Park. Distances of 1.5 km (family), 5 km and 10 km, open to all ages."
+   },
+   "note": "Emirates Villages Run Series: Al Shuwaib (final)"
+  },
+  {
+   "table": "events",
+   "id": "59c2c474-8d2e-48bd-843f-7f62aae29485",
+   "set": {
+    "description": "South African DJ and producer Shimza brings Afro House and Afro Tech sets to the beachfront at Bohemia Beach Club, with Dubai Marina views."
+   },
+   "note": "Shimza DJ Night at Bohemia Beach Club"
+  },
+  {
+   "table": "events",
+   "id": "8f7789f8-27bb-4d7c-b983-e75cc6036a12",
+   "set": {
+    "description": "A New Year's Eve party at Surf Club in Dubai, with Blond:ish headlining the decks."
+   },
+   "note": "Blond:ish New Year's Eve at Surf Club"
+  },
+  {
+   "table": "events",
+   "id": "9a32b579-f94f-48e8-bd9e-91df955461de",
+   "set": {
+    "price_text": "Big Easy - Premium: AED 995 / Soft: AED 535; 261 Restaurant, Terrace & Lawn - Premium: AED 895 / Soft: AED 525"
+   },
+   "note": "Christmas Festive Lunch at The Els Club"
+  },
+  {
+   "table": "events",
+   "id": "cb7b36de-6d79-49f1-92d5-3dc7dc49e2e0",
+   "set": {
+    "description": "Electronic trio Avangart Tabldot perform at Bohemia Beach Club, FIVE Palm Jumeirah, on 19 December 2026 from 19:00."
+   },
+   "note": "Avangart Tabldot at Bohemia Presents"
+  },
+  {
+   "table": "events",
+   "id": "b86ad078-c75e-4893-ba66-6afb443ba06f",
+   "set": {
+    "description": "A Christmas Day Italian brunch at Bussola with starters, mains such as roast turkey and herb-roasted beef, and panettone to finish. Table booking is required."
+   },
+   "note": "Brunch di Natale"
+  },
+  {
+   "table": "events",
+   "id": "20d1b089-a977-4fb7-bb8d-edd612891a6d",
+   "set": {
+    "description": "Dutch DJ Lost Frequencies returns to Bohemia Beach Club on Palm Jumeirah in Dubai for a night on the beachfront."
+   },
+   "note": "Lost Frequencies at Bohemia Beach Club"
+  },
+  {
+   "table": "events",
+   "id": "2df6c2f9-543c-4d0e-b348-8786e20847a4",
+   "set": {
+    "description": "A festive Christmas Eve dinner buffet at Copthorne Hotel Dubai on 24 December, priced at AED 99 per person."
+   },
+   "note": "Christmas Eve Dinner Buffet"
+  },
+  {
+   "table": "events",
+   "id": "11032540-304b-4cb6-b77a-3d9c4f215843",
+   "set": {
+    "description": "A family Christmas Day lunch with Santa at Palm Tree Court in Jumeirah Golf Estates, running from 12:30 to 16:30. Registration is required to attend."
+   },
+   "note": "Christmas Day with Santa at Palm Tree Court"
+  },
+  {
+   "table": "events",
+   "id": "fb498157-60dc-4e48-b3f8-5d783c0c8870",
+   "set": {
+    "description": "Phantom of the Opera at Etihad Arena on Yas Island, Abu Dhabi, running from 10 to 28 March 2027."
+   },
+   "note": "Phantom of the Opera"
+  },
+  {
+   "table": "events",
+   "id": "ce8a4558-f03b-48bd-9be2-3c9c2f3fd931",
+   "set": {
+    "venue": "Terra, Expo City Dubai"
+   },
+   "note": "Expo City Dubai Winter Camp"
+  },
+  {
+   "table": "events",
+   "id": "dd20472b-c1c1-4f34-be92-d3b95c8349d7",
+   "set": {
+    "description": "A new edition of the Jewels of Emirates exhibition is held at ADNEC Centre Abu Dhabi from 10 to 14 November 2027."
+   },
+   "note": "Jewels of Emirates – Abu Dhabi"
+  },
+  {
+   "table": "events",
+   "id": "7189767f-02b9-410b-82c4-57dfafedd41d",
+   "set": {
+    "description": "A live family stage show at The New Covent Garden Theatre in Dubai, running 15–16 May 2027."
+   },
+   "note": "The Way Back Home – Live on Stage"
+  },
+  {
+   "table": "events",
+   "id": "f3397eb2-bae4-422d-977e-e694e219553e",
+   "set": {
+    "description": "Hotel Christmas tree lighting marking the start of the festive season, with seasonal dining and activities."
+   },
+   "note": "Christmas Tree Lighting at Al Bandar Rotana – Dubai Creek"
+  },
+  {
+   "table": "events",
+   "id": "1f53274e-6ccf-4f40-807c-bf405bd0e436",
+   "set": {
+    "description": "Road cycling race in Umm Al Quwain, organised by Endurance Sports Services, on 3 December 2026. It is a sporting event for riders and spectators."
+   },
+   "note": "Presidential Guard Cycling Race: Elite Challenge"
+  },
+  {
+   "table": "events",
+   "id": "5734344f-63cd-4f37-818d-69f77672dbf0",
+   "set": {
+    "title": "Exesanonymous Part 2: Christmas Edition at The Junction in Dubai"
+   },
+   "note": "Exesanonymous.com Part 2: Christmas Edition at The Junction "
+  },
+  {
+   "table": "events",
+   "id": "5dd35f47-d01e-4b46-ae34-63da548a154b",
+   "set": {
+    "description": "A typewriter poetry station at Bait Obaid Al Shamsi in Sharjah, running 11 to 13 December 2026 from 5pm to 10pm."
+   },
+   "note": "Typewriter Poetry"
+  },
+  {
+   "table": "events",
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "description": "A live music concert, YE Live in Abu Dhabi, at Zayed Sports City Stadium on 2 January 2027."
+   },
+   "note": "YE Live in Abu Dhabi"
+  },
+  {
+   "table": "events",
+   "id": "9ff14b43-2311-42e1-9856-ecb87bd26293",
+   "set": {
+    "description": "Spanish duo MESTIZA performs its mix of flamenco influences and electronic music at Bar du Port, Yas Marina, on 6 December 2026. The show is the closing night of the Race Weekend and is set to be a high-energy finish."
+   },
+   "note": "Mestiza at Bar du Port, Yas Marina"
+  },
+  {
+   "table": "events",
+   "id": "9c097fec-dbe9-4ded-b6d5-710d58d5aabb",
+   "set": {
+    "description": "Disney's 1994 animated classic The Lion King is presented in concert at Etihad Arena, with the Armenian State Symphony Orchestra performing Hans Zimmer's Academy Award-winning score live alongside the film. It features songs such as \"Circle of Life\" and \"Hakuna Matata\", with African vocal and choir arrangements by Lebo M."
+   },
+   "note": "Disney's The Lion King Live in Concert"
+  },
+  {
+   "table": "events",
+   "id": "cd2c5d72-2502-4cf5-bbbc-3518a8812aea",
+   "set": {
+    "description": "Pianist Ludovico Einaudi performs his piano compositions alongside the UAE National Orchestra at Etihad Arena in Abu Dhabi on 24 January 2027."
+   },
+   "note": "Ludovico Einaudi & UAE National Orchestra"
+  },
+  {
+   "table": "events",
+   "id": "bb75f14c-1609-4fcd-87ff-cfe8ab2e3b57",
+   "set": {
+    "description": "A live stage show for children at the Cultural Foundation in Abu Dhabi, running 7 to 8 May 2027. Tickets start at 135 AED."
+   },
+   "note": "The Way Back Home - Live on Stage! in Abu Dhabi"
+  },
+  {
+   "table": "events",
+   "id": "64ea10a2-9bcd-40df-81f9-ada1de3ce3e3",
+   "set": {
+    "status": "rejected"
+   },
+   "note": "Board Game Night at DNA Board Game Cafe"
+  },
+  {
+   "table": "events",
+   "id": "fb560e14-5b94-41ed-bc68-042cb876aa92",
+   "set": {
+    "description": "A holiday brunch at McCafferty's Yas with a vacation theme. Registration is required, and prices start from AED 199."
+   },
+   "note": "Christmas Vacation Brunch"
+  },
+  {
+   "table": "events",
+   "id": "3ec51386-fb14-40c4-9c72-a4a3514a627b",
+   "set": {
+    "description": "A family breakfast with Santa at Ski Dubai, running from 11 to 25 December 2026. Registration is required."
+   },
+   "note": "Breakfast with Santa"
+  },
+  {
+   "table": "events",
+   "id": "c123a2c4-f745-40b7-8997-c7f7a1a30706",
+   "set": {
+    "start_date": "2026-11-20"
+   },
+   "note": "Of Earth and Elsewhere (The Traveling Art Show)"
+  },
+  {
+   "table": "events",
+   "id": "221f2aa8-6e1d-4589-b4fc-cb4416b5e2b5",
+   "set": {
+    "description": "A Christmas Day brunch at Levant and Grill, the restaurant at InterContinental Ras Al Khaimah."
+   },
+   "note": "Christmas Day Brunch at Levant and Grill"
+  },
+  {
+   "table": "events",
+   "id": "6c408b76-1ce5-4171-82b7-63cf8df7e71d",
+   "set": {
+    "venue": "Nohobar and Grill, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa"
+   },
+   "note": "Christmas Eve Dinner at Nohobar and Grill"
+  },
+  {
+   "table": "events",
+   "id": "8c9142dc-3708-4669-a54b-d3f75c3ffe92",
+   "set": {
+    "description": "A women's small-group session on attachment styles hosted by Her Table, with a host and six participants. Registration is required to take part."
+   },
+   "note": "Why Do I Love Like This?"
+  },
+  {
+   "table": "events",
+   "id": "b1fbfa71-34fc-4ef0-bff8-71db5644859f",
+   "set": {
+    "description": "Arabian Travel Market 2027 is scheduled for 3 to 6 May 2027 at Dubai World Trade Centre. Hospitality brands have been confirmed so far."
+   },
+   "note": "Arabian Travel Market 2027"
+  },
+  {
+   "table": "events",
+   "id": "94452f84-3d5b-47a5-b147-80c01ee7cec4",
+   "set": {
+    "description": "A second five-day winter camp for children aged 6 to 12, combining heritage learning with scouting-style activities at the Etihad Museum. Registration is required."
+   },
+   "note": "Etihad Museum Winter Camp (Week 2)"
+  },
+  {
+   "table": "events",
+   "id": "57707f7c-4fd5-48be-a300-754c2fe3b6aa",
+   "set": {
+    "description": "An international show jumping competition in Al Ain, held at the Al Ain Equestrian, Shooting & Golf Club from 26 to 29 November 2026. Entry is free."
+   },
+   "note": "Union Cup – Al Ain International Show Jumping"
+  },
+  {
+   "table": "events",
+   "id": "b8c4f062-968b-424e-b729-660a1e5c2405",
+   "set": {
+    "description": "A festive Christmas Day brunch by the sea at Nikki Beach Dubai Beach Club, with food and drinks from 12:00 to 16:00. Registration is required."
+   },
+   "note": "Christmas Day Festive Brunch"
+  },
+  {
+   "table": "events",
+   "id": "f4f7683a-911d-4c42-91d9-364f88eb6b2b",
+   "set": {
+    "description": "A Christmas tree lighting evening at Fairmont Bab Al Bahr with carols from the Abu Dhabi Concert Chorus, festive treats and a visit from Santa."
+   },
+   "note": "Christmas Tree Lighting at Fairmont Bab Al Bahr"
+  },
+  {
+   "table": "events",
+   "id": "f51e86da-b2fe-4e8a-ae97-47d6afafbcf4",
+   "set": {
+    "description": "A New Year's Eve closing-night party at Zuma Dubai on 31 December 2026, with a live DJ and drinks. Registration is required to attend."
+   },
+   "note": "New Year's Eve Final Night at Zuma"
+  },
+  {
+   "table": "deals",
+   "id": "9575bb23-a397-4151-8f0b-831384fd536f",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies Day Tuesday"
+  },
+  {
+   "table": "deals",
+   "id": "7c45f00c-f008-465e-8b9e-2cf391660b13",
+   "set": {
+    "details": "Party bar with live music. Ladies get three free drinks every Tuesday from 6pm to 1am at Lock, Stock & Barrel in Dubai."
+   },
+   "note": "Tipsy Tuesdays"
+  },
+  {
+   "table": "deals",
+   "id": "f654e016-d309-4f35-baff-7d6c09270843",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Melodic Monday"
+  },
+  {
+   "table": "deals",
+   "id": "d188d1e8-be6f-42bb-8206-0dd0a506004e",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Tropicana By The Beach"
+  },
+  {
+   "table": "deals",
+   "id": "170724c0-4f2f-475c-acba-10ab8bd0a707",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies' Day at The Lean"
+  },
+  {
+   "table": "deals",
+   "id": "39701e43-becc-4737-bc78-c4abff823f35",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Mermaids Ladies Day Thursday"
+  },
+  {
+   "table": "deals",
+   "id": "85979428-5de6-475a-b973-8b05c63cb8c2",
+   "set": {
+    "days_of_week": [
+     0,
+     6
+    ]
+   },
+   "note": "Brunch: Dai Pai Dong"
+  },
+  {
+   "table": "deals",
+   "id": "75f73083-0d66-4de0-b581-3c9c692ad9d2",
+   "set": {
+    "details": "Weekly Tuesday quiz night at Loca in The Galleria, Al Maryah Island, Abu Dhabi, starting at 20:00. Offers start from AED 135 with evening brunch."
+   },
+   "note": "Quiz night: Loca"
+  },
+  {
+   "table": "deals",
+   "id": "d5235606-fab7-4088-8753-8a618bf75ec3",
+   "set": {
+    "details": "Daily happy hour at Hemingway's at the Radisson Blu Abu Dhabi Corniche, from 4pm to 10pm. Offers start from AED 25."
+   },
+   "note": "Happy hour: Hemingway's"
+  },
+  {
+   "table": "deals",
+   "id": "9153d44e-cb8a-452c-9e1c-f0dadb885c8b",
+   "set": {
+    "end_time": "02:00:00"
+   },
+   "note": "Saturday Ladies' Night"
+  },
+  {
+   "table": "deals",
+   "id": "c764cb19-a9e2-478b-a37c-87bc92e3f09c",
+   "set": {
+    "details": "A beachfront day pass to Saadiyat Beach Club on Saadiyat Island in Abu Dhabi, with a pool, cabanas, a Mediterranean restaurant, beach bar and spa treatments."
+   },
+   "note": "Day pass: Saadiyat Beach Club"
+  },
+  {
+   "table": "deals",
+   "id": "20252afa-ce5c-4bed-842f-2cf055627802",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Friday Ladies Day"
+  },
+  {
+   "table": "deals",
+   "id": "d960a94f-fd30-494a-ab1f-c1ca315bc69f",
+   "set": {
+    "details": "Day pass to the Emirates Palace Beach Club in Al Ras Al Akhdar, Abu Dhabi, available daily from 07:00 to 21:00. See the listed prices for weekday and weekend rates."
+   },
+   "note": "Day pass: Emirates Palace Beach Club"
+  },
+  {
+   "table": "deals",
+   "id": "d0270969-43aa-4f36-9fd4-e7937969731a",
+   "set": {
+    "details": "50% off selected drinks and small plates from 12:00 to 19:00, Sunday to Friday, at Ting Irie on the Mamsha Al Saadiyat promenade in Abu Dhabi."
+   },
+   "note": "Happy hour: Ting Irie"
+  },
+  {
+   "table": "deals",
+   "id": "f55fb0e6-dd34-4d79-abfd-d4cf1fdeec44",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies' early-bird beach access at Saadiyat Beach Club"
+  },
+  {
+   "table": "deals",
+   "id": "87f78776-fa49-4b1e-88b4-3b486c4d16a1",
+   "set": {
+    "details": "Includes a buffet breakfast at Palm Kitchen from 7 to 11am, then access to the 70-metre pool until 8pm and the private beach until sunset."
+   },
+   "note": "Pool & Beach Pass with Breakfast – Taj Exotica The Palm"
+  },
+  {
+   "table": "deals",
+   "id": "9a713394-b3f1-44aa-b6c1-1ab66e8df3fc",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Batafurai Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "f78d52b1-b2eb-4dbd-8ef7-670f35ac0022",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Shamrock Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "866e2926-f22f-4b9a-9877-3cbd2e30aafe",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies' Night at McGettigan's Factory"
+  },
+  {
+   "table": "deals",
+   "id": "47d711b9-5b93-4023-b086-218a7d628ea8",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies' Night at Society Room"
+  },
+  {
+   "table": "deals",
+   "id": "10bf5a3a-ef41-40ca-9e9e-35fa344b96ea",
+   "set": {
+    "status": "rejected"
+   },
+   "note": "Day pass: Al Waryah Pool & Beach, Erth"
+  },
+  {
+   "table": "deals",
+   "id": "a025ae3b-b2a0-4c8d-8f31-70592a911737",
+   "set": {
+    "price_text": "From AED 395–495 with soft beverages."
+   },
+   "note": "Al Qasr Brunch"
+  },
+  {
+   "table": "deals",
+   "id": "3341b243-7001-4a75-a787-c699cd68652d",
+   "set": {
+    "details": "Weekday full-day pool access with food and beverages and boat transfer. Ladies enter free until 2 PM, and children below 12 enter free."
+   },
+   "note": "Island Escape (Weekday Access)"
+  },
+  {
+   "table": "deals",
+   "id": "894fa971-1439-4468-8971-580a641ec3a1",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "note": "Pizza & Brew"
+  },
+  {
+   "table": "deals",
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "note": "Daily Happy Hour"
+  },
+  {
+   "table": "deals",
+   "id": "93cda755-d85c-4db3-9bf0-492a04b67542",
+   "set": {
+    "details": "A weekend night party on Friday and Saturday from 11 PM to 3 AM, with DJs, a late-night menu and lunar-themed cocktails."
+   },
+   "note": "Nuri After Dark"
+  },
+  {
+   "table": "deals",
+   "id": "f348f938-7e90-442d-bf6f-2e8a6ec58ef2",
+   "set": {
+    "city": "Dubai"
+   },
+   "note": "Wing it Wednesday"
+  },
+  {
+   "table": "deals",
+   "id": "e3100c42-d78f-408b-973c-ad760aca68bd",
+   "set": {
+    "venue": "The Black Sheep, British Gastropub"
+   },
+   "note": "New Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "63764150-5349-42cb-90bb-e33b86beeb5a",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "df6f3e05-99ca-414b-9a43-7ef1f3ce1890",
+   "set": {
+    "venue": "BŌTA Café"
+   },
+   "note": "Sushi Social"
+  },
+  {
+   "table": "deals",
+   "id": "60c556dd-65b9-46ab-b1a5-9b5829db087a",
+   "set": {
+    "details": "Weekday golden-hour sunset sessions on the terrace, from 4:00 PM to 7:00 PM, Monday to Friday."
+   },
+   "note": "Sunset Sessions"
+  },
+  {
+   "table": "deals",
+   "id": "f3a62b3f-f1ae-428c-aed3-88770c217227",
+   "set": {
+    "details": "A weekly ladies night every Wednesday from 7pm to 1am at Iris in Dubai Harbour."
+   },
+   "note": "Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "a7626e97-cbe4-46f5-93f4-e3cf8a393220",
+   "set": {
+    "details": "Thursday ladies night from 8pm to 11pm with live music on stage."
+   },
+   "note": "Thursday Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "9c90e3f7-b694-4029-9b93-fc1a36bc212e",
+   "set": {
+    "venue": "The Blacksmith Bar & Eatery Dubai Marina"
+   },
+   "note": "Sangria Bliss"
+  },
+  {
+   "table": "deals",
+   "id": "430761ee-b047-4ad3-a06c-6fbc928731ab",
+   "set": {
+    "venue": "Revelry Dubai Hills Estate"
+   },
+   "note": "Weekday Happy Hour"
+  },
+  {
+   "table": "deals",
+   "id": "1ad5efb0-f41b-4ce0-972c-db7f24bbb7a4",
+   "set": {
+    "venue": "The Blacksmith Bar & Eatery Dubai Marina"
+   },
+   "note": "Wings Platter"
+  },
+  {
+   "table": "deals",
+   "id": "09567893-85e1-45e7-8952-7f7c41abdd09",
+   "set": {
+    "venue": "Buffalo Wings & Rings - Town Square"
+   },
+   "note": "Buffalo Wing It Quiz Night"
+  },
+  {
+   "table": "deals",
+   "id": "f5f955cd-fd5d-4d18-818b-6cf3235ce0d3",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Euphoria Saturday Night"
+  },
+  {
+   "table": "deals",
+   "id": "c0b6cded-2b71-4693-af80-81c6e60d01cd",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Breakup Tuesdays"
+  },
+  {
+   "table": "deals",
+   "id": "c5767edd-38f4-4011-a3c1-07b24bae3407",
+   "set": {
+    "details": "Day pass to The St. Regis Saadiyat Island Resort, priced at AED 250 for one adult or AED 450 for a couple. Children under 12 enter free."
+   },
+   "note": "Day pass: The St. Regis Saadiyat Island Resort"
+  },
+  {
+   "table": "deals",
+   "id": "8f36f45e-1670-4de7-af7b-9c8937bdfc11",
+   "set": {
+    "details": "Open-air after-brunch club night with DJ sets by the sea at Surf Club Dubai, held on Sunday evenings from 20:00."
+   },
+   "note": "SANCTUM Sundays After-Brunch"
+  },
+  {
+   "table": "deals",
+   "id": "9e8f4e91-4c20-428c-819a-fd1560dc71dc",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Neo Ladies Night"
+  },
+  {
+   "table": "deals",
+   "id": "f3c58035-304d-4c73-80cd-9a17dd27c1db",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies Night at Claw BBQ RAK"
+  },
+  {
+   "table": "deals",
+   "id": "a8fd02e9-6b2c-4370-8427-261d3200a50b",
+   "set": {
+    "ladies_only": true
+   },
+   "note": "Ladies' Night at McGettigan's Fujairah"
+  },
+  {
+   "table": "places",
+   "id": "e27475a0-cbbf-4525-a659-8ea441709421",
+   "set": {
+    "description": "Indoor bouldering venue in Dubai Investment Park, described as the biggest bouldering venue in the Middle East. Offers climbing sessions, membership plans and courses for all levels."
+   },
+   "note": "Rock Republic"
+  },
+  {
+   "table": "places",
+   "id": "124e0e93-622f-4591-8d14-7061174c6fc8",
+   "set": {
+    "price_text": null
+   },
+   "note": "Masdar Park"
+  },
+  {
+   "table": "places",
+   "id": "791ff1ca-cf2e-4aec-b015-a2710a84fc9a",
+   "set": {
+    "description": "Visitor centre among the oldest mangroves in Arabia, in Kalba. Boardwalks and exhibits cover the mangrove's crabs, turtles and birds, including the rare collared kingfisher."
+   },
+   "note": "Khor Kalba Mangrove Centre"
+  },
+  {
+   "table": "places",
+   "id": "702e85fe-18fb-49bf-89d2-b5666d8f0143",
+   "set": {
+    "description": "Handmade items, jewellery, carpets and fabrics. Open Sunday to Thursday 09:00 to 23:00, and Friday and Saturday until 22:00. Entry is free."
+   },
+   "note": "Old Souk"
+  },
+  {
+   "table": "places",
+   "id": "735dace2-0d1b-4a20-8fc0-e37526f330b1",
+   "set": {
+    "description": "Handwoven carpets, including Persian and Afghan rugs, at this souk in Mina Zayed, Abu Dhabi. Open daily from 09:00 to 23:00, with free entry."
+   },
+   "note": "Carpet Souk"
+  },
+  {
+   "table": "places",
+   "id": "95939f8f-a172-4094-8564-487af1df7291",
+   "set": {
+    "hours_text": "Usually open 10:00 to 19:00."
+   },
+   "note": "Ferrari World Abu Dhabi"
+  },
+  {
+   "table": "places",
+   "id": "cd13eb94-4b5e-497d-9de4-9f6b9bc92888",
+   "set": {
+    "hours_text": null
+   },
+   "note": "NYU Abu Dhabi Art Gallery"
+  },
+  {
+   "table": "places",
+   "id": "d94ef222-c2aa-4071-98f0-5f4ff9778a5b",
+   "set": {
+    "hours_text": null
+   },
+   "note": "Emirates Palace public areas"
+  },
+  {
+   "table": "places",
+   "id": "7a22a6b8-217a-4de0-bf97-a3b04ed15540",
+   "set": {
+    "price_text": "AED 5 with Emirates ID; AED 10 for visitors from outside the UAE; AED 8 via tour operators. Worshippers enter free."
+   },
+   "note": "Sheikh Zayed Grand Mosque"
+  },
+  {
+   "table": "places",
+   "id": "00917bec-81f3-49db-81aa-326853a2f9b2",
+   "set": {
+    "description": "Beach club and restaurant at Jumeirah Saadiyat Island Resort in Abu Dhabi. The day pass is listed at AED 450, and Ladies Day runs on Thursdays."
+   },
+   "note": "SAL"
+  },
+  {
+   "table": "places",
+   "id": "39867cb3-4d3e-4a6a-8c5d-558e320a7f27",
+   "set": {
+    "price_text": "Free to visit."
+   },
+   "note": "Al Gurm Corniche Park"
+  }
+ ]
+}

@@ -124,6 +124,8 @@ def main() -> int:
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in (
                 "title", "name", "venue", "area", "city", "category", "deal_type", "price_text", "is_free", "kid_friendly", "ladies_only",
                 "start_date", "end_date", "start_time", "end_time", "days_of_week", "description", "details", "hours_text", "valid_until")}
+            if (r.get("set") or {}).get("status") == "rejected":
+                fix["status"] = "rejected"
             if fix and db.get(r["table"], {"select": "id", "id": f"eq.{r['id']}"}):
                 db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
