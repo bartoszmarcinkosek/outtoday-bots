@@ -113,3 +113,11 @@ lm_qasr_al_watan-3 | M_waTzgYYeQ | center
 lm_qasr_al_watan-4 | YSjzZFBM_dA | center
 lm_yas_marina_circuit-3 | Z1Y4cvcy7uM | center
 lm_yas_marina_circuit-4 | itXjWSr4-dE | center
+lm_p_nhm_ad-1 | wujPw0goNGs | center
+lm_p_nhm_ad-2 | CqnuO78EzoI | center
+lm_p_founders_memorial-1 | FK3VL4N40yo | center
+lm_p_founders_memorial-2 | rpMoQNlTCO0 | center
+lm_p_abrahamic-1 | d0ZuBFKxp1c | center
+lm_p_abrahamic-2 | zC-t7ChqN2w | center
+lm_p_jumeirah_mosque-1 | QmvOJFm78s0 | center
+lm_p_jumeirah_mosque-2 | YM6YxnRZenQ | center
