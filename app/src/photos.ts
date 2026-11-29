@@ -13,7 +13,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Dostają numery od 900001, więc działają z tymi samymi zasadami co zdjęcia w paczce (nazwa = klucz-numer).
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
-const DISABLED = new Set([
+const DISABLED = new Set(['lm_p_kalba_gardens-1', 
   // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
   'happy_hour-3', 'happy_hour-4',
   // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
@@ -115,7 +115,7 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.kids_camp ??= [...new Set(pick('kids', /^kids-3$/))];
   // 29.11: kolędy – jedyny plik carols-1 (kościół) wyłączony; chór na scenie + choinka wieczorem. Warsztaty – do czasu workshop-1 z Canvy: zajęcia plastyczne
   F.carols = [...new Set([...(F.carols ?? []), ...pick('choir', /^choir-1$/), ...pick('xmas', /^xmas-3$/)])];
-  if (!(F.workshop ?? []).length) F.workshop = [...new Set(pick('classes', /^classes-1$/))];
+  F.fight ??= [...new Set(pick('sport', /^sport-4$/))];  // ring – tylko walki (plansze 29.11: fight night dostawał stadion i kort)
   F.basketball ??= [...new Set(pick('sport', /^sport-2$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-(5|31|32|33|34|35)$/))];  // + zdjęcia Agi i Julii (29.11)      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
@@ -624,6 +624,7 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  ['nightlife-3', /beach|surf club|bar du port|\bbdp\b|sunset|sundown|pool|playa|barbossa|aloha/i],
   // 29.11 nowe z Canvy: kuchnie tylko przy swojej kuchni, ring tylko przy walkach, wieczorny brunch tylko wieczorem, sprzątanie plaży tylko przy akcjach eko
   ['dinner-10', /sushi|japanese|omakase|izakaya|teppan|bento|gyoza|ebisu|hiru gozen|baoli|karma/i], ['dinner-11', /asian|chinese|thai|ramen|dim ?sum|noodle|korean|vietnam|shanghai|five spice|cantonese/i],
   ['dinner-12', /italian|pizza|pasta|trattoria|osteria/i], ['dinner-13', /mexican|taco|tex.?mex|latin|cantina|margarita/i],
@@ -752,7 +753,7 @@ const NIGHT = new Set(['desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_k
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_FILES = new Set(['staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);
+const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -959,7 +960,7 @@ function pool(item: Item): number[] {
         : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
         : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
         : /\byoga\b/i.test(tt) ? 'yoga'
-        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)/i.test(tt) ? 'sport' : '';  // sport-4 (ring) – ONLY_IF tylko walki
+        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)/i.test(tt) ? 'fight' : '';
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
@@ -1066,7 +1067,6 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al waraa lake|muzaira'a dam|lake dibba|kalba dam|al hefaiyah lake|rafisah dam/i, ['dam-1']],
   [/shimal archaeological/i, ['ruins-1']],
   [/uaq ghost village|abandoned masjid dibba|bait mohammed bin khalifa|bait sheikh saeed|al aqah heritage village/i, ['heritage-1']],
-  [/bin sultan mosque/i, ['mosque-1']],
   [/boat tour|abra in ras al khaimah/i, ['boat-1', 'boat-2']],
   [/sunset desert safari|platinum heritage/i, ['daytrips-2', 'daytrips-3']],
   [/sharjah safari/i, ['zoo-1']],
@@ -1089,7 +1089,6 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/falcon hospital/i, ['falcon-1']],
   [/cat cafe/i, ['catcafe-1']],
   [/bookends|house of wisdom/i, ['books-3', 'books-4']],
-  [/co chocolat|mirzam/i, ['cooking-1']],
   [/courtyard playhouse/i, ['theatre-1', 'theatre-2']],
   [/time out market/i, ['foodhall-1']],
   [/reem flora|flower market/i, ['flowermarket-1']],
@@ -1107,13 +1106,13 @@ const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   [/cinderella|peril at the glasshouse|game'?s afoot|musicals?\b|th[ée][âa]tre|\btheatre\b/i, /culture|family|festivals/, ['theatre-1', 'theatre-2']],
   [/national day (dinner )?buffet|festive national day buffet/i, null, ['arabic_food']],
   [/^(?![\s\S]*(chinese|shanghai|five spice|japanese|sushi|asian))[\s\S]*(buffet|dinner|supper club|feast|asado|turkish night|new year'?s day lunch)/i, /food/, ['dinner']],  // kuchnia azjatycka: ikonka do czasu zdjęcia z Canvy
-  [/ripe market|family market|national day market|winterfields|connect pop ?up/i, null, ['market-3', 'festivals-4']],
+  [/ripe market|family market|national day market|winterfields/i, null, ['market-3', 'festivals-4']],
   [/santa/i, null, ['santa-1', 'santa-2']],
-  [/\bcamp\b|young travellers'? trail/i, /family|classes|culture/, ['kids-3', 'classes-1']],
-  [/family sundays|children'?s workshop|little (christmas makers|elves)|art activities|playscape/i, null, ['classes-1', 'kids-3']],
+  [/\bcamp\b|young travellers'? trail/i, /family|classes|culture/, ['kids-3']],
+  [/family sundays|children'?s workshop|little (christmas makers|elves)|art activities|playscape/i, null, ['kids-3']],
   [/al dhafra festival/i, null, ['camel-3', 'camel-4']],
   [/maritime heritage/i, null, ['boat-2', 'heritage-1']],
-  [/sheikh zayed festival|al hosn festival|arabian days festival|mansour festival/i, null, ['festivals-1', 'heritage-1']],
+  [/sheikh zayed festival|al hosn festival|arabian days festival|mansour festival/i, /festivals|family|culture|community/, ['festivals-1', 'heritage-1']],
   [/mother of the nation|\bmotn\b|winterfest|winter garden by marjan/i, null, ['festivals-4', 'festivals-2']],
   [/fireworks|new year'?s eve celebrations|welcome 20\d\d/i, null, ['nye-1']],
   [/wellness festival|festival of health|sound bath|first light at marsana/i, null, ['yoga-1', 'yoga-2']],
@@ -1156,10 +1155,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0bf8de25-2411-4941-af57-a5caf5e9d25f', ['dinner-11']],            // Lost in Shanghai (Hakkasan) – kuchnia chińska
   ['dd22361a-0264-4eef-b649-a21d08d413a6', ['dinner-13']],            // Taco Tuesday – tacos
   ['94558efc-fca6-4e01-aa21-d03e9f88b8c3', ['dinner-4']],             // Wagyu & Fries Tuesdays – stek
-  ['94452f84-3d5b-47a5-b147-80c01ee7cec4', ['kids-3', 'classes-1']],  // Etihad Museum Winter Camp – zajęcia dla dzieci
-  ['6483a98e-924e-4719-b3af-8651474c4e53', ['kids-3', 'classes-1']],  // Young Travellers' Trail (obóz w muzeum)
+  ['94452f84-3d5b-47a5-b147-80c01ee7cec4', ['kids-3']],  // Etihad Museum Winter Camp – zajęcia dla dzieci
+  ['6483a98e-924e-4719-b3af-8651474c4e53', ['kids-3']],  // Young Travellers' Trail (obóz w muzeum)
   ['cfe4be7b-6abe-46a1-860e-0f371e1308ab', ['zoo-1']],                // Wild Winter Camp w Dubai Safari Park – żyrafy na safari
-  ['2b136d6b-ca50-4fb5-aea3-e9bd258356db', ['day_pass-5']],           // Pool Day Access (hotel w mieście) – basen bez plaży
+  ['2b136d6b-ca50-4fb5-aea3-e9bd258356db', ['day_pass-4']],
+  ['765d0318-e5ad-4d08-bfed-678dc5ceff8f', ['day_pass-4']],            // Vida Emirates Hills – pole golfowe, nie morze
+  ['7295628e-c7ae-4407-a3f4-ec9ec16b94ad', ['day_pass-4']],            // Palazzo Versace – nad Creekiem, bez plaży           // Pool Day Access (hotel w mieście) – basen bez plaży
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
@@ -1168,15 +1169,14 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
   [/run series|race run|road run/i, /^event:sport$/, ['running']],
   [/arabian horse/i, /^event:sport$/, ['horse-2']],
   [/women'?s cycling/i, /^event:sport$/, ['cycling-1']],
-  [/^dubai yoga$/i, /^event:sport$/, ['yoga-1']],
   [/aloha under the stars/i, /^event:/, ['nightlife-3']],
   [/barrio fiesta|samaa festival|paddy'?s fest/i, /^event:/, ['festivals-4', 'festivals-3']],
   [/dates and honey/i, /^event:/, ['market-3']],
   [/basketball/i, /^event:sport$/, ['sport-2']],
-  [/\bcamp\b|young travellers/i, /^event:(family|classes|culture)$/, ['kids-3', 'classes-1']],
+  [/\bcamp\b|young travellers/i, /^event:(family|classes|culture)$/, ['kids-3']],
   [/national day.*buffet|festive national day/i, /^(event:food|deal:dinner)$/, ['dinner-5']],
-  [/bbq|barbecue/i, /^(event:food|deal:dinner)$/, ['dinner-3']],
-  [/buffet|feast/i, /^(event:food|deal:dinner)$/, ['dinner-5', 'dinner-3']],
+  [/bbq|barbecue/i, /^(event:food|deal:dinner)$/, ['dinner-5']],
+  [/buffet|feast/i, /^(event:food|deal:dinner)$/, ['dinner-5']],
   [/entrec[oô]te|wagyu|steak/i, /^deal:(dinner|night_out|lunch)$/, ['dinner-4', 'dinner-1']],
   [/shanghai|chinese|asian/i, /^(deal|event):/, ['dinner-11']],
   [/\btaco/i, /^deal:/, ['dinner-13']],

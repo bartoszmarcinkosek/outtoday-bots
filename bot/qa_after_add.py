@@ -58,6 +58,14 @@ def check_link(kind, ident, title, u, need):
     if AGGR.search(urlparse(u).netloc):
         out("FAIL", kind, ident, title, f"link do agregatora: {u}"); return
     st = link_state(u)
+    if st in (404, 410):
+        # 29.11.2026: strony blokujące roboty odpowiadają 404 na wszystko (Taj Exotica – oferta działała w przeglądarce, a bramka ją ukryła).
+        # Jeśli STRONA GŁÓWNA tej samej domeny też daje 404/403/410, to blokada robotów, nie martwy link → tylko ostrzeżenie.
+        pu = urlparse(u)
+        root = link_state(f"{pu.scheme}://{pu.netloc}/")
+        if root in (403, 404, 410, 0):
+            out("WARN", kind, ident, title, f"strona blokuje roboty (link {st}, strona główna {root}) – sprawdzić ręcznie: {u}")
+            return
     if st in (404, 410, -404):
         out("FAIL", kind, ident, title, f"martwy link ({'domena nie istnieje' if st == -404 else st}): {u}")
 
