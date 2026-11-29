@@ -1137,8 +1137,29 @@ function photoPoolStrict(item: Item): number[] {
   if (item.kind === 'place' && STRICT_PLACE.has(item.catKey)) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
   // Nowe miejsce (jeszcze nieobejrzane w przeglądzie zdjęć): tylko zdjęcie tego konkretnego miejsca, inaczej ikonka (photoReview.ts).
   if (item.kind === 'place' && item.created && item.created > PHOTO_REVIEWED_AT) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
+  // 29.11 (Bartosz: „robić 2”): karta bez zdjęcia (zablokowana przez miejsce / brak rodzaju) – ręcznie wybrane ogólne zdjęcie, jeśli pasuje.
+  // Nie dotyczy kart wyłączonych w photoOff.ts.
+  if (!p.length && !(row?.id && PHOTO_OFF.has(String(row.id)))) {
+    const tt = item.rawTitle ?? item.title;
+    const kc = `${item.kind}:${item.catKey ?? ''}`;
+    const fb = FALLBACK_TYPE.find(([re, kinds]) => re.test(tt) && kinds.test(kc));
+    if (fb) p = fb[2].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, text, true));
+  }
   return p;
 }
+
+const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
+  [/basketball/i, /^event:sport$/, ['sport-2']],
+  [/\bcamp\b|young travellers/i, /^event:(family|classes|culture)$/, ['kids-3', 'classes-1']],
+  [/national day.*buffet|festive national day/i, /^(event:food|deal:dinner)$/, ['dinner-5']],
+  [/bbq|barbecue/i, /^(event:food|deal:dinner)$/, ['dinner-3']],
+  [/buffet|feast/i, /^(event:food|deal:dinner)$/, ['dinner-5', 'dinner-3']],
+  [/entrec[oô]te|wagyu|steak/i, /^deal:(dinner|night_out|lunch)$/, ['dinner-4', 'dinner-1']],
+  [/shanghai|chinese|asian/i, /^(deal|event):/, ['dinner-11']],
+  [/\btaco/i, /^deal:/, ['dinner-13']],
+  [/pool day|pool access|pool pass/i, /^deal:day_pass$/, ['day_pass-1', 'day_pass-4']],
+  [/getaway|escape|fall in love|staycation|bed (&|and) breakfast/i, /^deal:staycation$/, ['day_pass-7']],
+];
 
 export function photoFor(item: Item, avoid?: number | null): number | null {
   const p = photoPoolFor(item);
