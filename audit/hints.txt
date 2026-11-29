@@ -1,0 +1,157 @@
+# Wskazówki z kont z okazjami (NIE źródło) – bot hints_bot.py szuka oficjalnej strony lokalu i dodaje tylko potwierdzone.
+# co | lokal | gdzie | data (albo od>do) | godziny | cena (wskazówka) | kategoria   — miasto: Dubai
+Christmas Eve dinner | Mowsem | Hilton Dubai Palm Jumeirah | 2026-12-24 | 18:30-22:30 | from AED 245 | food
+Christmas Eve dinner | View 180 |  | 2026-12-24 | from 19:00 | from AED 269 | food
+Christmas Eve dinner | Feast | Sheraton Grand Hotel Dubai | 2026-12-24 | from 19:00 | from AED 300 | food
+Christmas Eve dinner | Lana Lusa | Uptown / Dubai Water Canal | 2026-12-24 |  | from AED 300 | food
+Christmas Eve dinner | Mina's Kitchen | The Westin Dubai Mina Seyahi | 2026-12-24 | 19:00-23:00 | from AED 315 | food
+Christmas Eve dinner | The Spaniel Brasserie & Bar | Bluewaters | 2026-12-24 | from 17:00 | from AED 349 | food
+Christmas Eve dinner | Great British Restaurant | Dukes The Palm | 2026-12-24 | 19:00-22:30 | from AED 349 | food
+Christmas Eve dinner | En Fuego | Atlantis The Palm | 2026-12-24 | 17:00-23:00 | a la carte | food
+Christmas Eve dinner | The Restaurant at Address Sky View | Address Sky View | 2026-12-24 |  | from AED 350 | food
+Christmas Eve dinner | Caravan | The Ritz-Carlton Dubai JBR | 2026-12-24 | 18:30-22:30 | from AED 399 | food
+Christmas Eve dinner | Splendido | The Ritz-Carlton Dubai JBR | 2026-12-24 | 19:00-23:00 | from AED 499 | food
+Christmas Eve dinner | The Beach House | Anantara The Palm | 2026-12-24 | 18:00-21:30 | from AED 500 | food
+Christmas Eve dinner | Sloane's | Grosvenor House Dubai | 2026-12-24 | 19:00-23:00 | from AED 800 | food
+Christmas Eve dinner | Aretha Dubai | The St. Regis Gardens, Palm Jumeirah | 2026-12-24 |  | minimum spend AED 1000 | food
+Christmas Eve dinner | Rockfish | Jumeirah Al Naseem | 2026-12-24 | 18:00-23:00 | minimum spend AED 250 | food
+Christmas Day brunch | MiMi's Pool Club | FIVE Jumeirah Village | 2026-12-25 | from 12:00 | AED 249 | food
+Christmas Day brunch | Garden on 8 | Media One Hotel | 2026-12-25 | 13:00-17:00 | AED 250 | food
+Christmas Day brunch | Ernst Biergarten | 25hours Hotel One Central | 2026-12-25 | 13:00-17:00 | AED 300 | food
+Christmas Day brunch | Asia Asia | Pier 7, Dubai Marina | 2026-12-25 | 13:00-16:00 | AED 325 | food
+Christmas Day brunch | Accents | InterContinental Dubai Marina | 2026-12-25 | 13:30-16:30 | AED 395 | food
+Christmas Day brunch | Mama Zonia | Pier 7, Dubai Marina | 2026-12-25 | 13:00-16:30 | AED 400 | food
+Christmas Day brunch | Yalumba | Le Meridien Dubai | 2026-12-25 | 13:00-16:00 | AED 439 | food
+Christmas Day brunch | Secret Italiano Felicita | Downtown Dubai | 2026-12-25 | 13:30-16:30 | AED 445 | food
+Christmas Day brunch | Fi'lia | SLS Dubai | 2026-12-25 | 12:30-16:30 | AED 450 | food
+Christmas Day brunch | Papas | InterContinental Dubai Marina | 2026-12-25 | 13:00-16:00 | AED 450 | food
+Christmas Day brunch | Kayto | Jumeirah Al Naseem | 2026-12-25 |  | AED 490 | food
+Christmas Day brunch | Cafe Nikki | Nikki Beach Resort & Spa Dubai | 2026-12-25 | 13:30-16:30 | AED 500 | food
+Christmas Day brunch | Tapasake | One&Only One Za'abeel | 2026-12-25 | 12:30-16:00 | AED 525 | food
+Christmas Day brunch | Tete-a-Tete / Bisou Bisou | FIVE LUXE JBR | 2026-12-25 | 13:00-16:30 | AED 550 | food
+Christmas Day brunch | Summersalt | Jumeirah Al Naseem | 2026-12-25 | 12:30-16:00 | AED 600 | food
+Christmas Day brunch | Zeta Seventy Seven | Address Beach Resort | 2026-12-25 | 13:00-16:30 | AED 677 | food
+Christmas Day brunch | Sloane's | Grosvenor House Dubai | 2026-12-25 | 13:00-16:00 | AED 980 | food
+Christmas Day brunch | Goose Island Tap House | JVC | 2026-12-25 | 13:00-18:00 | festive roast from AED 195 | food
+Christmas Day brunch | The Croft | Dubai Marriott Harbour Hotel | 2026-12-25 | 13:00-16:00 | from AED 250 | food
+Christmas Day brunch | McGettigan's Factory | Palm Jumeirah | 2026-12-25 | 12:30-16:30 | from AED 299 | food
+Christmas Day brunch | McGettigan's Science Park | Dubai Science Park | 2026-12-25 | 14:00-17:00 | from AED 329 | food
+Christmas Day brunch | Brasserie by McGettigan's | Dubai Production City | 2026-12-25 | 12:30-16:30 | from AED 399 | food
+Christmas Day brunch | McCafferty's Al Furjan | Al Furjan | 2026-12-25 | 13:00-17:00 | from AED 399 | food
+Christmas Day brunch | McGettigan's Production City | Dubai Production City | 2026-12-25 | 14:00-18:00 | from AED 349 | food
+Christmas Day brunch | McGettigan's JLT | JLT | 2026-12-25 | 12:30-16:30 | from AED 399 | food
+Christmas Day brunch | McGettigan's Ibn Battuta Gate | Ibn Battuta Gate | 2026-12-25 | 12:30-16:30 | from AED 399 | food
+Christmas Day brunch | McCafferty's JVC | JVC | 2026-12-25 | 13:00-17:00 | from AED 399 | food
+Christmas Day brunch | McCafferty's Wafi | Wafi | 2026-12-25 | 13:00-17:00 | from AED 399 | food
+Christmas Day brunch | Lemonia | Time Oak Hotel & Suites, Barsha Heights | 2026-12-25 | 12:30-15:30 | from AED 169 | food
+Christmas Day brunch | Arabian Ranches Golf Club | Arabian Ranches | 2026-12-25 | 13:00-16:00 | from AED 425 | food
+Christmas Day brunch | The Duck Hook | Dubai Hills Golf Club | 2026-12-25 | 13:00-16:00 | from AED 445 | food
+Christmas Day brunch | Reform Social & Grill | The Lakes | 2026-12-25 | 11:00-16:00 | from AED 450 | food
+Christmas Day brunch | The Garden Project | Emirates Hills | 2026-12-25 | 13:00-16:00 | from AED 450 | food
+Christmas Day brunch | McGettigan's Souk Madinat | Souk Madinat Jumeirah | 2026-12-25 | 12:30-16:30 | from AED 495 | food
+Christmas Day brunch | McGettigan's JBR | JBR | 2026-12-25 | 12:30-16:30 | from AED 495 | food
+Christmas Day brunch | Dhow & Anchor | Jumeirah Beach Hotel | 2026-12-25 | 12:00-15:00 | from AED 595 | food
+Christmas Day brunch | Jones the Grocer | Emirates Golf Club | 2026-12-25 | 13:00-16:00 | from AED 680 | food
+Christmas Day brunch | Beach Bum | Bal Harbour Beach, Marriott Resort Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 295 | food
+Christmas Day brunch | Seagrill Bistro | Fairmont The Palm | 2026-12-25 | 12:30-16:00 | from AED 325 | food
+Christmas Day brunch | Great British Restaurant | Dukes The Palm | 2026-12-25 | 13:00-16:00 | from AED 399 | food
+Christmas Day brunch | RIVA Beach Club | Shoreline, Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 399 | food
+Christmas Day brunch | Trader Vic's | Hilton Dubai Palm Jumeirah | 2026-12-25 | 12:30-16:30 | from AED 399 | food
+Christmas Day brunch | Akira Back | W Dubai - The Palm | 2026-12-25 | 13:00-16:00 | from AED 399 | food
+Christmas Day brunch | Ula | Dukes The Palm | 2026-12-25 | 13:00-16:00 | from AED 400 | food
+Christmas Day brunch | The Big Fat Greek brunch | Gallery 7/40, Palm Jumeirah | 2026-12-25 | 13:00-16:30 | from AED 445 | food
+Christmas Day brunch | Jones the Grocer | Hilton Dubai Palm Jumeirah | 2026-12-25 | 13:00-17:00 | from AED 449 | food
+Christmas Day brunch | Mowsem | Hilton Dubai Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 475 | food
+Christmas Day brunch | Cucina | Marriott Resort Palm Jumeirah | 2026-12-25 | 12:30-16:00 | from AED 495 | food
+Christmas Day brunch | Levantera | Marriott Resort Palm Jumeirah | 2026-12-25 | 13:00-17:00 | from AED 499 | food
+Christmas Day brunch | Above Eleven | Marriott Resort Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 511 | food
+Christmas Day brunch | Manava & The World Eatery | Sofitel Dubai The Palm | 2026-12-25 | 13:00-16:00 | from AED 519 | food
+Christmas Day brunch | Flow Kitchen | Fairmont The Palm | 2026-12-25 | 13:00-16:00 | from AED 525 | food
+Christmas Day brunch | Mezzerie | Waldorf Astoria Dubai Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 540 | food
+Christmas Day brunch | Brunello | Kempinski Hotel & Residences Palm Jumeirah | 2026-12-25 | 13:00-16:00 | from AED 575 | food
+Christmas Day brunch | SushiSamba | The St. Regis Dubai, The Palm | 2026-12-25 | from 12:30 | from AED 649 | food
+Christmas Day brunch | The Beach House | Anantara The Palm | 2026-12-25 | 13:00-16:00 | from AED 700 | food
+Christmas Day brunch | Saffron | Atlantis The Palm | 2026-12-25 | 13:00-16:00 | from AED 750 | food
+Christmas Day brunch | Five Iron Golf | Dubai | 2026-12-25 | 13:00-20:00 | from AED 175 | food
+Christmas Day brunch | Village Bistro | The First Collection JVC | 2026-12-25 | 13:00-16:00 | from AED 200 | food
+Christmas Day brunch | Origins | Vida Dubai Mall | 2026-12-25 | 13:00-16:00 | from AED 249 | food
+Christmas Day brunch | Kitchen6 | JW Marriott Marquis Dubai | 2026-12-25 | 13:00-16:00 | from AED 275 | food
+Christmas Day brunch | Ancora | InterContinental Residences | 2026-12-25 | 13:00-16:30 | from AED 299 | food
+Christmas Day brunch | East 14 | Ciel Dubai Marina | 2026-12-25 | 13:00-16:30 | from AED 299 | food
+Christmas Day brunch | Market Cafe | Grand Hyatt Dubai | 2026-12-25 | 12:30-16:00 | from AED 299 | food
+Christmas Day brunch | Villa Verona | Hilton Dubai Jumeirah (JBR) | 2026-12-25 | 13:00-16:00 | from AED 299 | food
+Christmas Day brunch | Amwaj Rotana | JBR | 2026-12-25 | 13:00-16:00 | from AED 325 | food
+Christmas Day brunch | JW Kitchen | JW Marriott Hotel Marina | 2026-12-25 | 13:00-16:00 | from AED 330 | food
+Christmas Day brunch | QE2 | Port Rashid | 2026-12-25 | 13:00-16:00 | from AED 335 | food
+Christmas Day brunch | The Coterie | Ibn Battuta Mall | 2026-12-25 | from 12:00 | from AED 345 food only | food
+Christmas Day brunch | Open Sesame | Hotel Indigo Dubai Downtown | 2026-12-25 | 14:00-17:00 | from AED 350 | food
+Christmas Day brunch | The Courtyard | Vida Creek Harbour | 2026-12-25 | 13:00-16:00 | from AED 350 | food
+Christmas Day brunch | Firelake Grill House | Radisson DAMAC Hills | 2026-12-25 | 13:00-16:00 | from AED 379 | food
+Christmas Day brunch | Firelake Grill House | Radisson Blu Dubai Waterfront, Business Bay | 2026-12-25 | 12:30-16:00 | from AED 395 | food
+Christmas Day brunch | The Nine | Sofitel Dubai The Obelisk | 2026-12-25 | from 12:30 | from AED 395 | food
+Christmas Day brunch | The St. Regis Downtown Dubai | Business Bay | 2026-12-25 | 13:30-16:30 | from AED 395 | food
+Christmas Day brunch | Sheraton Jumeirah Beach Resort | JBR | 2026-12-25 | 13:00-16:00 | from AED 399 | food
+Christmas Day brunch | The Spaniel | Bluewaters | 2026-12-25 | from 12:00 | AED 399 | food
+Christmas Day brunch | Tutto Passa | Delano Dubai, Bluewaters | 2026-12-25 | 13:00-16:00 | AED 425 | food
+Christmas Day brunch | At.mosphere | Burj Khalifa | 2026-12-25 | 13:00-16:00 | AED 450 | food
+Christmas Day brunch | Pepe Cucina | Address Beach Resort | 2026-12-25 | 13:00-16:00 | AED 466 | food
+Christmas Day brunch | Prime52 & Observatory | Dubai Marriott Harbour Hotel | 2026-12-25 | 13:00-16:00 | AED 492 | food
+Christmas Day brunch | Raffles Dubai | Wafi | 2026-12-25 | 13:00-16:00 | AED 495 | food
+Christmas Day brunch | The Fore | Jumeirah Marsa Al Arab | 2026-12-25 |  | AED 500 | food
+Christmas Day brunch | Aila's Table | Jumeirah Beach Hotel | 2026-12-25 | 13:00-15:30 | AED 525 | food
+Christmas Day brunch | Casita by Casa Amor | Mandarin Oriental Jumeira | 2026-12-25 | 12:30-16:00 | AED 525 | food
+Christmas Day brunch | Hanaaya | Jumeirah Mina Al Salam | 2026-12-25 |  | AED 590 | food
+Christmas Day brunch | One&Only Royal Mirage | Arabian Court | 2026-12-25 | 13:00-16:00 | AED 590 | food
+Christmas Day brunch | Bounty Beets | Le Meridien Mina Seyahi | 2026-12-25 | 13:30-16:30 | AED 595 | food
+Christmas Day brunch | Nuska Beach | Jumeirah Beach Hotel | 2026-12-25 | 12:00-15:30 | AED 595 | food
+Christmas Day brunch | Pierchic | Jumeirah Al Qasr | 2026-12-25 | 12:30-15:30 | AED 650 | food
+Christmas Day brunch | Mezzanine | Souk Madinat Jumeirah | 2026-12-25 | 12:00-15:00 | AED 650 | food
+Christmas Day brunch | Tamoka | The Ritz-Carlton Dubai JBR | 2026-12-25 | 13:30-16:30 | AED 699 | food
+Christmas Day brunch | Caravan | The Ritz-Carlton Dubai JBR | 2026-12-25 | 13:00-16:00 | AED 699 | food
+Christmas Day brunch | Arboretum | Jumeirah Al Qasr | 2026-12-25 | 13:00-16:00 | AED 725 | food
+Christmas Day brunch | Cala Vista | Jumeirah Mina Al Salam | 2026-12-25 | 12:00-16:00 | AED 790 | food
+Christmas Day brunch | Shimmers | Jumeirah Mina Al Salam | 2026-12-25 | 12:00-14:00 | AED 790 | food
+Christmas Day brunch | Rockfish | Jumeirah Al Naseem | 2026-12-25 | 13:00-15:00 | AED 795 | food
+Christmas Day brunch | The Palmery | Jumeirah Al Naseem | 2026-12-25 | 13:00-16:00 | AED 795 | food
+Boxing Day brunch | McGettigan's JLT | JLT | 2026-12-26 | 13:00-16:00 | from AED 199 | food
+Boxing Day brunch | McGettigan's Souk Madinat | Souk Madinat Jumeirah | 2026-12-26 | 13:00-16:00 | from AED 199 | food
+Boxing Day brunch | Bla Bla by McGettigan's | JBR | 2026-12-26 | 13:00-16:00 | from AED 199 | food
+Boxing Day brunch | Claw BBQ | Hilton Dubai Palm Jumeirah | 2026-12-26 | 12:30-16:00 | from AED 199 | food
+Boxing Day brunch | Maison Mathis | voco Dubai The Palm | 2026-12-26 | 13:30-17:00 | from AED 249 | food
+Boxing Day brunch | McCafferty's Al Furjan | Al Furjan | 2026-12-26 | 14:00-18:00 | from AED 295 | food
+Boxing Day brunch | Seagrill Bistro | Fairmont The Palm | 2026-12-26 | 12:30-16:00 | from AED 295 | food
+Boxing Day brunch | McCafferty's Wafi | Wafi | 2026-12-26 | 14:00-18:00 | from AED 299 | food
+Boxing Day brunch | McCafferty's JVC | JVC | 2026-12-26 | 14:00-18:00 | from AED 299 | food
+Boxing Day brunch | The 305 | Palm West Beach | 2026-12-26 | 14:00-17:00 | from AED 350 | food
+Boxing Day brunch | Barfly by Buddha-Bar | Hilton Dubai Palm Jumeirah | 2026-12-26 | 20:00-00:00 | from AED 365 | food
+Boxing Day brunch | Prime52 Steakhouse | Dubai Marriott Harbour Hotel | 2026-12-26 | 18:00-23:00 | from AED 392 | food
+Boxing Day brunch | Tete-a-Tete | FIVE LUXE JBR | 2026-12-26 | 13:00-16:30 | from AED 400 | food
+Boxing Day brunch | Paradiso | FIVE LUXE JBR | 2026-12-26 | 13:00-16:30 | from AED 400 | food
+Boxing Day brunch | Mamma Mia | Gallery 7/40, Palm Jumeirah | 2026-12-26 | 19:00-22:30 | from AED 445 | food
+Boxing Day brunch | The Big Fat Greek Brunch | Gallery 7/40, Palm Jumeirah | 2026-12-26 | 13:00-16:30 | from AED 445 | food
+Boxing Day brunch | Akira Back | W Dubai - The Palm | 2026-12-26 | 13:00-16:30 | from AED 435 | food
+Boxing Day brunch | Mina's Kitchen (Bubbalicious) | The Westin Dubai Mina Seyahi | 2026-12-26 | 13:00-16:00 | from AED 485 | food
+Boxing Day brunch | The Spaniel | Bluewaters | 2026-12-26 | 13:00-16:00 | from AED 499 | food
+Boxing Day brunch | The Beach House | Anantara The Palm | 2026-12-26 | 13:00-16:00 | from AED 500 | food
+Boxing Day brunch | Rhodes W1 | Grosvenor House Dubai | 2026-12-26 | 13:00-16:00 | from AED 575 | food
+Boxing Day brunch | City Social | Grosvenor House Dubai | 2026-12-26 | 12:30 | from AED 595 | food
+Christmas pantomime Cinderella | Cinderella Panto | Mall of the Emirates | 2026-12-05>2026-12-24 |  | from AED 150 | family
+Christmas pantomime Snow White | Snow White Panto | Meyana Theatre, Jumeirah Beach Hotel | 2026-12-16>2026-12-28 |  | from AED 100 | family
+Meet Santa: Dear Santa | Dear Santa | Mall of the Emirates | 2026-12-04>2026-12-25 | 10:00-20:00 | from AED 114 | family
+Christmas festival | DXB Winter Festival | Dubai Festival City Waterfront | 2026-12-01>2027-01-10 | weekdays from 16:00, weekends from 14:00 |  | festivals
+Santa visit | The Garden Project | Emirates Hills | 2026-12-13 | 14:00-16:00 | AED 100 incl. photo and gift | family
+Santa visit | The Garden Project | Emirates Hills | 2026-12-20 | 14:00-16:00 | AED 100 incl. photo and gift | family
+Santa's Grotto | Trump International Golf Club Dubai | DAMAC Hills | 2026-12-04>2026-12-20 | 14:30-18:30 | AED 75 per child | family
+Santa at Maison Mathis | Maison Mathis Arabian Ranches | Arabian Ranches Golf Club | 2026-12-08 | 15:00-17:00 |  | family
+Santa at Maison Mathis | Maison Mathis Dubai South | Dubai South | 2026-12-12 | 12:00-16:00 |  | family
+Santa arrival on Christmas Day | Anantara The Palm Dubai Resort | Palm Jumeirah | 2026-12-25 | 14:30 |  | family
+Christmas market Winter District | Winter District | Jumeirah Emirates Towers | 2026-12-12>2026-12-28 | weekdays 14:00-00:00 | free entry | festivals
+Christmas market Winter Garden | Winter Garden | Al Habtoor Palace, Al Habtoor City | 2026-12-01>2026-12-31 | from 16:00 |  | festivals
+Christmas tree lighting | Emirates Golf Club | Clubhouse Terrace | 2026-12-04 | 19:00-21:00 | free entry | family
+Christmas tree lighting | Jumeirah Golf Estates | Earth Terrace | 2026-12-05 | 17:00-20:00 | free entry | family
+Christmas tree lighting | The Irish Village | Al Garhoud | 2026-12-08 | 20:00 | free entry | family
+Christmas tree lighting | Sofitel Dubai Downtown | Hotel lobby | 2026-12-10 |  |  | family
+Christmas tree lighting | Swissotel Al Ghurair | Yasmine Lounge, Deira | 2026-12-10 | from 17:00 | AED 199 family of 4 | family
+Christmas tree lighting with Santa | QE2 | Boat Deck, Port Rashid | 2026-12-11 | 17:30-20:00 | AED 50 adult, AED 30 child | family
+Christmas tree lighting | Al Seef | Al Seef, Dubai Creek | 2026-12-07 | 20:00 |  | family
+Christmas tree lighting | Maison Mathis Dubai South | Dubai South | 2026-12-06 | 20:00-22:00 |  | family
