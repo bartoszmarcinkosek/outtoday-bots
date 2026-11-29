@@ -100,7 +100,12 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.japanese ??= [...new Set(pick('dinner', /^dinner-8$/))];         // sushi / bento (Sushi Sunday w Cargo dostawał stek z makaronem)
   F.indian ??= [...new Set(pick('dinner', /^dinner-7$/))];           // Indian Lunch (Centro Sharjah) dostawał rybę
   // kontrola 28.11 (wieczór): pizza/makaron dostawały stek, „Arabic Night” stek, dim sum w Hutong sałatkę, karaoke pub z zespołem
-  F.italian ??= [...new Set(pick('italian', /^italian-\d+$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
+  F.italian ??= [...new Set(pick('italian', /^italian-\d+$/))];
+  // 29.11 – mniej ikonek: wystawy sztuki, obchody Święta Narodowego, obozy i warsztaty dla dzieci, koszykówka
+  F.exhibition ??= [...new Set([...pick('culture', /^culture-(1|2|4)$/), ...pick('artfair', /^artfair-1$/), ...pick('museums', /^museums-2$/)])];
+  F.nationalday ??= [...new Set(pick('festivals', /^festivals-1$/))];
+  F.kids_camp ??= [...new Set(pick('kids', /^kids-3$/))];
+  F.basketball ??= [...new Set(pick('sport', /^sport-2$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-(5|31|32|33|34|35)$/))];  // + zdjęcia Agi i Julii (29.11)      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
   F.karaoke ??= [...new Set(pick('night_out', /^night_out-5$/))];    // śpiewanie karaoke
@@ -545,7 +550,7 @@ const RULES: [RegExp, string][] = [
 // „Yoga with POSTURE at Time Out Market” to joga, nie food trucki (Aga 27.11).
 const ACTIVITY = new Set(['facepaint', 'yoga', 'running', 'fitness', 'cycling', 'swimming', 'aquafit', 'padel', 'tennis', 'classes', 'painting',
   'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain']);
-function ruleFor(text: string): [RegExp, string] | undefined {
+export function ruleFor(text: string): [RegExp, string] | undefined {
   // dekorowanie domków z piernika to święta, nie warsztat garncarski ani kuchnia (Aga 28.11)
   if (/gingerbread/i.test(text)) return [/gingerbread/i, 'xmas'];
   // pokaz baletu / tańca na scenie (Diamonds Ballet Gala, Riverdance, „Music, Dance & Comedy Night”) to scena, nie para tańcząca salsę;
@@ -906,6 +911,14 @@ function pool(item: Item): number[] {
   // stand-up bez słowa „comedy” w tytule (Sergey Orlov, „Fe Eid Amina”): rodzaj z opisu, nie scena koncertowa (tester A 27.11)
   if (!keys && item.kind === 'event' && PHOTO_FILES.comedy && /^(music|comedy|nightlife)$/.test(item.catKey ?? '')
     && /\b(comedy|stand[- ]?up|comedian)\b/i.test(item.description ?? '') && !/\bplay\b|theat(re|er)/i.test(item.description ?? '')) keys = ['comedy'];
+  // 29.11: event bez rodzaju w tytule, ale z jasnym rodzajem w tytule+opisie – zdjęcie tego rodzaju zamiast ikonki
+  if (!keys && item.kind === 'event') {
+    const td = `${item.rawTitle ?? item.title} ${item.description ?? ''}`;
+    if (/^(culture|festivals|community)$/.test(item.catKey ?? '') && /\b(exhibitions?|solo show|group show|artworks?|paintings?|sculptures?|gallery|curated|retrospective|artist'?s room|installations?)\b/i.test(td) && !/workshop|class|tour|talk|performance|concert|market|fair\b/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.exhibition?.length) keys = ['exhibition'];
+    else if (/eid al etihad|national day|union day/i.test(item.rawTitle ?? item.title) && !/fireworks|drone|airshow|dinner|brunch|buffet|lunch|run\b|race|market|concert|live|cake/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.nationalday?.length) keys = ['nationalday'];
+    else if (/^(family|classes|culture)$/.test(item.catKey ?? '') && /\b(winter|holiday|spring|summer) camps?\b|children'?s workshop|kids'? workshop|little .*(makers|elves)/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.kids_camp?.length) keys = ['kids_camp'];
+    else if (/basketball/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.basketball?.length) keys = ['basketball'];
+  }
   if (!keys && item.kind === 'event') {
     if (item.catKey === 'music' && PHOTO_FILES.concert) keys = ['concert'];
     else return [];
