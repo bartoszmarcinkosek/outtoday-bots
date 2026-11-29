@@ -1,41 +1,44 @@
-# 29.11: miejsca z ikonką – partia 14
-lm_p_umm_al_emarat | Umm Al Emarat Park Abu Dhabi
-lm_p_manarat | Manarat Al Saadiyat
-lm_p_nhm_ad | Natural History Museum Abu Dhabi
-lm_p_teamlab_ad | teamLab Phenomena Abu Dhabi
-lm_p_cultural_foundation | Cultural Foundation Abu Dhabi
-lm_p_founders_memorial | Founder's Memorial Abu Dhabi
-lm_p_abrahamic | Abrahamic Family House
-lm_p_wahat_al_karama | Wahat Al Karama
-lm_p_mina_zayed | Mina Zayed Abu Dhabi market
-lm_p_national_aquarium | National Aquarium Abu Dhabi
-lm_p_qaryat_al_beri | Souk Qaryat Al Beri
-lm_p_house_of_wisdom | House of Wisdom Sharjah
-lm_p_buhais | Buhais Geology Park
-lm_p_sharjah_archaeology | Sharjah Archaeology Museum
-lm_p_sharjah_maritime | Sharjah Maritime Museum
-lm_p_arabia_wildlife | Arabia's Wildlife Centre Sharjah
-lm_p_sharjah_science | Sharjah Science Museum
-lm_p_kalba_corniche | Kalba Corniche
-lm_p_jumeirah_mosque | Jumeirah Mosque Dubai
-lm_p_jameel | Jameel Arts Centre Dubai
-lm_p_sky_views | Sky Views Dubai
-lm_p_dubai_balloon | The Dubai Balloon Atlantis
-lm_p_madame_tussauds | Madame Tussauds Dubai
-lm_p_museum_illusions | Museum of Illusions Dubai
-lm_p_time_out_market | Time Out Market Dubai
-lm_p_ripe_market | Ripe Market Dubai
-lm_p_al_barsha_pond | Al Barsha Pond Park
-lm_p_hamdan_sports | Hamdan Sports Complex
-lm_p_deep_dive | Deep Dive Dubai
-lm_p_al_ain_souk | Al Ain Souk
-lm_p_qattara_souq | Souq Al Qattara Al Ain
-lm_p_bida_bint_saud | Bidaa Bint Saud
-lm_p_uaq_ghost | Al Jazirah Al Hamra abandoned village
-lm_p_shimal | Shimal Ras Al Khaimah Sheba's Palace
-lm_p_ajman_dhow | Ajman dhow yard
-lm_p_masfout | Masfout Ajman
-lm_p_al_khor_uaq | Umm Al Quwain corniche
-lm_p_dibba_fort | Dibba Al Hisn
-lm_p_hisn_khorfakkan | Khor Fakkan fort
-lm_p_wadi_helo | Wadi Al Helo
+# 29.11: miejsca z ikonką – partia 15
+lm_p_carpet_souk | Abu Dhabi carpet souk
+lm_p_khalidiyah_park | Khalidiyah Park Abu Dhabi
+lm_p_capital_garden | Capital Garden Abu Dhabi
+lm_p_reem_central | Reem Central Park
+lm_p_421 | Warehouse421 Abu Dhabi
+lm_p_bassam_freiha | Bassam Freiha Art Foundation
+lm_p_nyuad_gallery | NYU Abu Dhabi campus
+lm_p_masfout_gate | Masfout Gate Ajman
+lm_p_manama_museum | Manama Ajman museum
+lm_p_safia_park | Al Safia Park Ajman
+lm_p_jimi_oasis | Al Jimi Oasis
+lm_p_qattara_oasis | Al Qattara Oasis
+lm_p_al_ain_raceway | Al Ain Raceway
+lm_p_bait_mbk | Bait Mohammed Bin Khalifa Al Ain
+lm_p_aya | AYA Universe Dubai
+lm_p_expo_lake | Expo 2020 Lake Al Qudra
+lm_p_moon_lake | Crescent Moon Lake Dubai
+lm_p_hindi_lane | Hindi Lane Bur Dubai
+lm_p_cinema_akil | Cinema Akil
+lm_p_crossroads | Crossroads of Civilizations Museum
+lm_p_dewa_centre | Mohammed bin Rashid Al Maktoum Solar Park Innovation Centre
+lm_p_toda | Theatre of Digital Art Dubai
+lm_p_jam_jar | Alserkal Avenue gallery
+lm_p_fuj_adventure | Fujairah Adventure Park
+lm_p_rakbi_dam | Dibba Al Rakbi Dam
+lm_p_ain_madhab | Ain Al Madhab
+lm_p_buraq_dam | Wadi Buraq Dam
+lm_p_kuwaiti_souq | Kuwaiti Souq Ras Al Khaimah
+lm_p_masaar | Masaar Sharjah
+lm_p_shark_island | Shark Island Khor Fakkan
+lm_p_aljada | Aljada Sharjah
+lm_p_kalba_clock | Kalba Clock Tower
+lm_p_dhaid_oasis | Al Dhaid oasis
+lm_p_sharjah_safari | Sharjah Safari
+lm_p_discovery_centre | Sharjah Discovery Centre
+lm_p_souk_sharq | Souq Sharq Khor Fakkan
+lm_p_qasimia_school | Al Qasimia School Sharjah
+lm_p_bait_saeed_kalba | Bait Sheikh Saeed bin Hamad Al Qasimi Kalba
+lm_p_hefaiyah_lake | Al Hefaiyah Lake Kalba
+lm_p_kalba_gardens | Kalba Hanging Gardens
+lm_p_madha | Madha Oman
+lm_p_aqah_village | Al Aqah Heritage Village
+lm_p_uaq_waterfront | Umm Al Quwain old town
