@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set(['ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
+  // Jumeirah Mosque: zdalne zdjęcie z Unsplash opisane jako „biały budynek z dwiema wieżami i krzyżem” (kościół?) – zostaje zdjęcie z Wikimedia (tester A 30.11)
+  'lm_p_jumeirah_mosque-1',
   // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
   'happy_hour-3', 'happy_hour-4',
   // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
@@ -377,7 +379,8 @@ const RULES: [RegExp, string][] = [
   // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
   [/harbiya|ayy?ala|dabke|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
   // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
-  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|dressage/i, 'showjumping'],
+  [/dressage/i, 'dressage'],  // ujeżdżenie ≠ skoki przez przeszkody (Fujairah International Dressage – tester A 30.11; ikonka do zdjęcia 411)
+  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b/i, 'showjumping'],
   [/matsuev|minsoo sohn/i, 'orchestra'],
   // obóz dla dzieci (Expo City Winter Camp): dzieci, nie scena teatralna z opisu (przegląd 28.11)
   [/\b(winter|summer|spring|holiday|kids'?|children'?s) camp\b/i, 'kids'],
@@ -601,7 +604,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
+const NO_FALLBACK = new Set(['dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -758,7 +761,7 @@ const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycat
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
-  'droneshow', 'nye', 'day_pass', 'obstacle', 'ropes', 'cricket', 'fort', 'ruins', 'pearl', 'motorsport', 'showjumping']);
+  'droneshow', 'nye', 'day_pass', 'obstacle', 'ropes', 'cricket', 'fort', 'ruins', 'pearl', 'motorsport', 'showjumping', 'dressage']);
 const INDOOR_KEYS = new Set(['museums', 'theatre', 'cinema_indoor', 'comedy', 'orchestra', 'candlelight', 'boardgames', 'quiz', 'books', 'trampoline', 'ice_rink', 'snow',
   'indoor_skydive', 'aquarium', 'studios', 'painting', 'cooking', 'workshop', 'classes', 'talk', 'jazz', 'immersive', 'waxmuseum', 'bodybuilding', 'chess', 'science', 'artfair']);
 /** Zdjęcie miejsca z innego miasta niż karta (photos/photo_city.json). */
@@ -799,7 +802,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
   // świąteczny event z kategorii jedzenie (Christmas Day at Nikki Beach): stół, nie choinka ani jarmark (tester A 27.11)
-  if ((n === 'xmas-3' || n === 'xmas-4') && item.catKey === 'food') return false;
+  // tester A 30.11: nowe prawdziwe zdjęcia choinek w lobby (xmas-5, xmas-30…35) trafiały do Christmas Day Brunch – posiłek dostaje tylko stół (xmas-1, xmas-2)
+  if (/^xmas-\d+$/.test(n) && n !== 'xmas-1' && n !== 'xmas-2' && item.catKey === 'food') return false;
   return true;
 }
 

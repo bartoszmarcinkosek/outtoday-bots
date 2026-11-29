@@ -265,6 +265,9 @@ for e in {x["id"]: x for x in events}.values():
     # nazwa portalu biletowego albo powtórzona nazwa w polu miejsca („Umm Al Emarat Park, Virgin Megastore Tickets”) – tester A 29.11.2026
     if re.search(r"virgin megastore|platinumlist|ticketmaster|tickets?\b", e.get("venue") or "", re.I):
         out("WARN", "event", e["id"], e["title"], f"portal biletowy w polu miejsca: '{e.get('venue')}'")
+    # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026)
+    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blink in (the )?bio\b", e.get("description") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")
     # brak opisu = nie wiadomo, o co chodzi (Ghostly Kisses, zgłoszenie 27.11.2026). Nowe pozycje: FAIL (ukryte do uzupełnienia), stare: WARN
     if len((e.get("description") or "").strip()) < 40:
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak opisu albo za krótki (<40 znaków) – dopisz 1–2 zdania ze strony organizatora")
@@ -293,6 +296,14 @@ for d in {x["id"]: x for x in deals}.values():
     _v = (d.get("venue") or "").strip()
     if not _v or _v.count("(") != _v.count(")"):
         out("FAIL" if (SINCE or d["id"] in GATE_IDS) else "WARN", "deal", d["id"], d["title"], f"brak miejsca albo urwana nazwa miejsca: '{_v}'")
+    # nazwa agregatora ofert w polu miejsca („Il Forno, Dubai Daily Deals”, sam „Dubai Daily Deals” bez lokalu) = oferta tylko z portalu,
+    # niepotwierdzona u lokalu; często też złe miasto (Longbeach Campground w RAK jako Dubaj) – tester A 30.11.2026
+    if re.search(r"daily deals|time ?out|what'?s ?on|cobone|groupon|lovin|curly ?tales|best bites|yalla", _v, re.I):
+        out("FAIL" if (SINCE or d["id"] in GATE_IDS) else "WARN", "deal", d["id"], d["title"], f"agregator/portal w polu miejsca: '{_v}' – potwierdź u lokalu i wpisz sam lokal")
+    # opis wskazuje inny emirat niż pole miasta (Beachfront Glamping … in Ras Al Khaimah jako Dubaj – tester A 30.11.2026)
+    _other = [c for c in CITIES if c != d.get("city") and re.search(r"\bin " + re.escape(c) + r"\b", d.get("details") or "", re.I)]
+    if _other and not re.search(r"\bin " + re.escape(d.get("city") or "~") + r"\b", d.get("details") or "", re.I):
+        out("WARN", "deal", d["id"], d["title"], f"opis mówi o innym mieście ({_other[0]}), a pole miasta to {d.get('city')}")
     same = _city("deals", "id,title,venue", d["city"])
     for o in same:
         if o["id"] != d["id"] and R.norm(o.get("venue") or "")[:20] == R.norm(d.get("venue") or "")[:20] and R.titles_match(o["title"], d["title"]):

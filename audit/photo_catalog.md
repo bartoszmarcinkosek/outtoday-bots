@@ -285,3 +285,46 @@ lm_expo_city-2 | (zdjęcie zdalne Unsplash, opis z Unsplash) budynek z wieloma o
 lm_expo_city-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) kopuła i plac Al Wasl, Expo City
 lm_expo_city-11 | (zdjęcie zdalne Unsplash, opis z Unsplash) kopuła i plac Al Wasl, Expo City
 lm_yas_marina_circuit-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) tor Yas Marina z lotu ptaka z samochodami
+beaches-7 | plaża o zachodzie słońca, parasole z liści palmowych, czerwono-żółta flaga ratownika, góry w tle, kilka osób w wodzie
+cropfarm-2 | zagroda z kozami i kurami przy drewnianym płocie, grządki warzyw, wiata, palmy, w tle odległe wieżowce
+culture-1 | dwie osoby (mężczyźni) oglądają duże abstrakcyjne obrazy w białej galerii
+dam-1 | wysoka betonowa zapora w skalistych górach, turkusowe jezioro, ludzie na kamienistym brzegu
+dinner-13 | meksykańskie tacos, guacamole i salsy na drewnianym stole, napoje, ceglana restauracja
+festivals-1 | nocny festiwal w stylu arabskim: fajerwerki, girlandy żarówek, dywany, tłum w kanduras i abajach
+festivals-2 | nocny targ/festiwal z czerwonymi lampionami i girlandami, tłum ludzi w kurtkach, stragany z jedzeniem
+folklore-1 | emiraccy mężczyźni w białych kandurach tańczą Ayalę z laskami i bębnami przed glinianym fortem, widzowie
+happy_hour-30 | dłoń trzyma koktajl spritz z pomarańczą nad basenem, parasole i palmy (bez twarzy)
+ice_rink-1 | kryte lodowisko w centrum handlowym z galeriami, rodziny i dzieci na łyżwach
+italian-1 | pizza margherita i makaron z winem na tarasie nad mariną, panorama wieżowców Dubai Marina o zachodzie
+italian-2 | pizza, makaron i lemoniada na stole na tarasie przy plaży z turkusowym morzem
+lm_burj_khalifa-16 | prawdziwe zdjęcie: Burj Khalifa w dzień od dołu, sąsiednie wieżowce
+lm_heritage_village_ad-6 | prawdziwe zdjęcie: palma na trawie przy plaży falochronu, wieżowce Abu Zabi w tle (samej wioski nie widać)
+lm_p_abra_creek-32 | prawdziwe zdjęcie: drewniane łodzie abra na Dubai Creek, nabrzeże z kostki, Deira w tle
+lm_p_abrahamic-2 | (zdjęcie zdalne Unsplash, opis z Unsplash) wysoki biały budynek na tle nieba
+lm_p_al_hili_oasis-1 | prawdziwe zdjęcie: palmy daktylowe z kiściami daktyli w oazie
+lm_p_al_madam_buried_village-1 | prawdziwe zdjęcie: opuszczone domy zasypane piaskiem, drzewa ghaf
+lm_p_buhais-2 | prawdziwe zdjęcie: niskie budynki centrum geologicznego w pustynnej dolinie, ścieżka, góry
+lm_p_dalma-1 | prawdziwe zdjęcie: biała plaża i turkusowe morze widziane zza maski auta
+lm_p_enam-3 | prawdziwe zdjęcie: monster truck przed wejściem do budynku-piramidy muzeum aut
+lm_p_expo_lake-1 | prawdziwe zdjęcie: jezioro z napisem EXPO 2020 z lotu ptaka, parking, pustynia
+lm_p_founders_memorial-2 | (zdjęcie zdalne Unsplash, opis z Unsplash) zielone drzewa przy białym betonowym budynku w dzień
+lm_p_hindu_temple_dubai-1 | prawdziwe zdjęcie: wejście do białej świątyni hinduskiej, ludzie w kolejce za barierkami
+lm_p_jumeirah_mosque-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) „duży biały budynek z dwiema wieżami i krzyżem na szczycie” – opis wskazuje kościół, nie meczet; wyłączone (DISABLED) 30.11
+lm_p_khorfakkan_old_souq-4 | prawdziwe zdjęcie: zadaszona alejka starego souku, kamienna posadzka, drewniane ławy, sklepiki
+lm_p_love_lake-1 | prawdziwe zdjęcie: jeziora w kształcie serc wśród wydm z lotu ptaka, mgła
+lm_p_sir_bani_yas-1 | prawdziwe zdjęcie: żyrafa wśród krzewów na wyspie
+lm_p_wahat_al_karama-2 | prawdziwe zdjęcie: wysoka płyta pomnika z aluminium, niebo, dwie osoby u podstawy
+lm_p_wasit_nature_reserve-2 | prawdziwe zdjęcie: staw z kłodami, zielone drzewa i trzciny, kamienie na brzegu
+lm_p_zayed_national_museum-2 | prawdziwe zdjęcie: kadłub drewnianego statku (dhow) pod szklanym dachem w muzeum
+lm_palm-31 | prawdziwe zdjęcie: Palm Jumeirah z lotu ptaka, pień palmy, wieżowce i liście z willami
+market-3 | dzienny targ rękodzieła pod żaglami w cieniu drzew: ceramika, drewniane miski, ludzie w kapeluszach
+oasis-1 | aleja z palmami daktylowymi i kanałem falaj w oazie, góra w tle
+santa-3 | Mikołaj z trojgiem dzieci przy dużej choince w atrium centrum handlowego
+shelter-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) mały pies siedzi za metalowym ogrodzeniem
+showjumping-1 | jeździec w kasku skacze koniem przez kolorową przeszkodę, palmy, trybuny (skoki, nie ujeżdżenie)
+souk-2 | wnętrze tradycyjnego souku: worki przypraw, lampiony, smugi światła przez dach z drewna
+xmas-30 | prawdziwe zdjęcie: choinka ze złotymi bombkami w hotelowym lobby, dziadek do orzechów, prezenty
+xmas-33 | prawdziwe zdjęcie: choinka z pomarańczowymi bombkami i misiami w hotelowym lobby z łukowymi oknami
+xmas-34 | prawdziwe zdjęcie: oświetlona choinka nocą na piasku, palma z lampkami, słupki z czerwoną taśmą
+xmas-35 | prawdziwe zdjęcie: choinka z wielkich bombek w złotym atrium hotelu z balkonami
+xmas-5 | prawdziwe zdjęcie: choinka ze srebrno-złotymi bombkami w hotelowym lobby, dziadek do orzechów, prezenty

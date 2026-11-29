@@ -57,4 +57,5 @@ export const PHOTO_OFF = new Set<string>([
   '8cf75e32-13fc-47aa-b6fb-257113df429a', // Business Lunch at Vera Versilia – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'a7d8db20-f4d0-46bc-9a35-58d3daaa4c15', // Skyline Pool Escape at Level 47 – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'fa3053fc-4598-431a-878c-87b4857e2d44', // Kanpai Hours – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  'b4195768-be79-40c4-8a52-18c686185475', // Al Waraa Lake (Masfut) – mały staw z drzewami, a dostawał wielką betonową zaporę w górach (dam-1) – tester A 30.11
 ]);

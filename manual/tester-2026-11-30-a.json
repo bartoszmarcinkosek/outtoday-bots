@@ -1,0 +1,101 @@
+{
+ "note": "Tester A 30.11.2026: przegląd 140 kart (dodane w ostatnich 2 dniach). Duplikaty (MOTN Al Ain ×3, warsztat wieńców ×3), przełożony pokaz Fursan Al Emarat, oferty tylko z agregatora Dubai Daily Deals (ukryte do potwierdzenia u lokalu), typ oferty, opisy.",
+ "update_event_ids": [
+  {
+   "id": "0686576c-ad94-493b-b26a-2e34cdcd3e04",
+   "set": {
+    "end_date": "2026-12-17",
+    "description": "A festive crafting evening at Reform Social & Grill where guests make a wreath or table centrepiece to take home, with materials, nibbles and refreshments included. Held on three Thursdays: 3, 10 and 17 December."
+   }
+  },
+  {
+   "id": "2b9a21ee-de42-4a9d-82ac-86d8759e0bf0",
+   "set": {
+    "title": "Mother of the Nation Festival – Al Ain",
+    "venue": "Al Jahili Park",
+    "description": "The Mother of the Nation (MOTN) Festival comes to Al Jahili Park in Al Ain from 28 November to 2 December, with fun rides, arcade games, live shows, street food and desserts. Tickets are sold online."
+   }
+  },
+  {
+   "id": "e4166484-e2c9-46da-8f70-6ec0d7919fb2",
+   "set": {
+    "description": "UAE Pro League football: Al Wahda host Al Wasl at Al Nahyan Stadium in Abu Dhabi. Tickets from AED 20."
+   }
+  },
+  {
+   "id": "e7c803e0-5d70-478b-b1db-bad10ee5ed43",
+   "set": {
+    "venue": "Ibn AlBahr, Club Vista Mare, Palm Jumeirah"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "35dc018b-65b0-4021-b62e-a0ed80d0e8f3",
+  "4a82867e-e2d7-4e9b-8cc9-8198f187b277",
+  "38dbaf92-ec5c-4f64-8306-4f3b244071c5",
+  "6b6d1d10-1269-4fa1-b6b4-c2f24ac8a5c7",
+  "2a9569db-e703-46ae-b54e-883f3fff1a7f"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "94558efc-fca6-4e01-aa21-d03e9f88b8c3",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "2024229b-8f8b-40d1-b58a-5c8d75ee7bf4",
+   "set": {
+    "city": "Ras Al Khaimah",
+    "venue": "Longbeach Campground"
+   }
+  },
+  {
+   "id": "1e18ecfd-a613-48c4-a2a9-0fa81df6e624",
+   "set": {
+    "venue": "Il Forno"
+   }
+  },
+  {
+   "id": "47191173-732f-4378-922b-adb9522ff524",
+   "set": {
+    "venue": "Il Forno"
+   }
+  },
+  {
+   "id": "a741cdf1-73f6-4083-9b02-9d158c8ce8a3",
+   "set": {
+    "venue": "Il Forno"
+   }
+  },
+  {
+   "id": "5adca2fa-6b10-48f4-a664-ef98935cec13",
+   "set": {
+    "venue": "Laguna Beach Taverna & Lounge"
+   }
+  },
+  {
+   "id": "66cc6ab5-c40b-4baa-8293-8cdf76db196e",
+   "set": {
+    "venue": "Laguna Beach Taverna & Lounge"
+   }
+  },
+  {
+   "id": "a5d14290-7c15-4c3e-acde-7c78eedcc9e4",
+   "set": {
+    "venue": "Laguna Beach Taverna & Lounge",
+    "deal_type": "happy_hour"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "1e18ecfd-a613-48c4-a2a9-0fa81df6e624",
+  "47191173-732f-4378-922b-adb9522ff524",
+  "a741cdf1-73f6-4083-9b02-9d158c8ce8a3",
+  "2024229b-8f8b-40d1-b58a-5c8d75ee7bf4",
+  "5adca2fa-6b10-48f4-a664-ef98935cec13",
+  "66cc6ab5-c40b-4baa-8293-8cdf76db196e",
+  "a5d14290-7c15-4c3e-acde-7c78eedcc9e4",
+  "91a4f443-0d41-4688-8fb1-43fd58afbf4b"
+ ]
+}
