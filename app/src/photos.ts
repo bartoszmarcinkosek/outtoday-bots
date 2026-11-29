@@ -465,7 +465,6 @@ const RULES: [RegExp, string][] = [
   [/\brun\b|running|marathon|\b(3|5|10|21)k\b|\d+ ?km\b|parkrun|race run|trail race|relay/i, 'running'],
   // tenis to nie padel (Dubai Duty Free Tennis Championships dostawał kort padla – tester A 27.11): własne zdjęcie albo ikonka
   // „Padel Tennis Social” to padel, nie korty Dubai Duty Free (kontrola 28.11)
-  [/dubai duty free tennis/i, 'tennis_dd'],  // zdjęcie Agi ze stadionu Dubai Duty Free
   [/padel|squash|pickleball/i, 'padel'],
   [/tennis/i, 'tennis'],
   // zawody kulturystyczne na scenie – nie trening na plaży (tester 26.11); po biegach („Run ... Bodybuilding Federation” to bieg)
@@ -914,6 +913,7 @@ const STRICT_PLACE = new Set(['museums', 'attractions', 'parks', 'markets', 'day
 const VENUE_PHOTO: [RegExp, string][] = [
   [/conrad abu dhabi|etihad towers/i, 'lm_v_conrad_etihad'],
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
+  [/dubai duty free tennis/i, 'tennis_dd'],  // zdjęcie Agi ze stadionu Dubai Duty Free
   [/bar du port beach/i, 'lm_v_bar_du_port_rak'],  // zdjęcia Julii z GPS (Bar du Port Beach, RAK); miasto pilnuje photo_city
   [/rove al marjan/i, 'lm_v_rove_marjan'], [/anantara mina/i, 'lm_v_anantara_mina'], [/25 minutes to tulum/i, 'lm_v_tulum'], [/hampton by hilton marjan/i, 'lm_v_hampton_marjan'],  // zdjęcia Julii po GPS
 ];
