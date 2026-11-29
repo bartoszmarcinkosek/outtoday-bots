@@ -44,7 +44,7 @@ export function badgesFor(item: Item, now: Date = new Date()): string[] {
   return out;
 }
 
-export function ItemCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void }) {
+export function ItemCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void; why?: string }) {
   const { item } = props;
   const c = item.look;
   const badges = badgesFor(item);
@@ -88,6 +88,11 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
         {!!item.priceText && !item.free && (
           <Text style={[styles.cardPrice, { color: c.title }]} numberOfLines={1}>
             {item.priceText}
+          </Text>
+        )}
+        {!!props.why && (
+          <Text style={[styles.cardSub, { color: c.accent, fontStyle: 'italic', marginTop: 3 }]} numberOfLines={1}>
+            {props.why}
           </Text>
         )}
       </View>

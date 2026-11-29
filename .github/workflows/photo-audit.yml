@@ -31,3 +31,5 @@ jobs:
           DAYS: ${{ inputs.days }}
           POOL: "1"
         run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts
+      - name: Recommender test (For you, 5 person)
+        run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/rec_test.ts

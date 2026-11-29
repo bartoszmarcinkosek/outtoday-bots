@@ -12,6 +12,7 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
 import { reportError } from './src/errors';
 import { photoFor } from './src/photos';
+import { EMPTY_PROFILE, MIN_SIGNAL, Profile, Rec, SIGNAL, learn, recommend } from './src/recommend';
 import { count } from './src/stats';
 import { DOW_CHIPS, fmtDate, inRange, rangeFor } from './src/dates';
 import {
@@ -46,6 +47,7 @@ const DAY_CHIPS = [
 const PRICE_CAPS = [100, 200, 300];
 const PREFS_KEY = 'outtoday.prefs.v1';
 const FAVS_KEY = 'outtoday.favs.v1';
+const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
 // Mapa na Androidzie wymaga klucza Google Maps w buildzie (app.json) – do tego czasu tylko iPhone (Apple Maps).
 const MAP_OK = Platform.OS === 'ios';
@@ -97,6 +99,8 @@ function Main() {
   const [city, setCity] = useState('Abu Dhabi');
   const [zones, setZones] = useState<string[]>([]);
   const [favs, setFavs] = useState<string[]>([]);
+  const [profile, setProfile] = useState<Profile>(EMPTY_PROFILE);
+  const [profileReady, setProfileReady] = useState(false);
 
   // Filtry
   const [day, setDay] = useState('today');
@@ -161,6 +165,8 @@ function Main() {
         if (u && typeof u === 'object') setUsage(u);
         const f = JSON.parse((await AsyncStorage.getItem(FAVS_KEY)) ?? '[]');
         if (Array.isArray(f)) setFavs(f);
+        const pr = JSON.parse((await AsyncStorage.getItem(PROFILE_KEY)) ?? 'null');
+        if (pr && typeof pr === 'object' && pr.terms && pr.cats) setProfile({ ...EMPTY_PROFILE, ...pr });
         // "Co nowego": licznik wpisów dodanych od poprzedniej wizyty.
         const ints = JSON.parse((await AsyncStorage.getItem(INTERESTS_KEY)) ?? 'null');
         if (Array.isArray(ints)) setInterests(ints); else setStrip(true);
@@ -170,6 +176,7 @@ function Main() {
       } catch {
         // Brak zapisanych ustawień: zostają domyślne.
       }
+      setProfileReady(true);
       load();
       // Lokalizacja służy tylko do sortowania "najbliżej mnie". Bez zgody apka działa dalej.
       try {
@@ -230,7 +237,17 @@ function Main() {
     if (t.length < 2) return;
     count('search', `${searchItems(all, t).length > 0 ? 'ok' : '0'}|${t}`, city);
   };
+  // „For you”: apka uczy się z zachowania (otwarcie karty, serduszko, plan) – profil zostaje w telefonie.
+  const learnFrom = (it: Item | undefined, weight: number) => {
+    if (!it) return;
+    setProfile((prev) => {
+      const next = learn(prev, it, weight);
+      AsyncStorage.setItem(PROFILE_KEY, JSON.stringify(next)).catch(() => undefined);
+      return next;
+    });
+  };
   const toggleFav = (key: string) => {
+    learnFrom(all.find((i) => i.key === key), favs.includes(key) ? -SIGNAL.fav : SIGNAL.fav);
     setFavs((prev) => {
       const adding = !prev.includes(key);
       const it = adding ? all.find((i) => i.key === key) : undefined;
@@ -252,6 +269,14 @@ function Main() {
 
   const all = useMemo(() => (data ? buildItems(data, me) : []), [data, me]);
   const nearDeals = useMemo(() => (selected ? nearbyDeals(selected, all) : []), [selected, all]);
+  // Pierwsze uruchomienie po aktualizacji: profil „For you” startuje z już zapisanych serduszek (bez pytań do użytkownika).
+  useEffect(() => {
+    if (!profileReady || profile.n > 0 || favs.length === 0 || all.length === 0) return;
+    let p = EMPTY_PROFILE;
+    for (const k of favs) { const it = all.find((i) => i.key === k); if (it) p = learn(p, it, SIGNAL.fav); }
+    if (p.n > 0) { setProfile(p); AsyncStorage.setItem(PROFILE_KEY, JSON.stringify(p)).catch(() => undefined); }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [profileReady, all.length]);
 
   // Rejony dostępne w każdym mieście (tylko te, w których coś jest).
   const available = useMemo(() => {
@@ -398,14 +423,15 @@ function Main() {
   const isDate = /^\d{4}-\d{2}-\d{2}$/.test(day);
   const labelFor = (t: ListTab, key: string) => (t === 'deals' ? dealStyle(key) : cat(key));
   // idx/arr przychodzą z .map() i FlatList – dzięki nim sąsiednie karty dostają różne zdjęcia
-  const card = (item: Item, idx?: number, arr?: readonly Item[]) => {
-    const prev = arr && idx ? arr[idx - 1] : undefined;
+  const cardWith = (item: Item, prev?: Item, why?: string) => {
     const photo = photoFor(item, prev ? photoFor(prev) : null);
     return (
-      <ItemCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)}
-        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); }} />
+      <ItemCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)} why={why}
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
     );
   };
+  const card = (item: Item, idx?: number, arr?: readonly Item[]) => cardWith(item, arr && idx ? arr[idx - 1] : undefined);
+  const recCard = (r: Rec, idx: number, arr: readonly Rec[]) => cardWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
   const refreshControl = (
     <RefreshControl refreshing={refreshing} tintColor={colors.primary}
       onRefresh={async () => { setRefreshing(true); await load(); setRefreshing(false); }} />
@@ -457,7 +483,7 @@ function Main() {
       {!data ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: 60 }} />
       ) : tab === 'today' ? (
-        <TodayScreen local={local} card={card} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
+        <TodayScreen local={local} card={card} recCard={recCard} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
@@ -770,6 +796,7 @@ function rankToday(items: Item[], now: Date): Item[] {
 function TodayScreen(props: {
   local: Item[]; card: (i: Item) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
   interests: string[]; onInterests: () => void;
+  recCard: (r: Rec, idx: number, arr: readonly Rec[]) => React.ReactNode; profile: Profile; favs: string[];
   strip: boolean; onPick: (k: string) => void; onCloseStrip: () => void;
 }) {
   const now = new Date();
@@ -790,9 +817,14 @@ function TodayScreen(props: {
   const onToday = ranked.filter((i) => !tonight.includes(i));
   // "For you": najbliższe 7 dni w wybranych kategoriach (żeby wybór było widać, nawet gdy dziś nic z nich nie ma).
   const week: [string, string] = [today, todayIso(new Date(now.getTime() + 6 * 86400000))];
-  const forYou = props.interests.length
-    ? sortItems(props.local.filter((i) => i.event && props.interests.includes(i.catKey) && inRange(i.event, week)), 'default')
-    : [];
+  // 29.11.2026: system rekomendacji (src/recommend.ts) – uczy się z serduszek i otwieranych kart; kandydaci: wydarzenia z 7 dni + dzisiejsze oferty.
+  const forYou = useMemo(() => (props.profile.n < MIN_SIGNAL && props.interests.length === 0 ? [] : recommend(
+    props.profile,
+    props.local.filter((i) => (i.event && inRange(i.event, week) && !endedToday(i, now)) || (i.deal && dealOnDay(i.deal, now.getDay()) && !dealEndedToday(i.deal, now))),
+    props.local,
+    { now, favs: props.favs, interests: props.interests, max: 6, catLabel: (k, i) => (i.kind === 'deal' ? dealStyle(k) : cat(k)).label },
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  )), [props.local, props.profile, props.favs, props.interests, today, now.getHours()]);
   const freeToday = onToday.filter((i) => i.free);
   const deals = props.local.filter((i) => i.deal && dealOnDay(i.deal, now.getDay()) && !dealEndedToday(i.deal, now));
   const rank = (i: Item) => (dealOnNow(i.deal!, now) ? 0 : dealEndedToday(i.deal!, now) ? 2 : 1);
@@ -828,7 +860,12 @@ function TodayScreen(props: {
 
   const blocks = [
     section('Tonight', tonight, 5, () => props.jump({ tab: 'events', day: 'today' })),
-    section('For you this week', forYou, 5, () => props.jump({ tab: 'events', day: 'all', key: props.interests.length === 1 ? props.interests[0] : null })),
+    forYou.length < 3 ? null : (
+      <View key="For you" style={{ marginBottom: 10 }}>
+        <View style={styles.secHead}><Text style={styles.secTitle}>For you</Text></View>
+        {forYou.map(props.recCard)}
+      </View>
+    ),
     section(tonight.length ? 'Also on today' : 'On today', onToday, tonight.length ? 3 : 5, () => props.jump({ tab: 'events', day: 'today' })),
     section('This weekend', byInterest(weekend), 5, () => props.jump({ tab: 'events', day: 'weekend' })),
     section('Last chance', ending, 4, () => props.jump({ tab: 'events', day: 'all', ending: true })),
