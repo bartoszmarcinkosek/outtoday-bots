@@ -1,0 +1,34 @@
+{
+ "note": "Brakujące miejsca, partia 3 (29.11)",
+ "places": [
+  {
+   "name": "Sir Bani Yas Island",
+   "category": "daytrips",
+   "area": "Al Dhafra (boat from Jebel Dhanna jetty)",
+   "city": "Abu Dhabi",
+   "official_url": "https://visitabudhabi.ae/en/where-to-go/islands/sir-bani-yas-island",
+   "is_free": false,
+   "price_text": "No island entry fee; safaris and activities are paid",
+   "description": "Nature island off the far west coast of Abu Dhabi, more than half of it a wildlife reserve where oryx, gazelles, giraffes and cheetahs roam free. Go on a 4x4 safari in the Arabian Wildlife Park, kayak the mangroves or see the ruins of an ancient Christian monastery. Drive about 2.5–3 hours from Abu Dhabi to Jebel Dhanna jetty, then take the boat; book a day pass or tour ahead.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "visitabudhabi.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Hatta Wadi Hub",
+   "category": "active",
+   "area": "Hatta",
+   "city": "Dubai",
+   "official_url": "https://visithatta.com/en/",
+   "is_free": false,
+   "price_text": "Pay per activity",
+   "hours_text": "Seasonal: roughly mid-September/October to April",
+   "description": "Adventure base in the Hajar mountains: ziplines, an aerial ropes park, water slides and jump park, archery, axe throwing, trampolines and a mountain-bike centre with rentals for the Hatta trails. Open in the cooler season only, so check the dates before you drive out.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "visithatta.com",
+   "status": "approved"
+  }
+ ]
+}
