@@ -27,6 +27,7 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           MAX_HINTS: ${{ inputs.max || '200' }}
+          ALLOW_SEARCH: "1"  # zgoda właściciela 29.11.2026 („Tak. Budować i puścić”, szacunek 2–3 USD)
         run: pip install -q -r requirements.txt && python bot/hints_bot.py | tee /tmp/hx.log
       - env:
           GH_TOKEN: ${{ github.token }}
