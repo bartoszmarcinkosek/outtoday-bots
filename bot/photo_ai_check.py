@@ -80,11 +80,14 @@ def main():
                 "description": (x.get("description") or x.get("details") or "")[:500]}
         card = {k: v for k, v in card.items() if v not in (None, "")}
         try:
-            r = client.messages.create(model=MODEL, max_tokens=200, system=RULES, messages=[{"role": "user", "content": [
+            r = client.messages.create(model=MODEL, max_tokens=1500, system=RULES, messages=[{"role": "user", "content": [
                 {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(open(c["file"], "rb").read()).decode()}},
                 {"type": "text", "text": "Card:\n" + json.dumps(card, ensure_ascii=False) + f"\nPhoto file name (a hint of what it was meant to show): {c['photo']}"}]}])
-            m = re.search(r"\{.*\}", r.content[0].text, re.S)
-            v = json.loads(m.group(0)) if m else {}
+            txt = "".join(getattr(b, "text", "") or "" for b in r.content if getattr(b, "type", "") == "text")
+            m = re.search(r"\{.*\}", txt, re.S)
+            if not m:
+                print(f"PX|ERR|{c['id']}|brak odpowiedzi JSON"); continue
+            v = json.loads(m.group(0))
         except SystemExit:
             raise
         except Exception as e:
