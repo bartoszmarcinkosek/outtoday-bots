@@ -14,7 +14,7 @@
 2026-11-29 | event | 5ccaba6d-f54c-4762-93a7-a2a4a90080b1 | Brush Lettering Workshop | description | Start time is unresolved: text gives both 4 pm and 6 pm and tells readers to check with the venue. | fixed
 2026-11-29 | event | 48d2c9c0-f305-43e7-9dd9-bb5654598880 | Candlelight: Ed Sheeran meets Coldplay | description | Generic classical-concert text never mentions Ed Sheeran or Coldplay, so it may describe a different programme. | false
 2026-11-29 | event | fd5383da-1d61-4cb5-ae50-a30e95fd48e7 | البرنامج الصباحي- كتاب " لمعان النجوم "- نادية هاشمي (In Arabic: Morning programme - 'Stars Shine' by Nadia Hashemi) | is_free | Price text says free to join, but is_free is false. | fixed
-2026-11-29 | event | 960370a3-e226-409d-9bd2-addc6c8c13aa | Candlelight Concert: Hans Zimmer | end_time | Description says the concert runs 60 minutes, but times show 18:00 to 22:00. | unsure
+2026-11-29 | event | 960370a3-e226-409d-9bd2-addc6c8c13aa | Candlelight Concert: Hans Zimmer | end_time | Description says the concert runs 60 minutes, but times show 18:00 to 22:00. | fixed
 2026-11-29 | event | 765c1804-aa97-4a2f-a6e3-23285bf20e77 | Social Games in a Medieval Tavern | is_free | Price text says free to join, but is_free is false. | fixed
 2026-11-29 | event | bead78b6-e0b6-455c-8edc-a43d848e8525 | A Night in Havana | description | "Link in bio" is a social-media placeholder, not a usable booking instruction. | fixed
 2026-11-29 | event | 5ca055ed-cbe4-48ed-88a6-e0861d03d7f8 | RISO Station | description | Describes a listing source rather than the RISO Station event itself; too thin to be useful. | fixed
@@ -136,7 +136,7 @@
 2026-11-29 | deal | f21c346d-59ac-42e6-bb85-9c4372ede138 | Arabic Night | kid_friendly | Night-out buffet with an alcoholic 'house beverages' tier should not be marked kid-friendly. | false
 2026-11-29 | deal | b5a23c3f-ba61-4e83-81ff-135b1b3738df | Moules Frites | deal_type | Just an ordinary menu dish with no stated special offer, and the night_out label doesn't fit. | false
 2026-11-29 | deal | cf1aa1b2-37b9-4299-b59e-defb920e37af | Stir-Fry Noodles & Wine | days_of_week | Limited to weekdays, but the details also describe weekend availability (12NN to 11PM), which is missing. | fixed
-2026-11-29 | deal | 7d79e36d-5029-4c6b-ade9-937c5dc827ba | Happy Hour | start_time | Details say hours differ by day, but one fixed 16:00-20:00 window is given for every day. | unsure
+2026-11-29 | deal | 7d79e36d-5029-4c6b-ade9-937c5dc827ba | Happy Hour | start_time | Details say hours differ by day, but one fixed 16:00-20:00 window is given for every day. | fixed
 2026-11-29 | deal | b7b64cd6-4042-47dc-a7de-e0bc79b6aef8 | Family Day Pass Offer | days_of_week | Days are Monday to Thursday only, but price_text gives a separate Sat and Sun price. | fixed
 2026-11-29 | deal | 5e7e6838-842c-4c5e-9d76-d76f0f62b6ce | Midday Express | details | Ordinary weekday lunch menu at a flat price with nothing special; not clearly a reason to go out. | false
 2026-11-29 | deal | fa3053fc-4598-431a-878c-87b4857e2d44 | Kanpai Hours | start_time | Price text says weekends run 3pm-7pm, but the card covers all days from 5pm. | false
@@ -179,7 +179,7 @@
 2026-11-29 | deal | 8a18f713-125e-4516-b359-803daa252079 | Afternoon Tea at Raffles Salon | deal_type | Afternoon tea is filed as 'lunch' but is an afternoon tea service, 14:00-18:00. | false
 2026-11-29 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | kid_friendly | Brunch lists a child price (AED 175, ages 6-11), yet kid_friendly is false. | fixed
 2026-11-29 | deal | f5f955cd-fd5d-4d18-818b-6cf3235ce0d3 | Euphoria Saturday Night | ladies_only | Details offer ladies free drinks 8-11 PM, but the card is not marked ladies_only. | fixed
-2026-11-29 | deal | 3bca7ef1-bee3-4cd0-9040-36805f0f5f58 | Soluna Beach Club Access | venue | Venue says Ciel Dubai Marina (Dubai Marina), but details place the club on Palm Jumeirah. | unsure
+2026-11-29 | deal | 3bca7ef1-bee3-4cd0-9040-36805f0f5f58 | Soluna Beach Club Access | venue | Venue says Ciel Dubai Marina (Dubai Marina), but details place the club on Palm Jumeirah. | fixed
 2026-11-29 | deal | c0b6cded-2b71-4693-af80-81c6e60d01cd | Breakup Tuesdays | ladies_only | Offer gives ladies free unlimited drinks, but ladies_only is marked false. | fixed
 2026-11-29 | deal | c5767edd-38f4-4011-a3c1-07b24bae3407 | Day pass: The St. Regis Saadiyat Island Resort | details | Details are a fragment ("AED 100 or AED 200 redeemable") that does not clearly describe the day pass. | fixed
 2026-11-29 | deal | 26ec4b9d-291c-4b9c-a5d8-81a033649cf5 | Mama's Brunch After Party | ladies_only | Price text gives a separate ladies' rate (AED 149), but the card is not marked ladies_only. | false
@@ -198,7 +198,7 @@
 2026-11-29 | place | 6e702850-4de0-4f5a-ab81-1969c2772b20 | Riverland Dubai | is_free | Description says free-entry, but is_free is false. | fixed
 2026-11-29 | place | 702e85fe-18fb-49bf-89d2-b5666d8f0143 | Old Souk | description | Refers to hours listed in 2024, which is outdated for a 2026 listing. | fixed
 2026-11-29 | place | 735dace2-0d1b-4a20-8fc0-e37526f330b1 | Carpet Souk | description | Refers to hours listed in 2024, which is outdated for a 2026 listing. | fixed
-2026-11-29 | place | da4fc01a-0663-49d2-a88c-2c894f561b44 | Al Ain Zoo | hours_text | Hours say open daily, but the description says the zoo is closed in summer. | unsure
+2026-11-29 | place | da4fc01a-0663-49d2-a88c-2c894f561b44 | Al Ain Zoo | hours_text | Hours say open daily, but the description says the zoo is closed in summer. | fixed
 2026-11-29 | place | 95939f8f-a172-4094-8564-487af1df7291 | Ferrari World Abu Dhabi | hours_text | "check the day" is a vague placeholder rather than actual opening hours. | fixed
 2026-11-29 | place | cd13eb94-4b5e-497d-9de4-9f6b9bc92888 | NYU Abu Dhabi Art Gallery | hours_text | Contains an instruction about registration rather than opening hours; placeholder-like text. | fixed
 2026-11-29 | place | d94ef222-c2aa-4071-98f0-5f4ff9778a5b | Emirates Palace public areas | hours_text | Contains a dress code ('Smart-casual dress'), not opening hours; text belongs in another field. | fixed
@@ -210,7 +210,7 @@
 2026-11-29 | place | 30f24cf6-6cb6-446b-ac27-6004913e8258 | Sharjah Discovery Centre | hours_text | Venue is closed until further notice, so it is not a reason to go out. | fixed
 2026-11-29 | place | a3765a05-2911-4910-afe2-24c210dca260 | RIVA Beach Club | kid_friendly | Beach club with a happy hour is a bar/nightlife venue, so kid_friendly true is questionable. | false
 2026-11-29 | place | 39867cb3-4d3e-4a6a-8c5d-558e320a7f27 | Al Gurm Corniche Park | price_text | Contains placeholder text "to confirm" instead of a finished price statement. | fixed
-2026-11-29 | place | cb4cea26-0b77-4953-8545-5b0c37eb7fa8 | Al Ain Palace Museum | description | Says the museum is currently closed for renovation, which contradicts the listed opening hours and free admission. | unsure
+2026-11-29 | place | cb4cea26-0b77-4953-8545-5b0c37eb7fa8 | Al Ain Palace Museum | description | Says the museum is currently closed for renovation, which contradicts the listed opening hours and free admission. | fixed
 2026-11-29 | place | f96a5025-f89a-4380-b2e5-ddb3b9979635 | Al Wathba Fossil Dunes | is_free | Description calls the protected area free, but is_free is false. | fixed
 2026-11-29 | place | e0e95d4f-8153-4afb-950c-a76f1f0dacaf | Flamingo Beach | is_free | Description calls it a free public beach, but is_free is false. | fixed
 2026-11-29 | place | 3382dfbd-8f8f-44ee-8ebd-09b1131d7bad | Bookends Preloved Bookshop | description | Ordinary second-hand bookshop selling online or through its stores; nothing special that gives a reason to go out. | false

@@ -1,0 +1,40 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "960370a3-e226-409d-9bd2-addc6c8c13aa",
+   "set": {
+    "end_time": null,
+    "description": "A candlelit concert performed by a string quartet, playing Hans Zimmer film score melodies from Inception, Interstellar, The Lion King and Gladiator. It is a tribute event, not endorsed by the artist. Two sessions at ADNEC Centre Al Ain: 18:00 and 20:00."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7d79e36d-5029-4c6b-ade9-937c5dc827ba",
+   "set": {
+    "details": "Drinks from AED 25, including cocktails. Monday to Thursday 4pm to 8pm; Friday to Sunday 2pm to 8pm."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3bca7ef1-bee3-4cd0-9040-36805f0f5f58",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cb4cea26-0b77-4953-8545-5b0c37eb7fa8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "da4fc01a-0663-49d2-a88c-2c894f561b44",
+   "set": {
+    "description": "Large zoo with a children's zoo."
+   }
+  }
+ ]
+}
