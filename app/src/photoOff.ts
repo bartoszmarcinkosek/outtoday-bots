@@ -48,4 +48,13 @@ export const PHOTO_OFF = new Set<string>([
   '81b8af65-8340-4a26-a8a2-efc817cf4e81', // Sundown at Turtle Bay – AI 2026-11-29: Shows nachos, but the deal is for sushi rolls, so the cuisine is wrong. (było happy_hour-9)
   'd1033c8e-ee94-4e12-8097-08827a46c465', // December Ladies' Happy Hours – free shisha for ladies – AI 2026-11-29: Ladies-only shisha deal shows a man and sushi dining, not shisha. (było ladies_night-8)
   'fc0bb7f1-ef8c-4f68-9190-693bf2483e79', // Papas Ladies' Night – AI 2026-11-29: Ladies-only Italian night, but photo shows a man and sushi. (było ladies_night-8)
+  '468be126-c222-4408-a4f6-cad6214f330e', // La Fontaine's Fables holiday camp – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  '9c097fec-dbe9-4ded-b6d5-710d58d5aabb', // Disney's The Lion King Live in Concert – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  'a0240b60-9103-4c39-a83f-9611b91a33a8', // Disney's Frozen Live in Concert – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  'e827091b-e278-460f-be7f-181c71426e90', // Winter Splash Camp – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  '10c67c12-82d6-4cf1-aa64-6f05ebc3c992', // Mirzam Chocolate Makers – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  '3dd16c36-0fd1-45a2-9f37-51a6e4ffb6bd', // Bella's Friday Late Brunch – From Aperitivo to After Dark – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  '8cf75e32-13fc-47aa-b6fb-257113df429a', // Business Lunch at Vera Versilia – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  'a7d8db20-f4d0-46bc-9a35-58d3daaa4c15', // Skyline Pool Escape at Level 47 – kontrola AI całej bazy 29.11, potwierdzone ręcznie
+  'fa3053fc-4598-431a-878c-87b4857e2d44', // Kanpai Hours – kontrola AI całej bazy 29.11, potwierdzone ręcznie
 ]);

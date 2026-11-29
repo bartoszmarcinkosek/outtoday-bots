@@ -13,7 +13,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Dostają numery od 900001, więc działają z tymi samymi zasadami co zdjęcia w paczce (nazwa = klucz-numer).
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
-const DISABLED = new Set(['lm_p_kalba_gardens-1', 
+const DISABLED = new Set(['ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
   // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
   'happy_hour-3', 'happy_hour-4',
   // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
@@ -624,6 +624,7 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  ['italian-2', /beach|mare|\bsea\b|saadiyat|palm|lunch|aperitivo|workcation|pool/i],  // taras przy plaży w dzień – nie dla pubu/klubu golfowego (AI 29.11)
   ['nightlife-3', /beach|surf club|bar du port|\bbdp\b|sunset|sundown|pool|playa|barbossa|aloha/i],
   // 29.11 nowe z Canvy: kuchnie tylko przy swojej kuchni, ring tylko przy walkach, wieczorny brunch tylko wieczorem, sprzątanie plaży tylko przy akcjach eko
   ['dinner-10', /sushi|japanese|omakase|izakaya|teppan|bento|gyoza|ebisu|hiru gozen|baoli|karma/i], ['dinner-11', /asian|chinese|thai|ramen|dim ?sum|noodle|korean|vietnam|shanghai|five spice|cantonese/i],
@@ -1152,6 +1153,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['170724c0-4f2f-475c-acba-10ab8bd0a707', ['day_pass-4']],  // Ladies' Day at The Lean – hotel bez plaży (AI 29.11)
+  ['e91eb6af-d2f1-4e22-a14c-6adf1890097f', ['day_pass-4']],  // Day pass: Courtyard by Marriott World Trade Center – hotel bez plaży (AI 29.11)
   ['0bf8de25-2411-4941-af57-a5caf5e9d25f', ['dinner-11']],            // Lost in Shanghai (Hakkasan) – kuchnia chińska
   ['dd22361a-0264-4eef-b649-a21d08d413a6', ['dinner-13']],            // Taco Tuesday – tacos
   ['94558efc-fca6-4e01-aa21-d03e9f88b8c3', ['dinner-4']],             // Wagyu & Fries Tuesdays – stek
