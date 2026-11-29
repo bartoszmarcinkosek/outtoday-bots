@@ -751,7 +751,7 @@ function wrongCity(name: string, city?: string | null): boolean {
   const c = PHOTO_CITY[name.replace(/-\d+$/, '')];
   return !!c && !!city && c !== city;
 }
-function allowed(f: number, item: Item, text: string): boolean {
+function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   const n = PHOTO_NAMES.get(f);
   if (!n) return true;
   if (DISABLED.has(n)) return false;
@@ -780,7 +780,7 @@ function allowed(f: number, item: Item, text: string): boolean {
     if (item.place?.is_indoor === true && OUTDOOR_KEYS.has(k)) return false;
     if (item.place?.is_indoor === false && INDOOR_KEYS.has(k)) return false;
   }
-  const re = ONLY_IF.get(n);
+  const re = chosen ? undefined : ONLY_IF.get(n);  // chosen: plik wybrany ręcznie dla tego rodzaju miejsca (PLACE_TYPE)
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
   // świąteczny event z kategorii jedzenie (Christmas Day at Nikki Beach): stół, nie choinka ani jarmark (tester A 27.11)
@@ -974,9 +974,10 @@ export function photoPoolFor(item: Item): number[] {
     if (own.length) return own;
     const n = item.rawTitle ?? item.title;
     const act = PLACE_ACTIVITY.find(([re]) => re.test(n));
-    if (act) return (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n));
+    const ap = act ? (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n)) : [];
+    if (ap.length) return ap;
     const typ = PLACE_TYPE.find(([re]) => re.test(n));
-    if (typ) return typ[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n));
+    if (typ) return typ[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n, true));
     return [];
   }
   return photoPoolStrict(item);
@@ -1033,7 +1034,8 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/kidzania/i, ['kidzania-1']],
   [/madame tussauds/i, ['waxmuseum-1']],
   [/museum of illusions/i, ['illusions-1']],
-  [/teamlab/i, ['immersive-1', 'immersive-2']],
+  [/teamlab|arte museum/i, ['immersive-1', 'immersive-2']],
+  [/bungee/i, ['bungee-1']],
   [/pixoul|gaming/i, ['gaming-1']],
   [/rolldxb|roller/i, ['rollerskate-1']],
   [/real madrid world/i, ['attractions-1', 'attractions-2']],
