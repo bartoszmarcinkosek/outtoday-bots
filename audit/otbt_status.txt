@@ -95,3 +95,8 @@ Al Ain: Hili Fun City, Wadi Adventure (jest jako Al Ain Adventure), Sheikha Sala
 Szardża: Sharjah Classic Cars Museum (strona podaje zamknięcie „do odwołania” – sprawdzić), Al Noor Mosque, Flag Island, Al Heera Beach, Al Badayer, Fossil Rock, Souq Al Jubail.
 RAK: Iceland Water Park (stara domena przejęta przez kasyno – znaleźć aktualną), Khatt Springs, Al Marjan Island, Wadi Ghalilah.
 Fudżajra: Wadi Abadilah, Dadna/Sandy Beach, bull butting (piątki), Al Hala. Adżman: Al Jurf, Al Murabaa Watchtower, Ajman Heritage District. UAQ: Al Sinniyah Island, Ed-Dur, Old Town.
+
+## 29.11 – kontrola zdjęć (decyzje właściciela)
+1. Metki: photos/photo_city.json (miasto zdjęć miejsc), CITY_BY_NAME, OUTDOOR_KEYS/INDOOR_KEYS w app/src/photos.ts.
+2. Nowe miejsca: app/src/photoReview.ts – PHOTO_REVIEWED_AT; po codziennym przeglądzie zdjęć przesunąć datę (UTC) i wysłać OTA.
+3. OD GRUDNIA (budżet 50 USD): bot z AI ma po każdym dodaniu karty ocenić, czy zdjęcie pasuje do karty (ok. 0,01 USD/kartę, tylko nowe karty). DO ZROBIENIA.
