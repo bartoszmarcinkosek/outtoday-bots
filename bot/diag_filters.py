@@ -44,7 +44,8 @@ for e in ev:
     free = bool(e.get("is_free")) or pr == 0
     if free:
         if "meetup" in (e.get("source_name") or "").lower():
-            flag("free", "events", e, "Meetup: darmowy tylko zapis", e["title"], e.get("price_text"))
+            if "free to join on meetup" not in (e.get("price_text") or "").lower():
+                    flag("free", "events", e, "Meetup: darmowy tylko zapis", e["title"], e.get("price_text"))
         elif (e.get("price_min_aed") or 0) > 0 or (AED.search(e.get("price_text") or "") and float(AED.search(e["price_text"]).group(1).replace(",", "") or 0) > 0):
             flag("free", "events", e, "is_free, a cena w AED", e["title"], e.get("price_text"))
         elif PAID.search(txt):
@@ -68,7 +69,8 @@ for p in pl:
     if indoor is True and re.search(r"\b(beach|outdoor|open[- ]air|desert|dunes?|wadi|hike|trail|safari)\b", p["name"], re.I):
         flag("indoor", "places", p, "Indoor, a nazwa wskazuje na zewnątrz", p["name"])
     free = bool(p.get("is_free")) or parse_price(p.get("price_text")) == 0
-    if free and (AED.search(p.get("price_text") or "") and float(AED.search(p["price_text"]).group(1).replace(",", "")) > 0):
+    # "Free; women's beach AED 25" = darmowy wstęp, płatna tylko część -> nie alarmuj
+    if free and not re.match(r"^\s*free\b", p.get("price_text") or "", re.I) and (AED.search(p.get("price_text") or "") and float(AED.search(p["price_text"]).group(1).replace(",", "")) > 0):
         flag("free", "places", p, "is_free, a cena w AED", p["name"], p.get("price_text"))
     if p.get("kid_friendly") and ADULT.search(txt):
         flag("kids", "places", p, f"w filtrze Kids, a tekst: '{ADULT.search(txt).group(0)}'", p["name"])
