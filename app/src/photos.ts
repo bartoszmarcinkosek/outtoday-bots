@@ -5,6 +5,7 @@
 // 5) sąsiednie karty dostają różne wersje, gdy jest z czego wybierać.
 import { Item } from './logic';
 import { PHOTO_OFF } from './photoOff';
+import { PHOTO_REVIEWED_AT } from './photoReview';
 import { PHOTO_CITY, PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES } from './photos.gen';
 import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 
@@ -664,6 +665,12 @@ const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'spor
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
+// Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
+const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
+  'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
+  'droneshow', 'nye', 'day_pass', 'obstacle', 'ropes', 'cricket', 'fort', 'ruins', 'pearl', 'motorsport', 'showjumping']);
+const INDOOR_KEYS = new Set(['museums', 'theatre', 'cinema_indoor', 'comedy', 'orchestra', 'candlelight', 'boardgames', 'quiz', 'books', 'trampoline', 'ice_rink', 'snow',
+  'indoor_skydive', 'aquarium', 'studios', 'painting', 'cooking', 'workshop', 'classes', 'talk', 'jazz', 'immersive', 'waxmuseum', 'bodybuilding', 'chess', 'science', 'artfair']);
 /** Zdjęcie miejsca z innego miasta niż karta (photos/photo_city.json). */
 function wrongCity(name: string, city?: string | null): boolean {
   const c = PHOTO_CITY[name.replace(/-\d+$/, '')];
@@ -687,6 +694,13 @@ function allowed(f: number, item: Item, text: string): boolean {
   if (only && only !== item.city) return false;
   // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
   if (wrongCity(n, item.city)) return false;
+  // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
+  // Nie dotyczy zdjęć konkretnego miejsca (lm_*): muzeum może mieć zdjęcie budynku z zewnątrz.
+  if (item.kind === 'place' && !n.startsWith('lm_')) {
+    const k = n.replace(/-\d+$/, '').replace(/_(dubai|abudhabi|sharjah|rak)$/, '');
+    if (item.place?.is_indoor === true && OUTDOOR_KEYS.has(k)) return false;
+    if (item.place?.is_indoor === false && INDOOR_KEYS.has(k)) return false;
+  }
   const re = ONLY_IF.get(n);
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
@@ -873,6 +887,8 @@ export function photoFor(item: Item, avoid?: number | null): number | null {
   // KONKRETNE MIEJSCA (muzea, atrakcje, parki, targi, wycieczki): tylko prawdziwe zdjęcie tego miejsca albo zdjęcie okolicy (lm_*),
   // nigdy ogólne zdjęcie z AI, które udaje to miejsce (Coffee Museum, Al Majaz, meczety, Aventura – zgłoszenia Agi 27.11). Inaczej ikonka.
   if (item.kind === 'place' && STRICT_PLACE.has(item.catKey)) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
+  // Nowe miejsce (jeszcze nieobejrzane w przeglądzie zdjęć): tylko zdjęcie tego konkretnego miejsca, inaczej ikonka (photoReview.ts).
+  if (item.kind === 'place' && item.created && item.created > PHOTO_REVIEWED_AT) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
   if (!p.length) return null;
   let i = hash(item.key) % p.length;
   if (p.length > 1 && p[i] === avoid) i = (i + 1) % p.length;
