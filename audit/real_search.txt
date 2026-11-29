@@ -1,2 +1,2 @@
-# 29.11 Guggenheim Abu Dhabi
-lm_p_guggenheim_ad | Guggenheim Abu Dhabi Frank Gehry Saadiyat
+# 29.11 Guggenheim
+lm_p_guggenheim_ad | Guggenheim Abu Dhabi
