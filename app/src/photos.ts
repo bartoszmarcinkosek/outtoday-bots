@@ -196,6 +196,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/al boma tower|al bomah tower/i, 'lm_p_masfout_tower'],
   [/kalba hanging gardens?/i, 'lm_p_kalba_gardens'],
   [/sir bani yas/i, 'lm_p_sir_bani_yas'],
+  [/emirates national auto museum/i, 'lm_p_enam'],
   [/\baqah beach|^al aqah( public)?( beach)?$/i, 'lm_p_aqah'],  // tylko plaża – nie muzeum aut w Al Aqah (Aga 29.11)
   [/umm al quwain mangrove|uaq mangrove/i, 'lm_p_uaq_mangrove'],
   [/dubai safari/i, 'lm_p_dubai_safari'],
