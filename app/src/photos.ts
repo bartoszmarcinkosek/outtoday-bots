@@ -354,7 +354,7 @@ const RULES: [RegExp, string][] = [
   [/\bdance\b|dancing|\bdancers?\b|breakdanc|hip[- ]?hop (dance|crew|theat)|salsa|bachata|kizomba|tango|heels|twerk|afrobeats dance|hip ?hop class|zumba|belly ?dance|riverdance/i, 'dance'],
   [/aqua ?fit|aqua ?aerobic|aqua ?zumba|water aerobic|aqua ?gym/i, 'aquafit'],
   // namorzyny, mokradła, rezerwaty przyrody: własne zdjęcie (albo ikonka), nigdy miejski park z fontanną
-  [/mangrove|wetland|nature reserve|bird sanctuary|flamingo/i, 'mangrove'],
+  [/mangrove|wetland|nature reserve|bird sanctuary|flamingo(?! beach)/i, 'mangrove'],  // Flamingo Beach (RAK) to plaża, nie namorzyny (29.11)
   // wyścig żaglówek / dhow (Dubai Offshore Sailing Club) – nie paddleboard wśród namorzynów (tester 26.11)
   [/dhow (sailing )?race|sailing race|dhow sailing|offshore sailing|sail ?gp|sail grand prix/i, 'sailing'],  // SailGP: katamarany, nie paddleboard (tester 26.11)
   // wioślarstwo na ergometrach (Masfout X Indoor Rowing w siłowni) – nie kajaki (tester A 27.11)
@@ -525,6 +525,11 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // 29.11 (Bartosz): plaże z AI wyglądające na Karaiby/Florydę/Morze Śródziemne – to nie ZEA; zdjęcie obrócone o 90°
+  ['beaches-1', /(?!)/],
+  ['beaches-3', /(?!)/],
+  ['beaches-4', /(?!)/],
+  ['lm_p_sharjah_museum_of_islamic_ci-2', /(?!)/],
   // prawdziwe zdjęcia ogólne z 28.11 – tylko gdy pasują do treści (Biennale to nie dinozaury, wędrówka po wadi to nie rejs dhow)
   ['museums-3', /natural history|dinosaur|fossil/i],
   ['museums-4', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
