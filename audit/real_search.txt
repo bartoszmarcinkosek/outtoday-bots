@@ -1,11 +1,69 @@
-# 29.11 kontrola dzienna: miejsca z ikonką (do 10)
-lm_p_cultural_foundation | Cultural Foundation Abu Dhabi
-lm_p_sharjah_maritime | Sharjah Maritime Museum
-lm_p_sharjah_archaeology | Sharjah Archaeology Museum
-lm_p_jameel_arts | Jameel Arts Centre Dubai
-lm_p_crossroads_civ | Crossroads of Civilizations Museum Dubai
+# 29.11 partia 16 – ostatnie szukanie darmowych zdjęć (inne nazwy)
+lm_p_cultural_foundation | Cultural Foundation Qasr Al Hosn building
+lm_p_guggenheim_ad | Guggenheim Abu Dhabi construction Saadiyat
+lm_p_teamlab_ad | teamLab Phenomena Saadiyat building
+lm_p_jameel | Jameel Arts Centre Jaddaf
+lm_p_421 | Warehouse421 Mina Zayed
+lm_p_nyuad_gallery | NYUAD Art Gallery Saadiyat
+lm_p_carpet_souk | Carpet Souk Mina Abu Dhabi
+lm_p_mina_zayed | Mina Port Abu Dhabi fish market
+lm_p_qaryat_al_beri | Souk Qaryat Al Beri Shangri-La
+lm_p_old_souk_ad | Al Mina souk Abu Dhabi vegetables market
+lm_p_dolphin_park | Dolphin Park Abu Dhabi
+lm_p_sir_bani_yas | Sir Bani Yas Island wildlife
+lm_p_yas_boat | Yas Marina boats
+lm_p_madame_tussauds | Madame Tussauds Bluewaters Dubai
+lm_p_museum_illusions | Museum of Illusions Al Seef
+lm_p_dubai_balloon | Dubai Balloon Atlantis Palm
+lm_p_time_out_market | Time Out Market Souk Al Bahar
+lm_p_ripe_market | Ripe Market Academy Park Dubai
+lm_p_moon_lake | Al Qudra Love Lake Moon Lake
+lm_p_smccu | Sheikh Mohammed Centre for Cultural Understanding
+lm_p_coffee_museum | Coffee Museum Al Fahidi Dubai
+lm_p_crossroads | Crossroads of Civilizations Museum Dubai
+lm_p_dewa | Mohammed bin Rashid Al Maktoum Solar Park innovation centre
+lm_p_courtyard_playhouse | Al Quoz Dubai courtyard theatre
+lm_p_hatta_rest | Hatta dam rest area
+lm_p_al_ain_souk | Al Ain central market souk
+lm_p_qattara_oasis | Qattara Oasis Al Ain
+lm_p_jimi_oasis | Al Jimi Oasis Al Ain
+lm_p_bait_mbk | Bait Mohammed bin Khalifa Al Ain
+lm_p_zafarana | Al Ain Zafarana souk
+lm_p_ajman_dhow | Ajman dhow building yard
+lm_p_ajman_murals | Ajman street art murals
+lm_p_masfout_tower | Masfut watchtower Ajman
+lm_p_masfout_oasis | Masfut oasis Hajar
+lm_p_masfout_museum | Masfout museum Ajman
+lm_p_manama_museum | Manama Ajman fort
+lm_p_muzaira_dam | Muzayra dam Ajman
+lm_p_bin_sultan_mosque | Ajman mosque heritage
+lm_p_dibba_masjid | Dibba old mosque Fujairah
+lm_p_flag_fort | Tayyibah fort Fujairah
+lm_p_rakbi_dam | Dibba dam Fujairah lake
+lm_p_wadi_dahir | Fujairah sulphur springs
+lm_p_aqah_village | Al Aqah Fujairah heritage
+lm_p_dibba_coast | Dibba Fujairah beach coast
 lm_p_shimal | Shimal archaeological site Ras Al Khaimah
-lm_p_hisn_khorfakkan | Hisn Khor Fakkan fort
-lm_p_dibba_hisn_fort | Dibba Al Hisn fort
-lm_p_umm_al_emarat_park | Umm Al Emarat Park Abu Dhabi
-lm_p_bait_mohammed_khalifa | Bait Mohammed bin Khalifa Al Ain
+lm_p_kuwaiti_souq | Ras Al Khaimah old souk
+lm_p_rak_abra | Ras Al Khaimah creek boats
+lm_p_hisn_khorfakkan | Khor Fakkan fort
+lm_p_dibba_fort | Dibba Al Hisn fort
+lm_p_bait_saeed_kalba | Kalba fort house
+lm_p_kalba_corniche | Kalba beach Sharjah
+lm_p_kalba_dam | Kalba mountains dam
+lm_p_kalba_gardens | Kalba hanging gardens
+lm_p_hefaiyah | Al Hefaiyah lake Kalba
+lm_p_shark_island | Khor Fakkan island
+lm_p_souk_sharq | Khor Fakkan souk
+lm_p_dhaid_oasis | Dhaid Sharjah palm oasis
+lm_p_sharjah_maritime | Sharjah Maritime Museum Al Khan
+lm_p_sharjah_archaeology | Sharjah Archaeology Museum
+lm_p_sharjah_science | Sharjah Science Museum
+lm_p_discovery_centre | Sharjah Discovery Centre
+lm_p_house_of_wisdom | House of Wisdom Sharjah Foster
+lm_p_qasimia_school | Al Qasimiyah School Sharjah
+lm_p_arabia_wildlife | Arabian Wildlife Centre Sharjah desert park
+lm_p_sharjah_safari | Sharjah Safari Al Dhaid
+lm_p_aljada | Aljada Sharjah Arada
+lm_p_uaq_khor | Umm Al Quwain lagoon waterfront
+lm_p_uaq_ghost | Al Jazirah Al Hamra ghost town
