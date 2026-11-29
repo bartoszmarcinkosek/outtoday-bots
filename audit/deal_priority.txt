@@ -3,3 +3,10 @@ f7dcc306-982f-4d0c-9a4b-87f5da304dc4  # szybkie sprawdzenie 26.11: AX kwoty 199 
 a5001735-3faf-42b0-b094-017d3ee9d2c1  # NOT_FOUND Unlimited Breakfast Buffet
 e10e2736-2d86-4814-9f6f-1c47ed2bca8d  # NOT_FOUND Happy hour: Belgian Cafe
 2876eedc-fb38-4b05-b299-34ca0648c19d  # sources differ on price
+2116d217-46e8-4406-94fb-7d59eb85fb4f  # dead link 2026-11-29 Day pass: Fairmont Bab Al Bahr
+ac397440-7841-4b04-9ea8-107e9e907c2e  # dead link 2026-11-29 Brunch at Prime68
+c3688366-78c8-45ae-802c-e89c70e5e5ba  # dead link 2026-11-29 Ladies' Night at Hamilton's Gastropub
+ce3dfc4b-ea55-48c9-a8df-e3dc76667688  # dead link 2026-11-29 Wanderlust Brunch
+cad49a3a-a126-4082-928c-89d5f9320d40  # dead link 2026-11-29 Brunch: McCafferty's Irish Pub (404 w kontroli jakości; strona za weryfikacją robotów)
+ed41f36a-ece8-4497-bd57-e9450cf1d9a3  # dead link 2026-11-29 Fahid Beach Club – strona przekierowuje na 404
+bcbc7baf-92e9-4670-aead-246564fb5dc2  # dead link 2026-11-29 Fahid Beach Club – strona przekierowuje na 404

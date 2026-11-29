@@ -1,0 +1,36 @@
+{
+ "note": "Weekly check 29.11.2026 (pełna kontrola bazy + linki). Odrzucone duplikaty z błędną datą wg strony biletów: Gautham Govindan (strona: 30 Jan 2027), Silly Papa (strona: 20 Mar 2027), Romeo & Juliet (strona: 18–21 Dec 2026); ukryte 27.11 duplikaty Phantom / André Rieu / Youssou N'Dour odrzucone na stałe (poprawne karty zostają). Cocktails & Comedy 6.02.2027 – strona biletów pokazuje tylko czwartki i zakończony termin, data niepotwierdzona → ukryte. Abu Dhabi Festival: linki do stron wydarzeń zamiast strony głównej + krótki opis ze strony organizatora. Festival Bay 2 Dec: opis ze strony biletów.",
+ "reject_event_ids": [
+  "62022f45-6919-4d51-ba4f-91a4ffd64da0",
+  "fffc9156-2ea6-4066-b12c-9cbca7c45e09",
+  "a4a392a1-10de-45d5-82e8-4ca7e36c42e7",
+  "4dd9ffe9-1e37-4ddf-a58a-2da6f5b56472",
+  "dda586fa-78bf-40d9-a0bc-ec7a2b726f76",
+  "6dc67fee-efaf-41bc-a445-149f09a0dda8"
+ ],
+ "hide_event_ids": [
+  "769ac58a-7fb0-4c88-a5a2-c4bf8265cf91"
+ ],
+ "update_event_ids": [
+  {
+   "id": "9225d7b6-dea3-47e4-9401-2ec248589d57",
+   "set": {
+    "official_url": "https://www.abudhabifestival.ae/events/dhafer-youssef",
+    "description": "Tunisian oud player and singer Dhafer Youssef performs at the Abu Dhabi Festival – an Abu Dhabi premiere. Ticketed concert with assigned seating."
+   }
+  },
+  {
+   "id": "da544776-c8ef-453b-b0ce-b33a771e93d7",
+   "set": {
+    "official_url": "https://www.abudhabifestival.ae/events/lisa-batiashvili-and-giorgi-gigashvili",
+    "description": "Violinist Lisa Batiashvili and pianist Giorgi Gigashvili in the Abu Dhabi Festival Recital Series – an Arab World premiere. Ticketed recital with assigned seating."
+   }
+  },
+  {
+   "id": "91c84e77-f2ce-4aa5-b8df-b2a81a7f4efb",
+   "set": {
+    "description": "Live concert at Festival Bay in Dubai Festival City Mall celebrating the UAE's 55th Eid Al Etihad, with Emirati singer Mohammed Al Shehhi. Doors open at 19:00 and the show starts at 21:00 on Wednesday, 2 December 2026."
+   }
+  }
+ ]
+}

@@ -16,3 +16,12 @@ b7f07333-9556-4c05-8fc6-47acf13ef1bb d3b712b6-1cdd-46f2-af20-8b12e1d18959 # Al B
 f55fb0e6-dd34-4d79-abfd-d4cf1fdeec44 f7dcc306-982f-4d0c-9a4b-87f5da304dc4 # Saadiyat Beach Club: ladies' early bird (Mon-Fri before 9) ≠ ladies day (Tue, Fri)
 eab671dc-9b60-486a-a0b3-f0164bf2bc1a 9c36f3bb-8d0c-4aeb-aa51-56a1f04a21f9 # King Hamad Bin Isa Al Khalifa Park ≠ Khalifa Park (inne parki w Abu Dhabi)
 e3517d5c-8215-4490-9fc7-73d9984dc83d ed063a34-e26f-4991-bb88-e524aaf3bfb3 # Hatta Wadi Hub (całe centrum przygód) vs Hatta Horses at Wadi Hub (jedna stajnia)
+55dd86da-2fb2-48b7-9141-b63e35145d8f ba49757a-ecfb-4b75-b120-dfcc79c88d24 # Ski Dubai (stok) vs Snow Cinema at Ski Dubai (kino na śniegu) – dwie różne atrakcje
+63b091bf-a241-4fbf-a9df-11ce9ce7bc0e 854b43dc-4779-4b74-b3bc-a8ffae3da5e6 # Al Rafisah Dam (zapora, punkt widokowy) vs Al Khor Kayak (wypożyczalnia kajaków na zaporze)
+bfc15e97-3de4-4adb-b68d-159878e6722c 7cb62b39-66d3-4ac1-aaa3-8a541334f284 # Mushrif Park Hiking Trail (szlak) vs Mushrif Park (cały park)
+1e59ecf0-8b4d-4c68-aece-d55fe5aff7b7 594dd642-c9be-4273-a37e-6484121c32ca # The Comedy Lab (Easy Tiger): co wtorek, strona biletów 1 Dec–26 Jan – dwa kolejne wtorki, nie błąd daty
+33413af4-72ec-49b4-a2b3-439870f56199 91c84e77-f2ce-4aa5-b8df-b2a81a7f4efb # Festival Bay: 1 Dec Balqees, 2 Dec Mohammed Al Shehhi – dwa różne koncerty, osobne bilety
+2a9ff285-b871-43a9-95c5-ed9e3309b96e d0ee4f93-c34f-46fa-963a-3e93d99483e7 # SmokeBreakers: piątek Classic BBQ (AED 179) ≠ sobota Seafood BBQ (AED 199)
+bcbc7baf-92e9-4670-aead-246564fb5dc2 ed41f36a-ece8-4497-bd57-e9450cf1d9a3 # Fahid Beach Club: Ladies' Day (pt 13–17, AED 149) ≠ Ladies' Night (pt od 21, free)
+b3f31e57-5129-4440-bd6f-7a8ab8d8c548 94f0c8fa-db9c-49c0-beb3-1a7f635258bd # Stars 'N' Bars: karaoke (wt) ≠ ladies' night (śr)
+f7dcc306-982f-4d0c-9a4b-87f5da304dc4 c764cb19-a9e2-478b-a37c-87bc92e3f09c # Saadiyat Beach Club: Ladies' Day (wt, pt AED 219) ≠ zwykły day pass
