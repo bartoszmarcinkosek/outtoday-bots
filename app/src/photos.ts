@@ -530,6 +530,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['beaches-3', /(?!)/],
   ['beaches-4', /(?!)/],
   ['lm_p_sharjah_museum_of_islamic_ci-2', /(?!)/],
+  ['lm_p_emirates_park_zoo-2', /(?!)/],  // słoń przy murze – wygląda jak budowa (Bartosz 29.11)
   // prawdziwe zdjęcia ogólne z 28.11 – tylko gdy pasują do treści (Biennale to nie dinozaury, wędrówka po wadi to nie rejs dhow)
   ['museums-3', /natural history|dinosaur|fossil/i],
   ['museums-4', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
