@@ -55,8 +55,9 @@ export const REMOTE = new Map<number, RemotePhoto>();
   // Własne zdjęcia (z serwera: Julka, Aga, właściciel – podpis pusty albo „by …”) mają pierwszeństwo przed Unsplash, Wikimedia i AI
   // (Bartosz 29.11). Konkretne miejsce: wystarczy jedno własne. Kategoria: od 3 własnych, żeby sąsiednie karty się nie powtarzały.
   for (const key of Object.keys(F)) {
+    if (!key.startsWith('lm_')) continue;  // kategorie: niżej, po ONLY_IF (własne zdjęcia z warunkiem nie mogą chować reszty)
     const own = F[key].filter(isOwn);
-    if (own.length && own.length < F[key].length && (key.startsWith('lm_') || own.length >= 3)) F[key] = own;
+    if (own.length && own.length < F[key].length) F[key] = own;
   }
 }
 
@@ -100,7 +101,7 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.indian ??= [...new Set(pick('dinner', /^dinner-7$/))];           // Indian Lunch (Centro Sharjah) dostawał rybę
   // kontrola 28.11 (wieczór): pizza/makaron dostawały stek, „Arabic Night” stek, dim sum w Hutong sałatkę, karaoke pub z zespołem
   F.italian ??= [...new Set(pick('italian', /^italian-\d+$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
-  F.arabic_food ??= [...new Set(pick('dinner', /^dinner-5$/))];      // meze, kebaby, chleb (wieczór)
+  F.arabic_food ??= [...new Set(pick('dinner', /^dinner-(5|31|32|33|34|35)$/))];  // + zdjęcia Agi i Julii (29.11)      // meze, kebaby, chleb (wieczór)
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
   F.karaoke ??= [...new Set(pick('night_out', /^night_out-5$/))];    // śpiewanie karaoke
   // Aga 28.11: karta Al Fahidi Historical Neighbourhood ma w opisie wieże wiatrowe – tylko zdjęcia z wieżą
@@ -696,6 +697,18 @@ const ONLY_IF = new Map<string, RegExp>([
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
+// Własne zdjęcia w KATEGORIACH (29.11): pierwszeństwo tylko wtedy, gdy są co najmniej 3 własne zdjęcia BEZ warunku (ONLY_IF).
+// Własne zdjęcia z warunkiem (np. szawarma tylko przy kuchni arabskiej) nie chowają zdjęć AI – inaczej „Steak Night” zostawał z ikonką.
+{
+  const F = PHOTO_FILES as Record<string, number[]>;
+  for (const key of Object.keys(F)) {
+    if (key.startsWith('lm_')) continue;
+    const own = F[key].filter(isOwn);
+    const generic = own.filter((f) => !ONLY_IF.has(PHOTO_NAMES.get(f) ?? ''));
+    if (generic.length >= 3 && own.length < F[key].length) F[key] = own;
+  }
+}
+
 // Zdjęcia z wieżowcami w ogólnej puli: tylko w miastach z wieżowcami (Ain Al Madhab Gardens w Fudżajrze dostawał park z wieżowcami – tester 27.11)
 const TOWERS = new Set(['Dubai', 'Abu Dhabi', 'Sharjah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
