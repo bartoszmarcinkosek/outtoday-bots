@@ -185,7 +185,10 @@ const LANDMARKS: [RegExp, string][] = [
   [/^khalifa park\b|khalifa park,? abu dhabi/i, 'lm_p_khalifa_park'],
   [/al bateen (ladies )?beach/i, 'lm_p_al_bateen_beach'],
   [/hudayriyat (mar vista|public beach|beach|cycle)/i, 'lm_p_hudayriyat'],
-  [/qattara arts/i, 'lm_p_qattara'],
+  [/qattara arts|al qattara oasis/i, 'lm_p_qattara'],  // oaza = ten sam fort/centrum sztuki
+  [/al boma tower|al bomah tower/i, 'lm_p_masfout_tower'],
+  [/kalba hanging gardens?/i, 'lm_p_kalba_gardens'],
+  [/sir bani yas/i, 'lm_p_sir_bani_yas'],
   [/\baqah beach|^al aqah( public)?( beach)?$/i, 'lm_p_aqah'],  // tylko plaża – nie muzeum aut w Al Aqah (Aga 29.11)
   [/umm al quwain mangrove|uaq mangrove/i, 'lm_p_uaq_mangrove'],
   [/dubai safari/i, 'lm_p_dubai_safari'],
