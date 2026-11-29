@@ -1,0 +1,21 @@
+{
+ "events": [
+  {
+   "title": "Archaeology of the UAE Conference 2026",
+   "category": "culture",
+   "start_date": "2026-12-13",
+   "end_date": "2026-12-14",
+   "start_time": "09:00",
+   "end_time": "17:00",
+   "venue": "Zayed National Museum Theatre, Saadiyat Island",
+   "city": "Abu Dhabi",
+   "description": "Two-day conference at Zayed National Museum where archaeologists present the latest finds and research from sites across the Emirates. Open to the public with registration through the museum's ticketing site.",
+   "price_text": "Registration required",
+   "is_free": false,
+   "kid_friendly": false,
+   "official_url": "https://www.instagram.com/p/DgQtGSlGmTX/",
+   "status": "approved",
+   "source_name": "Instagram @znmuae"
+  }
+ ]
+}
