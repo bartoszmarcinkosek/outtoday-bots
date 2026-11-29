@@ -598,7 +598,7 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai',
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai',
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
@@ -934,6 +934,17 @@ function pool(item: Item): number[] {
     else if (/eid al etihad|national day|union day/i.test(item.rawTitle ?? item.title) && !/fireworks|drone|airshow|dinner|brunch|buffet|lunch|run\b|race|market|concert|live|cake/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.nationalday?.length) keys = ['nationalday'];
     else if (/^(family|classes|culture)$/.test(item.catKey ?? '') && /\b(winter|holiday|spring|summer) camps?\b|children'?s workshop|kids'? workshop|little .*(makers|elves)/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.kids_camp?.length) keys = ['kids_camp'];
     else if (/basketball/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.basketball?.length) keys = ['basketball'];
+    // 29.11 (Bartosz: „nie mamy z Canvy sportów ani nocnego życia?”): sport i nightlife z rodzajem tylko w nazwie turnieju/imprezy
+    else if (item.catKey === 'sport') {
+      const tt = item.rawTitle ?? item.title;
+      const sk = /desert classic|\bgolf/i.test(tt) ? 'golf'
+        : /gran fondo|cycling|\bcycle\b/i.test(tt) ? 'cycling'
+        : /\brun\b|run series|road run|marathon|duathlon/i.test(tt) && !/screening|fan ?zone/i.test(tt) ? 'running'
+        : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
+        : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
+        : /\byoga\b/i.test(tt) ? 'yoga' : '';
+      if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
+    } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
   if (!keys && item.kind === 'event') {
     if (item.catKey === 'music' && PHOTO_FILES.concert) keys = ['concert'];

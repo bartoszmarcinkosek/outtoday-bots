@@ -1,3 +1,7 @@
+405 | showjumping-1 | Show jumping competition in the UAE: a rider in white breeches clearing a colourful fence on a sand arena at an equestrian club, floodlights at dusk, palm trees and a small grandstand, no logos, no text.
+404 | darts-1 | Professional darts tournament on stage: a player throwing at a dartboard under bright stage lights, big crowd in the background in a dark arena, no logos, no readable text.
+403 | rugby-1 | Rugby sevens match in the UAE: players in a lineout and tackle on green grass in a stadium on a sunny afternoon, colourful fans in the stands, no logos, no team names, no text.
+402 | powerboat-1 | Powerboat race on calm turquoise water in the UAE: sleek racing catamarans throwing white spray near a corniche with palm trees and low buildings, sunny day, no logos, no text.
 401 | oasis-1 | Date palm oasis in the UAE: tall date palms, a narrow falaj water channel along a shaded mud-brick path, dappled sunlight, Hajar mountains faint in the background, no people, real-looking photo, no text.
 400 | dam-1 | Mountain dam lake in the Hajar mountains of the UAE: calm green water held by a concrete dam wall, rocky brown peaks, a few families on the shore, clear sky, real-looking photo, no text.
 399 | maritime_museum-1 | Maritime heritage museum hall in the UAE: wooden dhow models, pearl diving tools, old fishing nets and ropes in glass cases, warm light, visitors from behind, real-looking photo, no text.
