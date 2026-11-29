@@ -993,7 +993,7 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
   [/flower farm|cactus farm|strawberry farm/i, 'cropfarm_plants'],  // uprawy, nie kozy i kury (UAE Flower Farm dostawał zagrodę – kontrola 29.11)
   [/organic farm|mazaraa|bee garden/i, 'cropfarm'],
   [/infinity des lumi|theatre of digital art|\btoda\b|arte museum|aya universe/i, 'immersive'],
-  [/^(?!.*(hanging|dolphin|safari|adventure|fun|theme|water|aqua|national park|mountain))(.*\bpark\b|.*gardens?\b)/i, 'parks'],
+  [/^(?!.*(hanging|dolphin|safari|adventure|fun|theme|water|aqua|national park|mountain|saqr))(.*\bpark\b|.*gardens?\b)/i, 'parks'],
   [/cycle track|bike trail|cycling/i, 'cycling'],
   [/royal stables|horse riding|equestrian/i, 'horseriding'],
 ];
