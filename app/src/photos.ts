@@ -508,7 +508,7 @@ const RULES: [RegExp, string][] = [
   [/light village|light festival|festival of lights|lantern festival/i, 'lightfest'],  // instalacje świetlne (The Light Village) – ikonka do czasu zdjęcia (kontrola 29.11)
   [/(f1|grand prix|race) (weekend )?(after-?)?party|house movement/i, 'dj'],  // impreza w weekend F1 to impreza, nie bolid (kontrola 29.11)
   [/grand prix|formula|\bf1\b|motor|karting|kartdrome|autodrome|driving experience/i, 'motorsport'],
-  [/^(?![\s\S]*(exhibition|museum))[\s\S]*\bcamels?\b/i, 'camel'],  // wystawa o wielbłądach w muzeum ≠ żywy wielbłąd na uwięzi (Tracks Through Time, ZNM – tester B 30.11)
+  [/^(?![\s\S]*(exhibition|museum|through time|in society|trade and art|history of))[\s\S]*\bcamels?\b/i, 'camel'],  // wystawa o wielbłądach w muzeum ≠ żywy wielbłąd na uwięzi (Tracks Through Time, ZNM – tester B 30.11)
   [/karaoke/i, 'night_out'],
   [/\bquiz\b/i, 'quiz'],
   [/\bbooks?\b|warraqeen|book (club|fair|launch|presentation|market)|library|reading|poetry/i, 'books'],
@@ -976,7 +976,7 @@ function pool(item: Item): number[] {
         : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
         : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
         : /\byoga\b/i.test(tt) ? 'yoga'
-        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)/i.test(tt) ? 'fight' : '';
+        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
@@ -1083,7 +1083,10 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al waraa lake|muzaira'a dam|lake dibba|kalba dam|al hefaiyah lake|rafisah dam/i, ['dam-1']],
   [/shimal archaeological/i, ['ruins-1']],
   [/uaq ghost village|abandoned masjid dibba|bait mohammed bin khalifa|bait sheikh saeed|al aqah heritage village/i, ['heritage-1']],
-  [/boat tour|abra in ras al khaimah/i, ['boat-1', 'boat-2']],
+  // tester B 30.11: speedboat (The Yellow Boats na Yas) ≠ dhow pod klifami; abra ≠ dhow
+  [/yas island boat tour|yellow boats?|speed ?boat/i, ['speedboat-1']],
+  [/\babra\b/i, ['boat-1']],
+  [/boat tour/i, ['boat-1', 'boat-2']],
   [/sunset desert safari|platinum heritage/i, ['daytrips-2', 'daytrips-3']],
   [/sharjah safari/i, ['zoo-1']],
   [/kalba corniche|fujairah sea view|al khor waterfront|sira khorfakkan/i, ['beaches-2']],
