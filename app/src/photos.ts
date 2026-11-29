@@ -775,7 +775,7 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
   // Nie dotyczy zdjęć konkretnego miejsca (lm_*): muzeum może mieć zdjęcie budynku z zewnątrz.
-  if (item.kind === 'place' && !n.startsWith('lm_')) {
+  if (item.kind === 'place' && !n.startsWith('lm_') && !chosen) {
     const k = n.replace(/-\d+$/, '').replace(/_(dubai|abudhabi|sharjah|rak)$/, '');
     if (item.place?.is_indoor === true && OUTDOOR_KEYS.has(k)) return false;
     if (item.place?.is_indoor === false && INDOOR_KEYS.has(k)) return false;
@@ -1025,7 +1025,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/boat tour|abra in ras al khaimah/i, ['boat-1', 'boat-2']],
   [/sunset desert safari|platinum heritage/i, ['daytrips-2', 'daytrips-3']],
   [/sharjah safari/i, ['zoo-1']],
-  [/kalba corniche|fujairah sea view|al khor waterfront/i, ['beaches-2']],
+  [/kalba corniche|fujairah sea view|al khor waterfront|sira khorfakkan/i, ['beaches-2']],
   [/musical road/i, ['daytrips-1']],
   [/sharia rest area/i, ['restarea-1']],
   [/wadi dahir/i, ['hotspring-1']],
@@ -1038,7 +1038,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/bungee/i, ['bungee-1']],
   [/pixoul|gaming/i, ['gaming-1']],
   [/rolldxb|roller/i, ['rollerskate-1']],
-  [/real madrid world/i, ['attractions-1', 'attractions-2']],
+  [/real madrid world|hili fun city/i, ['attractions-1', 'attractions-2']],
   [/al ain adventure/i, ['surfpark-1']],
   [/al ain raceway/i, ['karting-1']],
   [/falcon hospital/i, ['falcon-1']],
