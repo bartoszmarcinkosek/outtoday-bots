@@ -1,0 +1,62 @@
+{
+ "note": "Brakujące miejsca, partia 2 (29.11) – potwierdzone na stronach oficjalnych / visitabudhabi",
+ "places": [
+  {
+   "name": "Abrahamic Family House",
+   "category": "attractions",
+   "area": "Saadiyat Cultural District",
+   "city": "Abu Dhabi",
+   "official_url": "https://www.abrahamicfamilyhouse.ae/",
+   "is_free": true,
+   "price_text": "Free (book your visit online)",
+   "hours_text": "Tue–Sun 10:00–17:00, closed Mon",
+   "description": "A mosque, a church and a synagogue standing side by side around a shared garden on Saadiyat Island, designed by Sir David Adjaye. Visitors of any background can walk through all three houses of worship; entry is free but visits must be booked in advance. Dress modestly.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "abrahamicfamilyhouse.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Wahat Al Karama",
+   "category": "attractions",
+   "area": "Opposite Sheikh Zayed Grand Mosque",
+   "city": "Abu Dhabi",
+   "official_url": "https://visitabudhabi.ae/en/what-to-see/iconic-landmarks/wahat-al-karama",
+   "is_free": true,
+   "price_text": "Free",
+   "hours_text": "Visitor Centre daily 9:00–19:00; free guided tours 10:00 and 17:00",
+   "description": "National memorial honouring Emiratis who gave their lives in service of the country: leaning aluminium tablets, a pavilion of honour and a wide reflecting pool that mirrors the Grand Mosque across the road. Best at sunset for photos.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "visitabudhabi.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Yas SkyDive Arena",
+   "category": "active",
+   "area": "Yas Island",
+   "city": "Abu Dhabi",
+   "official_url": "https://www.yasskydivearena.com/",
+   "is_free": false,
+   "price_text": "From AED 120",
+   "description": "Indoor adventure venue on Yas Island (formerly CLYMB) with an indoor skydiving flight chamber and tall indoor climbing walls for beginners and experienced climbers. Book sessions online.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "yasskydivearena.com",
+   "status": "approved"
+  },
+  {
+   "name": "Hili Fun City",
+   "category": "kids",
+   "area": "Hili",
+   "city": "Al Ain",
+   "official_url": "https://visitabudhabi.ae/en/things-to-do/adventure/theme-parks/hili-fun-city",
+   "is_free": false,
+   "description": "Old-school family amusement park that opened in 1985 as the first theme park in the Gulf, with classic rides, picnic lawns and an ice rink. Opening days vary, so check before you go.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "visitabudhabi.ae",
+   "status": "approved"
+  }
+ ]
+}
