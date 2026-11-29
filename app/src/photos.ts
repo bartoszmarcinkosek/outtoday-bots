@@ -73,13 +73,17 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.dimsum ??= [...new Set(pick('lunch', /^lunch-5$/))];             // koszyczki dim sum
   F.karaoke ??= [...new Set(pick('night_out', /^night_out-5$/))];    // śpiewanie karaoke
   // Aga 28.11: karta Al Fahidi Historical Neighbourhood ma w opisie wieże wiatrowe – tylko zdjęcia z wieżą
-  F.lm_al_fahidi_wt ??= [...new Set(pick('lm_al_fahidi', /^lm_al_fahidi-(2|3|4|10|13)$/))];
+  F.lm_corniche_ad ??= [...new Set(pick('lm_corniche', /^lm_corniche-\d+$/))];  // promenada i plaża Corniche w Abu Zabi (przegląd miejsc 29.11)
+F.lm_louvre_kayak ??= [...new Set(pick('lm_louvre', /^lm_louvre-\d+$/))];   // kajaki przy Luwrze: Luwr od strony wody, nie namorzyny
+F.lm_al_fahidi_wt ??= [...new Set(pick('lm_al_fahidi', /^lm_al_fahidi-(2|3|4|10|13)$/))];
 }
 
 // Konkretne miejsca (najważniejsze): event/miejsce/oferta w tym miejscu dostaje zdjęcie tego miejsca (klucz lm_*).
 // Sprawdzane w tytule i w miejscu. Działa dopiero, gdy jest plik assets/photos/lm_<nazwa>-<n>.jpg.
 const LANDMARKS: [RegExp, string][] = [
   [/burj khalifa|at the top\b|dubai fountain/i, 'lm_burj_khalifa'],
+  [/^kayak\w* at louvre abu dhabi$/i, 'lm_louvre_kayak'],
+  [/^corniche (promenade|beach)\b.*/i, 'lm_corniche_ad'],
   [/louvre/i, 'lm_louvre'],
   [/miracle garden/i, 'lm_miracle_garden'],
   // prawdziwe zdjęcia konkretnych miejsc (Wikimedia/Openverse, 27.11)
