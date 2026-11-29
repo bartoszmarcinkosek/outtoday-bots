@@ -10,6 +10,3 @@
 # 29.11 partia 15
 # 29.11 partia 16 (ostatnie szukanie darmowych)
 # 29.11 partia 17
-lm_p_enam-1 | https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Emirates_National_Auto_Museum_%284185554414%29.jpg/1920px-Emirates_National_Auto_Museum_%284185554414%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Peter Dowley, CC BY 2.0, Wikimedia Commons | center
-lm_p_enam-2 | https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Emirates_National_Auto_Museum_%286948610371%29.jpg/1920px-Emirates_National_Auto_Museum_%286948610371%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Abdulla Al Muhairi, CC BY 2.0, Wikimedia Commons | center
-lm_p_enam-3 | https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Car_at_Emirates_National_Auto_Museum.jpg/1920px-Car_at_Emirates_National_Auto_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail | Quatchenerlo, CC BY-SA 4.0, Wikimedia Commons | center
