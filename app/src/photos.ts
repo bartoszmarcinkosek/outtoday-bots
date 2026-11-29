@@ -549,7 +549,8 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai' };
+const CITY_BY_NAME: Record<string, string> = { 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
   [PHOTO_FILES.running?.[1], 'Dubai'],  // running-2
   // bungee-1 to Dubai Marina z wieżowcami – nie dla Bungee at Yas Bay (Abu Zabi, tester B 28.11)
@@ -565,6 +566,12 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // porządna kontrola 29.11: kort pod gołym niebem nie dla zajęć „(Indoor)”; dzienny targ nie dla nocnego; buggy nie dla pokazu motocross;
+  // joga na plaży nie dla studia, stajni ani dzielnicy biurowej
+  ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i],
+  ['market-3', /^(?![\s\S]*night market)/i],
+  ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
+  ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],
   // 29.11 (Bartosz): plaże z AI wyglądające na Karaiby/Florydę/Morze Śródziemne – to nie ZEA; zdjęcie obrócone o 90°
   ['beaches-1', /(?!)/],
   ['beaches-3', /(?!)/],
@@ -654,6 +661,8 @@ const DISABLED = new Set([
   // azjatycka uliczka w deszczu, Mikołaj w śniegu, meksykański taniec, sprzątanie plaży w kurtkach
   // prawdziwe zdjęcia spoza ZEA albo słabe (przegląd 402 prawdziwych zdjęć 29.11): kort przy kościele w Anglii, paralotnia nad Europą, joga w Oregonie,
   // basen w tropikach, kajak w lesie, golf w Tajlandii, szyld klubu z Nowego Orleanu; krzywy kadr, ciemne nocne plaże, powtórki
+  // porządna kontrola 29.11: napis „@dubaisafari” na pół zdjęcia, twarze ludzi w kolejce górskiej, ciemne nocne zdjęcie mostu
+  'lm_p_dubai_safari-1', 'lm_p_motiongate_dubai-1', 'lm_p_hudayriyat-2',
   'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'golf-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
   'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
@@ -668,6 +677,7 @@ const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'spor
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
+const SEA_FILES = new Set(['staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6']);
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -697,6 +707,7 @@ function allowed(f: number, item: Item, text: string): boolean {
   if (only && only !== item.city) return false;
   // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
   if (wrongCity(n, item.city)) return false;
+  if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
   // Nie dotyczy zdjęć konkretnego miejsca (lm_*): muzeum może mieć zdjęcie budynku z zewnątrz.
   if (item.kind === 'place' && !n.startsWith('lm_')) {

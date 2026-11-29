@@ -3,6 +3,9 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '38f91abf-65c2-417a-ad93-33712cb12a69', // Spartan Kids at Tomorrow Run & Ride – bieg dla dzieci, a dostawał dorosłych na przeszkodach (porządna kontrola 29.11)
+  '2f8edaef-3b8b-4cf6-9ab6-4072c081cc56', // Shisha With Mezzeh and Mocktail – sziszę i mocktaile, a dostawało pub z piwem i zespół rockowy (porządna kontrola 29.11)
+  '89cff76e-b686-4737-97fd-7576a22ad3a5', // Mama After Dark - Night Swim – nocne pływanie w basenie, a dostawało klub i pub (porządna kontrola 29.11)
   'a2c0488f-a8ee-4042-aa65-a1b1fa84f67a', // Mushrif Mountain Bike Trail – trasa rowerowa MTB, a dostawała bieg górski (kontrola 29.11)
   '8d0dc0a1-e975-42c2-991b-2959a468c0f0', // Adventure Pass – rafting / park linowy, a dostawał basen z leżakami (kontrola 29.11)
   'b0b05d58-0931-42e6-9e1f-fb2ac0419d99', // Adult Adventure Pass – rafting / park linowy, a dostawał basen z leżakami (kontrola 29.11)
