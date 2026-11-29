@@ -1,0 +1,1 @@
+2026-11-29 | event | 2987faab-e28c-40da-bba5-02b6c32f7d72 | Experience the Thrill of Dragon Boating | is_free | Set to false, but the price text and description say the introductory session is free. | open
