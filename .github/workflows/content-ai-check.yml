@@ -1,0 +1,36 @@
+name: Content AI check (treść kart)
+
+# Bot AI czyta treść kart i zgłasza niespójności (dzień/godzina/cena/miasto/kategoria). Niczego sam nie zmienia –
+# zgłoszenia: audit/content_issues.txt, poprawia je nocna kontrola 3. Decyzja właściciela 29.11.2026.
+on:
+  schedule:
+    - cron: "10 19 * * *"   # 23:10 Dubaj
+  workflow_dispatch:
+    inputs:
+      max:
+        type: string
+        default: "3000"
+
+permissions:
+  contents: write
+
+concurrency: content-ai-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          MAX_ITEMS: ${{ inputs.max || '3000' }}
+        run: pip install -q anthropic requests && python bot/content_ai_check.py
+      - run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/content_ai_checked.json audit/content_issues.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Content AI check" && (git push -q || (git pull -q --rebase && git push -q)))

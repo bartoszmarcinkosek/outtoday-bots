@@ -1,9 +1,9 @@
 name: Instagram (official accounts -> pending events)
 
 on:
-  # co drugi dzień (parzyste dni miesiąca), zgoda właściciela 28.11.2026, ~0,11 USD/uruchomienie
+  # CODZIENNIE od 29.11.2026 (decyzja właściciela: „Insta od dziś”, jakość najważniejsza), ~0,11 USD/uruchomienie
   schedule:
-    - cron: "43 2 2-30/2 * *"
+    - cron: "43 2 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -13,7 +13,7 @@ on:
       limit:
         description: "Ile kont przejrzeć"
         type: string
-        default: "500"
+        default: "700"
       redo:
         description: "Przeczytaj ponownie posty z 30 dni (oferty)"
         type: boolean
@@ -51,7 +51,7 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IN_DRY: ${{ inputs.dry_run }}
-          IN_LIMIT: ${{ inputs.limit || '500' }}
+          IN_LIMIT: ${{ inputs.limit || '700' }}
           IN_REDO: ${{ inputs.redo }}
           IN_ONLY: ${{ inputs.only }}
         run: |

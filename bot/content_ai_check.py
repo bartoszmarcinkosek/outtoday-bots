@@ -1,0 +1,101 @@
+"""Bot AI: czy TREŚĆ karty jest spójna (decyzja właściciela 29.11.2026 – „od teraz najważniejsza jest jakość”).
+Czyta zatwierdzone nadchodzące wydarzenia, oferty i miejsca; każdą kartę ocenia raz (ponownie dopiero, gdy zmieni się jej treść –
+audit/content_ai_checked.json trzyma skrót treści). Niczego sam nie zmienia: zgłoszenia trafiają do audit/content_issues.txt,
+nocna kontrola sprawdza je u źródła i poprawia. Koszt: ok. 0,0002 USD za kartę (Haiku, 10 kart na zapytanie).
+Użycie: python3 bot/content_ai_check.py   (ANTHROPIC_API_KEY, SUPABASE_URL, SUPABASE_SECRET_KEY; MAX_ITEMS=3000)"""
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+
+import requests
+import anthropic
+
+import cachefix  # noqa: F401
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS") or 3000)
+STATE = os.path.join(ROOT, "audit/content_ai_checked.json")
+ISSUES = os.path.join(ROOT, "audit/content_issues.txt")
+TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
+
+RULES = f"""You are the quality controller of OutToday, an app listing events, deals and places in the United Arab Emirates. Today is {TODAY}.
+You get cards as JSON. For each card decide whether a careful human editor would see a PROBLEM just by reading it. Report only real problems:
+- fields contradict each other or the text: days_of_week (0 = Sunday … 6 = Saturday) vs the day named in title/details; start/end time vs times in the text; price_text vs prices in the text; is_free true but a price is stated (or the opposite); dates vs dates in the text; end before start;
+- city does not match the venue/area (e.g. a Yas Island venue filed under Dubai; Khor Fakkan, Kalba and Dibba Al Hisn belong to Sharjah; Al Ain is its own city);
+- wrong category / deal_type (stand-up comedy belongs in "music"; an exhibition is not "sport"; afternoon tea is not "staycation"; a ladies' offer not marked ladies_only);
+- kid_friendly true on a bar / nightlife / alcohol item, or clearly a children's item with kid_friendly false;
+- not a reason to go out in the UAE: outside the UAE, online-only, shop or mall sale, a product or ticket pack, ordinary menu or everyday price with nothing special, registration/casting;
+- title problems: ALL CAPS, past year for a future date, raw website text, meaningless code, the character "|";
+- description/details: cut mid-sentence, placeholder text ("to confirm", "book online", "TBA"), promises that sound invented, text about a different item;
+- alcohol offer in Sharjah; a deal with neither price nor time; an expired valid_until.
+Do NOT report: missing optional fields, style preferences, things you cannot judge without the source page.
+Reply with JSON only: {{"issues": [{{"id": "<card id>", "field": "<field>", "problem": "<max 20 words>"}}]}} — an empty list when all cards are fine."""
+
+
+def sb(table, params):
+    url, key = os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip()
+    out, off = [], 0
+    while True:
+        r = requests.get(f"{url}/rest/v1/{table}", headers={"apikey": key, "Authorization": f"Bearer {key}"}, timeout=60,
+                         params={**params, "limit": "1000", "offset": str(off)})
+        r.raise_for_status()
+        rows = r.json()
+        out += rows
+        if len(rows) < 1000:
+            return out
+        off += 1000
+
+
+def main():
+    ev = sb("events", {"select": "id,title,category,city,venue,start_date,end_date,start_time,end_time,price_text,is_free,kid_friendly,description",
+                       "status": "eq.approved", "or": f"(end_date.gte.{TODAY},and(end_date.is.null,start_date.gte.{TODAY}))"})
+    dl = sb("deals", {"select": "id,title,deal_type,city,venue,area,days_of_week,start_time,end_time,price_text,valid_until,ladies_only,kid_friendly,details", "status": "eq.approved"})
+    pl = sb("places", {"select": "id,name,category,city,area,is_indoor,is_free,price_text,hours_text,kid_friendly,description", "status": "eq.approved"})
+    items = [("event", x) for x in ev] + [("deal", x) for x in dl] + [("place", x) for x in pl]
+    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
+    todo = []
+    for kind, x in items:
+        x = {k: (v[:700] if isinstance(v, str) else v) for k, v in x.items() if v not in (None, "", [])}
+        h = hashlib.md5(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
+        if state.get(x["id"]) != h:
+            todo.append((kind, x, h))
+    todo = todo[:MAX_ITEMS]
+    print(f"CX|items {len(items)} | to check {len(todo)}")
+    if not todo:
+        return
+    client = anthropic.Anthropic()
+    found = []
+    for i in range(0, len(todo), 10):
+        batch = todo[i:i + 10]
+        cards = [{"kind": k, **x} for k, x, _ in batch]
+        try:
+            r = client.messages.create(model=MODEL, max_tokens=3000, system=RULES,
+                                       messages=[{"role": "user", "content": "Cards:\n" + json.dumps(cards, ensure_ascii=False)}])
+            txt = "".join(getattr(b, "text", "") or "" for b in r.content if getattr(b, "type", "") == "text")
+            m = re.search(r"\{.*\}", txt, re.S)
+            if not m:
+                print(f"CX|ERR|batch {i}|brak JSON"); continue
+            issues = json.loads(m.group(0)).get("issues") or []
+        except SystemExit:
+            raise
+        except Exception as e:
+            print(f"CX|ERR|batch {i}|{e}"); continue
+        by = {x["id"]: (k, x) for k, x, _ in batch}
+        for it in issues:
+            if it.get("id") in by:
+                k, x = by[it["id"]]
+                found.append((k, x, it))
+                print(f"CX|ISSUE|{k}|{x['id']}|{(x.get('title') or x.get('name') or '')[:60]}|{it.get('field', '')}|{it.get('problem', '')}")
+        for k, x, h in batch:
+            state[x["id"]] = h
+    json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    with open(ISSUES, "a", encoding="utf-8") as f:
+        for k, x, it in found:
+            f.write(f"{TODAY} | {k} | {x['id']} | {(x.get('title') or x.get('name') or '').replace('|', '/')} | {it.get('field', '')} | {str(it.get('problem', '')).replace('|', '/')} | open\n")
+    print(f"CX|SUMMARY|checked {len(todo)}|issues {len(found)}")
+
+
+main()

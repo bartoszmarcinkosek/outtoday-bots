@@ -6,6 +6,7 @@ on:
   schedule:
     - cron: "40 5 * * *"   # 09:40 Dubaj – po porannych botach
     - cron: "40 18 * * *"  # 22:40 Dubaj
+    - cron: "10 20 * * 6"  # sobota 00:10 Dubaj (nd) – CAŁA baza raz w tygodniu
   workflow_dispatch:
     inputs:
       days:
@@ -39,7 +40,7 @@ jobs:
       - name: Jakie zdjęcie dostaje każda nowa karta
         working-directory: app
         env:
-          DAYS: ${{ inputs.days || '2' }}
+          DAYS: ${{ inputs.days || (github.event.schedule == '10 20 * * 6' && '3650') || '2' }}
         run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts > /tmp/pa.txt && grep -c "^PA" /tmp/pa.txt || true
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
@@ -48,7 +49,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-          MAX_CARDS: ${{ inputs.max || '80' }}
+          MAX_CARDS: ${{ inputs.max || (github.event.schedule == '10 20 * * 6' && '3000') || '80' }}
         run: pip install -q anthropic requests && python bot/photo_ai_check.py /tmp/pa.txt
       - name: Zapis i aktualizacja apki
         env:

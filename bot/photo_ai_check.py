@@ -57,7 +57,7 @@ def main():
     todo = []
     for c in cards:
         f = os.path.join(ROOT, "app/assets/photos", c["photo"] + ".jpg")
-        if state.get(c["id"], {}).get("photo") == c["photo"] or c["id"] in off_src or not os.path.exists(f):
+        if (state.get(c["id"], {}).get("photo") == c["photo"] and MAX_CARDS < 1000) or c["id"] in off_src or not os.path.exists(f):
             continue
         c["file"] = f
         todo.append(c)
