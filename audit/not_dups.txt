@@ -53,3 +53,21 @@ dee8396e-2a12-45e7-89d8-767c2fbbbe03 cfa828f3-2330-4b95-8eb9-1d40d9997885  # Dib
 613ab812-b742-4c85-9263-ea6dcf561ddb 531bea6f-1554-4209-9a83-f717a54faa71  # 27.11: afternoon tea vs business lunch at Café 302 – two offers
 ad4f6b09-3597-4763-8e23-0ed46d227395 1f01d403-2c7c-4ced-ba75-799d48a9ee99  # 27.11: Breakfast with Santa vs Brunch with Santa at Market Kitchen – two meals
 b005db24-11b2-4498-8204-bfc3a3c0b0d2 0a6451ad-048f-4981-8a68-251c46714524  # 28.11: Hawksbill is at Saadiyat Beach Golf Club, the other roast at Abu Dhabi Golf Club
+4c52fa46-ce1e-4975-8883-1a02fe0ebd29 271aa2b7-7856-4a54-816b-9178e25296e7  # 29.11: two restaurants of Ajman Saray, own Christmas Eve offers
+a0a5a504-439a-4b38-8be2-14af48ad39c0 8962de17-ac97-4e9b-9a98-7fe8cbd9467a  # 29.11: Al Khawaneej Walk vs City Walk, different venues
+aaca3445-e38f-4fd5-a062-525f6cfbbce7 71075383-4f70-43f9-b400-6a68ca8ad279  # 29.11: Waldorf Astoria RAK buffet vs Social Kitchen, different hotels
+ab6b346d-438c-42fa-94e6-7e669273ce3f 88900a21-ec57-4d44-8bc6-81392202c25f  # 29.11: brunch vs DJ night at Bar du Port
+b8c4f062-968b-424e-b729-660a1e5c2405 4cc8ff6f-cbd3-437a-b771-ad3615d34e73  # 29.11: Nikki Beach vs Copthorne, different venues
+d683fc77-098e-4dd3-bd77-88fab7103886 59bf7033-a109-4ebd-97e4-9e44ef926471  # 29.11: Marsa Boulevard vs Dubai Safari Park
+f4f7683a-911d-4c42-91d9-364f88eb6b2b c719799e-acf5-4c9e-832c-034f22b80a07  # 29.11: Fairmont Bab Al Bahr vs The WB, different hotels
+5bd63aea-eae8-495b-b144-5db837e3cc29 238dbcb9-2fe8-4ce9-b3b7-f6b91fc83f63  # 29.11: Al Ain Oasis vs Al Qattara Oasis
+6e59028c-fcb7-4638-9b76-717e02cc9506 3255e4c8-0042-424d-aa27-69c0a1edc839  # 29.11: flower farm vs cactus farm
+70ba4532-70f8-4807-a34e-25b6f3cba571 5bd63aea-eae8-495b-b144-5db837e3cc29  # 29.11: Al Jimi Oasis vs Al Ain Oasis
+854b43dc-4779-4b74-b3bc-a8ffae3da5e6 63b091bf-a241-4fbf-a9df-11ce9ce7bc0e  # 29.11: kayak operator vs the dam itself
+8b7319d3-e7ca-4f65-9536-9634d7d82d22 835a735d-fe79-4398-9203-f5057fa88ba9  # 29.11: farm vs Hatta town
+ba49757a-ecfb-4b75-b120-dfcc79c88d24 55dd86da-2fb2-48b7-9141-b63e35145d8f  # 29.11: Snow Cinema vs Ski Dubai
+c190f815-85ae-4511-9043-186e9588d4dd 025ebe0a-f446-4c70-9b48-b6cda9281ee0  # 29.11: two different ice rinks
+ca5e557b-876b-4dae-bd9c-f2033dc534e6 c3bfa8b6-c61a-4124-88e2-26b2d4c9d5f7  # 29.11: kayaking vs boardwalk
+eab671dc-9b60-486a-a0b3-f0164bf2bc1a 9c36f3bb-8d0c-4aeb-aa51-56a1f04a21f9  # 29.11: two different parks
+ead8daca-663f-41bb-94c9-e400fdf69d3d b44d2556-f995-4188-8b41-d6475f56ac85  # 29.11: Al Aqah car museum vs Fujairah Heritage Village
+f451d2ca-fb3d-417e-8925-d5c925e2c036 10411df7-fe38-40e4-8e86-9dd7218d6d84  # 29.11: oasis vs fort

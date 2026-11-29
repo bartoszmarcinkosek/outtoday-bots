@@ -1,0 +1,236 @@
+{
+ "note": "Daily review 29.11.2026: re-rejected 3 events whose rejection of 28.11 was undone by the parallel 'QA after bots' run (Al Siyoh park Eid, Hamriyah heritage village, Traders Fight Night duplicate); self-approved check: duplicates (Harbiya at Reem Mall, Beyond Borders, Santa Run, Peter Pan school musical, Fujairah Rotana tree lighting, Tiki's Christmas, Cove Rotana NYE, Steve Harvey, DJ Chetas, Elf in the Gulf, Community Run, Al Rams, RAK heritage, Rhythms of Tradition, Dubai Safari Eid, ODC), promotions (Bounce, Dreamland offers), F1 hospitality 4-day ticket and GITEX (trade show, rejected before) rejected; deals: product/top-up/standard-price offers, an expiring monthly promo, a regular daily buffet and a deal without price or time rejected. Readback: Flamingo Beach approved (link fixed 28.11), Wadi Al Amardi Farm hidden as intended 28.11. Sanity: venue spellings unified, Google Maps search links removed from places.",
+ "reject_event_ids": [
+  "ae0982e8-e41f-4796-a704-b058f5d2a43e",
+  "61119de1-c7ae-4b38-b520-0a26091e91ff",
+  "b2c68334-009c-40a2-b287-548007b1977f",
+  "3ecd3cac-7475-432c-a0b0-7a6a5720e7a5",
+  "1f5089e4-fe1b-441b-ac66-59d0af17362b",
+  "56447ac7-ad15-4621-9775-86390f86797d",
+  "1737a7a6-5f29-4b50-92e8-6e48ddf517f4",
+  "402f2a34-cb1c-4b58-bb57-0075276ec8e4",
+  "9e493f90-9e00-4cd5-8baf-6029202f5089",
+  "fc2fdcd6-f55f-411c-956e-79248c08410a",
+  "5f465cec-aa7a-41c3-b390-744bb617dffe",
+  "700650eb-8410-446c-a6fe-d825dfca6c49",
+  "4b72b740-dbae-4b37-9d99-2e487476d14d",
+  "54b6c88b-10a8-43e3-8fc5-e8326e05645f",
+  "4d56da3e-187d-49cc-9e4f-ec3f3715299c",
+  "52c3d63c-fe84-40f0-88ae-a90b690655be",
+  "1946ceef-3902-4045-9aaf-b53c50158038",
+  "358cd9f0-85e4-439f-b0d7-ea94ab607815",
+  "2a02d5ca-5889-4e54-8936-196c18a0a070",
+  "08a10755-0659-4611-ac8b-42c0afe15988",
+  "cdd3eb78-1434-4744-b6dc-fcda99b0a2c9",
+  "ba96e8d1-4e1f-4bc1-a163-0541955934ee",
+  "f9198cee-6ff9-4473-bc3b-a818e9a8b36a",
+  "c6344c8a-724d-4316-a329-e7bd792b1312"
+ ],
+ "reject_deal_ids": [
+  "29f7cee1-57cc-4baf-895b-4c5b202c9ff6",
+  "d1383628-d71d-4cb8-858d-c4c9b3a4d589",
+  "e2c4d2af-fbef-45f6-aaa5-bc43c500f768",
+  "4f4e7c64-8202-4ce7-9bc9-340ae1430acc",
+  "8d4dafb7-f791-41a4-8ddc-d2e3fc6745e2",
+  "bb5b678d-be21-4838-aa94-5d3cbe9ba8cf",
+  "edb961a9-35cd-4e0f-a329-bbc401c84dd6",
+  "f5de9851-a05f-4e2d-b9df-74b92760e78d",
+  "44fb4216-8d51-469c-9811-6933676ac313"
+ ],
+ "approve_place_ids": [
+  "e0e95d4f-8153-4afb-950c-a76f1f0dacaf"
+ ],
+ "reject_places": [
+  "403eaf44-7620-410c-af80-00d810111166"
+ ],
+ "update_event_ids": [
+  {
+   "id": "0f7c6dfe-64d4-493a-b38a-608ded8a520c",
+   "set": {
+    "venue": "Ilios, Hudayriyat Island"
+   }
+  },
+  {
+   "id": "163fe664-0a3f-4154-97b4-169d49e94f62",
+   "set": {
+    "venue": "Lock, Stock & Barrel Abu Dhabi"
+   }
+  },
+  {
+   "id": "7ab35343-f485-4dcf-a60c-abda8b2d1b0b",
+   "set": {
+    "venue": "Space42 Arena"
+   }
+  },
+  {
+   "id": "ab6b346d-438c-42fa-94e6-7e669273ce3f",
+   "set": {
+    "venue": "Bar du Port, Yas Marina"
+   }
+  },
+  {
+   "id": "d867826f-e96e-4c96-b79e-106761cf6797",
+   "set": {
+    "venue": "Mohammed bin Zayed Stadium"
+   }
+  },
+  {
+   "id": "bf757605-e815-451e-b684-8861293bd8cd",
+   "set": {
+    "price_text": "Packages from AED 325 per person"
+   }
+  },
+  {
+   "id": "8b62547c-9901-4a2a-b7e5-03c3f4e43843",
+   "set": {
+    "end_time": "20:30:00"
+   }
+  }
+ ],
+ "update_place_ids": [
+  {
+   "id": "05b376a2-6228-4263-8686-b3214609fc29",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "2d58a344-44f7-421f-b594-ac8f8081cdff",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "3255e4c8-0042-424d-aa27-69c0a1edc839",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "3428afed-2a9a-481b-9066-f5db2b17b20c",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "3791580f-3c8e-4a6c-a4bd-be284e2bb25c",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "42991db7-1337-4788-9ce2-77cf86d9430a",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "5e2c568a-8599-461a-a81b-e5605fc7674b",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "656e6ccd-3861-42c8-9a4a-dbc643bfe71f",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "7780c71c-6ab1-4222-8cbd-94059d1e36e0",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "781d3018-ceec-4c87-aec4-954c7d8667b7",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "80c65771-d49f-43e2-bd7f-c019f655678e",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "82b036c6-5506-4f9f-b2ed-e6baf924e722",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "935bd4dd-f2a9-44e5-aa24-d7a7fe54a590",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "a4a41f29-b56f-4306-8289-df81a59de0ee",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "a8316631-7ebe-4716-9a8d-32ba8dfeb541",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "b4195768-be79-40c4-8a52-18c686185475",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "b740f9a1-d8d9-426e-a4b5-4efa0cc5341a",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "cc1db7cb-6147-40f1-860c-dbc197bd60b1",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "eb87cf34-f343-4f8a-84ca-b783a9c844c3",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "f451d2ca-fb3d-417e-8925-d5c925e2c036",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "f81fe899-f261-414d-838b-3c10ca0a8448",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "fc3ec583-9b8e-4d3f-b416-ce38541275a8",
+   "set": {
+    "official_url": null
+   }
+  }
+ ]
+}

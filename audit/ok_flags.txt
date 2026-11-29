@@ -67,3 +67,17 @@ PRICE_SAYS_FREE e3896129-423d-45dc-9ef7-4bbff17b1476  # 27.11: Meetup standard t
 CAME_BACK 12d00efb-637d-46b0-8442-6dd6bf8ada12  # 28.11: rejected copy had the wrong date; this is the correct 18-20 Dec entry
 CAME_BACK e80420bf-e531-4194-924d-113dfbdd01fa  # 28.11: rejected one was the duplicate of this Cinque Christmas brunch
 CAME_BACK f57ebfb8-fe79-4df1-a270-66d4350da8c1  # 28.11: rejected concert entry is covered by this festival entry
+CAME_BACK 0f7c6dfe-64d4-493a-b38a-608ded8a520c  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK 2e821709-0cac-4a6a-944e-b509ed17266a  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK 3db46fcb-6ac6-467c-a8de-16e1f2a3b71b  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK 50fdc3f0-9b70-432e-9d82-a20f2b1c3912  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK aaca3445-e38f-4fd5-a062-525f6cfbbce7  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK b77c4d6f-fd6d-48fa-b72b-3e2744348e8b  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK da335667-a5c6-4647-b5d9-563491c095ea  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK e13b520f-bfa8-4a01-8daa-a19041c61b42  # 29.11: different item / rejected one was the poorer duplicate
+CAME_BACK f2c52197-8f1d-4b68-8289-dde4026c0cee  # 29.11: different item / rejected one was the poorer duplicate
+DATE_MISMATCH c123a2c4-f745-40b7-8997-c7f7a1a30706  # 29.11: text mentions opening on 20 Nov, show runs to 29 Nov
+TIME_MISMATCH bc200663-97a8-4abd-ae5b-ae781c504320  # 29.11: 12:00-20:00 is the day's programme, lighting at 18:00
+OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 29.11: artwork title with year range
+OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 29.11: season name
+OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 29.11: season name
