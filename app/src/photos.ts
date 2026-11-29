@@ -136,7 +136,7 @@ const LANDMARKS: [RegExp, string][] = [
   // 29.11 partia 15
   [/reem central park/i, 'lm_p_reem_central'],
   [/lake of expo|expo (2020 )?lake/i, 'lm_p_expo_lake'],
-  [/cinema akil/i, 'lm_p_cinema_akil'],
+  [/^(?![\s\S]*25 ?hours)[\s\S]*cinema akil/i, 'lm_p_cinema_akil'],  // zdjęcie kina w Alserkal – nie dla pokazów w hotelu 25hours
   [/buraq dam/i, 'lm_p_buraq_dam'],
   [/kalba clock tower/i, 'lm_p_kalba_clock'],
   [/^madha\b/i, 'lm_p_madha'],
