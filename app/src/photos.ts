@@ -295,8 +295,9 @@ const LANDMARKS: [RegExp, string][] = [
   [/xline|zip ?line/i, 'zipline'],
   [/madame tussauds|wax museum/i, 'waxmuseum'],
   [/^al fahidi historical (neighbourhood|district)\b/i, 'lm_al_fahidi_wt'],
-  [/coffee museum/i, 'lm_p_coffee_museum'],  // własne zdjęcie muzeum albo ikonka – nie wieża wiatrowa z okolicy (Bartosz 29.11)
-  [/sheikh mohammed centre for cultural|\bsmccu\b|al fahidi|al bastakiya|bastakiya/i, 'lm_al_fahidi'],
+  [/coffee museum/i, 'lm_p_coffee_museum'],
+  [/sheikh mohammed centre for cultural|\bsmccu\b/i, 'lm_p_smccu'],  // jak wyżej: budynek centrum, nie okolica  // własne zdjęcie muzeum albo ikonka – nie wieża wiatrowa z okolicy (Bartosz 29.11)
+  [/al fahidi|al bastakiya|bastakiya/i, 'lm_al_fahidi'],
   [/sharjah mosque/i, 'lm_sharjah_mosque'],
   [/sheikh khalifa (bin zayed )?(al nahyan )?mosque|al ain grand mosque/i, 'lm_khalifa_mosque'],
   [/al majaz waterfront/i, 'lm_al_majaz'],
@@ -577,7 +578,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum']);
+const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
