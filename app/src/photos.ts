@@ -112,6 +112,17 @@ const LANDMARKS: [RegExp, string][] = [
   [/hero balloon/i, 'lm_p_hero_balloon'],
   // 28.11 partia 13
   [/masafi friday market/i, 'lm_p_masafi_market'],
+  // 29.11 partia 14: prawdziwe zdjęcia dla miejsc, które miały ikonkę
+  [/^manarat al saadiyat$/i, 'lm_p_manarat'],
+  [/natural history museum abu dhabi/i, 'lm_p_nhm_ad'],
+  [/founder'?s memorial/i, 'lm_p_founders_memorial'],
+  [/abrahamic family house/i, 'lm_p_abrahamic'],
+  [/wahat al karama/i, 'lm_p_wahat_al_karama'],
+  [/buhais geology/i, 'lm_p_buhais'],
+  [/jumeirah mosque/i, 'lm_p_jumeirah_mosque'],
+  [/hamdan sports complex/i, 'lm_p_hamdan_sports'],
+  [/bida+ bint saud/i, 'lm_p_bida_bint_saud'],
+  [/wadi al helo/i, 'lm_p_wadi_helo'],
   // 28.11 partia 11 – miejsca pod gołym niebem
   [/etihad towers/i, 'lm_p_etihad_towers'],
   [/^khalifa park\b|khalifa park,? abu dhabi/i, 'lm_p_khalifa_park'],
