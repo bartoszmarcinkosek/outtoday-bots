@@ -1,2739 +1,2749 @@
 {
-  "_info": "Oficjalne konta Instagram (biznesowe). Bot czyta ich posty przez Instagram Graph API (business_discovery). Wszystko z Instagrama trafia jako 'pending'. venue = domyślne miejsce, gdy konto to jedno miejsce.",
-  "accounts": [
-    {
-      "username": "dubai_calendar",
-      "city": "Dubai"
-    },
-    {
-      "username": "visitdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiculture",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiopera",
-      "city": "Dubai",
-      "venue": "Dubai Opera, Downtown Dubai"
-    },
-    {
-      "username": "cocacolaarena",
-      "city": "Dubai",
-      "venue": "Coca-Cola Arena, City Walk"
-    },
-    {
-      "username": "museumofthefuture",
-      "city": "Dubai",
-      "venue": "Museum of the Future"
-    },
-    {
-      "username": "expocitydubai",
-      "city": "Dubai",
-      "venue": "Expo City Dubai"
-    },
-    {
-      "username": "globalvillageuae",
-      "city": "Dubai",
-      "venue": "Global Village"
-    },
-    {
-      "username": "alserkalavenue",
-      "city": "Dubai",
-      "venue": "Alserkal Avenue, Al Quoz"
-    },
-    {
-      "username": "jameelartscentre",
-      "city": "Dubai",
-      "venue": "Jameel Arts Centre"
-    },
-    {
-      "username": "etihadmuseum",
-      "city": "Dubai",
-      "venue": "Etihad Museum"
-    },
-    {
-      "username": "atlantisthepalm",
-      "city": "Dubai",
-      "venue": "Atlantis The Palm"
-    },
-    {
-      "username": "atlantistheroyal",
-      "city": "Dubai",
-      "venue": "Atlantis The Royal"
-    },
-    {
-      "username": "madinatjumeirah",
-      "city": "Dubai",
-      "venue": "Madinat Jumeirah"
-    },
-    {
-      "username": "ripemarket",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiharbour",
-      "city": "Dubai"
-    },
-    {
-      "username": "barastibeach",
-      "city": "Dubai",
-      "venue": "Barasti Beach"
-    },
-    {
-      "username": "whitedubai",
-      "city": "Dubai",
-      "venue": "WHITE Dubai, Meydan"
-    },
-    {
-      "username": "dubaifitnesschallenge",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiframe",
-      "city": "Dubai",
-      "venue": "Dubai Frame, Zabeel Park"
-    },
-    {
-      "username": "visitabudhabi",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "louvreabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Louvre Abu Dhabi"
-    },
-    {
-      "username": "manaratalsaadiyat",
-      "city": "Abu Dhabi",
-      "venue": "Manarat Al Saadiyat"
-    },
-    {
-      "username": "culturalfoundation",
-      "city": "Abu Dhabi",
-      "venue": "Cultural Foundation"
-    },
-    {
-      "username": "yasisland",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "seaworldyasisland",
-      "city": "Abu Dhabi",
-      "venue": "SeaWorld Yas Island"
-    },
-    {
-      "username": "abudhabiculture",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "sharjahmuseums",
-      "city": "Sharjah"
-    },
-    {
-      "username": "visitrasalkhaimah",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "livenationme",
-      "city": "Dubai"
-    },
-    {
-      "username": "virginmegastoreme",
-      "city": "Dubai"
-    },
-    {
-      "username": "alhamravillagehotel",
-      "city": "Ras Al Khaimah",
-      "venue": "The Frisky Fox, Al Hamra Village Hotel"
-    },
-    {
-      "username": "alhamragolfclub",
-      "city": "Ras Al Khaimah",
-      "venue": "The Bay, Al Hamra Golf Club"
-    },
-    {
-      "username": "sharjahart",
-      "city": "Sharjah",
-      "venue": "Sharjah Art Foundation"
-    },
-    {
-      "username": "alnoorisland",
-      "city": "Sharjah",
-      "venue": "Al Noor Island"
-    },
-    {
-      "username": "almajazwaterfront",
-      "city": "Sharjah",
-      "venue": "Al Majaz Waterfront"
-    },
-    {
-      "username": "discovermleiha",
-      "city": "Sharjah",
-      "venue": "Mleiha Archaeological Centre"
-    },
-    {
-      "username": "visitummalquwain",
-      "city": "Umm Al Quwain"
-    },
-    {
-      "username": "fujairahtourism",
-      "city": "Fujairah"
-    },
-    {
-      "username": "visitjebeljais",
-      "city": "Ras Al Khaimah",
-      "venue": "Jebel Jais"
-    },
-    {
-      "username": "almarjanisland",
-      "city": "Ras Al Khaimah",
-      "venue": "Al Marjan Island"
-    },
-    {
-      "username": "shjtourism",
-      "city": "Sharjah"
-    },
-    {
-      "username": "visit_shj",
-      "city": "Sharjah"
-    },
-    {
-      "username": "etihadarena.ae",
-      "city": "Abu Dhabi",
-      "venue": "Etihad Arena, Yas Island"
-    },
-    {
-      "username": "abudhabigolfclub",
-      "city": "Abu Dhabi",
-      "venue": "Abu Dhabi Golf Club"
-    },
-    {
-      "username": "aesgc.alain",
-      "city": "Al Ain",
-      "venue": "Al Ain Equestrian, Shooting & Golf Club (clubhouse bar and Palm Greens restaurant)"
-    },
-    {
-      "username": "afabudhabi",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "ajman",
-      "city": "Ajman"
-    },
-    {
-      "username": "alainrotana",
-      "city": "Al Ain",
-      "venue": "Al Ain Rotana"
-    },
-    {
-      "username": "alainzoouae",
-      "city": "Al Ain"
-    },
-    {
-      "username": "albadaresort",
-      "city": "Al Ain",
-      "venue": "Al Bada Resort"
-    },
-    {
-      "username": "albadayersharjahresort",
-      "city": "Sharjah",
-      "venue": "Al Badayer Retreat"
-    },
-    {
-      "username": "albaharhotelandresort",
-      "city": "Fujairah",
-      "venue": "Al Bahar Hotel & Resort"
-    },
-    {
-      "username": "albandarrotana",
-      "city": "Dubai",
-      "venue": "Al Bandar Arjaan Dubai - Creek"
-    },
-    {
-      "username": "albarestdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "alghazalgolfclub_abudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Al Ghazal Golf Club"
-    },
-    {
-      "username": "alliancefrancaisedubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "almaha.arjaan",
-      "city": "Abu Dhabi",
-      "venue": "Al Maha Arjaan by Rotana"
-    },
-    {
-      "username": "almayaisland",
-      "city": "Abu Dhabi",
-      "venue": "Al Maya Island & Resort"
-    },
-    {
-      "username": "alrawda.arjaan",
-      "city": "Abu Dhabi",
-      "venue": "Al Rawda Arjaan by Rotana"
-    },
-    {
-      "username": "alzorahgolfclub",
-      "city": "Ajman",
-      "venue": "Al Zorah Golf Club"
-    },
-    {
-      "username": "amwajrotanahotel",
-      "city": "Dubai",
-      "venue": "Amwaj Rotana-Jumeirah Beach"
-    },
-    {
-      "username": "anantaradowntowndubai",
-      "city": "Dubai",
-      "venue": "Anantara Downtown Dubai Hotel"
-    },
-    {
-      "username": "anantaradubai",
-      "city": "Dubai",
-      "venue": "Anantara The Palm Dubai Resort"
-    },
-    {
-      "username": "anantaraqasralsarab",
-      "city": "Abu Dhabi",
-      "venue": "Qasr Al Sarab Desert Resort by Anantara"
-    },
-    {
-      "username": "anantararasalkhaimah",
-      "city": "Ras Al Khaimah",
-      "venue": "Anantara Mina Ras Al Khaimah Resort"
-    },
-    {
-      "username": "anantarasantorini",
-      "city": "Abu Dhabi",
-      "venue": "Anantara Retreat Santorini Abu Dhabi"
-    },
-    {
-      "username": "arabian_courtyard_hotel",
-      "city": "Dubai",
-      "venue": "Arabian Courtyard Hotel & Spa"
-    },
-    {
-      "username": "arjaandmc",
-      "city": "Dubai",
-      "venue": "Arjaan by Rotana Dubai Media City"
-    },
-    {
-      "username": "atelier_m_dubai",
-      "city": "Dubai",
-      "venue": "Atelier M (Pier 7, Dubai Marina)"
-    },
-    {
-      "username": "avanideiradubai",
-      "city": "Dubai",
-      "venue": "Avani Deira Dubai Hotel"
-    },
-    {
-      "username": "avaniibnbattutadubai",
-      "city": "Dubai",
-      "venue": "Avani Ibn Battuta Dubai Hotel"
-    },
-    {
-      "username": "avanipalmviewdubai",
-      "city": "Dubai",
-      "venue": "Avani+ Palm View Dubai Hotel & Suites"
-    },
-    {
-      "username": "baoli.dubai",
-      "city": "Dubai",
-      "venue": "Bâoli Dubai"
-    },
-    {
-      "username": "barbossa_auh",
-      "city": "Abu Dhabi",
-      "venue": "Barbossa"
-    },
-    {
-      "username": "barduportdubai",
-      "city": "Dubai",
-      "venue": "Bar Du Port"
-    },
-    {
-      "username": "bdpbeachrak",
-      "city": "Ras Al Khaimah",
-      "venue": "Bar du Port Beach"
-    },
-    {
-      "username": "beach_rotana",
-      "city": "Abu Dhabi",
-      "venue": "Beach Rotana - Residences"
-    },
-    {
-      "username": "bebeachdxb",
-      "city": "Dubai",
-      "venue": "Be Beach Dubai"
-    },
-    {
-      "username": "bedrockdxb",
-      "city": "Dubai",
-      "venue": "Bedrock (Pier 7, Dubai Marina)"
-    },
-    {
-      "username": "belcantodxb",
-      "city": "Dubai"
-    },
-    {
-      "username": "bisou.dubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "bluewatersdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "bocadubai",
-      "city": "Dubai",
-      "venue": "BOCA"
-    },
-    {
-      "username": "bohemiabyfive",
-      "city": "Dubai",
-      "venue": "Bohemia Beach Club"
-    },
-    {
-      "username": "bota.ae",
-      "city": "Dubai",
-      "venue": "BŌTA Cafe"
-    },
-    {
-      "username": "buffalodubai",
-      "city": "Dubai",
-      "venue": "Buffalo Wings & Rings (DIFC branch)"
-    },
-    {
-      "username": "bussolabyjge",
-      "city": "Dubai",
-      "venue": "Bussola"
-    },
-    {
-      "username": "canaryclubdxb",
-      "city": "Dubai",
-      "venue": "Canary Beach (Palm Jumeirah)"
-    },
-    {
-      "username": "capcentrearjaan",
-      "city": "Abu Dhabi",
-      "venue": "Capital Centre Arjaan by Rotana"
-    },
-    {
-      "username": "cargodubai",
-      "city": "Dubai",
-      "venue": "Cargo (Pier 7, Dubai Marina)"
-    },
-    {
-      "username": "carltondowntowndxb",
-      "city": "Dubai",
-      "venue": "Carlton Downtown Hotel"
-    },
-    {
-      "username": "centroalmanhal",
-      "city": "Abu Dhabi",
-      "venue": "Centro Al Manhal"
-    },
-    {
-      "username": "centrobarsha",
-      "city": "Dubai",
-      "venue": "Centro Barsha"
-    },
-    {
-      "username": "centrocapcentre",
-      "city": "Abu Dhabi",
-      "venue": "Centro Capital Centre"
-    },
-    {
-      "username": "centrosharjah",
-      "city": "Sharjah",
-      "venue": "Centro Sharjah"
-    },
-    {
-      "username": "copthornehotelsharjah",
-      "city": "Sharjah",
-      "venue": "Copthorne Hotel Sharjah"
-    },
-    {
-      "username": "craftyfox.dubai",
-      "city": "Dubai",
-      "venue": "Crafty Fox Gastropub & Sports Bar"
-    },
-    {
-      "username": "damachills2hotel",
-      "city": "Dubai",
-      "venue": "Damac Hills 2 Hotel, Edge by Rotana"
-    },
-    {
-      "username": "dcopthorne",
-      "city": "Dubai",
-      "venue": "Copthorne Hotel Dubai"
-    },
-    {
-      "username": "delmar.dubai",
-      "city": "Dubai",
-      "venue": "Del Mar Palm Jumeirah"
-    },
-    {
-      "username": "distillery_dubai",
-      "city": "Dubai",
-      "venue": "Distillery Dubai Gastropub"
-    },
-    {
-      "username": "dubaifleamarket",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaimall",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiparksresorts",
-      "city": "Dubai"
-    },
-    {
-      "username": "dusitthanidubai",
-      "city": "Dubai",
-      "venue": "Dusit Thani Dubai"
-    },
-    {
-      "username": "eidaletihad",
-      "city": "Dubai"
-    },
-    {
-      "username": "erth.uae",
-      "city": "Abu Dhabi",
-      "venue": "ERTH Abu Dhabi Hotel"
-    },
-    {
-      "username": "expocentreshj",
-      "city": "Sharjah"
-    },
-    {
-      "username": "fairmontajman",
-      "city": "Ajman",
-      "venue": "Fairmont Ajman"
-    },
-    {
-      "username": "fairmontbabalbahr",
-      "city": "Abu Dhabi",
-      "venue": "Fairmont Bab Al Bahr"
-    },
-    {
-      "username": "fairmontdubai",
-      "city": "Dubai",
-      "venue": "Fairmont Dubai"
-    },
-    {
-      "username": "fairmontfujairah",
-      "city": "Fujairah",
-      "venue": "Fairmont Fujairah Beach Resort"
-    },
-    {
-      "username": "fairmontthepalm",
-      "city": "Dubai",
-      "venue": "Fairmont The Palm"
-    },
-    {
-      "username": "fanzone.dxb",
-      "city": "Dubai",
-      "venue": "FANZONE Sports Bar (West Beach)"
-    },
-    {
-      "username": "flamingo_resort",
-      "city": "Umm Al Quwain",
-      "venue": "Flamingo Beach Hotel (Bin Majid Flamingo Beach Resort)"
-    },
-    {
-      "username": "fujairahrotana",
-      "city": "Fujairah",
-      "venue": "Fujairah Rotana Resort & Spa"
-    },
-    {
-      "username": "gigi_restaurant",
-      "city": "Dubai",
-      "venue": "Gigi Rigolatto (J1 Beach, Jumeirah 1)"
-    },
-    {
-      "username": "gitano",
-      "city": "Dubai",
-      "venue": "Gitano"
-    },
-    {
-      "username": "goldensandshotel_sharjah",
-      "city": "Sharjah",
-      "venue": "Golden Sands Hotel & Residences"
-    },
-    {
-      "username": "gooseislandjbr",
-      "city": "Dubai",
-      "venue": "Goose Island Tap House JBR"
-    },
-    {
-      "username": "grandcosmopolitanhotel",
-      "city": "Dubai",
-      "venue": "Grand Cosmopolitan Hotel"
-    },
-    {
-      "username": "grandmillenniumalwahdahotel",
-      "city": "Abu Dhabi",
-      "venue": "Grand Millennium Al Wahda"
-    },
-    {
-      "username": "graytonhoteldubai",
-      "city": "Dubai",
-      "venue": "Grayton Hotel by Blazon Hotels"
-    },
-    {
-      "username": "hala.arjaan",
-      "city": "Abu Dhabi",
-      "venue": "Hala Arjaan by Rotana"
-    },
-    {
-      "username": "hmhhotelgroup",
-      "city": "Ajman"
-    },
-    {
-      "username": "hutongdubai",
-      "city": "Dubai",
-      "venue": "Hutong Dubai"
-    },
-    {
-      "username": "iicabudhab",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "iris.harbour",
-      "city": "Dubai",
-      "venue": "Iris Dubai"
-    },
-    {
-      "username": "jazmiramaralaqah",
-      "city": "Fujairah",
-      "venue": "JAZ Miramar Al Aqah"
-    },
-    {
-      "username": "jumeirarotana",
-      "city": "Dubai",
-      "venue": "Jumeira Rotana"
-    },
-    {
-      "username": "junctiondubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "kaibeachsaadiyat",
-      "city": "Abu Dhabi",
-      "venue": "Kai Beach"
-    },
-    {
-      "username": "kempinskidubai",
-      "city": "Dubai",
-      "venue": "Kempinski Hotel Mall of the Emirates"
-    },
-    {
-      "username": "kempinskipalm",
-      "city": "Dubai",
-      "venue": "Kempinski Hotel & Residences Palm Jumeirah"
-    },
-    {
-      "username": "kingsgateabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Kingsgate Hotel Abu Dhabi by Millennium"
-    },
-    {
-      "username": "lpmabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "LPM Restaurant & Bar Abu Dhabi"
-    },
-    {
-      "username": "majdolinshj",
-      "city": "Sharjah",
-      "venue": "Majdolin"
-    },
-    {
-      "username": "mamazoniadxb",
-      "city": "Dubai",
-      "venue": "Mama Zonia"
-    },
-    {
-      "username": "marjanrak",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "mazmicafe",
-      "city": "Dubai",
-      "venue": "Mazmi Casa"
-    },
-    {
-      "username": "mcgettigansajman",
-      "city": "Ajman",
-      "venue": "McGettigan's Ajman"
-    },
-    {
-      "username": "mediaonehoteldubai",
-      "city": "Dubai",
-      "venue": "Media One Hotel"
-    },
-    {
-      "username": "millairportdxb",
-      "city": "Dubai",
-      "venue": "Millennium Airport Hotel Dubai"
-    },
-    {
-      "username": "millennium_al_barsha",
-      "city": "Dubai",
-      "venue": "Millennium Al Barsha"
-    },
-    {
-      "username": "millennium_atria",
-      "city": "Dubai",
-      "venue": "Millennium Atria Business Bay"
-    },
-    {
-      "username": "millenniumalrawdah",
-      "city": "Abu Dhabi",
-      "venue": "Millennium Al Rawdah Hotel"
-    },
-    {
-      "username": "millenniumdowntown",
-      "city": "Abu Dhabi",
-      "venue": "Millennium Downtown Abu Dhabi"
-    },
-    {
-      "username": "millenniumplacebarshaheights",
-      "city": "Dubai",
-      "venue": "Millennium Place Barsha Heights Hotel"
-    },
-    {
-      "username": "millenniumplacemirdif",
-      "city": "Dubai",
-      "venue": "Millennium Place Mirdif Hotel"
-    },
-    {
-      "username": "millenniumplazadowntownhotel",
-      "city": "Dubai",
-      "venue": "Millennium Plaza Downtown Hotel, Dubai"
-    },
-    {
-      "username": "monalrestuae",
-      "city": "Sharjah",
-      "venue": "Taier Al Monal"
-    },
-    {
-      "username": "naamabeachvillasspa",
-      "city": "Fujairah",
-      "venue": "Naäma Beach Villas & Spa"
-    },
-    {
-      "username": "nbffujairahrun",
-      "city": "Fujairah"
-    },
-    {
-      "username": "nikkibeachdubai",
-      "city": "Dubai",
-      "venue": "Nikki Beach Dubai"
-    },
-    {
-      "username": "nikkibeachresortdubai",
-      "city": "Dubai",
-      "venue": "Nikki Beach Dubai"
-    },
-    {
-      "username": "nourarjaan",
-      "city": "Fujairah",
-      "venue": "Nour Arjaan by Rotana"
-    },
-    {
-      "username": "nowhere.ae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "palazzoversacedubai",
-      "city": "Dubai",
-      "venue": "Palazzo Versace Dubai"
-    },
-    {
-      "username": "palmabeachresortandspa",
-      "city": "Umm Al Quwain",
-      "venue": "Palma Beach Resort & Spa"
-    },
-    {
-      "username": "paperfig.ae",
-      "city": "Sharjah",
-      "venue": "Paper Fig"
-    },
-    {
-      "username": "paramounthoteldubai",
-      "city": "Dubai",
-      "venue": "Paramount Hotel Dubai"
-    },
-    {
-      "username": "parkhyattdubai",
-      "city": "Dubai",
-      "venue": "Park Hyatt Dubai"
-    },
-    {
-      "username": "parkrotana",
-      "city": "Abu Dhabi",
-      "venue": "Park Arjaan by Rotana"
-    },
-    {
-      "username": "pearlrotana",
-      "city": "Abu Dhabi",
-      "venue": "Pearl Rotana Capital Centre"
-    },
-    {
-      "username": "pitfirepizzabakers",
-      "city": "Dubai",
-      "venue": "Pitfire - Dubai Hills Business Park"
-    },
-    {
-      "username": "pizzaexpressuae",
-      "city": "Dubai",
-      "venue": "PizzaExpress Live Bay Square"
-    },
-    {
-      "username": "rafflesdubai",
-      "city": "Dubai",
-      "venue": "Raffles Dubai"
-    },
-    {
-      "username": "rafflespalmdubai",
-      "city": "Dubai",
-      "venue": "Raffles The Palm Dubai"
-    },
-    {
-      "username": "rakart.ae",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "ramenhisa",
-      "city": "Dubai"
-    },
-    {
-      "username": "rasalkhaimahhotel",
-      "city": "Ras Al Khaimah",
-      "venue": "Ras Al Khaimah Hotel"
-    },
-    {
-      "username": "revelry.ae",
-      "city": "Dubai",
-      "venue": "Revelry DXB - Dubai Hills Estate"
-    },
-    {
-      "username": "ritzcarltonabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "The Ritz-Carlton Abu Dhabi, Grand Canal"
-    },
-    {
-      "username": "rokarestaurant.dxb",
-      "city": "Dubai",
-      "venue": "ROKA Business Bay"
-    },
-    {
-      "username": "saadiyatae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "saadiyatbeachclub",
-      "city": "Abu Dhabi",
-      "venue": "Saadiyat Beach Club"
-    },
-    {
-      "username": "saadiyatbeachgolfclub",
-      "city": "Abu Dhabi",
-      "venue": "Saadiyat Beach Golf Club"
-    },
-    {
-      "username": "saadiyatrotana",
-      "city": "Abu Dhabi",
-      "venue": "Saadiyat Rotana Resort & Villas"
-    },
-    {
-      "username": "sandybeachresort",
-      "city": "Fujairah",
-      "venue": "Sandy Beach Hotel & Resort"
-    },
-    {
-      "username": "sharjahgsc",
-      "city": "Sharjah",
-      "venue": "Sharjah Golf & Shooting Club (clubhouse with Twisted Olive Bistro and Sensi restaurants)"
-    },
-    {
-      "username": "shurooqsharjah",
-      "city": "Sharjah",
-      "venue": "Al Badayer Retreat"
-    },
-    {
-      "username": "sofitelabudhabicorniche",
-      "city": "Abu Dhabi",
-      "venue": "Sofitel Abu Dhabi Corniche"
-    },
-    {
-      "username": "sofiteldubaidowntown",
-      "city": "Dubai",
-      "venue": "Sofitel Dubai Downtown"
-    },
-    {
-      "username": "sofiteldubaijbr",
-      "city": "Dubai",
-      "venue": "Sofitel Dubai Jumeirah Beach"
-    },
-    {
-      "username": "sofiteldubaipalm",
-      "city": "Dubai",
-      "venue": "Sofitel Dubai The Palm"
-    },
-    {
-      "username": "sofitelrasalkhaimah",
-      "city": "Ras Al Khaimah",
-      "venue": "Sofitel Ras Al Khaimah Al Hamra Beach Resort"
-    },
-    {
-      "username": "sofiteltheobelisk",
-      "city": "Dubai",
-      "venue": "Sofitel Dubai The Obelisk"
-    },
-    {
-      "username": "sohogardendxb",
-      "city": "Dubai",
-      "venue": "Soho Beach DXB"
-    },
-    {
-      "username": "solemio_dxb",
-      "city": "Dubai",
-      "venue": "Sole Mio Beach Club"
-    },
-    {
-      "username": "solunabeachdubai",
-      "city": "Dubai",
-      "venue": "SOLUNA Beach Club"
-    },
-    {
-      "username": "solutionsleisure",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "soukmadinatjumeirah",
-      "city": "Dubai",
-      "venue": "Mezzanine Bar & Kitchen (Souk Madinat Jumeirah)"
-    },
-    {
-      "username": "strandcraftkitchen",
-      "city": "Dubai",
-      "venue": "The Strand (Palm Views West)"
-    },
-    {
-      "username": "stregisabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "The St. Regis Abu Dhabi"
-    },
-    {
-      "username": "surfclubdubai",
-      "city": "Dubai",
-      "venue": "Surf Club Dubai"
-    },
-    {
-      "username": "tapandgrill.jge",
-      "city": "Dubai",
-      "venue": "Tap & Grill"
-    },
-    {
-      "username": "taphousedubaihills",
-      "city": "Dubai",
-      "venue": "The Tap House - Dubai Hills"
-    },
-    {
-      "username": "taphousepalmjumeirah",
-      "city": "Dubai",
-      "venue": "The Tap House - Club Vista Mare"
-    },
-    {
-      "username": "telalresortalain",
-      "city": "Al Ain",
-      "venue": "Telal Resort Al Ain"
-    },
-    {
-      "username": "the_els_club_dubai",
-      "city": "Dubai",
-      "venue": "261 Bar & Restaurant (The Els Club)"
-    },
-    {
-      "username": "theatrebyqe2",
-      "city": "Dubai"
-    },
-    {
-      "username": "thebayalhamra",
-      "city": "Ras Al Khaimah",
-      "venue": "Al Hamra Golf Club"
-    },
-    {
-      "username": "thebeachhoteluaq",
-      "city": "Umm Al Quwain",
-      "venue": "The Beach Hotel Umm Al Quwain (Umm Al Quwain Beach Hotel)"
-    },
-    {
-      "username": "theblacksheepdubai",
-      "city": "Dubai",
-      "venue": "The Black Sheep British Gastropub"
-    },
-    {
-      "username": "theblacksmithbusinessbay",
-      "city": "Dubai",
-      "venue": "The Blacksmith Bar & Eatery Business Bay"
-    },
-    {
-      "username": "theblacksmithdubai",
-      "city": "Dubai",
-      "venue": "The Blacksmith Dubai Marina"
-    },
-    {
-      "username": "thecoverotanaresort",
-      "city": "Ras Al Khaimah",
-      "venue": "The Cove Rotana Resort"
-    },
-    {
-      "username": "thegalleriauae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "theguilddubai",
-      "city": "Dubai",
-      "venue": "The Guild"
-    },
-    {
-      "username": "thelighthouse_ae",
-      "city": "Dubai",
-      "venue": "The Lighthouse Restaurant & Bar - Dubai Hills Business Park"
-    },
-    {
-      "username": "theorangery.ae",
-      "city": "Fujairah",
-      "venue": "The Orangery Fujairah"
-    },
-    {
-      "username": "theritzcarltondifc",
-      "city": "Dubai",
-      "venue": "The Ritz-Carlton, Dubai International Financial Centre"
-    },
-    {
-      "username": "theroseandcrowndubai",
-      "city": "Dubai",
-      "venue": "The Rose & Crown Dubai"
-    },
-    {
-      "username": "threecutsdxb",
-      "city": "Dubai",
-      "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Nakheel Mall)"
-    },
-    {
-      "username": "tingirieauh",
-      "city": "Abu Dhabi",
-      "venue": "Ting Irie Pon Di Beach"
-    },
-    {
-      "username": "tingiriedxb",
-      "city": "Dubai",
-      "venue": "Ting Irie"
-    },
-    {
-      "username": "topgolfdubai",
-      "city": "Dubai",
-      "venue": "The Yard Sports Bar (Topgolf Dubai)"
-    },
-    {
-      "username": "towers_rotana",
-      "city": "Dubai",
-      "venue": "Towers Rotana"
-    },
-    {
-      "username": "uaqhalfmarathon",
-      "city": "Umm Al Quwain"
-    },
-    {
-      "username": "visit.hatta",
-      "city": "Dubai"
-    },
-    {
-      "username": "viyarewards",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "xvagallery",
-      "city": "Dubai",
-      "venue": "XVA Art Hotel"
-    },
-    {
-      "username": "yasacresgolfcc",
-      "city": "Abu Dhabi",
-      "venue": "Yas Acres Golf & Country Club"
-    },
-    {
-      "username": "yasbayuae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "yasmallad",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "zaya_dxb",
-      "city": "Abu Dhabi",
-      "venue": "Zaya Nurai Island Resort"
-    },
-    {
-      "username": "zoyawellbeing",
-      "city": "Ajman",
-      "venue": "ZOYA Health & Wellbeing Resort"
-    },
-    {
-      "username": "zumadubai",
-      "city": "Dubai",
-      "venue": "Zuma Dubai"
-    },
-    {
-      "username": "poloniadubai",
-      "city": "Dubai",
-      "venue": "Polonia Polish Cuisine, Digital Park B6, Dubai Silicon Oasis"
-    },
-    {
-      "username": "fujairah_culture",
-      "city": "Fujairah"
-    },
-    {
-      "username": "citycentrefujairah",
-      "city": "Fujairah",
-      "venue": "City Centre Fujairah"
-    },
-    {
-      "username": "citycentreajman",
-      "city": "Ajman",
-      "venue": "City Centre Ajman"
-    },
-    {
-      "username": "ajmanchinamall",
-      "city": "Ajman",
-      "venue": "Ajman China Mall, Al Jurf"
-    },
-    {
-      "username": "adhousemovement",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "rak_guide_tour",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "publicartabudhabi",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "mizaabudhabi",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "kccuae_official",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "zayedfestival",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "nyuadinstitute",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "bookskinokuniyauae",
-      "city": "Dubai"
-    },
-    {
-      "username": "karmarak_bybuddhabar",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "nhm_abudhabi",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "72hotel",
-      "city": "Sharjah",
-      "venue": "72 Hotel Sharjah"
-    },
-    {
-      "username": "abudhabidesertchallenge",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "abudhabifestival",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "abudhabimarathon",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "admediaoffice",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "adnecad",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "adventureparkdubai",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "ajmanwaterpark_bygladiators",
-      "city": "Ajman",
-      "venue": "Ajman Water Park"
-    },
-    {
-      "username": "alain_sportplex",
-      "city": "Al Ain",
-      "venue": "Al Ain Sportsplex"
-    },
-    {
-      "username": "alainadventure",
-      "city": "Al Ain",
-      "venue": "Al Ain Adventure"
-    },
-    {
-      "username": "alhamraofficial",
-      "city": "Ras Al Khaimah",
-      "venue": "Al Hamra Residence"
-    },
-    {
-      "username": "barperlageae",
-      "city": "Abu Dhabi",
-      "venue": "Perlage (The Galleria Al Maryah Island)"
-    },
-    {
-      "username": "bentleykitchen",
-      "city": "Abu Dhabi",
-      "venue": "Bentley Kitchen"
-    },
-    {
-      "username": "blackspoonme",
-      "city": "Abu Dhabi",
-      "venue": "Ibn AlBahr"
-    },
-    {
-      "username": "burj2burj",
-      "city": "Dubai"
-    },
-    {
-      "username": "burjkhalifa",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "cafedelmarabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Café del Mar Beach Club Abu Dhabi"
-    },
-    {
-      "username": "chevalcollection",
-      "city": "Dubai",
-      "venue": "Cheval Maison – The Palm Dubai"
-    },
-    {
-      "username": "clap.riyadh",
-      "city": "Dubai",
-      "venue": "CLAP"
-    },
-    {
-      "username": "clapbeirut",
-      "city": "Dubai",
-      "venue": "CLAP"
-    },
-    {
-      "username": "clapdxb",
-      "city": "Dubai",
-      "venue": "CLAP"
-    },
-    {
-      "username": "claplondon",
-      "city": "Dubai",
-      "venue": "CLAP"
-    },
-    {
-      "username": "cocorestaurants_dubai",
-      "city": "Dubai",
-      "venue": "COCO Restaurant & Shisha Lounge"
-    },
-    {
-      "username": "covebeachdubai",
-      "city": "Dubai",
-      "venue": "Cove Beach"
-    },
-    {
-      "username": "d3dubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "ddftennis",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubai7s",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiaquarium",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "dubaiautodrome",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaidcgolf",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaifestivalcity",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaiicerink",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "dubaiworldtradecentre",
-      "city": "Dubai"
-    },
-    {
-      "username": "emaarentertainment",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "fimc.ae",
-      "city": "Fujairah",
-      "venue": "Fujairah International Marine Club"
-    },
-    {
-      "username": "flippedpark",
-      "city": "Ras Al Khaimah",
-      "venue": "Flipped Park Ras Al Khaimah"
-    },
-    {
-      "username": "fujairahadventurepark",
-      "city": "Fujairah",
-      "venue": "Fujairah Adventure Park"
-    },
-    {
-      "username": "gymnation_me",
-      "city": "Abu Dhabi",
-      "venue": "GymNation Reem Island"
-    },
-    {
-      "username": "happyfun.ae",
-      "city": "Ajman",
-      "venue": "Happy Fun Festival Land Ajman"
-    },
-    {
-      "username": "hojo",
-      "city": "Abu Dhabi",
-      "venue": "Howard Johnson by Wyndham Abu Dhabi"
-    },
-    {
-      "username": "ibnalbahr.ae",
-      "city": "Abu Dhabi",
-      "venue": "Ibn AlBahr"
-    },
-    {
-      "username": "kempinski",
-      "city": "Abu Dhabi",
-      "venue": "Kempinski Hotel Emirates Palace"
-    },
-    {
-      "username": "kidszonedubai",
-      "city": "Dubai",
-      "venue": "Kids Zone Souk Al Bahar"
-    },
-    {
-      "username": "kidzaniaae",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "laquintahotels",
-      "city": "Abu Dhabi",
-      "venue": "La Quinta by Wyndham Abu Dhabi Al Wahda"
-    },
-    {
-      "username": "lockstockabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Lock, Stock & Barrel Yas Bay (Ladies Night)"
-    },
-    {
-      "username": "lumibeachuaq",
-      "city": "Umm Al Quwain",
-      "venue": "Umm Al Quwain Beach Hotel (Lumi Beach)"
-    },
-    {
-      "username": "mamashelterdubai",
-      "city": "Dubai",
-      "venue": "Mama Shelter Dubai"
-    },
-    {
-      "username": "mamshabeachsaadiyat",
-      "city": "Abu Dhabi",
-      "venue": "Mamsha Beach (Soul Beach)"
-    },
-    {
-      "username": "marcella.abudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Marcella"
-    },
-    {
-      "username": "marinabybloshotel",
-      "city": "Dubai",
-      "venue": "Marina Byblos Hotel"
-    },
-    {
-      "username": "matchaalbateen",
-      "city": "Abu Dhabi",
-      "venue": "Al Bateen Ladies Club by Matcha"
-    },
-    {
-      "username": "paradisoabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Paradiso"
-    },
-    {
-      "username": "parkregisbusinessbay",
-      "city": "Dubai",
-      "venue": "Park Regis Business Bay"
-    },
-    {
-      "username": "playdxbbyemaar",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "premierinngulf",
-      "city": "Abu Dhabi",
-      "venue": "Premier Inn Abu Dhabi Capital Centre"
-    },
-    {
-      "username": "pullmanhotels",
-      "city": "Sharjah",
-      "venue": "Pullman Sharjah"
-    },
-    {
-      "username": "qasralwatantour",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "qodeinteractive",
-      "city": "Abu Dhabi",
-      "venue": "Al Bateen Ladies Club by Matcha"
-    },
-    {
-      "username": "racingdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "raffleshotels",
-      "city": "Dubai",
-      "venue": "Raffles Dubai"
-    },
-    {
-      "username": "reelcinemas",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "reemmall",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "rixoshotels",
-      "city": "Ras Al Khaimah",
-      "venue": "Rixos Al Mairid Ras Al Khaimah"
-    },
-    {
-      "username": "shangrilahotels",
-      "city": "Abu Dhabi",
-      "venue": "Shangri-La Qaryat Al Beri, Abu Dhabi"
-    },
-    {
-      "username": "sharjahbookauthority",
-      "city": "Sharjah"
-    },
-    {
-      "username": "sharjahwanderers",
-      "city": "Sharjah",
-      "venue": "Sharjah Wanderers Sports Club"
-    },
-    {
-      "username": "shjladiesclub",
-      "city": "Sharjah",
-      "venue": "Sharjah Ladies Club"
-    },
-    {
-      "username": "siddhartalounge_abudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Siddharta Lounge by Buddha-Bar"
-    },
-    {
-      "username": "skyviewsobservatory",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "sobharealty",
-      "city": "Umm Al Quwain",
-      "venue": "Sobha Siniya Island clubhouse and 18-hole golf course"
-    },
-    {
-      "username": "spartanmiddleeast",
-      "city": "Dubai"
-    },
-    {
-      "username": "spartanrace",
-      "city": "Dubai"
-    },
-    {
-      "username": "sprinklesplay",
-      "city": "Ajman",
-      "venue": "Sprinkles Play Ajman"
-    },
-    {
-      "username": "stelladimaredubaimarina",
-      "city": "Dubai",
-      "venue": "Stella Di Mare Dubai Marina Hotel"
-    },
-    {
-      "username": "th8palm",
-      "city": "Dubai",
-      "venue": "Th8 Palm Dubai Beach Resort, Vignette Collection by IHG"
-    },
-    {
-      "username": "the.act.hotel",
-      "city": "Sharjah",
-      "venue": "The Act Hotel Sharjah"
-    },
-    {
-      "username": "thebeachdubai",
-      "city": "Dubai",
-      "venue": "Bla Bla Dubai (at The Beach JBR)"
-    },
-    {
-      "username": "thedubaimarathon",
-      "city": "Dubai"
-    },
-    {
-      "username": "therakhalfmarathon",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "thestormcoaster",
-      "city": "Dubai",
-      "venue": "Play DXB Dubai Mall"
-    },
-    {
-      "username": "trump",
-      "city": "Dubai",
-      "venue": "Stoke House Dubai (Trump International Golf Club)"
-    },
-    {
-      "username": "tryphotels",
-      "city": "Abu Dhabi",
-      "venue": "TRYP by Wyndham Abu Dhabi City Center"
-    },
-    {
-      "username": "whfl_bangalore",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "wyndham",
-      "city": "Dubai",
-      "venue": "Wyndham Downtown Dubai"
-    },
-    {
-      "username": "ymcofficial",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "zumaabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Zuma Abu Dhabi (Yashoku Night Brunch, Wednesdays)"
-    },
-    {
-      "username": "danatalainresort",
-      "city": "Al Ain",
-      "venue": "Danat Al Ain Resort"
-    },
-    {
-      "username": "aylahotels",
-      "city": "Al Ain"
-    },
-    {
-      "username": "adnecalain",
-      "city": "Al Ain",
-      "venue": "ADNEC Centre Al Ain"
-    },
-    {
-      "username": "radissonblualain",
-      "city": "Al Ain",
-      "venue": "Radisson Blu Hotel & Resort, Al Ain"
-    },
-    {
-      "username": "bahiajmanpalace",
-      "city": "Ajman",
-      "venue": "Bahi Ajman Palace Hotel"
-    },
-    {
-      "username": "wyndhamgardenajman",
-      "city": "Ajman",
-      "venue": "Wyndham Garden Ajman Corniche"
-    },
-    {
-      "username": "ramadabeachajman",
-      "city": "Ajman",
-      "venue": "Ramada by Wyndham Beach Hotel Ajman"
-    },
-    {
-      "username": "ajmanclub",
-      "city": "Ajman"
-    },
-    {
-      "username": "uaqmarineclub",
-      "city": "Umm Al Quwain",
-      "venue": "UAQ Marine Club"
-    },
-    {
-      "username": "intercontinentalfujairah",
-      "city": "Fujairah",
-      "venue": "InterContinental Fujairah Resort"
-    },
-    {
-      "username": "palacefujairah",
-      "city": "Fujairah",
-      "venue": "Palace Beach Resort Fujairah"
-    },
-    {
-      "username": "fujairahfineartsacademy",
-      "city": "Fujairah",
-      "venue": "Fujairah Fine Arts Academy"
-    },
-    {
-      "username": "alainmuseum",
-      "city": "Al Ain",
-      "venue": "Al Ain Museum"
-    },
-    {
-      "username": "bararioutletmall",
-      "city": "Al Ain",
-      "venue": "Barari Outlet Mall"
-    },
-    {
-      "username": "bawadimallalain",
-      "city": "Al Ain",
-      "venue": "Bawadi Mall"
-    },
-    {
-      "username": "aljimimallalain",
-      "city": "Al Ain",
-      "venue": "Al Jimi Mall"
-    },
-    {
-      "username": "hilimall",
-      "city": "Al Ain",
-      "venue": "Hili Mall"
-    },
-    {
-      "username": "alfoahmall",
-      "city": "Al Ain",
-      "venue": "Al Foah Mall"
-    },
-    {
-      "username": "alzorah",
-      "city": "Ajman",
-      "venue": "Al Zorah"
-    },
-    {
-      "username": "ajmanmedia",
-      "city": "Ajman"
-    },
-    {
-      "username": "radissonbluajman",
-      "city": "Ajman",
-      "venue": "Radisson Blu Hotel Ajman"
-    },
-    {
-      "username": "questforadventureuae",
-      "city": "Ajman",
-      "venue": "Quest for Adventure, Al Zorah"
-    },
-    {
-      "username": "uaq_tad",
-      "city": "Umm Al Quwain"
-    },
-    {
-      "username": "mallofuaq",
-      "city": "Umm Al Quwain",
-      "venue": "Mall of UAQ"
-    },
-    {
-      "username": "vidaummalquwain",
-      "city": "Umm Al Quwain",
-      "venue": "Vida Beach Resort Umm Al Quwain"
-    },
-    {
-      "username": "dreamlandaquaparkuae",
-      "city": "Umm Al Quwain",
-      "venue": "Dreamland Aqua Park"
-    },
-    {
-      "username": "fujairahmalluae",
-      "city": "Fujairah",
-      "venue": "Fujairah Mall"
-    },
-    {
-      "username": "addressfujairah",
-      "city": "Fujairah",
-      "venue": "Address Beach Resort Fujairah"
-    },
-    {
-      "username": "lemeridien_alaqah",
-      "city": "Fujairah",
-      "venue": "Le Méridien Al Aqah Beach Resort"
-    },
-    {
-      "username": "khorfakkanbeach",
-      "city": "Sharjah",
-      "venue": "Khorfakkan Beach"
-    },
-    {
-      "username": "khorfakkanamphitheatre",
-      "city": "Sharjah",
-      "venue": "Khorfakkan Amphitheatre"
-    },
-    {
-      "username": "najdalmeqsar",
-      "city": "Sharjah",
-      "venue": "Najd Al Meqsar, Khor Fakkan"
-    },
-    {
-      "username": "railway.ae",
-      "city": "Sharjah",
-      "venue": "Railway Café, Resistance Monument, Khor Fakkan"
-    },
-    {
-      "username": "africainstitute",
-      "city": "Sharjah",
-      "venue": "The Africa Institute"
-    },
-    {
-      "username": "al_ain_raceway",
-      "city": "Al Ain",
-      "venue": "Al Ain Raceway"
-    },
-    {
-      "username": "almajazamphitheatre",
-      "city": "Sharjah",
-      "venue": "Al Majaz Amphitheatre, Al Majaz Waterfront"
-    },
-    {
-      "username": "alqana_ae",
-      "city": "Abu Dhabi",
-      "venue": "Al Qana"
-    },
-    {
-      "username": "artdubai",
-      "city": "Dubai",
-      "venue": "Art Dubai"
-    },
-    {
-      "username": "bassamfreihaartfoundation",
-      "city": "Abu Dhabi",
-      "venue": "Bassam Freiha Art Foundation"
-    },
-    {
-      "username": "citywalkdubai",
-      "city": "Dubai",
-      "venue": "City Walk"
-    },
-    {
-      "username": "discovershurooq",
-      "city": "Sharjah",
-      "venue": "Discover Shurooq"
-    },
-    {
-      "username": "dubaisafari",
-      "city": "Dubai",
-      "venue": "Dubai Safari Park"
-    },
-    {
-      "username": "highlander.adventure",
-      "city": "Ras Al Khaimah",
-      "venue": "Highlander Adventure"
-    },
-    {
-      "username": "hudayriyatislandad",
-      "city": "Abu Dhabi",
-      "venue": "Hudayriyat Island"
-    },
-    {
-      "username": "ibnbattutamall",
-      "city": "Dubai",
-      "venue": "Ibn Battuta Mall"
-    },
-    {
-      "username": "motnfestival",
-      "city": "Abu Dhabi",
-      "venue": "Mother of the Nation Festival"
-    },
-    {
-      "username": "mubadalaabudhabiopen",
-      "city": "Abu Dhabi",
-      "venue": "Mubadala Abu Dhabi Open"
-    },
-    {
-      "username": "olioliuae",
-      "city": "Dubai",
-      "venue": "OliOli"
-    },
-    {
-      "username": "racemeevents",
-      "city": "Dubai",
-      "venue": "RaceME"
-    },
-    {
-      "username": "sharjahevents",
-      "city": "Sharjah",
-      "venue": "Sharjah Events"
-    },
-    {
-      "username": "thesajhotel",
-      "city": "Ajman",
-      "venue": "The Saj Hotel"
-    },
-    {
-      "username": "virginmegastoretickets",
-      "city": "Dubai",
-      "venue": "Virgin Megastore Tickets"
-    },
-    {
-      "username": "zayedsportscity",
-      "city": "Abu Dhabi",
-      "venue": "Zayed Sports City"
-    },
-    {
-      "username": "dubaimiraclegarden",
-      "city": "Dubai",
-      "venue": "Dubai Miracle Garden"
-    },
-    {
-      "username": "gulfphotoplus",
-      "city": "Dubai",
-      "venue": "Gulf Photo Plus"
-    },
-    {
-      "username": "abudhabievents",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "kitebeachdubai",
-      "city": "Dubai",
-      "venue": "Kite Beach"
-    },
-    {
-      "username": "friezeabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Frieze Abu Dhabi"
-    },
-    {
-      "username": "coralbeachresortsharjah",
-      "city": "Sharjah",
-      "venue": "Coral Beach Resort Sharjah"
-    },
-    {
-      "username": "surfabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Surf Abu Dhabi"
-    },
-    {
-      "username": "gitex_global",
-      "city": "Dubai",
-      "venue": "GITEX Global"
-    },
-    {
-      "username": "themangrovebeach",
-      "city": "Umm Al Quwain",
-      "venue": "The Mangrove Beach"
-    },
-    {
-      "username": "reefmalldxb",
-      "city": "Dubai",
-      "venue": "Reef Mall"
-    },
-    {
-      "username": "somuchtroubledubai",
-      "city": "Dubai",
-      "venue": "So Much Trouble"
-    },
-    {
-      "username": "papasdubai",
-      "city": "Dubai",
-      "venue": "Papas Dubai"
-    },
-    {
-      "username": "rak.expo",
-      "city": "Ras Al Khaimah",
-      "venue": "RAK Exhibition Centre"
-    },
-    {
-      "username": "soledxb",
-      "city": "Dubai",
-      "venue": "Sole DXB"
-    },
-    {
-      "username": "worldartdubai",
-      "city": "Dubai",
-      "venue": "World Art Dubai"
-    },
-    {
-      "username": "away.ae",
-      "city": "Umm Al Quwain",
-      "venue": "We Are Away"
-    },
-    {
-      "username": "albahrbeach",
-      "city": "Umm Al Quwain",
-      "venue": "AlBahr Beach"
-    },
-    {
-      "username": "sutekidubai",
-      "city": "Dubai",
-      "venue": "Sutēki"
-    },
-    {
-      "username": "ushuaiadubai",
-      "city": "Dubai",
-      "venue": "Ushuaïa Dubai Harbour Experience"
-    },
-    {
-      "username": "social.distrikt",
-      "city": "Dubai",
-      "venue": "Social Distrikt"
-    },
-    {
-      "username": "alnafoorahdubai",
-      "city": "Dubai",
-      "venue": "Al Nafoorah"
-    },
-    {
-      "username": "tradervicsdubai",
-      "city": "Dubai",
-      "venue": "Trader Vic's Souk Madinat"
-    },
-    {
-      "username": "firetti.contemporary",
-      "city": "Dubai",
-      "venue": "Firetti Contemporary"
-    },
-    {
-      "username": "houseofpianosuae",
-      "city": "Abu Dhabi",
-      "venue": "House of Pianos"
-    },
-    {
-      "username": "ilios.abudhabi",
-      "city": "Abu Dhabi",
-      "venue": "ilios Restaurant"
-    },
-    {
-      "username": "awl.awl.awl",
-      "city": "Abu Dhabi",
-      "venue": "AWL Gallery"
-    },
-    {
-      "username": "twistedolive.ae",
-      "city": "Sharjah",
-      "venue": "Twisted Olive"
-    },
-    {
-      "username": "oroverdeabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Oro Verde"
-    },
-    {
-      "username": "coyadubai",
-      "city": "Dubai",
-      "venue": "COYA Dubai"
-    },
-    {
-      "username": "nobudubai",
-      "city": "Dubai",
-      "venue": "Nobu Dubai"
-    },
-    {
-      "username": "hakkasandubai",
-      "city": "Dubai",
-      "venue": "Hakkasan Dubai"
-    },
-    {
-      "username": "lpmdubai",
-      "city": "Dubai",
-      "venue": "LPM Dubai"
-    },
-    {
-      "username": "cloud22dubai",
-      "city": "Dubai",
-      "venue": "Cloud 22"
-    },
-    {
-      "username": "auraskypool.dubai",
-      "city": "Dubai",
-      "venue": "AURA Skypool"
-    },
-    {
-      "username": "pierchicdubai",
-      "city": "Dubai",
-      "venue": "Pierchic"
-    },
-    {
-      "username": "bussoladubai",
-      "city": "Dubai",
-      "venue": "Bussola"
-    },
-    {
-      "username": "reformdubai",
-      "city": "Dubai",
-      "venue": "Reform Social & Grill"
-    },
-    {
-      "username": "amazonicodubai",
-      "city": "Dubai",
-      "venue": "Amazónico Dubai"
-    },
-    {
-      "username": "attikodubai",
-      "city": "Dubai",
-      "venue": "Attiko"
-    },
-    {
-      "username": "celavidubai",
-      "city": "Dubai",
-      "venue": "CÉ LA VI Dubai"
-    },
-    {
-      "username": "sushisambadubai",
-      "city": "Dubai",
-      "venue": "SUSHISAMBA Dubai"
-    },
-    {
-      "username": "tresinddubai",
-      "city": "Dubai",
-      "venue": "Trèsind"
-    },
-    {
-      "username": "opadubai",
-      "city": "Dubai",
-      "venue": "OPA Dubai"
-    },
-    {
-      "username": "kymabeachdubai",
-      "city": "Dubai",
-      "venue": "Kyma Beach"
-    },
-    {
-      "username": "beachbyfive",
-      "city": "Dubai",
-      "venue": "Beach by FIVE"
-    },
-    {
-      "username": "driftbeachdubai",
-      "city": "Dubai",
-      "venue": "Drift Beach"
-    },
-    {
-      "username": "summersaltbeachclub",
-      "city": "Dubai",
-      "venue": "Summersalt Beach Club"
-    },
-    {
-      "username": "thepenthousedubai",
-      "city": "Dubai",
-      "venue": "The Penthouse"
-    },
-    {
-      "username": "mcgettigansjlt",
-      "city": "Dubai",
-      "venue": "McGettigan's JLT"
-    },
-    {
-      "username": "coyaabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "COYA Abu Dhabi"
-    },
-    {
-      "username": "hakkasanabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Hakkasan Abu Dhabi"
-    },
-    {
-      "username": "buddhabarbeachabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Buddha-Bar Beach Abu Dhabi"
-    },
-    {
-      "username": "whiteabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "WHITE Abu Dhabi"
-    },
-    {
-      "username": "pjoreillysabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "PJ O'Reilly's"
-    },
-    {
-      "username": "raysbarabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Ray's Bar"
-    },
-    {
-      "username": "barduportabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Bar du Port Abu Dhabi"
-    },
-    {
-      "username": "nurigrillbar",
-      "city": "Abu Dhabi",
-      "venue": "Nuri Grill & Bar"
-    },
-    {
-      "username": "mccaffertysyas",
-      "city": "Abu Dhabi",
-      "venue": "McCafferty's Yas"
-    },
-    {
-      "username": "bananbeach",
-      "city": "Ras Al Khaimah",
-      "venue": "Banan Beach"
-    },
-    {
-      "username": "dubaisc",
-      "city": "Dubai"
-    },
-    {
-      "username": "skydivedubai",
-      "city": "Dubai",
-      "venue": "Skydive Dubai"
-    },
-    {
-      "username": "deepdivedubai",
-      "city": "Dubai",
-      "venue": "Deep Dive Dubai"
-    },
-    {
-      "username": "xdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "skidxb",
-      "city": "Dubai",
-      "venue": "Ski Dubai"
-    },
-    {
-      "username": "dpwtc",
-      "city": "Dubai"
-    },
-    {
-      "username": "ilt20official",
-      "city": "Dubai"
-    },
-    {
-      "username": "alshindaghamuseum",
-      "city": "Dubai",
-      "venue": "Al Shindagha Museum"
-    },
-    {
-      "username": "leilahellergallery",
-      "city": "Dubai",
-      "venue": "Leila Heller Gallery"
-    },
-    {
-      "username": "lawrieshabibi",
-      "city": "Dubai",
-      "venue": "Lawrie Shabibi"
-    },
-    {
-      "username": "tashkeelstudio",
-      "city": "Dubai",
-      "venue": "Tashkeel"
-    },
-    {
-      "username": "ayauniverse",
-      "city": "Dubai",
-      "venue": "AYA Universe"
-    },
-    {
-      "username": "abudhabisc",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "abudhabigp",
-      "city": "Abu Dhabi",
-      "venue": "Yas Marina Circuit"
-    },
-    {
-      "username": "uaejjf",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "adgolfchamps",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "qasralhosn",
-      "city": "Abu Dhabi",
-      "venue": "Qasr Al Hosn"
-    },
-    {
-      "username": "nyuadartgallery",
-      "city": "Abu Dhabi",
-      "venue": "NYUAD Art Gallery"
-    },
-    {
-      "username": "nyuadartscenter",
-      "city": "Abu Dhabi",
-      "venue": "The Arts Center at NYU Abu Dhabi"
-    },
-    {
-      "username": "berkleeabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Berklee Abu Dhabi"
-    },
-    {
-      "username": "space42arena",
-      "city": "Abu Dhabi",
-      "venue": "Space42 Arena"
-    },
-    {
-      "username": "yasalamae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "saadiyatnights",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "adnecgroup",
-      "city": "Abu Dhabi",
-      "venue": "ADNEC Centre Abu Dhabi"
-    },
-    {
-      "username": "ferrariworldyasisland",
-      "city": "Abu Dhabi",
-      "venue": "Ferrari World Yas Island"
-    },
-    {
-      "username": "emiratesparkzoo",
-      "city": "Abu Dhabi",
-      "venue": "Emirates Park Zoo"
-    },
-    {
-      "username": "ummalemaratpark",
-      "city": "Abu Dhabi",
-      "venue": "Umm Al Emarat Park"
-    },
-    {
-      "username": "adrea.ae",
-      "city": "Abu Dhabi",
-      "venue": "Abu Dhabi Royal Equestrian Arts"
-    },
-    {
-      "username": "sharjahfc",
-      "city": "Sharjah"
-    },
-    {
-      "username": "alqasba",
-      "city": "Sharjah",
-      "venue": "Al Qasba"
-    },
-    {
-      "username": "saharacentre",
-      "city": "Sharjah",
-      "venue": "Sahara Centre"
-    },
-    {
-      "username": "sharjahcollection",
-      "city": "Sharjah"
-    },
-    {
-      "username": "thechedialbait",
-      "city": "Sharjah",
-      "venue": "The Chedi Al Bait"
-    },
-    {
-      "username": "manarmall",
-      "city": "Ras Al Khaimah",
-      "venue": "Manar Mall"
-    },
-    {
-      "username": "socialsrak",
-      "city": "Ras Al Khaimah",
-      "venue": "Socials Tourist Restaurant & Bar"
-    },
-    {
-      "username": "masalabysocialsrak",
-      "city": "Ras Al Khaimah",
-      "venue": "Masala by Socials"
-    },
-    {
-      "username": "cinemaakil",
-      "city": "Dubai",
-      "venue": "Cinema Akil"
-    },
-    {
-      "username": "courtyardplayhouse",
-      "city": "Dubai",
-      "venue": "The Courtyard Playhouse"
-    },
-    {
-      "username": "mbrlae",
-      "city": "Dubai",
-      "venue": "Mohammed Bin Rashid Library"
-    },
-    {
-      "username": "emirateslitfest",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaidesignweek",
-      "city": "Dubai"
-    },
-    {
-      "username": "thelaughterfactory",
-      "city": "Dubai"
-    },
-    {
-      "username": "motiongatedubai",
-      "city": "Dubai",
-      "venue": "MOTIONGATE Dubai"
-    },
-    {
-      "username": "legolanddubai",
-      "city": "Dubai",
-      "venue": "LEGOLAND Dubai"
-    },
-    {
-      "username": "aquaventureworld",
-      "city": "Dubai",
-      "venue": "Aquaventure World"
-    },
-    {
-      "username": "theviewpalm",
-      "city": "Dubai",
-      "venue": "The View at The Palm"
-    },
-    {
-      "username": "thegreenplanetdubai",
-      "city": "Dubai",
-      "venue": "The Green Planet"
-    },
-    {
-      "username": "dubaigardenglow",
-      "city": "Dubai",
-      "venue": "Dubai Garden Glow"
-    },
-    {
-      "username": "dubaicrocodilepark",
-      "city": "Dubai",
-      "venue": "Dubai Crocodile Park"
-    },
-    {
-      "username": "yaswaterworldyasisland",
-      "city": "Abu Dhabi",
-      "venue": "Yas Waterworld"
-    },
-    {
-      "username": "wbworldyasisland",
-      "city": "Abu Dhabi",
-      "venue": "Warner Bros. World Abu Dhabi"
-    },
-    {
-      "username": "thenationalaq",
-      "city": "Abu Dhabi",
-      "venue": "The National Aquarium"
-    },
-    {
-      "username": "abrahamicfh",
-      "city": "Abu Dhabi",
-      "venue": "Abrahamic Family House"
-    },
-    {
-      "username": "alforsanresort",
-      "city": "Abu Dhabi",
-      "venue": "Al Forsan International Sports Resort"
-    },
-    {
-      "username": "421.online",
-      "city": "Abu Dhabi",
-      "venue": "421 Arts Campus"
-    },
-    {
-      "username": "abudhabimall",
-      "city": "Abu Dhabi",
-      "venue": "Abu Dhabi Mall"
-    },
-    {
-      "username": "marinamallad",
-      "city": "Abu Dhabi",
-      "venue": "Marina Mall Abu Dhabi"
-    },
-    {
-      "username": "dalmamallsocial",
-      "city": "Abu Dhabi",
-      "venue": "Dalma Mall"
-    },
-    {
-      "username": "alwahdamall",
-      "city": "Abu Dhabi",
-      "venue": "Al Wahda Mall"
-    },
-    {
-      "username": "deerfieldsmall",
-      "city": "Abu Dhabi",
-      "venue": "Deerfields Mall"
-    },
-    {
-      "username": "adrenarkuae",
-      "city": "Abu Dhabi",
-      "venue": "Adrenark Adventure"
-    },
-    {
-      "username": "brassmonkeyabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Brass Monkey Abu Dhabi"
-    },
-    {
-      "username": "imgworldss",
-      "city": "Dubai",
-      "venue": "IMG Worlds of Adventure"
-    },
-    {
-      "username": "wildwadiwaterpark",
-      "city": "Dubai",
-      "venue": "Wild Wadi Waterpark"
-    },
-    {
-      "username": "dolphinariumdubai",
-      "city": "Dubai",
-      "venue": "Dubai Dolphinarium"
-    },
-    {
-      "username": "dubaicomedyfest",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaifestivalcitymall",
-      "city": "Dubai",
-      "venue": "Dubai Festival City Mall"
-    },
-    {
-      "username": "dubaihillsmall",
-      "city": "Dubai",
-      "venue": "Dubai Hills Mall"
-    },
-    {
-      "username": "waficitydubai",
-      "city": "Dubai",
-      "venue": "WAFI City"
-    },
-    {
-      "username": "mercatomall",
-      "city": "Dubai",
-      "venue": "Mercato Mall"
-    },
-    {
-      "username": "timessquaredxb",
-      "city": "Dubai",
-      "venue": "Times Square Center"
-    },
-    {
-      "username": "woohoouae",
-      "city": "Dubai",
-      "venue": "Woo-hoo Kids Museum"
-    },
-    {
-      "username": "bouncemideast",
-      "city": "Dubai",
-      "venue": "BOUNCE"
-    },
-    {
-      "username": "airmaniax",
-      "city": "Dubai",
-      "venue": "Air Maniax"
-    },
-    {
-      "username": "chaoskartsuae",
-      "city": "Dubai",
-      "venue": "Chaos Karts"
-    },
-    {
-      "username": "aventuraparks",
-      "city": "Dubai",
-      "venue": "Aventura Parks"
-    },
-    {
-      "username": "tr88house",
-      "city": "Dubai",
-      "venue": "Tr88house"
-    },
-    {
-      "username": "icdbrookfieldplace",
-      "city": "Dubai",
-      "venue": "ICD Brookfield Place"
-    },
-    {
-      "username": "thesustainablecity",
-      "city": "Dubai",
-      "venue": "The Sustainable City"
-    },
-    {
-      "username": "brassmonkeysocial",
-      "city": "Dubai",
-      "venue": "Brass Monkey"
-    },
-    {
-      "username": "mcgettiganspubs",
-      "city": "Dubai"
-    },
-    {
-      "username": "sharjahhow",
-      "city": "Sharjah",
-      "venue": "House of Wisdom"
-    },
-    {
-      "username": "marayaartcentre",
-      "city": "Sharjah",
-      "venue": "Maraya Art Centre"
-    },
-    {
-      "username": "megamallsharjah",
-      "city": "Sharjah",
-      "venue": "Mega Mall Sharjah"
-    },
-    {
-      "username": "alhamramallrak",
-      "city": "Ras Al Khaimah",
-      "venue": "Al Hamra Mall"
-    },
-    {
-      "username": "beargryllscamp",
-      "city": "Ras Al Khaimah",
-      "venue": "Bear Grylls Explorers Camp"
-    },
-    {
-      "username": "rakheritage",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "waldorfastoriarak",
-      "city": "Ras Al Khaimah",
-      "venue": "Waldorf Astoria Ras Al Khaimah"
-    },
-    {
-      "username": "myskbyshaza",
-      "city": "Sharjah"
-    },
-    {
-      "username": "malloftheemirates",
-      "city": "Dubai",
-      "venue": "Mall of the Emirates"
-    },
-    {
-      "username": "heartofrak",
-      "city": "Ras Al Khaimah"
-    },
-    {
-      "username": "mydubaicommunities",
-      "city": "Dubai"
-    },
-    {
-      "username": "dubaimediaoffice",
-      "city": "Dubai"
-    },
-    {
-      "username": "sharjahmedia",
-      "city": "Sharjah"
-    },
-    {
-      "username": "clawbbqrak",
-      "city": "Ras Al Khaimah",
-      "venue": "CLAW BBQ RAK, Hampton by Hilton Marjan Island"
-    },
-    {
-      "username": "fujairah_photography_award",
-      "city": "Fujairah"
-    },
-    {
-      "username": "arabian_travel_market",
-      "city": "Dubai",
-      "venue": "Dubai World Trade Centre"
-    },
-    {
-      "username": "touchdubai",
-      "city": "Dubai"
-    },
-    {
-      "username": "mawahebdubai",
-      "city": "Dubai",
-      "venue": "Mawaheb from Beautiful People, Al Fahidi"
-    },
-    {
-      "username": "onedaychoirdxb",
-      "city": "Dubai"
-    },
-    {
-      "username": "visitterra.ae",
-      "city": "Dubai",
-      "venue": "Terra, Expo City Dubai"
-    },
-    {
-      "username": "hertableuae",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "theclubabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "The Club Abu Dhabi"
-    },
-    {
-      "username": "intercontinentalrasalkhaimah",
-      "city": "Ras Al Khaimah",
-      "venue": "InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa"
-    },
-    {
-      "username": "bmhotelsresorts",
-      "city": "Ras Al Khaimah",
-      "venue": "BM Beach Hotel (Pebbles Sports Bar)"
-    },
-    {
-      "username": "spaceae",
-      "city": "Ras Al Khaimah",
-      "venue": "Space Café, Corniche Al Qawasim"
-    },
-    {
-      "username": "hoof.cafe",
-      "city": "Ras Al Khaimah",
-      "venue": "Hoof Café, Grove Village"
-    },
-    {
-      "username": "thecommonroom.ae",
-      "city": "Ras Al Khaimah",
-      "venue": "Common Room, Al Dhait South"
-    },
-    {
-      "username": "laalooca",
-      "city": "Ras Al Khaimah",
-      "venue": "La Loca Café & Lounge, The Old Market"
-    },
-    {
-      "username": "ajman_saray",
-      "city": "Ajman",
-      "venue": "Ajman Saray, a Luxury Collection Resort"
-    },
-    {
-      "username": "casamikoko.uaq",
-      "city": "Umm Al Quwain",
-      "venue": "Casa Mikoko, The Mangrove Beach"
-    },
-    {
-      "username": "mcgettigansfjr",
-      "city": "Fujairah",
-      "venue": "McGettigan's Fujairah"
-    },
-    {
-      "username": "alhamraresidence",
-      "city": "Ras Al Khaimah",
-      "venue": "Al Hamra Residence"
-    },
-    {
-      "username": "threebiteslater",
-      "city": "Ras Al Khaimah",
-      "venue": "Three Bites Later, Al Hamra"
-    },
-    {
-      "username": "rixosbabalbahr",
-      "city": "Ras Al Khaimah",
-      "venue": "Rixos Bab Al Bahr"
-    },
-    {
-      "username": "guggenheimabudhabi",
-      "city": "Abu Dhabi",
-      "venue": "Guggenheim Abu Dhabi"
-    },
-    {
-      "username": "fitze.ae",
-      "city": "Abu Dhabi",
-      "venue": "fitze"
-    },
-    {
-      "username": "rolldxb",
-      "city": "Dubai",
-      "venue": "Roll DXB"
-    },
-    {
-      "username": "cocafe_ae",
-      "city": "Dubai",
-      "venue": "Co Chocolat Cafe"
-    },
-    {
-      "username": "the.flowerfarm.ad",
-      "city": "Abu Dhabi",
-      "venue": "The Flower Farm Ajban"
-    },
-    {
-      "username": "znmuae",
-      "city": "Abu Dhabi",
-      "venue": "Zayed National Museum"
-    },
-    {
-      "username": "teamlab_phenomena",
-      "city": "Abu Dhabi",
-      "venue": "teamLab Phenomena Abu Dhabi"
-    },
-    {
-      "username": "rizqartinitiative",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "epaa_shj",
-      "city": "Sharjah"
-    },
-    {
-      "username": "artemuseum_dubai",
-      "city": "Dubai",
-      "venue": "ARTE Museum Dubai"
-    },
-    {
-      "username": "abu_dhabi_uncovered",
-      "city": "Abu Dhabi"
-    },
-    {
-      "username": "dubaidailydeals",
-      "city": "Dubai"
-    }
-  ]
+ "_info": "Oficjalne konta Instagram (biznesowe). Bot czyta ich posty przez Instagram Graph API (business_discovery). Wszystko z Instagrama trafia jako 'pending'. venue = domyślne miejsce, gdy konto to jedno miejsce.",
+ "accounts": [
+  {
+   "username": "dubai_calendar",
+   "city": "Dubai"
+  },
+  {
+   "username": "visitdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiculture",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiopera",
+   "city": "Dubai",
+   "venue": "Dubai Opera, Downtown Dubai"
+  },
+  {
+   "username": "cocacolaarena",
+   "city": "Dubai",
+   "venue": "Coca-Cola Arena, City Walk"
+  },
+  {
+   "username": "museumofthefuture",
+   "city": "Dubai",
+   "venue": "Museum of the Future"
+  },
+  {
+   "username": "expocitydubai",
+   "city": "Dubai",
+   "venue": "Expo City Dubai"
+  },
+  {
+   "username": "globalvillageuae",
+   "city": "Dubai",
+   "venue": "Global Village"
+  },
+  {
+   "username": "alserkalavenue",
+   "city": "Dubai",
+   "venue": "Alserkal Avenue, Al Quoz"
+  },
+  {
+   "username": "jameelartscentre",
+   "city": "Dubai",
+   "venue": "Jameel Arts Centre"
+  },
+  {
+   "username": "etihadmuseum",
+   "city": "Dubai",
+   "venue": "Etihad Museum"
+  },
+  {
+   "username": "atlantisthepalm",
+   "city": "Dubai",
+   "venue": "Atlantis The Palm"
+  },
+  {
+   "username": "atlantistheroyal",
+   "city": "Dubai",
+   "venue": "Atlantis The Royal"
+  },
+  {
+   "username": "madinatjumeirah",
+   "city": "Dubai",
+   "venue": "Madinat Jumeirah"
+  },
+  {
+   "username": "ripemarket",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiharbour",
+   "city": "Dubai"
+  },
+  {
+   "username": "barastibeach",
+   "city": "Dubai",
+   "venue": "Barasti Beach"
+  },
+  {
+   "username": "whitedubai",
+   "city": "Dubai",
+   "venue": "WHITE Dubai, Meydan"
+  },
+  {
+   "username": "dubaifitnesschallenge",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiframe",
+   "city": "Dubai",
+   "venue": "Dubai Frame, Zabeel Park"
+  },
+  {
+   "username": "visitabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "louvreabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Louvre Abu Dhabi"
+  },
+  {
+   "username": "manaratalsaadiyat",
+   "city": "Abu Dhabi",
+   "venue": "Manarat Al Saadiyat"
+  },
+  {
+   "username": "culturalfoundation",
+   "city": "Abu Dhabi",
+   "venue": "Cultural Foundation"
+  },
+  {
+   "username": "yasisland",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "seaworldyasisland",
+   "city": "Abu Dhabi",
+   "venue": "SeaWorld Yas Island"
+  },
+  {
+   "username": "abudhabiculture",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "sharjahmuseums",
+   "city": "Sharjah"
+  },
+  {
+   "username": "visitrasalkhaimah",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "livenationme",
+   "city": "Dubai"
+  },
+  {
+   "username": "virginmegastoreme",
+   "city": "Dubai"
+  },
+  {
+   "username": "alhamravillagehotel",
+   "city": "Ras Al Khaimah",
+   "venue": "The Frisky Fox, Al Hamra Village Hotel"
+  },
+  {
+   "username": "alhamragolfclub",
+   "city": "Ras Al Khaimah",
+   "venue": "The Bay, Al Hamra Golf Club"
+  },
+  {
+   "username": "sharjahart",
+   "city": "Sharjah",
+   "venue": "Sharjah Art Foundation"
+  },
+  {
+   "username": "alnoorisland",
+   "city": "Sharjah",
+   "venue": "Al Noor Island"
+  },
+  {
+   "username": "almajazwaterfront",
+   "city": "Sharjah",
+   "venue": "Al Majaz Waterfront"
+  },
+  {
+   "username": "discovermleiha",
+   "city": "Sharjah",
+   "venue": "Mleiha Archaeological Centre"
+  },
+  {
+   "username": "visitummalquwain",
+   "city": "Umm Al Quwain"
+  },
+  {
+   "username": "fujairahtourism",
+   "city": "Fujairah"
+  },
+  {
+   "username": "visitjebeljais",
+   "city": "Ras Al Khaimah",
+   "venue": "Jebel Jais"
+  },
+  {
+   "username": "almarjanisland",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Marjan Island"
+  },
+  {
+   "username": "shjtourism",
+   "city": "Sharjah"
+  },
+  {
+   "username": "visit_shj",
+   "city": "Sharjah"
+  },
+  {
+   "username": "etihadarena.ae",
+   "city": "Abu Dhabi",
+   "venue": "Etihad Arena, Yas Island"
+  },
+  {
+   "username": "abudhabigolfclub",
+   "city": "Abu Dhabi",
+   "venue": "Abu Dhabi Golf Club"
+  },
+  {
+   "username": "aesgc.alain",
+   "city": "Al Ain",
+   "venue": "Al Ain Equestrian, Shooting & Golf Club (clubhouse bar and Palm Greens restaurant)"
+  },
+  {
+   "username": "afabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "ajman",
+   "city": "Ajman"
+  },
+  {
+   "username": "alainrotana",
+   "city": "Al Ain",
+   "venue": "Al Ain Rotana"
+  },
+  {
+   "username": "alainzoouae",
+   "city": "Al Ain"
+  },
+  {
+   "username": "albadaresort",
+   "city": "Al Ain",
+   "venue": "Al Bada Resort"
+  },
+  {
+   "username": "albadayersharjahresort",
+   "city": "Sharjah",
+   "venue": "Al Badayer Retreat"
+  },
+  {
+   "username": "albaharhotelandresort",
+   "city": "Fujairah",
+   "venue": "Al Bahar Hotel & Resort"
+  },
+  {
+   "username": "albandarrotana",
+   "city": "Dubai",
+   "venue": "Al Bandar Arjaan Dubai - Creek"
+  },
+  {
+   "username": "albarestdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "alghazalgolfclub_abudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Al Ghazal Golf Club"
+  },
+  {
+   "username": "alliancefrancaisedubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "almaha.arjaan",
+   "city": "Abu Dhabi",
+   "venue": "Al Maha Arjaan by Rotana"
+  },
+  {
+   "username": "almayaisland",
+   "city": "Abu Dhabi",
+   "venue": "Al Maya Island & Resort"
+  },
+  {
+   "username": "alrawda.arjaan",
+   "city": "Abu Dhabi",
+   "venue": "Al Rawda Arjaan by Rotana"
+  },
+  {
+   "username": "alzorahgolfclub",
+   "city": "Ajman",
+   "venue": "Al Zorah Golf Club"
+  },
+  {
+   "username": "amwajrotanahotel",
+   "city": "Dubai",
+   "venue": "Amwaj Rotana-Jumeirah Beach"
+  },
+  {
+   "username": "anantaradowntowndubai",
+   "city": "Dubai",
+   "venue": "Anantara Downtown Dubai Hotel"
+  },
+  {
+   "username": "anantaradubai",
+   "city": "Dubai",
+   "venue": "Anantara The Palm Dubai Resort"
+  },
+  {
+   "username": "anantaraqasralsarab",
+   "city": "Abu Dhabi",
+   "venue": "Qasr Al Sarab Desert Resort by Anantara"
+  },
+  {
+   "username": "anantararasalkhaimah",
+   "city": "Ras Al Khaimah",
+   "venue": "Anantara Mina Ras Al Khaimah Resort"
+  },
+  {
+   "username": "anantarasantorini",
+   "city": "Abu Dhabi",
+   "venue": "Anantara Retreat Santorini Abu Dhabi"
+  },
+  {
+   "username": "arabian_courtyard_hotel",
+   "city": "Dubai",
+   "venue": "Arabian Courtyard Hotel & Spa"
+  },
+  {
+   "username": "arjaandmc",
+   "city": "Dubai",
+   "venue": "Arjaan by Rotana Dubai Media City"
+  },
+  {
+   "username": "atelier_m_dubai",
+   "city": "Dubai",
+   "venue": "Atelier M (Pier 7, Dubai Marina)"
+  },
+  {
+   "username": "avanideiradubai",
+   "city": "Dubai",
+   "venue": "Avani Deira Dubai Hotel"
+  },
+  {
+   "username": "avaniibnbattutadubai",
+   "city": "Dubai",
+   "venue": "Avani Ibn Battuta Dubai Hotel"
+  },
+  {
+   "username": "avanipalmviewdubai",
+   "city": "Dubai",
+   "venue": "Avani+ Palm View Dubai Hotel & Suites"
+  },
+  {
+   "username": "baoli.dubai",
+   "city": "Dubai",
+   "venue": "Bâoli Dubai"
+  },
+  {
+   "username": "barbossa_auh",
+   "city": "Abu Dhabi",
+   "venue": "Barbossa"
+  },
+  {
+   "username": "barduportdubai",
+   "city": "Dubai",
+   "venue": "Bar Du Port"
+  },
+  {
+   "username": "bdpbeachrak",
+   "city": "Ras Al Khaimah",
+   "venue": "Bar du Port Beach"
+  },
+  {
+   "username": "beach_rotana",
+   "city": "Abu Dhabi",
+   "venue": "Beach Rotana - Residences"
+  },
+  {
+   "username": "bebeachdxb",
+   "city": "Dubai",
+   "venue": "Be Beach Dubai"
+  },
+  {
+   "username": "bedrockdxb",
+   "city": "Dubai",
+   "venue": "Bedrock (Pier 7, Dubai Marina)"
+  },
+  {
+   "username": "belcantodxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "bisou.dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "bluewatersdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "bocadubai",
+   "city": "Dubai",
+   "venue": "BOCA"
+  },
+  {
+   "username": "bohemiabyfive",
+   "city": "Dubai",
+   "venue": "Bohemia Beach Club"
+  },
+  {
+   "username": "bota.ae",
+   "city": "Dubai",
+   "venue": "BŌTA Cafe"
+  },
+  {
+   "username": "buffalodubai",
+   "city": "Dubai",
+   "venue": "Buffalo Wings & Rings (DIFC branch)"
+  },
+  {
+   "username": "bussolabyjge",
+   "city": "Dubai",
+   "venue": "Bussola"
+  },
+  {
+   "username": "canaryclubdxb",
+   "city": "Dubai",
+   "venue": "Canary Beach (Palm Jumeirah)"
+  },
+  {
+   "username": "capcentrearjaan",
+   "city": "Abu Dhabi",
+   "venue": "Capital Centre Arjaan by Rotana"
+  },
+  {
+   "username": "cargodubai",
+   "city": "Dubai",
+   "venue": "Cargo (Pier 7, Dubai Marina)"
+  },
+  {
+   "username": "carltondowntowndxb",
+   "city": "Dubai",
+   "venue": "Carlton Downtown Hotel"
+  },
+  {
+   "username": "centroalmanhal",
+   "city": "Abu Dhabi",
+   "venue": "Centro Al Manhal"
+  },
+  {
+   "username": "centrobarsha",
+   "city": "Dubai",
+   "venue": "Centro Barsha"
+  },
+  {
+   "username": "centrocapcentre",
+   "city": "Abu Dhabi",
+   "venue": "Centro Capital Centre"
+  },
+  {
+   "username": "centrosharjah",
+   "city": "Sharjah",
+   "venue": "Centro Sharjah"
+  },
+  {
+   "username": "copthornehotelsharjah",
+   "city": "Sharjah",
+   "venue": "Copthorne Hotel Sharjah"
+  },
+  {
+   "username": "craftyfox.dubai",
+   "city": "Dubai",
+   "venue": "Crafty Fox Gastropub & Sports Bar"
+  },
+  {
+   "username": "damachills2hotel",
+   "city": "Dubai",
+   "venue": "Damac Hills 2 Hotel, Edge by Rotana"
+  },
+  {
+   "username": "dcopthorne",
+   "city": "Dubai",
+   "venue": "Copthorne Hotel Dubai"
+  },
+  {
+   "username": "delmar.dubai",
+   "city": "Dubai",
+   "venue": "Del Mar Palm Jumeirah"
+  },
+  {
+   "username": "distillery_dubai",
+   "city": "Dubai",
+   "venue": "Distillery Dubai Gastropub"
+  },
+  {
+   "username": "dubaifleamarket",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaimall",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiparksresorts",
+   "city": "Dubai"
+  },
+  {
+   "username": "dusitthanidubai",
+   "city": "Dubai",
+   "venue": "Dusit Thani Dubai"
+  },
+  {
+   "username": "eidaletihad",
+   "city": "Dubai"
+  },
+  {
+   "username": "erth.uae",
+   "city": "Abu Dhabi",
+   "venue": "ERTH Abu Dhabi Hotel"
+  },
+  {
+   "username": "expocentreshj",
+   "city": "Sharjah"
+  },
+  {
+   "username": "fairmontajman",
+   "city": "Ajman",
+   "venue": "Fairmont Ajman"
+  },
+  {
+   "username": "fairmontbabalbahr",
+   "city": "Abu Dhabi",
+   "venue": "Fairmont Bab Al Bahr"
+  },
+  {
+   "username": "fairmontdubai",
+   "city": "Dubai",
+   "venue": "Fairmont Dubai"
+  },
+  {
+   "username": "fairmontfujairah",
+   "city": "Fujairah",
+   "venue": "Fairmont Fujairah Beach Resort"
+  },
+  {
+   "username": "fairmontthepalm",
+   "city": "Dubai",
+   "venue": "Fairmont The Palm"
+  },
+  {
+   "username": "fanzone.dxb",
+   "city": "Dubai",
+   "venue": "FANZONE Sports Bar (West Beach)"
+  },
+  {
+   "username": "flamingo_resort",
+   "city": "Umm Al Quwain",
+   "venue": "Flamingo Beach Hotel (Bin Majid Flamingo Beach Resort)"
+  },
+  {
+   "username": "fujairahrotana",
+   "city": "Fujairah",
+   "venue": "Fujairah Rotana Resort & Spa"
+  },
+  {
+   "username": "gigi_restaurant",
+   "city": "Dubai",
+   "venue": "Gigi Rigolatto (J1 Beach, Jumeirah 1)"
+  },
+  {
+   "username": "gitano",
+   "city": "Dubai",
+   "venue": "Gitano"
+  },
+  {
+   "username": "goldensandshotel_sharjah",
+   "city": "Sharjah",
+   "venue": "Golden Sands Hotel & Residences"
+  },
+  {
+   "username": "gooseislandjbr",
+   "city": "Dubai",
+   "venue": "Goose Island Tap House JBR"
+  },
+  {
+   "username": "grandcosmopolitanhotel",
+   "city": "Dubai",
+   "venue": "Grand Cosmopolitan Hotel"
+  },
+  {
+   "username": "grandmillenniumalwahdahotel",
+   "city": "Abu Dhabi",
+   "venue": "Grand Millennium Al Wahda"
+  },
+  {
+   "username": "graytonhoteldubai",
+   "city": "Dubai",
+   "venue": "Grayton Hotel by Blazon Hotels"
+  },
+  {
+   "username": "hala.arjaan",
+   "city": "Abu Dhabi",
+   "venue": "Hala Arjaan by Rotana"
+  },
+  {
+   "username": "hmhhotelgroup",
+   "city": "Ajman"
+  },
+  {
+   "username": "hutongdubai",
+   "city": "Dubai",
+   "venue": "Hutong Dubai"
+  },
+  {
+   "username": "iicabudhab",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "iris.harbour",
+   "city": "Dubai",
+   "venue": "Iris Dubai"
+  },
+  {
+   "username": "jazmiramaralaqah",
+   "city": "Fujairah",
+   "venue": "JAZ Miramar Al Aqah"
+  },
+  {
+   "username": "jumeirarotana",
+   "city": "Dubai",
+   "venue": "Jumeira Rotana"
+  },
+  {
+   "username": "junctiondubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "kaibeachsaadiyat",
+   "city": "Abu Dhabi",
+   "venue": "Kai Beach"
+  },
+  {
+   "username": "kempinskidubai",
+   "city": "Dubai",
+   "venue": "Kempinski Hotel Mall of the Emirates"
+  },
+  {
+   "username": "kempinskipalm",
+   "city": "Dubai",
+   "venue": "Kempinski Hotel & Residences Palm Jumeirah"
+  },
+  {
+   "username": "kingsgateabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Kingsgate Hotel Abu Dhabi by Millennium"
+  },
+  {
+   "username": "lpmabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "LPM Restaurant & Bar Abu Dhabi"
+  },
+  {
+   "username": "majdolinshj",
+   "city": "Sharjah",
+   "venue": "Majdolin"
+  },
+  {
+   "username": "mamazoniadxb",
+   "city": "Dubai",
+   "venue": "Mama Zonia"
+  },
+  {
+   "username": "marjanrak",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "mazmicafe",
+   "city": "Dubai",
+   "venue": "Mazmi Casa"
+  },
+  {
+   "username": "mcgettigansajman",
+   "city": "Ajman",
+   "venue": "McGettigan's Ajman"
+  },
+  {
+   "username": "mediaonehoteldubai",
+   "city": "Dubai",
+   "venue": "Media One Hotel"
+  },
+  {
+   "username": "millairportdxb",
+   "city": "Dubai",
+   "venue": "Millennium Airport Hotel Dubai"
+  },
+  {
+   "username": "millennium_al_barsha",
+   "city": "Dubai",
+   "venue": "Millennium Al Barsha"
+  },
+  {
+   "username": "millennium_atria",
+   "city": "Dubai",
+   "venue": "Millennium Atria Business Bay"
+  },
+  {
+   "username": "millenniumalrawdah",
+   "city": "Abu Dhabi",
+   "venue": "Millennium Al Rawdah Hotel"
+  },
+  {
+   "username": "millenniumdowntown",
+   "city": "Abu Dhabi",
+   "venue": "Millennium Downtown Abu Dhabi"
+  },
+  {
+   "username": "millenniumplacebarshaheights",
+   "city": "Dubai",
+   "venue": "Millennium Place Barsha Heights Hotel"
+  },
+  {
+   "username": "millenniumplacemirdif",
+   "city": "Dubai",
+   "venue": "Millennium Place Mirdif Hotel"
+  },
+  {
+   "username": "millenniumplazadowntownhotel",
+   "city": "Dubai",
+   "venue": "Millennium Plaza Downtown Hotel, Dubai"
+  },
+  {
+   "username": "monalrestuae",
+   "city": "Sharjah",
+   "venue": "Taier Al Monal"
+  },
+  {
+   "username": "naamabeachvillasspa",
+   "city": "Fujairah",
+   "venue": "Naäma Beach Villas & Spa"
+  },
+  {
+   "username": "nbffujairahrun",
+   "city": "Fujairah"
+  },
+  {
+   "username": "nikkibeachdubai",
+   "city": "Dubai",
+   "venue": "Nikki Beach Dubai"
+  },
+  {
+   "username": "nikkibeachresortdubai",
+   "city": "Dubai",
+   "venue": "Nikki Beach Dubai"
+  },
+  {
+   "username": "nourarjaan",
+   "city": "Fujairah",
+   "venue": "Nour Arjaan by Rotana"
+  },
+  {
+   "username": "nowhere.ae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "palazzoversacedubai",
+   "city": "Dubai",
+   "venue": "Palazzo Versace Dubai"
+  },
+  {
+   "username": "palmabeachresortandspa",
+   "city": "Umm Al Quwain",
+   "venue": "Palma Beach Resort & Spa"
+  },
+  {
+   "username": "paperfig.ae",
+   "city": "Sharjah",
+   "venue": "Paper Fig"
+  },
+  {
+   "username": "paramounthoteldubai",
+   "city": "Dubai",
+   "venue": "Paramount Hotel Dubai"
+  },
+  {
+   "username": "parkhyattdubai",
+   "city": "Dubai",
+   "venue": "Park Hyatt Dubai"
+  },
+  {
+   "username": "parkrotana",
+   "city": "Abu Dhabi",
+   "venue": "Park Arjaan by Rotana"
+  },
+  {
+   "username": "pearlrotana",
+   "city": "Abu Dhabi",
+   "venue": "Pearl Rotana Capital Centre"
+  },
+  {
+   "username": "pitfirepizzabakers",
+   "city": "Dubai",
+   "venue": "Pitfire - Dubai Hills Business Park"
+  },
+  {
+   "username": "pizzaexpressuae",
+   "city": "Dubai",
+   "venue": "PizzaExpress Live Bay Square"
+  },
+  {
+   "username": "rafflesdubai",
+   "city": "Dubai",
+   "venue": "Raffles Dubai"
+  },
+  {
+   "username": "rafflespalmdubai",
+   "city": "Dubai",
+   "venue": "Raffles The Palm Dubai"
+  },
+  {
+   "username": "rakart.ae",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "ramenhisa",
+   "city": "Dubai"
+  },
+  {
+   "username": "rasalkhaimahhotel",
+   "city": "Ras Al Khaimah",
+   "venue": "Ras Al Khaimah Hotel"
+  },
+  {
+   "username": "revelry.ae",
+   "city": "Dubai",
+   "venue": "Revelry DXB - Dubai Hills Estate"
+  },
+  {
+   "username": "ritzcarltonabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "The Ritz-Carlton Abu Dhabi, Grand Canal"
+  },
+  {
+   "username": "rokarestaurant.dxb",
+   "city": "Dubai",
+   "venue": "ROKA Business Bay"
+  },
+  {
+   "username": "saadiyatae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "saadiyatbeachclub",
+   "city": "Abu Dhabi",
+   "venue": "Saadiyat Beach Club"
+  },
+  {
+   "username": "saadiyatbeachgolfclub",
+   "city": "Abu Dhabi",
+   "venue": "Saadiyat Beach Golf Club"
+  },
+  {
+   "username": "saadiyatrotana",
+   "city": "Abu Dhabi",
+   "venue": "Saadiyat Rotana Resort & Villas"
+  },
+  {
+   "username": "sandybeachresort",
+   "city": "Fujairah",
+   "venue": "Sandy Beach Hotel & Resort"
+  },
+  {
+   "username": "sharjahgsc",
+   "city": "Sharjah",
+   "venue": "Sharjah Golf & Shooting Club (clubhouse with Twisted Olive Bistro and Sensi restaurants)"
+  },
+  {
+   "username": "shurooqsharjah",
+   "city": "Sharjah",
+   "venue": "Al Badayer Retreat"
+  },
+  {
+   "username": "sofitelabudhabicorniche",
+   "city": "Abu Dhabi",
+   "venue": "Sofitel Abu Dhabi Corniche"
+  },
+  {
+   "username": "sofiteldubaidowntown",
+   "city": "Dubai",
+   "venue": "Sofitel Dubai Downtown"
+  },
+  {
+   "username": "sofiteldubaijbr",
+   "city": "Dubai",
+   "venue": "Sofitel Dubai Jumeirah Beach"
+  },
+  {
+   "username": "sofiteldubaipalm",
+   "city": "Dubai",
+   "venue": "Sofitel Dubai The Palm"
+  },
+  {
+   "username": "sofitelrasalkhaimah",
+   "city": "Ras Al Khaimah",
+   "venue": "Sofitel Ras Al Khaimah Al Hamra Beach Resort"
+  },
+  {
+   "username": "sofiteltheobelisk",
+   "city": "Dubai",
+   "venue": "Sofitel Dubai The Obelisk"
+  },
+  {
+   "username": "sohogardendxb",
+   "city": "Dubai",
+   "venue": "Soho Beach DXB"
+  },
+  {
+   "username": "solemio_dxb",
+   "city": "Dubai",
+   "venue": "Sole Mio Beach Club"
+  },
+  {
+   "username": "solunabeachdubai",
+   "city": "Dubai",
+   "venue": "SOLUNA Beach Club"
+  },
+  {
+   "username": "solutionsleisure",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "soukmadinatjumeirah",
+   "city": "Dubai",
+   "venue": "Mezzanine Bar & Kitchen (Souk Madinat Jumeirah)"
+  },
+  {
+   "username": "strandcraftkitchen",
+   "city": "Dubai",
+   "venue": "The Strand (Palm Views West)"
+  },
+  {
+   "username": "stregisabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "The St. Regis Abu Dhabi"
+  },
+  {
+   "username": "surfclubdubai",
+   "city": "Dubai",
+   "venue": "Surf Club Dubai"
+  },
+  {
+   "username": "tapandgrill.jge",
+   "city": "Dubai",
+   "venue": "Tap & Grill"
+  },
+  {
+   "username": "taphousedubaihills",
+   "city": "Dubai",
+   "venue": "The Tap House - Dubai Hills"
+  },
+  {
+   "username": "taphousepalmjumeirah",
+   "city": "Dubai",
+   "venue": "The Tap House - Club Vista Mare"
+  },
+  {
+   "username": "telalresortalain",
+   "city": "Al Ain",
+   "venue": "Telal Resort Al Ain"
+  },
+  {
+   "username": "the_els_club_dubai",
+   "city": "Dubai",
+   "venue": "261 Bar & Restaurant (The Els Club)"
+  },
+  {
+   "username": "theatrebyqe2",
+   "city": "Dubai"
+  },
+  {
+   "username": "thebayalhamra",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Hamra Golf Club"
+  },
+  {
+   "username": "thebeachhoteluaq",
+   "city": "Umm Al Quwain",
+   "venue": "The Beach Hotel Umm Al Quwain (Umm Al Quwain Beach Hotel)"
+  },
+  {
+   "username": "theblacksheepdubai",
+   "city": "Dubai",
+   "venue": "The Black Sheep British Gastropub"
+  },
+  {
+   "username": "theblacksmithbusinessbay",
+   "city": "Dubai",
+   "venue": "The Blacksmith Bar & Eatery Business Bay"
+  },
+  {
+   "username": "theblacksmithdubai",
+   "city": "Dubai",
+   "venue": "The Blacksmith Dubai Marina"
+  },
+  {
+   "username": "thecoverotanaresort",
+   "city": "Ras Al Khaimah",
+   "venue": "The Cove Rotana Resort"
+  },
+  {
+   "username": "thegalleriauae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "theguilddubai",
+   "city": "Dubai",
+   "venue": "The Guild"
+  },
+  {
+   "username": "thelighthouse_ae",
+   "city": "Dubai",
+   "venue": "The Lighthouse Restaurant & Bar - Dubai Hills Business Park"
+  },
+  {
+   "username": "theorangery.ae",
+   "city": "Fujairah",
+   "venue": "The Orangery Fujairah"
+  },
+  {
+   "username": "theritzcarltondifc",
+   "city": "Dubai",
+   "venue": "The Ritz-Carlton, Dubai International Financial Centre"
+  },
+  {
+   "username": "theroseandcrowndubai",
+   "city": "Dubai",
+   "venue": "The Rose & Crown Dubai"
+  },
+  {
+   "username": "threecutsdxb",
+   "city": "Dubai",
+   "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Nakheel Mall)"
+  },
+  {
+   "username": "tingirieauh",
+   "city": "Abu Dhabi",
+   "venue": "Ting Irie Pon Di Beach"
+  },
+  {
+   "username": "tingiriedxb",
+   "city": "Dubai",
+   "venue": "Ting Irie"
+  },
+  {
+   "username": "topgolfdubai",
+   "city": "Dubai",
+   "venue": "The Yard Sports Bar (Topgolf Dubai)"
+  },
+  {
+   "username": "towers_rotana",
+   "city": "Dubai",
+   "venue": "Towers Rotana"
+  },
+  {
+   "username": "uaqhalfmarathon",
+   "city": "Umm Al Quwain"
+  },
+  {
+   "username": "visit.hatta",
+   "city": "Dubai"
+  },
+  {
+   "username": "viyarewards",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "xvagallery",
+   "city": "Dubai",
+   "venue": "XVA Art Hotel"
+  },
+  {
+   "username": "yasacresgolfcc",
+   "city": "Abu Dhabi",
+   "venue": "Yas Acres Golf & Country Club"
+  },
+  {
+   "username": "yasbayuae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "yasmallad",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "zaya_dxb",
+   "city": "Abu Dhabi",
+   "venue": "Zaya Nurai Island Resort"
+  },
+  {
+   "username": "zoyawellbeing",
+   "city": "Ajman",
+   "venue": "ZOYA Health & Wellbeing Resort"
+  },
+  {
+   "username": "zumadubai",
+   "city": "Dubai",
+   "venue": "Zuma Dubai"
+  },
+  {
+   "username": "poloniadubai",
+   "city": "Dubai",
+   "venue": "Polonia Polish Cuisine, Digital Park B6, Dubai Silicon Oasis"
+  },
+  {
+   "username": "fujairah_culture",
+   "city": "Fujairah"
+  },
+  {
+   "username": "citycentrefujairah",
+   "city": "Fujairah",
+   "venue": "City Centre Fujairah"
+  },
+  {
+   "username": "citycentreajman",
+   "city": "Ajman",
+   "venue": "City Centre Ajman"
+  },
+  {
+   "username": "ajmanchinamall",
+   "city": "Ajman",
+   "venue": "Ajman China Mall, Al Jurf"
+  },
+  {
+   "username": "adhousemovement",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "rak_guide_tour",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "publicartabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "mizaabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "kccuae_official",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "zayedfestival",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "nyuadinstitute",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "bookskinokuniyauae",
+   "city": "Dubai"
+  },
+  {
+   "username": "karmarak_bybuddhabar",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "nhm_abudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "72hotel",
+   "city": "Sharjah",
+   "venue": "72 Hotel Sharjah"
+  },
+  {
+   "username": "abudhabidesertchallenge",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "abudhabifestival",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "abudhabimarathon",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "admediaoffice",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "adnecad",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "adventureparkdubai",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "ajmanwaterpark_bygladiators",
+   "city": "Ajman",
+   "venue": "Ajman Water Park"
+  },
+  {
+   "username": "alain_sportplex",
+   "city": "Al Ain",
+   "venue": "Al Ain Sportsplex"
+  },
+  {
+   "username": "alainadventure",
+   "city": "Al Ain",
+   "venue": "Al Ain Adventure"
+  },
+  {
+   "username": "alhamraofficial",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Hamra Residence"
+  },
+  {
+   "username": "barperlageae",
+   "city": "Abu Dhabi",
+   "venue": "Perlage (The Galleria Al Maryah Island)"
+  },
+  {
+   "username": "bentleykitchen",
+   "city": "Abu Dhabi",
+   "venue": "Bentley Kitchen"
+  },
+  {
+   "username": "blackspoonme",
+   "city": "Abu Dhabi",
+   "venue": "Ibn AlBahr"
+  },
+  {
+   "username": "burj2burj",
+   "city": "Dubai"
+  },
+  {
+   "username": "burjkhalifa",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "cafedelmarabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Café del Mar Beach Club Abu Dhabi"
+  },
+  {
+   "username": "chevalcollection",
+   "city": "Dubai",
+   "venue": "Cheval Maison – The Palm Dubai"
+  },
+  {
+   "username": "clap.riyadh",
+   "city": "Dubai",
+   "venue": "CLAP"
+  },
+  {
+   "username": "clapbeirut",
+   "city": "Dubai",
+   "venue": "CLAP"
+  },
+  {
+   "username": "clapdxb",
+   "city": "Dubai",
+   "venue": "CLAP"
+  },
+  {
+   "username": "claplondon",
+   "city": "Dubai",
+   "venue": "CLAP"
+  },
+  {
+   "username": "cocorestaurants_dubai",
+   "city": "Dubai",
+   "venue": "COCO Restaurant & Shisha Lounge"
+  },
+  {
+   "username": "covebeachdubai",
+   "city": "Dubai",
+   "venue": "Cove Beach"
+  },
+  {
+   "username": "d3dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "ddftennis",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubai7s",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiaquarium",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "dubaiautodrome",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaidcgolf",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaifestivalcity",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaiicerink",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "dubaiworldtradecentre",
+   "city": "Dubai"
+  },
+  {
+   "username": "emaarentertainment",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "fimc.ae",
+   "city": "Fujairah",
+   "venue": "Fujairah International Marine Club"
+  },
+  {
+   "username": "flippedpark",
+   "city": "Ras Al Khaimah",
+   "venue": "Flipped Park Ras Al Khaimah"
+  },
+  {
+   "username": "fujairahadventurepark",
+   "city": "Fujairah",
+   "venue": "Fujairah Adventure Park"
+  },
+  {
+   "username": "gymnation_me",
+   "city": "Abu Dhabi",
+   "venue": "GymNation Reem Island"
+  },
+  {
+   "username": "happyfun.ae",
+   "city": "Ajman",
+   "venue": "Happy Fun Festival Land Ajman"
+  },
+  {
+   "username": "hojo",
+   "city": "Abu Dhabi",
+   "venue": "Howard Johnson by Wyndham Abu Dhabi"
+  },
+  {
+   "username": "ibnalbahr.ae",
+   "city": "Abu Dhabi",
+   "venue": "Ibn AlBahr"
+  },
+  {
+   "username": "kempinski",
+   "city": "Abu Dhabi",
+   "venue": "Kempinski Hotel Emirates Palace"
+  },
+  {
+   "username": "kidszonedubai",
+   "city": "Dubai",
+   "venue": "Kids Zone Souk Al Bahar"
+  },
+  {
+   "username": "kidzaniaae",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "laquintahotels",
+   "city": "Abu Dhabi",
+   "venue": "La Quinta by Wyndham Abu Dhabi Al Wahda"
+  },
+  {
+   "username": "lockstockabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Lock, Stock & Barrel Yas Bay (Ladies Night)"
+  },
+  {
+   "username": "lumibeachuaq",
+   "city": "Umm Al Quwain",
+   "venue": "Umm Al Quwain Beach Hotel (Lumi Beach)"
+  },
+  {
+   "username": "mamashelterdubai",
+   "city": "Dubai",
+   "venue": "Mama Shelter Dubai"
+  },
+  {
+   "username": "mamshabeachsaadiyat",
+   "city": "Abu Dhabi",
+   "venue": "Mamsha Beach (Soul Beach)"
+  },
+  {
+   "username": "marcella.abudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Marcella"
+  },
+  {
+   "username": "marinabybloshotel",
+   "city": "Dubai",
+   "venue": "Marina Byblos Hotel"
+  },
+  {
+   "username": "matchaalbateen",
+   "city": "Abu Dhabi",
+   "venue": "Al Bateen Ladies Club by Matcha"
+  },
+  {
+   "username": "paradisoabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Paradiso"
+  },
+  {
+   "username": "parkregisbusinessbay",
+   "city": "Dubai",
+   "venue": "Park Regis Business Bay"
+  },
+  {
+   "username": "playdxbbyemaar",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "premierinngulf",
+   "city": "Abu Dhabi",
+   "venue": "Premier Inn Abu Dhabi Capital Centre"
+  },
+  {
+   "username": "pullmanhotels",
+   "city": "Sharjah",
+   "venue": "Pullman Sharjah"
+  },
+  {
+   "username": "qasralwatantour",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "qodeinteractive",
+   "city": "Abu Dhabi",
+   "venue": "Al Bateen Ladies Club by Matcha"
+  },
+  {
+   "username": "racingdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "raffleshotels",
+   "city": "Dubai",
+   "venue": "Raffles Dubai"
+  },
+  {
+   "username": "reelcinemas",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "reemmall",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "rixoshotels",
+   "city": "Ras Al Khaimah",
+   "venue": "Rixos Al Mairid Ras Al Khaimah"
+  },
+  {
+   "username": "shangrilahotels",
+   "city": "Abu Dhabi",
+   "venue": "Shangri-La Qaryat Al Beri, Abu Dhabi"
+  },
+  {
+   "username": "sharjahbookauthority",
+   "city": "Sharjah"
+  },
+  {
+   "username": "sharjahwanderers",
+   "city": "Sharjah",
+   "venue": "Sharjah Wanderers Sports Club"
+  },
+  {
+   "username": "shjladiesclub",
+   "city": "Sharjah",
+   "venue": "Sharjah Ladies Club"
+  },
+  {
+   "username": "siddhartalounge_abudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Siddharta Lounge by Buddha-Bar"
+  },
+  {
+   "username": "skyviewsobservatory",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "sobharealty",
+   "city": "Umm Al Quwain",
+   "venue": "Sobha Siniya Island clubhouse and 18-hole golf course"
+  },
+  {
+   "username": "spartanmiddleeast",
+   "city": "Dubai"
+  },
+  {
+   "username": "spartanrace",
+   "city": "Dubai"
+  },
+  {
+   "username": "sprinklesplay",
+   "city": "Ajman",
+   "venue": "Sprinkles Play Ajman"
+  },
+  {
+   "username": "stelladimaredubaimarina",
+   "city": "Dubai",
+   "venue": "Stella Di Mare Dubai Marina Hotel"
+  },
+  {
+   "username": "th8palm",
+   "city": "Dubai",
+   "venue": "Th8 Palm Dubai Beach Resort, Vignette Collection by IHG"
+  },
+  {
+   "username": "the.act.hotel",
+   "city": "Sharjah",
+   "venue": "The Act Hotel Sharjah"
+  },
+  {
+   "username": "thebeachdubai",
+   "city": "Dubai",
+   "venue": "Bla Bla Dubai (at The Beach JBR)"
+  },
+  {
+   "username": "thedubaimarathon",
+   "city": "Dubai"
+  },
+  {
+   "username": "therakhalfmarathon",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "thestormcoaster",
+   "city": "Dubai",
+   "venue": "Play DXB Dubai Mall"
+  },
+  {
+   "username": "trump",
+   "city": "Dubai",
+   "venue": "Stoke House Dubai (Trump International Golf Club)"
+  },
+  {
+   "username": "tryphotels",
+   "city": "Abu Dhabi",
+   "venue": "TRYP by Wyndham Abu Dhabi City Center"
+  },
+  {
+   "username": "whfl_bangalore",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "wyndham",
+   "city": "Dubai",
+   "venue": "Wyndham Downtown Dubai"
+  },
+  {
+   "username": "ymcofficial",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "zumaabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Zuma Abu Dhabi (Yashoku Night Brunch, Wednesdays)"
+  },
+  {
+   "username": "danatalainresort",
+   "city": "Al Ain",
+   "venue": "Danat Al Ain Resort"
+  },
+  {
+   "username": "aylahotels",
+   "city": "Al Ain"
+  },
+  {
+   "username": "adnecalain",
+   "city": "Al Ain",
+   "venue": "ADNEC Centre Al Ain"
+  },
+  {
+   "username": "radissonblualain",
+   "city": "Al Ain",
+   "venue": "Radisson Blu Hotel & Resort, Al Ain"
+  },
+  {
+   "username": "bahiajmanpalace",
+   "city": "Ajman",
+   "venue": "Bahi Ajman Palace Hotel"
+  },
+  {
+   "username": "wyndhamgardenajman",
+   "city": "Ajman",
+   "venue": "Wyndham Garden Ajman Corniche"
+  },
+  {
+   "username": "ramadabeachajman",
+   "city": "Ajman",
+   "venue": "Ramada by Wyndham Beach Hotel Ajman"
+  },
+  {
+   "username": "ajmanclub",
+   "city": "Ajman"
+  },
+  {
+   "username": "uaqmarineclub",
+   "city": "Umm Al Quwain",
+   "venue": "UAQ Marine Club"
+  },
+  {
+   "username": "intercontinentalfujairah",
+   "city": "Fujairah",
+   "venue": "InterContinental Fujairah Resort"
+  },
+  {
+   "username": "palacefujairah",
+   "city": "Fujairah",
+   "venue": "Palace Beach Resort Fujairah"
+  },
+  {
+   "username": "fujairahfineartsacademy",
+   "city": "Fujairah",
+   "venue": "Fujairah Fine Arts Academy"
+  },
+  {
+   "username": "alainmuseum",
+   "city": "Al Ain",
+   "venue": "Al Ain Museum"
+  },
+  {
+   "username": "bararioutletmall",
+   "city": "Al Ain",
+   "venue": "Barari Outlet Mall"
+  },
+  {
+   "username": "bawadimallalain",
+   "city": "Al Ain",
+   "venue": "Bawadi Mall"
+  },
+  {
+   "username": "aljimimallalain",
+   "city": "Al Ain",
+   "venue": "Al Jimi Mall"
+  },
+  {
+   "username": "hilimall",
+   "city": "Al Ain",
+   "venue": "Hili Mall"
+  },
+  {
+   "username": "alfoahmall",
+   "city": "Al Ain",
+   "venue": "Al Foah Mall"
+  },
+  {
+   "username": "alzorah",
+   "city": "Ajman",
+   "venue": "Al Zorah"
+  },
+  {
+   "username": "ajmanmedia",
+   "city": "Ajman"
+  },
+  {
+   "username": "radissonbluajman",
+   "city": "Ajman",
+   "venue": "Radisson Blu Hotel Ajman"
+  },
+  {
+   "username": "questforadventureuae",
+   "city": "Ajman",
+   "venue": "Quest for Adventure, Al Zorah"
+  },
+  {
+   "username": "uaq_tad",
+   "city": "Umm Al Quwain"
+  },
+  {
+   "username": "mallofuaq",
+   "city": "Umm Al Quwain",
+   "venue": "Mall of UAQ"
+  },
+  {
+   "username": "vidaummalquwain",
+   "city": "Umm Al Quwain",
+   "venue": "Vida Beach Resort Umm Al Quwain"
+  },
+  {
+   "username": "dreamlandaquaparkuae",
+   "city": "Umm Al Quwain",
+   "venue": "Dreamland Aqua Park"
+  },
+  {
+   "username": "fujairahmalluae",
+   "city": "Fujairah",
+   "venue": "Fujairah Mall"
+  },
+  {
+   "username": "addressfujairah",
+   "city": "Fujairah",
+   "venue": "Address Beach Resort Fujairah"
+  },
+  {
+   "username": "lemeridien_alaqah",
+   "city": "Fujairah",
+   "venue": "Le Méridien Al Aqah Beach Resort"
+  },
+  {
+   "username": "khorfakkanbeach",
+   "city": "Sharjah",
+   "venue": "Khorfakkan Beach"
+  },
+  {
+   "username": "khorfakkanamphitheatre",
+   "city": "Sharjah",
+   "venue": "Khorfakkan Amphitheatre"
+  },
+  {
+   "username": "najdalmeqsar",
+   "city": "Sharjah",
+   "venue": "Najd Al Meqsar, Khor Fakkan"
+  },
+  {
+   "username": "railway.ae",
+   "city": "Sharjah",
+   "venue": "Railway Café, Resistance Monument, Khor Fakkan"
+  },
+  {
+   "username": "africainstitute",
+   "city": "Sharjah",
+   "venue": "The Africa Institute"
+  },
+  {
+   "username": "al_ain_raceway",
+   "city": "Al Ain",
+   "venue": "Al Ain Raceway"
+  },
+  {
+   "username": "almajazamphitheatre",
+   "city": "Sharjah",
+   "venue": "Al Majaz Amphitheatre, Al Majaz Waterfront"
+  },
+  {
+   "username": "alqana_ae",
+   "city": "Abu Dhabi",
+   "venue": "Al Qana"
+  },
+  {
+   "username": "artdubai",
+   "city": "Dubai",
+   "venue": "Art Dubai"
+  },
+  {
+   "username": "bassamfreihaartfoundation",
+   "city": "Abu Dhabi",
+   "venue": "Bassam Freiha Art Foundation"
+  },
+  {
+   "username": "citywalkdubai",
+   "city": "Dubai",
+   "venue": "City Walk"
+  },
+  {
+   "username": "discovershurooq",
+   "city": "Sharjah",
+   "venue": "Discover Shurooq"
+  },
+  {
+   "username": "dubaisafari",
+   "city": "Dubai",
+   "venue": "Dubai Safari Park"
+  },
+  {
+   "username": "highlander.adventure",
+   "city": "Ras Al Khaimah",
+   "venue": "Highlander Adventure"
+  },
+  {
+   "username": "hudayriyatislandad",
+   "city": "Abu Dhabi",
+   "venue": "Hudayriyat Island"
+  },
+  {
+   "username": "ibnbattutamall",
+   "city": "Dubai",
+   "venue": "Ibn Battuta Mall"
+  },
+  {
+   "username": "motnfestival",
+   "city": "Abu Dhabi",
+   "venue": "Mother of the Nation Festival"
+  },
+  {
+   "username": "mubadalaabudhabiopen",
+   "city": "Abu Dhabi",
+   "venue": "Mubadala Abu Dhabi Open"
+  },
+  {
+   "username": "olioliuae",
+   "city": "Dubai",
+   "venue": "OliOli"
+  },
+  {
+   "username": "racemeevents",
+   "city": "Dubai",
+   "venue": "RaceME"
+  },
+  {
+   "username": "sharjahevents",
+   "city": "Sharjah",
+   "venue": "Sharjah Events"
+  },
+  {
+   "username": "thesajhotel",
+   "city": "Ajman",
+   "venue": "The Saj Hotel"
+  },
+  {
+   "username": "virginmegastoretickets",
+   "city": "Dubai",
+   "venue": "Virgin Megastore Tickets"
+  },
+  {
+   "username": "zayedsportscity",
+   "city": "Abu Dhabi",
+   "venue": "Zayed Sports City"
+  },
+  {
+   "username": "dubaimiraclegarden",
+   "city": "Dubai",
+   "venue": "Dubai Miracle Garden"
+  },
+  {
+   "username": "gulfphotoplus",
+   "city": "Dubai",
+   "venue": "Gulf Photo Plus"
+  },
+  {
+   "username": "abudhabievents",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "kitebeachdubai",
+   "city": "Dubai",
+   "venue": "Kite Beach"
+  },
+  {
+   "username": "friezeabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Frieze Abu Dhabi"
+  },
+  {
+   "username": "coralbeachresortsharjah",
+   "city": "Sharjah",
+   "venue": "Coral Beach Resort Sharjah"
+  },
+  {
+   "username": "surfabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Surf Abu Dhabi"
+  },
+  {
+   "username": "gitex_global",
+   "city": "Dubai",
+   "venue": "GITEX Global"
+  },
+  {
+   "username": "themangrovebeach",
+   "city": "Umm Al Quwain",
+   "venue": "The Mangrove Beach"
+  },
+  {
+   "username": "reefmalldxb",
+   "city": "Dubai",
+   "venue": "Reef Mall"
+  },
+  {
+   "username": "somuchtroubledubai",
+   "city": "Dubai",
+   "venue": "So Much Trouble"
+  },
+  {
+   "username": "papasdubai",
+   "city": "Dubai",
+   "venue": "Papas Dubai"
+  },
+  {
+   "username": "rak.expo",
+   "city": "Ras Al Khaimah",
+   "venue": "RAK Exhibition Centre"
+  },
+  {
+   "username": "soledxb",
+   "city": "Dubai",
+   "venue": "Sole DXB"
+  },
+  {
+   "username": "worldartdubai",
+   "city": "Dubai",
+   "venue": "World Art Dubai"
+  },
+  {
+   "username": "away.ae",
+   "city": "Umm Al Quwain",
+   "venue": "We Are Away"
+  },
+  {
+   "username": "albahrbeach",
+   "city": "Umm Al Quwain",
+   "venue": "AlBahr Beach"
+  },
+  {
+   "username": "sutekidubai",
+   "city": "Dubai",
+   "venue": "Sutēki"
+  },
+  {
+   "username": "ushuaiadubai",
+   "city": "Dubai",
+   "venue": "Ushuaïa Dubai Harbour Experience"
+  },
+  {
+   "username": "social.distrikt",
+   "city": "Dubai",
+   "venue": "Social Distrikt"
+  },
+  {
+   "username": "alnafoorahdubai",
+   "city": "Dubai",
+   "venue": "Al Nafoorah"
+  },
+  {
+   "username": "tradervicsdubai",
+   "city": "Dubai",
+   "venue": "Trader Vic's Souk Madinat"
+  },
+  {
+   "username": "firetti.contemporary",
+   "city": "Dubai",
+   "venue": "Firetti Contemporary"
+  },
+  {
+   "username": "houseofpianosuae",
+   "city": "Abu Dhabi",
+   "venue": "House of Pianos"
+  },
+  {
+   "username": "ilios.abudhabi",
+   "city": "Abu Dhabi",
+   "venue": "ilios Restaurant"
+  },
+  {
+   "username": "awl.awl.awl",
+   "city": "Abu Dhabi",
+   "venue": "AWL Gallery"
+  },
+  {
+   "username": "twistedolive.ae",
+   "city": "Sharjah",
+   "venue": "Twisted Olive"
+  },
+  {
+   "username": "oroverdeabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Oro Verde"
+  },
+  {
+   "username": "coyadubai",
+   "city": "Dubai",
+   "venue": "COYA Dubai"
+  },
+  {
+   "username": "nobudubai",
+   "city": "Dubai",
+   "venue": "Nobu Dubai"
+  },
+  {
+   "username": "hakkasandubai",
+   "city": "Dubai",
+   "venue": "Hakkasan Dubai"
+  },
+  {
+   "username": "lpmdubai",
+   "city": "Dubai",
+   "venue": "LPM Dubai"
+  },
+  {
+   "username": "cloud22dubai",
+   "city": "Dubai",
+   "venue": "Cloud 22"
+  },
+  {
+   "username": "auraskypool.dubai",
+   "city": "Dubai",
+   "venue": "AURA Skypool"
+  },
+  {
+   "username": "pierchicdubai",
+   "city": "Dubai",
+   "venue": "Pierchic"
+  },
+  {
+   "username": "bussoladubai",
+   "city": "Dubai",
+   "venue": "Bussola"
+  },
+  {
+   "username": "reformdubai",
+   "city": "Dubai",
+   "venue": "Reform Social & Grill"
+  },
+  {
+   "username": "amazonicodubai",
+   "city": "Dubai",
+   "venue": "Amazónico Dubai"
+  },
+  {
+   "username": "attikodubai",
+   "city": "Dubai",
+   "venue": "Attiko"
+  },
+  {
+   "username": "celavidubai",
+   "city": "Dubai",
+   "venue": "CÉ LA VI Dubai"
+  },
+  {
+   "username": "sushisambadubai",
+   "city": "Dubai",
+   "venue": "SUSHISAMBA Dubai"
+  },
+  {
+   "username": "tresinddubai",
+   "city": "Dubai",
+   "venue": "Trèsind"
+  },
+  {
+   "username": "opadubai",
+   "city": "Dubai",
+   "venue": "OPA Dubai"
+  },
+  {
+   "username": "kymabeachdubai",
+   "city": "Dubai",
+   "venue": "Kyma Beach"
+  },
+  {
+   "username": "beachbyfive",
+   "city": "Dubai",
+   "venue": "Beach by FIVE"
+  },
+  {
+   "username": "driftbeachdubai",
+   "city": "Dubai",
+   "venue": "Drift Beach"
+  },
+  {
+   "username": "summersaltbeachclub",
+   "city": "Dubai",
+   "venue": "Summersalt Beach Club"
+  },
+  {
+   "username": "thepenthousedubai",
+   "city": "Dubai",
+   "venue": "The Penthouse"
+  },
+  {
+   "username": "mcgettigansjlt",
+   "city": "Dubai",
+   "venue": "McGettigan's JLT"
+  },
+  {
+   "username": "coyaabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "COYA Abu Dhabi"
+  },
+  {
+   "username": "hakkasanabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Hakkasan Abu Dhabi"
+  },
+  {
+   "username": "buddhabarbeachabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Buddha-Bar Beach Abu Dhabi"
+  },
+  {
+   "username": "whiteabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "WHITE Abu Dhabi"
+  },
+  {
+   "username": "pjoreillysabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "PJ O'Reilly's"
+  },
+  {
+   "username": "raysbarabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Ray's Bar"
+  },
+  {
+   "username": "barduportabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Bar du Port Abu Dhabi"
+  },
+  {
+   "username": "nurigrillbar",
+   "city": "Abu Dhabi",
+   "venue": "Nuri Grill & Bar"
+  },
+  {
+   "username": "mccaffertysyas",
+   "city": "Abu Dhabi",
+   "venue": "McCafferty's Yas"
+  },
+  {
+   "username": "bananbeach",
+   "city": "Ras Al Khaimah",
+   "venue": "Banan Beach"
+  },
+  {
+   "username": "dubaisc",
+   "city": "Dubai"
+  },
+  {
+   "username": "skydivedubai",
+   "city": "Dubai",
+   "venue": "Skydive Dubai"
+  },
+  {
+   "username": "deepdivedubai",
+   "city": "Dubai",
+   "venue": "Deep Dive Dubai"
+  },
+  {
+   "username": "xdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "skidxb",
+   "city": "Dubai",
+   "venue": "Ski Dubai"
+  },
+  {
+   "username": "dpwtc",
+   "city": "Dubai"
+  },
+  {
+   "username": "ilt20official",
+   "city": "Dubai"
+  },
+  {
+   "username": "alshindaghamuseum",
+   "city": "Dubai",
+   "venue": "Al Shindagha Museum"
+  },
+  {
+   "username": "leilahellergallery",
+   "city": "Dubai",
+   "venue": "Leila Heller Gallery"
+  },
+  {
+   "username": "lawrieshabibi",
+   "city": "Dubai",
+   "venue": "Lawrie Shabibi"
+  },
+  {
+   "username": "tashkeelstudio",
+   "city": "Dubai",
+   "venue": "Tashkeel"
+  },
+  {
+   "username": "ayauniverse",
+   "city": "Dubai",
+   "venue": "AYA Universe"
+  },
+  {
+   "username": "abudhabisc",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "abudhabigp",
+   "city": "Abu Dhabi",
+   "venue": "Yas Marina Circuit"
+  },
+  {
+   "username": "uaejjf",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "adgolfchamps",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "qasralhosn",
+   "city": "Abu Dhabi",
+   "venue": "Qasr Al Hosn"
+  },
+  {
+   "username": "nyuadartgallery",
+   "city": "Abu Dhabi",
+   "venue": "NYUAD Art Gallery"
+  },
+  {
+   "username": "nyuadartscenter",
+   "city": "Abu Dhabi",
+   "venue": "The Arts Center at NYU Abu Dhabi"
+  },
+  {
+   "username": "berkleeabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Berklee Abu Dhabi"
+  },
+  {
+   "username": "space42arena",
+   "city": "Abu Dhabi",
+   "venue": "Space42 Arena"
+  },
+  {
+   "username": "yasalamae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "saadiyatnights",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "adnecgroup",
+   "city": "Abu Dhabi",
+   "venue": "ADNEC Centre Abu Dhabi"
+  },
+  {
+   "username": "ferrariworldyasisland",
+   "city": "Abu Dhabi",
+   "venue": "Ferrari World Yas Island"
+  },
+  {
+   "username": "emiratesparkzoo",
+   "city": "Abu Dhabi",
+   "venue": "Emirates Park Zoo"
+  },
+  {
+   "username": "ummalemaratpark",
+   "city": "Abu Dhabi",
+   "venue": "Umm Al Emarat Park"
+  },
+  {
+   "username": "adrea.ae",
+   "city": "Abu Dhabi",
+   "venue": "Abu Dhabi Royal Equestrian Arts"
+  },
+  {
+   "username": "sharjahfc",
+   "city": "Sharjah"
+  },
+  {
+   "username": "alqasba",
+   "city": "Sharjah",
+   "venue": "Al Qasba"
+  },
+  {
+   "username": "saharacentre",
+   "city": "Sharjah",
+   "venue": "Sahara Centre"
+  },
+  {
+   "username": "sharjahcollection",
+   "city": "Sharjah"
+  },
+  {
+   "username": "thechedialbait",
+   "city": "Sharjah",
+   "venue": "The Chedi Al Bait"
+  },
+  {
+   "username": "manarmall",
+   "city": "Ras Al Khaimah",
+   "venue": "Manar Mall"
+  },
+  {
+   "username": "socialsrak",
+   "city": "Ras Al Khaimah",
+   "venue": "Socials Tourist Restaurant & Bar"
+  },
+  {
+   "username": "masalabysocialsrak",
+   "city": "Ras Al Khaimah",
+   "venue": "Masala by Socials"
+  },
+  {
+   "username": "cinemaakil",
+   "city": "Dubai",
+   "venue": "Cinema Akil"
+  },
+  {
+   "username": "courtyardplayhouse",
+   "city": "Dubai",
+   "venue": "The Courtyard Playhouse"
+  },
+  {
+   "username": "mbrlae",
+   "city": "Dubai",
+   "venue": "Mohammed Bin Rashid Library"
+  },
+  {
+   "username": "emirateslitfest",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaidesignweek",
+   "city": "Dubai"
+  },
+  {
+   "username": "thelaughterfactory",
+   "city": "Dubai"
+  },
+  {
+   "username": "motiongatedubai",
+   "city": "Dubai",
+   "venue": "MOTIONGATE Dubai"
+  },
+  {
+   "username": "legolanddubai",
+   "city": "Dubai",
+   "venue": "LEGOLAND Dubai"
+  },
+  {
+   "username": "aquaventureworld",
+   "city": "Dubai",
+   "venue": "Aquaventure World"
+  },
+  {
+   "username": "theviewpalm",
+   "city": "Dubai",
+   "venue": "The View at The Palm"
+  },
+  {
+   "username": "thegreenplanetdubai",
+   "city": "Dubai",
+   "venue": "The Green Planet"
+  },
+  {
+   "username": "dubaigardenglow",
+   "city": "Dubai",
+   "venue": "Dubai Garden Glow"
+  },
+  {
+   "username": "dubaicrocodilepark",
+   "city": "Dubai",
+   "venue": "Dubai Crocodile Park"
+  },
+  {
+   "username": "yaswaterworldyasisland",
+   "city": "Abu Dhabi",
+   "venue": "Yas Waterworld"
+  },
+  {
+   "username": "wbworldyasisland",
+   "city": "Abu Dhabi",
+   "venue": "Warner Bros. World Abu Dhabi"
+  },
+  {
+   "username": "thenationalaq",
+   "city": "Abu Dhabi",
+   "venue": "The National Aquarium"
+  },
+  {
+   "username": "abrahamicfh",
+   "city": "Abu Dhabi",
+   "venue": "Abrahamic Family House"
+  },
+  {
+   "username": "alforsanresort",
+   "city": "Abu Dhabi",
+   "venue": "Al Forsan International Sports Resort"
+  },
+  {
+   "username": "421.online",
+   "city": "Abu Dhabi",
+   "venue": "421 Arts Campus"
+  },
+  {
+   "username": "abudhabimall",
+   "city": "Abu Dhabi",
+   "venue": "Abu Dhabi Mall"
+  },
+  {
+   "username": "marinamallad",
+   "city": "Abu Dhabi",
+   "venue": "Marina Mall Abu Dhabi"
+  },
+  {
+   "username": "dalmamallsocial",
+   "city": "Abu Dhabi",
+   "venue": "Dalma Mall"
+  },
+  {
+   "username": "alwahdamall",
+   "city": "Abu Dhabi",
+   "venue": "Al Wahda Mall"
+  },
+  {
+   "username": "deerfieldsmall",
+   "city": "Abu Dhabi",
+   "venue": "Deerfields Mall"
+  },
+  {
+   "username": "adrenarkuae",
+   "city": "Abu Dhabi",
+   "venue": "Adrenark Adventure"
+  },
+  {
+   "username": "brassmonkeyabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Brass Monkey Abu Dhabi"
+  },
+  {
+   "username": "imgworldss",
+   "city": "Dubai",
+   "venue": "IMG Worlds of Adventure"
+  },
+  {
+   "username": "wildwadiwaterpark",
+   "city": "Dubai",
+   "venue": "Wild Wadi Waterpark"
+  },
+  {
+   "username": "dolphinariumdubai",
+   "city": "Dubai",
+   "venue": "Dubai Dolphinarium"
+  },
+  {
+   "username": "dubaicomedyfest",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaifestivalcitymall",
+   "city": "Dubai",
+   "venue": "Dubai Festival City Mall"
+  },
+  {
+   "username": "dubaihillsmall",
+   "city": "Dubai",
+   "venue": "Dubai Hills Mall"
+  },
+  {
+   "username": "waficitydubai",
+   "city": "Dubai",
+   "venue": "WAFI City"
+  },
+  {
+   "username": "mercatomall",
+   "city": "Dubai",
+   "venue": "Mercato Mall"
+  },
+  {
+   "username": "timessquaredxb",
+   "city": "Dubai",
+   "venue": "Times Square Center"
+  },
+  {
+   "username": "woohoouae",
+   "city": "Dubai",
+   "venue": "Woo-hoo Kids Museum"
+  },
+  {
+   "username": "bouncemideast",
+   "city": "Dubai",
+   "venue": "BOUNCE"
+  },
+  {
+   "username": "airmaniax",
+   "city": "Dubai",
+   "venue": "Air Maniax"
+  },
+  {
+   "username": "chaoskartsuae",
+   "city": "Dubai",
+   "venue": "Chaos Karts"
+  },
+  {
+   "username": "aventuraparks",
+   "city": "Dubai",
+   "venue": "Aventura Parks"
+  },
+  {
+   "username": "tr88house",
+   "city": "Dubai",
+   "venue": "Tr88house"
+  },
+  {
+   "username": "icdbrookfieldplace",
+   "city": "Dubai",
+   "venue": "ICD Brookfield Place"
+  },
+  {
+   "username": "thesustainablecity",
+   "city": "Dubai",
+   "venue": "The Sustainable City"
+  },
+  {
+   "username": "brassmonkeysocial",
+   "city": "Dubai",
+   "venue": "Brass Monkey"
+  },
+  {
+   "username": "mcgettiganspubs",
+   "city": "Dubai"
+  },
+  {
+   "username": "sharjahhow",
+   "city": "Sharjah",
+   "venue": "House of Wisdom"
+  },
+  {
+   "username": "marayaartcentre",
+   "city": "Sharjah",
+   "venue": "Maraya Art Centre"
+  },
+  {
+   "username": "megamallsharjah",
+   "city": "Sharjah",
+   "venue": "Mega Mall Sharjah"
+  },
+  {
+   "username": "alhamramallrak",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Hamra Mall"
+  },
+  {
+   "username": "beargryllscamp",
+   "city": "Ras Al Khaimah",
+   "venue": "Bear Grylls Explorers Camp"
+  },
+  {
+   "username": "rakheritage",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "waldorfastoriarak",
+   "city": "Ras Al Khaimah",
+   "venue": "Waldorf Astoria Ras Al Khaimah"
+  },
+  {
+   "username": "myskbyshaza",
+   "city": "Sharjah"
+  },
+  {
+   "username": "malloftheemirates",
+   "city": "Dubai",
+   "venue": "Mall of the Emirates"
+  },
+  {
+   "username": "heartofrak",
+   "city": "Ras Al Khaimah"
+  },
+  {
+   "username": "mydubaicommunities",
+   "city": "Dubai"
+  },
+  {
+   "username": "dubaimediaoffice",
+   "city": "Dubai"
+  },
+  {
+   "username": "sharjahmedia",
+   "city": "Sharjah"
+  },
+  {
+   "username": "clawbbqrak",
+   "city": "Ras Al Khaimah",
+   "venue": "CLAW BBQ RAK, Hampton by Hilton Marjan Island"
+  },
+  {
+   "username": "fujairah_photography_award",
+   "city": "Fujairah"
+  },
+  {
+   "username": "arabian_travel_market",
+   "city": "Dubai",
+   "venue": "Dubai World Trade Centre"
+  },
+  {
+   "username": "touchdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "mawahebdubai",
+   "city": "Dubai",
+   "venue": "Mawaheb from Beautiful People, Al Fahidi"
+  },
+  {
+   "username": "onedaychoirdxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "visitterra.ae",
+   "city": "Dubai",
+   "venue": "Terra, Expo City Dubai"
+  },
+  {
+   "username": "hertableuae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "theclubabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "The Club Abu Dhabi"
+  },
+  {
+   "username": "intercontinentalrasalkhaimah",
+   "city": "Ras Al Khaimah",
+   "venue": "InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa"
+  },
+  {
+   "username": "bmhotelsresorts",
+   "city": "Ras Al Khaimah",
+   "venue": "BM Beach Hotel (Pebbles Sports Bar)"
+  },
+  {
+   "username": "spaceae",
+   "city": "Ras Al Khaimah",
+   "venue": "Space Café, Corniche Al Qawasim"
+  },
+  {
+   "username": "hoof.cafe",
+   "city": "Ras Al Khaimah",
+   "venue": "Hoof Café, Grove Village"
+  },
+  {
+   "username": "thecommonroom.ae",
+   "city": "Ras Al Khaimah",
+   "venue": "Common Room, Al Dhait South"
+  },
+  {
+   "username": "laalooca",
+   "city": "Ras Al Khaimah",
+   "venue": "La Loca Café & Lounge, The Old Market"
+  },
+  {
+   "username": "ajman_saray",
+   "city": "Ajman",
+   "venue": "Ajman Saray, a Luxury Collection Resort"
+  },
+  {
+   "username": "casamikoko.uaq",
+   "city": "Umm Al Quwain",
+   "venue": "Casa Mikoko, The Mangrove Beach"
+  },
+  {
+   "username": "mcgettigansfjr",
+   "city": "Fujairah",
+   "venue": "McGettigan's Fujairah"
+  },
+  {
+   "username": "alhamraresidence",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Hamra Residence"
+  },
+  {
+   "username": "threebiteslater",
+   "city": "Ras Al Khaimah",
+   "venue": "Three Bites Later, Al Hamra"
+  },
+  {
+   "username": "rixosbabalbahr",
+   "city": "Ras Al Khaimah",
+   "venue": "Rixos Bab Al Bahr"
+  },
+  {
+   "username": "guggenheimabudhabi",
+   "city": "Abu Dhabi",
+   "venue": "Guggenheim Abu Dhabi"
+  },
+  {
+   "username": "fitze.ae",
+   "city": "Abu Dhabi",
+   "venue": "fitze"
+  },
+  {
+   "username": "rolldxb",
+   "city": "Dubai",
+   "venue": "Roll DXB"
+  },
+  {
+   "username": "cocafe_ae",
+   "city": "Dubai",
+   "venue": "Co Chocolat Cafe"
+  },
+  {
+   "username": "the.flowerfarm.ad",
+   "city": "Abu Dhabi",
+   "venue": "The Flower Farm Ajban"
+  },
+  {
+   "username": "znmuae",
+   "city": "Abu Dhabi",
+   "venue": "Zayed National Museum"
+  },
+  {
+   "username": "teamlab_phenomena",
+   "city": "Abu Dhabi",
+   "venue": "teamLab Phenomena Abu Dhabi"
+  },
+  {
+   "username": "rizqartinitiative",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "epaa_shj",
+   "city": "Sharjah"
+  },
+  {
+   "username": "artemuseum_dubai",
+   "city": "Dubai",
+   "venue": "ARTE Museum Dubai"
+  },
+  {
+   "username": "abu_dhabi_uncovered",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "dubaidailydeals",
+   "city": "Dubai"
+  },
+  {
+   "username": "305dubai",
+   "city": "Dubai",
+   "venue": "The 305, Palm West Beach"
+  },
+  {
+   "username": "aloftpalm",
+   "city": "Dubai",
+   "venue": "Aloft Palm Jumeirah"
+  }
+ ]
 }
