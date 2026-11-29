@@ -601,7 +601,7 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai',
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai',
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
@@ -619,6 +619,11 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // 29.11 nowe z Canvy: kuchnie tylko przy swojej kuchni, ring tylko przy walkach, wieczorny brunch tylko wieczorem, sprzątanie plaży tylko przy akcjach eko
+  ['dinner-10', /sushi|japanese|omakase|izakaya|teppan/i], ['dinner-11', /asian|chinese|thai|ramen|dim ?sum|noodle|korean|vietnam|shanghai|five spice|cantonese/i],
+  ['dinner-12', /italian|pizza|pasta|trattoria|osteria/i], ['dinner-13', /mexican|taco|tex.?mex|latin|cantina/i],
+  ['sport-4', /box|fight|\bmma\b|combat|muay|kickbox|wrestl|\bufc\b/i], ['brunch-11', /night|evening|sundown|sunset|after dark|\bpm\b/i],
+  ['community-5', /clean|litter|eco\b|sustainab|plastic|beach day/i],
   // porządna kontrola 29.11: kort pod gołym niebem nie dla zajęć „(Indoor)”; dzienny targ nie dla nocnego; buggy nie dla pokazu motocross;
   // joga na plaży nie dla studia, stajni ani dzielnicy biurowej
   ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i],
@@ -945,7 +950,8 @@ function pool(item: Item): number[] {
         : /\brun\b|run series|road run|marathon|duathlon/i.test(tt) && !/screening|fan ?zone/i.test(tt) ? 'running'
         : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
         : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
-        : /\byoga\b/i.test(tt) ? 'yoga' : '';
+        : /\byoga\b/i.test(tt) ? 'yoga'
+        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)/i.test(tt) ? 'sport' : '';  // sport-4 (ring) – ONLY_IF tylko walki
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
