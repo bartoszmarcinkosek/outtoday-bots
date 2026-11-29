@@ -75,10 +75,9 @@ def main():
             r = client.messages.create(model=MODEL, max_tokens=3000, system=RULES,
                                        messages=[{"role": "user", "content": "Cards:\n" + json.dumps(cards, ensure_ascii=False)}])
             txt = "".join(getattr(b, "text", "") or "" for b in r.content if getattr(b, "type", "") == "text")
-            m = re.search(r"\{.*\}", txt, re.S)
-            if not m:
+            if "{" not in txt:
                 print(f"CX|ERR|batch {i}|brak JSON"); continue
-            issues = json.loads(m.group(0)).get("issues") or []
+            issues = json.JSONDecoder().raw_decode(txt[txt.index("{"):])[0].get("issues") or []
         except SystemExit:
             raise
         except Exception as e:
