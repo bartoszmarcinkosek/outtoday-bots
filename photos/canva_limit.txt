@@ -32,3 +32,4 @@
 2026-11-28T20:07:28Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (boatshow-1)
 2026-11-28T21:37:23Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (padel-3)
 2026-11-28T23:07:17Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (showjumping-1)
+2026-11-29T12:07:56Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (darts-1)
