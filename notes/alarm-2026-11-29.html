@@ -1,0 +1,8 @@
+<html><body style="font-family:sans-serif">
+<h3>OutToday: poprawki nie zawsze trafiają do bazy (29.11.2026)</h3>
+<p><b>Co nie działa:</b> 28.11 poranny przegląd odrzucił 3 wydarzenia (duplikaty: Eid Al Etihad w Al Siyoh Park, Heritage Village Hamriyah, Traders Fight Night) o 04:10 UTC. W tym samym czasie jeszcze trwała kontrola „QA after bots” (04:06–04:11), uruchomiona po bocie wydarzeń. Na końcu ustawiła te pozycje z powrotem jako widoczne, bo działała na liście sprzed przeglądu. Odrzucenia przepadły i duplikaty znów były w apce.</p>
+<p><b>Od kiedy:</b> od wprowadzenia bramki jakości (26.11). Zdarza się tylko wtedy, gdy przegląd i kontrola po bocie zbiegną się w czasie.</p>
+<p><b>Co zrobiłem:</b> dziś odrzuciłem je ponownie. Plik manual/review-2026-11-29.json przeszedł bez błędów. Dziś bot nie działał, więc ten problem dziś się nie powtórzy.</p>
+<p><b>Przyczyna w kodzie:</b> bot/qa_after_add.py (koniec pliku) zatwierdza każdą pozycję z listy bez sprawdzenia, jaki ma status w tej chwili. Proponowana poprawka (mała): zatwierdzać tylko te, które nadal są „pending”, żeby nie przywracać odrzuconych.</p>
+<p><b>Co od Ciebie:</b> odpisz „tak”, jeśli mam wprowadzić tę poprawkę. Od 1.12 bot wydarzeń działa codziennie, więc to może się zdarzać częściej. Do tego czasu codzienny przegląd odczytuje rano poprawki z poprzedniego dnia i powtarza te, które przepadły.</p>
+</body></html>
