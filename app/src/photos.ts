@@ -615,6 +615,9 @@ const SKYLINE_FILES = new Set(['parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 
 const DISABLED = new Set([
   // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
   'happy_hour-3', 'happy_hour-4',
+  // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
+  // azjatycka uliczka w deszczu, Mikołaj w śniegu, meksykański taniec, sprzątanie plaży w kurtkach
+  'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
   // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
   'lm_khorfakkan_amph-1', 'lm_khorfakkan_amph-2',
