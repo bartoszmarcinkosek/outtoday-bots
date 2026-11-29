@@ -1,0 +1,185 @@
+{
+ "note": "QC night 2 (30.11.2026, run 2): 100 events reviewed - Motor Show Sharjah moved to its next tour stop (12 Dec, Al Majaz Waterfront), descriptions/times fixed from official pages, raw prices cleaned; 40 deals checked at source: 20 verified (Fairmont Grand Brunch price corrected to AED 395, Laguna venue fixed), Hamilton's ladies' night rejected (offer page gone, Fridays are now Retro Fridays)",
+ "update_event_ids": [
+  {
+   "id": "a89ad2c6-7996-4329-bea7-639c7f9e7b02",
+   "set": {
+    "price_text": "From AED 50"
+   }
+  },
+  {
+   "id": "19b9f6b6-e329-48b4-9e28-4d9387e42c24",
+   "set": {
+    "price_text": "From AED 300"
+   }
+  },
+  {
+   "id": "b7cbec9a-11c2-4a51-9aa0-3f2f724c340c",
+   "set": {
+    "price_text": "From AED 75"
+   }
+  },
+  {
+   "id": "fb1fbc54-78c3-47b9-bde6-13df1521e2ac",
+   "set": {
+    "price_text": "From AED 245"
+   }
+  },
+  {
+   "id": "fc9f9b34-8ffa-4299-9b28-3fb8ec4f7473",
+   "set": {
+    "price_text": "From AED 350"
+   }
+  },
+  {
+   "id": "f85189d2-bffe-4807-bff6-a22008bc5bb9",
+   "set": {
+    "price_text": "From AED 1,500"
+   }
+  },
+  {
+   "id": "acc8631e-2db1-453f-9c0e-6065efa4964f",
+   "set": {
+    "price_text": "From AED 157.50"
+   }
+  },
+  {
+   "id": "3a18fbd9-2c45-4863-992d-8bae75dab16a",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "id": "18d03a64-e49f-42e9-9f27-a9fdd31d708f",
+   "set": {
+    "price_text": "From AED 78.75"
+   }
+  },
+  {
+   "id": "c11c4d60-ed28-4c5a-bd80-473a5fb4922b",
+   "set": {
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "id": "9d84de9a-8810-4583-88f6-d7e649d485cc",
+   "set": {
+    "price_text": "From AED 75"
+   }
+  },
+  {
+   "id": "1caf0f0a-dab2-4dfb-882e-82bddf2a1357",
+   "set": {
+    "price_text": "From AED 50"
+   }
+  },
+  {
+   "id": "05bc85f9-cc3a-487e-ac62-e933ccba3706",
+   "set": {
+    "price_text": "From AED 199"
+   }
+  },
+  {
+   "id": "f3512fe0-c883-4061-8603-a1c9d798bb9a",
+   "set": {
+    "price_text": "From AED 10"
+   }
+  },
+  {
+   "id": "8e1c35ad-56a1-4bc7-9e3d-929a087f3cae",
+   "set": {
+    "venue": "Al Majaz Waterfront",
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-12",
+    "start_time": "16:00",
+    "end_time": "21:00",
+    "description": "Free car show with modified and performance cars, live music, mascots and kids' entertainment at Al Majaz Waterfront on Saturday 12 December, 4 PM to 9 PM. The tour's last stop is Khorfakkan Beach on 16 January 2027."
+   }
+  },
+  {
+   "id": "f9aa11b5-b757-441f-b2b9-276ed99d85ee",
+   "set": {
+    "description": "Third edition of the Bollywood dance festival, on the eve of UAE National Day at Surf Club. Tej Music Vodka headlines, with DJ Manoj, DJ Sohail, DJ Buddha, Yog Music and DJ Jose VA, dance crews and festival effects. Doors 18:00; tickets at the gate cost AED 250."
+   }
+  },
+  {
+   "id": "d683fc77-098e-4dd3-bd77-88fab7103886",
+   "set": {
+    "description": "Eid Al Etihad evening at Marsa Boulevard in Dubai Festival City with traditional performances, fireworks, National Day activations and an art collaboration with students. Doors 16:00. Children under 12 and people of determination enter free."
+   }
+  },
+  {
+   "id": "c8686e29-5c6f-4874-8dd6-ff032170b35f",
+   "set": {
+    "description": "For the Love of UAE: an evening of personal stories, motivation and comedy with Steve Harvey for UAE National Day. Doors open 18:30 and close when the show starts at 20:00."
+   }
+  },
+  {
+   "id": "cfd14291-76d0-4cb6-83fa-e35bc40b35d8",
+   "set": {
+    "end_time": "22:00",
+    "description": "An evening of live music with Sheldon Bangera, Mark Tribhuvan and Naziha Jith at Woodlem Park School in Al Qusais. Doors open at 17:00, ends around 22:00."
+   }
+  },
+  {
+   "id": "98c5a78f-1943-4d6f-8b4e-59b2f5748b67",
+   "set": {
+    "description": "National Day celebrations at Al Majaz Waterfront, 1 to 4 December, with Al Ayala and Al Harbiya performances at 5:05 PM, 6:25 PM and 8:30 PM."
+   }
+  },
+  {
+   "id": "b4396ce9-1328-4c6c-8e87-8bb5d72cf995",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "21:00"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "c3688366-78c8-45ae-802c-e89c70e5e5ba"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "e98a8c7d-15c2-4284-8f8b-ddd7ddae25d8",
+   "set": {
+    "venue": "Laguna Beach Taverna & Lounge, Sofitel Dubai The Palm"
+   }
+  },
+  {
+   "id": "ec60be1e-d3c5-4de5-8702-6aa5164a8895",
+   "set": {
+    "venue": "Laguna Beach Taverna & Lounge, Sofitel Dubai The Palm"
+   }
+  },
+  {
+   "id": "a09d56dc-0a6f-4a60-80db-25443cc0a630",
+   "set": {
+    "price_text": "From AED 395 (soft drinks), AED 495 (house drinks)",
+    "official_url": "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr/experiences/fairmont-grand-brunch.html",
+    "details": "Saturday brunch across CuiScene, Marco Pierre White Steakhouse & Grill and Marco's Italian, with live music and kids' activities. Italian bubbles package AED 595, French champagne AED 720."
+   }
+  }
+ ],
+ "verified_deal_ids": [
+  "765d0318-e5ad-4d08-bfed-678dc5ceff8f",
+  "7295628e-c7ae-4407-a3f4-ec9ec16b94ad",
+  "cb187eac-bffb-4e7f-8cad-1c377fcf9391",
+  "94f0c8fa-db9c-49c0-beb3-1a7f635258bd",
+  "98d9eee1-be83-4fce-bd8f-814b357ce945",
+  "a001290c-2d94-40ce-b718-7f82fd7f4f15",
+  "a2396899-2ab5-4923-9798-6fe5e92909d4",
+  "a66bcb30-1edb-4e02-b323-d0a13ba5f884",
+  "a6a8f798-41f7-403e-a44e-d2ed756f608b",
+  "a7d3d96e-a52c-4982-9046-942a0dfd3117",
+  "acf63d6f-e64c-40f7-937c-f44f6b34f273",
+  "b81140fd-5732-4dcb-ba52-f44147fade78",
+  "bb0213d8-eaa2-401e-8084-66c62b20668e",
+  "cf6fd9de-f5e0-4728-b9e8-fd505756dff6",
+  "d0270969-43aa-4f36-9fd4-e7937969731a",
+  "d1168066-3c63-42a2-b96d-545a44d67d6a",
+  "d66859ca-8c93-49f9-88a0-ffc304bd4632",
+  "e98a8c7d-15c2-4284-8f8b-ddd7ddae25d8",
+  "ec60be1e-d3c5-4de5-8702-6aa5164a8895",
+  "a09d56dc-0a6f-4a60-80db-25443cc0a630"
+ ]
+}
