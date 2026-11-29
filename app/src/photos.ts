@@ -1140,6 +1140,8 @@ function photoPoolStrict(item: Item): number[] {
   if (item.kind === 'place' && item.created && item.created > PHOTO_REVIEWED_AT) p = p.filter((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'));
   // 29.11 (Bartosz: „robić 2”): karta bez zdjęcia (zablokowana przez miejsce / brak rodzaju) – ręcznie wybrane ogólne zdjęcie, jeśli pasuje.
   // Nie dotyczy kart wyłączonych w photoOff.ts.
+  const forced = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
+  if (forced) return forced.flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm));
   if (!p.length && !(row?.id && PHOTO_OFF.has(String(row.id)))) {
     const tt = item.rawTitle ?? item.title;
     const kc = `${item.kind}:${item.catKey ?? ''}`;
@@ -1149,7 +1151,27 @@ function photoPoolStrict(item: Item): number[] {
   return p;
 }
 
+// 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
+const PHOTO_PICK = new Map<string, string[]>([
+  ['0bf8de25-2411-4941-af57-a5caf5e9d25f', ['dinner-11']],            // Lost in Shanghai (Hakkasan) – kuchnia chińska
+  ['dd22361a-0264-4eef-b649-a21d08d413a6', ['dinner-13']],            // Taco Tuesday – tacos
+  ['94558efc-fca6-4e01-aa21-d03e9f88b8c3', ['dinner-4']],             // Wagyu & Fries Tuesdays – stek
+  ['94452f84-3d5b-47a5-b147-80c01ee7cec4', ['kids-3', 'classes-1']],  // Etihad Museum Winter Camp – zajęcia dla dzieci
+  ['6483a98e-924e-4719-b3af-8651474c4e53', ['kids-3', 'classes-1']],  // Young Travellers' Trail (obóz w muzeum)
+  ['cfe4be7b-6abe-46a1-860e-0f371e1308ab', ['zoo-1']],                // Wild Winter Camp w Dubai Safari Park – żyrafy na safari
+  ['2b136d6b-ca50-4fb5-aea3-e9bd258356db', ['day_pass-5']],           // Pool Day Access (hotel w mieście) – basen bez plaży
+]);
+
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
+  [/seed \d vs seed|loser of q1|winner of q1/i, /^event:sport$/, ['cricket']],
+  [/abu dhabi championship/i, /^event:sport$/, ['golf']],
+  [/run series|race run|road run/i, /^event:sport$/, ['running']],
+  [/arabian horse/i, /^event:sport$/, ['horse-2']],
+  [/women'?s cycling/i, /^event:sport$/, ['cycling-1']],
+  [/^dubai yoga$/i, /^event:sport$/, ['yoga-1']],
+  [/aloha under the stars/i, /^event:/, ['nightlife-3']],
+  [/barrio fiesta|samaa festival|paddy'?s fest/i, /^event:/, ['festivals-4', 'festivals-3']],
+  [/dates and honey/i, /^event:/, ['market-3']],
   [/basketball/i, /^event:sport$/, ['sport-2']],
   [/\bcamp\b|young travellers/i, /^event:(family|classes|culture)$/, ['kids-3', 'classes-1']],
   [/national day.*buffet|festive national day/i, /^(event:food|deal:dinner)$/, ['dinner-5']],
