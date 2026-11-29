@@ -158,7 +158,10 @@ export function recommend(profile: Profile, candidates: Item[], corpus: Item[], 
     let best = 0, bestScore = -1;
     rest.forEach((r, k) => {
       const over = Math.max(0, (perCat[r.item.catKey] ?? 0) - 1);
-      const s = r.score * Math.pow(0.7, over);
+      // prawie to samo co już wybrana pozycja (np. trzy „30x30 Fitness Village”): mocna kara, żeby lista nie była jednym tematem
+      const tw = new Set(words(r.item.rawTitle ?? r.item.title));
+      const twin = out.some((o) => words(o.item.rawTitle ?? o.item.title).filter((w) => tw.has(w)).length >= 2);
+      const s = r.score * Math.pow(0.7, over) * (twin ? 0.4 : 1);
       if (s > bestScore) { bestScore = s; best = k; }
     });
     const r = rest.splice(best, 1)[0];
@@ -180,7 +183,7 @@ function explain(p: Profile, r: { item: Item; cos: number; catFit: number }, int
     if (sim) parts.push(`Similar to ${sim.title.length > 34 ? `${sim.title.slice(0, 32)}…` : sim.title}`);
     else if (interests.has(i.catKey)) parts.push(`Your pick: ${label}`);
     else if (r.catFit >= 0.3) parts.push(`You often check ${label}`);
-    else parts.push('Matches what you open');
+    else parts.push('Based on what you viewed');
   } else parts.push('Popular pick');
   if (i.endsSoon) parts.push('ends soon');
   if (i.free) parts.push('free');
