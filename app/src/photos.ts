@@ -114,7 +114,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/al bateen (ladies )?beach/i, 'lm_p_al_bateen_beach'],
   [/hudayriyat (mar vista|public beach|beach|cycle)/i, 'lm_p_hudayriyat'],
   [/qattara arts/i, 'lm_p_qattara'],
-  [/\bal aqah\b|\baqah beach/i, 'lm_p_aqah'],
+  [/\baqah beach|^al aqah( public)?( beach)?$/i, 'lm_p_aqah'],  // tylko plaża – nie muzeum aut w Al Aqah (Aga 29.11)
   [/umm al quwain mangrove|uaq mangrove/i, 'lm_p_uaq_mangrove'],
   [/dubai safari/i, 'lm_p_dubai_safari'],
   [/wild wadi/i, 'lm_p_wild_wadi'],
