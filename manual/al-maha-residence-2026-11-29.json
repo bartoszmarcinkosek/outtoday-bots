@@ -1,0 +1,36 @@
+{
+ "note": "Plakat od właściciela (29.11) – Al Maha Residence, Ras Al Khaimah: oferty grudniowe",
+ "deals": [
+  {
+   "title": "December Ladies' Happy Hours – free shisha for ladies",
+   "deal_type": "ladies_night",
+   "venue": "Al Maha Residence",
+   "city": "Ras Al Khaimah",
+   "official_url": "https://www.instagram.com/almaha.residence/",
+   "days_of_week": [1, 2, 3, 4, 5],
+   "start_time": "18:00",
+   "end_time": "20:00",
+   "price_text": "Free shisha for ladies",
+   "details": "Ladies get a free shisha during happy hours at Al Maha Residence, Monday to Friday from 6 to 8 pm throughout December. Bookings and information: +971 50 124 0101.",
+   "valid_until": "2026-12-31",
+   "phone": "+971501240101",
+   "ladies_only": true,
+   "status": "approved",
+   "source_name": "Al Maha Residence (Instagram)"
+  },
+  {
+   "title": "National Day Men's Spa Offer – 55% off Moroccan bath & massage",
+   "deal_type": "other",
+   "venue": "Al Maha Residence",
+   "city": "Ras Al Khaimah",
+   "official_url": "https://www.instagram.com/almaha.residence/",
+   "days_of_week": [3, 4, 5, 6],
+   "price_text": "55% off (men only)",
+   "details": "UAE National Day offer for men at the Al Maha Residence spa: 55% off Moroccan bath and massage treatments from 2 to 5 December 2026. Bookings: +971 50 124 0101.",
+   "valid_until": "2026-12-05",
+   "phone": "+971501240101",
+   "status": "approved",
+   "source_name": "Al Maha Residence (Instagram)"
+  }
+ ]
+}
