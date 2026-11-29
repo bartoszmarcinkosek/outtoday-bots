@@ -316,8 +316,9 @@ for tbl, ids in GATE.items():
         if i in failed:
             print(f"QA|HELD|{tbl}|{i}|nie przeszło kontroli – zostaje niewidoczne (pending)")
         else:
-            db.update(tbl, {"id": i}, {"status": "approved"})
-            print(f"QA|PASSED|{tbl}|{i}|przeszło kontrolę – widoczne w apce")
+            # tylko gdy nadal „pending” – nie przywracamy pozycji odrzuconych w międzyczasie przez przegląd (zgoda właściciela 29.11.2026)
+            db.update(tbl, {"id": i, "status": "pending"}, {"status": "approved"})
+            print(f"QA|PASSED|{tbl}|{i}|przeszło kontrolę – widoczne w apce (jeśli nadal czekało)")
 print(f"QA|SUMMARY|checked {oks}|fail {fails}|warn {warns}|back to pending {len(fixed)}")
 # w trybie botów błąd już naprawiony (pozycja ukryta) – run nie jest czerwony; ręczne dodanie – czerwony, poprawiam od razu
 # zatrzymane przez kontrolę (ukryte do poprawy) to nie awaria – bez czerwonego wyniku i e-maila (decyzja właściciela 27.11.2026);
