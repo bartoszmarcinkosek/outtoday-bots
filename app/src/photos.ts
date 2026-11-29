@@ -20,7 +20,7 @@ export const REMOTE = new Map<number, RemotePhoto>();
     const key = r.name.replace(/-\d+$/, '');
     REMOTE.set(id, r);
     PHOTO_NAMES.set(id, r.name);
-    if (key.startsWith('lm_') && !fresh.has(key)) { F[key] = []; fresh.add(key); }
+    if (key.startsWith('lm_') && !fresh.has(key)) { F[key] = (F[key] ?? []).filter(isOwn); fresh.add(key); }  // własne zdjęcia zostają
     (F[key] ??= []).push(id);
   });
   // Konkretne miejsca (lm_*): gdy jest choć jedno prawdziwe zdjęcie (Wikimedia/Openverse z podpisem albo Unsplash),
@@ -30,7 +30,16 @@ export const REMOTE = new Map<number, RemotePhoto>();
     const real = F[key].filter((f) => PHOTO_CREDIT.has(f) || REMOTE.has(f));
     if (real.length && real.length < F[key].length) F[key] = real;
   }
+  // Własne zdjęcia (z serwera: Julka, Aga, właściciel – podpis pusty albo „by …”) mają pierwszeństwo przed Unsplash, Wikimedia i AI
+  // (Bartosz 29.11). Konkretne miejsce: wystarczy jedno własne. Kategoria: od 3 własnych, żeby sąsiednie karty się nie powtarzały.
+  for (const key of Object.keys(F)) {
+    const own = F[key].filter(isOwn);
+    if (own.length && own.length < F[key].length && (key.startsWith('lm_') || own.length >= 3)) F[key] = own;
+  }
 }
+
+/** Własne zdjęcie (serwer OutToday: Julka, Aga, właściciel): podpis pusty albo „by …”. */
+function isOwn(f: number): boolean { const c = PHOTO_CREDIT.get(f); return c !== undefined && (c === '' || c.startsWith('by ')); }
 
 const UTM = 'utm_source=outtoday&utm_medium=referral';
 /** Źródło obrazka dla <Image>: plik z paczki albo adres Unsplash (mała wersja na kartę, duża w szczegółach). */
