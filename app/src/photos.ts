@@ -1089,7 +1089,7 @@ const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4']],
   [/cinderella|peril at the glasshouse|game'?s afoot|musicals?\b|th[ée][âa]tre|\btheatre\b/i, /culture|family|festivals/, ['theatre-1', 'theatre-2']],
   [/national day (dinner )?buffet|festive national day buffet/i, null, ['arabic_food']],
-  [/buffet|dinner|supper club|feast|asado|turkish night|new year'?s day lunch|taste of winter/i, /food/, ['dinner']],
+  [/^(?![\s\S]*(chinese|shanghai|five spice|japanese|sushi|asian))[\s\S]*(buffet|dinner|supper club|feast|asado|turkish night|new year'?s day lunch)/i, /food/, ['dinner']],  // kuchnia azjatycka: ikonka do czasu zdjęcia z Canvy
   [/ripe market|family market|national day market|winterfields|connect pop ?up/i, null, ['market-3', 'festivals-4']],
   [/santa/i, null, ['santa-1', 'santa-2']],
   [/\bcamp\b|young travellers'? trail/i, /family|classes|culture/, ['kids-3', 'classes-1']],
