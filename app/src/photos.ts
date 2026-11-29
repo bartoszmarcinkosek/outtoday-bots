@@ -154,6 +154,13 @@ const LANDMARKS: [RegExp, string][] = [
   [/hamdan sports complex/i, 'lm_p_hamdan_sports'],
   [/bida+ bint saud/i, 'lm_p_bida_bint_saud'],
   [/wadi al helo/i, 'lm_p_wadi_helo'],
+  // 29.11: zdjęcia Julii dopasowane po GPS
+  [/jais viewing deck/i, 'lm_p_jais_viewing_deck'],
+  [/^sky views\b/i, 'lm_p_sky_views'],
+  [/^hindi lane/i, 'lm_p_hindi_lane'],
+  [/emirates bio farm/i, 'lm_p_emirates_bio_farm'],
+  [/manar mall promenade/i, 'lm_p_manar_mall_promenade'],
+  [/^1484 by puro/i, 'lm_p_1484'],
   // 29.11 partia 15
   [/reem central park/i, 'lm_p_reem_central'],
   [/lake of expo|expo (2020 )?lake/i, 'lm_p_expo_lake'],
@@ -572,7 +579,9 @@ const NO_FALLBACK = new Set(['droneshow', 'chess', 'folklore', 'showjumping', 'k
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai',
+  // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
+  'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
   [PHOTO_FILES.running?.[1], 'Dubai'],  // running-2
   // bungee-1 to Dubai Marina z wieżowcami – nie dla Bungee at Yas Bay (Abu Zabi, tester B 28.11)
@@ -901,6 +910,7 @@ const STRICT_PLACE = new Set(['museums', 'attractions', 'parks', 'markets', 'day
 const VENUE_PHOTO: [RegExp, string][] = [
   [/conrad abu dhabi|etihad towers/i, 'lm_v_conrad_etihad'],
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
+  [/bar du port beach/i, 'lm_v_bar_du_port_rak'],  // zdjęcia Julii z GPS (Bar du Port Beach, RAK); miasto pilnuje photo_city
 ];
 
 /** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */
