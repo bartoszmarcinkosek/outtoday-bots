@@ -1,0 +1,62 @@
+name: Photo AI check (nowe karty)
+
+# Bot AI ocenia, czy zdjęcie pasuje do NOWEJ karty; złe → ikonka (photoOff.ts) + aktualizacja apki.
+# Decyzja właściciela 29.11.2026. Koszt ok. 0,003–0,01 USD/kartę, limit miesięczny w bot/cachefix.py.
+on:
+  schedule:
+    - cron: "40 5 * * *"   # 09:40 Dubaj – po porannych botach
+    - cron: "40 18 * * *"  # 22:40 Dubaj
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Karty dodane w ostatnich N dniach"
+        type: string
+        default: "2"
+      max:
+        description: "Najwyżej tyle kart"
+        type: string
+        default: "80"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: photo-ai-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - name: Jakie zdjęcie dostaje każda nowa karta
+        working-directory: app
+        env:
+          DAYS: ${{ inputs.days || '2' }}
+        run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts > /tmp/pa.txt && grep -c "^PA" /tmp/pa.txt || true
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Ocena AI
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          MAX_CARDS: ${{ inputs.max || '80' }}
+        run: pip install -q anthropic requests && python bot/photo_ai_check.py /tmp/pa.txt
+      - name: Zapis i aktualizacja apki
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          CHANGED=0; git diff --quiet app/src/photoOff.ts || CHANGED=1
+          if [ $CHANGED = 1 ]; then (cd app && npx tsc --noEmit -p .) || { git checkout app/src/photoOff.ts; CHANGED=0; echo "PX|TSC_FAIL – cofnięte"; }; fi
+          git add audit/photo_ai_checked.json audit/photo_issues.txt app/src/photoOff.ts
+          git diff --cached --quiet || (git commit -qm "Photo AI check" && (git push -q || (git pull -q --rebase && git push -q)))
+          if [ $CHANGED = 1 ]; then gh workflow run publish-update.yml --ref main -f message="Zdjęcia: ikonki zamiast niepasujących (AI)" -f production=true; fi
