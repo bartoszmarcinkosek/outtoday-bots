@@ -1,0 +1,2 @@
+{"approve": [{"title": "Christmas Eve Dinner", "start_date": "2026-12-24"}, {"title": "Christmas Day Brunch at RIVA Beach Club", "start_date": "2026-12-25"}],
+ "fix_ids": [{"table": "events", "id": "6054c53b-ecea-4ae8-b065-8bf1abeec487", "set": {"title": "Christmas Eve Dinner at The Beach House"}}]}
