@@ -45,4 +45,5 @@ export const PHOTO_OFF = new Set<string>([
   'd327966d-07fb-46c6-9f2c-e852a4dcc64d', // Nature Tots at Terra Garden – zajęcia przyrodnicze dla maluchów w ogrodzie, a dostawały kopułę Al Wasl (tester B 29.11)
   'c5ebfc86-5c0e-4e6e-bff6-f7a645c15af0', // The Ripe Market at Abu Dhabi Grand Prix – stragany z rękodziełem, a dostawał bolid F1 na torze (tester B 29.11)
   '8b62547c-9901-4a2a-b7e5-03c3f4e43843', // Sound Bath & Manifestation Bonfire – wieczór przy ognisku w stajni, a dostawał jogę na plaży o wschodzie (tester B 29.11)
+  'e1ef4108-d4ce-4a86-aadc-5df16bb3e96e', // Hala Mohanlal – The Complete Lalettan Show – dostawał harbiyę (folklor emiracki)
 ]);
