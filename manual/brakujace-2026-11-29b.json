@@ -1,0 +1,33 @@
+{
+ "note": "Brakujące miejsca – porównanie z listą znanych atrakcji (29.11)",
+ "places": [
+  {
+   "name": "Jumeirah Mosque",
+   "category": "attractions",
+   "area": "Jumeirah Beach Road, Jumeirah 1",
+   "city": "Dubai",
+   "official_url": "https://www.jumeirahmosque.ae/",
+   "is_free": false,
+   "hours_text": "Guided visits Sat–Thu 10:00 and 14:00, closed Fri",
+   "description": "One of the few mosques in Dubai open to non-Muslim visitors, with guided visits run by the Sheikh Mohammed Centre for Cultural Understanding. Registration opens 30 minutes before each visit and no advance booking is needed. Dress modestly; traditional dress can be borrowed on site.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "jumeirahmosque.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Abu Dhabi Falcon Hospital",
+   "category": "attractions",
+   "area": "Al Shamkha",
+   "city": "Abu Dhabi",
+   "official_url": "https://www.falconhospital.com/",
+   "is_free": false,
+   "hours_text": "Tours Mon–Thu 10:00 and 14:00; Fri and Sun 10:00",
+   "description": "Working falcon hospital that opens its doors for guided tours: see the birds up close in the waiting room and treatment areas, learn about falconry in the UAE and hold a falcon on your arm. Tours last two to three hours and must be booked online in advance.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "falconhospital.com",
+   "status": "approved"
+  }
+ ]
+}
