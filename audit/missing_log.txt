@@ -8,3 +8,4 @@
 2026-11-27 | JLT Winter Festival | 2026-12-12..20 | JLT Park | jlt.ae nie było źródłem | dodane źródło jlt_whats_on
 2026-11-27 | Meet Santa at Snow Abu Dhabi | 2026-12-04..25 | Snow Abu Dhabi, Reem Mall | skidxb.com nie jest źródłem stron | blocked_seen: rozważyć skidxb.com
 2026-11-27 | Sharjah Architecture Triennial | 2026-11-14..2027-04-14 | kilka miejsc, Szardża | sharjaharchitecture.org blokuje roboty (robots), brak konta IG; wcześniejszy wpis o programie otwarcia odrzucony | blocked_seen: znaleźć oficjalne IG ze strony
+2026-11-29 | Archaeology of the UAE Conference 2026 | 13-14.12 | Zayed National Museum Theatre | muzeum (IG znmuae, strona) nie było w źródłach | dodane ręcznie + IG znmuae do źródeł
