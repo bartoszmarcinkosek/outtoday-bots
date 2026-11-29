@@ -979,7 +979,7 @@ export function photoPoolFor(item: Item): number[] {
 const PLACE_ACTIVITY: [RegExp, string][] = [
   [/board games?|game cafe|\bkefi\b/i, 'boardgames'],
   [/quiz room/i, 'quiz'],
-  [/fun ?city|funworks|adventure zone|madcap|oli ?oli|splash 'n' party|play ?(area|zone|land)|soft play/i, 'kids'],
+  [/^(?!hili)(.*fun ?city)|funworks|adventure zone|madcap|oli ?oli|splash 'n' party|play ?(area|zone|land)|soft play/i, 'kids'],
   [/^snow abu dhabi|snow cinema|ski dubai/i, 'snow'],
   [/aquarium/i, 'aquarium'],
   [/picasso artists|the jam jar|art studio|paint/i, 'painting'],
