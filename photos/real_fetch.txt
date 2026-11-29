@@ -8,5 +8,3 @@
 # 29.11: miejsca, które miały tylko zdjęcia z AI
 # 29.11 partia 14: miejsca z ikonką
 # 29.11 partia 15
-# 29.11 test pobrania z Canvy w pełnym rozmiarze
-dinner-13 | https://media.canva.com/v2/image-resize/format:PNG/height:600/quality:100/uri:ifs%3A%2F%2FM%2F88cf4504-2c9e-400e-ba3d-8d89020aee46/watermark:F/width:400?csig=AAAAAAAAAAAAAAAAAAAAAKabPOFTM_68hbjaAZasp48F54o70kQYRZRFVdhBhBop&exp=1795963640&osig=AAAAAAAAAAAAAAAAAAAAACCNoAui86vCs31ucwYcp8h-uE7RX4bkUQMcK6xaaOfd&signer=media-rpc&token=AAIAAU0AJDg4Y2Y0NTA0LTJjOWUtNDAwZS1iYTNkLThkODkwMjBhZWU0NgAAAAABoifGWMBPfIRy2rODKe1rfPj5O-nbgGPFBD0PjHOy2P96lTUzVw&x-canva-quality=thumbnail | - | center
