@@ -132,6 +132,13 @@ const LANDMARKS: [RegExp, string][] = [
   [/hamdan sports complex/i, 'lm_p_hamdan_sports'],
   [/bida+ bint saud/i, 'lm_p_bida_bint_saud'],
   [/wadi al helo/i, 'lm_p_wadi_helo'],
+  // 29.11 partia 15
+  [/reem central park/i, 'lm_p_reem_central'],
+  [/lake of expo|expo (2020 )?lake/i, 'lm_p_expo_lake'],
+  [/cinema akil/i, 'lm_p_cinema_akil'],
+  [/buraq dam/i, 'lm_p_buraq_dam'],
+  [/kalba clock tower/i, 'lm_p_kalba_clock'],
+  [/^madha\b/i, 'lm_p_madha'],
   // 28.11 partia 11 – miejsca pod gołym niebem
   [/etihad towers/i, 'lm_p_etihad_towers'],
   [/^khalifa park\b|khalifa park,? abu dhabi/i, 'lm_p_khalifa_park'],
