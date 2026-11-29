@@ -951,6 +951,41 @@ const VENUE_PHOTO: [RegExp, string][] = [
 export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
+  // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
+  // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
+  if (item.kind === 'place') {
+    const own = photoPoolStrict(item);
+    if (own.length) return own;
+    const n = item.rawTitle ?? item.title;
+    const act = PLACE_ACTIVITY.find(([re]) => re.test(n));
+    if (act) return (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n));
+    return [];
+  }
+  return photoPoolStrict(item);
+}
+
+const PLACE_ACTIVITY: [RegExp, string][] = [
+  [/board games?|game cafe|\bkefi\b/i, 'boardgames'],
+  [/quiz room/i, 'quiz'],
+  [/fun ?city|funworks|adventure zone|madcap|oli ?oli|splash 'n' party|play ?(area|zone|land)|soft play/i, 'kids'],
+  [/^snow abu dhabi|snow cinema|ski dubai/i, 'snow'],
+  [/aquarium/i, 'aquarium'],
+  [/picasso artists|the jam jar|art studio|paint/i, 'painting'],
+  [/cooking studio|top chef|chocolat|chocolate makers/i, 'cooking'],
+  [/\bifly\b|skydive arena|indoor skydiv/i, 'indoor_skydive'],
+  [/deep dive/i, 'diving'],
+  [/bungee/i, 'bungee'],
+  [/trampoline|bounce|flip ?out|air maniax/i, 'trampoline'],
+  [/ice rink/i, 'ice_rink'],
+  [/strawberry farm|organic farm|mazaraa|flower farm|cactus farm|bee garden/i, 'cropfarm'],
+  [/infinity des lumi|theatre of digital art|\btoda\b|arte museum|aya universe/i, 'immersive'],
+  [/^(?!.*(hanging|dolphin|safari|adventure|fun|theme|water|aqua|national park|mountain))(.*\bpark\b|.*gardens?\b)/i, 'parks'],
+  [/cycle track|bike trail|cycling/i, 'cycling'],
+  [/royal stables|horse riding|equestrian/i, 'horseriding'],
+];
+
+function photoPoolStrict(item: Item): number[] {
+  const row: any = item.event ?? item.deal ?? item.place;
   // Hotel z ofertą (day pass, happy hour…): prawdziwe zdjęcie tego hotelu, także dla ofert (zgłoszenie właściciela 28.11).
   const vtext = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.deal?.venue ?? ''} ${item.event?.venue ?? ''}`;
   for (const [re, key] of VENUE_PHOTO) {
