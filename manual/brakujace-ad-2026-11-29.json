@@ -1,0 +1,59 @@
+{
+ "note": "Miejsca, których brakowało (Bartosz 29.11)",
+ "places": [
+  {
+   "name": "The Founder's Memorial",
+   "category": "attractions",
+   "area": "Corniche Road & 18th Street",
+   "city": "Abu Dhabi",
+   "official_url": "https://www.thefoundersmemorial.ae/en/visitors-guide",
+   "is_free": true,
+   "price_text": "Free",
+   "hours_text": "Daily 9:00–22:00",
+   "description": "National tribute to Sheikh Zayed on the Corniche: landscaped heritage gardens, an elevated walkway with skyline views and The Constellation, a light artwork that forms his portrait. Free guided tours by Emirati cultural guides; the artwork is lit every evening shortly after sunset.",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "thefoundersmemorial.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Guggenheim Abu Dhabi",
+   "category": "museums",
+   "area": "Saadiyat Cultural District",
+   "city": "Abu Dhabi",
+   "official_url": "https://guggenheimabudhabi.ae",
+   "is_free": false,
+   "price_text": "AED 70; free for under 18s, UAE students and residents 60+",
+   "description": "Frank Gehry's new museum of modern and contemporary art on Saadiyat Island, the largest in the Guggenheim network, opening to the public on 11 December 2026. Galleries are grouped by theme around a central atrium; book tickets online in advance.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "guggenheimabudhabi.ae",
+   "status": "approved"
+  },
+  {
+   "name": "Buhais Geology Park",
+   "category": "museums",
+   "area": "Jebel Buhais, Al Madam",
+   "city": "Sharjah",
+   "official_url": "https://buhaisgeologypark.shj.ae/index_en.html",
+   "is_free": false,
+   "description": "Desert interpretive centre at the foot of Jebel Buhais, about 50 km from Sharjah city, telling the story of the region from the ancient seabed 93 million years ago. Exhibition pods shaped like fossil sea urchins, a theatre, a café with mountain views and nearby archaeological sites. Combine with Mleiha.",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "buhaisgeologypark.shj.ae",
+   "status": "approved"
+  }
+ ],
+ "update_place_ids": [
+  {
+   "id": "0c37795f-1e52-405a-8993-36c8351d0362",
+   "set": {
+    "official_url": "https://saadiyatisland.ae/experience/mamsha-al-saadiyat",
+    "description": "Beachfront promenade in Saadiyat Cultural District, about 1.5 km long, lined with cafés and restaurants next to Soul Beach. Popular for sunset walks, running and cycling, close to Louvre Abu Dhabi."
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "0c37795f-1e52-405a-8993-36c8351d0362"
+ ]
+}
