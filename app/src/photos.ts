@@ -946,6 +946,17 @@ function pool(item: Item): number[] {
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
+  // 29.11 (Bartosz: „robić”): wydarzenia bez rodzaju w tytule – ręcznie dobrane ogólne zdjęcia po rodzaju (sprawdzone na planszy)
+  if (!keys && item.kind === 'event') {
+    const tt = item.rawTitle ?? item.title;
+    const hit = EVENT_TYPE.find(([re, cats]) => re.test(tt) && (!cats || cats.test(item.catKey ?? '')));
+    if (hit) {
+      const fs = hit[2].flatMap((nm) => /-\d+$/.test(nm)
+        ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)
+        : [...(PHOTO_FILES[nm] ?? [])]);
+      if (fs.length) return fs;
+    }
+  }
   if (!keys && item.kind === 'event') {
     if (item.catKey === 'music' && PHOTO_FILES.concert) keys = ['concert'];
     else return [];
@@ -1070,6 +1081,28 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/san enertech farm/i, ['cropfarm-1']],
   [/masaar track/i, ['cycling-1']],
   [/dolphin park/i, ['dolphin-1', 'dolphin-2']],
+];
+
+// wydarzenie bez rozpoznanego rodzaju: [tytuł, kategorie (opcjonalnie), pliki albo klucze]
+const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
+  [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
+  [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4']],
+  [/cinderella|peril at the glasshouse|game'?s afoot|musicals?\b|th[ée][âa]tre|\btheatre\b/i, /culture|family|festivals/, ['theatre-1', 'theatre-2']],
+  [/national day (dinner )?buffet|festive national day buffet/i, null, ['arabic_food']],
+  [/buffet|dinner|supper club|feast|asado|turkish night|new year'?s day lunch|taste of winter/i, /food/, ['dinner']],
+  [/ripe market|family market|national day market|winterfields|connect pop ?up/i, null, ['market-3', 'festivals-4']],
+  [/santa/i, null, ['santa-1', 'santa-2']],
+  [/\bcamp\b|young travellers'? trail/i, /family|classes|culture/, ['kids-3', 'classes-1']],
+  [/family sundays|children'?s workshop|little (christmas makers|elves)|art activities|playscape/i, null, ['classes-1', 'kids-3']],
+  [/al dhafra festival/i, null, ['camel-3', 'camel-4']],
+  [/maritime heritage/i, null, ['boat-2', 'heritage-1']],
+  [/sheikh zayed festival|al hosn festival|arabian days festival|mansour festival/i, null, ['festivals-1', 'heritage-1']],
+  [/mother of the nation|\bmotn\b|winterfest|winter garden by marjan/i, null, ['festivals-4', 'festivals-2']],
+  [/fireworks|new year'?s eve celebrations|welcome 20\d\d/i, null, ['nye-1']],
+  [/wellness festival|festival of health|sound bath|first light at marsana/i, null, ['yoga-1', 'yoga-2']],
+  [/skating lessons/i, null, ['ice_rink-1']],
+  [/social games|board ?games/i, null, ['boardgames']],
+  [/tour the jameel/i, null, ['exhibition']],
 ];
 
 function photoPoolStrict(item: Item): number[] {
