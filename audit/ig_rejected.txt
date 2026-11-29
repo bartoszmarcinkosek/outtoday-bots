@@ -299,3 +299,11 @@ bikeabudhabi | odrzucone ręcznie (inne miejsce / nie pasuje) | 2026-11-29
 aljada | nie istnieje pod tą nazwą | 2026-11-29
 sharjahaquarium | nie istnieje pod tą nazwą | 2026-11-29
 madametussaudsdubai | nie istnieje pod tą nazwą | 2026-11-29
+almaha.residence | za mało obserwujących (436) | 2026-11-29
+qahwat.mannoor | odrzucone ręcznie (inne miejsce / nie pasuje) | 2026-11-29
+rak.t.cafe | za mało obserwujących (459) | 2026-11-29
+asayel_cafe_rak | za mało obserwujących (173) | 2026-11-29
+siket_alteben | nie istnieje pod tą nazwą | 2026-11-29
+eayshat_awal | martwe konto (ostatni post 2024-12-26) | 2026-11-29
+fareej_eshhafan | martwe konto (ostatni post 2025-11-22) | 2026-11-29
+almedyaf_restaurant_rak | nie istnieje pod tą nazwą | 2026-11-29
