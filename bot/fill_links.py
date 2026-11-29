@@ -25,6 +25,9 @@ if os.environ.get("ONLY") == "national":
     for e in bad: print(f"L|  * {e['start_date']} {e['title'][:70]}")
 if os.environ.get("ONLY") == "december":
     bad = [e for e in bad if "2026-12-01" <= e["start_date"] <= "2026-12-31" and "platinumlist" not in (e.get("source_name") or "").lower()]
+if os.environ.get("ONLY") == "nolink":
+    # 29.11.2026: tylko wydarzenia całkiem bez official_url (lista diag_nolink)
+    bad = [e for e in bad if not e.get("official_url")]
 if os.environ.get("DRY"): print(f"L|DRY {len(bad)}"); sys.exit(0)
 if os.environ.get("FREE"):
     # bez AI: otwiera stronę źródła eventu i bierze link, którego tekst pasuje do tytułu
