@@ -12,6 +12,27 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Zdjęcia z Unsplash (photos/unsplash.txt): aplikacja ładuje je z Unsplash, nie z paczki (wymóg Unsplash API).
 // Dostają numery od 900001, więc działają z tymi samymi zasadami co zdjęcia w paczce (nazwa = klucz-numer).
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
+// Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
+const DISABLED = new Set([
+  // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
+  'happy_hour-3', 'happy_hour-4',
+  // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
+  // azjatycka uliczka w deszczu, Mikołaj w śniegu, meksykański taniec, sprzątanie plaży w kurtkach
+  // prawdziwe zdjęcia spoza ZEA albo słabe (przegląd 402 prawdziwych zdjęć 29.11): kort przy kościele w Anglii, paralotnia nad Europą, joga w Oregonie,
+  // basen w tropikach, kajak w lesie, golf w Tajlandii, szyld klubu z Nowego Orleanu; krzywy kadr, ciemne nocne plaże, powtórki
+  // porządna kontrola 29.11: napis „@dubaisafari” na pół zdjęcia, twarze ludzi w kolejce górskiej, ciemne nocne zdjęcie mostu
+  'lm_p_dubai_safari-1', 'lm_p_motiongate_dubai-1', 'lm_p_hudayriyat-2',
+  // panorama jak Manhattan za oknem; gotycka katedra; mecz koszykówki i mówca na scenie (prawdziwa osoba) przy koncertach w Coca-Cola Arena
+  'breakfast-5', 'carols-1', 'lm_coca_cola_arena_in-3', 'lm_coca_cola_arena_in-4',
+  'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'golf-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
+  'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
+  'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
+  // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
+  'lm_khorfakkan_amph-1', 'lm_khorfakkan_amph-2',
+  // Al Marjan Island: AI narysowało wyspy innego kształtu (zgłoszenie właściciela 27.11)
+  'lm_marjan-1',
+  // padel-2: korty przed europejskim kamiennym budynkiem (nie wygląda jak ZEA); al_dhaid_fort-2: plac budowy z gruzem (tester A 29.11)
+  'padel-2', 'lm_p_al_dhaid_fort-2']);
 export const REMOTE = new Map<number, RemotePhoto>();
 {
   const F = PHOTO_FILES as Record<string, number[]>;
@@ -28,7 +49,7 @@ export const REMOTE = new Map<number, RemotePhoto>();
   // zdjęcia z AI tego miejsca nie są pokazywane (zgłoszenie Agi 28.11: Luwr dostawał wymyśloną galerię z obrazami olejnymi).
   for (const key of Object.keys(F)) {
     if (!key.startsWith('lm_')) continue;
-    const real = F[key].filter((f) => PHOTO_CREDIT.has(f) || REMOTE.has(f));
+    const real = F[key].filter((f) => (PHOTO_CREDIT.has(f) || REMOTE.has(f)) && !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));  // wyłączone zdjęcie nie chowa pozostałych
     if (real.length && real.length < F[key].length) F[key] = real;
   }
   // Własne zdjęcia (z serwera: Julka, Aga, właściciel – podpis pusty albo „by …”) mają pierwszeństwo przed Unsplash, Wikimedia i AI
@@ -572,6 +593,16 @@ const ONLY_IF = new Map<string, RegExp>([
   ['market-3', /^(?![\s\S]*night market)/i],
   ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
   ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],
+  // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
+  ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
+  ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
+  // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
+  ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
+  ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
+  ['ladies_night-6', /^(?![\s\S]*(pool|beach|ladies'? day))/i],  // wieczorny dach z panoramą nie dla dziennych ladies day przy basenie
+  ['fitness-1', /^(?![\s\S]*\bindoor\b)/i], ['fitness-2', /^(?![\s\S]*(\bindoor\b|\bpark\b))/i],
+  ...['staycation-1', 'staycation-2', 'staycation-5'].map((n) => [n, /^(?![\s\S]*(urban|city getaway|downtown))/i] as [string, RegExp]),  // widok na morze nie dla hotelu w centrum
+  ['boardgames-1', /^(?![\s\S]*chess)/i], ['boardgames-2', /^(?![\s\S]*chess)/i],
   // 29.11 (Bartosz): plaże z AI wyglądające na Karaiby/Florydę/Morze Śródziemne – to nie ZEA; zdjęcie obrócone o 90°
   ['beaches-1', /(?!)/],
   ['beaches-3', /(?!)/],
@@ -608,7 +639,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['ladies_night-9', /karaoke|sing/i],  // panie śpiewają karaoke – nie przy ladies night z DJ-em (HUSHH, tester A 27.11)
   ['night_out-6', /shisha|hookah|arabic|lebanese|levant|majlis|turkish|moroccan|persian|emirati/i],
   ['dinner-7', /indian|biryani|curry|tandoor|desi|pakistani|dawat|punjabi|bhatia|masala|kerala|thali|nepal|sri lankan|mughal/i],
-  ['dinner-8', /sushi|bento|sashimi|\bmaki\b|teppan|japanese|wagyu|hibachi|benihana|yakiniku|omakase|robata/i],
+  ['dinner-8', /teppan|hibachi|benihana|yakiniku|robata/i],  // kucharz przy płycie teppanyaki – nie dla sushi/bento (porządna kontrola 29.11)
   ['day_pass-8', /desert|bab al shams|al maha|qasr al sarab|telal|mleiha|al wadi|liwa|dunes?\b/i],
   // tester B 27.11: świece Candlelight przy recitalu Yuja Wang; wydmy przy biegu na plaży Al Heera i w Ripe Market;
   // stół z indykiem przy zapalaniu choinki; kameralny klub z gitarą przy koncertach w arenie (Home Alone, Encanto) i festiwalu na plaży
@@ -635,10 +666,10 @@ const ONLY_IF = new Map<string, RegExp>([
   // pub w środku (happy_hour-1, -8) nie przy zachodzie słońca / basenie / dachu; taras nad morzem o zachodzie (-2, -3, -4, -9) nie przy pubie
   ['happy_hour-1', /^(?![\s\S]*(sunset|sundown|beach|pool|piscine|rooftop|terrace|sky))/i],
   ['happy_hour-8', /^(?![\s\S]*(sunset|sundown|beach|pool|piscine|rooftop|terrace|sky))/i],
-  ['happy_hour-2', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery))/i],
+  ['happy_hour-2', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery|guinness))/i],
   ['happy_hour-3', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery))/i],
   ['happy_hour-4', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery))/i],
-  ['happy_hour-9', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery))/i],
+  ['happy_hour-9', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery|guinness))/i],
   ['happy_hour-7', /wings?\b|burger|slider|patties|pint|beer|\bpub\b|sports? bar|mcgettigan|bingo|quiz|bedrock|tap ?house|gastropub/i],
   ['night_out-4', /^(?![\s\S]*(\bdj\b|after ?party|afterparty|karaoke|ap[ée]ro))/i],
   ['orchestra-1', /^(?![\s\S]*(recital|piano|violin|\bsolo\b))/i],
@@ -649,35 +680,19 @@ const ONLY_IF = new Map<string, RegExp>([
 const TOWERS = new Set(['Dubai', 'Abu Dhabi', 'Sharjah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
-const SKYLINE_FILES = new Set(['parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
+const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
 // Zdjęcia wyłączone (pliki zostają do decyzji właściciela): AI narysowało inny budynek niż prawdziwy
 // – Etihad Arena ma pofalowaną, poziomo żłobkowaną fasadę, a nie kopułę ani „czaszę” (zgłoszenie 27.11.2026)
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
-const DISABLED = new Set([
-  // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
-  'happy_hour-3', 'happy_hour-4',
-  // przegląd wszystkich obrazów AI 29.11 („może być AI, ale z Emiratów”): panoramy Nowego Jorku, wybrzeże Amalfi, europejskie parki,
-  // azjatycka uliczka w deszczu, Mikołaj w śniegu, meksykański taniec, sprzątanie plaży w kurtkach
-  // prawdziwe zdjęcia spoza ZEA albo słabe (przegląd 402 prawdziwych zdjęć 29.11): kort przy kościele w Anglii, paralotnia nad Europą, joga w Oregonie,
-  // basen w tropikach, kajak w lesie, golf w Tajlandii, szyld klubu z Nowego Orleanu; krzywy kadr, ciemne nocne plaże, powtórki
-  // porządna kontrola 29.11: napis „@dubaisafari” na pół zdjęcia, twarze ludzi w kolejce górskiej, ciemne nocne zdjęcie mostu
-  'lm_p_dubai_safari-1', 'lm_p_motiongate_dubai-1', 'lm_p_hudayriyat-2',
-  'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'golf-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
-  'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
-  'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
-  // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
-  'lm_khorfakkan_amph-1', 'lm_khorfakkan_amph-2',
-  // Al Marjan Island: AI narysowało wyspy innego kształtu (zgłoszenie właściciela 27.11)
-  'lm_marjan-1',
-  // padel-2: korty przed europejskim kamiennym budynkiem (nie wygląda jak ZEA); al_dhaid_fort-2: plac budowy z gruzem (tester A 29.11)
-  'padel-2', 'lm_p_al_dhaid_fort-2']);
+// (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
 const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const SEA_FILES = new Set(['staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6']);
+const ALCOHOL_FILES = new Set(['brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const SEA_FILES = new Set(['staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -707,6 +722,7 @@ function allowed(f: number, item: Item, text: string): boolean {
   if (only && only !== item.city) return false;
   // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
   if (wrongCity(n, item.city)) return false;
+  if (item.city === 'Sharjah' && ALCOHOL_FILES.has(n)) return false;  // Szardża: emirat bez alkoholu – bez szampana i wina na zdjęciu
   if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
   // Nie dotyczy zdjęć konkretnego miejsca (lm_*): muzeum może mieć zdjęcie budynku z zewnątrz.
