@@ -22,7 +22,7 @@
 2026-11-29 | event | 93b0cd59-2694-447d-96e8-2a7329873402 | Whitney Cummings at Etihad Arena | category | Whitney Cummings is a stand-up comedy show, which belongs in "music" per the rules, but the category is wrong. | false
 2026-11-29 | event | 2e760bdb-6e43-4f0e-984e-96b75b15d159 | Emirates Villages Run Series: Al Shuwaib (final) | description | "Register online" reads as placeholder call-to-action text, not descriptive content. | fixed
 2026-11-29 | event | 3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb | Meet Santa at Snow Abu Dhabi | description | "Booked online" reads like placeholder booking text rather than a useful description of how to book. | false
-2026-11-29 | event | 56c582da-6cdc-4c7b-be1d-4032c15da8ae | The Middle East Car and Bike Week 2027 in Dubai | category | A car and bike show is an automotive exhibition, not a sport event. | unsure
+2026-11-29 | event | 56c582da-6cdc-4c7b-be1d-4032c15da8ae | The Middle East Car and Bike Week 2027 in Dubai | category | A car and bike show is an automotive exhibition, not a sport event. | false
 2026-11-29 | event | 59c2c474-8d2e-48bd-843f-7f62aae29485 | Shimza DJ Night at Bohemia Beach Club | description | Booking text points to a social media post link instead of giving usable booking details. | fixed
 2026-11-29 | event | 8f7789f8-27bb-4d7c-b983-e75cc6036a12 | Blond:ish New Year's Eve at Surf Club | description | Ticket text points to an account bio link instead of giving usable ticket details. | fixed
 2026-11-29 | event | 9a32b579-f94f-48e8-bd9e-91df955461de | Christmas Festive Lunch at The Els Club | price_text | Contains a stray '/' separator and ends at 'Children' with no price, so the text is cut off and unclear. | fixed
@@ -33,20 +33,20 @@
 2026-11-29 | event | 2df6c2f9-543c-4d0e-b348-8786e20847a4 | Christmas Eve Dinner Buffet | description | References 'the post' for an offer not stated in the card, leaving the text unclear. | fixed
 2026-11-29 | event | 11032540-304b-4cb6-b77a-3d9c4f215843 | Christmas Day with Santa at Palm Tree Court | description | Booking instruction refers to a social media bio link, which is unusable placeholder-style text. | fixed
 2026-11-29 | event | fb498157-60dc-4e48-b3f8-5d783c0c8870 | Phantom of the Opera | description | Describes the source listing page and a Buy Tickets link rather than the event itself. | fixed
-2026-11-29 | event | 049b65cf-92a8-4ff8-848d-63adfee590c2 | Art in Scents Experience | end_date | End date 2028-02-12 contradicts the description, which says the show runs until February 2027. | unsure
+2026-11-29 | event | 049b65cf-92a8-4ff8-848d-63adfee590c2 | Art in Scents Experience | end_date | End date 2028-02-12 contradicts the description, which says the show runs until February 2027. | fixed
 2026-11-29 | event | ce8a4558-f03b-48bd-9be2-3c9c2f3fd931 | Expo City Dubai Winter Camp | venue | Venue is Dopa World, but the description places the camp at Expo City Dubai's Terra venue. | fixed
 2026-11-29 | event | 2698106a-621f-436e-a94a-8b9d547761e7 | New Year's Day Lunch | description | Ordinary restaurant lunch with no special offer, menu, price, or time; nothing gives a reason to go. | false
 2026-11-29 | event | dd20472b-c1c1-4f34-be92-d3b95c8349d7 | Jewels of Emirates – Abu Dhabi | description | Describes a business agreement between organisers, not the exhibition itself, so it gives no reason to attend. | fixed
 2026-11-29 | event | 6a9d7e54-cde7-42e0-8063-8222042edb40 | MAMA ZONIA New Year's Eve 2027 Born Wild | title | Title says New Year's Eve 2027, but the event date is 2026-12-31. | false
-2026-11-29 | event | 230683ef-f60c-45c4-b6e7-9d7e76e6d21c | Knot (Afra Al Dhaheri & Dovydas Stramaitis) and Just One Tile (Islam Elarabi) | end_time | End time 09:00 is before the 19:30 start time on the same day. | unsure
+2026-11-29 | event | 230683ef-f60c-45c4-b6e7-9d7e76e6d21c | Knot (Afra Al Dhaheri & Dovydas Stramaitis) and Just One Tile (Islam Elarabi) | end_time | End time 09:00 is before the 19:30 start time on the same day. | fixed
 2026-11-29 | event | 6adaa426-9238-4366-a6fe-4bb22da1eaeb | Mansour Festival | kid_friendly | Described as a family festival built around a cartoon with a character parade, yet kid_friendly is false. | fixed
 2026-11-29 | event | 7189767f-02b9-410b-82c4-57dfafedd41d | The Way Back Home – Live on Stage | description | Describes the kids events page and 'best seats available' instead of the show; reads as website text or invented promise. | fixed
 2026-11-29 | event | 628223ae-63fd-44f1-8c79-bb98d38b8179 | Candlelight: Vivaldi's Four Seasons | kid_friendly | Description says ages 8+ with under-16s accompanied by an adult, so it is family-suitable, yet kid_friendly is false. | fixed
 2026-11-29 | event | f3397eb2-bae4-422d-977e-e694e219553e | Christmas Tree Lighting at Al Bandar Rotana – Dubai Creek | description | Internal sourcing note 'Dates taken from an Instagram post' is user-facing text and should not appear on the card. | fixed
 2026-11-29 | event | e3896129-423d-45dc-9ef7-4bbff17b1476 | Meet and meditate | is_free | Price text says free to join, but is_free is false. | fixed
-2026-11-29 | event | c8507c70-8a7d-4ae4-b90c-e150e13532d2 | Secret Ladies Day – Christmas Special at Praia | ladies_only | Ladies Day offer is not marked ladies_only; the card has no such flag. | unsure
-2026-11-29 | event | fb1fbc54-78c3-47b9-bde6-13df1521e2ac | Ladies Day at Wet Cherry by FIVE LUXE JBR | ladies_only | Ladies Day brunch offer is not marked ladies_only; the card has no such flag. | unsure
-2026-11-29 | event | eba35a87-4959-4ced-b885-2cd53fe79b4e | Final: Winner of Q1 v Winner of Q2 | title | Placeholder title: 'Winner of Q1 v Winner of Q2' never names the teams, so it reads as unfinished text. | unsure
+2026-11-29 | event | c8507c70-8a7d-4ae4-b90c-e150e13532d2 | Secret Ladies Day – Christmas Special at Praia | ladies_only | Ladies Day offer is not marked ladies_only; the card has no such flag. | false
+2026-11-29 | event | fb1fbc54-78c3-47b9-bde6-13df1521e2ac | Ladies Day at Wet Cherry by FIVE LUXE JBR | ladies_only | Ladies Day brunch offer is not marked ladies_only; the card has no such flag. | false
+2026-11-29 | event | eba35a87-4959-4ced-b885-2cd53fe79b4e | Final: Winner of Q1 v Winner of Q2 | title | Placeholder title: 'Winner of Q1 v Winner of Q2' never names the teams, so it reads as unfinished text. | false
 2026-11-29 | event | 1f53274e-6ccf-4f40-807c-bf405bd0e436 | Presidential Guard Cycling Race: Elite Challenge | description | Text centres on registration and entry categories, so it reads as a participant sign-up rather than a reason to go out. | fixed
 2026-11-29 | event | e1d462a9-70d3-425d-9b1e-41b4db5baeca | Eid Al Etihad at Al Seyouh Family Park | start_date | Start date is missing, though the event has an end date and runs from 19 November. | false
 2026-11-29 | event | 17420a30-dd8f-456a-b04c-5b18e4133d90 | Wa'ad Luxury Event | description | A shopping exhibition of brands reads as a shop sale rather than a reason to go out. | false
@@ -60,9 +60,9 @@
 2026-11-29 | event | fb63fb09-350f-48e5-9f54-8c424b1d7a68 | Step of Life Marathon | city | Al Mamzer Beach is in Sharjah, not Dubai; city does not match the venue. | false
 2026-11-29 | event | c11eb3c9-3342-49a7-aeba-764329917961 | YE Live in Abu Dhabi | description | Description is a placeholder about a listing page, with no real information about the event. | fixed
 2026-11-29 | event | 0bdde117-c5f6-4d36-a0d6-5af299821761 | Carnival Day: Brunch, Splash & Party All Day in Dubai | title | Title says 'Party All Day' but the listed times are 13:00 to 16:00. | false
-2026-11-29 | event | f2c52197-8f1d-4b68-8289-dde4026c0cee | XXL | category | A dance performance is filed under 'music'; it fits culture or performing arts better. | unsure
-2026-11-29 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | title | Title reads like a booking call-to-action rather than a named event or activity. | unsure
-2026-11-29 | event | 1f3bf4ce-7cde-45ac-97ca-29afc217dc98 | Paul Chowdhry Live | venue | New Covent Garden Theatre is a London venue, but the card is filed as a Dubai event. | unsure
+2026-11-29 | event | f2c52197-8f1d-4b68-8289-dde4026c0cee | XXL | category | A dance performance is filed under 'music'; it fits culture or performing arts better. | false
+2026-11-29 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | title | Title reads like a booking call-to-action rather than a named event or activity. | false
+2026-11-29 | event | 1f3bf4ce-7cde-45ac-97ca-29afc217dc98 | Paul Chowdhry Live | venue | New Covent Garden Theatre is a London venue, but the card is filed as a Dubai event. | false
 2026-11-29 | event | ab6b346d-438c-42fa-94e6-7e669273ce3f | Secret Brunch - Race Weekend (Friday) | end_time | Card says end time 16:00, but no conflict here; description says 1–4 PM, matching. Leaving unflagged. | false
 2026-11-29 | event | dc1339b7-9080-40ed-993c-721fb70c96a9 | Heels & Chair (Ladies Only) | is_free | price_text says free to join on Meetup, but is_free is false. | fixed
 2026-11-29 | event | 03057c2e-a90a-4513-a4ee-7eedd6d9e267 | Salsa Level 2 & 3 Classes | is_free | price_text says free to join on Meetup, but is_free is false. | fixed
@@ -74,7 +74,7 @@
 2026-11-29 | event | 46b1f3e0-1db8-4b4d-889c-ca6581c759b5 | Christmas Day Brunch at Logs & Embers Smokehouse by the Beach | kid_friendly | Description mentions kids' activities, but kid_friendly is false. | fixed
 2026-11-29 | event | 9c097fec-dbe9-4ded-b6d5-710d58d5aabb | Disney's The Lion King Live in Concert | description | Description is a one-line stub with no useful detail about the show. | fixed
 2026-11-29 | event | cd2c5d72-2502-4cf5-bbbc-3518a8812aea | Ludovico Einaudi & UAE National Orchestra | description | Text about the ticketing platform's category listing reads as raw scraped source text, not editorial copy. | fixed
-2026-11-29 | event | 1ad753c4-b906-4782-87b6-3e12979ae47a | New Year's Eve Under The Stars Gala Dinner Featuring Katy Perry In Dubai | price_text | A 30 AED gala dinner headlined by Katy Perry is implausibly cheap; the price is likely wrong. | unsure
+2026-11-29 | event | 1ad753c4-b906-4782-87b6-3e12979ae47a | New Year's Eve Under The Stars Gala Dinner Featuring Katy Perry In Dubai | price_text | A 30 AED gala dinner headlined by Katy Perry is implausibly cheap; the price is likely wrong. | fixed
 2026-11-29 | event | ec02ca8f-42a8-461c-9a22-8ad3d2eedc7d | Nautiluna Seafood Night Brunch in Marriott Marquis Dubai Creek | kid_friendly | Card lists a children's price (AED 125) but kid_friendly is false. | fixed
 2026-11-29 | event | bb75f14c-1609-4fcd-87ff-cfe8ab2e3b57 | The Way Back Home - Live on Stage! in Abu Dhabi | description | Describes a ticketing site's Kids Events listing rather than the show itself; raw website text. | fixed
 2026-11-29 | event | 64ea10a2-9bcd-40df-81f9-ada1de3ce3e3 | Board Game Night at DNA Board Game Cafe | description | The description states this specific event is canceled, so the listing should not be promoted as a reason to go out. | fixed
@@ -125,21 +125,21 @@
 2026-11-29 | deal | 9a713394-b3f1-44aa-b6c1-1ab66e8df3fc | Batafurai Ladies Night | ladies_only | Ladies Night offer with a ladies-only price is not marked ladies_only. | fixed
 2026-11-29 | deal | f78d52b1-b2eb-4dbd-8ef7-670f35ac0022 | Shamrock Ladies Night | ladies_only | Ladies Night offer with a ladies-only price is not marked ladies_only. | fixed
 2026-11-29 | deal | 866e2926-f22f-4b9a-9877-3cbd2e30aafe | Ladies' Night at McGettigan's Factory | ladies_only | Ladies' Night offer aimed at women is not marked ladies_only. | fixed
-2026-11-29 | deal | 55f0d0cf-3597-4a9f-84d2-f447e610fed2 | Drunch at McGettigan's Factory | title | "Drunch" implies a brunch with food, but the details describe only a 17:00-19:00 drinks package. | unsure
+2026-11-29 | deal | 55f0d0cf-3597-4a9f-84d2-f447e610fed2 | Drunch at McGettigan's Factory | title | "Drunch" implies a brunch with food, but the details describe only a 17:00-19:00 drinks package. | false
 2026-11-29 | deal | 47d711b9-5b93-4023-b086-218a7d628ea8 | Ladies' Night at Society Room | ladies_only | Title is 'Ladies' Night' but ladies_only is false. | fixed
 2026-11-29 | deal | 10bf5a3a-ef41-40ca-9e9e-35fa344b96ea | Day pass: Al Waryah Pool & Beach, Erth | details | Offer is said to be for Eid Al Adha, which had already passed by 2026-11-29. | fixed
 2026-11-29 | deal | 74cbcf8c-99d6-4cab-a097-40e458bdcbdd | Live Lounge Brunch | price_text | Says soft beverages only, but details promise free-flowing drinks. Inclusions conflict. | unsure
 2026-11-29 | deal | a025ae3b-b2a0-4c8d-8f31-70592a911737 | Al Qasr Brunch | price_text | Contains an internal note about conflicting prices on other pages, not user-facing price information. | fixed
 2026-11-29 | deal | 9416c0e8-cb97-4ee8-9fa3-fb704fde1668 | The Art of Lunch | days_of_week | Details say the lunch runs on weekdays, but days_of_week [2,3,4,5] omits Monday (1). | false
 2026-11-29 | deal | 3341b243-7001-4a75-a787-c699cd68652d | Island Escape (Weekday Access) | details | Details say ladies enter free without limit, but price_text says ladies are free only until 2 PM. | fixed
-2026-11-29 | deal | 613ab812-b742-4c85-9263-ea6dcf561ddb | Afternoon Tea & Delights at Café 302 | deal_type | Afternoon tea runs 15:00-18:00 and is not a lunch offer; category looks wrong. | unsure
+2026-11-29 | deal | 613ab812-b742-4c85-9263-ea6dcf561ddb | Afternoon Tea & Delights at Café 302 | deal_type | Afternoon tea runs 15:00-18:00 and is not a lunch offer; category looks wrong. | false
 2026-11-29 | deal | f21c346d-59ac-42e6-bb85-9c4372ede138 | Arabic Night | kid_friendly | Night-out buffet with an alcoholic 'house beverages' tier should not be marked kid-friendly. | false
-2026-11-29 | deal | b5a23c3f-ba61-4e83-81ff-135b1b3738df | Moules Frites | deal_type | Just an ordinary menu dish with no stated special offer, and the night_out label doesn't fit. | unsure
-2026-11-29 | deal | cf1aa1b2-37b9-4299-b59e-defb920e37af | Stir-Fry Noodles & Wine | days_of_week | Limited to weekdays, but the details also describe weekend availability (12NN to 11PM), which is missing. | unsure
+2026-11-29 | deal | b5a23c3f-ba61-4e83-81ff-135b1b3738df | Moules Frites | deal_type | Just an ordinary menu dish with no stated special offer, and the night_out label doesn't fit. | false
+2026-11-29 | deal | cf1aa1b2-37b9-4299-b59e-defb920e37af | Stir-Fry Noodles & Wine | days_of_week | Limited to weekdays, but the details also describe weekend availability (12NN to 11PM), which is missing. | fixed
 2026-11-29 | deal | 7d79e36d-5029-4c6b-ade9-937c5dc827ba | Happy Hour | start_time | Details say hours differ by day, but one fixed 16:00-20:00 window is given for every day. | unsure
-2026-11-29 | deal | b7b64cd6-4042-47dc-a7de-e0bc79b6aef8 | Family Day Pass Offer | days_of_week | Days are Monday to Thursday only, but price_text gives a separate Sat and Sun price. | unsure
+2026-11-29 | deal | b7b64cd6-4042-47dc-a7de-e0bc79b6aef8 | Family Day Pass Offer | days_of_week | Days are Monday to Thursday only, but price_text gives a separate Sat and Sun price. | fixed
 2026-11-29 | deal | 5e7e6838-842c-4c5e-9d76-d76f0f62b6ce | Midday Express | details | Ordinary weekday lunch menu at a flat price with nothing special; not clearly a reason to go out. | false
-2026-11-29 | deal | fa3053fc-4598-431a-878c-87b4857e2d44 | Kanpai Hours | start_time | Price text says weekends run 3pm-7pm, but the card covers all days from 5pm. | unsure
+2026-11-29 | deal | fa3053fc-4598-431a-878c-87b4857e2d44 | Kanpai Hours | start_time | Price text says weekends run 3pm-7pm, but the card covers all days from 5pm. | false
 2026-11-29 | deal | 894fa971-1439-4468-8971-580a641ec3a1 | Pizza & Brew | days_of_week | Details say weekends from 12NN, but days_of_week lists only Monday-Thursday, excluding Friday and the weekend. | fixed
 2026-11-29 | deal | 047833ed-9521-44d9-8d9e-31cc5c45a4f6 | Daily Happy Hour | title | Title says "Daily" but days_of_week covers only Monday to Friday, excluding weekends. | fixed
 2026-11-29 | deal | 93cda755-d85c-4db3-9bf0-492a04b67542 | Nuri After Dark | details | Contains an internal note, 'no price stated', instead of user-facing description text. | fixed
@@ -150,13 +150,13 @@
 2026-11-29 | deal | 5bf0e530-c9dc-4fc6-9b55-e328e7b115b6 | Sundown Society Brunch | end_time | Times run 17:00 to 23:00 (six hours), but details describe a three-hour sitting. | false
 2026-11-29 | deal | de9ad05a-be0e-4fb4-bec8-9aacbd33e41c | Unlimited Pizza and Beer | details | Details say a two-hour package, but start and end times span four hours (15:00 to 19:00). | false
 2026-11-29 | deal | 3eda6ee5-c2f3-48b4-945b-3cb50b09e395 | Ladies Night Special at Black Goose | end_time | Details say two hours of unlimited drinks, but times run 20:00 to 23:00, three hours. | false
-2026-11-29 | deal | e00cd200-3b83-406c-955c-8608c447e4ad | BOCA Business Lunch | end_time | Price text says Fridays run 12:00-17:00, but end_time is 15:30 and Friday is in days_of_week. | unsure
+2026-11-29 | deal | e00cd200-3b83-406c-955c-8608c447e4ad | BOCA Business Lunch | end_time | Price text says Fridays run 12:00-17:00, but end_time is 15:30 and Friday is in days_of_week. | false
 2026-11-29 | deal | 63764150-5349-42cb-90bb-e33b86beeb5a | Ladies Night | ladies_only | Details describe an offer for groups of women, but ladies_only is false. | fixed
 2026-11-29 | deal | df6f3e05-99ca-414b-9a43-7ef1f3ce1890 | Sushi Social | venue | Venue name is duplicated with accent variants: 'BŌTA Café, BŌTA Cafe'. | fixed
-2026-11-29 | deal | 587ca82b-9c48-4428-939d-41340910965e | Wings Wednesday | deal_type | Labeled happy_hour, but the details describe an all-day wings deal, not a happy hour. | unsure
+2026-11-29 | deal | 587ca82b-9c48-4428-939d-41340910965e | Wings Wednesday | deal_type | Labeled happy_hour, but the details describe an all-day wings deal, not a happy hour. | false
 2026-11-29 | deal | 60c556dd-65b9-46ab-b1a5-9b5829db087a | Sunset Sessions | details | Editorial note about missing price ("with no price listed") is not user-facing description text. | fixed
 2026-11-29 | deal | f3a62b3f-f1ae-428c-aed3-88770c217227 | Ladies Night | details | Editorial note about missing price ("with no price listed on the page") is not user-facing description text. | fixed
-2026-11-29 | deal | b152f224-7395-4120-91f5-5fbd50ca18a8 | Work, but Make It Inspiring – Dine & Deliver Pass | deal_type | A co-working day pass with workspace and Wi-Fi is a product or ticket pack, not a dining reason to go out. | unsure
+2026-11-29 | deal | b152f224-7395-4120-91f5-5fbd50ca18a8 | Work, but Make It Inspiring – Dine & Deliver Pass | deal_type | A co-working day pass with workspace and Wi-Fi is a product or ticket pack, not a dining reason to go out. | false
 2026-11-29 | deal | dc257877-b091-4424-b2e6-26f90265dd65 | La Dolce Vita Brunch | end_time | Details say a two-hour dining package, but the listed window runs 12:00 to 18:00, six hours. | false
 2026-11-29 | deal | 5c308c54-2bdb-4359-874f-8c3ebb177b13 | Ladies' Night | price_text | Contains a raw "/" separator, which is a formatting artifact rather than user-facing text. | false
 2026-11-29 | deal | a7626e97-cbe4-46f5-93f4-e3cf8a393220 | Thursday Ladies Night | details | Editorial note "no price listed" is internal wording, not a description a user should see. | fixed
@@ -166,17 +166,17 @@
 2026-11-29 | deal | 1ad5efb0-f41b-4ce0-972c-db7f24bbb7a4 | Wings Platter | title | Ordinary menu item (wings platter) with no special offer or reason to go out. | false
 2026-11-29 | deal | 7753a8df-d846-48fe-8b0d-dd5a82844fa8 | Rosé Piscine | end_time | Time window runs 16:00 to 20:00 (4 hours), but the price and details state two hours of drinks. | false
 2026-11-29 | deal | 09567893-85e1-45e7-8952-7f7c41abdd09 | Buffalo Wing It Quiz Night | venue | Venue names both Town Square and the DIFC branch, giving two conflicting locations for one venue. | fixed
-2026-11-29 | deal | 55be2ef0-d5ad-4be5-944c-79a6f24801c9 | Fuala Afternoon Tea | deal_type | Afternoon tea is filed as 'lunch'; the category does not match the offer. | unsure
+2026-11-29 | deal | 55be2ef0-d5ad-4be5-944c-79a6f24801c9 | Fuala Afternoon Tea | deal_type | Afternoon tea is filed as 'lunch'; the category does not match the offer. | false
 2026-11-29 | deal | e65f6a6d-dbf0-4b36-94fa-00bccfeb0b80 | Friday Asian Theme Night | kid_friendly | Marked kid-friendly, but it is a Friday night-out theme night, which reads as nightlife. | false
 2026-11-29 | deal | 099c1c3d-71e7-4884-8577-438b59ddf3ff | Thursdays at Marcella | ladies_only | Card offers a Ladies Premium Package but ladies_only is false. | false
 2026-11-29 | deal | 496b2ee1-1d40-4947-84a9-71efff5e79dc | Pintxo Hour | days_of_week | Details say daily, but days_of_week [0-5] omits Saturday (6). | false
 2026-11-29 | deal | c352c569-2972-44e9-b7b4-96a151e1bad4 | The Sultan's Table | end_time | End time 00:00 is earlier than start time 17:00; it is unclear whether this means midnight or is a data error. | false
 2026-11-29 | deal | 54c4f745-44ce-4f14-80e0-e4ec1c36836b | Sunday Family Day Pass | kid_friendly | Family day pass explicitly includes two children under 12, but kid_friendly is false. | fixed
 2026-11-29 | deal | 947c145e-b534-44e7-9d8b-c8fa26c39cbe | Josper Grill Steak | details | Details say 'selected grapes' while the price text says 'selected wines'; the item description is inconsistent. | false
-2026-11-29 | deal | 82448ce8-468d-4d14-91d4-d5fa606f39f0 | Wellness Morning at Bla Bla by McGettigan's | deal_type | A Sunday morning wellness session is filed as night_out; it is not a nightlife deal. | unsure
-2026-11-29 | deal | ab0e9259-1bcb-422e-9bb6-8a967bbd49f8 | Saturday Run Club by Bla Bla by McGettigan's | deal_type | A Saturday morning run club is filed as night_out; it is not a nightlife deal. | unsure
+2026-11-29 | deal | 82448ce8-468d-4d14-91d4-d5fa606f39f0 | Wellness Morning at Bla Bla by McGettigan's | deal_type | A Sunday morning wellness session is filed as night_out; it is not a nightlife deal. | false
+2026-11-29 | deal | ab0e9259-1bcb-422e-9bb6-8a967bbd49f8 | Saturday Run Club by Bla Bla by McGettigan's | deal_type | A Saturday morning run club is filed as night_out; it is not a nightlife deal. | false
 2026-11-29 | deal | f59d97d8-463a-49c9-88fa-55f2ce6aca6d | Weekend Roast | days_of_week | Titled 'Weekend Roast' but days are Friday and Saturday; the UAE weekend is Saturday and Sunday. | false
-2026-11-29 | deal | 8a18f713-125e-4516-b359-803daa252079 | Afternoon Tea at Raffles Salon | deal_type | Afternoon tea is filed as 'lunch' but is an afternoon tea service, 14:00-18:00. | unsure
+2026-11-29 | deal | 8a18f713-125e-4516-b359-803daa252079 | Afternoon Tea at Raffles Salon | deal_type | Afternoon tea is filed as 'lunch' but is an afternoon tea service, 14:00-18:00. | false
 2026-11-29 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | kid_friendly | Brunch lists a child price (AED 175, ages 6-11), yet kid_friendly is false. | fixed
 2026-11-29 | deal | f5f955cd-fd5d-4d18-818b-6cf3235ce0d3 | Euphoria Saturday Night | ladies_only | Details offer ladies free drinks 8-11 PM, but the card is not marked ladies_only. | fixed
 2026-11-29 | deal | 3bca7ef1-bee3-4cd0-9040-36805f0f5f58 | Soluna Beach Club Access | venue | Venue says Ciel Dubai Marina (Dubai Marina), but details place the club on Palm Jumeirah. | unsure
@@ -186,12 +186,12 @@
 2026-11-29 | deal | 9d4e99ec-b90f-489a-8e38-5cb4b5196c2e | Best of British Brunch | start_time | Titled as a brunch but runs 19:00–22:00, an evening time that contradicts the brunch format. | false
 2026-11-29 | deal | 4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff | Weekday Beach & Pool Pass | kid_friendly | Card offers a child price (AED 75) for a family beach pass, yet kid_friendly is false. | fixed
 2026-11-29 | deal | 8f36f45e-1670-4de7-af7b-9c8937bdfc11 | SANCTUM Sundays After-Brunch | details | The raw social media handle 'baron_fr' reads as website text, not a readable headliner name. | fixed
-2026-11-29 | deal | fc6c4d0e-01e7-44e5-887a-90ac45e0fe7c | Khaltat Perfumery Afternoon Tea | deal_type | Afternoon tea is filed under 'lunch', which does not match the offer. | unsure
+2026-11-29 | deal | fc6c4d0e-01e7-44e5-887a-90ac45e0fe7c | Khaltat Perfumery Afternoon Tea | deal_type | Afternoon tea is filed under 'lunch', which does not match the offer. | false
 2026-11-29 | deal | 2041662d-b889-472a-9cd8-1dbc1ad368b4 | Sunday Sliders | price_text | AED 19 per slider reads as an ordinary menu price with no stated special offer. | unsure
 2026-11-29 | deal | 9e8f4e91-4c20-428c-819a-fd1560dc71dc | Neo Ladies Night | ladies_only | Ladies Night offer for women is not marked ladies_only. | fixed
 2026-11-29 | deal | f3c58035-304d-4c73-80cd-9a17dd27c1db | Ladies Night at Claw BBQ RAK | ladies_only | Details say the offer is for ladies, but ladies_only is false. | fixed
 2026-11-29 | deal | a8fd02e9-6b2c-4370-8427-261d3200a50b | Ladies' Night at McGettigan's Fujairah | ladies_only | Ladies' Night drinks offer is not marked ladies_only. | fixed
-2026-11-29 | place | b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | The Courtyard Playhouse | category | A community theatre for improv, comedy and screenings is filed under "museums"; it belongs in a performance category such as music. | unsure
+2026-11-29 | place | b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | The Courtyard Playhouse | category | A community theatre for improv, comedy and screenings is filed under "museums"; it belongs in a performance category such as music. | false
 2026-11-29 | place | e27475a0-cbbf-4525-a659-8ea441709421 | Rock Republic | description | Describes what the website lists rather than the venue, and reads as meta text about a site, not an experience. | fixed
 2026-11-29 | place | 124e0e93-622f-4591-8d14-7061174c6fc8 | Masdar Park | price_text | Placeholder text "Entry fee to confirm" is not a usable price; it reads as unfinished. | fixed
 2026-11-29 | place | 791ff1ca-cf2e-4aec-b015-a2710a84fc9a | Khor Kalba Mangrove Centre | description | Describes the Al Qurm protected area, which is in Abu Dhabi, not Khor Kalba in Sharjah. | fixed
@@ -202,12 +202,12 @@
 2026-11-29 | place | 95939f8f-a172-4094-8564-487af1df7291 | Ferrari World Abu Dhabi | hours_text | "check the day" is a vague placeholder rather than actual opening hours. | fixed
 2026-11-29 | place | cd13eb94-4b5e-497d-9de4-9f6b9bc92888 | NYU Abu Dhabi Art Gallery | hours_text | Contains an instruction about registration rather than opening hours; placeholder-like text. | fixed
 2026-11-29 | place | d94ef222-c2aa-4071-98f0-5f4ff9778a5b | Emirates Palace public areas | hours_text | Contains a dress code ('Smart-casual dress'), not opening hours; text belongs in another field. | fixed
-2026-11-29 | place | 2ebbaef8-6ca6-4187-a2f4-d9ff36029fb9 | Museum of Illusions Dubai | hours_text | Venue is temporarily closed, so the card is not a current reason to go out. | unsure
-2026-11-29 | place | fa2d33bd-387e-4118-bfda-845fd09302e0 | Dubai Opera | category | Dubai Opera is a performing arts venue for opera, ballet, concerts and comedy, not a museum. | unsure
+2026-11-29 | place | 2ebbaef8-6ca6-4187-a2f4-d9ff36029fb9 | Museum of Illusions Dubai | hours_text | Venue is temporarily closed, so the card is not a current reason to go out. | fixed
+2026-11-29 | place | fa2d33bd-387e-4118-bfda-845fd09302e0 | Dubai Opera | category | Dubai Opera is a performing arts venue for opera, ballet, concerts and comedy, not a museum. | false
 2026-11-29 | place | e8554278-d060-48ef-bad8-49d5188f02b9 | Mohammed Bin Rashid Library | hours_text | Hours_text placeholder: 'Opening days to confirm' is not a usable opening schedule. | false
 2026-11-29 | place | 7a22a6b8-217a-4de0-bf97-a3b04ed15540 | Sheikh Zayed Grand Mosque | price_text | Ends with a stray 'Book online' call-to-action fragment, which reads as placeholder text. | fixed
 2026-11-29 | place | 00917bec-81f3-49db-81aa-326853a2f9b2 | SAL | description | Description only points to a Deals tab and gives no real information about the venue or pass. | fixed
-2026-11-29 | place | 30f24cf6-6cb6-446b-ac27-6004913e8258 | Sharjah Discovery Centre | hours_text | Venue is closed until further notice, so it is not a reason to go out. | unsure
+2026-11-29 | place | 30f24cf6-6cb6-446b-ac27-6004913e8258 | Sharjah Discovery Centre | hours_text | Venue is closed until further notice, so it is not a reason to go out. | fixed
 2026-11-29 | place | a3765a05-2911-4910-afe2-24c210dca260 | RIVA Beach Club | kid_friendly | Beach club with a happy hour is a bar/nightlife venue, so kid_friendly true is questionable. | false
 2026-11-29 | place | 39867cb3-4d3e-4a6a-8c5d-558e320a7f27 | Al Gurm Corniche Park | price_text | Contains placeholder text "to confirm" instead of a finished price statement. | fixed
 2026-11-29 | place | cb4cea26-0b77-4953-8545-5b0c37eb7fa8 | Al Ain Palace Museum | description | Says the museum is currently closed for renovation, which contradicts the listed opening hours and free admission. | unsure
@@ -217,4 +217,4 @@
 2026-11-29 | place | 781d3018-ceec-4c87-aec4-954c7d8667b7 | Flag Fort (Tayybah) | is_free | Description says the fort is free to visit, but is_free is false. | fixed
 2026-11-29 | place | 70ba4532-70f8-4807-a34e-25b6f3cba571 | Al Jimi Oasis | is_free | Description says entry is free, but is_free is false. | fixed
 2026-11-29 | place | ead8daca-663f-41bb-94c9-e400fdf69d3d | Al Aqah Heritage Village and Car Museum | is_free | Marked not free, but the description says free entry. | fixed
-2026-11-29 | place | fc3ec583-9b8e-4d3f-b416-ce38541275a8 | Madha & Nahwa (Omani exclave) | city | Madha is Omani territory, not in the UAE, so it is not a reason to go out here. | unsure
+2026-11-29 | place | fc3ec583-9b8e-4d3f-b416-ce38541275a8 | Madha & Nahwa (Omani exclave) | city | Madha is Omani territory, not in the UAE, so it is not a reason to go out here. | false

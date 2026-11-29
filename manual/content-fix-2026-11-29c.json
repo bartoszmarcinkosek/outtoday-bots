@@ -1,0 +1,75 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1ad753c4-b906-4782-87b6-3e12979ae47a",
+   "set": {
+    "price_text": "From USD 1,842 (about AED 6,765)"
+   },
+   "note": "New Year's Eve Under The Stars"
+  },
+  {
+   "table": "events",
+   "id": "049b65cf-92a8-4ff8-848d-63adfee590c2",
+   "set": {
+    "end_date": "2027-02-12"
+   },
+   "note": "Art in Scents"
+  },
+  {
+   "table": "events",
+   "id": "230683ef-f60c-45c4-b6e7-9d7e76e6d21c",
+   "set": {
+    "end_time": null
+   },
+   "note": "Knot ("
+  },
+  {
+   "table": "deals",
+   "id": "cf1aa1b2-37b9-4299-b59e-defb920e37af",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "note": "Stir-Fry"
+  },
+  {
+   "table": "deals",
+   "id": "b7b64cd6-4042-47dc-a7de-e0bc79b6aef8",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ]
+   },
+   "note": "Family Day Pass"
+  },
+  {
+   "table": "places",
+   "id": "2ebbaef8-6ca6-4187-a2f4-d9ff36029fb9",
+   "set": {
+    "status": "rejected"
+   },
+   "note": "Museum of Illusions"
+  },
+  {
+   "table": "places",
+   "id": "30f24cf6-6cb6-446b-ac27-6004913e8258",
+   "set": {
+    "status": "rejected"
+   },
+   "note": "Sharjah Discovery"
+  }
+ ]
+}
