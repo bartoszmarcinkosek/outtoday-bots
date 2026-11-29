@@ -177,6 +177,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/al montazah/i, 'lm_p_al_montazah'],
   [/^abra creek crossing|dubai creek abra|abra (ride|crossing) (on|across) (the )?dubai creek/i, 'lm_p_abra_creek'],
   [/^kite beach\b(?! cent)/i, 'lm_p_kite_beach_dubai'],
+  [/^kite beach cent/i, 'lm_p_kite_beach_center'],  // Umm Al Quwain (zdjęcia Julii); miasto pilnuje photo_city
   [/^la mer\b|\bat la mer\b|la mer (beach|dubai)/i, 'lm_p_la_mer'],
   [/snoopy island/i, 'lm_p_snoopy_island'],
   [/\bdalma island\b|\bdelma island\b|^dalma\b/i, 'lm_p_dalma'],
@@ -593,6 +594,10 @@ const ONLY_IF = new Map<string, RegExp>([
   ['market-3', /^(?![\s\S]*night market)/i],
   ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
   ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],
+  // zdjęcia Julii o konkretnej treści
+  ['dinner-30', /seafood|calamari|fish|squid|fritto/i], ['dinner-31', /arab|leban|turkish|levant|manakish|manousheh|pide|mezze/i],
+  ['desert-33', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i],
+  ['happy_hour-30', /pool|beach|aperol|spritz|aperitivo|sunset|sundown/i],
   // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
   ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
   ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
@@ -686,7 +691,7 @@ const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
-const NIGHT = new Set(['nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
