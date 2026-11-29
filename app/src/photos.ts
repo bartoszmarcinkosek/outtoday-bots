@@ -975,6 +975,8 @@ export function photoPoolFor(item: Item): number[] {
     const n = item.rawTitle ?? item.title;
     const act = PLACE_ACTIVITY.find(([re]) => re.test(n));
     if (act) return (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n));
+    const typ = PLACE_TYPE.find(([re]) => re.test(n));
+    if (typ) return typ[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n));
     return [];
   }
   return photoPoolStrict(item);
@@ -999,6 +1001,56 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
   [/^(?!.*(hanging|dolphin|safari|adventure|fun|theme|water|aqua|national park|mountain|saqr))(.*\bpark\b|.*gardens?\b)/i, 'parks'],
   [/cycle track|bike trail|cycling/i, 'cycling'],
   [/royal stables|horse riding|equestrian/i, 'horseriding'],
+];
+
+// 29.11 (Bartosz: „Wariant 2”): miejsce bez prawdziwego zdjęcia dostaje OGÓLNY obraz rodzaju miejsca (fort, muzeum, souk, oaza…),
+// wybrane pliki, które nie udają konkretnego budynku. Nazwy jeszcze niewygenerowane (kolejka Canvy) zadziałają same po imporcie.
+const PLACE_TYPE: [RegExp, string[]][] = [
+  [/flag fort|hisn khor ?fakkan|dibba al hisn fort/i, ['fort-2', 'fort-3']],
+  [/sharjah maritime museum/i, ['maritime_museum-1', 'museums-4']],
+  [/coffee museum/i, ['coffee-1']],
+  [/sharjah archaeology museum|masfout museum|manama museum|crossroads of civilizations|rak nature's treasures|al qasimia school/i, ['museums-1', 'museums-4']],
+  [/sharjah science museum|sharjah discovery centre/i, ['science-1', 'kids-3']],
+  [/dewa sustainability/i, ['science-1']],
+  [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
+  [/carpet souk|^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|mina zayed markets|souk qaryat al beri/i, ['souk-1', 'souk-2']],
+  [/ripe market/i, ['market-3']],
+  [/al jimi oasis|masfout oasis|al dhaid oasis/i, ['oasis-1', 'farm-1']],
+  [/moon lake/i, ['lakes-1']],
+  [/al waraa lake|muzaira'a dam|lake dibba|kalba dam|al hefaiyah lake|rafisah dam/i, ['dam-1']],
+  [/shimal archaeological/i, ['ruins-1']],
+  [/uaq ghost village|abandoned masjid dibba|bait mohammed bin khalifa|bait sheikh saeed|al aqah heritage village/i, ['heritage-1']],
+  [/bin sultan mosque/i, ['mosque-1']],
+  [/boat tour|abra in ras al khaimah/i, ['boat-1', 'boat-2']],
+  [/sunset desert safari|platinum heritage/i, ['daytrips-2', 'daytrips-3']],
+  [/sharjah safari/i, ['zoo-1']],
+  [/kalba corniche|fujairah sea view|al khor waterfront/i, ['beaches-2']],
+  [/musical road/i, ['daytrips-1']],
+  [/sharia rest area/i, ['restarea-1']],
+  [/wadi dahir/i, ['hotspring-1']],
+  [/orange wheels/i, ['kids-1', 'kids-2', 'kids-4']],
+  [/fujairah adventure park/i, ['ropes-1']],
+  [/kidzania/i, ['kidzania-1']],
+  [/madame tussauds/i, ['waxmuseum-1']],
+  [/museum of illusions/i, ['illusions-1']],
+  [/teamlab/i, ['immersive-1', 'immersive-2']],
+  [/pixoul|gaming/i, ['gaming-1']],
+  [/rolldxb|roller/i, ['rollerskate-1']],
+  [/real madrid world/i, ['attractions-1', 'attractions-2']],
+  [/al ain adventure/i, ['surfpark-1']],
+  [/al ain raceway/i, ['karting-1']],
+  [/falcon hospital/i, ['falcon-1']],
+  [/cat cafe/i, ['catcafe-1']],
+  [/bookends|house of wisdom/i, ['books-3', 'books-4']],
+  [/co chocolat|mirzam/i, ['cooking-1']],
+  [/courtyard playhouse/i, ['theatre-1', 'theatre-2']],
+  [/time out market/i, ['foodhall-1']],
+  [/reem flora|flower market/i, ['flowermarket-1']],
+  [/ajman dhow yard/i, ['dhowyard-1']],
+  [/ajman murals/i, ['murals-1']],
+  [/san enertech farm/i, ['cropfarm-1']],
+  [/masaar track/i, ['cycling-1']],
+  [/dolphin park/i, ['dolphin-1', 'dolphin-2']],
 ];
 
 function photoPoolStrict(item: Item): number[] {

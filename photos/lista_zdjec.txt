@@ -1,3 +1,20 @@
+401 | oasis-1 | Date palm oasis in the UAE: tall date palms, a narrow falaj water channel along a shaded mud-brick path, dappled sunlight, Hajar mountains faint in the background, no people, real-looking photo, no text.
+400 | dam-1 | Mountain dam lake in the Hajar mountains of the UAE: calm green water held by a concrete dam wall, rocky brown peaks, a few families on the shore, clear sky, real-looking photo, no text.
+399 | maritime_museum-1 | Maritime heritage museum hall in the UAE: wooden dhow models, pearl diving tools, old fishing nets and ropes in glass cases, warm light, visitors from behind, real-looking photo, no text.
+398 | coffee-1 | Arabic coffee heritage display in a traditional UAE museum room: brass dallah coffee pots, small finjan cups, roasting pans and coffee beans on old wooden shelves, warm light, no people, no text.
+397 | kidzania-1 | Indoor children's role-play mini city: kids in small firefighter and pilot uniforms playing in a kid-sized street with little shops, bright indoor lights, real-looking photo, no logos, no text.
+396 | illusions-1 | Museum of optical illusions: a family in a tilted ‘anti-gravity’ room and a mirror infinity corridor, playful bright lighting, real-looking photo, no logos, no text.
+395 | waxmuseum-1 | Wax museum hall: lifelike wax figures of anonymous invented people (no real or famous person), visitors taking selfies with them, dramatic spotlights, no logos, no text.
+394 | falcon-1 | Veterinary clinic for falcons in the UAE: a hooded falcon on a padded perch, a vet in a white coat examining its wing, rows of falcons on perches behind, clean bright room, no text.
+393 | catcafe-1 | Cosy cat café in Dubai: several cats lounging on shelves and cushions, guests with coffee on low sofas, warm daylight, real-looking photo, no logos, no text.
+392 | gaming-1 | Gaming lounge in the UAE: young people at gaming PCs and consoles with RGB lighting, headsets, dark room with neon accents, faces not identifiable, no logos, no text on screens.
+391 | rollerskate-1 | Indoor roller skating rink in Dubai: people skating on a smooth wooden floor under colourful disco lights, families and teens, real-looking photo, no logos, no text.
+390 | foodhall-1 | Modern food hall in Dubai: long communal tables, many food counters with chefs cooking, warm lighting, people eating, big windows with a hint of the city, no logos, no readable text.
+389 | flowermarket-1 | Flower market in the UAE: buckets of roses, lilies and orchids, florists making bouquets, bright stalls, shoppers, real-looking photo, no text, no logos.
+388 | dhowyard-1 | Traditional dhow boatyard in the UAE: a large wooden dhow hull under construction on the shore, timber ribs, carpenters working, sea and palm trees behind, golden light, no text.
+387 | murals-1 | Colourful street art murals on low buildings in a quiet UAE town street: large painted walls with patterns and desert animals (no letters), palm tree, sunny day, no text.
+386 | hotspring-1 | Natural warm sulphur spring pool in a rocky wadi in the Hajar mountains of the UAE: small turquoise-green pools among rocks, palms, steam faint in morning light, no people, no text.
+385 | restarea-1 | Mountain rest area in the Hajar mountains of the UAE: shaded seating, palm trees and a small car park on a scenic mountain road, rugged brown peaks, families resting, no text.
 384 | lightfest-1 | Outdoor light art festival at night in Sharjah: glowing illuminated installations and light sculptures in a desert-edge plaza, families walking between them, real-looking photo, no readable text, no logos
 383 | darts-1 | Darts night in a pub in Dubai: a dartboard on a wooden wall with darts in it, people at the oche with soft drinks, warm light, real-looking photo, no readable text, no logos
 382 | fireworks-1 | Fireworks over the sea in the UAE at night, families watching from a beach promenade with palm trees, no champagne, no alcohol, real-looking photo, no text, no logos
