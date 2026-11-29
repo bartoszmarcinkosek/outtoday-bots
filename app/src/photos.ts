@@ -970,9 +970,15 @@ export function photoPoolFor(item: Item): number[] {
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
   if (item.kind === 'place') {
-    const own = photoPoolStrict(item);
-    if (own.length) return own;
     const n = item.rawTitle ?? item.title;
+    const own = photoPoolStrict(item);
+    // ręcznie wybrany rodzaj (PLACE_TYPE) wygrywa z ogólną pulą kategorii (Orange Wheels dostawała taniec) – nie z prawdziwym zdjęciem (lm_*)
+    const typ0 = PLACE_TYPE.find(([re]) => re.test(n));
+    if (typ0 && !own.some((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'))) {
+      const tp = typ0[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n, true));
+      if (tp.length) return tp;
+    }
+    if (own.length) return own;
     const act = PLACE_ACTIVITY.find(([re]) => re.test(n));
     const ap = act ? (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n)) : [];
     if (ap.length) return ap;
