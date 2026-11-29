@@ -615,7 +615,8 @@ const ONLY_IF = new Map<string, RegExp>([
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
   ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
   ['ladies_night-6', /^(?![\s\S]*(pool|beach|ladies'? day))/i],  // wieczorny dach z panoramą nie dla dziennych ladies day przy basenie
-  ['fitness-1', /^(?![\s\S]*(\bindoor\b|\bpark\b|warqa))/i],  // trening nad morzem – nie dla parku w mieście (Al Warqa'a, Bartosz 29.11) ['fitness-2', /^(?![\s\S]*(\bindoor\b|\bpark\b))/i],
+  ['fitness-1', /^(?![\s\S]*(\bindoor\b|\bpark\b|warqa))/i],
+  ['fitness-2', /^(?![\s\S]*(\bindoor\b|\bpark\b|warqa))/i],  // treningi nad morzem – nie dla parku w mieście (Al Warqa'a, Bartosz 29.11)
   ...['staycation-1', 'staycation-2', 'staycation-5'].map((n) => [n, /^(?![\s\S]*(urban|city getaway|downtown))/i] as [string, RegExp]),  // widok na morze nie dla hotelu w centrum
   ['boardgames-1', /^(?![\s\S]*chess)/i], ['boardgames-2', /^(?![\s\S]*chess)/i],
   // 29.11 (Bartosz): plaże z AI wyglądające na Karaiby/Florydę/Morze Śródziemne – to nie ZEA; zdjęcie obrócone o 90°
