@@ -1,0 +1,26 @@
+# 29.11.2026 kontrola linków (bot fill_links + ręczne propozycje)
+bab6e402|https://www.louvreabudhabi.ae/en/explore/a-board-game-adventure|board game,adventure
+b5d626d9|https://manarmall.com/whats-on/events/rak-eats-festival/|rak eats,festival
+e1400cc7|https://publicprograms.nyuad.nyu.edu/en/the-arts-center/events/2026/december/youssou-ndour.html|youssou,etoile
+372bca9a|https://www.adnec.ae/en|rakish
+3cf05b0e|https://publicprograms.nyuad.nyu.edu/en/the-arts-center/events/2027/june/face-aux-murs-cie-hors-surface.html|face aux murs,hors surface
+92b11cd2|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|living legacies
+5812b219|https://thebeachhoteluaq.com/lumi-beach-umm-al-quwain/|sunkssd,national holiday,festival
+2e95a3a1|https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/New-Year-Gala-Dinner.html|new year,gala
+ec1ad952|https://www.mancity.com/football-programs/uae/abu-dhabi-cup-2027/|abu dhabi cup,2027
+68501f40|https://www.afrobianofest.com/|afrobiano,december,yas
+68501f40|https://abudhabiculture.ae/en/events/afrobianofest|afrobiano,december
+68501f40|https://visitabudhabi.ae/en/events/afrobiano-fest|afrobiano,december
+78ea2ef1|https://ontrack.vip|on track,season finale,abu dhabi
+fa329d81|https://www.worldfutureenergysummit.com/|2027,january,world future energy
+5c2503b0|https://alhosnfestival.ae/|2027,january,al hosn
+5c2503b0|https://visitabudhabi.ae/en/events/al-hosn-festival|2027,al hosn
+482f6ab8|https://marjan.ae/|eid al etihad,weekend
+afb4a063|https://running.life/en/event/hili-archaeological-park-race-run|hili,2026,december
+dc92c33b|https://www.wam.ae/en/article/bmwu9j8-fujairah-international-arabian-horse-championship|fujairah,arabian horse,2026
+dc92c33b|https://www.wam.ae/en/article/c1qanen-emirates-arabian-horse-society-approves-2026-2027|fujairah,december
+e8f9564b|https://www.wam.ae/en/article/bmv1ysk-fujairah-dressage-championship-features-riders|dressage,fujairah
+92dbae1c|https://www.wam.ae/en/article/bmrhd37-ras-khaimah-night-market-kicks-off|night market,2026
+8595aa44|https://www.gov.pl/web/uae/polish-community-picnic-in-dubai-with-the-participation-of-the-fraza-language-centre-and-the-embassy|picnic,2026,barsha
+a0a5a504|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/eid-al-etihad-al-khawaneej-last-exit|khawaneej,last exit,2026
+c6dfdbe5|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/toda-arabic-music-night|arabic music night,toda,december
