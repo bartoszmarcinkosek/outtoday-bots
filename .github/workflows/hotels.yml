@@ -1,6 +1,10 @@
 name: Hotel offers (all UAE)
 
 on:
+  # Bartosz 30.11.2026 („zgoda”): utrzymujemy ~350 hoteli skanem raz w miesiącu (bez płatnego wyszukiwania nowych hoteli);
+  # bot czyta tylko strony, które się zmieniły – ok. 3–5 USD/mies. 3. dnia miesiąca 03:13 Dubaj.
+  schedule:
+    - cron: "13 23 2 * *"
   workflow_dispatch:
     inputs:
       allow_search:
@@ -65,7 +69,7 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IN_MODE: ${{ inputs.mode }}
           IN_CITY: ${{ inputs.city }}
-          IN_LIMIT: ${{ inputs.limit || '40' }}
+          IN_LIMIT: ${{ inputs.limit || '400' }}
           IN_DRY: ${{ inputs.dry_run }}
           IN_FORCE: ${{ inputs.force }}
           IN_VENUES: ${{ inputs.venues }}
