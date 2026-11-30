@@ -1,0 +1,48 @@
+name: Board places (tourism boards -> places)
+
+# Bartosz 30.11.2026: brakujące miejsca z list urzędów turystyki dodaje bot (bot/board_places.py), co tydzień po pomiarze pokrycia.
+# Każdy przebieg kończy bramka jakości (qa-after-bots.yml). Koszt ok. 0,005–0,01 USD za miejsce.
+on:
+  workflow_run:
+    workflows: ["Pokrycie bazy (listy wzorcowe)"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      limit:
+        type: string
+        default: "80"
+      dry_run:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: board-places
+  cancel-in-progress: false
+
+jobs:
+  b:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Miejsca
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          IN_LIMIT: ${{ inputs.limit || '80' }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--limit "$IN_LIMIT"); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python bot/board_places.py "${ARGS[@]}"

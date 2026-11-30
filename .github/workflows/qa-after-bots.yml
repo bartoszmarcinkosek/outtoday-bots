@@ -17,6 +17,7 @@ on:
       - "Nightly check (free, no AI)"
       - "Fill descriptions"
       - "Opening hours table (Open now)"
+      - "Board places (tourism boards -> places)"
     types: [completed]
   workflow_dispatch:
     inputs:
