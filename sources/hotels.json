@@ -40,6 +40,16 @@
   "url": "https://www.hyatt.com/en-US/hotel/united-arab-emirates/andaz-capital-gate-abu-dhabi/abdcc"
  },
  {
+  "name": "Bab Al Nojoum Hudayriyat",
+  "city": "Abu Dhabi",
+  "url": "https://www.hudayriyatisland.ae/en/stay"
+ },
+ {
+  "name": "Bab Al Nojoum Hudayriyat Villas",
+  "city": "Abu Dhabi",
+  "url": "https://www.babalnojoum.com/en/destinations/hudayriyat"
+ },
+ {
   "name": "Bab Al Qasr Hotel & Residences",
   "city": "Abu Dhabi",
   "url": "https://www.babalqasr.com"
@@ -85,6 +95,11 @@
   "url": "https://cornichehotelabudhabi.com/dining-facilities"
  },
  {
+  "name": "Corniche Hotel Abu Dhabi",
+  "city": "Abu Dhabi",
+  "url": "https://cornichehotelauh.com/"
+ },
+ {
   "name": "Courtyard by Marriott World Trade Center, Abu Dhabi",
   "city": "Abu Dhabi",
   "url": "https://www.marriott.com/en-us/hotels/auhcy-courtyard-world-trade-center-abu-dhabi/overview/"
@@ -110,6 +125,11 @@
   "url": "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr.html"
  },
  {
+  "name": "Fairway, Yas World Resort (Vignette Collection by IHG)",
+  "city": "Abu Dhabi",
+  "url": "https://www.ihg.com/vignettecollection/hotels/gb/en/abu-dhabi/auhyi/hoteldetail"
+ },
+ {
   "name": "Four Seasons Hotel Abu Dhabi at Al Maryah Island",
   "city": "Abu Dhabi",
   "url": "https://www.fourseasons.com/abudhabi/"
@@ -128,6 +148,11 @@
   "name": "Hala Arjaan by Rotana",
   "city": "Abu Dhabi",
   "url": "https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/abudhabi/halaarjaanbyrotana"
+ },
+ {
+  "name": "Haven, Yas World Resort (Vignette Collection by IHG)",
+  "city": "Abu Dhabi",
+  "url": "https://www.ihg.com/vignettecollection/hotels/us/en/abu-dhabi/auhis/hoteldetail"
  },
  {
   "name": "Hawthorn Suites by Wyndham Abu Dhabi City Center",
@@ -208,6 +233,11 @@
   "name": "Millennium Downtown Abu Dhabi",
   "city": "Abu Dhabi",
   "url": "https://www.millenniumhotels.com/en/abu-dhabi/millennium-downtown-abu-dhabi/"
+ },
+ {
+  "name": "Olympia Resort Abu Dhabi",
+  "city": "Abu Dhabi",
+  "url": "https://www.olympia-resort.com/en"
  },
  {
   "name": "Park Arjaan by Rotana",
@@ -295,6 +325,11 @@
   "url": "https://sofitel.accor.com/en/hotels/7507.html"
  },
  {
+  "name": "Southern Sun Abu Dhabi",
+  "city": "Abu Dhabi",
+  "url": "https://www.southernsun.com/southern-sun-abu-dhabi"
+ },
+ {
   "name": "TRYP by Wyndham Abu Dhabi City Center",
   "city": "Abu Dhabi",
   "url": "https://www.wyndhamhotels.com/tryp/abu-dhabi-united-arab-emirates/tryp-by-wyndham-abu-dhabi"
@@ -325,9 +360,19 @@
   "url": "https://www.ihg.com/vignettecollection/hotels/us/en/abu-dhabi/auhyi/hoteldetail"
  },
  {
+  "name": "Vignette Collection Horizon, Yas World Resort by IHG",
+  "city": "Abu Dhabi",
+  "url": "https://www.ihg.com/spnd/hotels/us/en/abu-dhabi/auhay/hoteldetail/dining"
+ },
+ {
   "name": "Vignette Collection Pulse, Yas World Resort",
   "city": "Abu Dhabi",
   "url": "https://www.ihg.com/vignettecollection/hotels/us/en/abu-dhabi/auhsy/hoteldetail"
+ },
+ {
+  "name": "Vista, Yas World Resort (Vignette Collection by IHG)",
+  "city": "Abu Dhabi",
+  "url": "https://www.ihg.com/vignettecollection/hotels/gb/en/abu-dhabi/auhby/hoteldetail"
  },
  {
   "name": "Yas Plaza Bay by IHG (Amerigos Saturday Mexican brunch)",
@@ -338,6 +383,11 @@
   "name": "Yas Plaza Marina by IHG (Y Bar Thursday Ladies Night)",
   "city": "Abu Dhabi",
   "url": "https://www.ihg.com/spnd/hotels/us/en/abu-dhabi/auhay/hoteldetail"
+ },
+ {
+  "name": "Yas World Resort by IHG (Vignette Collection Pulse and Fairway)",
+  "city": "Abu Dhabi",
+  "url": "https://www.yasworldresort.com/"
  },
  {
   "name": "Zaya Nurai Island Resort",
