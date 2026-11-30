@@ -1,6 +1,17 @@
 # Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze
 
 ## 2026-11-30
+places | Abu Dhabi | wzorzec 24 | mamy 19 | 79%
+places | Ajman | wzorzec 23 | mamy 22 | 96%
+places | Al Ain | wzorzec 6 | mamy 6 | 100%
+places | Dubai | wzorzec 4 | mamy 1 | 25%
+places | Ras Al Khaimah | wzorzec 18 | mamy 17 | 94%
+places | Sharjah | wzorzec 91 | mamy 80 | 88%
+events (Platinumlist) | Abu Dhabi | wzorzec 104 | mamy 88 | 85%
+events (Platinumlist) | Dubai | wzorzec 337 | mamy 232 | 69%
+events (Platinumlist) | Sharjah | wzorzec 22 | mamy 15 | 68%
+
+## 2026-11-30
 places | Abu Dhabi | wzorzec 4 | mamy 4 | 100%
 places | Ajman | wzorzec 23 | mamy 12 | 52%
 places | Al Ain | wzorzec 7 | mamy 6 | 86%
