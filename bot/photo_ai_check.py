@@ -33,8 +33,11 @@ Answer BAD only when a person looking at the card would say "this is not that":
 - wrong cuisine (steak for sushi night, sushi for Italian night);
 - men or couples on a ladies-only item; alcohol on a card in Sharjah; children's play area for an adults' event;
 - text, logos or obviously distorted picture.
-When unsure, answer OK (an icon is used only for clearly wrong photos).
-Reply with JSON only: {"verdict": "OK" or "BAD", "shows": "<what the photo shows, max 12 words>", "reason": "<max 15 words, empty when OK>"}"""
+Answer WEAK when the picture fits the card but is a poor picture a user would not want to see (decision of the owner 30.11.2026):
+too dark or muddy to see the subject, mostly empty (sky, water, bare ground, reeds), hazy/washed out, badly cropped, the subject tiny or cut off,
+or a real photo that shows the wrong part of the place (towers at night for a park, a pier for a beach, a parking lot for a venue).
+A plain but clear and pleasant picture is OK, not WEAK. When unsure, answer OK (an icon is used only for clearly wrong photos).
+Reply with JSON only: {"verdict": "OK", "BAD" or "WEAK", "shows": "<what the photo shows, max 12 words>", "reason": "<max 15 words, empty when OK>"}"""
 
 
 def sb(table, ids, cols):
@@ -93,11 +96,15 @@ def main():
         except Exception as e:
             print(f"PX|ERR|{c['id']}|{e}")
             continue
-        verdict = "BAD" if str(v.get("verdict", "")).upper() == "BAD" else "OK"
+        verdict = str(v.get("verdict", "")).upper()
+        verdict = verdict if verdict in ("BAD", "WEAK") else "OK"
         state[c["id"]] = {"photo": c["photo"], "verdict": verdict, "date": today}
         print(f"PX|{verdict}|{c['kind']}|{c['id']}|{c['photo']}|{c['title'][:60]}|{v.get('shows', '')}|{v.get('reason', '')}")
         if verdict == "BAD":
             bad.append((c, v))
+        if verdict == "WEAK":  # słabe zdjęcie: niczego nie wyłącza, trafia na listę do wymiany
+            with open(ISSUES, "a", encoding="utf-8") as f:
+                f.write(f"{today} | {c['kind']} | {c['id']} | {c['title']} | got {c['photo']} | AI WEAK: {v.get('reason', '')}\n")
     json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
     if len(bad) > MAX_OFF:
         print(f"PX|HOLD|{len(bad)} złych w jednym przebiegu – nic nie wyłączam, do ręcznego przeglądu")

@@ -1,0 +1,103 @@
+"""Porównanie kart ze stroną źródłową – wydarzenia i miejsca (oferty robi nocne porównanie ofert). Decyzja właściciela 30.11.2026.
+Każda karta raz na 7 dni (stan: audit/source_checked.json), do MAX_ITEMS na noc, najdłużej niesprawdzane najpierw.
+Niczego nie zmienia: sprzeczności dopisuje do audit/content_issues.txt jako `open` (pole „src:<pole>”), nocna kontrola potwierdza je i poprawia."""
+import concurrent.futures as cf
+import datetime as dt
+import json
+import os
+import re
+
+import requests
+import anthropic
+
+import cachefix  # noqa: F401
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
+MAX_ITEMS = int(os.environ.get("MAX_ITEMS") or 300)
+STATE = os.path.join(ROOT, "audit/source_checked.json")
+ISSUES = os.path.join(ROOT, "audit/content_issues.txt")
+NOW = dt.datetime.utcnow() + dt.timedelta(hours=4)
+TODAY = NOW.date().isoformat()
+URL, KEY = os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip()
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36", "Accept-Language": "en"}
+SOCIAL = ("instagram.com", "facebook.com", "tiktok.com", "wa.me", "linkedin.com", "x.com", "twitter.com", "youtube.com")
+
+RULES = f"""You compare one card of OutToday (an app with events and places in the UAE) with the text of its official source page. Today is {TODAY}.
+Report ONLY contradictions that the page text PROVES, with a short exact quote:
+- the event is cancelled, postponed or sold out for good; the place is closed (permanently, or "until further notice", or for renovation);
+- the page gives a different date, start time, price or venue than the card;
+- the page is clearly about a different event/place, or about a past edition (an earlier year) only.
+Do NOT report: details the page simply does not mention, pages that are empty/blocked/generic home pages, small wording differences,
+a price on the card that is one of several prices on the page, times that fit inside the page's times, missing year on the page.
+Reply with JSON only: {{"issues": [{{"field": "date|time|price|venue|status|other", "problem": "<max 22 words>", "quote": "<exact words from the page, max 15 words>"}}]}} — empty list when nothing is proven."""
+
+
+def sb(table, params):
+    out, off = [], 0
+    while True:
+        r = requests.get(f"{URL}/rest/v1/{table}", headers={"apikey": KEY, "Authorization": f"Bearer {KEY}"}, timeout=60, params={**params, "limit": "1000", "offset": str(off)})
+        r.raise_for_status()
+        rows = r.json()
+        out += rows
+        if len(rows) < 1000:
+            return out
+        off += 1000
+
+
+def page(u):
+    try:
+        r = requests.get(u, headers=UA, timeout=25)
+        if r.status_code != 200:
+            return ""
+        t = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", r.text)
+        return re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", t))[:8000]
+    except Exception:
+        return ""
+
+
+def main():
+    ev = sb("events", {"select": "id,title,venue,city,start_date,end_date,start_time,end_time,price_text,is_free,official_url", "status": "eq.approved",
+                       "or": f"(end_date.gte.{TODAY},and(end_date.is.null,start_date.gte.{TODAY}))"})
+    pl = sb("places", {"select": "id,name,area,city,price_text,is_free,hours_text,official_url", "status": "eq.approved"})
+    items = [("event", x) for x in ev] + [("place", x) for x in pl]
+    items = [(k, x) for k, x in items if str(x.get("official_url") or "").startswith("http") and not any(s in x["official_url"] for s in SOCIAL)]
+    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
+    week = (NOW.date() - dt.timedelta(days=7)).isoformat()
+    todo = sorted([(k, x) for k, x in items if state.get(x["id"], "") < week], key=lambda t: state.get(t[1]["id"], ""))[:MAX_ITEMS]
+    print(f"SV|cards with page {len(items)} | to check tonight {len(todo)}")
+    with cf.ThreadPoolExecutor(8) as ex:
+        pages = list(ex.map(lambda t: page(t[1]["official_url"]), todo))
+    client = anthropic.Anthropic()
+    found = n = 0
+    for (kind, x), txt in zip(todo, pages):
+        state[x["id"]] = TODAY
+        if len(txt) < 400:
+            continue  # strona pusta/zablokowana – martwe linki łapie kontrola linków
+        n += 1
+        card = {k: v for k, v in x.items() if v not in (None, "", []) and k != "id"}
+        try:
+            r = client.messages.create(model=MODEL, max_tokens=1200, system=RULES, messages=[{"role": "user", "content":
+                f"KIND: {kind}\nCARD: {json.dumps(card, ensure_ascii=False)}\n\nPAGE TEXT:\n{txt}"}])
+            t = "".join(getattr(b, "text", "") or "" for b in r.content if getattr(b, "type", "") == "text")
+            iss = json.JSONDecoder().raw_decode(t[t.index("{"):])[0].get("issues") or []
+        except SystemExit:
+            raise
+        except Exception as e:
+            print(f"SV|ERR|{x['id']}|{type(e).__name__}")
+            continue
+        title = str(x.get("title") or x.get("name") or "").replace("|", "/")
+        for it in iss:
+            q = str(it.get("quote") or "")
+            if len(q) < 6 or q.lower()[:25] not in txt.lower():
+                continue  # cytat musi naprawdę być na stronie
+            found += 1
+            line = f"{TODAY} | {kind} | {x['id']} | {title} | src:{it.get('field', '')} | {str(it.get('problem', '')).replace('|', '/')} [strona: „{q.replace('|', '/')}”] | open"
+            print("SV|ISSUE|" + line[:300])
+            with open(ISSUES, "a", encoding="utf-8") as f:
+                f.write(line + "\n")
+    json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    print(f"SV|SUMMARY|read {n} pages|issues {found}")
+
+
+main()

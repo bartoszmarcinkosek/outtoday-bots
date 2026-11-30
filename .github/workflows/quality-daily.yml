@@ -1,0 +1,48 @@
+name: Quality daily (linki, duplikaty, daty, pinezki, źródła)
+
+# Decyzja właściciela 30.11.2026 („wszystkie 6”). Część darmowa (bez AI): linki, duplikaty, oferty po terminie, pinezki poza emiratem.
+# Część AI: porównanie wydarzeń i miejsc ze stroną źródłową (300 kart na noc, każda karta raz na tydzień, ok. 0,10 USD za noc).
+# Nic nie zmienia w danych – raport: audit/quality_report.txt, sprzeczności ze źródłem: audit/content_issues.txt (open).
+on:
+  schedule:
+    - cron: "30 21 * * *"   # 01:30 Dubaj
+  workflow_dispatch:
+    inputs:
+      max:
+        type: string
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency: quality-daily
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - name: Darmowa kontrola
+        run: |
+          { echo "# Raport jakości $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') (Dubaj) – nadpisywany co noc"; 
+            python bot/linkcheck.py | grep -E "^(LK|LA)\|" || true;
+            python bot/diag_dupes2.py | grep -E "^D[1239]\|" || true;
+            python bot/quality_free.py | grep -E "^QF\|" || true; } > audit/quality_report.txt
+          grep -cE "^LK\|" audit/quality_report.txt || true
+      - name: Porównanie ze źródłem (AI)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MAX_ITEMS: ${{ inputs.max || '300' }}
+        run: python bot/source_verify.py
+      - if: always()
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/quality_report.txt audit/source_checked.json audit/content_issues.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
