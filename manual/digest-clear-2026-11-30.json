@@ -1,0 +1,98 @@
+{
+ "note": "30.11 – e-mail dzienny wyczyszczony: Claude zatwierdza gotowe, odrzuca ogólne spotkania towarzyskie i pozycje tylko z agregatora, przyjmuje zmiany linków z dowodem; zmiany godzin bez dowodu pominięte (sprawdzi porównanie ze źródłem). 11 kart świątecznych czeka na sprawdzenie 4.12.",
+ "approve_event_ids": [
+  "67c3658d-1d40-4b0b-abb7-23f167ad2721",
+  "68b06b41-5f61-4e3c-b861-0d8d7cdda3ef",
+  "9e4dd414-b117-4220-a886-3cef7b311d55",
+  "29fc458b-c4c6-4c05-a351-451309e94f8a",
+  "bcec95a1-fb24-4862-97ea-10cbf0c83798",
+  "352a2930-dfc4-4640-890f-72238d13f307",
+  "78ea2ef1-b073-430f-b928-535369a92e7e",
+  "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+  "0d699ba4-f756-4c34-aa39-5b469006b364",
+  "c739af8a-7ac9-45ab-bae3-b8f4691f5738",
+  "79b72393-60c4-4242-a5b5-d821c01906f5",
+  "97475181-92a9-43f3-b7a7-a0daf17831b1",
+  "ec1ad952-dfdb-426f-afa0-1918a2935893",
+  "b72e87b2-7712-468f-ac36-86974311a226",
+  "2b11a568-c7a0-49b9-b48a-5f2eb1daa670",
+  "78cddc2e-4f55-4eaf-a22d-efb3c111149f",
+  "ce8ac4dc-191e-4bb8-9c5f-9fc0b5927901",
+  "b4366b20-06ba-4160-84d4-23d312c50d12",
+  {
+   "id": "0f92d1f6-dc18-4a0b-b0b1-d2352b605ac6",
+   "set": {
+    "venue": "Bluewaters Island"
+   }
+  },
+  "57e51a4e-02d3-4bf8-91eb-b2690bdaa8e4",
+  {
+   "id": "ab02b3d6-f335-4ed6-839e-f9b2b3219208",
+   "set": {
+    "venue": "Bassam Freiha Art Foundation, Saadiyat"
+   }
+  },
+  "2d70acdf-c447-4465-88fe-9e28a5777215",
+  "256a38dd-e8c8-4e1b-a390-9760fa597e8e",
+  "72134dab-cd49-470d-ad35-749e69034782",
+  "5f6e7ace-0cf5-4f29-b444-9c2536c40082",
+  "bced8fd3-3556-4f91-b70f-8e12b6a0c907",
+  "611ce6c0-83bd-4ad9-9730-9bbbdf256a5b",
+  "48c63c4a-b49a-4c18-ad37-ac58de3931c6",
+  "3dd325df-8d71-4e38-abf3-31ee4b7fb9fe",
+  "af190a93-1540-4dd7-87f2-5f2f9cf28ccb",
+  "3484d44c-9504-44db-b2cf-95d9efe91a11",
+  {
+   "id": "4d1590dc-fa4b-4cd3-96bf-652763fc8d97",
+   "set": {
+    "venue": "Bassam Freiha Art Foundation, Saadiyat"
+   }
+  },
+  "8bc441c9-8475-4f43-a3ad-d0549eee2b3d",
+  {
+   "id": "8e23052b-42ee-4d0c-9c17-26038f08b803",
+   "set": {
+    "venue": "Khorfakkan"
+   }
+  },
+  "65d012b6-f493-4a2c-b99d-3d12e850d5ac",
+  "a1fe7596-04ee-4e4a-9007-e3d113ed9913"
+ ],
+ "reject_event_ids": [
+  "b0418359-f2da-4c18-887e-efb6f4f2d426",
+  "7c88824b-dc7c-4d84-98ef-b242b4b40a89",
+  "4042cbd0-8104-4a9d-83e6-94c45f4f2b3c",
+  "372bca9a-9602-422b-8afa-6f426b239195",
+  "6c91b1b0-6d3f-49d4-872d-8d29d4d1d11e"
+ ],
+ "accept_change_ids": [
+  "687aef2d-9cb7-4674-9095-91b53c3f70f1",
+  "5891a72e-6593-43dd-bfbc-228e36dbd176",
+  "ed4921b7-1c1c-4752-aa22-16ecac353bcd",
+  "ed091bf0-008b-45b1-b46e-ce9ce9438b24",
+  "a481de77-df0b-4c50-bd46-91d8678e2929",
+  "aed678b3-2a96-47d0-9252-be77730e6a46",
+  "53467a6f-53e1-433a-a3f9-ff8d2be4a022",
+  "81cfc350-66ca-4d54-8cfc-28e999565f73",
+  "8e0ca701-a656-43ca-a3a6-c16b0424b290",
+  "cd1f2842-655a-423d-9572-3ec39d57bbd0",
+  "da32cef8-0fd7-4914-8757-946960b3b09c",
+  "9b8a7e56-e029-43b1-9d88-db3307232e76",
+  "ca024e78-3e63-4717-8a21-c61ea156fdfa"
+ ],
+ "ignore_change_ids": [
+  "367690bd-7fe5-4681-8cc9-8a48ea74b12f",
+  "bf197c4d-f17a-4686-90d5-4aaf14994b22",
+  "98f0512a-a300-4df0-b34c-a28de338b4f3",
+  "b0ea30d6-08d7-4feb-bf98-3028876d7f5b",
+  "06197b2a-f5be-4e22-bbfa-380addba3c9d",
+  "d8691523-fcbe-45f0-8da8-37dc4e6f0176",
+  "24a3a842-e7fb-4e48-9fc3-0ec84339feb9",
+  "9db8c39c-c29a-4672-b9e9-97697ff2e576",
+  "09e4e0c5-429c-464e-9580-597b5d42fb84",
+  "82a2e1b8-0a6c-484b-b900-f2a54253fd7f",
+  "15ecd30e-b8b2-4032-915a-1215d47af706",
+  "f2d19ec2-0d3d-40f3-9616-b644fdf5f302",
+  "e4d9a2c8-e7c7-4e39-9ce7-59170a8f9a51"
+ ]
+}
