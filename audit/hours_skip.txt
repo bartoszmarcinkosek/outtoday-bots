@@ -138,3 +138,40 @@ f6427c77-4d34-4b56-b3ac-34efcf67f002 | Gooder Skatepark | bot: Official page sho
 59a7bcf3-2c15-48a9-b114-86e3c17249ab | Hili Fun City | bot: Only untrusted sites found; official sources conflict and hours are seasonal. | 2026-11-30
 e5e2e75a-ae07-4d56-ae38-90a9f75d30cf | Yas SkyDive Arena | bot: Official site shows no hours; third-party sources conflict. | 2026-11-30
 93932796-cf33-41cd-ab2e-cf1f84c219cb | Buhais Geology Park | bot: hours unclear, official site without text | 2026-11-30
+fd418970-2798-46d7-81a8-6126763a87eb | Shees Park | bot: Official Visit Sharjah page gives no hours; other sources conflict (8 PM to 11 P | 2026-11-30
+cdc7e56e-357d-4969-9a77-cc9466ffc1a2 | Al Barsha Pond Park | bot: Official Visit Dubai page shows no hours; third-party sources conflict | 2026-11-30
+9b68b624-9229-48de-88bb-ebdf71f1af3e | Meydan Golf (The Track) | bot: Official site not retrieved; third-party sources conflict on hours | 2026-11-30
+f89c0c60-0d82-4889-9f66-fc043c0c2d4e | Al Majaz Waterfront | bot: Official or tourism sources give no hours; third-party sites conflict | 2026-11-30
+124e0e93-622f-4591-8d14-7061174c6fc8 | Masdar Park | bot: Sources conflict; official masdarcity.ae page not retrieved; masdar.ae hours are | 2026-11-30
+1b4873ac-c1a4-467a-9862-f87003301ced | Reem Central Park | bot: No official or tourism-authority source found; third-party sources conflict. | 2026-11-30
+791ff1ca-cf2e-4aec-b015-a2710a84fc9a | Khor Kalba Mangrove Centre | bot: Official sources give no hours; third-party sites conflict on Sunday. | 2026-11-30
+bd4b1ae8-7916-4e1c-9164-5332e8cc60ee | Al Qasba | bot: No official venue hours found; third-party sources conflict. | 2026-11-30
+48650433-0c3e-4ebc-83b8-0ca52867957f | Yas Marina Circuit driving experience | bot: Official site says driving experiences are schedule-based, not regular daily hou | 2026-11-30
+b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f | Fujairah Adventure Park | bot: Official site and tourism sources give conflicting hours. | 2026-11-30
+81c2d09e-95f8-4625-b9f6-ac476fa79584 | XLine Dubai Marina | bot: Official XDubai pages conflict on XLine hours; cannot confirm. | 2026-11-30
+b641d552-df4b-4820-8eaf-efd6efc4fee1 | Quranic Park | bot: Official site not verified; only trusted source is outdated and conflicts with o | 2026-11-30
+7d276953-3e82-49d9-aa8f-5a0747eba1bc | Spice Souk | bot: Official Visit Dubai page not retrieved; third-party hours conflict | 2026-11-30
+df83436b-c3ca-4952-a105-75f2ca95579d | Souk Al Bahar | bot: Official site lists conflicting Friday and Sunday mall hours. | 2026-11-30
+740c16bf-5dc4-48ca-9672-aff45a7cd73d | Waterfront Market | bot: Official pages conflict on Friday closure times; sections have differing hours. | 2026-11-30
+7b9d5eb7-b579-4cef-a795-7e3f384e16ce | Al Qawasim Corniche | bot: Official site gives no regular hours; only third-party sources. | 2026-11-30
+69812193-e697-4b05-8302-3faccf737d20 | Al Khor Waterfront | bot: No official or tourism-authority source with hours; only aggregator sites found | 2026-11-30
+66abb49d-fe05-45e5-a392-a3b162b37810 | Souq Al Qattara | bot: Official sources conflict: 9:00–20:00 daily vs seasonal split hours. | 2026-11-30
+1b69373d-beb0-41c2-bd1f-8c74cd5a877b | Masafi Friday Market | bot: Official Fujairah sources conflict on hours (8am–10pm vs 7am–11pm). | 2026-11-30
+315af5c4-0c5c-4125-b9cc-61077a819015 | Al Safia Park | bot: No official Ajman or park source found; sources conflict (10:00–22:00 vs 24 hour | 2026-11-30
+68639982-c1a6-43be-a2fc-dc4be41e4bf3 | Al Labsah Camel Racetrack | bot: No official or tourism-authority hours found; sources conflict and track is seas | 2026-11-30
+109cdc74-cc89-4a7e-b2b9-97cfbebfa162 | Ain Al Madhab Gardens | bot: No official or tourism-authority source; third-party hours conflict | 2026-11-30
+6cbc99d5-6655-431b-9376-124826d5528e | Kalba Corniche | bot: Official Visit Sharjah page publishes no hours; third-party sources conflict. | 2026-11-30
+64a7dfc3-7295-4325-95f9-02a4d049063f | Kalba Hanging Gardens | bot: Official Visit Sharjah hours not seen; third-party sources conflict. | 2026-11-30
+8adde3f6-2757-47a6-9421-bea2c79216bb | Mangrove kayaking (Al Qawasim Corniche) | bot: Official page lists no hours; operator hours conflict and aren't official | 2026-11-30
+184f7149-e3e9-4cbd-af50-20d1bec7686f | Kuwaiti Souq | bot: Official-source hours conflict with other sources; Kuwaiti Souq not named. | 2026-11-30
+778d6fd6-0fb8-4ade-aac2-909a369241d4 | Central Souk (Blue Souk) | bot: Official Visit Sharjah page not retrieved; third-party sources conflict on hours | 2026-11-30
+b5b65fe1-65e2-49fe-af56-f0abe095650e | Al Hefaiyah Lake | bot: Official Visit Sharjah page gives no hours; blogs conflict (24 hours vs 4pm–1am) | 2026-11-30
+35bae0be-d310-4202-a375-3c16f3ef1244 | Al Qudra Cycle Track | bot: No official or tourism-authority source with hours found; only blogs and listing | 2026-11-30
+a7757508-8b2d-4a96-a267-60ce7710bec2 | Souq Sharia't Al Dhaid | bot: No official regular opening hours found in trusted sources | 2026-11-30
+7616215a-5a76-4a4e-b44f-8dad4d63fa0b | Sira Khorfakkan (Shark Island) | bot: Official Visit Sharjah page not retrieved; third-party sources conflict on hours | 2026-11-30
+3a6d2fe7-38a3-4f56-9d2a-e746da3535ed | Souk Sharq | bot: No official hours found; third-party listings conflict, so not guessing | 2026-11-30
+c7af6f85-8e66-40ac-92de-aab4fe2a6078 | Reem Flora Flower Market | bot: Official site shows no opening hours; only third-party listings found | 2026-11-30
+82b036c6-5506-4f9f-b2ed-e6baf924e722 | Khorfakkan Old Souq | bot: Only aggregator sites list hours, and they conflict; no official source found. | 2026-11-30
+b4195768-be79-40c4-8a52-18c686185475 | Al Waraa Lake (Masfut) | bot: No official hours found for Al Waraa Lake; only aggregators and unrelated Masfou | 2026-11-30
+eab671dc-9b60-486a-a0b3-f0164bf2bc1a | King Hamad Bin Isa Al Khalifa Park | bot: No official hours published; other hours refer to different Khalifa Park. | 2026-11-30
+f6427c77-4d34-4b56-b3ac-34efcf67f002 | Gooder Skatepark | bot: Official page shows no hours; only third-party sites list 11am–8pm. | 2026-11-30
