@@ -1,0 +1,39 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1fa4c672-df0d-4d16-b2d9-ca0fb4908c35",
+   "set": {
+    "description": "A beach-side food and live music event with culinary workshops, 50+ food spots and family activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "08fe5601-12ea-4cb1-8a99-79f6b1c1f98a",
+   "set": {
+    "description": "A Christmas-themed edition of Bar Du Port's Brunch de Folie on 20 December."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "set": {
+    "details": "Discounted drinks during the daily happy hour at the JBR venue."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f348f938-7e90-442d-bf6f-2e8a6ec58ef2",
+   "set": {
+    "venue": "Lock, Stock & Barrel, Business Bay"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9a713394-b3f1-44aa-b6c1-1ab66e8df3fc",
+   "set": {
+    "end_time": "22:00"
+   }
+  }
+ ]
+}
