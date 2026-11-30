@@ -37,8 +37,17 @@ Reply with JSON only:
 {{"found": true|false, "official_url": "<exact page url>", "title": "<short natural English title, e.g. 'Christmas Day Brunch at Mowsem'>", "venue": "<venue, hotel>",
 "start_date": "YYYY-MM-DD", "end_date": "YYYY-MM-DD or null", "start_time": "HH:MM or null", "end_time": "HH:MM or null",
 "price_text": "<prices exactly as the page states them, short, or null>", "is_free": true|false, "kid_friendly": true|false,
-"description": "<2-3 plain sentences in your own words, facts from the page only, no booking instructions>",
+"description": "<2-3 plain sentences for app users describing the experience itself (food, entertainment, setting). NEVER mention the page, the website, the source, the hint, a listing, or what is missing or unknown>",
 "proof": "<short exact quote from the official page with the date or price>", "confidence": "high|medium|low"}}"""
+
+
+META = re.compile(r"\b(pages?|hint|snippet|listing|listed|lists|official|aggregator|brochure|website|I could|I checked|null|does not (state|say|mention|list|confirm))\b", re.I)
+
+
+def clean(desc, fallback):
+    parts = [x.strip() for x in re.split(r"(?<=[.!?])\s+", str(desc or "")) if x.strip()]
+    keep = [x for x in parts if not META.search(x)]
+    return " ".join(keep) or fallback
 
 
 def page_text(u):
@@ -107,12 +116,14 @@ def main():
         ok = bool(t) and bool(FEST.search(t)) and x.get("confidence") == "high" and (not nums or any(n_ in t.replace(",", "") for n_ in nums))
         e = {"title": str(x.get("title") or f"{h['what']} at {h['venue']}")[:110], "category": h["category"], "start_date": x["start_date"], "city": "Dubai",
              "venue": x.get("venue") or f"{h['venue']}, {h['where']}", "official_url": url, "kid_friendly": bool(x.get("kid_friendly")), "is_free": bool(x.get("is_free")),
-             "description": x.get("description"), "status": "approved" if ok else "pending", "source_name": host,
+             "description": clean(x.get("description"), f"{h['what']} at {h['venue']}, {h['where']}."), "status": "approved" if ok else "pending", "source_name": host,
              "note": f"wskazówka z konta z okazjami; dowód ze strony: {str(x.get('proof') or '')[:160]}"}
         if not re.search(r"\b" + re.escape(key.split(" (")[0].split(" / ")[0]) + r"\b", R.norm(e["title"])):
             e["title"] = (e["title"] + " at " + h["venue"])[:110]
         for k in ("end_date", "start_time", "end_time", "price_text"):
             v = x.get(k)
+            if k == "price_text" and v:
+                v = re.sub(r"\s*\((per|as per|according)[^)]*\)", "", str(v)).strip()
             if v and str(v).lower() != "null" and (k not in ("start_time", "end_time") or re.match(r"^\d\d:\d\d$", str(v))):
                 e[k] = v
         if e.get("end_date") == e["start_date"]:

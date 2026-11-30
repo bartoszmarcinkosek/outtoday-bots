@@ -1,0 +1,393 @@
+{
+ "fix_by_title": [
+  {
+   "title": "Christmas Eve Dinner at Mina's Kitchen",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "It is offered in several price tiers depending on the beverage package. The restaurant is described as family-friendly, and children aged 6 to 12 have a separate rate."
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at En Fuego",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "The menu is à la carte with festive specials, and all ages are welcome."
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at The Restaurant",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "The Restaurant at Address Sky View offers a Christmas Eve dinner for 2026, with a choice of three beverage packages at different price levels."
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at Caravan",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "A festive buffet dinner on Christmas Eve at Caravan, the Ritz-Carlton Dubai's restaurant, with roasts, seafood, grills and international dishes. The evening includes live entertainment and a special visit from Santa."
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at Splendido",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "Splendido at The Ritz-Carlton, Dubai hosts a Christmas Eve dinner with a seasonal Italian menu, served either on its Tuscan-style piazza or indoors. A visit from Santa is part of the evening."
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at Sloane's",
+   "start_date": "2026-12-24",
+   "set": {
+    "description": "Sloane's hosts a Christmas Eve evening with a festive international buffet and live cooking stations, plus a live DJ. Dedicated activities for younger guests include Santa and Elves, a drummer and a play area."
+   }
+  },
+  {
+   "title": "Christmas Brunch at Ernst Biergarten",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "It is billed as a festive brunch with a live German brass band and a dedicated kids' area."
+   }
+  },
+  {
+   "title": "Secret Jungle Brunch - Christmas Day Edition at Mama Zonia",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day edition of the Secret Jungle Brunch at Mama Zonia, Dubai Marina, from 13:00 to 16:30."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Tapasake",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Three drink-package tiers are offered, starting at AED 525 for the soft package."
+   }
+  },
+  {
+   "title": "Christmas Day Festive Feast at McCafferty's Al Furjan",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day Festive Feast at McCafferty's Al Furjan."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at McGettigan's JLT",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "McGettigan's JLT is holding a Christmas Day brunch on Friday 25 December 2026 at its Dubai pub."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at McGettigan's Ibn Battuta Gate",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day Brunch at McGettigan's Ibn Battuta Gate."
+   }
+  },
+  {
+   "title": "Christmas Day Family Brunch at McCafferty's Wafi",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day Family Brunch at McCafferty's Wafi."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Seagrill Bistro",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A festive Christmas Day brunch at Seagrill Bistro on Palm Jumeirah, centred on seasonal dishes, fresh seafood and desserts."
+   }
+  },
+  {
+   "title": "Ula Christmas Day Brunch",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Ula, the beachfront restaurant on Palm Jumeirah, runs an afternoon Christmas Day brunch from 1pm to 4pm. The brunch includes a 3-course menu and unlimited drinks."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Jones the Grocer",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day Brunch at Jones the Grocer.",
+    "price_text": "Soft AED 449; House AED 599; Premium AED 699; Kids 6-11 AED 224; Kids 3-5 AED 112"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Cucina",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day brunch at Cucina with live cooking stations, handmade pasta, wood-fired pizza and a porchetta experience. Family-friendly entertainment and activities for little ones are part of the offer."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Levantera",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas Day brunch at Levantera with premium roasts, seafood, live cooking stations and festive cocktails, plus activities, entertainment and a Santa visit for younger guests."
+   }
+  },
+  {
+   "title": "Feliz Navidad Brunch at Above Eleven",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Above Eleven's Christmas Day rooftop brunch on Palm Jumeirah serves a sharing-style Nikkei menu with free-flow drinks and skyline views. Guests can expect cocktails, festive entertainment, live DJs and a band trio."
+   }
+  },
+  {
+   "title": "Christmas Day Crescendo Brunch at The Beach House",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A Christmas Day brunch on the afternoon of 25 December 2026 at The Beach House, with several drinks packages to choose from."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Saffron",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Saffron at Atlantis, The Palm offers a festive Christmas Day brunch with an impressive buffet, Christmas favourites and a lively atmosphere."
+   }
+  },
+  {
+   "title": "Christmas at Garden by Kitchen6",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Christmas at Garden by Kitchen6."
+   }
+  },
+  {
+   "title": "Christmas Day Feast at The Nine",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Gingerbread house decorating is offered at the table for children, and several beverage package tiers are priced separately."
+   }
+  },
+  {
+   "title": "Christmas Day at Pepe Cucina",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Pepe Cucina at Address Beach Resort offers a festive Christmas Day menu of Italian favourites, with sweet and savoury dishes in a seasonal style. Guests can add a spirited cocktail or Champagne to the meal in a cozy setting suited to friends or family."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Casita by Casa Amor",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A beachside Christmas Day lunch at Casita by Casa Amor, with a live bossa nova band playing through the afternoon."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Rotisserie at One&Only Royal Mirage",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A festive brunch on Christmas Day at the Rotisserie restaurant, served across the restaurant and its surrounding gardens in Arabian Court."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Bounty Beets",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A festive Christmas Day brunch in Bounty Beets' holiday-decorated dining outlet, with seasonal dishes, fresh-baked pastries and festive cocktails."
+   }
+  },
+  {
+   "title": "Christmas at Tamoka",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Tamoka at The Ritz-Carlton, Dubai, JBR hosts a Christmas Day set-menu lunch by the beach, with views of Ain Dubai and live performances. It also offers a reduced child price for ages 6 to 11."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Shimmers",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "A family-style Greek Mediterranean brunch served on the beachside at Shimmers, with live music and views of the Arabian Gulf and Jumeirah Burj Al Arab. Price tiers depend on the beverage package, and children aged four to 11 have a separate rate."
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at The Palmery",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "The Palmery's Christmas Day brunch at Jumeirah Al Naseem is a festive family spread with live cooking stations."
+   }
+  },
+  {
+   "title": "St. Stephen's Day (Boxing Day) Brunch at McGettigan's JLT",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "McGettigan's JLT hosts a Boxing Day afternoon brunch on Saturday 26 December, running for three hours. The offer covers festive food, unlimited drinks and live music."
+   }
+  },
+  {
+   "title": "Boxing Day Christmas Brunch at CLAW BBQ",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "It is billed as an American-style celebration with BBQ favourites, sharing platters and a lively atmosphere. Drinks packages are offered at three tiers."
+   }
+  },
+  {
+   "title": "Boxing Day Brunch at McCafferty's Al Furjan",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "St. Stephen's Day brunch at McCafferty's Al Furjan on Saturday, 26 December, from 2 to 6 PM."
+   }
+  },
+  {
+   "title": "Boxing Day at Seagrill Bistro",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "Boxing Day at Seagrill Bistro."
+   }
+  },
+  {
+   "title": "Boxing Day Brunch at McCafferty's Wafi",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "St. Stephen's Day brunch at McCafferty's Wafi on Saturday, 26 December 2026, from 2 to 6 PM."
+   }
+  },
+  {
+   "title": "The Prime Boxing Day at Prime52 Steakhouse",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "It is a sharing-style roast of prime cuts carved tableside, with seasonal sides, followed by desserts and Marina views."
+   }
+  },
+  {
+   "title": "Bisou Bisou Boxing Day Brunch at Tete-a-Tete",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "A French-themed Boxing Day party brunch at Tête-à-Tête on the ninth floor of FIVE LUXE JBR.",
+    "price_text": "Starting from AED350"
+   }
+  },
+  {
+   "title": "Paradiso Brunch: Boxing Day Edition",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "Paradiso at FIVE LUXE JBR runs a Boxing Day edition of its brunch. The package pairs a three-course set menu with bottomless house drinks."
+   }
+  },
+  {
+   "title": "Boxing Day by Bubbalicious at Mina's Kitchen (Bubbalicious)",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "Boxing Day by Bubbalicious at Mina's Kitchen (Bubbalicious)."
+   }
+  },
+  {
+   "title": "Boxing Day Festive Brunch at The Spaniel",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "The Spaniel's homepage promotes a Boxing Day festive brunch on Bluewaters Island, pitched as a laid-back afternoon with good food, drinks and festive cheer."
+   }
+  },
+  {
+   "title": "Boxing Day Brunch at The Beach House",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "A leisurely beachfront brunch at The Beach House on Palm Jumeirah, featuring barbecue favourites from land and sea, fresh seafood and gourmet appetisers."
+   }
+  },
+  {
+   "title": "Boxing Day Brunch at Rhodes W1",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "Rhodes W1 at Grosvenor House runs a Boxing Day festive brunch on 26 December 2026. The brunch comes with a specially curated menu and a live DJ."
+   }
+  },
+  {
+   "title": "Boxing Day Brunch at City Social",
+   "start_date": "2026-12-26",
+   "set": {
+    "description": "City Social's Boxing Day brunch runs as a day seating from 12:30 PM or a night seating at 7 PM, each lasting three hours. The offer includes the signature brunch menu, views across Dubai and a live DJ."
+   }
+  },
+  {
+   "title": "Cinderella Pantomime at New Covent Garden Theatre at Cinderella Panto",
+   "start_date": "2026-12-05",
+   "set": {
+    "description": "A festive musical pantomime retelling Cinderella's story, with music, comedy and a Christmas theme, staged at the theatre on Level 2 of Mall of the Emirates."
+   }
+  },
+  {
+   "title": "Snow White and the Seven Dwarfs Panto at Snow White Panto",
+   "start_date": "2026-12-16",
+   "set": {
+    "description": "The Dubai Panto team presents a new festive production of the fairy tale, with music, comedy and audience participation, at the Meyana Theatre in Jumeirah Beach Hotel."
+   }
+  },
+  {
+   "title": "Dear Santa Experience",
+   "start_date": "2026-12-04",
+   "set": {
+    "description": "A premium immersive festive experience where families follow a child's letter through six storybook rooms to Santa's Cabin at New Covent Garden Theatre. Each child ticket includes a gift from Santa's workshop."
+   }
+  },
+  {
+   "title": "DXB Winter Festival 2026",
+   "start_date": "2026-12-01",
+   "set": {
+    "description": "A 41-night winter festival at Dubai Festival City Mall with snow every hour, a Christmas Tree lit nightly, a Grand Parade, a main stage, a market and food."
+   }
+  },
+  {
+   "title": "Santa's Arrival by the Beach at Anantara The Palm Dubai Resort",
+   "start_date": "2026-12-25",
+   "set": {
+    "description": "Santa's Arrival by the Beach at Anantara The Palm Dubai Resort."
+   }
+  },
+  {
+   "title": "Christmas Tree Lighting at Sofitel Dubai Downtown",
+   "start_date": "2026-12-10",
+   "set": {
+    "description": "Sofitel Dubai Downtown holds a lobby evening on 10 December 2026 with festive carols and a tree lighting. Canapés and sweet treats such as blinis, parfait, yule log bites and popcorn are part of the event."
+   }
+  },
+  {
+   "title": "Family Festive Tree Lighting in Dubai at QE2",
+   "start_date": "2026-12-11",
+   "set": {
+    "description": "The QE2 hosts a family tree-lighting ceremony in Dubai, with a countdown before its Christmas tree is switched on and Santa due to visit the little ones."
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "d69315f1-a896-429d-9cbb-25f1d718501b",
+   "set": {
+    "title": "Christmas Tree Lighting at Swissôtel Al Ghurair"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fd5383da-1d61-4cb5-ae50-a30e95fd48e7",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "eba12564-03cc-41d0-b0e5-1307313f1f5d",
+   "set": {
+    "title": "F1H2O Sharjah World Championship Week"
+   }
+  },
+  {
+   "table": "events",
+   "id": "50113f46-697d-4e7d-a51b-34c859389db7",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a09d56dc-0a6f-4a60-80db-25443cc0a630",
+   "set": {
+    "kid_friendly": true
+   }
+  }
+ ]
+}

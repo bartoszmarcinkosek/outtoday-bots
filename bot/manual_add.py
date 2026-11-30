@@ -117,6 +117,12 @@ def main() -> int:
                 if row["status"] != "rejected":
                     db.update("events", {"id": row["id"]}, {"status": "rejected", "updated_at": now})
                     print(f"- odrzucone: {row['title']} ({r['start_date']})")
+        # "fix_by_title": [{"title": "...", "start_date": "YYYY-MM-DD", "set": {...}}] – poprawka pól wydarzenia po tytule (bez zmiany statusu).
+        for r in data.get("fix_by_title", []):
+            fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("title", "venue", "price_text", "description", "start_time", "end_time", "is_free", "kid_friendly")}
+            for row in (db.get("events", {"select": "id", "title": f"ilike.{r['title']}", "start_date": f"eq.{r['start_date']}"}) if fix else []):
+                db.update("events", {"id": row["id"]}, {**fix, "updated_at": now})
+                print(f"FIX|events|{row['id']}|{','.join(fix)}")
         # "fix_ids": [{"table": "events|deals|places", "id": "...", "set": {...}}] – poprawki pól po kontroli jakości (bot treści).
         for r in data.get("fix_ids", []):
             if r.get("table") not in ("events", "deals", "places"):
