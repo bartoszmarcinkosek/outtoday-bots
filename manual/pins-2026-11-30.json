@@ -1,0 +1,8 @@
+{
+ "note": "Pinezki 30.11.2026 (okno APKA 4): Dubai Safari Park (miejsce) przesunięte 3,4 km na wschód do parku (Al Warqa'a 5, zgodnie z Wikipedia 25.1775,55.4494 i pinezkami 3 wydarzeń w parku); Motor Show Sharjah 12.12 ma pinezkę Al Heera Beach (poprzedni przystanek trasy) -> Al Majaz Waterfront; wędrówka Wadi Dahir -> parking szlaku (25.5419,56.1605, jak karta miejsca). Telal Resort (Remah, region Al Ain) i Manama Museum – pinezki poprawne, wpisane do audit/ok_flags.txt.",
+ "fix_ids": [
+  {"table": "places", "id": "a5c2cfb0-573d-483f-aec6-e3327f2d447c", "set": {"lat": 25.179325, "lng": 55.451573}},
+  {"table": "events", "id": "8e1c35ad-56a1-4bc7-9e3d-929a087f3cae", "set": {"lat": 25.325609, "lng": 55.387959}},
+  {"table": "events", "id": "3eee3bed-47ba-4bed-8929-9020e95a781a", "set": {"lat": 25.54212, "lng": 56.159704}}
+ ]
+}

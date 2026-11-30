@@ -90,3 +90,5 @@ GEO_OTHER_EMIRATE cc306842-ba73-4429-ae46-b4622f3dda27  # 30.11: Al Manama is an
 OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 30.11: artwork title with years
 OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 30.11: season title 2026–2027
 OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 30.11: season title 2026–2027
+GEO_OTHER_EMIRATE 0730c876-3286-4a5b-a692-9fc8bbeb1d7f  # 30.11: Telal Resort is in Remah (Al Ain region, ~45 km west of the city) – pin 24.2089,55.2846 matches the resort
+GEO_OTHER_EMIRATE 9e127025-aa10-4306-a49f-d719ed994dd9  # 30.11: Telal Resort is in Remah (Al Ain region) – pin matches the resort
