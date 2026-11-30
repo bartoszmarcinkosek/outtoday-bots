@@ -3171,11 +3171,6 @@
    "venue": "Arabian Desert Camel Riding Centre"
   },
   {
-   "username": "addresshotels",
-   "city": "Fujairah",
-   "venue": "Address Beach Resort Fujairah"
-  },
-  {
    "username": "alfaypark.ad",
    "city": "Abu Dhabi",
    "venue": "Al Fay Park"
@@ -3191,11 +3186,6 @@
    "venue": "Al Raha Beach Resort & Spa"
   },
   {
-   "username": "anantara_hotels",
-   "city": "Abu Dhabi",
-   "venue": "Kayaking the Eastern Mangroves"
-  },
-  {
    "username": "anantarasirbaniyas",
    "city": "Abu Dhabi",
    "venue": "Anantara Sir Bani Yas Island Al Sahel Villa Resort"
@@ -3209,11 +3199,6 @@
    "username": "atlonabudhabi",
    "city": "Abu Dhabi",
    "venue": "Atlon"
-  },
-  {
-   "username": "banyantreehotels",
-   "city": "Dubai",
-   "venue": "Alizée Pool & Beach, Banyan Tree Dubai"
   },
   {
    "username": "belgiancafebarshaheights",
@@ -3336,11 +3321,6 @@
    "venue": "Fado"
   },
   {
-   "username": "fairmonthotels",
-   "city": "Dubai",
-   "venue": "Bask Beach Club, Fairmont The Palm"
-  },
-  {
    "username": "filiadubai",
    "city": "Dubai",
    "venue": "Fi'lia, SLS Dubai Hotel & Residences"
@@ -3401,11 +3381,6 @@
    "venue": "Jazz Bar"
   },
   {
-   "username": "jumeirah",
-   "city": "Abu Dhabi",
-   "venue": "Mare Mare, Jumeirah Saadiyat Island"
-  },
-  {
    "username": "jumeirah.golf",
    "city": "Dubai",
    "venue": "Crafty Fox Gastropub & Sports Bar"
@@ -3434,11 +3409,6 @@
    "username": "kidzfactoryuae",
    "city": "Abu Dhabi",
    "venue": "Kidz Factory"
-  },
-  {
-   "username": "kymabeachsouthmed",
-   "city": "Dubai",
-   "venue": "Kyma Beach"
   },
   {
    "username": "laperledxb",
@@ -3471,11 +3441,6 @@
    "venue": "Bal Harbour Beach, Marriott Resort Palm Jumeirah"
   },
   {
-   "username": "masaarliving",
-   "city": "Sharjah",
-   "venue": "Masaar Track"
-  },
-  {
    "username": "masdarcityabudhabi",
    "city": "Abu Dhabi",
    "venue": "Masdar Park"
@@ -3489,11 +3454,6 @@
    "username": "mika.abudhabi",
    "city": "Abu Dhabi",
    "venue": "Mika"
-  },
-  {
-   "username": "millennium",
-   "city": "Dubai",
-   "venue": "Belgian Beer Cafe, Grand Millennium Dubai"
   },
   {
    "username": "mirzamchocolate",
@@ -3511,11 +3471,6 @@
    "venue": "Mosaico, Palazzo Versace Dubai"
   },
   {
-   "username": "movenpickhotels",
-   "city": "Ras Al Khaimah",
-   "venue": "Neo Sky Bar, Mövenpick Resort Al Marjan Island"
-  },
-  {
    "username": "nuskadubai",
    "city": "Dubai",
    "venue": "Nuska Beach, Jumeirah Beach Hotel"
@@ -3529,11 +3484,6 @@
    "username": "paramountmidtownhotel",
    "city": "Dubai",
    "venue": "Melrose Bar & Lounge, Paramount Hotel Dubai"
-  },
-  {
-   "username": "parkhyatttokyo",
-   "city": "Ras Al Khaimah",
-   "venue": "Basilico, The Cove Rotana Resort"
   },
   {
    "username": "poloclubdubai",
@@ -3591,16 +3541,6 @@
    "venue": "Rosewood Abu Dhabi"
   },
   {
-   "username": "rotana_hotels",
-   "city": "Abu Dhabi",
-   "venue": "Café 302, Al Maha Arjaan by Rotana"
-  },
-  {
-   "username": "rovehotels",
-   "city": "Ras Al Khaimah",
-   "venue": "Rove Al Marjan Island"
-  },
-  {
    "username": "rumailah.farm",
    "city": "Fujairah",
    "venue": "Rumailah Farm"
@@ -3641,11 +3581,6 @@
    "venue": "Lobby Lounge and Cucina, Marriott Resort Palm Jumeirah, Dubai"
   },
   {
-   "username": "sofitel",
-   "city": "Dubai",
-   "venue": "Laguna Beach Taverna & Lounge, Sofitel Dubai The Palm"
-  },
-  {
    "username": "soukalseef",
    "city": "Dubai",
    "venue": "Al Seef"
@@ -3669,16 +3604,6 @@
    "username": "studioclay.ae",
    "city": "Abu Dhabi",
    "venue": "Studio Clay"
-  },
-  {
-   "username": "sushisamba",
-   "city": "Abu Dhabi",
-   "venue": "SUSHISAMBA"
-  },
-  {
-   "username": "sushisamba.la",
-   "city": "Abu Dhabi",
-   "venue": "SUSHISAMBA"
   },
   {
    "username": "szgmc_ae",
@@ -3754,11 +3679,6 @@
    "username": "vanitasdubai",
    "city": "Dubai",
    "venue": "Mosaico, Palazzo Versace Dubai"
-  },
-  {
-   "username": "vidahotels",
-   "city": "Umm Al Quwain",
-   "venue": "Vida Beach Resort Umm Al Quwain"
   },
   {
    "username": "wabudhabi",
