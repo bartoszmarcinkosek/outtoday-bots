@@ -565,9 +565,9 @@
    "id": "al_ain_fc",
    "name": "Al Ain FC fixtures",
    "city": "Al Ain",
-   "single_venue": "https://alainclub.ae/fc/fixtures-results-2/",
+   "single_venue": false,
    "urls": [
-    false
+    "https://alainclub.ae/fc/fixtures-results-2/"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – TYLKO mecze u siebie w Al Ain (Hazza Bin Zayed Stadium); mecze wyjazdowe pomijać"
@@ -576,9 +576,9 @@
    "id": "ad_media_office_alain",
    "name": "Abu Dhabi Media Office – events in Al Ain Region",
    "city": "Al Ain",
-   "single_venue": "https://www.mediaoffice.abudhabi/en/topic/events-in-al-ain-region/",
+   "single_venue": false,
    "urls": [
-    false
+    "https://www.mediaoffice.abudhabi/en/topic/events-in-al-ain-region/"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – oficjalne ogłoszenia rządowe o wydarzeniach w Al Ain"
@@ -587,9 +587,9 @@
    "id": "uaeerf_jumping",
    "name": "UAE Equestrian & Racing Federation – show jumping calendar",
    "city": "Abu Dhabi",
-   "single_venue": "https://uaeerf.ae/en/Content/Jumping/Calendar",
+   "single_venue": false,
    "urls": [
-    false
+    "https://uaeerf.ae/en/Content/Jumping/Calendar"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – zawody w całym kraju (Al Ain, Fujairah, Sharjah, Abu Dhabi, Dubaj); miasto wg miejsca"

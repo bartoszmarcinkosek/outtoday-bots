@@ -1195,9 +1195,9 @@
    "id": "hopa_endurance",
    "name": "Endurance Sports Services (Hopasports)",
    "city": "Fujairah",
-   "single_venue": "https://www.hopasports.com/en/endurance",
+   "single_venue": false,
    "urls": [
-    false
+    "https://www.hopasports.com/en/endurance"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – organizator biegów i triathlonów w Fujairah, Ajmanie, Khorfakkan i Kalbie; miasto ustalać dla każdego wydarzenia osobno"
@@ -1206,9 +1206,9 @@
    "id": "fairmont_fujairah_festive",
    "name": "Fairmont Fujairah Beach Resort – festive season",
    "city": "Fujairah",
-   "single_venue": "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/festive-season.html",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/festive-season.html"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – strona sezonowa; daty bez roku = bieżący sezon"
@@ -1217,9 +1217,9 @@
    "id": "lulu_mall_fujairah",
    "name": "Lulu Mall Fujairah events",
    "city": "Fujairah",
-   "single_venue": "https://www.lulumallfujairah.com/events/",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.lulumallfujairah.com/events/"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – pomijać wydarzenia oznaczone jako minione (Bygone)"
@@ -1228,9 +1228,9 @@
    "id": "meridien_alaqah_holidays",
    "name": "Le Méridien Al Aqah Beach Resort – holiday events",
    "city": "Fujairah",
-   "single_venue": "https://www.marriott.com/en-us/hotels/fjrmd-le-meridien-al-aqah-beach-resort/experiences/holidays",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.marriott.com/en-us/hotels/fjrmd-le-meridien-al-aqah-beach-resort/experiences/holidays"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2)"
@@ -1239,9 +1239,9 @@
    "id": "ajman_saray_holidays",
    "name": "Ajman Saray – holiday events",
    "city": "Ajman",
-   "single_venue": "https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/experiences/holidays",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/experiences/holidays"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2)"
@@ -1250,9 +1250,9 @@
    "id": "uaq_university",
    "name": "Umm Al Quwain University events",
    "city": "Umm Al Quwain",
-   "single_venue": "https://uaqu.ac.ae/Events.aspx",
+   "single_venue": true,
    "urls": [
-    true
+    "https://uaqu.ac.ae/Events.aspx"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – tylko wydarzenia otwarte dla publiczności (wystawy, konkursy, dni otwarte); wewnętrzne zajęcia dla studentów pomijać"
@@ -1261,9 +1261,9 @@
    "id": "alqasimi_foundation",
    "name": "Sheikh Saud bin Saqr Al Qasimi Foundation events",
    "city": "Ras Al Khaimah",
-   "single_venue": "https://www.alqasimifoundation.com/news-events",
+   "single_venue": false,
    "urls": [
-    false
+    "https://www.alqasimifoundation.com/news-events"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – tylko przyszłe wydarzenia publiczne (jarmarki, wystawy w Al Jazeera Al Hamra); spotkania zamknięte pomijać"
@@ -1272,9 +1272,9 @@
    "id": "zuma_rak",
    "name": "Zuma Ras Al Khaimah (Al Wadi Desert) what's on",
    "city": "Ras Al Khaimah",
-   "single_venue": "https://www.zumarestaurant.com/en/ras-al-khaimah/whats-on",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.zumarestaurant.com/en/ras-al-khaimah/whats-on"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – po wyszukiwaniu bez wyników 'al wadi desert'"
@@ -1283,9 +1283,9 @@
    "id": "emirates_racing",
    "name": "Emirates Racing Authority season calendar",
    "city": "Dubai",
-   "single_venue": "https://emiratesracing.com/season-calendar/current-season",
+   "single_venue": false,
    "urls": [
-    false
+    "https://emiratesracing.com/season-calendar/current-season"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – kalendarz wyścigów konnych w całym kraju (Meydan, Jebel Ali, Abu Dhabi, Sharjah, Al Ain); miasto wg toru"
@@ -1294,9 +1294,9 @@
    "id": "dubai_racing_club",
    "name": "Dubai Racing Club race calendar (Meydan)",
    "city": "Dubai",
-   "single_venue": "https://dubairacingclub.com/race-calendar/",
+   "single_venue": true,
    "urls": [
-    true
+    "https://dubairacingclub.com/race-calendar/"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2)"
@@ -1305,9 +1305,9 @@
    "id": "egf_tournaments",
    "name": "Emirates Golf Federation tournaments",
    "city": "Dubai",
-   "single_venue": "https://egfgolf.ae/tournaments",
+   "single_venue": false,
    "urls": [
-    false
+    "https://egfgolf.ae/tournaments"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – turnieje w całym kraju; miasto wg pola golfowego"
@@ -1316,9 +1316,9 @@
    "id": "expo_al_dhaid",
    "name": "Expo Al Dhaid",
    "city": "Sharjah",
-   "single_venue": "https://expo-centre.ae/expo-al-dhaid-events/",
+   "single_venue": true,
    "urls": [
-    true
+    "https://expo-centre.ae/expo-al-dhaid-events/"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2)"
@@ -1327,9 +1327,9 @@
    "id": "sharjah_ladies_club",
    "name": "Sharjah Ladies Club events calendar",
    "city": "Sharjah",
-   "single_venue": "https://www.slc.ae/en/events/eventcalendar",
+   "single_venue": true,
    "urls": [
-    true
+    "https://www.slc.ae/en/events/eventcalendar"
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – klub tylko dla kobiet (zaznaczać w opisie)"
