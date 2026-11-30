@@ -1,38 +1,11 @@
-# 30.11 APKA 4 – brakujące miejsca (oficjalne strony) + pool day passy
-lostworld | https://www.atlantis.com/dubai/atlantis-the-palm/experiences/aquaventure-world/lost-world
-fountain | https://thedubaimall.com/en/entertain-detail/dubai-fountain
-hatta_village | https://www.dm.gov.ae/historic_item/hatta-heritage-village/
-chaoskarts | https://dubai.platinumlist.net/event-tickets/chaos-karts-dubai-the-immersive-karting-experience
-candy | https://feverup.com/m/255665
-terra | https://www.expocitydubai.com/en/things-to-do/attractions/terra/
-dubaihillspark | https://www.dubaihills.ae/
-moreeb | https://visitabudhabi.ae/en/where-to-go/desert/moreeb-dune
-liwa | https://visitabudhabi.ae/en/where-to-go/desert/liwa-oasis
-saadiyat_public | https://visitabudhabi.ae/en/where-to-go/beaches/saadiyat-public-beach
-salama_mosque | https://visitabudhabi.ae/en/where-to-go/al-ain
-zakher | https://visitabudhabi.ae/en/where-to-go/al-ain/zakher-lake
-noor_mosque | https://visitsharjah.com/en/attractions/al-noor-mosque/
-flag_island | https://www.flagisland.ae/
-heera | https://alheerabeach.ae/
-fossil_rock | https://discovermleiha.ae/
-jubail | https://visitsharjah.com/en/attractions/souq-al-jubail/
-iceland | https://www.icelandwaterpark.com/
-khatt | https://visitrasalkhaimah.com/attraction/khatt-hot-springs/
-ghalilah | https://visitrasalkhaimah.com/
-abadilah | https://tourism.fujairah.ae/
-jurf | https://visitajman.ae/
-murabaa | https://visit-ajman.ae/en/destinations/
-sinniyah | https://visitummalquwain.ae/
-madinat | https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah/souk-madinat-jumeirah
-ritz_difc | https://www.ritzcarlton.com/en/hotels/dxbdi-the-ritz-carlton-dubai-international-financial-centre/
-w_palm | https://www.marriott.com/en-us/hotels/dxbwp-w-dubai-the-palm/overview/
-drift | https://www.driftbeachdubai.com/
-cove | https://www.covebeach.com/
-the305 | https://www.the305.ae/
-riva | https://www.rivabeachclub.ae/
-azure | https://www.azurebeach.ae/
-aloft_palm | https://www.marriott.com/en-us/hotels/dxbap-aloft-palm-jumeirah/overview/
-conrad_dubai | https://www.hilton.com/en/hotels/dxbcici-conrad-dubai/
-habtoor_polo | https://www.habtoorpoloresort.com/
-mccafferty_wafi | https://www.mccaffertys.ae/
-vida_eh | https://www.vidahotels.com/
+https://visitsharjah.com/en/
+https://visitsharjah.com/en/explore/
+https://visitabudhabi.ae/en/where-to-go/al-ain
+https://visitabudhabi.ae/en/where-to-go/al-dhafra
+https://visitrasalkhaimah.com/
+https://visit-ajman.ae/en/destinations
+https://www.visitummalquwain.ae/
+https://www.discovermleiha.ae/
+https://www.shurooq.gov.ae/en/destinations
+https://www.visitdubai.com/en/places-to-visit
+https://fujairahtourism.ae/
