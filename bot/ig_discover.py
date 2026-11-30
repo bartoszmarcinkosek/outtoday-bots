@@ -52,6 +52,24 @@ def pages() -> list[dict]:
     return [p for p in out if p.get("url") and p.get("city")]
 
 
+PORTAL = re.compile(r"instagram\.com|facebook\.com|platinumlist|feverup|eventbrite|meetup\.com|ticketmaster|tixbox|virginmegastore|"
+                    r"timeout|whatson|yalla|cobone|groupon|tripadvisor|bayut|propertyfinder|google\.|goo\.gl|maps\.app|"
+                    r"visitdubai|visitabudhabi|visitsharjah|visitrasalkhaimah|visit-ajman|wikipedia|wikiloc", re.I)
+
+
+def db_pages() -> list[dict]:
+    """30.11.2026 (Bartosz: „robić”): oficjalne strony lokali z NASZYCH ofert i miejsc w bazie – hotele, beach cluby, bary,
+    atrakcje, które mają ofertę albo kartę, ale ich konta nie ma w sources/instagram.json."""
+    db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+    out = []
+    for t, nm in (("deals", "venue"), ("places", "name")):
+        for r in db.get(t, {"select": f"{nm},city,official_url", "status": "eq.approved", "limit": "9000"}):
+            u = (r.get("official_url") or "").strip()
+            if u.startswith("http") and not PORTAL.search(u) and r.get("city"):
+                out.append({"name": r.get(nm), "city": r["city"], "url": u})
+    return out
+
+
 def handles_on(url: str, br) -> set[str]:
     html = ""
     try:
@@ -74,11 +92,12 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--limit", type=int, default=1000)
+    ap.add_argument("--db", action="store_true", help="tylko strony z ofert i miejsc w bazie")
     a = ap.parse_args()
     tok = os.environ["IG_ACCESS_TOKEN"].strip()
     data = json.load(open(IG_FILE, encoding="utf-8"))
     have = {x["username"].lower() for x in data["accounts"]}
-    plist = pages()[: a.limit]
+    plist = (db_pages() if a.db else pages())[: a.limit]
     seen_url, where = set(), collections.defaultdict(list)
     with R.Browser() as br:
         for p in plist:
@@ -99,8 +118,10 @@ def main() -> int:
         if h in have or h.lower() in rejected:
             continue
         names = {R.norm(x["name"] or "") for x in ps}
-        if len(names) > 2:
-            report.append((h, f"pominięte: konto sieci/wspólne ({len(names)} miejsc)"))
+        # 30.11: liczymy różne STRONY (domeny), nie nazwy – kilka ofert jednego hotelu (różne restauracje) ma tę samą stronę
+        doms = {re.sub(r"^www\.", "", (x["url"].split("/")[2] if "//" in x["url"] else x["url"]).lower()) for x in ps}
+        if len(doms) > 2 or (not a.db and len(names) > 2):
+            report.append((h, f"pominięte: konto sieci/wspólne ({len(doms)} stron, {len(names)} miejsc)"))
             continue
         for wait in range(7):
             bd, err = IG.recent_posts(tok, ig, h)

@@ -7,6 +7,10 @@ on:
         description: "Próba: nic nie zapisuje"
         type: boolean
         default: false
+      db:
+        description: "Strony z ofert i miejsc w bazie (zamiast plików sources)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,9 +38,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IN_DRY: ${{ inputs.dry_run }}
+          IN_DB: ${{ inputs.db }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           ARGS=()
           if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          if [ "$IN_DB" = "true" ]; then ARGS+=(--db); fi
           python bot/ig_discover.py "${ARGS[@]}"
       - name: Zapis listy
         if: ${{ !inputs.dry_run }}
