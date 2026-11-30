@@ -44,3 +44,10 @@
 2026-11-30 | event | 386f4e3c-509c-49e2-86e4-4b7e8f860f6b | DYSTINCT1 New Year's Eve Concert at MOTN Festival | got nye-2 | should show a concert stage, not a New Year's Eve dinner table
 2026-11-30 | event | 58e25761-3e1c-4460-97f8-c9939c6d9468 | Christmas Festive Celebration at 261 Lawn & Terrace | got xmas-34 | AI: Beach and sea backdrop for an inland golf-club lawn venue
 2026-11-30 | event | d69315f1-a896-429d-9cbb-25f1d718501b | Christmas Tree Lighting Celebration at Swissôtel Al Ghurair at Swissot | got xmas-34 | AI: Shows a beach and sea, but the venue is an inland city-centre hotel in Deira.
+2026-11-30 | event | ee6c2f55-bda1-4164-b3e8-c62f34587789 | Tracks Through Time: The Camel in Society, Trade and Art | got lm_p_zayed_national_museum-2 | AI WEAK: Museum setting fits, but it shows a boat hull, cropped, not the Zayed National Museum or camels.
+2026-11-30 | place | 1deb9a6f-5119-4edf-bc18-3699a545cea6 | Bla Bla Dubai | got lm_marina-32 | AI WEAK: Shows a marina skyline rather than the beach or pool a beach club card needs
+2026-11-30 | place | 2d58a344-44f7-421f-b594-ac8f8081cdff | Musical Road | got daytrips-1 | AI WEAK: Shows a rural mountain wadi road, not the urban Fujairah street with rumble strips
+2026-11-30 | place | 6cbc99d5-6655-431b-9376-124826d5528e | Kalba Corniche | got beaches-2 | AI WEAK: Shows bare shoreline and water, not the promenade, gardens or park setting
+2026-11-30 | deal | 5806d720-e595-490a-8be4-617cb82e2995 | Pool & Beach Day Pass – Delano Dubai | got lm_marina-33 | AI WEAK: Right city and area, but it shows the marina rather than the pool or beach the pass is for.
+2026-11-30 | deal | 87f78776-fa49-4b1e-88b4-3b486c4d16a1 | Pool & Beach Pass with Breakfast – Taj Exotica The Palm | got lm_palm-30 | AI WEAK: Right area, but shows towers and marina at dusk, not a beach or pool day pass
+2026-11-30 | deal | f3c58035-304d-4c73-80cd-9a17dd27c1db | Ladies Night at Claw BBQ RAK | got lm_v_hampton_marjan-30 | AI WEAK: Shows a beach rather than the BBQ restaurant or its ladies night setting.
