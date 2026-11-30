@@ -406,6 +406,9 @@ const AREAS = new Set(['lm_rams', 'lm_palm', 'lm_saadiyat', 'lm_corniche', 'lm_r
 const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera', 'lm_nyuad', 'lm_expo_city', 'lm_louvre', 'lm_museum_future']);
 
 const RULES: [RegExp, string][] = [
+  // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
+  [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'running_kids'],
+  [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],
   // gala wręczenia nagród (IIFA Awards w Etihad Arena) to nie sala kinowa – wnętrze areny albo ikonka (kontrola 28.11)
   [/\bawards\b/i, 'awards'],
   // pokaz dronów nocą (Free Drone Shows at The Beach JBR) dostawał pustą plażę o zachodzie (tester B 29.11) – ikonka do zdjęcia 365
@@ -607,7 +610,7 @@ const RULES: [RegExp, string][] = [
 // Czynność w tytule (joga, bieg, warsztaty) wygrywa z miejscem/klimatem w tytule (Time Out Market, targ, plaża):
 // „Yoga with POSTURE at Time Out Market” to joga, nie food trucki (Aga 27.11).
 const ACTIVITY = new Set(['facepaint', 'yoga', 'running', 'fitness', 'cycling', 'swimming', 'aquafit', 'padel', 'tennis', 'classes', 'painting',
-  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain']);
+  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain', 'running_kids', 'football_kids']);
 export function ruleFor(text: string): [RegExp, string] | undefined {
   // dekorowanie domków z piernika to święta, nie warsztat garncarski ani kuchnia (Aga 28.11)
   if (/gingerbread/i.test(text)) return [/gingerbread/i, 'xmas'];
@@ -615,6 +618,8 @@ export function ruleFor(text: string): [RegExp, string] | undefined {
   // ale brunch/kolacja „z baleriną” to posiłek (Prima Ballerina Brunch) – kontrola 28.11
   const show = /ballet|ballerina|riverdance|dance (show|performance|gala|company|theatre)|music,? dance (&|and)|variety (show|night)/i;
   if (show.test(text) && !/\b(brunch|soir[ée]e|dinner|lunch|feast|class(es)?|lessons?)\b/i.test(text)) return [show, 'theatre'];
+  // kabaret z kolacją (Paris Paradis – Dinner Show & Live Cabaret) to scena, nie stek w steakhousie; impreza „cabaret party” zostaje imprezą (tester B 1.12)
+  if (/\bcabaret\b|dinner show|burlesque/i.test(text) && !/\bparty\b/i.test(text)) return [/cabaret|dinner show|burlesque/i, 'theatre'];
   // tradycyjny taniec emiracki (Ayala, Harbiya, Dabke) wygrywa z „dance” (para salsy) – tester A 29.11
   const folk = RULES.find(([, k]) => k === 'folklore');
   if (folk && folk[0].test(text)) return folk;
@@ -642,7 +647,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
+const NO_FALLBACK = new Set(['running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -1015,6 +1020,8 @@ function pool(item: Item): number[] {
     else if (/eid al etihad|national day|union day/i.test(item.rawTitle ?? item.title) && !/fireworks|drone|airshow|dinner|brunch|buffet|lunch|run\b|race|market|concert|live|cake/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.nationalday?.length) keys = ['nationalday'];
     else if (/^(family|classes|culture)$/.test(item.catKey ?? '') && /\b(winter|holiday|spring|summer) camps?\b|children'?s workshop|kids'? workshop|little .*(makers|elves)/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.kids_camp?.length) keys = ['kids_camp'];
     else if (/basketball/i.test(item.rawTitle ?? item.title) && PHOTO_FILES.basketball?.length) keys = ['basketball'];
+    // wieczór DJ-ów w klubie (Soul of Cavo, Eden Presents Ukay) w kategorii music dostawał zespół rockowy / scenę festiwalu – rodzaj z opisu (tester B 1.12)
+    else if (item.catKey === 'music' && /deep house|melodic house|afro ?(house|techno)|\btechno\b|tech house|dj sets?\b|\bdjs?\b/i.test(item.description ?? '') && !/orchestra|\bband\b|singer|quartet|choir|symphon|concert/i.test(item.description ?? '') && PHOTO_FILES.dj?.length) keys = ['dj'];
     // 29.11 (Bartosz: „nie mamy z Canvy sportów ani nocnego życia?”): sport i nightlife z rodzajem tylko w nazwie turnieju/imprezy
     else if (item.catKey === 'sport') {
       const tt = item.rawTitle ?? item.title;

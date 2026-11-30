@@ -1,0 +1,20 @@
+{
+  "note": "Tester B 1.12.2026: wieczory DJ w Cavo jako koncerty (kategoria nightlife), turniej dziecięcy Man City jako darmowy bez opisu, godziny startu z Platinumlist (drzwi ≠ start), oferta z agregatora Dubai Daily Deals ukryta do potwierdzenia, brak miejsca przy Sonara Camp.",
+  "update_event_ids": [
+    {"id": "e6bcc330-2661-41ed-b752-57b5fc50127f", "set": {"category": "nightlife"}},
+    {"id": "e84f9a14-5a6d-46fc-9070-571cacfa7818", "set": {"category": "nightlife"}},
+    {"id": "ef8b9eb6-692e-4774-90e2-aeab741c59fa", "set": {"category": "nightlife"}},
+    {"id": "ec1ad952-dfdb-426f-afa0-1918a2935893", "set": {"is_free": false, "price_text": "Team registration on the Man City website", "kid_friendly": true, "description": "Youth football tournament run by Manchester City at Zayed Sports City for international and local teams: boys U8–U16 and girls U12–U16. Teams register in advance."}},
+    {"id": "d9184e75-72e0-4f5e-9d60-081a3e55d17c", "set": {"start_time": "19:00"}},
+    {"id": "fc835f1d-96fa-4629-8f12-c44324f45b8d", "set": {"start_time": "20:00"}},
+    {"id": "e42eae0e-7797-4d47-b935-ac096bc6454c", "set": {"start_time": "15:30", "end_time": "16:30"}}
+  ],
+  "reject_event_ids": [],
+  "update_deal_ids": [],
+  "hide_deal_ids": ["ec60be1e-d3c5-4de5-8702-6aa5164a8895"],
+  "reject_deal_ids": [],
+  "update_place_ids": [
+    {"id": "4f7cb5d7-45c1-4768-90fe-5657224ddf8b", "set": {"area": "Al Wadi Desert, next to The Ritz-Carlton Al Wadi"}}
+  ],
+  "reject_places": []
+}
