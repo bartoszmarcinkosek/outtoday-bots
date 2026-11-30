@@ -140,3 +140,8 @@ expo_al_dhaid | Sharjah | Expo Al Dhaid | https://expo-centre.ae/expo-al-dhaid-e
 sharjah_ladies_club | Sharjah | Sharjah Ladies Club events calendar | https://www.slc.ae/en/events/eventcalendar
 sharjah_art_whatson | Sharjah | Sharjah Art Foundation what's on | https://sharjahart.org/en/whats-on
 khorfakkan_expo | Sharjah | Expo Khorfakkan events calendar | https://www.khorfakkanexpo.ae/events-calendar
+# 30.11.2026 (przebieg 3) – nowi kandydaci
+waldorf_rak_festive | Ras Al Khaimah | Waldorf Astoria Ras Al Khaimah – festive season | https://www.hilton.com/en/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/things-to-do/festive-season
+rixos_al_mairid_festive | Ras Al Khaimah | Rixos Al Mairid Ras Al Khaimah – festive season | https://www.rixos.com/festive-season-rixos-al-mairid-ras-al-khaimah
+aau_events | Al Ain | Al Ain University events | https://aau.ac.ae/en/events
+address_fujairah_offers | Fujairah | Address Beach Resort Fujairah offers | https://www.addresshotels.com/en/resorts/address-beach-resort-fujairah/offers/
