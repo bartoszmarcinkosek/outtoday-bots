@@ -1,0 +1,20 @@
+{
+ "note": "30.11.2026 okno APKA 4: 6 kart 'unsure' + 2 do potwierdzenia, sprawdzone botem diag_fetch_ids na stronach źródłowych.",
+ "fix_ids": [
+  {"table": "events", "id": "bc200663-97a8-4abd-ae5b-ae781c504320", "set": {"start_time": "12:00", "end_time": "20:00", "description": "Reform's annual Christmas tree lighting day: a festive market from 12 PM to 8 PM, live carols at 5 PM, the tree lighting countdown at 6 PM and a visit from Santa at 6:15 PM."}},
+  {"table": "deals", "id": "74cbcf8c-99d6-4cab-a097-40e458bdcbdd", "set": {"details": "Saturday steakhouse brunch on the 52nd floor with premium cuts, free-flowing beverages and Dubai Marina views. From AED 392 with soft drinks."}},
+  {"table": "deals", "id": "2041662d-b889-472a-9cd8-1dbc1ad368b4", "set": {"status": "rejected"}},
+  {"table": "events", "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1", "set": {"is_free": true, "price_text": "Free festival entry; evening concerts need separate tickets", "description": "Free three-day Arabic culture festival at Umm Al Emarat Park with poetry, storytelling, theatre, comedy, family games and workshops. Evening concerts from 8 PM (Abeer Nehme & Walaa Aljundi, Ahmed Saad, Naseer Shamma) are ticketed separately."}},
+  {"table": "events", "id": "3da9f2e4-e00e-4104-93a4-9022edf32752", "set": {"status": "rejected"}},
+  {"table": "events", "id": "049b65cf-92a8-4ff8-848d-63adfee590c2", "set": {"start_time": "10:30", "description": "Guided olfactory tour of the museum's collection on Sundays at 10:30: ten bespoke fragrances by Givaudan perfumers and a scented booklet, each page inspired by an artwork."}}
+ ],
+ "verified_deal_ids": [
+  {"id": "74cbcf8c-99d6-4cab-a097-40e458bdcbdd", "date": "2026-11-30"},
+  {"id": "b7b64cd6-4042-47dc-a7de-e0bc79b6aef8", "date": "2026-11-30"}
+ ],
+ "verified_event_ids": [
+  {"id": "93f490ed-757e-489a-8579-168e08029896", "date": "2026-11-30"},
+  {"id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1", "date": "2026-11-30"},
+  {"id": "bc200663-97a8-4abd-ae5b-ae781c504320", "date": "2026-11-30"}
+ ]
+}

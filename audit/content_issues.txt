@@ -80,7 +80,7 @@
 2026-11-29 | event | 64ea10a2-9bcd-40df-81f9-ada1de3ce3e3 | Board Game Night at DNA Board Game Cafe | description | The description states this specific event is canceled, so the listing should not be promoted as a reason to go out. | fixed
 2026-11-29 | event | 0c287570-5a1c-463e-ae45-aa19fc0eeb4d | Cars All The Way at Al Qana | city | Al Qana is a Sharjah waterfront development, not in Abu Dhabi. | false
 2026-11-29 | event | f808c8cb-7db5-47b9-a70b-b36c9a3e8102 | Banan Beach National Day Stay with Fire Fish and Live DJ Sets | category | A five-day National Day stay package is filed under food; it reads as a staycation offer. | false
-2026-11-29 | event | bc200663-97a8-4abd-ae5b-ae781c504320 | Christmas Tree Lighting at Reform | start_time | Start time 18:00 conflicts with the text, which starts the festive market at 12 PM. | unsure
+2026-11-29 | event | bc200663-97a8-4abd-ae5b-ae781c504320 | Christmas Tree Lighting at Reform | start_time | Start time 18:00 conflicts with the text, which starts the festive market at 12 PM. | fixed
 2026-11-29 | event | fa0f4c3a-aa69-4b04-a9b8-aa0b01ba11ca | New Year's Eve Celebration at McGettigan's JLT | end_time | End time 00:00 on the same end_date as the 20:00 start makes the event end before it starts. | false
 2026-11-29 | event | fb560e14-5b94-41ed-bc68-042cb876aa92 | Christmas Vacation Brunch | description | "Link in the bio" is social-media booking wording, not a usable booking instruction. | fixed
 2026-11-29 | event | 3ec51386-fb14-40c4-9c72-a4a3514a627b | Breakfast with Santa | description | "Link in the Instagram bio" is placeholder-style booking wording, not a real booking instruction. | fixed
@@ -128,7 +128,7 @@
 2026-11-29 | deal | 55f0d0cf-3597-4a9f-84d2-f447e610fed2 | Drunch at McGettigan's Factory | title | "Drunch" implies a brunch with food, but the details describe only a 17:00-19:00 drinks package. | false
 2026-11-29 | deal | 47d711b9-5b93-4023-b086-218a7d628ea8 | Ladies' Night at Society Room | ladies_only | Title is 'Ladies' Night' but ladies_only is false. | fixed
 2026-11-29 | deal | 10bf5a3a-ef41-40ca-9e9e-35fa344b96ea | Day pass: Al Waryah Pool & Beach, Erth | details | Offer is said to be for Eid Al Adha, which had already passed by 2026-11-29. | fixed
-2026-11-29 | deal | 74cbcf8c-99d6-4cab-a097-40e458bdcbdd | Live Lounge Brunch | price_text | Says soft beverages only, but details promise free-flowing drinks. Inclusions conflict. | unsure
+2026-11-29 | deal | 74cbcf8c-99d6-4cab-a097-40e458bdcbdd | Live Lounge Brunch | price_text | Says soft beverages only, but details promise free-flowing drinks. Inclusions conflict. | fixed
 2026-11-29 | deal | a025ae3b-b2a0-4c8d-8f31-70592a911737 | Al Qasr Brunch | price_text | Contains an internal note about conflicting prices on other pages, not user-facing price information. | fixed
 2026-11-29 | deal | 9416c0e8-cb97-4ee8-9fa3-fb704fde1668 | The Art of Lunch | days_of_week | Details say the lunch runs on weekdays, but days_of_week [2,3,4,5] omits Monday (1). | false
 2026-11-29 | deal | 3341b243-7001-4a75-a787-c699cd68652d | Island Escape (Weekday Access) | details | Details say ladies enter free without limit, but price_text says ladies are free only until 2 PM. | fixed
@@ -187,7 +187,7 @@
 2026-11-29 | deal | 4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff | Weekday Beach & Pool Pass | kid_friendly | Card offers a child price (AED 75) for a family beach pass, yet kid_friendly is false. | fixed
 2026-11-29 | deal | 8f36f45e-1670-4de7-af7b-9c8937bdfc11 | SANCTUM Sundays After-Brunch | details | The raw social media handle 'baron_fr' reads as website text, not a readable headliner name. | fixed
 2026-11-29 | deal | fc6c4d0e-01e7-44e5-887a-90ac45e0fe7c | Khaltat Perfumery Afternoon Tea | deal_type | Afternoon tea is filed under 'lunch', which does not match the offer. | false
-2026-11-29 | deal | 2041662d-b889-472a-9cd8-1dbc1ad368b4 | Sunday Sliders | price_text | AED 19 per slider reads as an ordinary menu price with no stated special offer. | unsure
+2026-11-29 | deal | 2041662d-b889-472a-9cd8-1dbc1ad368b4 | Sunday Sliders | price_text | AED 19 per slider reads as an ordinary menu price with no stated special offer. | fixed
 2026-11-29 | deal | 9e8f4e91-4c20-428c-819a-fd1560dc71dc | Neo Ladies Night | ladies_only | Ladies Night offer for women is not marked ladies_only. | fixed
 2026-11-29 | deal | f3c58035-304d-4c73-80cd-9a17dd27c1db | Ladies Night at Claw BBQ RAK | ladies_only | Details say the offer is for ladies, but ladies_only is false. | fixed
 2026-11-29 | deal | a8fd02e9-6b2c-4370-8427-261d3200a50b | Ladies' Night at McGettigan's Fujairah | ladies_only | Ladies' Night drinks offer is not marked ladies_only. | fixed
@@ -268,7 +268,7 @@
 2026-11-30 | event | 724b2623-fedb-4a3c-806f-7dcc5ad5393e | Paul de Saint Sernin in Dubai | src:price | Card lists 160.00 AED, but the page's lowest price is 59.51 USD (about 218 AED at the fixed peg). [strona: „Price from: 59.51 USD”] | false
 2026-11-30 | event | b084a431-421d-405a-8604-0d28b78723a8 | Ladies Night Every Friday With Live DJ by HUSHH | src:date | Card start date 27 Nov 2026 conflicts with the page's listed start date of 4 Dec. [strona: „Fri 04 Dec - Fri 29 Jan”] | false
 2026-11-30 | event | a64a0f8c-a8c7-4aab-92e4-de4cfc8c3db4 | Christmas Day Brunch at Cucina | src:price | Card lists kids 6–11 at AED 120, but the page prices kids 6-11 at 220 and kids 3-5 at 120. [strona: „220 / Kids 6-11 120 / Kids 3-5”] | fixed
-2026-11-30 | event | 93f490ed-757e-489a-8579-168e08029896 | New Year's Eve Gala Dinner at Lava Beach Club | src:price | Card price AED 1000.00 matches none of the page's listed package prices, which top out at AED 899. [strona: „Bubbly Package: AED 899 per person”] | unsure
+2026-11-30 | event | 93f490ed-757e-489a-8579-168e08029896 | New Year's Eve Gala Dinner at Lava Beach Club | src:price | Card price AED 1000.00 matches none of the page's listed package prices, which top out at AED 899. [strona: „Bubbly Package: AED 899 per person”] | false
 2026-11-30 | event | 86eb5cb8-95a4-401a-9682-c58b397bcda8 | Dubai Flea Market at JLT Cluster C | src:price | Card says Free, but the page lists the event's only price as a paid AED295+VAT participation fee. [strona: „AED295+Vat &#8211; Home”] | false
 2026-11-30 | event | 05507ec2-5cec-44d4-90f9-3fbc3498bfb9 | Malik Thomas Jalil Kydd – As I Bask In Your Light, It Seeps To My Soul | src:date | Card start date is 2027-01-05, but the page says the exhibition starts 16 November 2026 and ends 5 January 2027. [strona: „Starts November 16, 2026 Ends January 5, 2027”] | fixed
 2026-11-30 | event | 3ba6500f-f1d5-4a90-aa94-b89cc63a173b | Eid Al Etihad at Sheikh Zayed Festival | src:date | Card lists end date 2026-12-05, but the page says the festival runs December 1 to 3. [strona: „celebrates the UAE Union Day from December 1 to 3”] | fixed
@@ -294,8 +294,8 @@
 2026-11-30 | event | 724de2a7-616f-4775-83f5-a033821ce7e3 | Boxing Day Festive Brunch at The Spaniel | end_time | End time 16:00 contradicts the description, which says the brunch runs from 1pm to 4pm. | false
 2026-11-30 | event | 5defc02a-3779-456c-88cc-517344f33bc1 | Rashed Al Majed | start_time | Start time 21:00 contradicts the description: doors open at 20:30 and the show starts at 22:30. | fixed
 2026-11-30 | event | 14ab0fa9-bfa3-46f3-a1e5-fabdcf11c2e4 | Charlie and the Chocolate Factory: The Musical | category | A stage musical is filed under music; it may belong in a theatre or arts category. | false
-2026-11-30 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | is_free | price_text says 'From AED 0.00' (a free price) but is_free is false; these contradict each other. | unsure
-2026-11-30 | event | 3da9f2e4-e00e-4104-93a4-9022edf32752 | Yofit Hot Studios - DIFC | description | Generic fitness-class listing with a 125 AED price and no special reason to go out. | unsure
+2026-11-30 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | is_free | price_text says 'From AED 0.00' (a free price) but is_free is false; these contradict each other. | fixed
+2026-11-30 | event | 3da9f2e4-e00e-4104-93a4-9022edf32752 | Yofit Hot Studios - DIFC | description | Generic fitness-class listing with a 125 AED price and no special reason to go out. | fixed
 2026-11-30 | event | 3864a93b-3628-4100-9233-42a95d256acd | Spartan Race Trifecta Weekend at Mountain Creek Resort | description | Event is held in Vernon, New Jersey, outside the UAE, so it is not a reason to go out here. | fixed
 2026-11-30 | event | a054b132-f28d-48ac-a5a0-61bcf009cd0f | Dubai Investments Green Run 2027 - 3KM and 5KM | kid_friendly | Description says it is for all ages with a family village, but kid_friendly is false. | fixed
 2026-11-30 | event | bbda9dad-98b3-4511-a0d4-42775ca7954e | Juan Musika Festival | description | Describes the listing source, not the event itself; it says nothing about the festival's content. | fixed
