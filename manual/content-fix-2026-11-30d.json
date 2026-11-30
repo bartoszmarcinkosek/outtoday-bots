@@ -1,0 +1,39 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "5bd28321-a21f-4d27-8422-f387c07086ff",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a64a0f8c-a8c7-4aab-92e4-de4cfc8c3db4",
+   "set": {
+    "price_text": "AED 495 soft; AED 595 house; AED 795 Champagne; kids 6–11 AED 120"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724de2a7-616f-4775-83f5-a033821ce7e3",
+   "set": {
+    "description": "A laid-back Boxing Day brunch at The Spaniel on Bluewaters Island, from 1pm to 4pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b838aa8c-4a21-4d14-9811-8aaafe0f646a",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fa4c672-df0d-4d16-b2d9-ca0fb4908c35",
+   "set": {
+    "kid_friendly": true
+   }
+  }
+ ]
+}
