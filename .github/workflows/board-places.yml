@@ -14,6 +14,10 @@ on:
       dry_run:
         type: boolean
         default: false
+      only:
+        description: "events = tylko wydarzenia"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -43,6 +47,17 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IN_LIMIT: ${{ inputs.limit || '80' }}
           IN_DRY: ${{ inputs.dry_run }}
+          IN_ONLY: ${{ inputs.only }}
         run: |
           ARGS=(--limit "$IN_LIMIT"); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
-          python bot/board_places.py "${ARGS[@]}"
+          if [ "$IN_ONLY" != "events" ]; then python bot/board_places.py "${ARGS[@]}"; fi
+      - name: Wydarzenia (Platinumlist, Bartosz 30.11 „Robić”)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          IN_DRY: ${{ inputs.dry_run }}
+          IN_ONLY: ${{ inputs.only }}
+        run: |
+          ARGS=(--limit 120); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python bot/board_events.py "${ARGS[@]}"
