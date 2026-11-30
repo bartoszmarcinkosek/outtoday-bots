@@ -1333,6 +1333,17 @@
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – klub tylko dla kobiet (zaznaczać w opisie)"
+  },
+  {
+   "id": "rixos_al_mairid_festive",
+   "name": "Rixos Al Mairid Ras Al Khaimah – festive season",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.rixos.com/festive-season-rixos-al-mairid-ras-al-khaimah"
+   ],
+   "trusted": true,
+   "note": "dodane 30.11.2026 (przebieg 3) – strona sezonowa; daty bez roku = bieżący sezon"
   }
  ]
 }
