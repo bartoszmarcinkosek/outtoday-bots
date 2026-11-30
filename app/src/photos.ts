@@ -617,7 +617,7 @@ const NO_FALLBACK = new Set(['speedboat', 'dressage', 'droneshow', 'chess', 'fol
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai',
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -765,12 +765,12 @@ const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
-const NIGHT = new Set(['desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
 const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33']);
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);

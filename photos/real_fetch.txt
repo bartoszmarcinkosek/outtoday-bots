@@ -10,3 +10,9 @@
 # 29.11 partia 15
 # 29.11 partia 16 (ostatnie szukanie darmowych)
 # 29.11 partia 17
+# 30.11 partia 18 (okno APKA 4) – zamiast czekania na Canvę
+improv-1 | https://upload.wikimedia.org/wikipedia/commons/3/36/Improvisors_in_class_at_Improvolution.jpg | Nnikkhoui, CC0, Wikimedia Commons | center
+rowing-1 | https://upload.wikimedia.org/wikipedia/commons/e/e7/Indoor_rowing_competition_at_2017_Invictus_Games_170926-F-YG475-411.jpg | - | center
+sushi-1 | https://upload.wikimedia.org/wikipedia/commons/6/60/Sushi_platter.jpg | chidorian, CC BY-SA 2.0, Wikimedia Commons | center
+folklore-2 | https://upload.wikimedia.org/wikipedia/commons/a/a4/Traditional_Emirati_dance_at_Sheikh_Zayed_Palace_Museum_Al_Ain_UAE.jpg | Rankin73, CC BY-SA 4.0, Wikimedia Commons | center
+beaches-5 | https://upload.wikimedia.org/wikipedia/commons/b/bf/Beach_%40_Corniche_%40_Abu_Dhabi_%2815421876734%29.jpg | Guilhem Vellut, CC BY 2.0, Wikimedia Commons | center

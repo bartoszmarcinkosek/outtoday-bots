@@ -121,3 +121,25 @@ lm_p_abrahamic-1 | d0ZuBFKxp1c | center
 lm_p_abrahamic-2 | zC-t7ChqN2w | center
 lm_p_jumeirah_mosque-1 | QmvOJFm78s0 | center
 lm_p_jumeirah_mosque-2 | YM6YxnRZenQ | center
+# 30.11 okno APKA 4 – zamiast czekania na Canvę (obejrzane na arkuszach audit/real_search, partia 18)
+skatepark-1 | 9Mdbzduuojw | entropy
+kids_art-1 | JOYtT8_Y7c8 | entropy
+wreath-1 | d53ULNqB3Qw | entropy
+triathlon-1 | 7qFZr1-zk98 | entropy
+chocolate-1 | TZ_cG3DXGyc | entropy
+bee_garden-1 | 65icrs88YYs | entropy
+music_camp-1 | IsKijub-qHM | entropy
+crab-1 | auP7ziFrRCE | entropy
+pizza_beer-1 | cAPZlIy65Ks | entropy
+murals-1 | 6EDB0CDI6Cs | entropy
+nationalday-2 | Pzmzj7Sxi1k | entropy
+nationalday-1 | RJvl0zlg9uA | entropy
+sportscreen-1 | 86zZ7oZI1y0 | entropy
+boxing-1 | _wCdhOulQVc | entropy
+carshow-1 | 4XdAqZwTY8o | entropy
+dragonboat-1 | v3pkHWvlrIU | entropy
+workshop-2 | BZUo9Tf83HQ | entropy
+exhibition-2 | JNTSoyb_bbw | entropy
+diving-1 | yZrhORWUATg | entropy
+science-1 | rrVpVNDDXhU | entropy
+workshop-1 | YEiDnsXZhHU | entropy
