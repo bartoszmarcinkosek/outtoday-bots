@@ -131,6 +131,14 @@ def main():
         out.append(e)
         state[h["raw"]] = e["status"]
         print(f"HX|{'ADD' if ok else 'PENDING'}|{e['title']}|{e['start_date']}|{e.get('start_time', '')}|{e.get('price_text', '')[:50]}|{url[:90]}|page:{'ok' if t else 'blocked'}")
+    # UWAGA: bramka QA w manual-add.yml zatwierdza KAŻDĄ pozycję „pending” z pliku manual (30.11.2026: niepewne karty trafiły tak do apki).
+    # Dlatego do pliku manual idą tylko pewne (approved); niepewne czekają w audit/hints_pending.json na ręczne sprawdzenie strony.
+    pend = [e for e in out if e["status"] != "approved"]
+    out = [e for e in out if e["status"] == "approved"]
+    if pend:
+        pf = os.path.join(ROOT, "audit/hints_pending.json")
+        old = json.load(open(pf, encoding="utf-8")) if os.path.exists(pf) else []
+        json.dump(old + pend, open(pf, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if out:
         f = os.path.join(ROOT, f"manual/hints-{TODAY}-{dt.datetime.utcnow().strftime('%H%M')}.json")
         json.dump({"events": out}, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -1,0 +1,109 @@
+{
+ "fix_by_title": [
+  {
+   "title": "Christmas Eve Dinner at The Restaurant",
+   "start_date": "2026-12-24",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "title": "Christmas Brunch at Ernst Biergarten",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at East 14",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Accents",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at McGettigan's JLT",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at McGettigan's Ibn Battuta Gate",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Arabian Ranches Golf Club",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at SUSHISAMBA",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Casita by Casa Amor",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Bounty Beets",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Shimmers",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at The Palmery",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Paradiso Brunch: Boxing Day Edition",
+   "start_date": "2026-12-26",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Santa's Arrival by the Beach at Anantara The Palm Dubai Resort",
+   "start_date": "2026-12-25",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "title": "Tree Lighting Celebration at Jumeirah Golf Estates",
+   "start_date": "2026-12-05",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}

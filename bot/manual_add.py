@@ -120,6 +120,8 @@ def main() -> int:
         # "fix_by_title": [{"title": "...", "start_date": "YYYY-MM-DD", "set": {...}}] – poprawka pól wydarzenia po tytule (bez zmiany statusu).
         for r in data.get("fix_by_title", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("title", "venue", "price_text", "description", "start_time", "end_time", "is_free", "kid_friendly")}
+            if (r.get("set") or {}).get("status") in ("pending", "rejected"):  # zdjęcie z apki karty, której oficjalna strona nie potwierdza
+                fix["status"] = r["set"]["status"]
             for row in (db.get("events", {"select": "id", "title": f"ilike.{r['title']}", "start_date": f"eq.{r['start_date']}"}) if fix else []):
                 db.update("events", {"id": row["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|events|{row['id']}|{','.join(fix)}")
