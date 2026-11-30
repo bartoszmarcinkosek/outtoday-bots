@@ -13,16 +13,8 @@
    "set": {
     "start_date": "2027-02-20",
     "start_time": "21:00:00",
-    "venue": "Jumeirah Mina Al Salam, Madinat Jumeirah",
-    "official_url": "https://feverup.com/m/643732"
-   }
-  },
-  {
-   "table": "events",
-   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
-   "set": {
-    "price_text": "From AED 1,750 (General Admission) · Golden Circle AED 3,500 · VIP Lounge AED 5,500, excl. VAT",
-    "description": "New Year's Eve celebration at Burj Park, Downtown Dubai, on 31 December 2026, with Cirque du Soleil and Blue Man Group performances and a view of the midnight fireworks. Ages 5 and over."
+    "venue": "Jumeirah Mina Al Salam",
+    "area": "Madinat Jumeirah"
    }
   },
   {
@@ -31,7 +23,7 @@
    "set": {
     "start_date": "2027-01-31",
     "end_date": "2027-01-31",
-    "description": "Paul Smith brings his stand-up show Happy to Etihad Arena as part of Abu Dhabi Comedy Season. Ages 16+."
+    "description": "Comedian Paul Smith brings his stand-up show Happy to Etihad Arena on Yas Island. Ages 16 and over."
    }
   },
   {
@@ -46,63 +38,11 @@
    "table": "events",
    "id": "ae994250-2666-4138-a805-3d43d9b50518",
    "set": {
-    "venue": "Cavo, Ramee Dream Hotel",
-    "area": "Business Bay",
-    "start_time": "22:00:00",
-    "price_text": "From AED 150 (includes one house drink)",
-    "is_free": false,
-    "official_url": "https://dubai.platinumlist.net/event-tickets/107940/nye-2026-cavo",
-    "description": "New Year's Eve countdown party at Cavo, on the 6th floor of Ramee Dream Hotel in Business Bay. Table bookings recommended."
-   }
-  },
-  {
-   "table": "events",
-   "id": "3ba6500f-f1d5-4a90-aa94-b89cc63a173b",
-   "set": {
-    "description": "Three days of Eid Al Etihad celebrations at Sheikh Zayed Festival in Al Wathba: drone shows with 5,000 drones, nightly fireworks, heritage parades, international performances and daily prize draws, with a car giveaway on 2 December."
-   }
-  },
-  {
-   "table": "events",
-   "id": "5defc02a-3779-456c-88cc-517344f33bc1",
-   "set": {
-    "start_time": "22:30:00"
-   }
-  },
-  {
-   "table": "events",
-   "id": "3864a93b-3628-4100-9233-42a95d256acd",
-   "set": {
-    "status": "rejected"
-   }
-  },
-  {
-   "table": "events",
-   "id": "a054b132-f28d-48ac-a5a0-61bcf009cd0f",
-   "set": {
-    "kid_friendly": true
-   }
-  },
-  {
-   "table": "events",
-   "id": "bbda9dad-98b3-4511-a0d4-42775ca7954e",
-   "set": {
-    "description": "A one-evening festival of Filipino music at Dubai World Trade Centre."
-   }
-  },
-  {
-   "table": "events",
-   "id": "c95bc913-cd3b-44c0-b4ef-d2c578acf281",
-   "set": {
-    "kid_friendly": true,
-    "description": "Help build what is planned to be the world's largest LEGO brick UAE flag, a Guinness World Record attempt at Mall of the Emirates."
-   }
-  },
-  {
-   "table": "events",
-   "id": "60b678ac-bd89-4387-b4b1-259cee38f053",
-   "set": {
-    "official_url": "https://www.anantara.com/en/palm-dubai/festive-season/boxing-day-brunch"
+    "title": "New Year's Eve at JLT Park",
+    "venue": "JLT Park (Gate 2, Cluster P)",
+    "area": "Jumeirah Lakes Towers",
+    "end_time": null,
+    "description": "Free-entry New Year's Eve celebration at JLT Park from 8pm. The full programme is still to be announced."
    }
   },
   {
@@ -128,6 +68,16 @@
    }
   },
   {
+   "table": "events",
+   "id": "ea1a9ce4-069c-48fa-8ad7-e18c3090d467",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/events/heart-of-the-community",
+    "start_time": "16:00:00",
+    "end_time": "23:00:00",
+    "description": "Heart of the Community returns to Al Hosn with a seasonal family and lifestyle programme, open from 4pm to 11pm."
+   }
+  },
+  {
    "table": "deals",
    "id": "0112778b-3108-4f1c-b288-92fd10ea3564",
    "set": {
@@ -143,24 +93,9 @@
   },
   {
    "table": "deals",
-   "id": "2353a38d-fa08-4720-9c8c-0955c394276a",
-   "set": {
-    "official_url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-qasr/dining/al-qasr-the-hide"
-   }
-  },
-  {
-   "table": "deals",
    "id": "ac397440-7841-4b04-9ea8-107e9e907c2e",
    "set": {
     "status": "rejected"
-   }
-  },
-  {
-   "table": "deals",
-   "id": "ce3dfc4b-ea55-48c9-a8df-e3dc76667688",
-   "set": {
-    "venue": "Garden by Kitchen6, JW Marriott Marquis Hotel Dubai",
-    "official_url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/dining/"
    }
   },
   {
@@ -179,18 +114,52 @@
   },
   {
    "table": "deals",
-   "id": "985b0d2d-a2c7-453b-b23a-454038afcd76",
+   "id": "2116d217-46e8-4406-94fb-7d59eb85fb4f",
    "set": {
-    "official_url": "https://www.theguilddubai.com/whatson/midnightcrabclubattheaviary",
-    "price_text": "The Classic AED 499 (for two) · The Indulgence AED 899 (for four)",
-    "details": "Late-night Thursday ritual at The Aviary built around Alaskan king crab, caviar and frozen vodka shots, from 11pm."
+    "official_url": "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr/wellness.html",
+    "details": "AED 100 (Mon to Thu) or AED 150 (Fri to Sun) of the pass is redeemable on food and drinks. Entry-only passes cost AED 120 / AED 170; children 6 to 12 pay AED 50 / AED 75."
    }
   },
   {
    "table": "deals",
-   "id": "5656d897-b70c-4050-bbeb-76db981cf3f2",
+   "id": "87f78776-fa49-4b1e-88b4-3b486c4d16a1",
    "set": {
-    "official_url": "https://www.carltondowntown.com/offers/the-work-hub-retreat-work-smarter-for-aed-67"
+    "title": "Redeemable Pool & Beach Day Pass – Taj Exotica The Palm",
+    "price_text": "AED 150 per adult · AED 99 per child",
+    "details": "Day access to the pool (7am to 8pm) and the private beach until sunset, with the pass value to spend on food and drinks at the resort. Book ahead; not valid on public holidays.",
+    "official_url": "https://giftvouchers.tajexoticapalmdubai.com/products/60849/redeemable-pool-beach-day-pass"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ce3dfc4b-ea55-48c9-a8df-e3dc76667688",
+   "set": {
+    "official_url": "https://www.marriott.com/en-us/hotels/dxbjw-jw-marriott-marquis-hotel-dubai/dining/"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cad49a3a-a126-4082-928c-89d5f9320d40",
+   "set": {
+    "official_url": "https://mccaffertysyas.com/whats-on-yas/",
+    "price_text": "AED 219 with unlimited drinks",
+    "details": "Nellie Rua's Saturday Brunch at McCafferty's Irish Pub, Hilton Abu Dhabi Yas Island, from 1pm to 5pm, with unlimited drinks and a selection of dishes."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "db744180-ce5a-406d-843a-315434e994d7",
+   "set": {
+    "official_url": "https://www.hudayriyatisland.ae/en/events/dining-at-ilios",
+    "price_text": "AED 100 Mon to Fri · AED 200 Sat and Sun (loungers AED 150)",
+    "details": "Fully redeemable on food and drinks. Opens at 12pm Monday to Thursday and 11am Friday to Sunday."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2353a38d-fa08-4720-9c8c-0955c394276a",
+   "set": {
+    "official_url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-qasr/dining/al-qasr-the-hide"
    }
   },
   {
@@ -209,25 +178,17 @@
   },
   {
    "table": "deals",
-   "id": "2116d217-46e8-4406-94fb-7d59eb85fb4f",
+   "id": "5656d897-b70c-4050-bbeb-76db981cf3f2",
    "set": {
-    "official_url": "https://www.fairmont.com/en/hotels/abu-dhabi/fairmont-bab-al-bahr/wellness.html"
+    "official_url": "https://www.carltondowntown.com/offers/the-work-hub-retreat-work-smarter-for-aed-67"
    }
   },
   {
    "table": "deals",
-   "id": "84ffdd90-5a94-4929-9571-b90df55f8638",
+   "id": "985b0d2d-a2c7-453b-b23a-454038afcd76",
    "set": {
-    "status": "rejected"
-   }
-  },
-  {
-   "table": "deals",
-   "id": "cad49a3a-a126-4082-928c-89d5f9320d40",
-   "set": {
-    "official_url": "https://mccaffertysyas.com/whats-on-yas/",
-    "price_text": "AED 219",
-    "details": "Nellie Rua's Saturday Brunch at McCafferty's Irish Pub, Hilton Abu Dhabi Yas Island, from 1pm to 5pm, with unlimited food and drinks."
+    "official_url": "https://www.theguilddubai.com/whatson/midnightcrabclubattheaviary",
+    "price_text": "AED 499 for two · AED 899 for four"
    }
   },
   {
@@ -241,14 +202,6 @@
   },
   {
    "table": "deals",
-   "id": "db744180-ce5a-406d-843a-315434e994d7",
-   "set": {
-    "official_url": "https://www.hudayriyatisland.ae/en/events/dining-at-ilios",
-    "price_text": "AED 100 Mon to Fri, AED 200 Sat and Sun (loungers AED 150)"
-   }
-  },
-  {
-   "table": "deals",
    "id": "f3fb378a-6f77-4a77-9fda-82afe9b8d2fb",
    "set": {
     "official_url": "https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/dining/"
@@ -258,14 +211,16 @@
    "table": "places",
    "id": "02e3cef9-91ba-4e4f-871e-89e35c43a734",
    "set": {
-    "official_url": "https://puro.ae/1484-by-puro/"
+    "official_url": "https://visitjebeljais.com/blog/1484-by-puro-one-of-the-best-restaurants-in-the-uae",
+    "hours_text": "Tue 2pm–9pm · Wed–Sun 9am–9pm · closed Mon"
    }
   },
   {
    "table": "places",
    "id": "dd164f53-99a8-4110-a02d-b8223dd5b9f5",
    "set": {
-    "description": "Indoor family entertainment centre with rides, arcade games, soft play areas and an inflatable air park."
+    "description": "Indoor family entertainment centre with rides, video games, a multi-level soft play area and Air Park inflatables.",
+    "price_text": "From AED 204 for 26 plays"
    }
   }
  ]
