@@ -1,0 +1,63 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ae994250-2666-4138-a805-3d43d9b50518",
+   "set": {
+    "title": "Cavo Presents - New Year's Eve 2026: The Ultimate Countdown Experience",
+    "venue": "Cavo, Ramee Dream Hotel",
+    "area": "Business Bay",
+    "end_time": "04:00:00",
+    "description": "New Year's Eve countdown party at Cavo, on the 6th floor of Ramee Dream Hotel in Business Bay. Table bookings recommended."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ea1a9ce4-069c-48fa-8ad7-e18c3090d467",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/events/heart-of-the-community",
+    "start_time": "16:00:00",
+    "end_time": "23:00:00",
+    "description": "Heart of the Community returns to Al Hosn with a seasonal family and lifestyle programme, open from 4pm to 11pm."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "87f78776-fa49-4b1e-88b4-3b486c4d16a1",
+   "set": {
+    "title": "Redeemable Pool & Beach Day Pass – Taj Exotica The Palm",
+    "price_text": "AED 150 per adult · AED 99 per child",
+    "details": "Day access to the pool (7am to 8pm) and the private beach until sunset, with the pass value to spend on food and drinks at the resort. Book ahead; not valid on public holidays.",
+    "official_url": "https://giftvouchers.tajexoticapalmdubai.com/products/60849/redeemable-pool-beach-day-pass"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2116d217-46e8-4406-94fb-7d59eb85fb4f",
+   "set": {
+    "details": "AED 100 (Mon to Thu) or AED 150 (Fri to Sun) of the pass is redeemable on food and drinks. Entry-only passes cost AED 120 / AED 170; children 6 to 12 pay AED 50 / AED 75."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "db744180-ce5a-406d-843a-315434e994d7",
+   "set": {
+    "details": "Fully redeemable on food and drinks. Opens at 12pm Monday to Thursday and 11am Friday to Sunday."
+   }
+  },
+  {
+   "table": "places",
+   "id": "02e3cef9-91ba-4e4f-871e-89e35c43a734",
+   "set": {
+    "hours_text": "Tue 2pm–9pm · Wed–Sun 9am–9pm · closed Mon"
+   }
+  },
+  {
+   "table": "places",
+   "id": "dd164f53-99a8-4110-a02d-b8223dd5b9f5",
+   "set": {
+    "price_text": "From AED 204 for 26 plays"
+   }
+  }
+ ]
+}
