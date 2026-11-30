@@ -1,0 +1,41 @@
+{
+ "note": "30.11.2026 okno APKA 4: brakujące miejsca z listy 29.11 (audit/otbt_status.txt) – tylko z oficjalną stroną lub oficjalnym sprzedawcą biletów; strony sprawdzone (diag_urls_browser / wyszukiwanie). + Drift Beach pool & beach day.",
+ "places": [
+  {"name": "The Dubai Fountain", "category": "attractions", "area": "Burj Lake, Downtown Dubai", "city": "Dubai",
+   "description": "The world's largest choreographed fountain on Burj Lake at the foot of Burj Khalifa: water, music and light shows free to watch from the promenade, with the Boardwalk and abra rides for a closer view.",
+   "hours_text": "Evening shows daily every 30 minutes, 6 PM – 11 PM; afternoon shows Sat–Thu 1 PM & 1:30 PM, Fri 2 PM & 2:30 PM",
+   "price_text": "Free to watch", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://thedubaimall.com/en/entertain-detail/dubai-fountain", "status": "approved", "source_name": "The Dubai Mall (official)"},
+  {"name": "Hatta Heritage Village", "category": "museums", "area": "Hatta", "city": "Dubai",
+   "description": "Restored mountain village of around 30 mud-and-stone buildings in Hatta, with an old mosque, an 1896 fort and two hilltop watchtowers from 1888, showing how life looked in the Hajar Mountains.",
+   "hours_text": "7:30 AM – 8:30 PM", "price_text": "Free", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.dm.gov.ae/historic_item/hatta-heritage-village/", "status": "approved", "source_name": "Dubai Municipality"},
+  {"name": "Terra – The Sustainability Pavilion", "category": "museums", "area": "Expo City Dubai", "city": "Dubai",
+   "description": "Expo 2020's sustainability pavilion at Expo City Dubai: walk through a forest canopy and under the ocean in interactive exhibits about how everyday choices affect nature.",
+   "hours_text": "Daily 10 AM – 6 PM (last entry 5:30 PM)", "price_text": "Adults AED 100, children (4–11) AED 80", "is_free": false, "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://terra.expocitydubai.com/visit", "status": "approved", "source_name": "Expo City Dubai (official)"},
+  {"name": "Museum of Candy", "category": "attractions", "area": "Umm Hurair, Oud Metha", "city": "Dubai",
+   "description": "Indoor candy-themed attraction with 15+ colourful rooms, from a gummy bear pool to a fairy floss room, with sweets to taste along the way. About an hour's visit, under-3s free.",
+   "hours_text": "Open daily", "price_text": "From AED 99", "is_free": false, "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://feverup.com/m/255665", "status": "approved", "source_name": "Fever (official ticketing)"},
+  {"name": "Chaos Karts Dubai", "category": "active", "area": "Al Quoz", "city": "Dubai",
+   "description": "Indoor electric go-karting with projected video-game tracks that change as you race, no headsets needed. A race lasts 20 minutes; drivers must be at least 1.30 m tall.",
+   "hours_text": "Mon–Thu 1 PM – 10 PM; Fri–Sat 11 AM – 11 PM; Sun 11 AM – 10 PM", "is_free": false, "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://dubai.platinumlist.net/event-tickets/chaos-karts-dubai-the-immersive-karting-experience", "status": "approved", "source_name": "Platinumlist (ticket seller)"},
+  {"name": "The Lost World Aquarium", "category": "attractions", "area": "Atlantis, The Palm", "city": "Dubai",
+   "description": "Atlantis' aquarium, reopened in 2025 as the Lost World: 14 themed chambers with sharks, rays and about 65,000 sea creatures, plus projections and interactive displays. Free for Atlantis hotel guests.",
+   "hours_text": "Daily 10 AM – 9 PM", "price_text": "Adults AED 105, children AED 85", "is_free": false, "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://www.atlantis.com/dubai/atlantis-the-palm/experiences/aquaventure-world/lost-world", "status": "approved", "source_name": "Atlantis, The Palm (official)"},
+  {"name": "Tel Moreeb (Moreeb Dune)", "category": "daytrips", "area": "Liwa, Al Dhafra", "city": "Abu Dhabi",
+   "description": "One of the world's tallest sand dunes, about 300 m high, at the edge of the Empty Quarter south of Liwa Oasis. Reachable on a paved road; in winter it hosts the Liwa festival hill climb.",
+   "price_text": "Free", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/natural-wonders/tel-moreeb", "status": "approved", "source_name": "Visit Abu Dhabi"}
+ ],
+ "deals": [
+  {"title": "Pool & Beach Day", "deal_type": "day_pass", "venue": "Drift Beach", "area": "One&Only Royal Mirage, Al Sufouh", "city": "Dubai",
+   "days_of_week": [0,1,2,3,4,5,6], "start_time": "10:00", "end_time": "19:00",
+   "price_text": "Sun lounger from AED 150 per person; cabanas from AED 600 for two",
+   "details": "Adults-only beach club day at Drift (21+, ages 16–20 with a parent) with pool and beach access from a sun lounger, cabana or island bed.",
+   "official_url": "https://www.driftbeachdubai.com/", "status": "approved", "source_name": "Drift Beach Dubai (official)"}
+ ]
+}
