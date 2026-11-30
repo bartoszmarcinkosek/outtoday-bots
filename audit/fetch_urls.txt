@@ -1,3 +1,4 @@
-https://visitabudhabi.ae/en/things-to-do
-https://visitabudhabi.ae/en/where-to-go
-https://visitabudhabi.ae/en/where-to-go/regions/al-ain
+akw | https://alkhawaneejwalk.ae/en/whats-on/events
+fm | https://www.fujairahmall.ae/events
+bw | https://bluewatersdubai.ae/en/whats-on/events/eid-al-etihad
+le | https://www.lastexit.ae/en/whats-on
