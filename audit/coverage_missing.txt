@@ -1,0 +1,62 @@
+# 2026-11-30 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
+# rodzaj | miasto | nazwa | url
+place | Ajman | Aamnah Bint Ahmad Al Ghurair Mosque | https://visit-ajman.ae/en/destinations/ajman-city/aamnah-bint-ahmad-al-ghurair-mosque/
+place | Ajman | Ajman Stud | https://visit-ajman.ae/en/destinations/ajman-city/ajman-stud/
+place | Ajman | Al Tallah Camel Racecourse | https://visit-ajman.ae/en/destinations/ajman-city/al-tallah-camel-racecourse/
+place | Ajman | Al Zorah - Marina 1 | https://visit-ajman.ae/en/destinations/ajman-city/al-zorah-marina-1/
+place | Ajman | Aqua Bounce | https://visit-ajman.ae/en/destinations/ajman-city/aqua-bounce/
+place | Ajman | Funtastico | https://visit-ajman.ae/en/destinations/ajman-city/funtastico/
+place | Ajman | Marina | https://visit-ajman.ae/en/destinations/ajman-city/marina/
+place | Ajman | Quest for Adventure | https://visit-ajman.ae/en/destinations/ajman-city/quest-for-adventure/
+place | Ajman | Rashid Al Khadar House Rashid Al Khader House is a significant undertaking pays  | https://visit-ajman.ae/en/destinations/ajman-city/rashid-al-khadar-house/
+place | Ajman | Hassa Buweid Castle | https://visit-ajman.ae/en/destinations/al-manama/hassa-buweid-castle/
+place | Ajman | Masfout Hiking Routes Safety | https://visit-ajman.ae/en/destinations/masfout/masfout-hiking-routes-safety/
+place | Al Ain | UNESCO World Heritage Site | https://visitabudhabi.ae/en/things-to-do/culture/heritage/unesco-sites
+place | Ras Al Khaimah | Actionflight | https://visitrasalkhaimah.com/discover/activities/actionflight/
+place | Ras Al Khaimah | Equestrian Centre | https://visitrasalkhaimah.com/discover/activities/equestrian-centre/
+place | Ras Al Khaimah | Fly Zone | https://visitrasalkhaimah.com/discover/activities/fly-zone/
+place | Ras Al Khaimah | Sonara Camp Al Wadi | https://visitrasalkhaimah.com/discover/activities/sonara-camp-al-wadi/
+place | Ras Al Khaimah | Al Qassimi Palace, Ras Al Khaimah | https://visitrasalkhaimah.com/discover/attractions/al-qassimi-palace/
+place | Ras Al Khaimah | Mohammed Bin Salem Mosque | https://visitrasalkhaimah.com/discover/attractions/mohammed-bin-salem-mosque/
+place | Sharjah | Sky Adventures | https://www.visitsharjah.com/activities/adventure/sky-adventures/
+place | Sharjah | Zerzura | https://www.visitsharjah.com/activities/adventure/zerzura/
+place | Sharjah | Bait Al Serkal And Bait Obaid Al Shamsi | https://www.visitsharjah.com/activities/arts/bait-al-serkal-and-bait-obaid-al-shamsi/
+place | Sharjah | Emirates Fine Arts Society | https://www.visitsharjah.com/activities/arts/emirates-fine-arts-society/
+place | Sharjah | Kalba Ice Factory | https://www.visitsharjah.com/activities/arts/kalba-ice-factory/
+place | Sharjah | Maraya Arts Centre | https://www.visitsharjah.com/activities/arts/maraya-arts-centre/
+place | Sharjah | The Flying Saucer | https://www.visitsharjah.com/activities/arts/the-flying-saucer/
+place | Sharjah | Al Khan Beach | https://www.visitsharjah.com/activities/beaches/al-khan-beach/
+place | Sharjah | Al Luluyah Beach | https://www.visitsharjah.com/activities/beaches/al-luluyah-beach/
+place | Sharjah | Cultural Square | https://www.visitsharjah.com/activities/culture/cultural-square/
+place | Sharjah | Dr. Sultan Al-Qasimi Centre | https://www.visitsharjah.com/activities/culture/dr-sultan-al-qasimi-centre/
+place | Sharjah | Holy Quran Academy | https://www.visitsharjah.com/activities/culture/holy-quran-academy/
+place | Sharjah | Sharjah Public Library | https://www.visitsharjah.com/activities/culture/sharjah-public-library/
+place | Sharjah | Al Jada | https://www.visitsharjah.com/activities/family/al-jada/
+place | Sharjah | Al Layah Canal | https://www.visitsharjah.com/activities/family/al-layah-canal/
+place | Sharjah | Natural History & Botanical Museum | https://www.visitsharjah.com/activities/family/natural-history-botanical-museum/
+place | Sharjah | Pearls Kingdom | https://www.visitsharjah.com/activities/family/pearls-kingdom/
+place | Sharjah | Sahara Centre | https://www.visitsharjah.com/activities/family/sahara-centre/
+place | Sharjah | Shees Rest Area | https://www.visitsharjah.com/activities/family/shees-rest-area/
+place | Sharjah | The Island Of Legends | https://www.visitsharjah.com/activities/family/the-island-of-legends/
+place | Sharjah | Al Adwani Tower | https://www.visitsharjah.com/activities/heritage/al-adwani-tower/
+place | Sharjah | Al Mudharsa Tower | https://www.visitsharjah.com/activities/heritage/al-mudharsa-tower/
+place | Sharjah | Bait Khalid Bin Ibrahim | https://www.visitsharjah.com/activities/heritage/bait-khalid-bin-ibrahim/
+place | Sharjah | Fili Fort | https://www.visitsharjah.com/activities/heritage/fili-fort/
+place | Sharjah | Fili Heritage Souq | https://www.visitsharjah.com/activities/heritage/fili-heritage-souq/
+place | Sharjah | Hisn Khorfakkan | https://www.visitsharjah.com/activities/heritage/hisn-khorfakkan/
+place | Sharjah | Jebel Faya (Faya Palaeolandscape) | https://www.visitsharjah.com/activities/heritage/jebel-faya/
+place | Sharjah | Majlis Al Midfa | https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/
+place | Sharjah | Sharjah Heritage Museum | https://www.visitsharjah.com/activities/heritage/sharjah-heritage-museum/
+place | Sharjah | Shees Heritage Museum And Library | https://www.visitsharjah.com/activities/heritage/shees-heritage-museum-and-library/
+place | Sharjah | Al Rafisah Hiking Trail | https://www.visitsharjah.com/activities/hiking-trails/al-rafisah-hiking-trail/
+place | Sharjah | Wadi Shees Nature Trail | https://www.visitsharjah.com/activities/hiking-trails/wadi-shees-nature-trail/
+place | Sharjah | Al Dhaid Wildlife Museum | https://www.visitsharjah.com/activities/nature-and-wildlife/al-dhaid-wildlife-museum/
+place | Sharjah | Al Qurm Protected Area | https://www.visitsharjah.com/activities/nature-and-wildlife/al-qurm-protected-area/
+place | Sharjah | Fili Petting Farm | https://www.visitsharjah.com/activities/nature-and-wildlife/fili-petting-farm/
+place | Sharjah | Islamic Botanical Garden | https://www.visitsharjah.com/activities/nature-and-wildlife/islamic-botanical-garden/
+place | Sharjah | Shajar | https://www.visitsharjah.com/activities/nature-and-wildlife/shajar/
+place | Sharjah | Shees Village | https://www.visitsharjah.com/activities/nature-and-wildlife/shees-village/
+place | Sharjah | Wadi Shees | https://www.visitsharjah.com/activities/nature-and-wildlife/wadi-shees/
+place | Sharjah | Big Red | https://www.visitsharjah.com/activities/sports/big-red/
+place | Sharjah | Diving In Khorfakkan | https://www.visitsharjah.com/activities/sports/diving-in-khorfakkan/
+place | Sharjah | Xquarry Off Road Adventure Park | https://www.visitsharjah.com/activities/sports/xquarry-off-road-adventure-park/

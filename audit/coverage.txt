@@ -1,0 +1,8 @@
+# Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze
+
+## 2026-11-30
+places | Abu Dhabi | wzorzec 4 | mamy 4 | 100%
+places | Ajman | wzorzec 23 | mamy 12 | 52%
+places | Al Ain | wzorzec 7 | mamy 6 | 86%
+places | Ras Al Khaimah | wzorzec 18 | mamy 12 | 67%
+places | Sharjah | wzorzec 91 | mamy 49 | 54%
