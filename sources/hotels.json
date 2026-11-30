@@ -1400,6 +1400,11 @@
   "url": "https://shurooq.gov.ae/portfolio/al-badayar-retreat"
  },
  {
+  "name": "Al Faya Retreat (Sharjah Collection)",
+  "city": "Sharjah",
+  "url": "https://sharjahcollection.ae/"
+ },
+ {
   "name": "Centro Sharjah",
   "city": "Sharjah",
   "url": "https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah"
@@ -1418,6 +1423,11 @@
   "name": "Coral Beach Resort Sharjah",
   "city": "Sharjah",
   "url": "https://coralbeachresortae.com/"
+ },
+ {
+  "name": "Coral Beach Resort Sharjah",
+  "city": "Sharjah",
+  "url": "https://www.hmhhotelgroup.com/coral-hotels-resorts-beach-sharjah/special-offers/day-pass-access-beach-and-lunch"
  },
  {
   "name": "Coralbay Beachfront Hotel Apartment Khorfakkan",
@@ -1460,6 +1470,16 @@
   "url": "https://loulouabeach.com/"
  },
  {
+  "name": "Nejoum Al Emarate Hotel",
+  "city": "Sharjah",
+  "url": "https://nejoumalemarate.ae/"
+ },
+ {
+  "name": "Nest Hotel Sharjah",
+  "city": "Sharjah",
+  "url": "https://www.nest-hotel.com/"
+ },
+ {
   "name": "Novotel Sharjah Expo Centre",
   "city": "Sharjah",
   "url": "https://all.accor.com/hotel/9788/index.en.shtml"
@@ -1473,6 +1493,11 @@
   "name": "Oceanic Khorfakkan Resort & Spa",
   "city": "Sharjah",
   "url": "https://www.oceanichotel.com/"
+ },
+ {
+  "name": "Oceanic Khorfakkan Resort & Spa",
+  "city": "Sharjah",
+  "url": "https://www.oceanichotel.com/about-us/"
  },
  {
   "name": "Pullman Sharjah",
@@ -1493,6 +1518,11 @@
   "name": "Ramada Hotel & Suites by Wyndham Sharjah",
   "city": "Sharjah",
   "url": "https://www.wyndhamhotels.com/en-uk/ramada/sharjah-united-arab-emirates/ramada-hotel-and-suites-sharjah/overview"
+ },
+ {
+  "name": "Sahara Beach Resort & Spa",
+  "city": "Sharjah",
+  "url": "https://saharabeachresort.ae/"
  },
  {
   "name": "Sharjah Palace Hotel",
