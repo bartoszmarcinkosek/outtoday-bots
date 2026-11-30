@@ -8,6 +8,14 @@ _ts = open(os.path.join(root, 'src/photos.ts'), encoding='utf-8').read()
 _m = re.search(r"const DISABLED = new Set\(\[(.*?)\]\)", _ts, re.S)
 _disabled = set(re.findall(r"'([^']+)'", _m.group(1))) if _m else set()
 files = [f for f in files if f[:-4] not in _disabled]
+# 30.11: konkretne miejsce (lm_*) z choć jednym prawdziwym zdjęciem (podpis w photos/credits.json) i tak nie pokazuje
+# zdjęć z AI (photos.ts) – te pliki też nie trafiają do aplikacji (zwolnione miejsce w limicie 1000 plików).
+import json as _j0
+_cr0 = _j0.load(open(os.path.join(root, '..', 'photos', 'credits.json')))
+_byk = collections.defaultdict(list)
+for f in files: _byk[re.sub(r'-\d+\.jpg$', '', f)].append(f)
+_hidden = {f for k, fs in _byk.items() if k.startswith('lm_') and any(x[:-4] in _cr0 for x in fs) for f in fs if f[:-4] not in _cr0}
+files = [f for f in files if f not in _hidden]
 # Limit EAS Update: 1000 plików na aktualizację (28.11.2026 przekroczony: 1002). Dlatego aplikacja dostaje tylko
 # jedną wersję zdjęcia – większą (full/, 400x600) – także na kartę. Małe pliki zostają w repo, ale nie trafiają do aplikacji.
 def src(f):
