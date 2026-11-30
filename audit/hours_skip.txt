@@ -27,3 +27,113 @@ a096643f-552a-4118-8121-df117e7232b8 | Tashkeel | current site lists Alserkal an
 6462cdad-9a0f-4b47-ac63-b8cf8f4d3926 | Arabia's Wildlife Centre | only secondary sources (2023/undated), disagree on Sunday hours | 2026-11-30
 b8ef7e38-85e6-466a-ac19-0bb4e01591e8 | Children's Farm (Sharjah Desert Park) | only undated secondary park hours, no own hours | 2026-11-30
 f462f73d-ce0d-4134-9951-e1ac85987bf4 | Fun City | chain of many mall branches, no single opening hours | 2026-11-30
+fd418970-2798-46d7-81a8-6126763a87eb | Shees Park | bot: Official Visit Sharjah page lacks hours; third-party sources conflict (7am–10:30 | 2026-11-30
+cdc7e56e-357d-4969-9a77-cc9466ffc1a2 | Al Barsha Pond Park | bot: Official Visit Dubai page lacks hours; third-party sources conflict. | 2026-11-30
+b3a6f04a-1267-4187-8401-00002a662170 | Al Fahidi Historical Neighbourhood | bot: Official Visit Dubai page not retrieved; third-party sources conflict (24-hour,  | 2026-11-30
+562f5891-0afe-4b31-b28d-07382e0793a2 | Flip Out Dubai | bot: No official-site hours found; third-party sources conflict. | 2026-11-30
+9b68b624-9229-48de-88bb-ebdf71f1af3e | Meydan Golf (The Track) | bot: No official or tourism-authority source found; third-party hours conflict | 2026-11-30
+2e0964f3-fec8-4f98-9077-5e34ed6d0954 | Al Rabi Tower and Hiking Trail | bot: Official Visit Sharjah pages lack hours; third-party sources conflict | 2026-11-30
+067bf726-a842-4853-80ca-d65c901ef7ea | Al Ain Raceway | bot: Official site lists only summer hours; no current winter schedule found. | 2026-11-30
+10830757-a6bb-46f9-bbac-b5d1c47a5256 | Khor Kalba Fort | bot: No hours on official Sharjah pages; sources conflict; fort possibly closed. | 2026-11-30
+893eeab1-e716-4d2a-a3fb-ffb691ac03c1 | Emirates Golf Club | bot: Official leisure page gives 6AM–10PM; third-party sources say 23:00; conflicting | 2026-11-30
+f89c0c60-0d82-4889-9f66-fc043c0c2d4e | Al Majaz Waterfront | bot: Trusted official sources give no hours; third-party sites conflict (24h vs 8AM–1 | 2026-11-30
+440018e3-39f3-4a10-833b-b163332cd093 | Pixoul Gaming | bot: Official site unreachable; Al Qana page says temporarily closed; sources conflic | 2026-11-30
+806bae58-0da8-45c8-b6bc-68e1ab847d91 | Kayaking at Louvre Abu Dhabi | bot: Fixed session times, booking-only; conflicting third-party session times | 2026-11-30
+1b4873ac-c1a4-467a-9862-f87003301ced | Reem Central Park | bot: No official source found; third-party sites conflict on hours | 2026-11-30
+791ff1ca-cf2e-4aec-b015-a2710a84fc9a | Khor Kalba Mangrove Centre | bot: No official source found; blogs conflict on Sunday and closing times. | 2026-11-30
+9607c763-7c89-4e14-aab5-1fdd67254db9 | Al Seef | bot: Official pages conflict: plan-your-visit lists later Friday–Sunday closing than  | 2026-11-30
+bd4b1ae8-7916-4e1c-9164-5332e8cc60ee | Al Qasba | bot: Only official-site hours found are for a bus tour; sources conflict | 2026-11-30
+dee8396e-2a12-45e7-89d8-767c2fbbbe03 | Dibba Al Hisn Fort | bot: Official Visit Sharjah pages lack hours; hours appear only on unofficial sites. | 2026-11-30
+48650433-0c3e-4ebc-83b8-0ca52867957f | Yas Marina Circuit driving experience | bot: Official site says driving experiences are schedule-based; sources conflict. | 2026-11-30
+34381212-7fd8-4830-aadc-f25516a5af87 | Dubai Autodrome & Kartdrome | bot: Official pages conflict: contact page says 12:00–00:00 daily; Arrive & Drive pag | 2026-11-30
+d94ef222-c2aa-4071-98f0-5f4ff9778a5b | Emirates Palace public areas | bot: Sources conflict; no official hours found; official site not verified. | 2026-11-30
+b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f | Fujairah Adventure Park | bot: Official site conflicts on weekend hours; seasonal closure unclear. | 2026-11-30
+81c2d09e-95f8-4625-b9f6-ac476fa79584 | XLine Dubai Marina | bot: Official XDubai sources conflict on weekdays and hours; no single current schedu | 2026-11-30
+bf7895a8-ffb1-4f60-b678-dc83f52ff5bf | Dubai Polo & Equestrian Club | bot: Official rate card and third-party listings conflict on club hours | 2026-11-30
+3cebfe2f-d46e-448b-b94b-68615ac669d6 | Hamdan Sports Complex | bot: Official site not retrieved; third-party listings disagree on Friday hours | 2026-11-30
+0773cf3c-412d-4beb-a7b4-72f95b310731 | Top Chef Cooking Studio | bot: Official site gives no hours; only classes Sat–Thu; directories conflict. | 2026-11-30
+7d276953-3e82-49d9-aa8f-5a0747eba1bc | Spice Souk | bot: Official Visit Dubai page shows no hours; third-party sources conflict | 2026-11-30
+45aaab6f-5f3e-488d-874d-ffeb5227f53d | La Perle | bot: Official site not retrieved; third-party sources conflict on show days. | 2026-11-30
+a2e16499-76f5-4588-b3a9-fe6871204a24 | Splash 'n' Party | bot: Official site pages conflict on Al Safa 2 hours. | 2026-11-30
+fa2d33bd-387e-4118-bfda-845fd09302e0 | Dubai Opera | bot: Official site gives only Box Office hours; venue hours tied to shows, and third- | 2026-11-30
+7c7e2f5d-6ab9-4d75-822b-251726f9ed18 | Arabian Desert Camel Riding Centre | bot: Official site shows no hours; third-party sources conflict. | 2026-11-30
+10c67c12-82d6-4cf1-aa64-6f05ebc3c992 | Mirzam Chocolate Makers | bot: no JSON | 2026-11-30
+38703f9f-aa7a-452c-aa01-5f65dc86c3f4 | Bear Grylls Explorers Camp | bot: Official page lists no hours; third-party sources conflict and camp reportedly c | 2026-11-30
+df83436b-c3ca-4952-a105-75f2ca95579d | Souk Al Bahar | bot: Official site gives conflicting mall hours; Custom Shop page differs too | 2026-11-30
+740c16bf-5dc4-48ca-9672-aff45a7cd73d | Waterfront Market | bot: Official pages disagree on Friday fish closure times; sections differ. | 2026-11-30
+91a7dc04-256f-43c4-ace8-630cc5ee0f4c | Al Hamra Golf Club | bot: No official hours found; third-party sources conflict. | 2026-11-30
+7b9d5eb7-b579-4cef-a795-7e3f384e16ce | Al Qawasim Corniche | bot: Official tourism page shows no opening hours; only third-party sites. | 2026-11-30
+9f2ddb76-215e-4d83-875e-19ea07130526 | Al Zorah Nature Reserve | bot: No official source found; third-party sources conflict on hours | 2026-11-30
+69812193-e697-4b05-8302-3faccf737d20 | Al Khor Waterfront | bot: No official or tourism-authority source with hours found; only untrusted aggrega | 2026-11-30
+833210a7-de38-4f17-95fd-8ecdee747585 | Marsa Ajman | bot: Official and tourism-authority pages show no hours; third-party listings conflic | 2026-11-30
+a9487299-c84c-4813-a73a-7851c47e35c3 | Ajman Dhow Yard | bot: Non-official sources conflict; no official Visit Ajman hours found | 2026-11-30
+b906d314-29d1-4c92-9fb9-207ed16d003b | Umm Al Quwain Fort and Museum | bot: No official government or tourism source gave hours; third-party sites conflict. | 2026-11-30
+de593fb3-9bbf-462e-84e8-439339709ee8 | Al Zorah Golf Club | bot: Only untrusted sources; official site lists no course hours; sources disagree. | 2026-11-30
+66abb49d-fe05-45e5-a392-a3b162b37810 | Souq Al Qattara | bot: Official sources conflict: visitalain.ae says 9–20 daily; visitabudhabi.ae gives | 2026-11-30
+1b69373d-beb0-41c2-bd1f-8c74cd5a877b | Masafi Friday Market | bot: Official Fujairah tourism sites give conflicting daily hours (8am–10pm vs 7am–11 | 2026-11-30
+a253a6b7-d3d1-435d-8109-ba41d32b34b6 | Masfout Museum | bot: Official Visit Ajman pages show no hours; third-party sources conflict on Wednes | 2026-11-30
+315af5c4-0c5c-4125-b9cc-61077a819015 | Al Safia Park | bot: Sources conflict (10:00–22:00 vs 24h); no official source found. | 2026-11-30
+68639982-c1a6-43be-a2fc-dc4be41e4bf3 | Al Labsah Camel Racetrack | bot: No official source; hours are race-based, seasonal, and conflicting across unoff | 2026-11-30
+9dd7def3-ea5b-45fb-bff9-669289909f3d | Al Zorah Mangrove Kayaking | bot: No official operator or Ajman tourism source; sources conflict on hours | 2026-11-30
+a3762159-c158-4d2b-a17c-490bff079547 | Sheikh Zayed Mosque Fujairah | bot: Sources conflict on hours; official page gives no weekly day breakdown | 2026-11-30
+cc306842-ba73-4429-ae46-b4622f3dda27 | Manama Museum | bot: Official Manama Museum page lists no hours; only unofficial sites give conflicti | 2026-11-30
+109cdc74-cc89-4a7e-b2b9-97cfbebfa162 | Ain Al Madhab Gardens | bot: Official listing ambiguous; third-party sources conflict on hours and Sunday clo | 2026-11-30
+52fc5728-951f-4464-995c-eb97d533a894 | Sheikh Khalifa Bin Zayed Al Nahyan Mosque | bot: No official or government source found; third-party listings conflict (04:30–21: | 2026-11-30
+6cbc99d5-6655-431b-9376-124826d5528e | Kalba Corniche | bot: Official Visit Sharjah pages list no hours; third-party sources conflict. | 2026-11-30
+64a7dfc3-7295-4325-95f9-02a4d049063f | Kalba Hanging Gardens | bot: Official Visit Sharjah page lacks hours; other sources conflict. | 2026-11-30
+1312d477-d20f-417b-9ab8-849e83db0721 | The Jam Jar | bot: Official site hours not verified; third-party sources conflict on Sunday and Fri | 2026-11-30
+8adde3f6-2757-47a6-9421-bea2c79216bb | Mangrove kayaking (Al Qawasim Corniche) | bot: Official page gives no hours; non-official sources conflict. | 2026-11-30
+635ec3c5-cb6e-4e2f-8713-8caebc18ffc9 | Aljada | bot: Sources conflict; no official Aljada hours; multiple places share the name | 2026-11-30
+f1978601-3881-4d3d-8beb-1e6d17985209 | Sharjah Mosque | bot: No official hours found; non-official sources conflict. | 2026-11-30
+db06e53c-d1b8-4219-987a-9d4f8232b585 | Kalba Bird of Prey Centre | bot: Only official hours source is outdated; trusted Visit Sharjah lacks times; other | 2026-11-30
+184f7149-e3e9-4cbd-af50-20d1bec7686f | Kuwaiti Souq | bot: Official hours conflict with other sources; no official Kuwaiti Souq listing | 2026-11-30
+778d6fd6-0fb8-4ade-aac2-909a369241d4 | Central Souk (Blue Souk) | bot: Official page hours not retrieved; third-party sources conflict. | 2026-11-30
+1beb58a8-eee9-45d0-ba98-d2e27bd85308 | Jais Ropes Course | bot: Jebel Jais reported closed with no reopening date; hours conflict across sources | 2026-11-30
+b5b65fe1-65e2-49fe-af56-f0abe095650e | Al Hefaiyah Lake | bot: Only trusted source lacks hours; other sites conflict (24-hour access vs 4pm–1am | 2026-11-30
+35bae0be-d310-4202-a375-3c16f3ef1244 | Al Qudra Cycle Track | bot: Official Visit Dubai page shows no opening hours; only non-trusted sites list th | 2026-11-30
+97c7a335-709d-4f01-88ff-365f71a73391 | Al Suhub Rest House | bot: No official or trusted source found; third-party sites conflict on hours. | 2026-11-30
+70aac5c5-1bc9-4bb3-bd41-eac1355f4e7d | Najd Al Maqsar Heritage Village | bot: Official Visit Sharjah pages list no hours; aggregators conflict with each other | 2026-11-30
+4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8 | Al Hefaiyah Mountain Conservation Centre | bot: Government sources conflict on closing time (18:00 vs 18:30). | 2026-11-30
+ed063a34-e26f-4991-bb88-e524aaf3bfb3 | Hatta Horses at Wadi Hub | bot: Official pages give no clear horse-riding hours; sources conflict. | 2026-11-30
+a7757508-8b2d-4a96-a267-60ce7710bec2 | Souq Sharia't Al Dhaid | bot: Official page shows no hours; only Ramadan or unofficial sources found | 2026-11-30
+e69e086a-c09c-481c-894f-afaa54458897 | Wasit Nature Reserve | bot: Official sources conflict on Sunday status and Friday opening time | 2026-11-30
+669abeb1-02b9-4e8a-bd14-31374f125189 | Bin Sultan Mosque | bot: Official page not retrieved; only third-party listings with unverified hours fou | 2026-11-30
+7616215a-5a76-4a4e-b44f-8dad4d63fa0b | Sira Khorfakkan (Shark Island) | bot: Official sources give no hours; third-party sites conflict. | 2026-11-30
+47a65c95-2066-43bf-b386-87e37f40ae26 | RollDXB | bot: Official site lacks hours; third-party sources conflict | 2026-11-30
+3a6d2fe7-38a3-4f56-9d2a-e746da3535ed | Souk Sharq | bot: Official Visit Sharjah pages list no opening hours; only unofficial map sites do | 2026-11-30
+10411df7-fe38-40e4-8e86-9dd7218d6d84 | Al Dhaid Fort | bot: Official Visit Sharjah page not retrieved; only unofficial sources, which disagr | 2026-11-30
+e3557f26-9555-4308-8e86-d268b1b0f68f | Stray Dogs Center UAQ | bot: Official site lists only 10AM–3PM office hours without weekdays; 2GIS conflicts. | 2026-11-30
+635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5 | Brown Bear Magic Cafe & Shop | bot: No trusted source for café hours; listings conflict and are outdated. | 2026-11-30
+08f6ab97-d79a-4891-a4d5-696818e1c4be | Hive Board Game Cafe | bot: Official site hours conflict with third-party listings; official page appears ou | 2026-11-30
+5ab4df62-dafc-48f9-9f61-7ed6a30e7387 | The Workshop | bot: Official site and third-party sources give conflicting hours. | 2026-11-30
+d1014fc1-12fc-4f5b-96bb-6820697ce23d | Kefi Books, Board Games & Coffee | bot: Official site conflicts: text says daily 10:00–00:00, embedded schema says Mon–W | 2026-11-30
+7238d021-03e6-44f0-bafd-eaeb82546b57 | Picasso Artists | bot: Official sites conflict (10am–7pm vs 11am–6pm); Picasso Artists site lists Sheik | 2026-11-30
+ba49757a-ecfb-4b75-b120-dfcc79c88d24 | Snow Cinema at Ski Dubai | bot: Official page stale; Snow Cinema seasonal, current season unclear | 2026-11-30
+2d58a344-44f7-421f-b594-ac8f8081cdff | Musical Road | bot: Public road, no opening hours; no official source gives any | 2026-11-30
+af6a20cd-bb08-432f-ae0e-9ade4bc49454 | Abra Creek Crossing | bot: Official page gives only a start time; closing time missing, and other sources c | 2026-11-30
+b7e4432d-ac2e-4d32-b9d1-d12b507b6620 | Rumailah Farm | bot: No official site hours found; third-party listings conflict | 2026-11-30
+c190f815-85ae-4511-9043-186e9588d4dd | Sport Society Ice Rink | bot: Official sites conflict: sportsociety.com and ssicerink.com list different hours | 2026-11-30
+673192f9-469d-48f5-9598-8dfe5f8f96f9 | RAK Animal Welfare Centre | bot: Official site gives conflicting hours across pages; sources disagree. | 2026-11-30
+c7af6f85-8e66-40ac-92de-aab4fe2a6078 | Reem Flora Flower Market | bot: Official site lists no hours; only untrusted directories give conflicting hours | 2026-11-30
+3791580f-3c8e-4a6c-a4bd-be284e2bb25c | Hindi Lane | bot: No official or government source found; only blogs and listings, which conflict | 2026-11-30
+80c65771-d49f-43e2-bd7f-c019f655678e | Al Sharia Rest Area (Masfut) | bot: No official Ajman or government source found; only unofficial listings, which co | 2026-11-30
+3382dfbd-8f8f-44ee-8ebd-09b1131d7bad | Bookends Preloved Bookshop | bot: Official pages conflict: 9 PM on store page, 10 PM in FAQ. | 2026-11-30
+75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | bot: No official source; third-party listings conflict on hours | 2026-11-30
+ce066a32-f5ef-42b7-bcdd-cd1dfb480f4d | Art House Cafe & Etihad Modern Art Gallery | bot: Sources conflict on hours; no trusted official site or tourism page confirmed th | 2026-11-30
+c96cb8d8-780a-4364-836f-a4bbd542ae42 | Hindu Temple Dubai | bot: No trusted official source; sources conflict on current hours. | 2026-11-30
+42991db7-1337-4788-9ce2-77cf86d9430a | Ajman Murals | bot: Ajman Murals is an outdoor public art project with no official opening hours fou | 2026-11-30
+5e2c568a-8599-461a-a81b-e5605fc7674b | Sharia Rest Area (Hatta) | bot: Only an untrusted listing site gives hours; no official source found | 2026-11-30
+70f9ea87-dde6-4bfa-a7eb-3561bfa77457 | Co Chocolat Factory & Cafe | bot: Official site shows no regular hours; only a non-trusted listicle lists hours. | 2026-11-30
+ead8daca-663f-41bb-94c9-e400fdf69d3d | Al Aqah Heritage Village and Car Museum | bot: No trusted official source; only blogs and directories list 09:00–21:00. | 2026-11-30
+ca5e557b-876b-4dae-bd9c-f2033dc534e6 | Kayaking the Eastern Mangroves | bot: Conflicting sources; tours run fixed session times, not regular hours. | 2026-11-30
+59ea99b9-ffb1-4884-80d6-308fc0c7adf5 | Mawaheb Art Studio & Cafe | bot: Official site hours not found; third-party sources conflict. | 2026-11-30
+390f1d2b-9375-45d7-b7d6-e2de5239eaa7 | Art Tour at Hotel Indigo Dubai Downtown | bot: Official page says booking is required; works by booking, not regular hours | 2026-11-30
+82b036c6-5506-4f9f-b2ed-e6baf924e722 | Khorfakkan Old Souq | bot: No official source found; third-party listings conflict on hours. | 2026-11-30
+b4195768-be79-40c4-8a52-18c686185475 | Al Waraa Lake (Masfut) | bot: No official source with Al Waraa Lake hours found; results covered other sites | 2026-11-30
+a2c0488f-a8ee-4042-aa65-a1b1fa84f67a | Mushrif Mountain Bike Trail | bot: Trusted sources conflict; trail-specific current hours unconfirmed. | 2026-11-30
+1477e1db-b0fa-48dd-a453-0d0f9b6f58d7 | Bee Garden – Beekeepers Foundation | bot: No regular opening hours published; only workshop session times found. | 2026-11-30
+eab671dc-9b60-486a-a0b3-f0164bf2bc1a | King Hamad Bin Isa Al Khalifa Park | bot: No trusted source states regular hours; only blogs covering Dubai's Mushrif Park | 2026-11-30
+c9c61846-029b-40d4-90b4-b67a79ff9046 | Guggenheim Abu Dhabi | bot: Museum not yet open; no official regular hours published. | 2026-11-30
+f6427c77-4d34-4b56-b3ac-34efcf67f002 | Gooder Skatepark | bot: Official page shows no hours; third-party and Avenue sources conflict. | 2026-11-30
+59a7bcf3-2c15-48a9-b114-86e3c17249ab | Hili Fun City | bot: Only untrusted sites found; official sources conflict and hours are seasonal. | 2026-11-30
+e5e2e75a-ae07-4d56-ae38-90a9f75d30cf | Yas SkyDive Arena | bot: Official site shows no hours; third-party sources conflict. | 2026-11-30
