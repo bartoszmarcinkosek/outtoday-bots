@@ -137,3 +137,4 @@ c9c61846-029b-40d4-90b4-b67a79ff9046 | Guggenheim Abu Dhabi | bot: Museum not ye
 f6427c77-4d34-4b56-b3ac-34efcf67f002 | Gooder Skatepark | bot: Official page shows no hours; third-party and Avenue sources conflict. | 2026-11-30
 59a7bcf3-2c15-48a9-b114-86e3c17249ab | Hili Fun City | bot: Only untrusted sites found; official sources conflict and hours are seasonal. | 2026-11-30
 e5e2e75a-ae07-4d56-ae38-90a9f75d30cf | Yas SkyDive Arena | bot: Official site shows no hours; third-party sources conflict. | 2026-11-30
+93932796-cf33-41cd-ab2e-cf1f84c219cb | Buhais Geology Park | bot: hours unclear, official site without text | 2026-11-30
