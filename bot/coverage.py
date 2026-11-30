@@ -98,6 +98,22 @@ def collect(br, url: str, pat: str) -> dict[str, str]:
     return out
 
 
+# 30.11.2026: Visit Dubai blokuje roboty, a lista zabytków DM ma tylko kilka pozycji – stała lista najważniejszych
+# atrakcji Dubaju (sprawdzona ręcznie 30.11: wszystkie były w bazie, Museum of Illusions czasowo zamknięte).
+# Brak z tej listy trafia do coverage_missing bez adresu (bot board_places go pomija – dodaje się ręcznie).
+DUBAI_REF = ["Burj Khalifa", "Dubai Aquarium", "Dubai Frame", "Museum of the Future", "Global Village",
+    "Dubai Miracle Garden", "Dubai Garden Glow", "IMG Worlds of Adventure", "Ski Dubai", "Aquaventure",
+    "Lost World Aquarium", "Wild Wadi", "LEGOLAND Dubai", "MOTIONGATE Dubai", "Real Madrid World", "The Green Planet",
+    "Al Fahidi Historical Neighbourhood", "Etihad Museum", "Gold Souk", "Spice Souk", "Al Seef", "Kite Beach",
+    "The Beach at JBR", "La Mer", "Ain Dubai", "The View at The Palm", "Dubai Opera", "The Dubai Fountain",
+    "Hatta Kayak", "Al Qudra Lakes", "Dubai Butterfly Garden", "Zabeel Park", "Creek Park", "Mushrif Park",
+    "Safa Park", "Quranic Park", "Dubai Dolphinarium", "OliOli", "KidZania Dubai", "Infinity des Lumières",
+    "Al Shindagha Museum", "Coffee Museum", "Skydive Dubai", "Sky Views Dubai", "AURA Skypool", "Deep Dive Dubai",
+    "Dubai Autodrome", "Al Mamzar Beach Park", "Sunset Beach", "Expo City Dubai", "Terra", "Jumeirah Mosque",
+    "Ras Al Khor Wildlife Sanctuary", "Love Lake", "Dubai Safari Park", "Madame Tussauds Dubai", "XLine Dubai Marina",
+    "ARTE Museum Dubai", "Dubai Crocodile Park", "Aventura Parks", "Dubai Desert Conservation Reserve"]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", choices=["places", "events"])
@@ -121,6 +137,8 @@ def main() -> int:
                     if NOT_PLACE.search(href) or NOT_PLACE.search(nm):
                         continue
                     ref.setdefault(href, (city, nm))
+            for nm in DUBAI_REF:
+                ref.setdefault("ref:dubai:" + nm.lower().replace(" ", "-"), ("Dubai", nm))
             per = collections.defaultdict(lambda: [0, 0])
             for href, (city, nm) in sorted(ref.items()):
                 same = [p for p in places if p.get("city") == city or (city == "Abu Dhabi" and p.get("city") in ("Abu Dhabi", "Al Ain"))]
