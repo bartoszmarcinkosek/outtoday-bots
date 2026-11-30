@@ -48,6 +48,8 @@ export const REMOTE = new Map<number, RemotePhoto>();
   const F = PHOTO_FILES as Record<string, number[]>;
   const fresh = new Set<string>();
   REMOTE_PHOTOS.forEach((r, i) => {
+    // 30.11: wyłączone zdjęcie z serwera nie wypiera innych zdjęć tego miejsca (Jumeirah Mosque zostawała z ikonką)
+    if (DISABLED.has(r.name)) return;
     const id = 900001 + i;
     const key = r.name.replace(/-\d+$/, '');
     REMOTE.set(id, r);
@@ -1034,7 +1036,7 @@ export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (pick0) return pick0.flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm));
+  if (pick0) return pick0.flatMap((nm) => /-\d+$/.test(nm) ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm) : [...(PHOTO_FILES[nm] ?? [])]);
   if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
@@ -1184,6 +1186,40 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['03bd20b0-38dd-43a4-9f4f-04cfdc9d0e07', ['ladies_night-6']],  // Her Table Gathering – kobiety przy stole na tarasie (30.11)
+  ['12d00efb-637d-46b0-8442-6dd6bf8ada12', ['expo-1']],  // Connect Pop Up ADNEC – hala targowa (30.11)
+  ['163fe664-0a3f-4154-97b4-169d49e94f62', ['nightlife-2']],  // Bongo's Bingo – scena z DJ-em i tłumem (30.11)
+  ['2698106a-621f-436e-a94a-8b9d547761e7', ['brunch-4']],  // New Year's Day Lunch Mozaique – bufet hotelowy (30.11)
+  ['2b3b4e93-db64-4767-8dcb-9f7786e61c84', ['market-2']],  // Ramadan Nights JLT – nocny targ, rodziny (30.11)
+  ['35eb6532-27ab-47ad-abe4-edd5957234bd', ['lm_louvre_in']],  // Storytelling Tours – wnętrze Luwru (30.11)
+  ['44239fcb-2ef4-4b66-98b5-fa4fcee95dbf', ['cropfarm-1']],  // Al Dhaid Agriculture Exhibition – uprawy (30.11)
+  ['5ca055ed-cbe4-48ed-88a6-e0861d03d7f8', ['painting-1']],  // RISO Station – pracownia plastyczna (30.11)
+  ['8229077f-5ddc-4c1f-bca1-bf8f537bfbd8', ['painting-1']],  // DIY Postcard Station – pracownia plastyczna (30.11)
+  ['5cab8f05-2160-4d2e-9303-cc928f53f27b', ['culture-4']],  // Focal Point – galeria (30.11)
+  ['5d0398e7-2d51-4550-aafc-aa9b38f2fe98', ['immersive-1']],  // Imaginary Future Show Krasota – sala z projekcjami (30.11)
+  ['7fe756c4-5c98-4b84-b79b-71a44db3af00', ['immersive-2']],  // Imaginary Dubai Show Krasota – sala z projekcjami (30.11)
+  ['703e2d61-6a1f-45a0-a569-0a3cf2e8f135', ['theatre-1']],  // Dreamspeak w The Junction – scena teatru (30.11)
+  ['78a1213a-3f5f-4d10-b6e6-786f60b1d3ec', ['nye-1']],  // Dubai Shopping Festival – fajerwerki nad Dubajem (30.11)
+  ['8451e674-5520-4947-ad97-37fe63e213cf', ['festivals-2']],  // DXB Winter Festival – nocny festiwal z lampionami (30.11)
+  ['8c9142dc-3708-4669-a54b-d3f75c3ffe92', ['talk-1']],  // Why Do I Love Like This? – prelekcja (30.11)
+  ['96e65fb1-6ec8-406e-870a-0d68bd842f72', ['nye-2']],  // Ajman Saray NYE – stół sylwestrowy, fajerwerki (30.11)
+  ['a69070cb-11f7-4ffb-948d-af4bfdf290e1', ['theatre-2']],  // Miraculous Live Stage Show – musical na scenie (30.11)
+  ['b3c86476-2b79-42ec-bdc5-c9c8f1a4f226', ['music-2']],  // Desi Fusion – koncert festiwalowy (30.11)
+  ['bbda9dad-98b3-4511-a0d4-42775ca7954e', ['music-3']],  // Juan Musika Festival – koncert (30.11)
+  ['bd31de13-7bd8-4e69-a52d-74433b4218be', ['fitness-1']],  // ActivateMe Festival – trening grupowy (30.11)
+  ['bd33c8a3-f960-4ab6-851f-024f4f5e92fb', ['music-5']],  // Busking Bluewaters – muzyk z gitarą (30.11)
+  ['1deb9a6f-5119-4edf-bc18-3699a545cea6', ['day_pass-3']],  // Bla Bla Dubai (JBR) – plaża z leżakami i wieżowcami (30.11)
+  ['854b43dc-4779-4b74-b3bc-a8ffae3da5e6', ['lm_rafisah']],  // Al Khor Kayak – zapora Al Rafisah (30.11)
+  ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-2']],  // Dolphin Park – park z trawnikiem i palmami (30.11)
+  ['468be126-c222-4408-a4f6-cad6214f330e', ['kids_art-1']],  // La Fontaine's Fables camp – czeka na zdjęcie z Canvy (30.11)
+  ['85581204-ba42-498c-9c83-b5ce8aefc3da', ['kids_art-1']],  // Little Christmas Makers – czeka na zdjęcie z Canvy (30.11)
+  ['f6145b19-8f95-4578-9580-16061b41f21f', ['kids_art-1']],  // Little Elves Workshop – czeka na zdjęcie z Canvy (30.11)
+  ['81b8af65-8340-4a26-a8a2-efc817cf4e81', ['sushi-1']],  // Sundown at Turtle Bay (sushi) – czeka na zdjęcie z Canvy (30.11)
+  ['fa3053fc-4598-431a-878c-87b4857e2d44', ['sushi-1']],  // Kanpai Hours (japońskie) – czeka na zdjęcie z Canvy (30.11)
+  ['764f4ac6-e3fa-44ec-88d0-e97563c41c6b', ['crab-1']],  // Thursday Crab Club – czeka na zdjęcie z Canvy (30.11)
+  ['985b0d2d-a2c7-453b-b23a-454038afcd76', ['crab-1']],  // Midnight Crab Club – czeka na zdjęcie z Canvy (30.11)
+  ['7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0', ['desert_theatre-1']],  // Sharjah Desert Theatre Festival – czeka na zdjęcie z Canvy (30.11)
+  ['894fa971-1439-4468-8971-580a641ec3a1', ['pizza_beer-1']],  // Pizza & Brew – czeka na zdjęcie z Canvy (30.11)
   ['315fcd0a-ca86-4555-b413-beac32a60889', ['lego-1']],  // czeka na zdjęcie z Canvy (lego-1) – do tego czasu ikonka (30.11)
   ['c95bc913-cd3b-44c0-b4ef-d2c578acf281', ['lego-1']],  // czeka na zdjęcie z Canvy (lego-1) – do tego czasu ikonka (30.11)
   ['de28ead0-7a9f-44a7-a9b7-54b4960199be', ['chess-1']],  // czeka na zdjęcie z Canvy (chess-1) – do tego czasu ikonka (30.11)
@@ -1282,13 +1318,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['15b5ff43-250f-4e64-9f24-4af98acf299d', ['santa-3']],  // Santa's Secret Workshop – Mikołaj z dziećmi (30.11 – karty z ikonką)
   ['1672ace7-55e8-40f6-bcce-e45a3c5be3c7', ['kids-3']],  // Tesla Science Show – dzieci i eksperyment (30.11 – karty z ikonką)
   ['3fb592c6-6302-4b8f-bfb2-5c9a81b40c02', ['festivals-2']],  // Chinese New Year – czerwone lampiony (30.11 – karty z ikonką)
-  ['58e25761-3e1c-4460-97f8-c9939c6d9468', ['xmas-2']],  // Christmas at 261 Lawn & Terrace – świąteczny stół na dziedzińcu (30.11 – karty z ikonką)
+  ['58e25761-3e1c-4460-97f8-c9939c6d9468', ['xmas-31']],  // Christmas at 261 Lawn & Terrace – świąteczny stół na dziedzińcu (30.11 – karty z ikonką)
   ['6598c402-7edc-42ba-8b3c-d13b5562928f', ['cinema_indoor-1']],  // Ciné-goûter – sala kinowa (30.11 – karty z ikonką)
   ['75f6cffa-b317-4697-9d20-4a1665a27757', ['festivals-1']],  // National Day Family Festival Mina Al Arab – arabski festiwal (30.11 – karty z ikonką)
   ['d69315f1-a896-429d-9cbb-25f1d718501b', ['xmas-30']],  // Christmas Tree Lighting Swissôtel – choinka w hotelowym lobby (30.11 – karty z ikonką)
   ['e12fb032-125c-48b8-b65d-df984f1f11ff', ['kids-4']],  // Boo Boo Laand – sala zabaw (30.11 – karty z ikonką)
   ['f2a2836c-f1b3-45d0-ad4f-7b8f53839191', ['family-4']],  // Family Fun Day Al Maya – rodzina na plaży (30.11 – karty z ikonką)
-  ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-1']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)
+  ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-5']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)
   ['15a54ed4-432c-4479-81ab-58c119d752ce', ['droneshow-1']],  // Drone, lights and laser shows The Beach JBR – pokaz dronów (30.11 – karty z ikonką)
   ['1793a44c-baa7-4415-addf-fc7e031bac37', ['lm_p_al_shindagha_museum-1']],  // Sikka w Al Shindagha – dzielnica Al Shindagha (30.11 – karty z ikonką)
   ['40af3235-5a2e-4445-a255-427e9e542a9c', ['festivals-1']],  // Union Parade Sheikh Zayed Festival – arabski festiwal (30.11 – karty z ikonką)
@@ -1305,7 +1341,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c5ebfc86-5c0e-4e6e-bff6-f7a645c15af0', ['market-3']],  // Ripe Market przy Grand Prix – targ rękodzieła (30.11 – karty z ikonką)
   ['0c4f5222-9e11-44fa-a2cf-18404a6123fd', ['orchestra-1']],  // Abu Dhabi Festival – muzyka klasyczna (30.11 – karty z ikonką)
   ['386f4e3c-509c-49e2-86e4-4b7e8f860f6b', ['music-1']],  // DYSTINCT1 NYE Concert – koncert festiwalowy (30.11 – karty z ikonką)
-  ['3b3b2703-038d-49dd-9e19-97e59dd020a8', ['lm_khorfakkan_amph-1']],  // Koncert w Khorfakkan Amphitheatre – amfiteatr (30.11 – karty z ikonką)
+  ['3b3b2703-038d-49dd-9e19-97e59dd020a8', ['lm_khorfakkan_amph-30']],  // Koncert w Khorfakkan Amphitheatre – amfiteatr (30.11 – karty z ikonką)
   ['e1ef4108-d4ce-4a86-aadc-5df16bb3e96e', ['lm_coca_cola_arena_in-1']],  // Hala Mohanlal w Coca-Cola Arena – wnętrze areny (30.11 – karty z ikonką)
   ['fbc3ed68-a33d-43d9-9f1d-6087cf1f74a9', ['dj-2']],  // Indo Warehouse NYE Penthouse – DJ nocą (30.11 – karty z ikonką)
   ['18eedfd2-442c-4824-a7db-5f9916b651da', ['nightlife-3']],  // White Party Drift Beach – impreza na tarasie nad plażą (30.11 – karty z ikonką)
