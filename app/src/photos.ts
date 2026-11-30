@@ -46,6 +46,13 @@ const DISABLED = new Set([
   'padel-2', 'lm_p_al_dhaid_fort-2',
   // kontrola 29.11: ten sam plik z Wikimedia trafił do dwóch różnych miejsc (Al Gurm Corniche Park i Eastern Mangroves) – nie wiadomo, które to
   'lm_p_al_gurm_corniche_park-1', 'lm_p_eastern_mangroves_boardwalk-1']);
+// Wymiana zdjęć (Bartosz 30.11: „wymień”): stare zdjęcie znika dopiero, gdy nowe jest już w apce – do tego czasu karty mają stare.
+const REPLACED: [string, string][] = [['concert-3', 'concert-6'], ['concert-4', 'concert-7'], ['concert-5', 'concert-8'], ['xmas-3', 'xmas-6'],
+  ['xmas-4', 'xmas-7'], ['lm_nyuad-2', 'lm_nyuad-3'], ['lm_coca_cola_arena_in-2', 'lm_coca_cola_arena_in-5']];
+{
+  const have = new Set(PHOTO_NAMES.values());
+  for (const [oldN, newN] of REPLACED) if (have.has(newN)) DISABLED.add(oldN);
+}
 export const REMOTE = new Map<number, RemotePhoto>();
 {
   const F = PHOTO_FILES as Record<string, number[]>;
@@ -129,7 +136,7 @@ export function remoteCredit(photo: number): { author: string; authorUrl: string
   F.nationalday ??= [...new Set(pick('festivals', /^festivals-1$/))];
   F.kids_camp ??= [...new Set(pick('kids', /^kids-3$/))];
   // 29.11: kolędy – jedyny plik carols-1 (kościół) wyłączony; chór na scenie + choinka wieczorem. Warsztaty – do czasu workshop-1 z Canvy: zajęcia plastyczne
-  F.carols = [...new Set([...(F.carols ?? []), ...pick('choir', /^choir-1$/), ...pick('xmas', /^xmas-3$/)])];
+  F.carols = [...new Set([...(F.carols ?? []), ...pick('choir', /^choir-1$/), ...pick('xmas', /^xmas-[36]$/)])];
   F.fight ??= [...new Set(pick('sport', /^sport-4$/))];  // ring – tylko walki (plansze 29.11: fight night dostawał stadion i kort)
   F.basketball ??= [...new Set(pick('sport', /^sport-2$/))];      // pizza i makaron w ZEA (dinner-6 = Florencja – nie używać, uwaga Bartosza 29.11)
   F.arabic_food ??= [...new Set(pick('dinner', /^dinner-(5|31|32|33|34|35)$/))];  // + zdjęcia Agi i Julii (29.11)      // meze, kebaby, chleb (wieczór)
@@ -735,7 +742,9 @@ const ONLY_IF = new Map<string, RegExp>([
   // Christmas Day w Turtle Bay Bar & Grill dostał jarmark świąteczny (zgłoszenie 27.11): jarmark tylko dla jarmarków,
   // choinka na dziedzińcu nie dla posiłków – kolacja/lunch/brunch świąteczny dostaje tylko stół (xmas-1, xmas-2)
   ['xmas-4', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
+  ['xmas-7', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
   ['xmas-3', /^(?![\s\S]*(brunch|dinner|lunch|feast|roast|turkey|buffet|menu|dining|supper|tea\b|meal|restaurant|grill|kitchen|four[- ]course|set menu))/i],
+  ['xmas-6', /^(?![\s\S]*(brunch|dinner|lunch|feast|roast|turkey|buffet|menu|dining|supper|tea\b|meal|restaurant|grill|kitchen|four[- ]course|set menu))/i],
   ['concert-5', /^(?![\s\S]*(arena|stadium|festival|beach|park\b|circuit|amphitheat|in concert|district|yasalam|after[- ]race|etihad (live|park)|harbour))/i],
   // kryty basen hotelowy: nie dla klubu plażowego / leżaka na plaży (Yas Beach, Soluna – tester A 28.11)
   // (wcześniej klucz day_pass-7 był w mapie dwa razy i druga linia kasowała pierwszą – Hilton/Crowne Plaza Yas znów dostawały nocne spa)
@@ -770,7 +779,7 @@ const ONLY_IF = new Map<string, RegExp>([
     const own = F[key].filter(isOwn);
     const generic = own.filter((f) => !ONLY_IF.has(PHOTO_NAMES.get(f) ?? ''));
     // 30.11 (przegląd zdjęć): stoły świąteczne xmas-1/xmas-2 zostają obok własnych choinek – inaczej 99 świątecznych posiłków miało jedno zdjęcie (xmas-31)
-    const keep = key === 'xmas' ? F[key].filter((f) => ['xmas-1', 'xmas-2'].includes(PHOTO_NAMES.get(f) ?? '')) : [];
+    const keep = key === 'xmas' ? F[key].filter((f) => ['xmas-1', 'xmas-2', 'xmas-6', 'xmas-7', 'xmas-8', 'xmas-9'].includes(PHOTO_NAMES.get(f) ?? '')) : [];
     if (generic.length >= 3 && own.length < F[key].length) F[key] = [...own, ...keep];
   }
 }
@@ -791,7 +800,7 @@ const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2
 const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
-  'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
+  'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
 const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33']);
@@ -848,7 +857,7 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
-  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-31'].includes(n)) return false;
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-31'].includes(n)) return false;
   if (n === 'xmas-31' && !meal) return false;
   return true;
 }
@@ -1159,7 +1168,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
 // wydarzenie bez rozpoznanego rodzaju: [tytuł, kategorie (opcjonalnie), pliki albo klucze]
 const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
-  [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4']],
+  [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7']],
   [/cinderella|peril at the glasshouse|game'?s afoot|musicals?\b|th[ée][âa]tre|\btheatre\b/i, /culture|family|festivals/, ['theatre-1', 'theatre-2']],
   [/national day (dinner )?buffet|festive national day buffet/i, null, ['arabic_food']],
   [/^(?![\s\S]*(chinese|shanghai|five spice|japanese|sushi|asian))[\s\S]*(buffet|dinner|supper club|feast|asado|turkish night|new year'?s day lunch)/i, /food/, ['dinner']],  // kuchnia azjatycka: ikonka do czasu zdjęcia z Canvy
