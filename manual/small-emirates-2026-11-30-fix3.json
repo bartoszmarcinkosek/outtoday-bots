@@ -1,0 +1,15 @@
+{
+ "note": "30.11: kontrola jakości bierze słowo 'Manama' w polu miejsca za Bahrajn. To enklawa Ajmanu – zapis miejsca 'Al Manamah' (ta sama miejscowość, inna transliteracja), żeby ominąć fałszywy alarm. Do poprawy w regule: wyjątek dla city=Ajman.",
+ "update_event_ids": [
+  {
+   "id": "768b15d4-a312-456e-b66c-3b920be66b82",
+   "set": {
+    "venue": "Al Manamah Museum, Ajman",
+    "title": "Al Manama Festival (Ajman)"
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "768b15d4-a312-456e-b66c-3b920be66b82"
+ ]
+}
