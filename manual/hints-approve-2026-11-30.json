@@ -1,0 +1,223 @@
+{
+ "approve": [
+  {
+   "title": "Christmas Eve at Mowsem",
+   "start_date": "2026-12-24",
+   "set": {
+    "price_text": "Soft AED 245; House AED 375; Kids 6–11 AED 122",
+    "end_time": "22:30"
+   }
+  },
+  {
+   "title": "Christmas Eve Celebration at Feast",
+   "start_date": "2026-12-24",
+   "set": {
+    "end_time": "22:30"
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at Mina's Kitchen",
+   "start_date": "2026-12-24",
+   "set": {
+    "price_text": "Champagne AED 485; house beverages AED 385; soft beverages AED 315; kids 6–12 AED 175",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "title": "Christmas Eve Dinner at En Fuego",
+   "start_date": "2026-12-24"
+  },
+  {
+   "title": "Christmas Eve Dinner at Caravan",
+   "start_date": "2026-12-24"
+  },
+  {
+   "title": "Christmas Eve Dinner at Splendido",
+   "start_date": "2026-12-24"
+  },
+  {
+   "title": "Christmas Eve Dinner at Sloane's",
+   "start_date": "2026-12-24"
+  },
+  {
+   "title": "Secret Jungle Brunch - Christmas Day Edition at Mama Zonia",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at Tapasake",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at Sloane's",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at The Croft",
+   "start_date": "2026-12-25",
+   "set": {
+    "price_text": "AED 250 soft package; AED 385 house package; AED 199 per child under 12",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "title": "Christmas Day Festive Feast at McCafferty's Al Furjan",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Family Brunch at McCafferty's Wafi",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at McGettigan's Souk Madinat",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Brunch at Akira Back",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Ula Christmas Day Brunch",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at Jones the Grocer",
+   "start_date": "2026-12-25",
+   "set": {
+    "end_time": "17:00"
+   }
+  },
+  {
+   "title": "Feliz Navidad Brunch at Above Eleven",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at Saffron",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas at Garden by Kitchen6",
+   "start_date": "2026-12-25",
+   "set": {
+    "price_text": "AED 275 soft; AED 475 house; AED 675 Champagne; kids 6–12 AED 175"
+   }
+  },
+  {
+   "title": "Christmas Day Feast at The Nine",
+   "start_date": "2026-12-25",
+   "set": {
+    "price_text": "AED 395 non-alcoholic; AED 595 sparkling; AED 750 premium sparkling; kids 6–12 AED 175"
+   }
+  },
+  {
+   "title": "Christmas Day at Pepe Cucina",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Christmas Day Brunch at Rotisserie at One&Only Royal Mirage",
+   "start_date": "2026-12-25",
+   "set": {
+    "end_time": "16:00"
+   }
+  },
+  {
+   "title": "Christmas Day Brunch at Nuska Beach",
+   "start_date": "2026-12-25",
+   "set": {
+    "price_text": "AED 645 soft; AED 745 house; AED 845 sparkling; AED 325 per child",
+    "end_time": "15:30"
+   }
+  },
+  {
+   "title": "Christmas at Tamoka",
+   "start_date": "2026-12-25"
+  },
+  {
+   "title": "Boxing Day Christmas Brunch at CLAW BBQ",
+   "start_date": "2026-12-26"
+  },
+  {
+   "title": "Boxing Day Brunch at McCafferty's Al Furjan",
+   "start_date": "2026-12-26"
+  },
+  {
+   "title": "Boxing Day at Seagrill Bistro",
+   "start_date": "2026-12-26",
+   "set": {
+    "end_time": "16:00"
+   }
+  },
+  {
+   "title": "The Prime Boxing Day at Prime52 Steakhouse",
+   "start_date": "2026-12-26",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00",
+    "price_text": "AED 392 soft; AED 542 house; AED 642 signature; AED 892 Champagne",
+    "description": "A sharing-style Boxing Day roast of prime cuts carved tableside at Prime52, with seasonal sides, desserts and Marina views."
+   }
+  },
+  {
+   "title": "Bisou Bisou Boxing Day Brunch at Tete-a-Tete",
+   "start_date": "2026-12-26"
+  },
+  {
+   "title": "Boxing Day by Bubbalicious at Mina's Kitchen (Bubbalicious)",
+   "start_date": "2026-12-26",
+   "set": {
+    "price_text": "Soft AED 485; sparkling AED 625; Champagne AED 715; Superlicious AED 825; kids 6–12 AED 325",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "title": "Boxing Day Festive Brunch at The Spaniel",
+   "start_date": "2026-12-26",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "title": "Cinderella Pantomime at New Covent Garden Theatre at Cinderella Panto",
+   "start_date": "2026-12-05"
+  },
+  {
+   "title": "Snow White and the Seven Dwarfs Panto at Snow White Panto",
+   "start_date": "2026-12-16"
+  },
+  {
+   "title": "Dear Santa Experience",
+   "start_date": "2026-12-04"
+  },
+  {
+   "title": "Tree Lighting Celebration at Emirates Golf Club",
+   "start_date": "2026-12-04"
+  },
+  {
+   "title": "Christmas Tree Lighting at Sofitel Dubai Downtown",
+   "start_date": "2026-12-10"
+  }
+ ],
+ "fix_by_title": [
+  {
+   "title": "Cinderella Pantomime at New Covent Garden Theatre at Cinderella Panto",
+   "start_date": "2026-12-05",
+   "set": {
+    "title": "Cinderella Pantomime at New Covent Garden Theatre"
+   }
+  },
+  {
+   "title": "Snow White and the Seven Dwarfs Panto at Snow White Panto",
+   "start_date": "2026-12-16",
+   "set": {
+    "title": "Snow White and the Seven Dwarfs Panto at Meyana Theatre"
+   }
+  },
+  {
+   "title": "Boxing Day by Bubbalicious at Mina's Kitchen (Bubbalicious)",
+   "start_date": "2026-12-26",
+   "set": {
+    "title": "Boxing Day by Bubbalicious at Mina's Kitchen"
+   }
+  }
+ ]
+}
