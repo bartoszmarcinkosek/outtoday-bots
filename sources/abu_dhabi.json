@@ -461,6 +461,105 @@
    "default_venue": "Yas Marina Circuit, Yas Island",
    "trusted": true,
    "note": "Added 27.11.2026 (missing check): GP concerts/afterparties; yasmarinacircuit.com showed 2025 content."
+  },
+  {
+   "id": "ad_culture",
+   "name": "Abu Dhabi Culture (DCT) events",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://abudhabiculture.ae/en/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "ad_sports_council",
+   "name": "Abu Dhabi Sports Council events",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://adsc.ae/events/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "umm_al_emarat",
+   "name": "Umm Al Emarat Park – What's Happening",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://www.ummalemaratpark.ae/en/Whats-Happening"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "al_maryah",
+   "name": "Al Maryah Island what's on",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://almaryahisland.ae/whats-on/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "uaejjf_events",
+   "name": "UAE Jiu-Jitsu Federation events",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://events.uaejjf.org/en/federation/1/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "nyuad_public_programs",
+   "name": "NYU Abu Dhabi Public Programs",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://publicprograms.nyuad.nyu.edu/en/events.html"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "bawadi_mall",
+   "name": "Bawadi Mall events",
+   "city": "Al Ain",
+   "single_venue": false,
+   "urls": [
+    "https://www.bawadimall.com/events/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "al_jimi_mall",
+   "name": "Al Jimi Mall events",
+   "city": "Al Ain",
+   "single_venue": false,
+   "urls": [
+    "https://www.aljimimall.com/en/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "uaeu_events",
+   "name": "UAE University events",
+   "city": "Al Ain",
+   "single_venue": false,
+   "urls": [
+    "https://www.uaeu.ac.ae/en/events/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
   }
  ]
 }

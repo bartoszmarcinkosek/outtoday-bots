@@ -1047,6 +1047,149 @@
    "default_venue": "Jumeirah Lake Towers",
    "trusted": true,
    "note": "Added 27.11.2026 (missing check): JLT Winter Festival was missing."
+  },
+  {
+   "id": "fcma_fujairah",
+   "name": "Fujairah Culture and Media Authority",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://www.fcma.gov.ae/our-events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "fujairah_mall",
+   "name": "Fujairah Mall events",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://www.fujairahmall.ae/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "ajman_university",
+   "name": "Ajman University events",
+   "city": "Ajman",
+   "single_venue": false,
+   "urls": [
+    "https://www.ajman.ac.ae/en/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "heart_of_rak",
+   "name": "Heart of RAK (RAK Government Media Office) calendar",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://heartofrak.com/en/calendar"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "ajah_heritage_village",
+   "name": "Al Jazeera Al Hamra Heritage Village events",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.ajah.ae/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "manar_mall",
+   "name": "Manar Mall events",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://manarmall.com/whats-on/events/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "serc_sharjah",
+   "name": "Sharjah Equestrian and Racing Club",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.serc.ae/en/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "sdc_sharjah",
+   "name": "Sharjah Department of Culture events",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://sdc.gov.ae/en/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "sharjah_heritage",
+   "name": "Sharjah Institute for Heritage",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://sih.shj.ae/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "siren_dragonboat",
+   "name": "Siren Dragon Boat race calendar",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://sirendragonboat.com/race-calendar/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "barjeel",
+   "name": "Barjeel Art Foundation exhibitions",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.barjeelartfoundation.org/exhibitions/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "dimc",
+   "name": "Dubai International Marine Club events",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.dimc.ae/events"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
+  },
+  {
+   "id": "hhc_heritage",
+   "name": "Hamdan Bin Mohammed Heritage Center events",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://hhc.gov.ae/en/events/"
+   ],
+   "trusted": true,
+   "note": "Added 30.11.2026 (weekly source search); diag_candidates: 200, event list."
   }
  ]
 }

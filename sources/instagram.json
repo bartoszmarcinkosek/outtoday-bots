@@ -2744,6 +2744,21 @@
    "username": "aloftpalm",
    "city": "Dubai",
    "venue": "Aloft Palm Jumeirah"
+  },
+  {
+   "username": "todadubai",
+   "city": "Dubai",
+   "venue": "Theatre of Digital Art"
+  },
+  {
+   "username": "almaryahisland",
+   "city": "Abu Dhabi",
+   "venue": "Al Maryah Island"
+  },
+  {
+   "username": "aljazeeraalhamra",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Jazeera Al Hamra Heritage Village"
   }
  ]
 }

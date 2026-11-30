@@ -1,0 +1,16 @@
+{
+ "note": "30.11 poprawki po QA: (1) Al Manama to enklawa Ajmanu, nie Bahrajn – fałszywy alarm 'poza ZEA', doprecyzowane miejsce; (2) Mejhana to inna restauracja niż Vista w tym samym hotelu – fałszywy duplikat; (3) Al Jurf Family Park – inna sesja dodała minutę wcześniej to samo wydarzenie (manual/eid-2026-ajman.json), moja kopia odrzucona.",
+ "approve_event_ids": [
+  {
+   "id": "768b15d4-a312-456e-b66c-3b920be66b82",
+   "set": {
+    "venue": "Manama Museum, Al Manama (Ajman)",
+    "title": "Al Manama Festival (Ajman)"
+   }
+  },
+  "120c36b4-3e48-4ee5-8dd8-4d164a6491ef"
+ ],
+ "reject_event_ids": [
+  "a64cf480-aec2-4f58-85b5-22e4c7ec43a6"
+ ]
+}
