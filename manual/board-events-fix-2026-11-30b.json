@@ -1,0 +1,5 @@
+{"note": "Stand-upy z board_events miały kategorię culture (reguła: stand-up = music) – dostaną zdjęcie komedii.",
+ "fix_ids": [
+  {"table":"events","id":"fc835f1d-96fa-4629-8f12-c44324f45b8d","set":{"category":"music"}},
+  {"table":"events","id":"7a77f99e-705c-4473-a855-369ce6aead31","set":{"category":"music","venue":"Dubai (venue on the ticket page)"}}
+ ]}

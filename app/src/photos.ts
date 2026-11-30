@@ -1186,6 +1186,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c4cc809b-83df-4838-a6fc-85ff03b67cc6', ['improv-1']],  // Love, Improvised (The Junction) – improwizacja (30.11)
+  ['d8d22006-29a4-4d78-8623-eb6d5da9a984', ['theatre-1']],  // arabska sztuka teatralna, World Trade Centre (30.11)
   ['03bd20b0-38dd-43a4-9f4f-04cfdc9d0e07', ['ladies_night-6']],  // Her Table Gathering – kobiety przy stole na tarasie (30.11)
   ['12d00efb-637d-46b0-8442-6dd6bf8ada12', ['expo-1']],  // Connect Pop Up ADNEC – hala targowa (30.11)
   ['163fe664-0a3f-4154-97b4-169d49e94f62', ['nightlife-2']],  // Bongo's Bingo – scena z DJ-em i tłumem (30.11)
