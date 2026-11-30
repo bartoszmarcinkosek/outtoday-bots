@@ -1,0 +1,13 @@
+{
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "803e077f-381c-41c7-ac44-72872369fa8c",
+   "set": {
+    "official_url": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+    "url": "https://www.skidxb.com/en-ae/snow-abu-dhabi",
+    "hours_text": "Sun–Thu 10:00–22:00, Fri–Sat 10:00–24:00"
+   }
+  }
+ ]
+}

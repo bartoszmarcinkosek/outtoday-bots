@@ -14,6 +14,9 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set(['ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
+  // zgłoszenia Julki 29.11: Mirfa – słabe zdjęcia (pomost, trzciny), Reem Central Park – ciemne wieżowce zamiast parku
+  'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_reem_central-1',
+ 
   // Jumeirah Mosque: zdalne zdjęcie z Unsplash opisane jako „biały budynek z dwiema wieżami i krzyżem” (kościół?) – zostaje zdjęcie z Wikimedia (tester A 30.11)
   'lm_p_jumeirah_mosque-1',
   // happy hour: europejskie miasteczka na wzgórzu nad morzem (wygląda jak Włochy, nie UAE) – zgłoszenie właściciela 28.11
@@ -1171,6 +1174,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['2b89e75e-e98a-4fbb-b97d-f9b99230d650', ['beaches-2']],           // Mirfa Public Beach – spokojna plaża bez gór (Julka 29.11)
+  ['c688a453-cacf-4211-b534-dabac30427cb', ['cropfarm-1']],          // Mazaraa Farm – bez wieżowców w tle (Julka 29.11)
+  ['9b2015d7-f4d3-458b-b7ab-a2abad2d36c7', ['music-5']],             // Live Entertainment at Fresca Pool Bar – muzyk w barze, nie koncert na stadionie (Julka 29.11)
   ['170724c0-4f2f-475c-acba-10ab8bd0a707', ['day_pass-4']],  // Ladies' Day at The Lean – hotel bez plaży (AI 29.11)
   ['e91eb6af-d2f1-4e22-a14c-6adf1890097f', ['day_pass-4']],  // Day pass: Courtyard by Marriott World Trade Center – hotel bez plaży (AI 29.11)
   ['0bf8de25-2411-4941-af57-a5caf5e9d25f', ['dinner-11']],            // Lost in Shanghai (Hakkasan) – kuchnia chińska
