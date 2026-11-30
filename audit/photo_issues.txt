@@ -42,3 +42,5 @@
 2026-11-29 | deal | fc0bb7f1-ef8c-4f68-9190-693bf2483e79 | Papas Ladies' Night | got ladies_night-8 | AI: Ladies-only Italian night, but photo shows a man and sushi.
 2026-11-30 | event | b645768d-cc7d-4118-a870-6efcd0f88b54 | Archaeology of the UAE Conference 2026 | got heritage-1 | should show a conference / lecture hall, not an old village street
 2026-11-30 | event | 386f4e3c-509c-49e2-86e4-4b7e8f860f6b | DYSTINCT1 New Year's Eve Concert at MOTN Festival | got nye-2 | should show a concert stage, not a New Year's Eve dinner table
+2026-11-30 | event | 58e25761-3e1c-4460-97f8-c9939c6d9468 | Christmas Festive Celebration at 261 Lawn & Terrace | got xmas-34 | AI: Beach and sea backdrop for an inland golf-club lawn venue
+2026-11-30 | event | d69315f1-a896-429d-9cbb-25f1d718501b | Christmas Tree Lighting Celebration at Swissôtel Al Ghurair at Swissot | got xmas-34 | AI: Shows a beach and sea, but the venue is an inland city-centre hotel in Deira.

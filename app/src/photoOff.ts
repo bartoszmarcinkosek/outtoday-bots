@@ -60,4 +60,6 @@ export const PHOTO_OFF = new Set<string>([
   'b4195768-be79-40c4-8a52-18c686185475', // Al Waraa Lake (Masfut) – mały staw z drzewami, a dostawał wielką betonową zaporę w górach (dam-1) – tester A 30.11
   'b645768d-cc7d-4118-a870-6efcd0f88b54', // Archaeology of the UAE Conference 2026 – konferencja w sali muzeum, a dostawała uliczkę starej wioski (nocna kontrola 30.11)
   '386f4e3c-509c-49e2-86e4-4b7e8f860f6b', // DYSTINCT1 New Year's Eve Concert at MOTN Festival – koncert na festiwalu, a dostawał stół sylwestrowy (nocna kontrola 30.11)
+  '58e25761-3e1c-4460-97f8-c9939c6d9468', // Christmas Festive Celebration at 261 Lawn & Terrace – AI 2026-11-30: Beach and sea backdrop for an inland golf-club lawn venue (było xmas-34)
+  'd69315f1-a896-429d-9cbb-25f1d718501b', // Christmas Tree Lighting Celebration at Swissôtel Al Ghurair at Swissot – AI 2026-11-30: Shows a beach and sea, but the venue is an inland city-centre hotel in Deira. (było xmas-34)
 ]);
