@@ -1,0 +1,203 @@
+{
+ "note": "30.11.2026 (przebieg 2): małe emiraty – uzupełnienia. Źródła: strony hoteli (Marriott, Fairmont, IHG), alqasimifoundation.com, raknye.com, emiratesracing.com, albayan.ae 10.11.2026 (RAK Night Market: weekendy 20.11–13.12.2026 i 8–31.01.2027). Poprawki: Night Market do 13.12; cena NYE Fairmont Fujairah wg strony hotelu (od AED 599); miejsce startu UAQ Half Marathon wg uaqhalfmarathon.ae.",
+ "events": [
+  {
+   "title": "Christmas Brunch at Bab Al Bahr, Ajman Saray",
+   "category": "food",
+   "start_date": "2026-12-25",
+   "venue": "Bab Al Bahr, Ajman Saray, a Luxury Collection Resort",
+   "city": "Ajman",
+   "description": "Alfresco Christmas Day buffet with a Mediterranean theme at the resort's beachside restaurant, with live entertainment and a visit from Santa.",
+   "kid_friendly": true,
+   "is_free": false,
+   "status": "approved",
+   "source_name": "marriott.com",
+   "official_url": "https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/experiences/holidays"
+  },
+  {
+   "title": "Christmas Tree Lighting Ceremony at Fairmont Fujairah",
+   "category": "family",
+   "start_date": "2026-12-06",
+   "start_time": "18:00",
+   "end_time": "19:00",
+   "venue": "Fairmont Fujairah Beach Resort",
+   "city": "Fujairah",
+   "description": "The resort in Dibba switches on its Christmas tree in a one-hour evening ceremony that opens its festive season.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "fairmont.com",
+   "official_url": "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/festive-season.html"
+  },
+  {
+   "title": "New Year's Eve Gala Dinner at Layali Lawn, Le Méridien Al Aqah",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "venue": "Layali Lawn, Le Méridien Al Aqah Beach Resort",
+   "city": "Fujairah",
+   "description": "Outdoor New Year's Eve gala dinner on the resort's lawn by the Indian Ocean to welcome 2027.",
+   "price_text": "From AED 900 incl. soft beverages",
+   "price_min_aed": 900,
+   "is_free": false,
+   "status": "approved",
+   "source_name": "marriott.com",
+   "official_url": "https://www.marriott.com/en-us/hotels/fjrmd-le-meridien-al-aqah-beach-resort/experiences/holidays"
+  },
+  {
+   "title": "Holiday Market at Al Jazeera Al Hamra",
+   "category": "market",
+   "start_date": "2026-12-11",
+   "end_date": "2026-12-13",
+   "start_time": "17:00",
+   "end_time": "22:00",
+   "venue": "Al Jazeera Al Hamra Heritage Village",
+   "city": "Ras Al Khaimah",
+   "description": "Three-evening holiday market organised by the Al Qasimi Foundation among the restored houses of the old pearling village, with stalls from local makers.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "alqasimifoundation.com",
+   "official_url": "https://www.alqasimifoundation.com/news-events"
+  },
+  {
+   "title": "RAK NYE early fireworks at Manar Mall (8 pm)",
+   "category": "festivals",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "Manar Mall and Al Qawasim Corniche",
+   "city": "Ras Al Khaimah",
+   "description": "An earlier New Year's Eve fireworks display in the city centre, best seen from Manar Mall and the Corniche, ahead of the midnight sky show at Jais Festival Ground.",
+   "is_free": true,
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "raknye.com",
+   "official_url": "https://www.raknye.com/"
+  },
+  {
+   "title": "Christmas Dinner at Saffar Kitchen Collective, InterContinental Ras Al Khaimah",
+   "category": "food",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "start_time": "18:30",
+   "end_time": "22:30",
+   "venue": "Saffar Kitchen Collective, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "city": "Ras Al Khaimah",
+   "description": "Festive buffet dinner served on both Christmas Eve and Christmas Day at the resort's all-day dining restaurant.",
+   "price_text": "AED 249 soft drinks · AED 399 house drinks · child AED 125",
+   "price_min_aed": 249,
+   "is_free": false,
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "icrasalkhaimah.com",
+   "official_url": "https://icrasalkhaimah.com/en/festive-season-2026/"
+  },
+  {
+   "title": "RAK Night Market – January weekends",
+   "category": "market",
+   "start_date": "2027-01-08",
+   "end_date": "2027-01-31",
+   "start_time": "16:00",
+   "venue": "Outdoor area, RAK Exhibition Center",
+   "city": "Ras Al Khaimah",
+   "description": "Second phase of the RAK Chamber's weekend night market outside the exhibition centre, held on Fridays, Saturdays and Sundays with stalls from local businesses and families.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "albayan.ae (10.11.2026)"
+  },
+  {
+   "title": "Al Ain Racecourse Race Meeting (6 December)",
+   "category": "sport",
+   "start_date": "2026-12-06",
+   "venue": "Al Ain Racecourse",
+   "city": "Al Ain",
+   "description": "A race meeting of the Emirates Racing Authority 2026–27 season at Al Ain Racecourse, with Purebred Arabian and thoroughbred races on the dirt track.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "emiratesracing.com",
+   "official_url": "https://emiratesracing.com/season-calendar/current-season"
+  },
+  {
+   "title": "Al Ain Racecourse Race Meeting (19 December)",
+   "category": "sport",
+   "start_date": "2026-12-19",
+   "venue": "Al Ain Racecourse",
+   "city": "Al Ain",
+   "description": "A race meeting of the Emirates Racing Authority 2026–27 season at Al Ain Racecourse, with Purebred Arabian and thoroughbred races on the dirt track.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "emiratesracing.com",
+   "official_url": "https://emiratesracing.com/season-calendar/current-season"
+  },
+  {
+   "title": "Al Ain Racecourse Race Meeting (2 January)",
+   "category": "sport",
+   "start_date": "2027-01-02",
+   "venue": "Al Ain Racecourse",
+   "city": "Al Ain",
+   "description": "A race meeting of the Emirates Racing Authority 2026–27 season at Al Ain Racecourse, with Purebred Arabian and thoroughbred races on the dirt track.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "emiratesracing.com",
+   "official_url": "https://emiratesracing.com/season-calendar/current-season"
+  },
+  {
+   "title": "Al Ain Racecourse Race Meeting (10 January)",
+   "category": "sport",
+   "start_date": "2027-01-10",
+   "venue": "Al Ain Racecourse",
+   "city": "Al Ain",
+   "description": "A race meeting of the Emirates Racing Authority 2026–27 season at Al Ain Racecourse, with Purebred Arabian and thoroughbred races on the dirt track.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "emiratesracing.com",
+   "official_url": "https://emiratesracing.com/season-calendar/current-season"
+  }
+ ],
+ "deals": [
+  {
+   "title": "Festive Afternoon Tea at Al Shorfa",
+   "venue": "Al Shorfa Lobby Lounge, Ajman Saray, a Luxury Collection Resort",
+   "city": "Ajman",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "price_text": "From AED 140 per stand",
+   "valid_until": "2026-12-31",
+   "deal_type": "lunch",
+   "kid_friendly": true,
+   "details": "Seasonal afternoon tea in the lobby lounge with sandwiches, scones, festive pastries and a choice of teas, served daily from 1 to 31 December.",
+   "official_url": "https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/experiences/holidays",
+   "status": "approved",
+   "source_name": "marriott.com"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "92dbae1c-0a00-429e-bac3-7328151b3142",
+   "set": {
+    "end_date": "2026-12-13"
+   }
+  },
+  {
+   "table": "events",
+   "id": "93f490ed-757e-489a-8579-168e08029896",
+   "set": {
+    "price_text": "From AED 599 per person"
+   }
+  },
+  {
+   "table": "events",
+   "id": "848e4303-777f-4a6d-9c36-c97e96fab781",
+   "set": {
+    "venue": "In front of Vida Beach Resort, Sheikh Ahmed Bin Rashid Al Mualla Street"
+   }
+  }
+ ]
+}

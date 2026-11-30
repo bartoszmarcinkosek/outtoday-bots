@@ -1,0 +1,56 @@
+{
+ "note": "30.11.2026 – wyszukiwania bez wyników (diag_search0): 'al wadi desert' (1×). Miejsce jest w bazie, ale bez wydarzeń i ofert. Dodane pozycje potwierdzone na zumarestaurant.com (restauracja w resorcie). Program świąteczny resortu na 2026 nie jest jeszcze opublikowany na ritzcarlton.com.",
+ "events": [
+  {
+   "title": "New Year's Eve at Zuma, Al Wadi Desert",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "Zuma Ras Al Khaimah, The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "city": "Ras Al Khaimah",
+   "description": "New Year's Eve dinner at Zuma's desert restaurant inside the Al Wadi nature reserve: a special tasting menu (whole table, minimum two guests) or à la carte with a minimum spend, followed by a rooftop celebration to welcome 2027.",
+   "price_text": "From AED 1,000 per person",
+   "price_min_aed": 1000,
+   "is_free": false,
+   "status": "approved",
+   "source_name": "zumarestaurant.com",
+   "official_url": "https://www.zumarestaurant.com/en/ras-al-khaimah/whats-on/new-year-eve"
+  },
+  {
+   "title": "National Day Lunch at Zuma, Al Wadi Desert",
+   "category": "food",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-03",
+   "start_time": "12:30",
+   "venue": "Zuma Ras Al Khaimah, The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "city": "Ras Al Khaimah",
+   "description": "Zuma opens for lunch on both days of the UAE National Day holiday, serving its signature Japanese dishes and cocktails in the desert resort from 12:30.",
+   "is_free": false,
+   "status": "approved",
+   "source_name": "zumarestaurant.com",
+   "official_url": "https://www.zumarestaurant.com/en/ras-al-khaimah"
+  }
+ ],
+ "deals": [
+  {
+   "title": "Weekend Lunch at Zuma",
+   "venue": "Zuma Ras Al Khaimah, The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "area": "Wadi Khadeja, Al Mazraa",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    5,
+    6,
+    0
+   ],
+   "start_time": "12:30",
+   "end_time": "15:30",
+   "price_text": "À la carte",
+   "valid_until": "2026-12-31",
+   "deal_type": "lunch",
+   "details": "Zuma at the Al Wadi Desert resort opens for daytime service from Friday to Sunday, 12:30 to 15:30, with its à la carte signature dishes. Valid until 31 December.",
+   "official_url": "https://www.zumarestaurant.com/en/ras-al-khaimah/whats-on/weekend-lunch-at-zuma",
+   "status": "approved",
+   "source_name": "zumarestaurant.com"
+  }
+ ]
+}
