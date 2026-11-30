@@ -81,4 +81,6 @@ export const PHOTO_OFF = new Set<string>([
   'f3841500-4037-4957-a8e8-d9479ca3db49', // Sunset Dinner on the Beach – AI 2026-11-30: Card promises a sunset beach dinner; photo is clearly night on a terrace, with no beach or sunset. (było dinner-1)
   'f3c58035-304d-4c73-80cd-9a17dd27c1db', // Ladies Night at Claw BBQ RAK – AI 2026-11-30: Shows a beach rather than the BBQ restaurant or its ladies night setting. (było lm_v_hampton_marjan-30)
   'a054b132-f28d-48ac-a5a0-61bcf009cd0f', // Dubai Investments Green Run 2027 - 3KM and 5KM – AI 2026-11-30: Seafront setting doesn't fit an inland business park venue like DIP (było running-1)
+  '0d699ba4-f756-4c34-aa39-5b469006b364', // Aatmanaad – ragi i medytacja w ToDA, a zdjęcie festiwalu z laserami (tester A 1.12, było concert-1)
+  '86f70f93-17af-412b-9583-904dc8d828f8', // Stephen Speaks Live w Miracle Garden – koncert, a zdjęcie alejki z kwiatów (tester A 1.12, było lm_miracle_garden-31)
 ]);

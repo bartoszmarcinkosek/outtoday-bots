@@ -412,8 +412,9 @@ const RULES: [RegExp, string][] = [
   [/drone (light )?shows?|drone display|drones? light/i, 'droneshow'],
   // DJ-e bez słowa „DJ” (Keinemusik w Pacha) i pianiści klasyczni (Denis Matsuev, Minsoo Sohn) – kontrola 28.11
   [/keinemusik|&me\b/i, 'dj'],
-  // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
-  [/harbiya|ayy?ala|dabke|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
+  [/(christmas|xmas|festive) tree lighting|tree lighting (ceremony|celebration)/i, 'xmas'],  // zapalanie choinki w klubie golfowym → golfista (tester A 1.12)
+  // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla, tanoura) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
+  [/harbiya|ayy?ala|dabke|tanoura|tannoura|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
   // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
   [/dressage/i, 'dressage'],  // ujeżdżenie ≠ skoki przez przeszkody (Fujairah International Dressage – tester A 30.11; ikonka do zdjęcia 411)
   [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b/i, 'showjumping'],
@@ -506,7 +507,7 @@ const RULES: [RegExp, string][] = [
   [/comic ?con\b/i, 'expo'],  // Film & Comic Con to targi, nie kino
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
-  [/\bdj\b|\btechno\b|afro ?house|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
+  [/\bdj\b|\btechno\b|afro ?house|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
@@ -688,6 +689,9 @@ const ONLY_IF = new Map<string, RegExp>([
   // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
   ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
+  ['horse-2', /^(?![\s\S]*(race|racing|racecourse|derby|stakes|polo))/i],  // amazonka na pustyni nie dla dnia wyścigów (Al Ain Racecourse, tester A 1.12)
+  ['nationalday-1', /^(?![\s\S]*(kids|children|family|morning|workshop|activities))/i],  // nocna flaga nie dla dziennych zajęć dla dzieci (mycaboodle, tester A 1.12)
+  ['nye-2', /gala|dinner|degustation|brunch|party|feast|buffet|lounge|restaurant|hotel|resort/i],  // stół sylwestrowy nie dla publicznych fajerwerków (Manar Mall, tester A 1.12)
   ['ladies_night-6', /^(?![\s\S]*(pool|beach|ladies'? day))/i],  // wieczorny dach z panoramą nie dla dziennych ladies day przy basenie
   ['fitness-1', /^(?![\s\S]*(\bindoor\b|\bpark\b|warqa))/i],
   ['fitness-2', /^(?![\s\S]*(\bindoor\b|\bpark\b|warqa))/i],  // treningi nad morzem – nie dla parku w mieście (Al Warqa'a, Bartosz 29.11)

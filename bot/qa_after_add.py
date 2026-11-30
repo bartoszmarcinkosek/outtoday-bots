@@ -161,7 +161,7 @@ FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedo
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
-SESSION_RE = re.compile(r"\s*(\(\s*\d{1,2}(\s*[–-]\s*\d{1,2})?\s*[a-z]{3,9}\.?\s*\)|\(\s*[a-z]{3,9}\s+\d{1,2}(\s*[–-]\s*\d{1,2})?\s*\)|\b\d{1,2}/\d{1,2}(/\d{2,4})?|[–-]\s*\d{1,2}\s+[a-z]{3,9}|\(?\b(day|show|session|part)\s*\d\)?|\s[–-]\s?\d{1,2})\s*$", re.I)
+SESSION_RE = re.compile(r"\s*(\(\s*\d{1,2}(\s*[–-]\s*\d{1,2})?\s*[a-z]{3,9}\.?\s*\)|\(\s*[a-z]{3,9}\s+\d{1,2}(\s*[–-]\s*\d{1,2})?\s*\)|\b\d{1,2}/\d{1,2}(/\d{2,4})?|[–-]\s*\d{1,2}\s+[a-z]{3,9}|\(?\b(day|show|session|part)\s*\d\)?|\s[–-]\s?\d{1,2}|(?<=[a-z])[–-]\s\d{1,2})\s*$", re.I)
 for e in {x["id"]: x for x in events}.values():
     if e["status"] not in ("approved", "pending") or (not SINCE and e["status"] != "approved"):
         continue
@@ -253,7 +253,8 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\b(stay|staycation|room package|night stay)\b", e["title"], re.I) and re.search(r"\bbook (a|your) stay|\bper night\b|\broom\b", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "pakiet pobytu w hotelu – to oferta (staycation), nie wydarzenie")
     # godzina w tytule („Board game night …, 6 PM”) – godzina należy do pola start_time (tester B 27.11.2026)
-    if re.search(r",?\s\d{1,2}(:\d{2})?\s?(am|pm)\s*$", e["title"], re.I):
+    # także w nawiasie: „RAK NYE early fireworks at Manar Mall (8 pm)” (tester A 1.12.2026)
+    if re.search(r",?\s\(?\d{1,2}(:\d{2})?\s?(am|pm)\)?\s*$", e["title"], re.I):
         out("WARN", "event", e["id"], e["title"], "godzina w tytule – przenieś do start_time")
     # nazwa konta Instagram zamiast nazwy artysty („arodes_ofc Race Weekend”, „mestiza.music”, „Camelphatmusic”) – tester A 29.11.2026
     if re.search(r"(?<![\w.])[a-z][a-z0-9]*[._][a-z0-9._]*[a-z]\b|\b[A-Za-z]{3,}(music|official|ofc)\b", e["title"]) and not re.search(r"\bvol\.|\bst\.|\bno\.|\bft\.|\bfeat\.", e["title"], re.I):
@@ -271,6 +272,9 @@ for e in {x["id"]: x for x in events}.values():
     # nazwa portalu biletowego albo powtórzona nazwa w polu miejsca („Umm Al Emarat Park, Virgin Megastore Tickets”) – tester A 29.11.2026
     if re.search(r"virgin megastore|platinumlist|ticketmaster|tickets?\b", e.get("venue") or "", re.I):
         out("WARN", "event", e["id"], e["title"], f"portal biletowy w polu miejsca: '{e.get('venue')}'")
+    # miejsce jako zastępczy tekst („Dubai (venue on the ticket page)”, TBA) – karta nie mówi, dokąd iść (tester A 1.12.2026)
+    if re.search(r"venue on the ticket|see (the )?(ticket|website)|\btb[ac]\b|to be (announced|confirmed)", e.get("venue") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"brak prawdziwego miejsca: '{e.get('venue')}' – wpisz lokal ze strony biletów")
     # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026)
     if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blink in (the )?bio\b", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")

@@ -1,0 +1,29 @@
+{
+  "note": "Tester A 1.12.2026: duplikaty na ekranie (Ripe Market -6, ILT20 Final, drony JBR, Ocean Warriors), nieaktualny wpis Bikeera z 2025, brakujace miejsca (mecze Pro League, Fursan Al Emarat, Schalk Bezuidenhout), tytuly (kod fazy, daty w tytule, kilka spacji, zly rok), kategorie (sztuka teatralna, wieczor Bollywood DJ) i opisy ze stron.",
+  "update_event_ids": [
+    {"id": "256a38dd-e8c8-4e1b-a390-9760fa597e8e", "set": {"venue": "Al Maktoum Stadium, Oud Metha", "description": "ADNOC Pro League football: Al Nasr host Shabab Al Ahli at Al Maktoum Stadium in Oud Metha."}},
+    {"id": "72134dab-cd49-470d-ad35-749e69034782", "set": {"venue": "Hamdan Bin Rashid Stadium, Hatta", "description": "ADNOC Pro League football: Hatta host Kalba at Hamdan Bin Rashid Stadium in Hatta."}},
+    {"id": "57e51a4e-02d3-4bf8-91eb-b2690bdaa8e4", "set": {"venue": "Kite Beach", "description": "The UAE Air Force aerobatic team Fursan Al Emarat performs formation flying over Kite Beach ahead of Eid Al Etihad, with interactive aviation-themed activities on the beach."}},
+    {"id": "7a77f99e-705c-4473-a855-369ce6aead31", "set": {"venue": "Al Habtoor Polo Resort (29 Jan) & Marriott Hotel Production City (30 Jan)", "start_date": "2027-01-29", "end_date": "2027-01-30", "start_time": "20:30"}},
+    {"id": "a836b261-cb19-4783-95ea-1dde24cd30bd", "set": {"title": "DP World ILT20 Qualifier 2"}},
+    {"id": "2b1eadee-a377-4243-862e-8ff673087a38", "set": {"title": "Candlelight: Tribute to Adele", "description": "A Candlelight concert with a string quartet playing Adele's best-known songs by the light of hundreds of candles at Al Majlis, Madinat Jumeirah."}},
+    {"id": "3dd325df-8d71-4e38-abf3-31ee4b7fb9fe", "set": {"title": "Sotto La Neve – Christmas Dinner at L'Olivo, Rixos The Palm", "venue": "L'Olivo Ristorante, Rixos The Palm Dubai", "start_time": "18:30", "end_time": "23:00", "description": "A festive Italian dinner at L'Olivo Ristorante on the East Crescent of Palm Jumeirah, with music and a visit from Santa between the courses."}},
+    {"id": "3e892452-b38b-448a-a7eb-a73ad9625387", "set": {"title": "New Year's Eve with RUBY at Dubai Festival City Mall"}},
+    {"id": "79bbd612-0204-41a3-a850-5743df362d73", "set": {"title": "RAK NYE Early Fireworks at Manar Mall", "start_time": "20:00"}},
+    {"id": "97475181-92a9-43f3-b7a7-a0daf17831b1", "set": {"category": "culture", "description": "Breast of Luck is a 90-minute Hindi dark-comedy play about love, loss and laughter, starring Sharib Hashmi and Tannishtha Chatterjee."}},
+    {"id": "0ddb1b3e-6beb-4358-b7ec-74842bb60704", "set": {"title": "Last Call ft. DJ Ganesh at Surf Club Dubai", "category": "nightlife", "start_time": "21:00", "description": "A Bollywood party night at Surf Club Dubai with DJ Ganesh playing the biggest Bollywood hits and party favourites."}},
+    {"id": "0d699ba4-f756-4c34-aa39-5b469006b364", "set": {"description": "An evening of Indian classical music and meditative ragas with Bharatanatyam dance at the Theatre of Digital Art."}},
+    {"id": "2d70acdf-c447-4465-88fe-9e28a5777215", "set": {"description": "An evening at Reel Cinemas inspired by Emirati traditions for the UAE's 55th anniversary, with Arabic coffee, henna art, a traditional majlis setup and a photobooth."}},
+    {"id": "49e8feb5-4ec6-43c2-aded-8dc35460434b", "set": {"description": "National Day craft activities for kids at mycaboodle in The Galleria Al Maryah Island; AED 45 per activity, supplies included.", "kid_friendly": true}},
+    {"id": "5f6e7ace-0cf5-4f29-b444-9c2536c40082", "set": {"title": "Ocean Warriors Weekend Sessions for Kids", "category": "classes", "kid_friendly": true, "description": "Weekly surf lifesaving sessions on Jumeira Beach for children and young adults (Nippers ages 4–11 and older groups): swimming, beach activities and ocean awareness. Weekend sessions on Fridays, Saturdays and Sundays."}}
+  ],
+  "reject_event_ids": [
+    "2984e63a-d54e-404d-9803-b0585d4dd82a",
+    "c739af8a-7ac9-45ab-bae3-b8f4691f5738",
+    "15a54ed4-432c-4479-81ab-58c119d752ce",
+    "3484d44c-9504-44db-b2cf-95d9efe91a11",
+    "611ce6c0-83bd-4ad9-9730-9bbbdf256a5b",
+    "bced8fd3-3556-4f91-b70f-8e12b6a0c907"
+  ],
+  "update_deal_ids": [], "reject_deal_ids": [], "update_place_ids": [], "reject_places": []
+}
