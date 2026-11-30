@@ -12,7 +12,7 @@ db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].
 today = R.today_uae()
 T = today.isoformat()
 # szerokie prostokąty emiratów (z enklawami): lat_min, lat_max, lng_min, lng_max
-BOX = {"Dubai": (24.60, 25.45, 54.85, 56.20), "Abu Dhabi": (22.50, 25.30, 51.40, 55.95), "Al Ain": (23.60, 24.70, 55.30, 56.10),
+BOX = {"Dubai": (24.60, 25.45, 54.85, 56.20), "Abu Dhabi": (22.50, 25.30, 51.40, 55.95), "Al Ain": (23.60, 24.70, 55.15, 56.10),
        "Sharjah": (24.70, 25.70, 55.30, 56.45), "Ajman": (24.70, 25.50, 55.35, 56.15), "Umm Al Quwain": (25.30, 25.80, 55.45, 56.00),
        "Ras Al Khaimah": (24.95, 26.15, 55.65, 56.35), "Fujairah": (24.95, 25.80, 55.95, 56.45)}
 
@@ -41,7 +41,7 @@ for e in ev:
         out("DATES", "events", e, f"{e['start_date']} > {e['end_date']}")
     if not e.get("end_date") and e["start_date"] < T:
         continue  # zakończone jednodniowe – apka ich nie pokazuje
-    if e.get("end_date") and (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days > 400:
+    if e.get("end_date") and (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days > 800:
         out("LONG", "events", e, f"{e['start_date']} .. {e['end_date']}")
     pin("events", e)
 for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng", "status": "eq.approved", "limit": "20000"}):

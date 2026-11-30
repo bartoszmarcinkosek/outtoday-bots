@@ -1,0 +1,54 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "05bc85f9-cc3a-487e-ac62-e933ccba3706",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "18d03a64-e49f-42e9-9f27-a9fdd31d708f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f38bccf3-10ec-4562-bbc0-13246ead0f1d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9854a01-5716-4062-b9be-47698de4d3d8",
+   "set": {
+    "start_date": "2027-01-23"
+   }
+  },
+  {
+   "table": "events",
+   "id": "05507ec2-5cec-44d4-90f9-3fbc3498bfb9",
+   "set": {
+    "start_date": "2026-11-16",
+    "end_date": "2027-01-05"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3ba6500f-f1d5-4a90-aa94-b89cc63a173b",
+   "set": {
+    "end_date": "2026-12-03"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a64a0f8c-a8c7-4aab-92e4-de4cfc8c3db4",
+   "set": {
+    "price_text": "AED 495 soft; AED 595 house; AED 795 Champagne; kids 6–11 AED 220; kids 3–5 AED 120"
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+"""Ocena kandydatów na duplikaty przez AI (decyzja właściciela 30.11.2026). Wejście (stdin): linie D1/D2/D3 z diag_dupes2.py.
+Każdą parę ocenia raz (stan audit/dupes_judged.json). Wyjście: DUP|… tylko dla prawdziwych duplikatów. Niczego nie zmienia."""
+import json
+import os
+import re
+import sys
+
+import anthropic
+
+import cachefix  # noqa: F401
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+STATE = os.path.join(ROOT, "audit/dupes_judged.json")
+MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
+RULES = """Each numbered line shows two cards (separated by "<>") from OutToday, an app with events, deals and places in the UAE.
+Return the numbers of lines where both cards are THE SAME thing listed twice (same event at the same venue on the same or overlapping dates; same offer at the same venue; same place).
+NOT duplicates: a festival and one of its sub-events; different venues or branches; different dates/sessions of a series; a place and an activity at that place;
+two different offers at one venue; Christmas Eve vs Christmas Day; similar names of different things.
+Reply with JSON only: {"dup": [numbers]}"""
+
+
+def main():
+    lines = [l.strip() for l in sys.stdin if re.match(r"D[123]\|", l)]
+    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
+    todo = []
+    for l in lines:
+        ids = sorted(re.findall(r"#([0-9a-f-]{36})", l))
+        if len(ids) == 2:
+            k = "|".join(ids)
+            if k in state:
+                if state[k]:
+                    print("DUP|" + l)
+            else:
+                todo.append((k, l))
+    client = anthropic.Anthropic() if todo else None
+    for i in range(0, len(todo), 20):
+        b = todo[i:i + 20]
+        try:
+            r = client.messages.create(model=MODEL, max_tokens=800, system=RULES, messages=[{"role": "user", "content": "\n".join(f"{n + 1}. {re.sub(r' #[0-9a-f-]{36}', '', l)}" for n, (_, l) in enumerate(b))}])
+            t = "".join(getattr(x, "text", "") or "" for x in r.content if getattr(x, "type", "") == "text")
+            dup = set(json.JSONDecoder().raw_decode(t[t.index("{"):])[0].get("dup") or [])
+        except SystemExit:
+            raise
+        except Exception as e:
+            print(f"DUP|ERR|{type(e).__name__}")
+            continue
+        for n, (k, l) in enumerate(b):
+            state[k] = (n + 1) in dup
+            if state[k]:
+                print("DUP|" + l)
+    json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    print(f"DUP|SUMMARY|candidates {len(lines)}|new judged {len(todo)}|duplicates {sum(1 for v in state.values() if v)}")
+
+
+main()

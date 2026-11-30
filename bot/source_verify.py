@@ -28,7 +28,7 @@ Report ONLY contradictions that the page text PROVES, with a short exact quote:
 - the event is cancelled, postponed or sold out for good; the place is closed (permanently, or "until further notice", or for renovation);
 - the page gives a different date, start time, price or venue than the card;
 - the page is clearly about a different event/place, or about a past edition (an earlier year) only.
-Do NOT report: details the page simply does not mention, pages that are empty/blocked/generic home pages, small wording differences,
+Do NOT report: price differences under 8% or caused by USD/AED conversion; a card start date in the past when the page shows the next dates of the same recurring series; vendor/stall fees (the card price is for visitors); sold-out dates; details the page simply does not mention, pages that are empty/blocked/generic home pages, small wording differences,
 a price on the card that is one of several prices on the page, times that fit inside the page's times, missing year on the page.
 Reply with JSON only: {{"issues": [{{"field": "date|time|price|venue|status|other", "problem": "<max 22 words>", "quote": "<exact words from the page, max 15 words>"}}]}} — empty list when nothing is proven."""
 
