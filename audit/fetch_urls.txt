@@ -1,4 +1,1 @@
-akw | https://alkhawaneejwalk.ae/en/whats-on/events
-fm | https://www.fujairahmall.ae/events
-bw | https://bluewatersdubai.ae/en/whats-on/events/eid-al-etihad
-le | https://www.lastexit.ae/en/whats-on
+vd | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/eid-al-etihad-al-khawaneej-last-exit
