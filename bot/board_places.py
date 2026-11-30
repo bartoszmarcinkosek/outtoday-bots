@@ -27,7 +27,8 @@ TOOL = {"name": "place", "description": "Card for a place in an app about going 
         "price_text": {"type": ["string", "null"], "description": "Entry price only if stated (e.g. 'Free', 'Adults AED 20'), else null."},
         "is_free": {"type": ["boolean", "null"], "description": "True only if the page says entry is free."},
         "kid_friendly": {"type": "boolean"},
-        "is_indoor": {"type": "boolean"}},
+        "is_indoor": {"type": "boolean"},
+        "city": {"type": ["string", "null"], "enum": ["Abu Dhabi", "Al Ain", "Dubai", "Sharjah", "Ajman", "Umm Al Quwain", "Ras Al Khaimah", "Fujairah", None], "description": "City/emirate where the place is, from the page (Al Ain and Al Dhafra region: Al Ain only for Al Ain city; Al Dhafra/Liwa = Abu Dhabi). Khor Fakkan, Kalba, Dibba Al Hisn = Sharjah."}},
     "required": ["keep", "name", "category", "description", "kid_friendly", "is_indoor"]}}
 
 
@@ -72,6 +73,8 @@ def main() -> int:
             if not d.get("keep"):
                 print(f"BP|NO|{t['name']}|{d.get('why_not') or '-'}"); skipped += 1; continue
             name = (d.get("name") or t["name"]).strip()
+            if t["city"] in ("Abu Dhabi", "Al Ain") and d.get("city") in ("Abu Dhabi", "Al Ain"):
+                t["city"] = d["city"]  # lista Visit Abu Dhabi obejmuje też Al Ain
             dup = [p for p in places if (p.get("city") == t["city"] or t["city"] in ("Abu Dhabi", "Al Ain")) and similar(name, p["name"])]
             if dup:
                 print(f"BP|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue

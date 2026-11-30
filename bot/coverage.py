@@ -31,10 +31,13 @@ BOARDS = [
     ("Ras Al Khaimah", "https://visitrasalkhaimah.com/discover/attractions/", r"visitrasalkhaimah\.com/discover/(attractions|activities)/[a-z0-9-]+/?$"),
     ("Ras Al Khaimah", "https://visitrasalkhaimah.com/discover/activities/", r"visitrasalkhaimah\.com/discover/(attractions|activities)/[a-z0-9-]+/?$"),
     ("Ajman", "https://visit-ajman.ae/en/destinations/", r"visit-ajman\.ae/en/destinations/[a-z0-9-]+/[a-z0-9-]+/?$"),
-    ("Abu Dhabi", "https://visitabudhabi.ae/en/where-to-go/regions/abu-dhabi", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
+    ("Abu Dhabi", "https://visitabudhabi.ae/en/things-to-do", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
+    # Dubaj: visitdubai.com blokuje roboty – oficjalna lista zabytków Dubai Municipality
+    ("Dubai", "https://www.dm.gov.ae/discover-dubai-heritage-places/", r"dm\.gov\.ae/(discover-dubai-heritage-places/)?historic_item/[a-z0-9-]+/?$"),
     ("Al Ain", "https://visitabudhabi.ae/en/where-to-go/regions/al-ain", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
     ("Abu Dhabi", "https://visitabudhabi.ae/en/where-to-go/regions/al-dhafra", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
 ]
+EXPAND = {"https://visitabudhabi.ae/en/things-to-do": r"visitabudhabi\.ae/en/things-to-do/[a-z0-9-]+/[a-z0-9-]+/?$"}
 # Pozycje, które nie są miejscami w apce (hotele, restauracje, spa, malle, kina, golf, sklepy) – zasady właściciela.
 NOT_PLACE = re.compile(r"hotel|resort|restaurant|cafe|spa\b|-spa|spa-|mall|cinema|vox|novo|golf|shopping|souq-saqr|textile|"
                        r"gold-souq|centre-mall|city-centre|accommodation|apartment|camp-?\d|bear-grylls|dana-mall|gym|"
@@ -46,7 +49,7 @@ PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
             ("Ras Al Khaimah", "https://ras-al-khaimah.platinumlist.net/event/list?page={}")]
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
-PL_NOT_EVENT = re.compile(r"ticket|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
+PL_NOT_EVENT = re.compile(r"admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
                           r"burj khalifa|frame|safari|tour\b|cruise|desert|yacht|skydive|zipline|gift card|membership|pass\b", re.I)
 
 STOP = {"the", "and", "at", "of", "in", "a", "al", "el", "uae", "dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "khaimah",
@@ -107,7 +110,13 @@ def main() -> int:
             places = db.get("places", {"select": "name,city,status,official_url", "limit": "9000"})
             urls_known = {(p.get("official_url") or "").rstrip("/").lower() for p in places}
             ref = {}
+            pages = []
             for city, url, pat in BOARDS:
+                pages.append((city, url, pat))
+                if url in EXPAND:  # podstrony kategorii (np. museums-and-art, theme-parks)
+                    for sub in list(collect(br, url, EXPAND[url]))[:40]:
+                        pages.append((city, sub, pat))
+            for city, url, pat in pages:
                 for href, nm in collect(br, url, pat).items():
                     if NOT_PLACE.search(href) or NOT_PLACE.search(nm):
                         continue
@@ -136,7 +145,7 @@ def main() -> int:
                         break
                     ref.update({k: v for k, v in got.items() if k not in ref})
                 for href, nm in ref.items():
-                    if PL_NOT_EVENT.search(nm) or PL_NOT_EVENT.search(href):
+                    if PL_NOT_EVENT.search(nm):  # 30.11: nie po adresie – każdy adres ma „event-tickets”
                         continue
                     same = [e for e in evs if e.get("city") == city]
                     have = href.rstrip("/").lower() in known or any(similar(nm, e["title"]) for e in same)
