@@ -2,6 +2,12 @@
 import os, re, collections
 root = os.path.join(os.path.dirname(__file__), '..')
 files = sorted(f for f in os.listdir(os.path.join(root, 'assets/photos')) if f.endswith('.jpg'))
+# 30.11: limit 1000 plików znów przekroczony (1018) – zdjęcia wyłączone (DISABLED w photos.ts) nie trafiają do aplikacji.
+# Pliki zostają w repo; po usunięciu nazwy z DISABLED wrócą przy następnym generowaniu.
+_ts = open(os.path.join(root, 'src/photos.ts'), encoding='utf-8').read()
+_m = re.search(r"const DISABLED = new Set\(\[(.*?)\]\)", _ts, re.S)
+_disabled = set(re.findall(r"'([^']+)'", _m.group(1))) if _m else set()
+files = [f for f in files if f[:-4] not in _disabled]
 # Limit EAS Update: 1000 plików na aktualizację (28.11.2026 przekroczony: 1002). Dlatego aplikacja dostaje tylko
 # jedną wersję zdjęcia – większą (full/, 400x600) – także na kartę. Małe pliki zostają w repo, ale nie trafiają do aplikacji.
 def src(f):
