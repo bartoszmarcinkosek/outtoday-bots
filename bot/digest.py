@@ -139,8 +139,20 @@ def load(db: DB) -> dict:
         stats = [dict(r, _y=r["day"] == y) for r in stats if r["day"] <= y]
     except Exception:
         stats = []
-    return {"pending": pending, "changes": changes, "events_by_id": titles, "sample": sample, "auto_changes": auto_changes,
-            "runs": runs, "suggestions": suggestions, "stats": stats}
+    # 30.11.2026 (Bartosz: „po co przysyłać, jak jest gotowe?”): e-mail pokazuje TYLKO pozycje, które zadanie poranne Claude
+    # zostawiło właścicielowi do decyzji – lista w audit/owner_queue.txt (linie „event:<id> | powód” albo „change:<id> | powód”).
+    # Wszystko inne (gotowe, zmiany z dowodem, zgłoszenia z apki, próbki kontrolne) Claude załatwia sam, więc nie trafia do e-maila.
+    qf = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "owner_queue.txt")
+    queue = {}
+    if os.path.exists(qf):
+        for l in open(qf, encoding="utf-8"):
+            if ":" in l and not l.startswith("#"):
+                k, _, rest = l.partition("|")
+                queue[k.strip()] = rest.strip()
+    pending = [dict(e, why=queue[f"event:{e['id']}"]) for e in pending if f"event:{e['id']}" in queue]
+    changes = [c for c in changes if f"change:{c['id']}" in queue]
+    return {"pending": pending, "changes": changes, "events_by_id": titles, "sample": [], "auto_changes": [],
+            "runs": runs, "suggestions": [], "stats": stats}
 
 
 def suggestion_row(s: dict) -> str:
@@ -271,6 +283,8 @@ def event_row(e: dict, key: str) -> str:
         lines.append(html.escape(price))
     if gaps:
         lines.append(f'<span style="color:{C["warn"]};font-weight:600">Brakuje: {html.escape(", ".join(gaps))}</span>')
+    if e.get("why"):
+        lines.append(f'<span style="color:{C["warn"]};font-weight:600">Dlaczego pytam: {html.escape(e["why"])}</span>')
     waiting = ""
     if e.get("created_at"):
         days = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(e["created_at"].replace("Z", "+00:00"))).days
@@ -410,8 +424,8 @@ def build(data: dict, key: str) -> tuple[str, str, str, int]:
         f'Tytuł otwiera stronę źródłową. Przyciski otwierają stronę z potwierdzeniem.</div>'
         + section("Zgłoszenia od użytkowników apki", "Prześlij je Claude'owi w czacie: sprawdzi na stronie oficjalnej i doda.",
                   [suggestion_row(x) for x in sugg], 0)
-        + section("1. Gotowe do zatwierdzenia", "Wszystkie pola są potwierdzone cytatem ze strony.", [event_row(e, key) for e in r_shown], r_more)
-        + section("2. Do uzupełnienia", "Strona nie podaje wszystkiego. Uzupełnij albo zatwierdź tak, jak jest.", [event_row(e, key) for e in g_shown], g_more)
+        + section("1. Do Twojej decyzji", "Claude sprawdził te pozycje i nie mógł rozstrzygnąć sam (powód przy każdej).", [event_row(e, key) for e in r_shown], r_more)
+        + section("2. Do Twojej decyzji – brakuje danych", "Strona nie podaje wszystkiego. Uzupełnij albo zatwierdź tak, jak jest.", [event_row(e, key) for e in g_shown], g_more)
         + section("3. Zmiany i propozycje", "Bot znalazł na stronie oficjalnej inną wartość niż w apce albo proponuje stronę oficjalną. Nic nie zostało zmienione.",
                   [change_row(c, data["events_by_id"].get(c["row_id"]), key) for c in c_shown], c_more)
         + section("4. Kontrola: losowe wpisy zatwierdzone przez bota", "Raz w tygodniu. Jeśli coś jest źle, wycofaj i daj znać, poprawimy bota.",

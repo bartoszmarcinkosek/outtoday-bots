@@ -1,0 +1,1 @@
+# Pozycje do decyzji Bartosza (zadanie poranne nadpisuje ten plik codziennie): event:<id> | powód  albo  change:<id> | powód
