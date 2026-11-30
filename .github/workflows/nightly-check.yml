@@ -1,7 +1,7 @@
-name: Nightly check (free, no AI)
+name: Nightly check (free, no AI) – uzupelnianie linkow
 on:
   schedule:
-    - cron: "17 23 * * *"   # 3:17 w nocy czasu UAE
+    - cron: "47 20 * * *"   # 00:47 Dubaj (od 30.11: linki i duplikaty sprawdza quality-daily)
   workflow_dispatch:
     inputs:
       dry:
@@ -17,7 +17,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && python bot/nightly_check.py
+      # 30.11.2026 (decyzja wlasciciela): bez nightly_check.py – linki i duplikaty sprawdza quality-daily.yml
+      - run: pip install -r requirements.txt
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
