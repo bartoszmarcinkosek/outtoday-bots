@@ -157,6 +157,8 @@ def main() -> int:
         # alarmie bramki jakości (Time Out Market Dubai, 26.11.2026 – wcześniej nie było jak zatwierdzić miejsca przez plik).
         for tbl, key, nm in (("places", "approve_place_ids", "name"), ("events", "approve_event_ids", "title")):
             for pid in data.get(key, []):
+                if not isinstance(pid, str):
+                    continue  # {"id", "set"} obsługuje niżej pętla approve_event_ids z poprawkami (30.11.2026)
                 for row in db.get(tbl, {"select": f"id,{nm},status", "id": f"eq.{pid}"}):
                     if row["status"] == "pending":
                         db.update(tbl, {"id": pid}, {"status": "approved"})
