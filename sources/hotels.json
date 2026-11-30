@@ -575,6 +575,11 @@
   "url": "https://armadaavenuehotel.com/"
  },
  {
+  "name": "Asiana Hotel",
+  "city": "Dubai",
+  "url": "https://asianahospitality.com/hotels/asiana-hotel/"
+ },
+ {
   "name": "Avani Deira Dubai Hotel",
   "city": "Dubai",
   "url": "https://www.avanihotels.com/en/deira-dubai"
@@ -595,6 +600,11 @@
   "url": "https://www.barcelo.com/en-ae/barcelo-business-bay-dubai/"
  },
  {
+  "name": "Beach Walk Boutique Hotel",
+  "city": "Dubai",
+  "url": "https://beachwalkboutique.com/"
+ },
+ {
   "name": "Carlton Downtown Hotel",
   "city": "Dubai",
   "url": "https://www.carltondowntown.com/"
@@ -603,6 +613,11 @@
   "name": "Carlton Tower Hotel",
   "city": "Dubai",
   "url": "https://www.carltontower.net/"
+ },
+ {
+  "name": "Centara Mirage Beach Resort Dubai",
+  "city": "Dubai",
+  "url": "https://www.centarahotelsresorts.com/centara/cdd"
  },
  {
   "name": "Centro Barsha",
@@ -618,6 +633,11 @@
   "name": "Ciel Dubai Marina",
   "city": "Dubai",
   "url": "https://www.ihg.com/vignettecollection/hotels/us/en/dubai/dxbma/hoteldetail"
+ },
+ {
+  "name": "Ciel Dubai Marina (Vignette Collection by IHG)",
+  "city": "Dubai",
+  "url": "https://www.cieldubai.com/"
  },
  {
   "name": "Conrad Dubai",
@@ -675,6 +695,16 @@
   "url": "https://www.wyndhamhotels.com/days-inn/dubai-united-arab-emirates/days-hotel-dubai-deira/overview"
  },
  {
+  "name": "Donatello Hotel Al Barsha",
+  "city": "Dubai",
+  "url": "https://donatellodubai.com/home-2/"
+ },
+ {
+  "name": "Dubai Marine Beach Resort & Spa",
+  "city": "Dubai",
+  "url": "https://www.dxbmarine.com/"
+ },
+ {
   "name": "Dubai Marriott Harbour Hotel & Suites",
   "city": "Dubai",
   "url": "https://www.marriott.com/en-us/hotels/dxbhr-dubai-marriott-harbour-hotel-and-suites/overview/"
@@ -683,6 +713,11 @@
   "name": "Dusit Thani Dubai",
   "city": "Dubai",
   "url": "https://www.dusit.com/dusitthani-dubai/dining/"
+ },
+ {
+  "name": "Elite Byblos Hotel",
+  "city": "Dubai",
+  "url": "https://elitebybloshotel.com/"
  },
  {
   "name": "Fairmont Dubai",
@@ -695,6 +730,11 @@
   "url": "https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm.html"
  },
  {
+  "name": "Flora Al Barsha Hotel At The Mall",
+  "city": "Dubai",
+  "url": "https://www.florahospitality.com/hotel/flora-al-barsha-hotel-at-the-mall/"
+ },
+ {
   "name": "Four Seasons Hotel Dubai International Financial Centre",
   "city": "Dubai",
   "url": "https://www.fourseasons.com/dubaidifc/"
@@ -703,6 +743,11 @@
   "name": "Four Seasons Resort Dubai at Jumeirah Beach",
   "city": "Dubai",
   "url": "https://www.fourseasons.com/dubaijb/"
+ },
+ {
+  "name": "Golden Tulip Al Barsha",
+  "city": "Dubai",
+  "url": "https://www.goldentulipalbarsha.com"
  },
  {
   "name": "Grand Cosmopolitan Hotel",
@@ -728,6 +773,11 @@
   "name": "Grayton Hotel by Blazon Hotels",
   "city": "Dubai",
   "url": "https://www.graytonhotel.com/"
+ },
+ {
+  "name": "Gulf Court Hotel Business Bay",
+  "city": "Dubai",
+  "url": "https://www.gulfcourthotelbusinessbay.com/"
  },
  {
   "name": "Hilton Dubai Al Habtoor City",
@@ -778,6 +828,11 @@
   "name": "Holiday Inn Dubai Jumeirah Village Circle",
   "city": "Dubai",
   "url": "https://www.ihg.com/holidayinn/hotels/us/en/dubai/dxbdv/hoteldetail"
+ },
+ {
+  "name": "Hues Boutique Hotel",
+  "city": "Dubai",
+  "url": "https://huesboutiquehotel.com/"
  },
  {
   "name": "Hyatt Place Dubai Al Rigga",
@@ -890,6 +945,11 @@
   "url": "https://www.kempinski.com/en/the-boulevard-dubai"
  },
  {
+  "name": "Khalidia Palace Hotel Dubai",
+  "city": "Dubai",
+  "url": "https://khalidiapalace.com/"
+ },
+ {
   "name": "La Suite Dubai Hotel & Apartments",
   "city": "Dubai",
   "url": "https://www.nh-hotels.com/en/hotel/nh-collection-dubai-la-suite-hotel-and-apartments"
@@ -995,6 +1055,11 @@
   "url": "https://www.paramounthotelsdubai.com/"
  },
  {
+  "name": "Paramount Hotel Midtown",
+  "city": "Dubai",
+  "url": "https://www.paramounthotelsdubai.com/midtown"
+ },
+ {
   "name": "Park Hyatt Dubai",
   "city": "Dubai",
   "url": "https://www.hyatt.com/en-US/hotel/united-arab-emirates/park-hyatt-dubai/dxbph/"
@@ -1095,6 +1160,11 @@
   "url": "https://www.rovehotels.com/en/hotels/rove-jbr/"
  },
  {
+  "name": "Saffron Boutique Hotel",
+  "city": "Dubai",
+  "url": "https://www.saffronboutiquehoteldubai.com/"
+ },
+ {
   "name": "Shangri-La Dubai",
   "city": "Dubai",
   "url": "https://www.shangri-la.com/dubai/shangrila/"
@@ -1160,9 +1230,29 @@
   "url": "https://th8palmdubai.com/en"
  },
  {
+  "name": "The Canvas Dubai - MGallery Hotel Collection",
+  "city": "Dubai",
+  "url": "https://www.thecanvasdubaihotel.com/dining/"
+ },
+ {
+  "name": "The Lana - Dorchester Collection",
+  "city": "Dubai",
+  "url": "https://www.dorchestercollection.com/dubai/the-lana"
+ },
+ {
   "name": "The Lana, Dorchester Collection",
   "city": "Dubai",
   "url": "https://www.dorchestercollection.com/dubai/the-lana/pool"
+ },
+ {
+  "name": "The Meydan Hotel",
+  "city": "Dubai",
+  "url": "https://www.themeydanhotel.com/"
+ },
+ {
+  "name": "The Oberoi Dubai",
+  "city": "Dubai",
+  "url": "http://www.oberoidubai.com"
  },
  {
   "name": "The Ritz-Carlton, Dubai",
@@ -1183,6 +1273,11 @@
   "name": "Towers Rotana",
   "city": "Dubai",
   "url": "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/towersrotana"
+ },
+ {
+  "name": "Viceroy Palm Jumeirah Dubai",
+  "city": "Dubai",
+  "url": "https://www.viceroyhotelsandresorts.com/en/dubai"
  },
  {
   "name": "W Dubai - The Palm",
