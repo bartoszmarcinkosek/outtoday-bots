@@ -17,6 +17,9 @@ import cachefix  # noqa: F401
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
 MAX_ITEMS = int(os.environ.get("MAX_ITEMS") or 3000)
+# Od 30.11.2026 (zamiast nocnych kontroli 1 i 2 Claude): co noc ponowna ocena RECHECK kart wg ryzyka, także bez zmian treści –
+# wydarzenia w najbliższych 7 dniach co 4 dni, inne wydarzenia i oferty co 14 dni, miejsca co 30 dni; najdłużej niesprawdzane najpierw.
+RECHECK = int(os.environ.get("RECHECK") or 0)
 STATE = os.path.join(ROOT, "audit/content_ai_checked.json")
 ISSUES = os.path.join(ROOT, "audit/content_issues.txt")
 TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
@@ -56,14 +59,20 @@ def main():
     pl = sb("places", {"select": "id,name,category,city,area,is_indoor,is_free,price_text,hours_text,kid_friendly,description", "status": "eq.approved"})
     items = [("event", x) for x in ev] + [("deal", x) for x in dl] + [("place", x) for x in pl]
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
-    todo = []
+    todo, due = [], []
+    soon = (dt.date.fromisoformat(TODAY) + dt.timedelta(days=7)).isoformat()
     for kind, x in items:
         x = {k: (v[:700] if isinstance(v, str) else v) for k, v in x.items() if v not in (None, "", [])}
         h = hashlib.md5(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()[:12]
-        if state.get(x["id"]) != h:
+        old_h, _, last = str(state.get(x["id"], "")).partition("@")
+        if old_h != h:
             todo.append((kind, x, h))
-    todo = todo[:MAX_ITEMS]
-    print(f"CX|items {len(items)} | to check {len(todo)}")
+            continue
+        every = 30 if kind == "place" else 4 if kind == "event" and x.get("start_date", "9999") <= soon else 14
+        if (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last or "2026-11-29")).days >= every:
+            due.append((last or "2026-11-29", kind, x, h))
+    todo = todo[:MAX_ITEMS] + [(k, x, h) for _, k, x, h in sorted(due, key=lambda t: t[0])[:RECHECK]]
+    print(f"CX|items {len(items)} | to check {len(todo)} | risk re-check due {len(due)} (taken {min(len(due), RECHECK)})")
     if not todo:
         return
     client = anthropic.Anthropic()
@@ -89,7 +98,7 @@ def main():
                 found.append((k, x, it))
                 print(f"CX|ISSUE|{k}|{x['id']}|{(x.get('title') or x.get('name') or '')[:60]}|{it.get('field', '')}|{it.get('problem', '')}")
         for k, x, h in batch:
-            state[x["id"]] = h
+            state[x["id"]] = f"{h}@{TODAY}"
     json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
     with open(ISSUES, "a", encoding="utf-8") as f:
         for k, x, it in found:

@@ -1,4 +1,5 @@
-"""Porównanie kart ze stroną źródłową – wydarzenia i miejsca (oferty robi nocne porównanie ofert). Decyzja właściciela 30.11.2026.
+"""Porównanie kart ze stroną źródłową – wydarzenia, miejsca i (od 30.11.2026, zamiast nocnej kontroli 2) oferty. Decyzja właściciela 30.11.2026.
+Oferty z czytelną stroną i bez sprzeczności dostają znaczek „Verified with the organiser” (manual/verified-<data>.json, verified_deal_ids).
 Każda karta raz na 7 dni (stan: audit/source_checked.json), do MAX_ITEMS na noc, najdłużej niesprawdzane najpierw.
 Niczego nie zmienia: sprzeczności dopisuje do audit/content_issues.txt jako `open` (pole „src:<pole>”), nocna kontrola potwierdza je i poprawia."""
 import concurrent.futures as cf
@@ -27,7 +28,9 @@ RULES = f"""You compare one card of OutToday (an app with events and places in t
 Report ONLY contradictions that the page text PROVES, with a short exact quote:
 - the event is cancelled, postponed or sold out for good; the place is closed (permanently, or "until further notice", or for renovation);
 - the page gives a different date, start time, price or venue than the card;
-- the page is clearly about a different event/place, or about a past edition (an earlier year) only.
+- the page is clearly about a different event/place, or about a past edition (an earlier year) only;
+- for a DEAL (days_of_week: 0 = Sunday … 6 = Saturday): the page is the venue's offers page and clearly no longer shows this offer, or it was replaced;
+  the page gives other days, hours or price for this offer; the page shows that the offer has ended.
 Do NOT report: price differences under 8% or caused by USD/AED conversion; a card start date in the past when the page shows the next dates of the same recurring series; vendor/stall fees (the card price is for visitors); sold-out dates; details the page simply does not mention, pages that are empty/blocked/generic home pages, small wording differences,
 a price on the card that is one of several prices on the page, times that fit inside the page's times, missing year on the page.
 Reply with JSON only: {{"issues": [{{"field": "date|time|price|venue|status|other", "problem": "<max 22 words>", "quote": "<exact words from the page, max 15 words>"}}]}} — empty list when nothing is proven."""
@@ -60,7 +63,8 @@ def main():
     ev = sb("events", {"select": "id,title,venue,city,start_date,end_date,start_time,end_time,price_text,is_free,official_url", "status": "eq.approved",
                        "or": f"(end_date.gte.{TODAY},and(end_date.is.null,start_date.gte.{TODAY}))"})
     pl = sb("places", {"select": "id,name,area,city,price_text,is_free,hours_text,official_url", "status": "eq.approved"})
-    items = [("event", x) for x in ev] + [("place", x) for x in pl]
+    dl = sb("deals", {"select": "id,title,venue,area,city,deal_type,days_of_week,start_time,end_time,price_text,valid_until,official_url", "status": "eq.approved"})
+    items = [("event", x) for x in ev] + [("place", x) for x in pl] + [("deal", x) for x in dl]
     items = [(k, x) for k, x in items if str(x.get("official_url") or "").startswith("http") and not any(s in x["official_url"] for s in SOCIAL)]
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     week = (NOW.date() - dt.timedelta(days=7)).isoformat()
@@ -70,6 +74,7 @@ def main():
         pages = list(ex.map(lambda t: page(t[1]["official_url"]), todo))
     client = anthropic.Anthropic()
     found = n = 0
+    verified = []
     for (kind, x), txt in zip(todo, pages):
         state[x["id"]] = TODAY
         if len(txt) < 400:
@@ -87,6 +92,8 @@ def main():
             print(f"SV|ERR|{x['id']}|{type(e).__name__}")
             continue
         title = str(x.get("title") or x.get("name") or "").replace("|", "/")
+        if kind == "deal" and not iss:
+            verified.append({"id": x["id"], "date": TODAY})
         for it in iss:
             q = str(it.get("quote") or "")
             if len(q) < 6 or q.lower()[:25] not in txt.lower():
@@ -97,7 +104,12 @@ def main():
             with open(ISSUES, "a", encoding="utf-8") as f:
                 f.write(line + "\n")
     json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
-    print(f"SV|SUMMARY|read {n} pages|issues {found}")
+    if verified:
+        fn = f"manual/verified-{TODAY}.json"
+        json.dump({"note": "Oferty porównane ze stroną lokalu przez bot (bez sprzeczności)", "verified_deal_ids": verified},
+                  open(os.path.join(ROOT, fn), "w", encoding="utf-8"), indent=0)
+        print(f"SV|FILE|{fn}")
+    print(f"SV|SUMMARY|read {n} pages|issues {found}|deals verified {len(verified)}")
 
 
 main()
