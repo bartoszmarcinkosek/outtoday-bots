@@ -1,11 +1,11 @@
 # Kandydaci na nowe źródła wydarzeń (25.11.2026). Format: id | miasto | nazwa | url
 visit_dubai_calendar | Dubai | Visit Dubai – Dubai Calendar | https://www.visitdubai.com/en/whats-on/dubai-events-calendar
-dubai_culture | Dubai | Dubai Culture | https://dubaiculture.gov.ae/en/events
+dubai_culture | Dubai | Dubai Culture | https://www.dubaiculture.gov.ae/
 dubai_sports_council | Dubai | Dubai Sports Council | https://www.dubaisc.ae/en/events
 mbr_library | Dubai | Mohammed Bin Rashid Library | https://www.mbrl.ae/en/events
 zabeel_theatre | Dubai | Zabeel Theatre | https://www.zabeeltheatre.com/whats-on
-laughter_factory | Dubai | The Laughter Factory | https://www.thelaughterfactory.com/
-toda | Dubai | Theatre of Digital Art | https://toda.ae/en/events
+laughter_factory | Dubai | The Laughter Factory | https://thelaughterfactory.com/upcoming-events/
+toda | Dubai | Theatre of Digital Art | https://toda.ae/
 cinema_akil | Dubai | Cinema Akil | https://www.cinemaakil.com/
 the_fridge | Dubai | The Fridge | https://www.thefridgedubai.com/
 ripe_market | Dubai | Ripe Market | https://www.ripeme.com/
@@ -20,9 +20,9 @@ ski_dubai | Dubai | Ski Dubai | https://www.skidxb.com/en-ae/events
 olioli | Dubai | OliOli | https://olioli.ae/
 the_agenda | Dubai | The Agenda | https://www.theagenda.ae/
 art_dubai | Dubai | Art Dubai | https://www.artdubai.ae/
-emirates_litfest | Dubai | Emirates LitFest | https://www.emirateslitfest.com/
+emirates_litfest | Dubai | Emirates LitFest | https://litfesttickets.emirateslitfest.com/?locale=en
 gulf_photo_plus | Dubai | Gulf Photo Plus | https://gulfphotoplus.com/events
-tashkeel | Dubai | Tashkeel | https://tashkeel.org/events
+tashkeel | Dubai | Tashkeel | https://tashkeel.org/calendar
 courtyard_playhouse | Dubai | The Courtyard Playhouse | https://www.courtyardplayhouse.com/
 goethe_gulf | Dubai | Goethe-Institut Gulf | https://www.goethe.de/ins/ae/en/ver.cfm
 cervantes_dubai | Dubai | Instituto Cervantes Dubai | https://dubai.cervantes.es/en/culture/cultural_activities.htm
@@ -39,8 +39,8 @@ dubai_garden_glow | Dubai | Dubai Garden Glow | https://www.dubaigardenglow.com/
 miracle_garden | Dubai | Dubai Miracle Garden | https://www.dubaimiraclegarden.com/
 dubai_festival_plaza | Dubai | Festival Plaza | https://www.dubaifestivalplaza.com/en/events
 nakheel_mall | Dubai | Nakheel Mall | https://www.nakheelmall.ae/en/whats-on
-ad_culture | Abu Dhabi | Abu Dhabi Culture (DCT) | https://abudhabiculture.ae/en/experience/events
-ad_sports_council | Abu Dhabi | Abu Dhabi Sports Council | https://www.adsc.ae/en/events/
+ad_culture | Abu Dhabi | Abu Dhabi Culture (DCT) | https://abudhabiculture.ae/en/events
+ad_sports_council | Abu Dhabi | Abu Dhabi Sports Council | https://adsc.ae/events/
 zayed_sports_city | Abu Dhabi | Zayed Sports City | https://www.zsc.ae/en/events
 berklee_ad | Abu Dhabi | Berklee Abu Dhabi | https://abudhabi.berklee.edu/events
 ad_art | Abu Dhabi | Abu Dhabi Art | https://www.abudhabiart.ae/en/
@@ -48,24 +48,24 @@ qasr_al_hosn | Abu Dhabi | Qasr Al Hosn | https://qasralhosn.ae/en/whats-on
 zayed_festival | Abu Dhabi | Sheikh Zayed Festival | https://www.zayedfestival.ae/
 motn | Abu Dhabi | Mother of the Nation Festival | https://www.motn.ae/
 bfaf | Abu Dhabi | Bassam Freiha Art Foundation | https://www.bfaf.ae/
-umm_al_emarat | Abu Dhabi | Umm Al Emarat Park | https://www.ummalemaratpark.ae/en/events
+umm_al_emarat | Abu Dhabi | Umm Al Emarat Park | https://www.ummalemaratpark.ae/en/Whats-Happening
 al_qana | Abu Dhabi | Al Qana | https://www.alqana.ae/whats-on
 hudayriyat | Abu Dhabi | Hudayriyat Island | https://www.hudayriyatisland.ae/en/events
-al_maryah | Abu Dhabi | Al Maryah Island | https://www.almaryahisland.ae/en/whats-on
+al_maryah | Abu Dhabi | Al Maryah Island | https://almaryahisland.ae/whats-on
 saadiyat_island | Abu Dhabi | Saadiyat Island | https://www.saadiyatisland.ae/en/whats-on
 ad_cricket | Abu Dhabi | Abu Dhabi Cricket & Sports Hub | https://www.abudhabicricket.ae/events
 mubadala_open | Abu Dhabi | Mubadala Abu Dhabi Open | https://www.mubadalaabudhabiopen.com/
 ad_gp | Abu Dhabi | Abu Dhabi Grand Prix | https://www.abudhabigp.com/
 emirates_palace | Abu Dhabi | Emirates Palace Mandarin Oriental | https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace/offers
 teamlab_ad | Abu Dhabi | teamLab Phenomena | https://www.teamlab.art/e/phenomena_abudhabi/
-marina_mall_ad | Abu Dhabi | Marina Mall | https://www.marinamall.ae/en/whats-on
+marina_mall_ad | Abu Dhabi | Marina Mall | https://marinamall.ae/events/
 adnec_alain | Al Ain | ADNEC Centre Al Ain | https://www.adnecalain.ae/en/eventlisting
 al_ain_raceway | Al Ain | Al Ain Raceway | https://www.alainraceway.com/
 hbz_stadium | Al Ain | Hazza Bin Zayed Stadium | https://www.hbzstadium.ae/
 al_ain_mall | Al Ain | Al Ain Mall | https://www.alainmall.com/events
 sharjah_events | Sharjah | Sharjah Events | https://www.sharjahevents.ae/en
-house_of_wisdom | Sharjah | House of Wisdom | https://houseofwisdom.ae/en/events
-maraya | Sharjah | Maraya Art Centre | https://maraya.ae/
+house_of_wisdom | Sharjah | House of Wisdom | https://houseofwisdom.ae/happenings/
+maraya | Sharjah | Maraya Art Centre | https://maraya.ae/programme/upcoming-programmes
 africa_institute | Sharjah | The Africa Institute | https://theafricainstitute.org/events/
 al_noor_island | Sharjah | Al Noor Island | https://www.alnoorisland.ae/en/events
 spaa | Sharjah | Sharjah Performing Arts Academy | https://www.spaa.ae/events
@@ -73,14 +73,14 @@ xposure | Sharjah | Xposure | https://www.xposure.ae/
 scrf | Sharjah | Sharjah Children's Reading Festival | https://www.scrf.ae/
 al_montazah | Sharjah | Al Montazah Parks | https://www.almontazah.ae/
 aljada | Sharjah | Aljada | https://www.aljada.com/whats-on
-sharjah_heritage | Sharjah | Sharjah Institute for Heritage | https://www.sih.gov.ae/en/events
+sharjah_heritage | Sharjah | Sharjah Institute for Heritage | https://sih.shj.ae/en
 rak_expo | Ras Al Khaimah | RAK Exhibition Centre | https://www.rakexpo.ae/
 al_hamra | Ras Al Khaimah | Al Hamra | https://www.alhamra.ae/whats-on
-manar_mall | Ras Al Khaimah | Manar Mall | https://www.manarmall.com/en/events
+manar_mall | Ras Al Khaimah | Manar Mall | https://manarmall.com/whats-on/events/
 highlander | Ras Al Khaimah | Highlander Adventure | https://highlanderadventure.com/
 visit_ajman_calendar | Ajman | Visit Ajman – kalendarz | https://visit-ajman.ae/en/things-to-do/event-calendar
 al_zorah_events | Ajman | Al Zorah | https://www.alzorah.ae/
-cc_ajman | Ajman | City Centre Ajman | https://www.citycentreajman.com/en/events
+cc_ajman | Ajman | City Centre Ajman | https://www.citycentremalls.com/en-ae/city-centre-ajman/events
 fujairah_adventures | Fujairah | Fujairah Adventures | https://fujairahadventures.ae/
 fimc | Fujairah | Fujairah International Marine Club | https://fimc.ae/
 fujairah_fine_arts | Fujairah | Fujairah Fine Arts Academy | https://www.ffaa.ae/
@@ -92,3 +92,26 @@ uae_cycling | Dubai | UAE Cycling Federation | https://uaecf.ae/en/events
 art_421 | Abu Dhabi | 421 Arts Campus (dawniej Warehouse421) | https://www.421.online/
 fujairah_gov_calendar | Fujairah | Fujairah Government portal – events calendar | https://fujairah.ae/en/pages/default.aspx
 mydubai_communities | Dubai | MyDubai Communities (Dubai government) | https://mydubaicommunities.com
+# 30.11.2026 – nowi kandydaci
+fcma_fujairah | Fujairah | Fujairah Culture and Media Authority | https://www.fcma.gov.ae/our-events
+fujairah_mall | Fujairah | Fujairah Mall | https://www.fujairahmall.ae/events
+fujairah_tourism_events | Fujairah | Fujairah Tourism & Antiquities | https://tourism.fujairah.ae/en/events
+fmac_fujairah | Fujairah | Fujairah Martial Arts Club | https://fmac.fujairah.ae/en/Pages/local-events.aspx
+dreamland_uaq | Umm Al Quwain | Dreamland Aqua Park | https://dreamlanduae.com/offers/
+ajman_university | Ajman | Ajman University events | https://www.ajman.ac.ae/en/events
+heart_of_rak | Ras Al Khaimah | Heart of RAK | https://heartofrak.com/en/calendar
+ajah_heritage_village | Ras Al Khaimah | Al Jazeera Al Hamra Heritage Village | https://ajah.ae/events
+serc_sharjah | Sharjah | Sharjah Equestrian and Racing Club | https://www.serc.ae/en
+sdc_sharjah | Sharjah | Sharjah Department of Culture | https://sdc.gov.ae/en/events
+siff_sharjah | Sharjah | Sharjah International Film Festival for Children & Youth | https://siff.ae/film-schedule-2026/
+siren_dragonboat | Sharjah | Siren Dragon Boat | https://sirendragonboat.com/race-calendar/
+barjeel | Sharjah | Barjeel Art Foundation | https://www.barjeelartfoundation.org/exhibitions/
+al_ain_adventure | Al Ain | Al Ain Adventure | https://alainadventure.com/events/
+bawadi_mall | Al Ain | Bawadi Mall | https://www.bawadimall.com/events/
+al_jimi_mall | Al Ain | Al Jimi Mall | https://www.aljimimall.com/en/events
+uaeu_events | Al Ain | UAE University events | https://www.uaeu.ac.ae/en/events
+dimc | Dubai | Dubai International Marine Club | https://www.dimc.ae/events
+hhc_heritage | Dubai | Hamdan Bin Mohammed Heritage Center | https://hhc.gov.ae/en/events/
+emso_calendar | Dubai | EMSO UAE motorsports calendar | https://www.emso.ae/index.php/events-calendar/
+uaejjf_events | Abu Dhabi | UAE Jiu-Jitsu Federation events | https://events.uaejjf.org/en/federation/1/events
+nyuad_public_programs | Abu Dhabi | NYU Abu Dhabi Public Programs | https://publicprograms.nyuad.nyu.edu/en/events.html
