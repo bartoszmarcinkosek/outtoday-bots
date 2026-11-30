@@ -1,7 +1,42 @@
-# 29.11 partia 17 – miejsca z punktu 3
-lm_p_enam | Emirates National Auto Museum
-lm_p_enam2 | Emirates National Auto Museum giant Willys Jeep
-lm_p_gooder | Gooder skatepark Alserkal Avenue
-lm_p_dubai_balloon2 | Dubai Balloon Atlantis tethered balloon
-lm_p_dewa2 | DEWA Sustainability Innovation Centre solar park
-lm_p_wadi_adventure | Wadi Adventure Al Ain surf park
+# 30.11 partia 18 (okno APKA 4) – zamienniki dla 41 zdjęć czekających w kolejce Canvy (Unsplash / Wikimedia / Openverse)
+chess-1 | chess board game cafe
+skatepark-1 | indoor skatepark skateboarder
+kids_art-1 | children painting art class
+weaving-1 | Al Sadu weaving
+wreath-1 | christmas wreath making workshop
+improv-1 | improv theatre class
+parade-1 | UAE national day parade
+triathlon-1 | triathlon swim start open water
+chocolate-1 | chocolate making workshop hands
+mtb-1 | mountain bike desert trail
+rowing-1 | indoor rowing machines competition
+saluki-1 | saluki dog running desert
+calisthenics-1 | outdoor calisthenics bar workout
+desert_nye-1 | fireworks over desert dunes
+walking_tour-1 | Al Fahidi historical district walking tour
+bee_garden-1 | beekeeper beehives garden
+music_camp-1 | children music lesson violin
+sushi-1 | sushi platter
+crab-1 | steamed crab platter seafood
+desert_theatre-1 | open air theatre night stage desert
+pizza_beer-1 | pizza and beer on terrace
+murals-1 | street art mural wall Dubai
+hotspring-1 | Ain Al Khatt hot springs Ras Al Khaimah
+restarea-1 | Hatta mountain road
+fireworks-1 | fireworks Dubai beach night
+nationalday-2 | UAE flag children celebration
+nationalday-1 | UAE national day lights night
+sportscreen-1 | sports bar football screen fans
+boxing-1 | boxing ring fight night
+carshow-1 | supercar car show exhibition
+dragonboat-1 | dragon boat race paddlers
+workshop-2 | adult craft workshop watercolour
+folklore-2 | Al Ayala dance
+exhibition-2 | contemporary art gallery visitors abstract paintings
+breakfast-7 | hotel breakfast table sea view
+beaches-6 | Sharjah beach
+beaches-5 | Abu Dhabi corniche beach
+indoor_skydive-1 | indoor skydiving wind tunnel
+diving-1 | scuba diver pool underwater
+science-1 | children science museum interactive exhibit
+workshop-1 | children christmas paper crafts table
