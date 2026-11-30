@@ -1,0 +1,5 @@
+{"note": "Po board_places.py 30.11: zbiorcza karta UNESCO Al Ain zdjęta (pojedyncze stanowiska są osobno), poprawiona nazwa Al Zorah Marina.",
+ "fix_ids": [
+  {"table": "places", "id": "18ad3e20-c198-4370-b359-f78a5f5fb23e", "set": {"status": "rejected"}},
+  {"table": "places", "id": "399d3568-9333-4054-bd64-88fa284346bb", "set": {"name": "Al Zorah Marina"}}
+ ]}
