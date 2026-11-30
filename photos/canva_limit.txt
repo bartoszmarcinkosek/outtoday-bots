@@ -40,3 +40,4 @@
 2026-11-29T19:37:33Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (kidsrun-1)
 2026-11-29T21:07:30Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (dressage-1)
 2026-11-29T22:37:36Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (naturekids-1)
+2026-11-30T12:07:59Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (calisthenics-1)
