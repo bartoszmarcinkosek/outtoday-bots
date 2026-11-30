@@ -13,7 +13,10 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Dostają numery od 900001, więc działają z tymi samymi zasadami co zdjęcia w paczce (nazwa = klucz-numer).
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
-const DISABLED = new Set(['ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
+const DISABLED = new Set([
+  // przegląd 30.11: xmas-5 to ten sam obraz co xmas-30 (powtórka)
+  'xmas-5',
+  'ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
   // AI 30.11: twarze graczy jako białe plamy (zniekształcony obraz)
   'boardgames-2',
  
@@ -766,7 +769,9 @@ const ONLY_IF = new Map<string, RegExp>([
     if (key.startsWith('lm_')) continue;
     const own = F[key].filter(isOwn);
     const generic = own.filter((f) => !ONLY_IF.has(PHOTO_NAMES.get(f) ?? ''));
-    if (generic.length >= 3 && own.length < F[key].length) F[key] = own;
+    // 30.11 (przegląd zdjęć): stoły świąteczne xmas-1/xmas-2 zostają obok własnych choinek – inaczej 99 świątecznych posiłków miało jedno zdjęcie (xmas-31)
+    const keep = key === 'xmas' ? F[key].filter((f) => ['xmas-1', 'xmas-2'].includes(PHOTO_NAMES.get(f) ?? '')) : [];
+    if (generic.length >= 3 && own.length < F[key].length) F[key] = [...own, ...keep];
   }
 }
 
@@ -1344,7 +1349,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['d69315f1-a896-429d-9cbb-25f1d718501b', ['xmas-30']],  // Christmas Tree Lighting Swissôtel – choinka w hotelowym lobby (30.11 – karty z ikonką)
   ['e12fb032-125c-48b8-b65d-df984f1f11ff', ['kids-4']],  // Boo Boo Laand – sala zabaw (30.11 – karty z ikonką)
   ['f2a2836c-f1b3-45d0-ad4f-7b8f53839191', ['family-4']],  // Family Fun Day Al Maya – rodzina na plaży (30.11 – karty z ikonką)
-  ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-5']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)
+  ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-1']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)
   ['15a54ed4-432c-4479-81ab-58c119d752ce', ['droneshow-1']],  // Drone, lights and laser shows The Beach JBR – pokaz dronów (30.11 – karty z ikonką)
   ['1793a44c-baa7-4415-addf-fc7e031bac37', ['lm_p_al_shindagha_museum-1']],  // Sikka w Al Shindagha – dzielnica Al Shindagha (30.11 – karty z ikonką)
   ['40af3235-5a2e-4445-a255-427e9e542a9c', ['festivals-1']],  // Union Parade Sheikh Zayed Festival – arabski festiwal (30.11 – karty z ikonką)
