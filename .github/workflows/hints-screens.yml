@@ -1,0 +1,39 @@
+name: Hints from screenshots (zrzuty -> oficjalna strona)
+
+# Pozycje z audit/hints.txt (zrzuty z kont z okazjami) sprawdza na oficjalnej stronie lokalu i dodaje tylko potwierdzone.
+on:
+  workflow_dispatch:
+    inputs:
+      max:
+        type: string
+        default: "200"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: hints-screens
+
+jobs:
+  hints:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          MAX_HINTS: ${{ inputs.max || '200' }}
+          ALLOW_SEARCH: "1"  # zgoda właściciela 29.11.2026 („Tak. Budować i puścić”, szacunek 2–3 USD)
+        run: pip install -q -r requirements.txt && python bot/hints_bot.py | tee /tmp/hx.log
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/hints_done.json audit/hints_pending.json manual/hints-*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Hints bot" && (git push -q || (git pull -q --rebase && git push -q)))
+          F=$(grep -oE "HX\|FILE\|.*" /tmp/hx.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; gh workflow run manual-add.yml -f files="$F"; fi
