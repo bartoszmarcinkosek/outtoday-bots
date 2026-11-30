@@ -25,3 +25,18 @@ bfc15e97-3de4-4adb-b68d-159878e6722c 7cb62b39-66d3-4ac1-aaa3-8a541334f284 # Mush
 bcbc7baf-92e9-4670-aead-246564fb5dc2 ed41f36a-ece8-4497-bd57-e9450cf1d9a3 # Fahid Beach Club: Ladies' Day (pt 13–17, AED 149) ≠ Ladies' Night (pt od 21, free)
 b3f31e57-5129-4440-bd6f-7a8ab8d8c548 94f0c8fa-db9c-49c0-beb3-1a7f635258bd # Stars 'N' Bars: karaoke (wt) ≠ ladies' night (śr)
 f7dcc306-982f-4d0c-9a4b-87f5da304dc4 c764cb19-a9e2-478b-a37c-87bc92e3f09c # Saadiyat Beach Club: Ladies' Day (wt, pt AED 219) ≠ zwykły day pass
+3e892452-b38b-448a-a7eb-a73ad9625387 f44279ea-9024-4faa-b180-eee34c897130 # 30.11: sylwestry w różnych lokalach (Festival City vs Troy)
+3e892452-b38b-448a-a7eb-a73ad9625387 e8815575-87fd-40c9-b96d-27d372ece11a # 30.11: Festival City vs Vice
+59301fee-c8f3-442c-a997-1cc789e4b462 f44279ea-9024-4faa-b180-eee34c897130 # 30.11: African Queen vs Troy
+59301fee-c8f3-442c-a997-1cc789e4b462 e8815575-87fd-40c9-b96d-27d372ece11a # 30.11: African Queen vs Vice
+e8815575-87fd-40c9-b96d-27d372ece11a f44279ea-9024-4faa-b180-eee34c897130 # 30.11: Vice vs Troy
+e8815575-87fd-40c9-b96d-27d372ece11a 1c6b74eb-e5ac-4154-8479-396bc4dde1a2 # 30.11: różne sylwestry
+e8815575-87fd-40c9-b96d-27d372ece11a dc886a8f-b793-42ec-b6f8-bf20b1cc8a1b # 30.11: różne sylwestry
+e8815575-87fd-40c9-b96d-27d372ece11a 1ad753c4-b906-4782-87b6-3e12979ae47a # 30.11: różne sylwestry
+e8815575-87fd-40c9-b96d-27d372ece11a 9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1 # 30.11: różne sylwestry
+e8815575-87fd-40c9-b96d-27d372ece11a f86ef5e2-ea2a-4386-a8be-75f85312d587 # 30.11: różne sylwestry
+f44279ea-9024-4faa-b180-eee34c897130 1c6b74eb-e5ac-4154-8479-396bc4dde1a2 # 30.11: różne sylwestry
+f44279ea-9024-4faa-b180-eee34c897130 dc886a8f-b793-42ec-b6f8-bf20b1cc8a1b # 30.11: różne sylwestry
+f44279ea-9024-4faa-b180-eee34c897130 1ad753c4-b906-4782-87b6-3e12979ae47a # 30.11: różne sylwestry
+f44279ea-9024-4faa-b180-eee34c897130 9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1 # 30.11: różne sylwestry
+f44279ea-9024-4faa-b180-eee34c897130 f86ef5e2-ea2a-4386-a8be-75f85312d587 # 30.11: różne sylwestry

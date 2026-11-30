@@ -15,10 +15,13 @@ import cachefix  # noqa: E402,F401
 from coverage import similar  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
+# 30.11 po przeglądzie 1. przebiegu: to nie wydarzenia (atrakcje, bilety łączone, oferty restauracji, karnety, konferencje)
+NOT_EVENT = re.compile(r"brunch|menu|buffet|combo|\+ ?free|season card|ladies'? day|park\b|world\b|waterworld|riding|camping|"
+                       r"laser tag|bungee|healing|congress|summit|expo\b|cooking class|day pass|experience$|dolphin|prison island|tickets?$", re.I)
 CITIES = ["Abu Dhabi", "Al Ain", "Dubai", "Sharjah", "Ajman", "Umm Al Quwain", "Ras Al Khaimah", "Fujairah"]
 TOOL = {"name": "event", "description": "Card for an event in an app about going out in the UAE.", "input_schema": {
     "type": "object", "properties": {
-        "keep": {"type": "boolean", "description": "True only for a dated live event people attend in person: concert, stand-up, theatre, show, festival, sport event, party/NYE celebration, workshop, exhibition with dates. False for permanent attractions, theme parks, day tickets, combo tickets, restaurant brunches/dinners/menus (those are deals), spa, tours, online events, gift cards, or if dates are unclear."},
+        "keep": {"type": "boolean", "description": "True only for a dated live event people attend in person: concert, stand-up, theatre, show, festival, sport event, party/NYE celebration, workshop, exhibition with dates. False for permanent attractions, theme/water parks, daily shows or rides, day tickets, combo tickets, activities bookable any day (horse riding, bungee, laser tag, camping, wellness sessions), restaurant brunches/dinners/menus/ladies' days (those are deals), conferences and trade congresses, season cards, spa, tours, online events, gift cards, or if dates are unclear."},
         "why_not": {"type": ["string", "null"]},
         "title": {"type": "string", "description": "Clean event title in English, Title Case, without 'in Dubai'/'Tickets', without ALL CAPS."},
         "category": {"type": "string", "enum": ["music", "culture", "festivals", "sport", "family", "classes", "community", "food", "nature"], "description": "music = concerts, shows, stand-up, musicals, parties; culture = theatre, exhibitions, talks, art; family = kids' shows."},
@@ -57,6 +60,8 @@ def main() -> int:
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
     with R.Browser() as br:
         for t in todo:
+            if NOT_EVENT.search(t["name"]):
+                print(f"BE|NO|{t['name']}|atrakcja/oferta (reguła nazwy)"); skipped += 1; continue
             if t["url"].rstrip("/").lower() in known:
                 print(f"BE|SKIP|{t['name']}|już jest (ten sam link)"); skipped += 1; continue
             ok, why = R.robots_allows(t["url"])
