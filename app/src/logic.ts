@@ -177,7 +177,8 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
     const { city: itemCity, zone } = first.zone ? first : placeOf(e.city, e.source_name);
     const price = e.is_free ? 0 : e.price_min_aed ?? parsePrice(e.price_text);
     const end = e.end_date ?? e.start_date;
-    if (eventOverToday(e, now)) continue;
+    // już minione (dane z pamięci podręcznej z poprzednich dni) – nie w wyszukiwarce, Zapisanych ani w „Share plan”
+    if (end < today || eventOverToday(e, now)) continue;
     out.push({
       key: `event:${e.id}`, kind: 'event', title: e.title, catKey: e.category, look: cat(e.category),
       icon: iconFor(e.category), when: fmtCardWhen(e, now), whenFull: fmtWhen(e),
@@ -248,11 +249,14 @@ function dealEnd(d: DealRow): string | null {
   return d.deal_type === 'day_pass' && d.start_time ? '18:00' : null;
 }
 export function dealOnNow(d: DealRow, now: Date = new Date()): boolean {
-  if (!dealOnDay(d, now.getDay()) || !d.start_time) return false;
+  if (!d.start_time) return false;
   const end = dealEnd(d);
   if (!end) return false;
   const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
   const start = d.start_time.slice(0, 5);
+  // wczorajsza oferta po północy (czwartkowy ladies night 22:00–02:00 w piątek o 00:30) – test funkcji 30.11.2026
+  if (end <= start && hm < end && dealOnDay(d, (now.getDay() + 6) % 7)) return true;
+  if (!dealOnDay(d, now.getDay())) return false;
   return end > start ? start <= hm && hm <= end : hm >= start; // koniec po północy (22:00–02:00): trwa od startu do końca dnia
 }
 export function dealEndedToday(d: DealRow, now: Date = new Date()): boolean {
@@ -298,6 +302,22 @@ export function placeOpen(p: PlaceRow | undefined, now: Date = new Date()): { op
     if (b <= a && b !== '24:00' && hm < b) return { open: true, until: b };
   }
   return { open: false };
+}
+
+// Etykiety stanu: co trwa teraz, co się kończy, co jest nowe.
+export function badgesFor(item: Item, now: Date = new Date()): string[] {
+  const out: string[] = [];
+  if (item.deal) {
+    if (dealOnNow(item.deal, now)) out.push('On now');
+    else if (dealOnDay(item.deal, now.getDay()) && !dealEndedToday(item.deal, now)) out.push('On today');
+  }
+  if (item.place) {
+    const o = placeOpen(item.place, now);
+    if (o?.open) out.push(o.until ? `Open till ${o.until}` : 'Open 24h');
+  }
+  if (item.endsSoon) out.push('Ends soon');
+  if (item.isNew) out.push('New');
+  return out;
 }
 
 export type SortKey = 'default' | 'near' | 'price';

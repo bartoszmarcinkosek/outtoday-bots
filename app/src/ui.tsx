@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useState } from 'react';
 import { Image, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
-import { IconName, Item, dealEndedToday, dealOnDay, dealOnNow, placeOpen } from './logic';
+import { IconName, Item, badgesFor } from './logic';
 import { colors } from './theme';
 import { photoSource } from './photos';
 
@@ -28,21 +28,7 @@ export function Pill(props: { text: string; color: string; solid?: boolean }) {
   );
 }
 
-// Etykiety stanu: co trwa teraz, co się kończy, co jest nowe.
-export function badgesFor(item: Item, now: Date = new Date()): string[] {
-  const out: string[] = [];
-  if (item.deal) {
-    if (dealOnNow(item.deal, now)) out.push('On now');
-    else if (dealOnDay(item.deal, now.getDay()) && !dealEndedToday(item.deal, now)) out.push('On today');
-  }
-  if (item.place) {
-    const o = placeOpen(item.place, now);
-    if (o?.open) out.push(o.until ? `Open till ${o.until}` : 'Open 24h');
-  }
-  if (item.endsSoon) out.push('Ends soon');
-  if (item.isNew) out.push('New');
-  return out;
-}
+export { badgesFor } from './logic';
 
 export function ItemCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void; why?: string }) {
   const { item } = props;

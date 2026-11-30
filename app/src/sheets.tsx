@@ -5,6 +5,7 @@ import { Image, Linking, Platform, Pressable, Share, StyleSheet, Text, View } fr
 import { sendSuggestion } from './api';
 import { fmtDate } from './dates';
 import { IconName, Item, todayIso } from './logic';
+import { mapLinks, reminderWindow, shareContent } from './actions';
 import { PHOTO_FULL, PHOTO_CREDIT } from './photos.gen';
 import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
@@ -135,20 +136,11 @@ function open(url: string) {
 async function addToCalendar(item: Item, picked?: string | null) {
   const e = item.event;
   if (!e) return;
-  const today = todayIso();
-  let day = e.start_date >= today ? e.start_date : today;
-  if (picked && picked > day && picked <= (e.end_date ?? e.start_date)) day = picked;
-  const [y, m, d] = day.split('-').map(Number);
-  const at = (t: string | null, fallbackHour: number) => {
-    const [h, min] = (t ?? `${fallbackHour}:00`).split(':').map(Number);
-    return t ? new Date(Date.UTC(y, m - 1, d, h - 4, min)) : new Date(y, m - 1, d, h, min);
-  };
-  const start = at(e.start_time, 9);
-  const end = e.end_time ? at(e.end_time, 10) : new Date(start.getTime() + 2 * 3600 * 1000);
+  const { start, end, allDay } = reminderWindow(e, picked);
   try {
     await Calendar.createEventInCalendarAsync({
-      title: e.title, startDate: start, endDate: end > start ? end : new Date(start.getTime() + 3600 * 1000),
-      allDay: !e.start_time, location: item.where ?? undefined, notes: item.priceText ?? undefined,
+      title: e.title, startDate: start, endDate: end,
+      allDay, location: item.where ?? undefined, notes: item.priceText ?? undefined,
       // przypomnienia: dzień wcześniej i 2 godziny przed (iPhone; na Androidzie kalendarz dodaje swoje domyślne)
       alarms: [{ relativeOffset: -24 * 60 }, { relativeOffset: -120 }],
     });
@@ -198,19 +190,11 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   if (reportFor !== item.key && reporting !== 'closed') { setReporting('closed'); }
   if (reportFor !== item.key) setReportFor(item.key);
   const c = item.look;
-  const q = encodeURIComponent(item.mapQuery);
+  const maps = mapLinks(item);
   const share = () => {
-    // link do strony wpisu na naszej stronie (działa też u osób bez apki)
-    const link = `https://outtodayapp.github.io/e/${item.key.replace(':', '-')}.html`; // strona ze zdjęciem (podgląd w WhatsApp)
-    const lines = [item.title, item.whenFull, item.where, item.priceText, '', `More on OutToday: ${link}`];
+    // link do strony wpisu na naszej stronie (działa też u osób bez apki); iPhone: link osobno (podgląd w WhatsApp), Android: w tekście
     count('share', `${item.kind}:${item.catKey ?? ''}`);
-    // iPhone: link osobno (url), wtedy WhatsApp robi podgląd ze zdjęciem; Android: link w tekście
-    const text = lines.filter(Boolean).join('\n');
-    if (Platform.OS === 'ios') {
-      Share.share({ message: [item.title, item.whenFull, item.where, item.priceText].filter(Boolean).join('\n'), url: link }).catch(() => undefined);
-    } else {
-      Share.share({ message: text }).catch(() => undefined);
-    }
+    Share.share(shareContent(item, Platform.OS)).catch(() => undefined);
   };
   // Zgłoszenie problemu trafia do tabeli suggestions → poranny mail do zespołu (bez maila po stronie użytkownika).
   const report = (reason: string) => {
@@ -272,8 +256,8 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
       <View style={styles.actions}>
         <Action icon={props.fav ? 'heart' : 'heart-outline'} label={props.fav ? 'Saved' : 'Save'} onPress={props.onFav} />
         <Action icon="share-outline" label="Share" onPress={share} />
-        <Action icon="map-outline" label="Google Maps" onPress={() => { count('map', `gmaps:${item.kind}`, item.city); open(`https://www.google.com/maps/dir/?api=1&destination=${item.geo ? `${item.geo[0]},${item.geo[1]}` : q}`); }} />
-        <Action icon="navigate-outline" label="Waze" onPress={() => { count('map', `waze:${item.kind}`, item.city); open(item.geo ? `https://waze.com/ul?ll=${item.geo[0]},${item.geo[1]}&navigate=yes` : `https://waze.com/ul?q=${q}&navigate=yes`); }} />
+        <Action icon="map-outline" label="Google Maps" onPress={() => { count('map', `gmaps:${item.kind}`, item.city); open(maps.google); }} />
+        <Action icon="navigate-outline" label="Waze" onPress={() => { count('map', `waze:${item.kind}`, item.city); open(maps.waze); }} />
         {item.kind === 'event' && <Action icon="alarm-outline" label="Remind me" onPress={() => addToCalendar(item, props.pickedDate)} />}
         {!!digits && <Action icon="call-outline" label="Call" onPress={() => { count('map', `call:${item.kind}`, item.city); open(`tel:${digits}`); }} />}
         {!!digits && <Action icon="logo-whatsapp" label="WhatsApp" onPress={() => open(`https://wa.me/${digits.replace('+', '')}`)} />}

@@ -1,0 +1,1 @@
+2026-11-30 | tests 144 (x2 TZ: Dubai, Warsaw) | bugs found 4 (Remind me z Today bral date z Events; Remind me po polnocy konczyl sie po 1 h; minione eventy z pamieci w wyszukiwarce/Zapisanych/planie; czwartkowa oferta 22-02 bez On now po polnocy) | fixed 4; otwarte: telefon w innej strefie liczy Today/On now wg zegara telefonu

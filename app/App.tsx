@@ -21,6 +21,7 @@ import {
   endedToday,
 } from './src/logic';
 import { ZoneMap } from './src/map';
+import { deepLinkId, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
@@ -227,8 +228,7 @@ function Main() {
   const sharePlan = () => {
     const up = sortItems(all.filter((i) => favs.includes(i.key) && i.kind === 'event'), 'default');
     if (!up.length) return;
-    const lines = up.slice(0, 12).map((i) => `• ${i.title}\n  ${[i.when, i.where].filter(Boolean).join(' · ')}\n  https://outtodayapp.github.io/e/${i.key.replace(':', '-')}.html`);
-    Share.share({ message: `Our plan 🗓\n\n${lines.join('\n\n')}\n\nFound on OutToday: https://outtodayapp.github.io` }).catch(() => undefined);
+    Share.share({ message: planText(up) }).catch(() => undefined);
     count('plan', String(up.length), city);
   };
   // anonimowo: co ludzie wpisują w wyszukiwarkę i ile wyników dostali ("0|..." = szukali czegoś, czego nie mamy)
@@ -309,7 +309,7 @@ function Main() {
     AsyncStorage.setItem(VISIT_KEY, String(now)).catch(() => undefined);
   };
   const newItems = useMemo(
-    () => (prevVisit ? local.filter((i) => i.created && Date.parse(i.created) > prevVisit) : []),
+    () => newSince(local, prevVisit),
     [local, prevVisit],
   );
 
@@ -317,7 +317,7 @@ function Main() {
   // Link outtoday://item?id=event:<uuid> (ze strony udostępnionego wpisu) otwiera ten wpis w apce.
   useEffect(() => {
     const openUrl = (url?: string | null) => {
-      const id = url ? decodeURIComponent((url.match(/[?&]id=([^&]+)/) ?? [])[1] ?? '') : '';
+      const id = deepLinkId(url);
       const hit = id ? all.find((i) => i.key === id) : undefined;
       if (hit) { setSelPhoto(photoFor(hit)); setSelected(hit); }
     };
@@ -760,7 +760,7 @@ function Main() {
       <DetailSheet item={showFavs || showSearch || showNew ? null : selected} fav={!!selected && favs.includes(selected.key)}
         onFav={() => selected && toggleFav(selected.key)} photo={selPhoto} onClose={() => setSelected(null)}
             nearby={nearDeals} onPick={(n) => { setSelPhoto(photoFor(n)); setSelected(n); }}
-        pickedDate={day === 'today' || day === 'any' ? null : rangeFor(day as Parameters<typeof rangeFor>[0])[0]} />
+        pickedDate={pickedDateFor(tab, day)} />
     </SafeAreaView>
   );
 }
