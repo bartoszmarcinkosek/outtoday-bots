@@ -1,0 +1,121 @@
+{
+ "note": "Daily review 30.11.2026. Pending events: official hotel/restaurant Christmas Eve, Christmas Day and Boxing Day dinners/brunches, tree lightings (Emirates Golf Club, JGE, Sofitel Downtown), Dear Santa Experience, Mall of UAQ Eid shows, Mad Cat Comedy, Fanzone derby screening approved; rejected past (Maritime Heritage Festival), generic or sale/promotion items (UAE National Day Celebrations, Dubai Super Sale, Yas Bay race-week dining), school performance, trade shows (GITEX RetailX, WFES), a cinema release, an a-la-carte Christmas Eve, a ticket upgrade, and duplicates of approved entries (Kanye/YE, Cinderella and Snow White pantos, Santa Run, One Day Choir session, SZF drone show, MOTN Carnival, Bisou Bisou Boxing Day vs weekly series, Tracks Through Time). Pending deals: Time Out and official-site day passes/brunch approved; portal and deal-account items left for the owner. Self-approved: Mariah Carey duplicate, Laguna lunch duplicate and a spa discount rejected. Sanity: Black Sheep venue unified, Step of Life Marathon marked free; false alarms recorded.",
+ "approve_event_ids": [
+  "49e8feb5-4ec6-43c2-aded-8dc35460434b",
+  "70ef0326-940c-4ccb-91aa-883935546df5",
+  "dc455c9e-a2c0-43bb-af30-318e8d9bf3c4",
+  "24d0234d-684f-4b9e-a18a-faae581da9d7",
+  "77145433-2111-4ebc-9e28-c398235484ed",
+  "b838aa8c-4a21-4d14-9811-8aaafe0f646a",
+  "ca7ca188-c42f-4ff8-9560-d6e2c6e8f563",
+  "7bf067ce-c82d-4358-9276-d46627b1a2df",
+  "769ac58a-7fb0-4c88-a5a2-c4bf8265cf91",
+  "070bce2e-9dad-4210-81de-41bb4aa76bd2",
+  "d12f6c06-7e5e-4acd-b155-af2e23624465",
+  "d8cb5886-3f90-4965-8dad-bcf9d362fc7e",
+  "3f8eaedb-3aab-4075-a7c5-0194f2fc0f65",
+  "0cbb86d4-81ac-48fa-8a58-75c07ef3122b",
+  "c4b9d81b-fae1-46e6-996d-2b6ba13643b1",
+  "ee715828-163b-483d-a3e2-093b2938b1bd",
+  "510cd3b4-1c59-4d5c-acd4-f26fe390fa1b",
+  "b816c707-92ee-4e84-baa9-642b549a39ed",
+  "0fe5641c-65fb-4753-904c-2bccec839fd8",
+  "6595f378-3353-4753-96b7-3f26ae69706a",
+  "aaa878a7-b89d-4cbf-91b2-279e869058ea",
+  "444782e0-b1be-44b4-ad49-56beb6f21546",
+  "7e0f686b-aadd-4a76-8638-ac32a2cd2c80",
+  "e0ed8f9f-1026-4f6e-856a-2ac843376aec",
+  "a1d26526-6bef-4c20-9162-68fb069f06cc",
+  "601ae80c-1087-42d6-ab90-af15281b1948",
+  "1245fa5c-0cad-4e84-9d12-34e3efebc915",
+  "78cddc2e-4f55-4eaf-a22d-efb3c111149f",
+  "e47308c5-9634-43be-8433-6efecc5bf4ca",
+  "eb5f664e-a322-4ce0-993a-d2cbb72122b4",
+  "83d6c337-f2b7-4a05-9732-14a2aa1d052a",
+  "2b11a568-c7a0-49b9-b48a-5f2eb1daa670",
+  "02dd7dac-bf8c-42fa-9eed-aa54603fdfbb",
+  "70dadc04-6fcb-49c0-b562-254898f9b88d",
+  "8a843814-4ed3-4687-a1e7-796a4257c821",
+  "291aec2c-6c0c-495a-aa03-32faed3929d4",
+  "c0c525d7-2a48-454e-ad2c-211cbce98cc5",
+  "5610642b-70a6-4960-bcf5-30536a49956b",
+  "0f9dbd90-df37-43e6-b8fb-7f66da79951a",
+  "355fecaa-728b-40aa-bee4-36922ff0b041",
+  "83595e20-a32e-4264-9aa2-99d011c02453",
+  "34e82ee1-0696-4caa-a791-50e90ab6be99",
+  "af78a142-5c5d-4ced-9c4c-5771b2e4c1cc",
+  "952b01c8-6e05-4d9b-a3ff-949830b3abd0",
+  "2af49482-f25d-4c51-95fc-23495c049970",
+  "ded1f95e-a89c-49c3-a168-4f87be9fdbe5",
+  "85233e71-75be-482c-bc1c-9d84c205bbb3",
+  "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad",
+  "168d2ae2-c77f-46ad-afa0-1a1d81dc78d7",
+  "993ea95e-e223-4d8f-9834-7cd408c533ff",
+  "724de2a7-616f-4775-83f5-a033821ce7e3",
+  "ee83a333-c7b5-46fc-8ecf-56b88637da1e",
+  "d2770706-c28c-4e13-8616-4157785fa648",
+  "b72e87b2-7712-468f-ac36-86974311a226",
+  "6ab13e3e-6143-41cf-a6dc-71521c68e149",
+  "51919f00-7e5e-4f85-9169-cd4f14c922df",
+  "e7bb0382-0dc9-437e-9243-8a3dd60fc5ae"
+ ],
+ "reject_event_ids": [
+  "b0babf63-7613-4248-ac7c-b762550f8652",
+  "bae3407a-7d8a-4255-a3d7-d5100d3d3578",
+  "50c81675-d5a0-4e28-abc1-764c616752f2",
+  "9aab9e16-2f17-4d4c-8c5d-9eb8b6667845",
+  "37d6ef97-7919-4474-9730-a4786bc1852c",
+  "cf5c40ee-0aa5-4919-81f9-88416010f8f9",
+  "0f660fc9-5571-4f6a-bf7b-4f926b7d4cd6",
+  "189ff01a-4764-4128-80b9-76ffb650658e",
+  "2ecb74c4-b945-4d5c-a24e-b5f50a175f56",
+  "cfc903e6-abe3-4f49-896d-eff228f0d72c",
+  "2131a036-2557-40e8-af52-dc2b510818a0",
+  "6390b95c-a8d8-44fe-87b3-a302eafc4a13",
+  "e700fe23-ef53-4079-9792-55e1d727397f",
+  "4bc94a75-e4de-4d3f-be3d-67413228d6c9",
+  "c2d21d98-421d-471b-9bd1-ad3c9c0aa0f5",
+  "fa329d81-5f42-429a-80d6-6a3aa70c16ba",
+  "61edfb66-ed5f-4909-9849-2bf43032b18c",
+  "0276ca72-359d-4da2-910f-a9a3bf965b06",
+  "e2d1fba9-717c-4352-b4b3-dbb19c6ff2ea",
+  "c1224ed8-39c6-4183-b490-a676b832a450"
+ ],
+ "approve_deal_ids": [
+  "2876eedc-fb38-4b05-b299-34ca0648c19d",
+  "db744180-ce5a-406d-843a-315434e994d7",
+  "84ffdd90-5a94-4929-9571-b90df55f8638",
+  "32ab0874-e09a-4a34-971a-0fac30ed60b3",
+  "b24caa82-7edf-41a8-94d4-471afbaba25d",
+  "87f78776-fa49-4b1e-88b4-3b486c4d16a1",
+  "0112778b-3108-4f1c-b288-92fd10ea3564",
+  "2a9ff285-b871-43a9-95c5-ed9e3309b96e",
+  {
+   "id": "c51fba5a-fe65-4467-9a33-c29be628bc19",
+   "set": {
+    "venue": "McGettigan's Souk Madinat Jumeirah"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "3bfdc3b4-ab50-4d65-b32a-e276f522bcd8",
+  "e98a8c7d-15c2-4284-8f8b-ddd7ddae25d8"
+ ],
+ "update_event_ids": [
+  {
+   "id": "fb63fb09-350f-48e5-9f54-8c424b1d7a68",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "e3100c42-d78f-408b-973c-ad760aca68bd",
+   "set": {
+    "venue": "The Black Sheep British Gastropub"
+   }
+  }
+ ]
+}

@@ -81,3 +81,12 @@ TIME_MISMATCH bc200663-97a8-4abd-ae5b-ae781c504320  # 29.11: 12:00-20:00 is the 
 OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 29.11: artwork title with year range
 OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 29.11: season name
 OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 29.11: season name
+DATE_MISMATCH 1f4c18ca-f89a-4069-8139-ad184f3f7b93  # 30.11: Platinumlist lists two shows, 12 Dec and 9 Jan; this card is the 12 Dec show
+PRICE_MISMATCH f9aa11b5-b757-441f-b2b9-276ed99d85ee  # 30.11: from AED 100 online, AED 250 at the gate (Platinumlist)
+PRICE_SAYS_FREE 8b0b13fc-1a77-4a31-8829-c0a088872054  # 30.11: Meetup standard text, venue/activity costs may apply – not free
+GEO_OTHER_EMIRATE 3eee3bed-47ba-4bed-8929-9020e95a781a  # 30.11: Wadi Dahir is in Fujairah near the RAK border – pin fine
+GEO_OTHER_EMIRATE f81fe899-f261-414d-838b-3c10ca0a8448  # 30.11: Wadi Dahir is in Fujairah near the RAK border – pin fine
+GEO_OTHER_EMIRATE cc306842-ba73-4429-ae46-b4622f3dda27  # 30.11: Al Manama is an Ajman exclave near Fujairah – pin fine
+OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 30.11: artwork title with years
+OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 30.11: season title 2026–2027
+OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 30.11: season title 2026–2027
