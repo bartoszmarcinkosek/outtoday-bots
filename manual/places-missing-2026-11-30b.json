@@ -1,0 +1,33 @@
+{
+ "note": "30.11.2026 okno APKA 4, przebieg 2: miejsca z oficjalnych stron urzędów turystyki (visitsharjah.com, visitabudhabi.ae, visit-ajman.ae), strony otwarte botem diag_urls_browser.",
+ "places": [
+  {"name": "Al Heera Beach", "category": "beaches", "area": "Al Heera", "city": "Sharjah",
+   "description": "Sharjah's longest city beach, 3.5 km along the Gulf, with jogging and cycling tracks, sports fields, children's play areas, cafés and the Kota skate park for skateboarding, roller skating and BMX.",
+   "price_text": "Free", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.visitsharjah.com/activities/beaches/al-heera-beach/", "status": "approved", "source_name": "Visit Sharjah"},
+  {"name": "Al Noor Mosque", "category": "attractions", "area": "Khalid Lagoon, Buhaira Corniche", "city": "Sharjah",
+   "description": "Ottoman-style mosque with cascading domes and two minarets on Khalid Lagoon, open to non-Muslims on guided tours about Islamic culture and Emirati heritage; traditional dress is provided at the entrance.",
+   "price_text": "Free", "is_free": true, "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://www.visitsharjah.com/activities/culture/al-noor-mosque/", "status": "approved", "source_name": "Visit Sharjah"},
+  {"name": "Flag Island", "category": "parks", "area": "Khalid Lagoon", "city": "Sharjah",
+   "description": "Island in Khalid Lagoon around a 123 m UAE flagpole, with landscaped walkways, a kids' play area, fitness spaces and cafés; a gathering place for National Day celebrations.",
+   "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.visitsharjah.com/activities/family/flag-island/", "status": "approved", "source_name": "Visit Sharjah"},
+  {"name": "Fossil Rock", "category": "daytrips", "area": "Mleiha", "city": "Sharjah",
+   "description": "Limestone outcrop rising from the dunes near Mleiha with marine fossils in its crevices; a spot for hiking, dune driving, desert camping and stargazing, with guided treks from the Mleiha Archaeological Centre.",
+   "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.visitsharjah.com/activities/nature-and-wildlife/fossil-rock/", "status": "approved", "source_name": "Visit Sharjah"},
+  {"name": "Souq Al Jubail", "category": "markets", "area": "Al Jubail, Sharjah Corniche", "city": "Sharjah",
+   "description": "Domed market on the Sharjah corniche next to the fishing boats, selling the day's catch, meat, fruit and vegetables – Sharjah's classic fish market.",
+   "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://www.visitsharjah.com/activities/shopping/souq-al-jubail/", "status": "approved", "source_name": "Visit Sharjah"},
+  {"name": "Al Dhafra Fort", "category": "museums", "area": "Sayh Al Surra, Al Dhafra", "city": "Abu Dhabi",
+   "description": "Fort built in 2017 in traditional style to honour the tribes of Al Dhafra, with halls of artefacts and stories about desert customs and family life in the region.",
+   "hours_text": "Daily 10 AM – 6 PM", "kid_friendly": true, "is_indoor": true,
+   "official_url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort", "status": "approved", "source_name": "Visit Abu Dhabi"},
+  {"name": "Al Murabbaa Watchtower", "category": "attractions", "area": "Ajman Corniche", "city": "Ajman",
+   "description": "Mud-brick watchtower from the 1930s, restored in 2000, that once guarded Ajman; it stands on the corniche, a good start for a walk along the 16 km beachfront.",
+   "price_text": "Free", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/al-murabbaa-watchtower/", "status": "approved", "source_name": "Visit Ajman"}
+ ]
+}
