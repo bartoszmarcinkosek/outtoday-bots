@@ -51,3 +51,4 @@
 2026-11-30 | deal | 5806d720-e595-490a-8be4-617cb82e2995 | Pool & Beach Day Pass – Delano Dubai | got lm_marina-33 | AI WEAK: Right city and area, but it shows the marina rather than the pool or beach the pass is for.
 2026-11-30 | deal | 87f78776-fa49-4b1e-88b4-3b486c4d16a1 | Pool & Beach Pass with Breakfast – Taj Exotica The Palm | got lm_palm-30 | AI WEAK: Right area, but shows towers and marina at dusk, not a beach or pool day pass
 2026-11-30 | deal | f3c58035-304d-4c73-80cd-9a17dd27c1db | Ladies Night at Claw BBQ RAK | got lm_v_hampton_marjan-30 | AI WEAK: Shows a beach rather than the BBQ restaurant or its ladies night setting.
+2026-11-30 | event | a054b132-f28d-48ac-a5a0-61bcf009cd0f | Dubai Investments Green Run 2027 - 3KM and 5KM | got running-1 | AI: Seafront setting doesn't fit an inland business park venue like DIP

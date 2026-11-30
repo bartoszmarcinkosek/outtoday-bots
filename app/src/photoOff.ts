@@ -80,4 +80,5 @@ export const PHOTO_OFF = new Set<string>([
   'e1b75605-8cf2-4166-9d78-ef2901283dc8', // Happy Hour – AI 2026-11-30: Beachfront scene for a business-park venue in Dubai Hills, which is clearly inland (było happy_hour-9)
   'f3841500-4037-4957-a8e8-d9479ca3db49', // Sunset Dinner on the Beach – AI 2026-11-30: Card promises a sunset beach dinner; photo is clearly night on a terrace, with no beach or sunset. (było dinner-1)
   'f3c58035-304d-4c73-80cd-9a17dd27c1db', // Ladies Night at Claw BBQ RAK – AI 2026-11-30: Shows a beach rather than the BBQ restaurant or its ladies night setting. (było lm_v_hampton_marjan-30)
+  'a054b132-f28d-48ac-a5a0-61bcf009cd0f', // Dubai Investments Green Run 2027 - 3KM and 5KM – AI 2026-11-30: Seafront setting doesn't fit an inland business park venue like DIP (było running-1)
 ]);
