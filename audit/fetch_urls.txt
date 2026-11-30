@@ -1,7 +1,8 @@
-https://fujairahtourism.ae/index_action-NaturalSites.html
-https://fujairahtourism.ae/index_action-RecreationPlaces.html
-https://visitabudhabi.ae/en/where-to-go/regions/al-ain
-https://visitabudhabi.ae/en/where-to-go/regions/al-dhafra
-https://www.visitsharjah.com/
-https://shurooq.gov.ae/
-https://visitrasalkhaimah.com/discover/activities/hiking/
+heera | https://www.visitsharjah.com/activities/beaches/al-heera-beach/
+noor | https://www.visitsharjah.com/activities/culture/al-noor-mosque/
+flag | https://www.visitsharjah.com/activities/family/flag-island/
+fossil | https://www.visitsharjah.com/activities/nature-and-wildlife/fossil-rock/
+jubail | https://www.visitsharjah.com/activities/shopping/souq-al-jubail/
+oldcars | https://www.visitsharjah.com/activities/family/sharjah-old-cars-club/
+dhafra_fort | https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort
+murabbaa | https://visit-ajman.ae/en/destinations/ajman-city/al-murabbaa-watchtower/
