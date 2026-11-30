@@ -14,6 +14,9 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set(['ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
+  // AI 30.11: twarze graczy jako białe plamy (zniekształcony obraz)
+  'boardgames-2',
+ 
   // zgłoszenia Julki 29.11: Mirfa – słabe zdjęcia (pomost, trzciny), Reem Central Park – ciemne wieżowce zamiast parku
   'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_reem_central-1',
  
@@ -765,7 +768,9 @@ const NIGHT = new Set(['desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_k
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'nye-1', 'nye-2', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const ALCOHOL_FILES = new Set(['dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33']);
+const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
@@ -799,7 +804,9 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
   if (wrongCity(n, item.city)) return false;
   if (item.city === 'Sharjah' && ALCOHOL_FILES.has(n)) return false;  // Szardża: emirat bez alkoholu – bez szampana i wina na zdjęciu
-  if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
+  if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;
+  // AI 30.11 (cała baza): stół/bar/choinka NAD MORZEM przy lokalach w głębi miasta (pola golfowe, Barsha, Motor City, Al Ain) – tylko gdy karta wspomina wybrzeże
+  if (!chosen && SEA_STRICT.has(n) && !COAST.test(text)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
   // Nie dotyczy zdjęć konkretnego miejsca (lm_*): muzeum może mieć zdjęcie budynku z zewnątrz.
   if (item.kind === 'place' && !n.startsWith('lm_') && !chosen) {
