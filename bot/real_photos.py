@@ -4,7 +4,7 @@ Pobiera, przycina do 2:3 (pion), zapisuje app/assets/photos/<nazwa>.jpg (240x360
 dopisuje podpis do photos/credits.json, czyści przetworzone linie, odświeża photos.gen.ts. Wypisuje RP|ok|nazwa|rozmiar albo RP|err|nazwa|powód."""
 import io, json, os, subprocess, sys
 import requests
-from PIL import Image
+from PIL import Image, ImageOps
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 LIST = os.path.join(ROOT, "photos", "real_fetch.txt")
@@ -27,7 +27,7 @@ for line in open(LIST, encoding="utf-8").read().splitlines() if os.path.exists(L
                 break
             time.sleep(5)
         r.raise_for_status()
-        im = Image.open(io.BytesIO(r.content)).convert("RGB"); w, h = im.size
+        im = ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert("RGB"); w, h = im.size  # 30.11: obrót z EXIF (improv-1 wyszedł bokiem)
         if w / h > 2 / 3:
             nw = round(h * 2 / 3)
             pos = {"center": 0.5, "left": 0.0, "right": 1.0}.get(crop)
