@@ -1,0 +1,168 @@
+"""Pomiar pokrycia (decyzja Bartosza 30.11.2026: „robić 1 i 2”). Bez AI, koszt zero.
+
+Porównuje bazę z listami wzorcowymi:
+  1. MIEJSCA – pełne listy atrakcji urzędów turystyki (Visit Sharjah, Visit Ras Al Khaimah, Visit Ajman, Visit Abu Dhabi).
+  2. WYDARZENIA – listy wydarzeń Platinumlist (Dubaj, Abu Zabi, Szardża, RAK) na najbliższe tygodnie.
+Wynik:
+  audit/coverage.txt               – procent pokrycia wg rodzaju i emiratu (historia: jedna sekcja na przebieg, najnowsza na górze)
+  audit/coverage_missing.txt       – lista braków `rodzaj | miasto | nazwa | url` (nadpisywana) – do sprawdzenia i dodania
+Linie w logu: CV|rodzaj|miasto|wzorzec|mamy|%   CM|rodzaj|miasto|nazwa|url
+Uruchomienie: python bot/coverage.py [--only places|events]
+Zasada: lista braków to TYLKO podpowiedź – miejsce/wydarzenie dodajemy dopiero po sprawdzeniu na oficjalnej stronie
+(strona urzędu turystyki jest oficjalnym źródłem dla miejsc)."""
+from __future__ import annotations
+import argparse, collections, datetime as dt, difflib, os, re, sys
+from urllib.parse import urlparse
+sys.path.insert(0, os.path.dirname(__file__))
+import run as R  # noqa: E402
+
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+
+# Listy atrakcji: (miasto, strona listy, wzorzec adresu pozycji). Strony list zbierają linki do pozycji.
+BOARDS = [
+    ("Sharjah", "https://www.visitsharjah.com/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/heritage/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/beaches/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/family/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/culture/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/nature-and-wildlife/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/adventure/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Sharjah", "https://www.visitsharjah.com/activities/hiking-trails/", r"visitsharjah\.com/activities/[a-z-]+/[a-z0-9-]+/?$"),
+    ("Ras Al Khaimah", "https://visitrasalkhaimah.com/discover/attractions/", r"visitrasalkhaimah\.com/discover/(attractions|activities)/[a-z0-9-]+/?$"),
+    ("Ras Al Khaimah", "https://visitrasalkhaimah.com/discover/activities/", r"visitrasalkhaimah\.com/discover/(attractions|activities)/[a-z0-9-]+/?$"),
+    ("Ajman", "https://visit-ajman.ae/en/destinations/", r"visit-ajman\.ae/en/destinations/[a-z0-9-]+/[a-z0-9-]+/?$"),
+    ("Abu Dhabi", "https://visitabudhabi.ae/en/where-to-go/regions/abu-dhabi", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
+    ("Al Ain", "https://visitabudhabi.ae/en/where-to-go/regions/al-ain", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
+    ("Abu Dhabi", "https://visitabudhabi.ae/en/where-to-go/regions/al-dhafra", r"visitabudhabi\.ae/en/(things-to-do|what-to-see)/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+/?$"),
+]
+# Pozycje, które nie są miejscami w apce (hotele, restauracje, spa, malle, kina, golf, sklepy) – zasady właściciela.
+NOT_PLACE = re.compile(r"hotel|resort|restaurant|cafe|spa\b|-spa|spa-|mall|cinema|vox|novo|golf|shopping|souq-saqr|textile|"
+                       r"gold-souq|centre-mall|city-centre|accommodation|apartment|camp-?\d|bear-grylls|dana-mall|gym|"
+                       r"club(?!-house)|clinic|hospital|office|council|airport|marina-1$|events?$|tours?$|itinerar", re.I)
+
+PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
+            ("Abu Dhabi", "https://abu-dhabi.platinumlist.net/event/list?page={}"),
+            ("Sharjah", "https://sharjah.platinumlist.net/event/list?page={}"),
+            ("Ras Al Khaimah", "https://ras-al-khaimah.platinumlist.net/event/list?page={}")]
+PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
+# Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
+PL_NOT_EVENT = re.compile(r"ticket|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
+                          r"burj khalifa|frame|safari|tour\b|cruise|desert|yacht|skydive|zipline|gift card|membership|pass\b", re.I)
+
+STOP = {"the", "and", "at", "of", "in", "a", "al", "el", "uae", "dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "khaimah",
+        "fujairah", "umm", "quwain", "ain", "by", "with", "for", "to", "on", "live", "presents", "tickets", "2026", "2027"}
+
+
+def toks(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", R.norm(s)) if w not in STOP and len(w) > 1}
+
+
+def similar(a: str, b: str) -> bool:
+    ta, tb = toks(a), toks(b)
+    if not ta or not tb:
+        return False
+    inter = len(ta & tb)
+    if inter and (inter >= min(len(ta), len(tb)) * 0.8):
+        return True
+    return difflib.SequenceMatcher(None, " ".join(sorted(ta)), " ".join(sorted(tb))).ratio() >= 0.85
+
+
+def name_from(text: str, url: str) -> str:
+    t = re.sub(r"\s+", " ", (text or "")).strip()
+    t = t.split("\n")[0][:80]
+    if len(t) < 3 or re.search(r"read more|discover|explore|learn more|view|more$", t, re.I):
+        t = urlparse(url).path.rstrip("/").split("/")[-1].replace("-", " ").title()
+    return t
+
+
+def collect(br, url: str, pat: str) -> dict[str, str]:
+    out = {}
+    ok, why = R.robots_allows(url)
+    if not ok:
+        print(f"CX|{url}|{why}")
+        return out
+    try:
+        p = br.fetch(url)
+    except Exception as e:  # noqa: BLE001
+        print(f"CX|{url}|{type(e).__name__}")
+        return out
+    for text, href in p.get("links") or []:
+        href = (href or "").split("#")[0].split("?")[0]
+        if re.search(pat, href) and href not in out:
+            out[href] = name_from(text, href)
+        elif re.search(pat, href) and len(name_from(text, href)) > len(out[href]):
+            out[href] = name_from(text, href)
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", choices=["places", "events"])
+    a = ap.parse_args()
+    db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+    today = R.today_uae()
+    lines, missing = [], []
+    with R.Browser() as br:
+        if a.only != "events":
+            places = db.get("places", {"select": "name,city,status,official_url", "limit": "9000"})
+            urls_known = {(p.get("official_url") or "").rstrip("/").lower() for p in places}
+            ref = {}
+            for city, url, pat in BOARDS:
+                for href, nm in collect(br, url, pat).items():
+                    if NOT_PLACE.search(href) or NOT_PLACE.search(nm):
+                        continue
+                    ref.setdefault(href, (city, nm))
+            per = collections.defaultdict(lambda: [0, 0])
+            for href, (city, nm) in sorted(ref.items()):
+                same = [p for p in places if p.get("city") == city or (city == "Abu Dhabi" and p.get("city") in ("Abu Dhabi", "Al Ain"))]
+                have = href.rstrip("/").lower() in urls_known or any(similar(nm, p["name"]) for p in same)
+                per[city][0] += 1
+                per[city][1] += have
+                if not have:
+                    missing.append(("place", city, nm, href))
+            for city, (n, h) in sorted(per.items()):
+                lines.append(f"places | {city} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
+        if a.only != "places":
+            since = (today - dt.timedelta(days=1)).isoformat()
+            evs = db.get("events", {"select": "title,city,status,official_url,start_date,end_date",
+                                    "or": f"(end_date.gte.{since},and(end_date.is.null,start_date.gte.{since}))", "limit": "20000"})
+            known = {(e.get("official_url") or "").split("?")[0].rstrip("/").lower() for e in evs}
+            per = collections.defaultdict(lambda: [0, 0])
+            for city, tpl in PL_LISTS:
+                ref = {}
+                for page in range(1, 6):
+                    got = collect(br, tpl.format(page), PL_ITEM.pattern)
+                    if not got:
+                        break
+                    ref.update({k: v for k, v in got.items() if k not in ref})
+                for href, nm in ref.items():
+                    if PL_NOT_EVENT.search(nm) or PL_NOT_EVENT.search(href):
+                        continue
+                    same = [e for e in evs if e.get("city") == city]
+                    have = href.rstrip("/").lower() in known or any(similar(nm, e["title"]) for e in same)
+                    per[city][0] += 1
+                    per[city][1] += have
+                    if not have:
+                        missing.append(("event", city, nm, href))
+            for city, (n, h) in sorted(per.items()):
+                lines.append(f"events (Platinumlist) | {city} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
+    for l in lines:
+        print("CV|" + l)
+    for m in missing:
+        print("CM|" + "|".join(m))
+    stamp = today.isoformat()
+    cov = os.path.join(ROOT, "audit", "coverage.txt")
+    old = open(cov, encoding="utf-8").read() if os.path.exists(cov) else ""
+    head = "# Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze\n"
+    old = old.replace(head, "")
+    open(cov, "w", encoding="utf-8").write(head + f"\n## {stamp}\n" + "\n".join(lines) + "\n" + old)
+    with open(os.path.join(ROOT, "audit", "coverage_missing.txt"), "w", encoding="utf-8") as f:
+        f.write(f"# {stamp} – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)\n")
+        f.write("# rodzaj | miasto | nazwa | url\n")
+        for m in missing:
+            f.write(" | ".join(m) + "\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
