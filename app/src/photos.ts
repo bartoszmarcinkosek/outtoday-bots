@@ -139,6 +139,22 @@ F.lm_al_fahidi_wt ??= [...new Set(pick('lm_al_fahidi', /^lm_al_fahidi-(2|3|4|10|
 // Konkretne miejsca (najważniejsze): event/miejsce/oferta w tym miejscu dostaje zdjęcie tego miejsca (klucz lm_*).
 // Sprawdzane w tytule i w miejscu. Działa dopiero, gdy jest plik assets/photos/lm_<nazwa>-<n>.jpg.
 const LANDMARKS: [RegExp, string][] = [
+  // 30.11 partia 19: nowe miejsca z list urzędów turystyki (zdjęcia obejrzane na arkuszach)
+  [/mangrove national park/i, 'lm_p_mangrove_national_park'],
+  [/fossil rock/i, 'lm_p_fossil_rock'],
+  [/al noor mosque/i, 'lm_p_al_noor_mosque'],
+  [/flying saucer/i, 'lm_p_flying_saucer'],
+  [/souq al jubail/i, 'lm_p_souq_al_jubail'],
+  [/al qa?ss?imi palace/i, 'lm_p_al_qassimi_palace'],
+  [/hatta heritage village/i, 'lm_p_hatta_heritage_village'],
+  [/fili fort/i, 'lm_p_fili_fort'],
+  [/moreeb/i, 'lm_p_tel_moreeb'],
+  [/arabia.?s wildlife/i, 'lm_p_arabias_wildlife'],
+  [/al qurm protected/i, 'lm_p_al_qurm_kalba'],
+  [/wadi shees/i, 'lm_p_wadi_shees'],
+  [/shees village/i, 'lm_p_shees'],
+  [/al khan beach/i, 'lm_p_al_khan_beach'],
+  [/sustainability pavilion|^terra\b/i, 'lm_p_terra'],
   [/burj khalifa|at the top\b|dubai fountain/i, 'lm_burj_khalifa'],
   [/^kayak\w* at louvre abu dhabi$/i, 'lm_louvre_kayak'],
   [/^corniche (promenade|beach)\b.*/i, 'lm_corniche_ad'],
