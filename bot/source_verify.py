@@ -1,5 +1,5 @@
 """Porównanie kart ze stroną źródłową – wydarzenia, miejsca i (od 30.11.2026, zamiast nocnej kontroli 2) oferty. Decyzja właściciela 30.11.2026.
-Oferty z czytelną stroną i bez sprzeczności dostają znaczek „Verified with the organiser” (manual/verified-<data>.json, verified_deal_ids).
+Karty (wydarzenia, miejsca, oferty) z czytelną stroną i bez sprzeczności dostają znaczek „Verified with the organiser” (manual/verified-<data>.json, verified_deal_ids).
 Każda karta raz na 7 dni (stan: audit/source_checked.json), do MAX_ITEMS na noc, najdłużej niesprawdzane najpierw.
 Niczego nie zmienia: sprzeczności dopisuje do audit/content_issues.txt jako `open` (pole „src:<pole>”), nocna kontrola potwierdza je i poprawia."""
 import concurrent.futures as cf
@@ -33,7 +33,10 @@ Report ONLY contradictions that the page text PROVES, with a short exact quote:
   the page gives other days, hours or price for this offer; the page shows that the offer has ended.
 Do NOT report: price differences under 8% or caused by USD/AED conversion; a card start date in the past when the page shows the next dates of the same recurring series; vendor/stall fees (the card price is for visitors); sold-out dates; details the page simply does not mention, pages that are empty/blocked/generic home pages, small wording differences,
 a price on the card that is one of several prices on the page, times that fit inside the page's times, missing year on the page.
-Reply with JSON only: {{"issues": [{{"field": "date|time|price|venue|status|other", "problem": "<max 22 words>", "quote": "<exact words from the page, max 15 words>"}}]}} — empty list when nothing is proven."""
+Also say whether the page CONFIRMS the card: confirmed=true only when the page clearly shows this same event/place/offer and its key facts
+(for an event its date; for a deal its days or price; for a place that it is open) agree with the card. A home page, a list without dates or a page
+that does not mention the item = confirmed false.
+Reply with JSON only: {{"confirmed": true|false, "issues": [{{"field": "date|time|price|venue|status|other", "problem": "<max 22 words>", "quote": "<exact words from the page, max 15 words>"}}]}} — empty list when nothing is proven."""
 
 
 def sb(table, params):
@@ -85,15 +88,16 @@ def main():
             r = client.messages.create(model=MODEL, max_tokens=1200, system=RULES, messages=[{"role": "user", "content":
                 f"KIND: {kind}\nCARD: {json.dumps(card, ensure_ascii=False)}\n\nPAGE TEXT:\n{txt}"}])
             t = "".join(getattr(b, "text", "") or "" for b in r.content if getattr(b, "type", "") == "text")
-            iss = json.JSONDecoder().raw_decode(t[t.index("{"):])[0].get("issues") or []
+            res = json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
+            iss = res.get("issues") or []
         except SystemExit:
             raise
         except Exception as e:
             print(f"SV|ERR|{x['id']}|{type(e).__name__}")
             continue
         title = str(x.get("title") or x.get("name") or "").replace("|", "/")
-        if kind == "deal" and not iss:
-            verified.append({"id": x["id"], "date": TODAY})
+        if not iss and res.get("confirmed") is True:
+            verified.append((kind, {"id": x["id"], "date": TODAY}))
         for it in iss:
             q = str(it.get("quote") or "")
             if len(q) < 6 or q.lower()[:25] not in txt.lower():
@@ -106,10 +110,12 @@ def main():
     json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
     if verified:
         fn = f"manual/verified-{TODAY}.json"
-        json.dump({"note": "Oferty porównane ze stroną lokalu przez bot (bez sprzeczności)", "verified_deal_ids": verified},
+        json.dump({"note": "Karty porównane ze stroną źródłową przez bot (bez sprzeczności) – znaczek Verified with the organiser",
+                   "verified_deal_ids": [v for k, v in verified if k == "deal"], "verified_place_ids": [v for k, v in verified if k == "place"],
+                   "verified_event_ids": [v for k, v in verified if k == "event"]},
                   open(os.path.join(ROOT, fn), "w", encoding="utf-8"), indent=0)
         print(f"SV|FILE|{fn}")
-    print(f"SV|SUMMARY|read {n} pages|issues {found}|deals verified {len(verified)}")
+    print(f"SV|SUMMARY|read {n} pages|issues {found}|verified {len(verified)}")
 
 
 main()

@@ -134,6 +134,16 @@ def main() -> int:
                 "start_date", "end_date", "start_time", "end_time", "days_of_week", "description", "details", "hours_text", "valid_until", "official_url", "url")}
             if (r.get("set") or {}).get("status") == "rejected":
                 fix["status"] = "rejected"
+            # pinezka (30.11.2026): lat/lng po sprawdzeniu w mapach; null = usuń złą pinezkę (apka szuka wtedy po nazwie)
+            st = r.get("set") or {}
+            if "lat" in st and "lng" in st:
+                la, lo = st["lat"], st["lng"]
+                if la is None and lo is None:
+                    fix.update({"lat": None, "lng": None})
+                elif isinstance(la, (int, float)) and isinstance(lo, (int, float)) and 22.5 <= la <= 26.5 and 51.0 <= lo <= 56.6:
+                    fix.update({"lat": round(float(la), 6), "lng": round(float(lo), 6)})
+                else:
+                    print(f"FIX|SKIP|{r['table']}|{r['id']}|pinezka poza ZEA: {la},{lo}")
             if fix and db.get(r["table"], {"select": "id", "id": f"eq.{r['id']}"}):
                 db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
@@ -208,7 +218,7 @@ def main() -> int:
             print(f"- odrzucone id {eid}")
         # "verified_deal_ids" / "verified_place_ids": ["uuid" lub {"id":..., "date": "YYYY-MM-DD"}] – pozycja porównana ze stroną
         # źródłową i zgodna (po ewentualnej poprawce). Apka pokazuje wtedy "Verified with the organiser · <miesiąc>".
-        for tbl, key in (("deals", "verified_deal_ids"), ("places", "verified_place_ids")):
+        for tbl, key in (("deals", "verified_deal_ids"), ("places", "verified_place_ids"), ("events", "verified_event_ids")):
             for r in data.get(key, []):
                 vid, day = (r, None) if isinstance(r, str) else (r["id"], r.get("date"))
                 db.update(tbl, {"id": vid}, {"verified_at": f"{day}T12:00:00+00:00" if day else now})

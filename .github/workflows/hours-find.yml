@@ -8,6 +8,18 @@ on:
       max:
         type: string
         default: "200"
+      cats:
+        type: string
+        default: ""
+      ignore_skip:
+        type: string
+        default: ""
+      name_re:
+        type: string
+        default: ""
+      suffix:
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -28,6 +40,10 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           MAX_PLACES: ${{ inputs.max || '200' }}
+          CATS: ${{ inputs.cats }}
+          IGNORE_SKIP: ${{ inputs.ignore_skip }}
+          NAME_RE: ${{ inputs.name_re }}
+          FILE_SUFFIX: ${{ inputs.suffix }}
           ALLOW_SEARCH: "1"  # zgoda właściciela 30.11.2026 (bot godzin, szacunek ok. 2 USD)
         run: pip install -q anthropic requests && python bot/hours_find.py | tee /tmp/hf.log
       - env:

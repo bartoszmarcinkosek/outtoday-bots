@@ -17,6 +17,11 @@ import cachefix  # noqa: F401
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
 MAX_PLACES = int(os.environ.get("MAX_PLACES") or 200)
+# 30.11.2026: druga runda dla miejsc ogólnodostępnych (parki, corniche, nabrzeża, souki, ścieżki) – CATS=parks,markets,attractions,
+# IGNORE_SKIP=1, NAME_RE=regex nazw; „Open 24 hours” tylko gdy źródło oficjalne/turystyczne tak podaje.
+CATS = {c for c in (os.environ.get("CATS") or "").split(",") if c}
+IGNORE_SKIP = os.environ.get("IGNORE_SKIP") == "1"
+NAME_RE = re.compile(os.environ.get("NAME_RE") or ".", re.I)
 SKIP = os.path.join(ROOT, "audit/hours_skip.txt")
 TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
 URL, KEY = os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip()
@@ -33,6 +38,8 @@ Trust only: the place's own official website, or the official tourism authority 
 visitrasalkhaimah.com, visitajman.ae, fujairah tourism, visitummalquwain.ae) or a government site. Never blogs, listicles, booking or review sites.
 Ignore Ramadan, Eid and other holiday exceptions. If the sources disagree, if hours are seasonal and the current season is unclear, if the place
 works by booking only / fixed session times, or if it seems closed, answer found=false. Never guess.
+A public open-access area (corniche, waterfront, promenade, public park, open-air souk district, cycling or running track) may be set to
+open 24 hours (hours_text "Open 24 hours") ONLY when the official or tourism source says so (e.g. "open 24/7", "open all day and night", "always open").
 Reply with JSON only:
 {{"found": true|false, "source_url": "<exact page>", "quote": "<exact words from the source with the hours, max 25 words>",
 "hours_text": "<short English, e.g. 'Daily 10:00–22:00' or 'Sat–Thu 9:00–18:00, Fri 14:00–18:00'>",
@@ -92,7 +99,8 @@ def main():
     if os.path.exists(SKIP):
         skip = {l.split("|")[0].strip() for l in open(SKIP, encoding="utf-8") if l.strip()}
     pl = sb("places", {"select": "id,name,area,city,category,hours_text,official_url", "status": "eq.approved"})
-    todo = [p for p in pl if not (p.get("hours_text") or "").strip() and (p.get("category") or "") not in NO_HOURS_CATS and p["id"] not in skip]
+    todo = [p for p in pl if not (p.get("hours_text") or "").strip() and (p.get("category") or "") not in NO_HOURS_CATS
+            and (IGNORE_SKIP or p["id"] not in skip) and (not CATS or (p.get("category") or "") in CATS) and NAME_RE.search(p.get("name") or "")]
     print(f"HF|places {len(pl)} | without hours (to check) {len(todo)}")
     client = anthropic.Anthropic()
     upd, skipped = [], []
@@ -130,7 +138,7 @@ def main():
         with open(SKIP, "a", encoding="utf-8") as f:
             f.write("\n".join(skipped) + "\n")
     if upd:
-        fn = f"manual/hours-bot-{TODAY}.json"
+        fn = f"manual/hours-bot-{TODAY}{os.environ.get('FILE_SUFFIX') or ''}.json"
         json.dump({"note": "Godziny otwarcia znalezione przez bot godzin (oficjalne strony, cytat sprawdzony)", "update_place_ids": upd},
                   open(os.path.join(ROOT, fn), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"HF|FILE|{fn}")
