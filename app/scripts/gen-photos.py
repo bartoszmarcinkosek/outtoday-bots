@@ -20,12 +20,30 @@ files = [f for f in files if f not in _hidden]
 # jedną wersję zdjęcia – większą (full/, 400x600) – także na kartę. Małe pliki zostają w repo, ale nie trafiają do aplikacji.
 def src(f):
     return f'full/{f}' if os.path.exists(os.path.join(root, 'assets/photos/full', f)) else f
+# 30.11: zdjęcia na serwerze (Cloudflare R2). Gdy jest photos/r2.json ({"base": "https://...", "prefixes": ["lm_p_"]}),
+# pliki o tych przedrostkach NIE trafiają do paczki apki (limit 1000 plików OTA) – apka ładuje je z serwera.
+# Nazwa na serwerze zawiera skrót treści pliku (md5, 8 znaków), więc podmienione zdjęcie ma nowy adres (bez starej kopii w pamięci telefonu).
+# Wysyła je bot/r2_sync.py (ta sama zasada nazw) – publish-update.yml uruchamia go przed każdą aktualizacją OTA.
+import hashlib as _hl, json as _j1
+_r2p = os.path.join(root, '..', 'photos', 'r2.json')
+_r2 = _j1.load(open(_r2p)) if os.path.exists(_r2p) else None
+def r2_name(f):
+    full = os.path.join(root, 'assets/photos', src(f))
+    return f[:-4] + '.' + _hl.md5(open(full, 'rb').read()).hexdigest()[:8] + '.jpg'
+def on_r2(f):
+    return bool(_r2) and any(f.startswith(x) for x in _r2.get('prefixes', []))
+_rid = {}
+for _f in files:
+    if on_r2(_f):
+        _rid[_f] = 800001 + len(_rid)
+def tok(f):
+    return str(_rid[f]) if f in _rid else f"require('../assets/photos/{src(f)}')"
 g = collections.OrderedDict()
 for f in files:
     k = re.sub(r'-\d+\.jpg$', '', f); g.setdefault(k, []).append(f)
 out = ['// Plik generowany przez scripts/gen-photos.py – nie edytuj ręcznie.', 'export const PHOTO_FILES: Record<string, number[]> = {']
 for k, fs in g.items():
-    out.append(f"  '{k}': [" + ', '.join(f"require('../assets/photos/{src(f)}')" for f in fs) + '],')
+    out.append(f"  '{k}': [" + ', '.join(tok(f) for f in fs) + '],')
 out.append('};')
 # Duże wersje (cały kafelek) pokazywane po kliknięciu: małe zdjęcie -> duże
 out.append('export const PHOTO_FULL = new Map<number, number>([')
@@ -33,7 +51,7 @@ out.append(']);')
 # Nazwa pliku dla każdego zdjęcia (reguły w photos.ts: zdjęcie o konkretnej treści tylko dla pasujących kart)
 out.append('export const PHOTO_NAMES = new Map<number, string>([')
 for f in files:
-    out.append(f"  [require('../assets/photos/{src(f)}'), '{f[:-4]}'],")
+    out.append(f"  [{tok(f)}, '{f[:-4]}'],")
 out.append(']);')
 # Podpisy autorów prawdziwych zdjęć (Wikimedia Commons wymaga podpisu przy CC BY / CC BY-SA)
 import json as _json
@@ -42,7 +60,7 @@ _cred = _json.load(open(_cp)) if os.path.exists(_cp) else {}
 out.append('export const PHOTO_CREDIT = new Map<number, string>([')
 for f in files:
     if f[:-4] in _cred:
-        out.append(f"  [require('../assets/photos/{src(f)}'), {_json.dumps(_cred[f[:-4]], ensure_ascii=False)}],")
+        out.append(f"  [{tok(f)}, {_json.dumps(_cred[f[:-4]], ensure_ascii=False)}],")
 out.append(']);')
 # Miasto zdjęć konkretnych miejsc (photos/photo_city.json): apka nie pokaże takiego zdjęcia przy karcie z innego miasta.
 _pc = os.path.join(root, '..', 'photos', 'photo_city.json')
@@ -51,5 +69,19 @@ out.append('export const PHOTO_CITY: Record<string, string> = ' + _json.dumps(_c
 _nocity = sorted(k for k in g if k.startswith('lm_') and k not in _city and k not in ('lm_camel_race',))
 if _nocity:
     print('UWAGA – brak miasta w photos/photo_city.json dla:', ', '.join(_nocity))
+# Adresy i proporcje zdjęć z serwera (karta: mała wersja 240x360, jeśli jest; szczegóły: pełna 400x600)
+from PIL import Image as _Im
+out.append('export const PHOTO_URL = new Map<number, { card: string; full: string }>([')
+_ratio = []
+for f, i in _rid.items():
+    small = os.path.join(root, 'assets/photos', f)
+    card = ('card/' if os.path.exists(os.path.join(root, 'assets/photos/full', f)) and os.path.exists(small) else 'full/') + r2_name(f)
+    out.append(f"  [{i}, {{ card: '{_r2['base']}/{card}', full: '{_r2['base']}/full/{r2_name(f)}' }}],")
+    w, h = _Im.open(os.path.join(root, 'assets/photos', src(f))).size
+    _ratio.append(f"  [{i}, {round(w / h, 3)}],")
+out.append(']);')
+out.append('export const PHOTO_RATIO = new Map<number, number>([')
+out.extend(_ratio)
+out.append(']);')
 open(os.path.join(root, 'src/photos.gen.ts'), 'w').write('\n'.join(out) + '\n')
-print(len(files), 'zdjęć,', len(g), 'kluczy')
+print(len(files), 'zdjęć,', len(g), 'kluczy,', len(_rid), 'z serwera, w paczce:', len(files) - len(_rid))

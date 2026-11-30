@@ -6,7 +6,7 @@
 import { Item } from './logic';
 import { PHOTO_OFF } from './photoOff';
 import { PHOTO_REVIEWED_AT } from './photoReview';
-import { PHOTO_CITY, PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES } from './photos.gen';
+import { PHOTO_CITY, PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES, PHOTO_URL } from './photos.gen';
 import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 
 // Zdjęcia z Unsplash (photos/unsplash.txt): aplikacja ładuje je z Unsplash, nie z paczki (wymóg Unsplash API).
@@ -79,6 +79,8 @@ function isOwn(f: number): boolean { const c = PHOTO_CREDIT.get(f); return c !==
 const UTM = 'utm_source=outtoday&utm_medium=referral';
 /** Źródło obrazka dla <Image>: plik z paczki albo adres Unsplash (mała wersja na kartę, duża w szczegółach). */
 export function photoSource(photo: number, big: boolean): number | { uri: string } {
+  const u = PHOTO_URL.get(photo);  // 30.11: zdjęcie z naszego serwera (Cloudflare R2) zamiast z paczki apki
+  if (u) return { uri: big ? u.full : u.card };
   const r = REMOTE.get(photo);
   if (!r) return photo;
   const crop = r.crop === 'center' ? '' : `&crop=${r.crop}`;

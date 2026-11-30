@@ -37,6 +37,17 @@ jobs:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
       - run: npm ci
+      # 30.11.2026: zdjęcia miejsc z serwera (Cloudflare R2) muszą być wysłane przed aktualizacją apki.
+      # Bez photos/r2.json albo sekretów krok nic nie robi.
+      - name: Zdjęcia na serwer (R2)
+        working-directory: .
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          if [ -f photos/r2.json ]; then pip install -q boto3; fi
+          python3 bot/r2_sync.py
       - name: Preview (APK testowe)
         env:
           MSG: ${{ inputs.message }}

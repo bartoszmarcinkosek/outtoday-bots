@@ -6,7 +6,7 @@ import { sendSuggestion } from './api';
 import { fmtDate } from './dates';
 import { IconName, Item, todayIso } from './logic';
 import { mapLinks, reminderWindow, shareContent } from './actions';
-import { PHOTO_FULL, PHOTO_CREDIT } from './photos.gen';
+import { PHOTO_FULL, PHOTO_CREDIT, PHOTO_RATIO, PHOTO_URL } from './photos.gen';
 import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
 import { colors } from './theme';
@@ -153,6 +153,8 @@ async function addToCalendar(item: Item, picked?: string | null) {
 function ratioOf(photo: number): number {
   const r = REMOTE.get(photo);
   if (r) return r.ratio < 0.8 ? 2 / 3 : r.ratio > 1.2 ? 1 : r.ratio;
+  const q = PHOTO_RATIO.get(photo);  // zdjęcie z naszego serwera
+  if (q) return q < 0.8 ? 2 / 3 : q > 1.2 ? 1 : q;
   const a = Image.resolveAssetSource(PHOTO_FULL.get(photo) ?? photo);
   return a && a.width && a.height ? a.width / a.height : 1;
 }
@@ -219,7 +221,7 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
     <Sheet visible onClose={props.onClose} title={item.title}>
       {!!props.photo && !photoFailed && (
         <View style={[styles.bigPhoto, { aspectRatio: ratioOf(props.photo) }, ratioOf(props.photo) < 1 && { width: '70%' }]}>
-          <Image source={REMOTE.has(props.photo) ? photoSource(props.photo, true) : PHOTO_FULL.get(props.photo) ?? props.photo} resizeMode="cover"
+          <Image source={REMOTE.has(props.photo) || PHOTO_URL.has(props.photo) ? photoSource(props.photo, true) : PHOTO_FULL.get(props.photo) ?? props.photo} resizeMode="cover"
             onError={() => setPhotoFailed(true)}
             style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }} />
           {/* 28.11 (Bartosz): podpis zdjęcia mały i półprzezroczysty w rogu zdjęcia, jak w Pexels – nie pod zdjęciem.
