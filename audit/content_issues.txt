@@ -218,3 +218,28 @@
 2026-11-29 | place | 70ba4532-70f8-4807-a34e-25b6f3cba571 | Al Jimi Oasis | is_free | Description says entry is free, but is_free is false. | fixed
 2026-11-29 | place | ead8daca-663f-41bb-94c9-e400fdf69d3d | Al Aqah Heritage Village and Car Museum | is_free | Marked not free, but the description says free entry. | fixed
 2026-11-29 | place | fc3ec583-9b8e-4d3f-b416-ce38541275a8 | Madha & Nahwa (Omani exclave) | city | Madha is Omani territory, not in the UAE, so it is not a reason to go out here. | false
+2026-11-30 | event | c04207aa-92d1-4ef9-95e8-f5229f446eb1 | Emaar NYE 2027 at Burj Park | title | Title says NYE 2027, but the event is on 31 December 2026 per the start date and description. | open
+2026-11-30 | event | 3cf05b0e-e81e-4f72-9d40-8becaa3f565c | Face Aux Murs: Cie Hors Surface | kid_friendly | Description calls it a school matinee, which signals a children's show, but kid_friendly is false. | open
+2026-11-30 | event | 1fa4c672-df0d-4d16-b2d9-ca0fb4908c35 | Etisalat Beach Canteen | description | "Tickets are sold via the link in the bio" is social-media wording, not usable listing copy. | open
+2026-11-30 | event | 5dd35f47-d01e-4b46-ae34-63da548a154b | Typewriter Poetry | title | Hmm, no issue here; placeholder not present | open
+2026-11-30 | event | fb63fb09-350f-48e5-9f54-8c424b1d7a68 | Step of Life Marathon | city | Al Mamzer Beach is in Sharjah, not Dubai, so the city is wrong. | open
+2026-11-30 | event | b669b108-dfb8-4e59-bfcd-092af7a54760 | Boxing Day Brunch at McCafferty's Wafi | description | Refers to 'the venue's own events page' and what the page does not say; this is source-check meta-text, not user-facing copy. | open
+2026-11-30 | event | fb1fbc54-78c3-47b9-bde6-13df1521e2ac | Ladies Day at Wet Cherry by FIVE LUXE JBR | ladies_only | Card is a ladies' day offer but is not marked ladies_only; the flag is missing. | open
+2026-11-30 | event | d69315f1-a896-429d-9cbb-25f1d718501b | Christmas Tree Lighting Celebration at Swissôtel Al Ghurair at Swissotel Al Ghurair | title | Venue name is repeated ("at Swissôtel Al Ghurair at Swissotel Al Ghurair") and spelled two ways. | open
+2026-11-30 | event | fd5383da-1d61-4cb5-ae50-a30e95fd48e7 | Morning Book Programme: 'Stars Shine' by Nadia Hashemi (in Arabic) | is_free | is_free is false, but price_text says free to join on Meetup. | open
+2026-11-30 | event | eba12564-03cc-41d0-b0e5-1307313f1f5d | F1H20 Sharjah World Championship Week | title | Title spells the event 'F1H20', but the description gives the name as F1H2O. | open
+2026-11-30 | event | 92f575d5-f649-4c40-bf77-81e82f043b96 | Christmas Tree Lighting at Aloft Palm Jumeirah | is_free | Marked not free, but no price is given and the festive tree lighting with Santa reads as a free public event. | open
+2026-11-30 | event | 8c9142dc-3708-4669-a54b-d3f75c3ffe92 | Why Do I Love Like This? | description | Registration-only small-group session for participants, not a public event to attend; rule excludes registration-based items. | open
+2026-11-30 | event | b1fbfa71-34fc-4ef0-bff8-71db5644859f | Arabian Travel Market 2027 | category | Trade fair for industry professionals, not a festival; category mismatch and vague description. | open
+2026-11-30 | event | 50113f46-697d-4e7d-a51b-34c859389db7 | Pluma Circus Show | kid_friendly | Family-category circus show with a children's story is marked kid_friendly false, which contradicts its category. | open
+2026-11-30 | event | 08fe5601-12ea-4cb1-8a99-79f6b1c1f98a | Brunch de Folie Noël Edition | description | Describes a social media post and its follow-up status rather than the event itself; not a usable event description. | open
+2026-11-30 | deal | a09d56dc-0a6f-4a60-80db-25443cc0a630 | Brunch: The Grand Brunch at Fairmont Bab Al Bahr | kid_friendly | Details advertise kids' activities at the brunch, but kid_friendly is false. | open
+2026-11-30 | deal | 9a713394-b3f1-44aa-b6c1-1ab66e8df3fc | Batafurai Ladies Night | end_time | Details say three hours, but 19:00 to 23:00 is four hours. | open
+2026-11-30 | deal | cf1aa1b2-37b9-4299-b59e-defb920e37af | Stir-Fry Noodles & Wine | start_time | Start 15:00 contradicts details: weekend offer starts at 12NN, not 3PM. | open
+2026-11-30 | deal | 7d79e36d-5029-4c6b-ade9-937c5dc827ba | Happy Hour | start_time | Start 16:00 contradicts details: Friday to Sunday happy hour starts at 2pm. | open
+2026-11-30 | deal | 894fa971-1439-4468-8971-580a641ec3a1 | Pizza & Brew | start_time | Start time 15:00 conflicts with the text, which gives weekend hours starting at 12NN. | open
+2026-11-30 | deal | 047833ed-9521-44d9-8d9e-31cc5c45a4f6 | Daily Happy Hour | days_of_week | Days include all seven, but the details say the happy hour runs on weekdays only. | open
+2026-11-30 | deal | f348f938-7e90-442d-bf6f-2e8a6ec58ef2 | Wing it Wednesday | venue | Venue string names Abu Dhabi and is in ALL CAPS and repeated, conflicting with city Dubai. | open
+2026-11-30 | deal | 1ad5efb0-f41b-4ce0-972c-db7f24bbb7a4 | Wings Platter | price_text | Daily wings platter at a standard menu price with no special offer, so not a reason to go out. | open
+2026-11-30 | deal | 9c90e3f7-b694-4029-9b93-fc1a36bc212e | Sangria Bliss | price_text | Daily sangria pitcher at a standard menu price with nothing special; reads as an ordinary menu item. | open
+2026-11-30 | place | 6e702850-4de0-4f5a-ab81-1969c2772b20 | Riverland Dubai | category | Described as a dining and entertainment promenade, not a market; 'markets' looks like the wrong category. | open
