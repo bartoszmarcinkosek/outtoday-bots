@@ -92,6 +92,10 @@ for u in todo:
         r = requests.get(u, headers=UA, timeout=15, allow_redirects=True)
         if r.status_code in (404, 410):
             why = f"HTTP {r.status_code}"
+        elif r.url.startswith("http://"):
+            why = "TLS: brak https"  # 1.12.2026: telefon pokazuje ostrzeżenie „witryna nie obsługuje bezpiecznego połączenia”
+    except requests.exceptions.SSLError:
+        why = "TLS: zły certyfikat"   # np. wygasły (madcap.ae) – telefon pokazuje „connection is not private”
     except requests.exceptions.ConnectionError as ex:
         if "Name or service not known" in str(ex) or "NameResolutionError" in str(ex):
             why = "domena nie istnieje"
@@ -129,6 +133,12 @@ if not os.environ.get("DRY"):
             db.update(table_of[d["kind"]], {"id": r["id"]}, {"status": "rejected"})
             fixed.append(f"duplikat usunięty: {d['title']}")
     for d in dead:
+        if d["why"].startswith("TLS"):  # strona działa, tylko bez bezpiecznego połączenia: zabieramy link, wpis zostaje
+            row = pool[(d["kind"], d["id"])]
+            fix = {"official_url": None} if row.get("official_url") == d["url"] else {"url": None}
+            db.update(table_of[d["kind"]], {"id": d["id"]}, fix)
+            fixed.append(f"link bez bezpiecznego połączenia usunięty: {d['title']}")
+            continue
         if d["kind"] == "event":
             row = pool[("event", d["id"])]
             fix = {"official_url": None} if row.get("official_url") == d["url"] else {"url": None}
