@@ -49,6 +49,9 @@ const DAY_CHIPS = [
 const PRICE_CAPS = [100, 200, 300];
 const PREFS_KEY = 'outtoday.prefs.v1';
 const FAVS_KEY = 'outtoday.favs.v1';
+// 1.12.2026: kopia zapisanych kart – gdy wpis zniknie z bazy (minął, duplikat scalony, oferta wygasła), zostaje w ulubionych
+const FAV_SNAP_KEY = 'outtoday.favsnap.v1';
+const normTitle = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
 // Mapa na Androidzie wymaga klucza Google Maps w buildzie (app.json) – do tego czasu tylko iPhone (Apple Maps).
@@ -111,6 +114,7 @@ function Main({ fresh }: { fresh: boolean }) {
   const [city, setCity] = useState('Abu Dhabi');
   const [zones, setZones] = useState<string[]>([]);
   const [favs, setFavs] = useState<string[]>([]);
+  const [favSnap, setFavSnap] = useState<Record<string, Item>>({});
   const [profile, setProfile] = useState<Profile>(EMPTY_PROFILE);
   const [profileReady, setProfileReady] = useState(false);
 
@@ -178,6 +182,8 @@ function Main({ fresh }: { fresh: boolean }) {
         if (u && typeof u === 'object') setUsage(u);
         const f = JSON.parse((await AsyncStorage.getItem(FAVS_KEY)) ?? '[]');
         if (Array.isArray(f)) setFavs(f);
+        const fs = JSON.parse((await AsyncStorage.getItem(FAV_SNAP_KEY)) ?? '{}');
+        if (fs && typeof fs === 'object') setFavSnap(fs);
         const pr = JSON.parse((await AsyncStorage.getItem(PROFILE_KEY)) ?? 'null');
         if (pr && typeof pr === 'object' && pr.terms && pr.cats) setProfile({ ...EMPTY_PROFILE, ...pr });
         // "Co nowego": licznik wpisów dodanych od poprzedniej wizyty.
@@ -286,6 +292,32 @@ function Main({ fresh }: { fresh: boolean }) {
   const openFilters = () => { setUsageSnap(usage); setShowFilters(true); };
 
   const all = useMemo(() => (data ? buildItems(data, me) : []), [data, me]);
+  // Ulubione: kopia każdej zapisanej karty + przepięcie na nowy wpis, gdy stary zniknął, a jest taki sam (scalony duplikat).
+  useEffect(() => {
+    if (!all.length || !favs.length) return;
+    const byKey = new Map(all.map((i) => [i.key, i]));
+    const snap: Record<string, Item> = {};
+    let moved = false;
+    const next = favs.map((k) => {
+      const now = byKey.get(k);
+      if (now) { snap[k] = now; return k; }
+      const old = favSnap[k];
+      if (old) {
+        const twin = all.find((i) => i.kind === old.kind && normTitle(i.title) === normTitle(old.title)
+          && (i.kind !== 'event' || i.event?.start_date === old.event?.start_date) && !favs.includes(i.key));
+        if (twin) { moved = true; snap[twin.key] = twin; return twin.key; }
+        snap[k] = old;
+      }
+      return k;
+    });
+    setFavSnap(snap);
+    AsyncStorage.setItem(FAV_SNAP_KEY, JSON.stringify(snap)).catch(() => undefined);
+    if (moved) { setFavs(next); AsyncStorage.setItem(FAVS_KEY, JSON.stringify(next)).catch(() => undefined); }
+  }, [all, favs.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+  const goneFavs = useMemo(() => {
+    const have = new Set(all.map((i) => i.key));
+    return favs.filter((k) => !have.has(k) && favSnap[k]).map((k) => favSnap[k]);
+  }, [all, favs, favSnap]);
   const nearDeals = useMemo(() => (selected ? nearbyDeals(selected, all) : []), [selected, all]);
   // Pierwsze uruchomienie po aktualizacji: profil „For you” startuje z już zapisanych serduszek (bez pytań do użytkownika).
   useEffect(() => {
@@ -782,7 +814,13 @@ function Main({ fresh }: { fresh: boolean }) {
               keyExtractor={(i) => i.key}
               renderItem={({ item }) => card(item)}
               contentContainerStyle={styles.list}
-              ListEmptyComponent={<Empty text="Nothing saved yet. Tap the heart on any card to keep it here." />}
+              ListEmptyComponent={goneFavs.length ? undefined : <Empty text="Nothing saved yet. Tap the heart on any card to keep it here." />}
+              ListFooterComponent={goneFavs.length ? (
+                <View style={{ marginTop: 8 }}>
+                  <Text style={{ color: colors.muted, fontSize: 13, marginBottom: 8 }}>Past or no longer listed</Text>
+                  {goneFavs.map((it) => <View key={it.key} style={{ opacity: 0.55 }}>{card(it)}</View>)}
+                </View>
+              ) : undefined}
             />
             <DetailSheet item={showFavs ? selected : null} fav={!!selected && favs.includes(selected.key)}
               onFav={() => selected && toggleFav(selected.key)} photo={selPhoto} onClose={() => setSelected(null)}
