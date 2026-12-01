@@ -12,12 +12,24 @@ PH = os.path.join(ROOT, "app", "assets", "photos")
 
 
 def main() -> int:
+    try:
+        return _main()
+    except Exception as e:  # serwer zdjęć nie może blokować aktualizacji apki – wtedy wszystko zostaje w paczce
+        print(f"R2|ERROR|{type(e).__name__}: {str(e)[:200]}")
+        return 0
+
+
+def _main() -> int:
     cfg_p = os.path.join(ROOT, "photos", "r2.json")
     keys = [os.environ.get(k, "").strip() for k in ("R2_ACCOUNT_ID", "R2_ACCESS_KEY_ID", "R2_SECRET_ACCESS_KEY")]
     if not os.path.exists(cfg_p) or not all(keys):
         print("R2|SKIP|brak photos/r2.json albo sekretów R2")
         return 0
     cfg = json.load(open(cfg_p))
+    # Account ID bywa wklejony z całym adresem (https://<id>.r2.cloudflarestorage.com/...) – zostaw sam identyfikator (32 znaki hex)
+    import re
+    m = re.search(r"[0-9a-f]{32}", keys[0].lower())
+    keys[0] = m.group(0) if m else keys[0].replace("https://", "").split(".")[0].strip("/ ")
     import boto3  # instalowane w kroku workflow
     s3 = boto3.client("s3", endpoint_url=f"https://{keys[0]}.r2.cloudflarestorage.com",
                       aws_access_key_id=keys[1], aws_secret_access_key=keys[2], region_name="auto")
