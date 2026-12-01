@@ -6,7 +6,7 @@ import * as Location from 'expo-location';
 import { StatusBar } from 'expo-status-bar';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, FlatList, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Alert, FlatList, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
@@ -22,6 +22,7 @@ import {
 } from './src/logic';
 import { ZoneMap } from './src/map';
 import { CityStats, Onboarding } from './src/onboarding';
+import { notifyAsk, notifyAsked, notifyAvailable, onNotificationTap, syncReminders, syncWeekend } from './src/notify';
 import { deepLinkId, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
@@ -115,6 +116,7 @@ function Main({ fresh }: { fresh: boolean }) {
   const [zones, setZones] = useState<string[]>([]);
   const [favs, setFavs] = useState<string[]>([]);
   const [favSnap, setFavSnap] = useState<Record<string, Item>>({});
+  const [notifyTick, setNotifyTick] = useState(0);
   const [profile, setProfile] = useState<Profile>(EMPTY_PROFILE);
   const [profileReady, setProfileReady] = useState(false);
 
@@ -166,7 +168,22 @@ function Main({ fresh }: { fresh: boolean }) {
     }
   }, []);
 
-  useEffect(() => { count('open'); }, []);
+  // 1.12.2026: powroty bez identyfikatora – raz dziennie „day:N” (N = dni od instalacji). day:0 = nowe instalacje.
+  useEffect(() => {
+    (async () => {
+      try {
+        const today = todayIso();
+        let inst = await AsyncStorage.getItem('outtoday.installed.v1');
+        if (!inst) { inst = today; await AsyncStorage.setItem('outtoday.installed.v1', inst); }
+        const last = await AsyncStorage.getItem('outtoday.openday.v1');
+        if (last !== today) {
+          const n = Math.round((Date.parse(today) - Date.parse(inst)) / 864e5);
+          count('open', `day:${n}`);
+          AsyncStorage.setItem('outtoday.openday.v1', today).catch(() => undefined);
+        } else count('open');
+      } catch { count('open'); }
+    })();
+  }, []);
 
   useEffect(() => {
     (async () => {
@@ -277,10 +294,20 @@ function Main({ fresh }: { fresh: boolean }) {
       const it = adding ? all.find((i) => i.key === key) : undefined;
       if (adding) count('item', `fav:${it ? `${it.kind}:${it.catKey ?? ''}` : key.split(':')[0]}`, city);
       if (adding) count('item', `favid:${key}`); // 1.12.2026: bot duplikatów zostawia wpis, który ludzie zapisali
+      if (adding && it?.event?.start_time) offerReminders();
       const next = prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key];
       AsyncStorage.setItem(FAVS_KEY, JSON.stringify(next)).catch(() => undefined);
       return next;
     });
+  };
+
+  // Pytanie o powiadomienia we właściwym momencie: przy pierwszym zapisanym wydarzeniu z godziną (raz).
+  const offerReminders = async () => {
+    if (!notifyAvailable() || (await notifyAsked())) return;
+    Alert.alert('Remind you 1 hour before?', "We'll also send your top picks for the weekend on Thursdays. Nothing else.", [
+      { text: 'Not now', style: 'cancel', onPress: () => { AsyncStorage.setItem('outtoday.notify.asked.v1', '1').catch(() => undefined); } },
+      { text: 'Yes, remind me', onPress: async () => { const ok = await notifyAsk(); count('interests', `notify:${ok ? 'yes' : 'denied'}`); setNotifyTick((t) => t + 1); } },
+    ]);
   };
 
   const bump = (key: string) => {
@@ -315,6 +342,19 @@ function Main({ fresh }: { fresh: boolean }) {
     AsyncStorage.setItem(FAV_SNAP_KEY, JSON.stringify(snap)).catch(() => undefined);
     if (moved) { setFavs(next); AsyncStorage.setItem(FAVS_KEY, JSON.stringify(next)).catch(() => undefined); }
   }, [all, favs.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Powiadomienia: przypomnienia o zapisanych + czwartkowy weekend (liczone przy każdej zmianie danych/ulubionych/miasta)
+  useEffect(() => {
+    if (!all.length) return;
+    const byKey = new Map(all.map((i) => [i.key, i]));
+    syncReminders(favs.map((k) => byKey.get(k)).filter((i): i is Item => !!i && i.kind === 'event'));
+    syncWeekend(city, (fri) => {
+      const a = todayIso(fri), b = todayIso(new Date(fri.getFullYear(), fri.getMonth(), fri.getDate() + 2));
+      const ev = sortItems(all.filter((i) => i.city === city && i.event && inRange(i.event, [a, b]) && !i.event.end_date && photoFor(i) !== null), 'default');
+      const liked = (i: Item) => ((interests ?? []).includes(i.catKey) ? 0 : 1);
+      return ev.map((it, k) => ({ it, k })).sort((x, y) => liked(x.it) - liked(y.it) || x.k - y.k).map((x) => x.it);
+    });
+  }, [all, favs.join('|'), city, (interests ?? []).join(','), notifyTick]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const goneFavs = useMemo(() => {
     const have = new Set(all.map((i) => i.key));
     return favs.filter((k) => !have.has(k) && favSnap[k]).map((k) => favSnap[k]);
@@ -379,6 +419,18 @@ function Main({ fresh }: { fresh: boolean }) {
     const sub = Linking.addEventListener('url', (e) => openUrl(e.url));
     return () => sub.remove();
   }, [all]);
+
+  // Stuknięcie w powiadomienie: zapisane wydarzenie albo lista weekendowa
+  useEffect(() => {
+    if (!all.length) return;
+    return onNotificationTap((d) => {
+      count('interests', `notify:tap:${typeof d.key === 'string' ? 'fav' : 'weekend'}`);
+      if (typeof d.key === 'string') {
+        const hit = all.find((i) => i.key === d.key) ?? favSnap[d.key];
+        if (hit) { setSelPhoto(photoFor(hit)); setSelected(hit); }
+      } else if (d.screen === 'weekend') jump({ tab: 'events', day: 'weekend' });
+    });
+  }, [all.length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const isTodayView = (t: ListTab) => (t === 'events' && day === 'today') || (t === 'deals' && dealDay === new Date().getDay());
   const listFor = useCallback(
@@ -532,6 +584,7 @@ function Main({ fresh }: { fresh: boolean }) {
             count('interests', `onboard:${c}|${ints.join(',') || 'none'}|${saved.length}`);
             setTab('today');
             setOnboard(false);
+            if (saved.length) setTimeout(offerReminders, 2500);
           }} />
       </>
     );
