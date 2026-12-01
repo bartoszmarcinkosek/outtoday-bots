@@ -12,6 +12,10 @@ on:
       max:
         type: string
         default: "300"
+      kinds:
+        description: "Porównanie ze źródłem tylko dla: event,place,deal (puste = wszystkie)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -43,6 +47,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_ITEMS: ${{ inputs.max || '400' }}
+          KINDS: ${{ inputs.kinds }}
         run: python bot/source_verify.py | tee /tmp/sv.log
       - if: always()
         run: |

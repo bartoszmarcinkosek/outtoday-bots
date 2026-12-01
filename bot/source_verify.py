@@ -16,6 +16,7 @@ import cachefix  # noqa: F401
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
 MAX_ITEMS = int(os.environ.get("MAX_ITEMS") or 300)
+KINDS = set((os.environ.get("KINDS") or "event,place,deal").split(","))  # 1.12.2026: przebieg tylko dla miejsc (nadrabianie zaległości)
 STATE = os.path.join(ROOT, "audit/source_checked.json")
 ISSUES = os.path.join(ROOT, "audit/content_issues.txt")
 NOW = dt.datetime.utcnow() + dt.timedelta(hours=4)
@@ -68,7 +69,7 @@ def main():
     pl = sb("places", {"select": "id,name,area,city,price_text,is_free,hours_text,official_url", "status": "eq.approved"})
     dl = sb("deals", {"select": "id,title,venue,area,city,deal_type,days_of_week,start_time,end_time,price_text,valid_until,official_url", "status": "eq.approved"})
     items = [("event", x) for x in ev] + [("place", x) for x in pl] + [("deal", x) for x in dl]
-    items = [(k, x) for k, x in items if str(x.get("official_url") or "").startswith("http") and not any(s in x["official_url"] for s in SOCIAL)]
+    items = [(k, x) for k, x in items if k in KINDS and str(x.get("official_url") or "").startswith("http") and not any(s in x["official_url"] for s in SOCIAL)]
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     week = (NOW.date() - dt.timedelta(days=7)).isoformat()
     todo = sorted([(k, x) for k, x in items if state.get(x["id"], "") < week], key=lambda t: state.get(t[1]["id"], ""))[:MAX_ITEMS]
