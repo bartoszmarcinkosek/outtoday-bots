@@ -1,0 +1,9 @@
+{
+ "note": "1.12.2026: poprawki po bramce jakości. Nuska Beach – fałszywy alarm (inne lokale tego dnia). Cocktails & Comedy (Mad Cat): jedna karta – stara karta (01c8f000) dostaje terminy ze strony biletów 3–24.12, druga odrzucona. Ajman Tarab: opis o wydarzeniu.",
+ "approve_event_ids": ["78cddc2e-4f55-4eaf-a22d-efb3c111149f"],
+ "reject_event_ids": ["769ac58a-7fb0-4c88-a5a2-c4bf8265cf91"],
+ "update_event_ids": [
+  {"id": "01c8f000-ff34-4a82-95f3-63b6137f6935", "set": {"start_date": "2026-12-03", "end_date": "2026-12-24", "price_text": "From AED 85"}},
+  {"id": "9e448eb6-ae85-407e-8184-b25b66645c27", "set": {"description": "A night of classic Arabic tarab songs performed live in the historic setting of Ajman Museum, the old fort in the centre of Ajman. Doors open at 8:30 pm and the music starts at 9 pm."}}
+ ]
+}
