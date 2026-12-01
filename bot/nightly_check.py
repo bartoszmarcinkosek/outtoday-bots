@@ -80,7 +80,17 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
         u = r.get("official_url") or r.get("url")
         if u and u.startswith("http"):
             links.setdefault(u, []).append({"kind": kind, "id": r["id"], "title": r.get("title") or r.get("name"), "city": r.get("city")})
-todo = [u for u in links if int(hashlib.md5(u.encode()).hexdigest(), 16) % 7 == day_slot]
+todo = [u for u in links if int(hashlib.md5(u.encode()).hexdigest(), 16) % 7 == day_slot and not u.startswith("http://")]
+# 1.12.2026: link http:// telefon otwiera z ostrzeżeniem – co noc wszystkie: wersja https działa → podmiana, nie działa → link usuwany
+http_fix = []
+for u in [u for u in links if u.startswith("http://")]:
+    s = "https://" + u[7:]
+    try:
+        r = requests.get(s, headers={"User-Agent": "Mozilla/5.0 (compatible; OutTodayBot/1.0)"}, timeout=15, allow_redirects=True)
+        ok = r.status_code < 400 and r.url.startswith("https://")
+    except requests.RequestException:
+        ok = False
+    http_fix.append((u, r.url if ok else None))
 dead = []
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OutTodayBot/1.0; +https://outtodayapp.github.io)"}
 for u in todo:
@@ -135,6 +145,12 @@ if not os.environ.get("DRY"):
         for r in rows[1:]:
             db.update(table_of[d["kind"]], {"id": r["id"]}, {"status": "rejected"})
             fixed.append(f"duplikat usunięty: {d['title']}")
+    for u, s in http_fix:
+        for x in links[u]:
+            row = pool[(x["kind"], x["id"])]
+            col = "official_url" if row.get("official_url") == u else "url"
+            db.update(table_of[x["kind"]], {"id": x["id"]}, {col: s})
+            fixed.append(f"link http {'→ https' if s else 'usunięty (brak https)'}: {x['title']}")
     for d in dead:
         if d["why"].startswith("TLS"):  # strona działa, tylko bez bezpiecznego połączenia: zabieramy link, wpis zostaje
             row = pool[(d["kind"], d["id"])]
