@@ -99,7 +99,7 @@ def main():
               "'=====STATS=====' i jedna linia 'RRRR-MM-DD | opens N | items N | top tab | top city | top category' (z danych diag_stats; brakujące wartości = '?'), "
               "oraz '=====GAPS=====' i do 3 linii 'RRRR-MM-DD | <emirat> | <czego brakuje>' (najważniejsze luki z GD/GC/GZ).")
     client = anthropic.Anthropic()
-    msg = client.messages.create(model=MODEL, max_tokens=4000, system=system,
+    msg = client.messages.create(model=MODEL, max_tokens=16000, system=system,
                                  messages=[{"role": "user", "content": f"Dziś {TODAY}. Dane:\n" + json.dumps(data, ensure_ascii=False)[:60000]}])
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
     print(f"MODEL stop={msg.stop_reason} blocks={[getattr(b, 'type', '?') for b in msg.content]} chars={len(text)} in={msg.usage.input_tokens} out={msg.usage.output_tokens}")

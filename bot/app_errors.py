@@ -25,7 +25,7 @@ for n in list(names)[:6]:
             ctx += f"\n--- {p} ---\n" + open(p, encoding="utf-8").read()[:7000]
             break
 msg = anthropic.Anthropic().messages.create(
-    model=os.environ.get("BOT_MODEL", "claude-sonnet-5-5"), max_tokens=2500,
+    model=os.environ.get("BOT_MODEL", "claude-sonnet-5-5"), max_tokens=10000,
     system=("Analizujesz automatyczne zgłoszenia błędów apki mobilnej OutToday (React Native/Expo). Dla każdego rodzaju błędu napisz po polsku w 2–4 zdaniach: "
             "prawdopodobną przyczynę (plik, funkcja), jak często, czy to błąd danych (jeden rekord), sieci (nie błąd apki) czy kodu, i konkretną małą poprawkę, "
             "jeśli jest oczywista. Nie zmyślaj – gdy kod nie wystarcza, napisz 'niejasne'. Na końcu każdej sekcji osobna linia 'STATUS: poprawka / dane / sieć / niejasne'."),
