@@ -226,6 +226,13 @@ def main() -> int:
                 db.update(tbl, {"id": vid}, {"verified_at": f"{day}T12:00:00+00:00" if day else now})
             if data.get(key):
                 print(f"✓ {tbl} sprawdzone u źródła: {len(data[key])}")
+        # "checked_place_ids": ["uuid" lub {"id", "date"}] – miejsce bez organizatora/oficjalnej strony sprawdzone przez tester kart
+        # (istnieje, pinezka/opis/zdjęcie pasują, nie zamknięte). Apka: „Checked by OutToday · <miesiąc>” (decyzja Bartosza 1.12.2026).
+        for r in data.get("checked_place_ids", []):
+            vid, day = (r, None) if isinstance(r, str) else (r["id"], r.get("date"))
+            db.update("places", {"id": vid}, {"checked_at": f"{day}T12:00:00+00:00" if day else now})
+        if data.get("checked_place_ids"):
+            print(f"✓ places sprawdzone przez OutToday: {len(data['checked_place_ids'])}")
         # "update_deal_ids" / "update_place_ids": [{"id":..., "set": {...}}] – poprawki nazw i miejsc
         for r in data.get("update_deal_ids", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("title", "venue", "city", "details", "price_text", "deal_type", "days_of_week", "start_time", "end_time", "official_url", "valid_until")}
