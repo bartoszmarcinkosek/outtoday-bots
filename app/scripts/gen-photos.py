@@ -30,8 +30,20 @@ _r2 = _j1.load(open(_r2p)) if os.path.exists(_r2p) else None
 def r2_name(f):
     full = os.path.join(root, 'assets/photos', src(f))
     return f[:-4] + '.' + _hl.md5(open(full, 'rb').read()).hexdigest()[:8] + '.jpg'
+# 1.12.2026 (Bartosz): tryb "unused" – na serwerze leżą zdjęcia, których żadna karta dziś nie pokazuje (audit/photo_map.json);
+# w paczce zostają tylko używane. Zdjęcie idzie z serwera TYLKO gdy jest już tam wysłane (lista app/.r2_present.txt z bot/r2_sync.py,
+# tworzona w publish-update.yml) – bez tej listy (np. lokalnie) wszystko zostaje w paczce, więc nic się nie zepsuje.
+_present = set(open(os.path.join(root, '.r2_present.txt')).read().split()) if os.path.exists(os.path.join(root, '.r2_present.txt')) else set()
+_used = set()
+if _r2 and _r2.get('mode') == 'unused':
+    _pm = os.path.join(root, '..', 'audit', 'photo_map.json')
+    _used = set(v for v in (_j1.load(open(_pm)).values() if os.path.exists(_pm) else []) if v and v != '-')
 def on_r2(f):
-    return bool(_r2) and any(f.startswith(x) for x in _r2.get('prefixes', []))
+    if not _r2:
+        return False
+    if _r2.get('mode') == 'unused':
+        return f[:-4] not in _used and ('full/' + r2_name(f)) in _present
+    return any(f.startswith(x) for x in _r2.get('prefixes', []))
 _rid = {}
 for _f in files:
     if on_r2(_f):

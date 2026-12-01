@@ -27,8 +27,10 @@ def main() -> int:
         have.update(o["Key"] for o in page.get("Contents", []))
     up = 0
     for f in sorted(os.listdir(PH)):
-        if not f.endswith(".jpg") or not any(f.startswith(p) for p in cfg["prefixes"]):
+        if not f.endswith(".jpg"):
             continue
+        if cfg.get("mode") != "unused" and not any(f.startswith(p) for p in cfg.get("prefixes", [])):
+            continue  # tryb "unused" (1.12.2026): na serwer idą wszystkie zdjęcia, apka bierze stamtąd te spoza paczki
         full = os.path.join(PH, "full", f) if os.path.exists(os.path.join(PH, "full", f)) else os.path.join(PH, f)
         name = f[:-4] + "." + hashlib.md5(open(full, "rb").read()).hexdigest()[:8] + ".jpg"
         todo = [("full/" + name, full)]
@@ -38,9 +40,11 @@ def main() -> int:
             if key in have:
                 continue
             s3.upload_file(path, bucket, key, ExtraArgs={"ContentType": "image/jpeg", "CacheControl": "public, max-age=31536000, immutable"})
+            have.add(key)
             print(f"R2|up|{key}")
             up += 1
-    print(f"R2|SUMMARY|wysłane {up}|na serwerze było {len(have)}")
+    open(os.path.join(ROOT, "app", ".r2_present.txt"), "w").write("\n".join(sorted(have)))
+    print(f"R2|SUMMARY|wysłane {up}|na serwerze teraz {len(have)}")
     return 0
 
 

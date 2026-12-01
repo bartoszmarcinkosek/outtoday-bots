@@ -48,6 +48,8 @@ jobs:
         run: |
           if [ -f photos/r2.json ]; then pip install -q boto3; fi
           python3 bot/r2_sync.py
+          # 1.12.2026: tryb "unused" – zdjęcia nieużywane przez karty idą z serwera; lista wysłanych plików z kroku wyżej
+          if [ -f app/.r2_present.txt ]; then python3 -m pip install -q pillow; python3 app/scripts/gen-photos.py; fi
       - name: Preview (APK testowe)
         env:
           MSG: ${{ inputs.message }}
