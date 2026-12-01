@@ -11,6 +11,8 @@ import run as R
 MODEL = os.environ.get("BOT_MODEL") or R.MODEL
 LIMIT = int(os.environ.get("LIMIT") or 200)
 DAYS = int(os.environ.get("DAYS") or 45)
+FROM = int(os.environ.get("FROM_DAYS") or 0)
+CATS = set(filter(None, (os.environ.get("CATS") or "").split(",")))
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TODAY = R.today_uae()
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36", "Accept-Language": "en"}
@@ -58,9 +60,10 @@ def time_forms(hm):
 def main():
     db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
     end = (TODAY + dt.timedelta(days=DAYS)).isoformat()
-    ev = db.get("events", {"select": "id,title,venue,city,start_date,end_date,official_url", "status": "eq.approved", "start_time": "is.null",
+    ev = db.get("events", {"select": "id,title,venue,city,category,start_date,end_date,official_url", "status": "eq.approved", "start_time": "is.null",
                            "start_date": f"gte.{TODAY.isoformat()}", "limit": "3000"})
-    ev = [e for e in ev if e["start_date"] <= end and (not e.get("end_date") or (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days <= 3)]
+    start = (TODAY + dt.timedelta(days=FROM)).isoformat()
+    ev = [e for e in ev if start <= e["start_date"] <= end and (not CATS or e.get("category") in CATS) and (not e.get("end_date") or (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days <= 3)]
     seen = {}
     p = os.path.join(ROOT, "audit", "notime_checked.txt")
     for l in open(p, encoding="utf-8") if os.path.exists(p) else []:

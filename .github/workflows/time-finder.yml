@@ -10,6 +10,12 @@ on:
       limit:
         type: string
         default: "200"
+      from_days:
+        type: string
+        default: "0"
+      cats:
+        type: string
+        default: ""
 permissions:
   contents: write
   actions: write
@@ -28,6 +34,8 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           LIMIT: ${{ inputs.limit || '40' }}
+          FROM_DAYS: ${{ inputs.from_days || '0' }}
+          CATS: ${{ inputs.cats }}
           ALLOW_SEARCH: "1"   # zgoda właściciela 1.12.2026
         run: python bot/time_finder.py | tee /tmp/tf.log
       - if: always()
