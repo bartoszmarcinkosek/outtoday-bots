@@ -50,7 +50,8 @@ PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
-                          r"burj khalifa|frame|safari|tour\b|cruise|desert|yacht|skydive|zipline|gift card|membership|pass\b", re.I)
+                          r"burj khalifa|frame|safari|tour\b|cruise|desert|yacht|skydive|zipline|gift card|membership|pass\b|"
+                          r"menu|buffet|brunch|lunch|breakfast|high tea|omakase|daycation|apres-sun|season card|congress|minigolf|horse riding|sound healing|dining", re.I)
 
 STOP = {"the", "and", "at", "of", "in", "a", "al", "el", "uae", "dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "khaimah",
         "fujairah", "umm", "quwain", "ain", "by", "with", "for", "to", "on", "live", "presents", "tickets", "2026", "2027"}
