@@ -1,4 +1,10 @@
-lm_p_mina_markets | Abu Dhabi fish market
-lm_p_mina_markets2 | fish market dubai
-lm_p_carpet_souk | carpet shop souk
-lm_souk_real | dubai souk
+lm_p_kuwaiti_souq | Kuwaiti Souq Ras Al Khaimah
+lm_p_souk_sharq | Souk Sharq Khor Fakkan
+lm_p_souk_qaryat_al_beri | Souk Qaryat Al Beri Abu Dhabi
+lm_p_souq_al_qattara | Qattara souq Al Ain
+lm_p_old_souk_ad | Abu Dhabi old souk
+lm_p_souq_al_kabeer | Bur Dubai souk
+lm_p_souq_dhaid | Al Dhaid Sharjah souq
+lm_p_fili_souq | Fili heritage Sharjah
+lm_p_souq_zafarana | Al Ain souq Zafarana
+lm_p_al_ain_souk | Al Ain market souk
