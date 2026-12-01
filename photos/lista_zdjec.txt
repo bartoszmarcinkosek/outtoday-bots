@@ -1,3 +1,8 @@
+455 | padel-4 | Indoor padel court inside a modern sports centre in Dubai: blue artificial turf, glass walls, bright LED ceiling lights, four amateur players mid-rally, faces not identifiable, no logos, no text.
+456 | workshop-1 | Creative hands-on workshop in a bright UAE studio: adults around a long wooden table making crafts with paper, paints and tools, natural light, faces not identifiable, no logos, no text.
+457 | workshop-2 | Small group workshop in a cosy UAE community space: participants with notebooks and laptops listening to a facilitator at a whiteboard, plants and warm light, faces not identifiable, no logos, no text.
+458 | badminton-1 | Indoor badminton hall in Abu Dhabi: amateur players on green courts with white lines and nets, shuttlecock in the air, bright gym lights, faces not identifiable, no logos, no text.
+459 | fashionshow-1 | Fashion runway show in an elegant Dubai hotel ballroom: model walking a lit catwalk in an evening gown, audience in rows on both sides, chandeliers, faces not identifiable, no logos, no text.
 449 | karting_indoor-1 | Indoor go-kart arena with neon-lit track barriers and colourful light projections on the floor, karts racing, modern entertainment centre in Dubai
 450 | aquapark_sea-1 | Inflatable floating water park on calm turquoise sea off a sandy beach in Ajman, blue and yellow slides and climbing towers, families in life jackets, sunny day
 451 | horse_stable-1 | Elegant Arabian horse stud in the UAE: grey Arabian horse in a bright stable courtyard with arches and palm trees, groom holding the halter, afternoon light

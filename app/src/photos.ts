@@ -542,6 +542,8 @@ const RULES: [RegExp, string][] = [
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
   [/football|soccer|super cup|\bfc\b|pro league|manchester city/i, 'football'],
   [/golf/i, 'golf'],
+  [/badminton/i, 'badminton'],  // 1.12: ikonka do zdjęcia 458
+  [/runway show|fashion show|catwalk/i, 'fashionshow'],  // 1.12: ikonka do zdjęcia 459
   // 1.12: turnieje golfowe bez słowa „golf” (Yas Links Junior Open, Dubai Creek Ladies Amateur Open, The Els Club Men's Open, Tower Links Senior Open)
   [/\b(yas|tower) links\b|\bels club\b|\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b[\s\S]*\b(creek|hills|ranches|links|club)\b|\b(dubai creek|dubai hills|arabian ranches)\b[\s\S]*\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b/i, 'golf'],
   // parada zabytkowych aut (Route 71 / Masar 71 Rally) – nie buggy na wydmach (tester A 27.11)
@@ -651,7 +653,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest']);
+const NO_FALLBACK = new Set(['running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -683,7 +685,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['community-5', /clean|litter|eco\b|sustainab|plastic|beach day/i],
   // porządna kontrola 29.11: kort pod gołym niebem nie dla zajęć „(Indoor)”; dzienny targ nie dla nocnego; buggy nie dla pokazu motocross;
   // joga na plaży nie dla studia, stajni ani dzielnicy biurowej
-  ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i],
+  ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i], ['padel-4', /\bindoor\b|padel kingdom/i],  // 1.12: kort w hali tylko dla padla w hali
   ['market-3', /^(?![\s\S]*night market)/i],
   ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
   ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],

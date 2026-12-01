@@ -137,7 +137,7 @@ def main() -> int:
     db = R.DB(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"].strip())
     today = R.today_uae()
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
-    existing = db.get("events", {"select": "id,title,start_date,bot_key", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
+    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
                                  "limit": "5000"})
     seen = {p["url"] for p in db.get("bot_pages", {"select": "url", "url": "like.https://www.instagram.com/*", "limit": "20000"})}
     if a.redo:
@@ -148,6 +148,7 @@ def main() -> int:
 
     report, bad_accounts = [], []
     added = 0
+    conflicts = []
     for acc in accounts:
         u = acc["username"]
         bd, err = recent_posts(tok, ig, u)
@@ -226,6 +227,20 @@ def main() -> int:
                     continue
                 key = R.bot_key(src["id"], item)
                 sd = item["start_date"].isoformat()
+                # 1.12.2026 (Bartosz: „OK”): post oficjalnego konta podaje INNĄ datę/godzinę niż karta tego samego wydarzenia →
+                # zgłoszenie do sprawdzenia (audit/content_issues_ig.txt, czyta kontrola 03:07). Bot niczego sam nie zmienia.
+                same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"])]
+                st = str(item.get("start_time") or "")[:5]
+                for e in same:
+                    et = str(e.get("start_time") or "")[:5]
+                    why = ""
+                    if e["start_date"] == sd and st and et and st != et:
+                        why = f"src:time | post @{u} podaje godzinę {st}, karta {et}"
+                    elif e["start_date"] != sd and not any(x["start_date"] == sd for x in same) and \
+                            abs((dt.date.fromisoformat(e["start_date"]) - item["start_date"]).days) <= 21:
+                        why = f"src:date | post @{u} podaje datę {sd}{(' ' + st) if st else ''}, karta {e['start_date']}"
+                    if why:
+                        conflicts.append(f"{today.isoformat()} | event | {e['id']} | {e['title'].replace('|', '/')[:90]} | {why} [{url}] | open")
                 if any(e.get("bot_key") == key or (e["start_date"] == sd and R.titles_match(e["title"], item["title"])) for e in existing):
                     report.append((u, item["title"], "już jest w bazie"))
                     continue
@@ -250,6 +265,13 @@ def main() -> int:
             time.sleep(1)
         print(f"@{u} ({name}): postów {len(posts)}, nowych eventów/ofert {new_here}")
 
+    if conflicts and not a.dry_run:
+        cp = os.path.join(os.path.dirname(state_path), "content_issues_ig.txt")
+        old_l = set(open(cp, encoding="utf-8").read().splitlines()) if os.path.exists(cp) else set()
+        new_l = [c for c in dict.fromkeys(conflicts) if not any(c.split(" | ")[2] in o and c.split(" | ")[4] in o for o in old_l)]
+        if new_l:
+            open(cp, "a", encoding="utf-8").write("\n".join(new_l) + "\n")
+        print(f"[rozbieżności z postami] {len(new_l)} nowych → audit/content_issues_ig.txt")
     if not a.dry_run:
         try:
             json.dump(state, open(state_path, "w"), indent=0, sort_keys=True)
