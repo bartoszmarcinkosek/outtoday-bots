@@ -199,6 +199,33 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
                 .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
                 .replace("{{OFFICIAL}}", f'<a class="btn ghost" href="{e(off)}" target="_blank" rel="noopener">Official page &amp; tickets</a>' if off.startswith("http") else ""))
+        # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
+        url_ = f"{SITE}/e/{kind}-{x['id']}.html"
+        img_url = f"{SITE}/img/{img}" if img else f"{SITE}/img/og-default.jpg"
+        addr = {"@type": "PostalAddress", "addressLocality": x.get("city") or "", "addressCountry": "AE"}
+        if kind == "event":
+            def stamp(d, t):
+                return f"{d}T{hm(t)}:00+04:00" if t else d
+            ld = {"@context": "https://schema.org", "@type": "Event", "name": title, "url": url_, "image": [img_url],
+                  "startDate": stamp(x["start_date"], x.get("start_time")),
+                  "endDate": (stamp(x["start_date"], x.get("end_time") or x.get("start_time")) if not x.get("end_date") or x["end_date"] == x["start_date"]
+                              else x["end_date"]),
+                  "eventStatus": "https://schema.org/EventScheduled", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                  "location": {"@type": "Place", "name": x.get("venue") or x.get("area") or x.get("city") or "", "address": addr},
+                  "description": (desc or summary)[:500]}
+            if x.get("is_free"):
+                ld["isAccessibleForFree"] = True
+                ld["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "AED", "url": off or url_, "availability": "https://schema.org/InStock"}
+            else:
+                m = re.search(r"AED\s*([\d,]+)", x.get("price_text") or "")
+                if m:
+                    ld["offers"] = {"@type": "Offer", "price": m.group(1).replace(",", ""), "priceCurrency": "AED", "url": off or url_, "availability": "https://schema.org/InStock"}
+        elif kind == "place":
+            ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": title, "url": url_, "image": [img_url],
+                  "address": addr, "description": (desc or summary)[:500]}
+        else:
+            ld = None
+        page = page.replace("{{LD}}", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>" if ld else "")
         name = f"{kind}-{x['id']}.html"
         keep.add(name)
         with open(os.path.join(OUT, "e", name), "w", encoding="utf-8") as fh:
@@ -317,6 +344,49 @@ weekend = (open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").r
            .replace("{{OGIMG}}", f"{SITE}/img/og-{top_img}" if top_img else f"{SITE}/img/og-default.jpg"))
 with open(os.path.join(OUT, "weekend.html"), "w", encoding="utf-8") as fh:
     fh.write(weekend)
+
+# ---- 1.12.2026: strony pod wyszukiwarkę „things to do in <miasto>” (dziś + weekend + za darmo + z dziećmi) i mapa strony
+WTPL = open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read()
+city_pages = []
+for city in CITIES:
+    mine = [x for x in ev if (x.get("city") or "") == city]
+    t_list = sorted((x for x in mine if on(x, td)), key=rank)[:12]
+    seen = {x["id"] for x in t_list}
+    w_list = sorted((x for x in mine if x["id"] not in seen and any(on(x, d) for d in wk if d > td)), key=rank)[:12]
+    seen |= {x["id"] for x in w_list}
+    free = sorted((x for x in mine if x.get("is_free") and x["id"] not in seen and x["start_date"] <= (td + dt.timedelta(days=14)).isoformat()), key=rank)[:8]
+    seen |= {x["id"] for x in free}
+    fam = sorted((x for x in mine if x.get("category") == "family" and x["id"] not in seen and x["start_date"] <= (td + dt.timedelta(days=14)).isoformat()), key=rank)[:8]
+    if not (t_list or w_list or free):
+        continue
+    slug = city.lower().replace(" ", "-")
+    prev_img = None
+    body = ""
+    for head, lst in ((f"Today in {city}", t_list), (f"This weekend in {city}", w_list), ("Free in the next two weeks", free), ("With the kids", fam)):
+        if lst:
+            body += f"<h3>{e(head)}</h3>" + "".join(card(x) for x in lst)
+    n_today = len([x for x in mine if on(x, td)])
+    title = f"Things to do in {city} today &amp; this weekend"
+    pg = (WTPL.replace("{{GETAPP}}", GETAPP).replace("{{TABS}}", "").replace("{{PANELS}}", f"<section>{body}</section>")
+          .replace("{{WA}}", f"https://wa.me/?text={quote(f'Things to do in {city}: {SITE}/things-to-do-{slug}.html')}")
+          .replace("{{OGDESC}}", e(f"{n_today} events on today in {city}, plus this weekend, free things to do and family days out. Updated daily."))
+          .replace("{{OGIMG}}", f"{SITE}/img/og-default.jpg"))
+    pg = re.sub(r"<title>.*?</title>", f"<title>{title} ({td.strftime('%b %Y')}) | OutToday</title>", pg, count=1, flags=re.S)
+    pg = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(f"{n_today} things on today in {city}, plus the best events this weekend, free things to do and family days out. Updated every day.")}">', pg, count=1)
+    pg = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{title}">', pg, count=1)
+    pg = re.sub(r"<h1>.*?</h1>", f"<h1>{title}</h1>", pg, count=1, flags=re.S)
+    pg = pg.replace("{{RANGE}} · top picks, free things to do, family days out and brunches", "{{RANGE}} · updated every day")
+    pg = pg.replace("{{RANGE}}", e(td.strftime("%A %d %B").replace(" 0", " "))).replace("</head>", f'<link rel="canonical" href="{SITE}/things-to-do-{slug}.html">\n</head>', 1)
+    name = f"things-to-do-{slug}.html"
+    city_pages.append(name)
+    with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
+        fh.write(pg)
+urls = ["", "weekend.html"] + city_pages + [f"e/{n}" for n in sorted(keep)]
+with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
+    fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+             + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as fh:
+    fh.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 
 OG_MARK = os.path.join(OUT, "img", "og-v2.txt")  # zmiana wyglądu podglądu → wszystkie obrazki od nowa
 # usuń strony wpisów, które już się skończyły albo zostały wycofane
