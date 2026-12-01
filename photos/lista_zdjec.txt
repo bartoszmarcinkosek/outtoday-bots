@@ -1,3 +1,9 @@
+449 | karting_indoor-1 | Indoor go-kart arena with neon-lit track barriers and colourful light projections on the floor, karts racing, modern entertainment centre in Dubai
+450 | aquapark_sea-1 | Inflatable floating water park on calm turquoise sea off a sandy beach in Ajman, blue and yellow slides and climbing towers, families in life jackets, sunny day
+451 | horse_stable-1 | Elegant Arabian horse stud in the UAE: grey Arabian horse in a bright stable courtyard with arches and palm trees, groom holding the halter, afternoon light
+452 | kids_indoor-1 | Large indoor family entertainment centre in a UAE mall: soft play structure, climbing wall and small rides, bright colours, children playing, no logos
+453 | mountain_lake-1 | Small calm lake among rocky Hajar mountains in the UAE, palm trees and a shaded walkway along the shore, clear sky, late afternoon
+454 | camel_track-1 | Camel racing track in the UAE desert with robot jockeys on camels running along the rail, dust, spectators' cars driving alongside, morning light
 448 | football_kids-1 | Children's youth football tournament on a sunny afternoon at a sports complex in Abu Dhabi: boys and girls aged 8 to 14 in colourful team kits chasing the ball on a green pitch, parents watching from the side, faces not identifiable, no logos, no text.
 447 | running_kids-1 | Kids' fun run on a seaside promenade in Fujairah in the late afternoon: smiling children aged 5 to 12 running in race bibs, Hajar mountains and the sea behind, parents cheering, faces not identifiable, no logos, no text.
 445 | xmas-8 | Christmas brunch buffet in a bright UAE hotel restaurant: carved roast turkey, Christmas pudding, mince pies and festive desserts on a long table, decorated tree and garlands behind, no people, no logos, no text.
