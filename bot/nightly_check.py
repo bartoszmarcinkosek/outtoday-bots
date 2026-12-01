@@ -107,7 +107,7 @@ for u in todo:
     except requests.exceptions.SSLError as ex:
         # tylko błędy, które telefon też pokaże (wygasły, cudzy, samopodpisany). „unable to get local issuer” to brak
         # certyfikatu pośredniego – Chrome i iPhone go dociągają, więc strona w telefonie działa (np. dubaiculture.gov.ae)
-        if re.search(r"expired|hostname|mismatch|self.signed|SSLV3_ALERT|TLSV1_ALERT|WRONG_VERSION", str(ex), re.I):
+        if re.search(r"expired|hostname|mismatch|self.signed", str(ex), re.I):
             why = "TLS: zły certyfikat"   # np. wygasły (madcap.ae) – telefon pokazuje „connection is not private”
     except requests.exceptions.ConnectionError as ex:
         if "Name or service not known" in str(ex) or "NameResolutionError" in str(ex):

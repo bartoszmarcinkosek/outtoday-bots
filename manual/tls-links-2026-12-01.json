@@ -1,0 +1,12 @@
+{
+ "note": "1.12.2026 (zgłoszenie Bartosza): linki, które telefon otwiera z ostrzeżeniem o bezpieczeństwie. Podmiana na oficjalne strony z działającym https albo usunięcie linku (miejsce zostaje).",
+ "update_place_ids": [
+  {"id": "b2b9e0c1-151f-40b9-bdeb-ef04c2cbd049", "set": {"official_url": "https://abudhabiculture.ae/en/cultural-sites/historic-buildings-and-cultural-landscapes/qasr-al-muwaiji"}},
+  {"id": "b641d552-df4b-4820-8eaf-efd6efc4fee1", "set": {"official_url": "https://www.dm.gov.ae/uma_attractions/quranic-park/"}},
+  {"id": "d3b712b6-1cdd-46f2-af20-8b12e1d18959", "set": {"official_url": "https://visitabudhabi.ae/en/where-to-go/beaches/al-bateen-beach"}},
+  {"id": "32db9bdf-94fd-40c3-bf74-4c601977afc0", "set": {"official_url": null}}
+ ],
+ "update_deal_ids": [
+  {"id": "87eb354a-b757-4a52-9dc2-1d1c80051242", "set": {"official_url": null}}
+ ]
+}
