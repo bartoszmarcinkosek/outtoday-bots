@@ -326,7 +326,8 @@
     "lm_coca_cola_arena_in-5": "MAHcdm6udZE",
     "karting_indoor-1": "MAHcd1x0-1Q",
     "aquapark_sea-1": "MAHceNsntTA",
-    "horse_stable-1": "MAHceRr9z74"
+    "horse_stable-1": "MAHceRr9z74",
+    "kids_indoor-1": "MAHcehz9NB4"
   },
   "in_app": [
     "afternoon_tea-1",
@@ -642,5 +643,5 @@
     "zipline-1",
     "zoo-1"
   ],
-  "last_at": "2026-12-01T09:08:03Z"
+  "last_at": "2026-12-01T10:08:02Z"
 }
