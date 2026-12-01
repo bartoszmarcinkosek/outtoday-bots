@@ -1149,7 +1149,8 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al tallah camel/i, ['camel-1']],
   [/al zorah marina/i, ['mangrove-2', 'mangrove-3']],
   [/^flag island$|^shajar$|kalba hanging gardens/i, ['parks-2']],
-  [/fili heritage souq|souq al kabeer/i, ['souk-1', 'souk-2']],
+  [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
+  [/fili heritage souq/i, ['souk-3', 'souk-4']],
   [/pearls kingdom/i, ['waterpark-1']],
   // 1.12: obrazy w kolejce Canvy (pojawią się same po wygenerowaniu; do tego czasu ikonka)
   [/chaos karts/i, ['karting_indoor-1']],
