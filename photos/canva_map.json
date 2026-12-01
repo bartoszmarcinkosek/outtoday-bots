@@ -323,7 +323,8 @@
     "xmas-6": "MAHcdHs6u6E",
     "xmas-7": "MAHcdVe5TQ8",
     "lm_nyuad-3": "MAHcdcPihIo",
-    "lm_coca_cola_arena_in-5": "MAHcdm6udZE"
+    "lm_coca_cola_arena_in-5": "MAHcdm6udZE",
+    "karting_indoor-1": "MAHcd1x0-1Q"
   },
   "in_app": [
     "afternoon_tea-1",
@@ -639,5 +640,5 @@
     "zipline-1",
     "zoo-1"
   ],
-  "last_at": "2026-12-01T06:07:52Z"
+  "last_at": "2026-12-01T07:07:56Z"
 }
