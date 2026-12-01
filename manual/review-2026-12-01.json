@@ -1,0 +1,111 @@
+{
+ "note": "Daily review 1.12.2026. Pending: 0 events; 18 pending deals rejected (only aggregator sources: Yalla, What's On, Best Bites, Kidzapp, @dubaidailydeals deal account; 'Listed Feb 2026' items; gingerbread workshop hidden by Tester B as not a deal) – none confirmed on a venue page. Self-approved: rejected racing barrier trials, trade-only DWTC fairs (sign/graphic, China Home Life, maternity, appliances), awards (Sharjah Fine Arts research award, Shams Award), a cocktail menu (Joyful Holidays Cocktails), generic Sharjah Museums December programme and an a-la-carte Zuma weekend lunch; Rixos Al Mairid Jan 6/7 dinners renamed as Orthodox Christmas; Arabic venue names of two Sharjah culture events translated. Readback: event 2131a036 re-rejected (reject of 30.11 not in database). Sanity: 3 expired deals rejected, 7 venue spellings unified.",
+ "reject_deal_ids": [
+  "00cfbe6e-ab79-4645-a0b0-20be9ff06298",
+  "04d4dd70-8504-4009-8b4d-01caa458e573",
+  "02a96273-3793-4b70-bcae-c2e424b3a961",
+  "b24c8c1b-fd0b-45bb-95a7-57be0e4c5938",
+  "120afc0a-0762-4d7d-8315-83c10a181a7c",
+  "b3f31e57-5129-4440-bd6f-7a8ab8d8c548",
+  "f7dcc306-982f-4d0c-9a4b-87f5da304dc4",
+  "e0f8c0db-4f01-4494-8753-c4af3121e0d7",
+  "a5d14290-7c15-4c3e-acde-7c78eedcc9e4",
+  "ec60be1e-d3c5-4de5-8702-6aa5164a8895",
+  "a741cdf1-73f6-4083-9b02-9d158c8ce8a3",
+  "47191173-732f-4378-922b-adb9522ff524",
+  "66cc6ab5-c40b-4baa-8293-8cdf76db196e",
+  "2024229b-8f8b-40d1-b58a-5c8d75ee7bf4",
+  "5adca2fa-6b10-48f4-a664-ef98935cec13",
+  "91a4f443-0d41-4688-8fb1-43fd58afbf4b",
+  "1e18ecfd-a613-48c4-a2a9-0fa81df6e624",
+  "cdca53c4-5429-4db4-8768-cdfa1a60ab7b",
+  "3292a0d3-454e-4b23-a533-fd6836e3ac1f",
+  "965811c7-823e-4ab0-80c3-54cd89a9c798",
+  "da1c1607-092f-487a-9b6a-71a5b42f712f",
+  "7ffee1c1-be2c-477b-a6bc-7532c6f50875"
+ ],
+ "reject_event_ids": [
+  "2131a036-2557-40e8-af52-dc2b510818a0",
+  "99fa37f6-1c18-4dde-91d4-b978d8ab6767",
+  "e1ed2d3a-f693-475f-946b-9f88d612d112",
+  "533b01cc-d198-4aaf-9151-daf53d9cca40",
+  "e080ea87-17b2-4489-b84e-f4147690dede",
+  "2c808067-34d6-4e8c-811d-32539e7c5622",
+  "4ee3d7c0-886e-472e-897e-8ec3550ef91e",
+  "a2be43c6-9007-42e7-862e-fe944f57bedd",
+  "201edf4f-8ab7-4cbe-8682-7fb6bae348a9",
+  "65d012b6-f493-4a2c-b99d-3d12e850d5ac",
+  "8b81f5ad-19e5-432e-8ad4-cea10456eb43",
+  "575f2aa2-bbeb-4ec1-8ae5-d151faf485e6"
+ ],
+ "update_event_ids": [
+  {
+   "id": "1b60de1f-6547-4a64-af40-d9934fe593e6",
+   "set": {
+    "title": "Orthodox Christmas Eve Dinner at Rixos Al Mairid",
+    "description": "Orthodox Christmas Eve dinner on 6 January at Rixos Al Mairid Ras Al Khaimah, part of the resort's festive season programme."
+   }
+  },
+  {
+   "id": "0358e0f6-6728-4d81-a85d-ddd2833d4703",
+   "set": {
+    "title": "Orthodox Christmas Day Brunch at Rixos Al Mairid",
+    "description": "Orthodox Christmas Day brunch on 7 January at Rixos Al Mairid Ras Al Khaimah, part of the resort's festive season programme."
+   }
+  },
+  {
+   "id": "59898f02-3d59-4f81-8b48-f23694fac762",
+   "set": {
+    "venue": "Poetry House – Sharjah"
+   }
+  },
+  {
+   "id": "9afc760b-47c9-401d-a9bf-0e48a15d0241",
+   "set": {
+    "venue": "Cultural Palace, Sharjah"
+   }
+  },
+  {
+   "id": "2b1eadee-a377-4243-862e-8ff673087a38",
+   "set": {
+    "venue": "Al Majlis, Madinat Jumeirah Mina A'Salam"
+   }
+  },
+  {
+   "id": "3d3421fc-5362-4609-aee2-eba59cd4e8a2",
+   "set": {
+    "venue": "Nuska Beach, Jumeirah Beach Hotel"
+   }
+  },
+  {
+   "id": "444782e0-b1be-44b4-ad49-56beb6f21546",
+   "set": {
+    "venue": "Akira Back, W Dubai – The Palm"
+   }
+  },
+  {
+   "id": "6a9d7e54-cde7-42e0-8063-8222042edb40",
+   "set": {
+    "venue": "Mama Zonia, Pier 7, Dubai Marina"
+   }
+  },
+  {
+   "id": "b0f80c94-f1ad-4057-af2c-bc232d5d263d",
+   "set": {
+    "venue": "Jumeirah Mina Al Salam, Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "b4885dd9-9840-46ab-ab21-eec700034c12",
+   "set": {
+    "venue": "Be Beach Dubai"
+   }
+  },
+  {
+   "id": "f86ef5e2-ea2a-4386-a8be-75f85312d587",
+   "set": {
+    "venue": "Be Beach Dubai"
+   }
+  }
+ ]
+}
