@@ -1,0 +1,8 @@
+{
+ "note": "Kontrola treści 2.12.2026 03:07 – część D: godziny startu ze stron organizatorów/sprzedawców biletów",
+ "fix_ids": [
+  {"table": "events", "id": "c8f1d210-3c15-4cb4-bd82-737000ea25dd", "set": {"start_time": "09:00", "end_time": "16:00"}},
+  {"table": "events", "id": "cc97ad19-4c9e-44df-a4af-6d274deeeeb9", "set": {"start_time": "21:30"}},
+  {"table": "events", "id": "e635c2e9-f1e5-4da0-a740-e1faf1cc509e", "set": {"start_time": "20:00"}}
+ ]
+}
