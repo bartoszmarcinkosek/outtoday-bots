@@ -1,0 +1,208 @@
+{
+ "note": "1.12.2026: rozbieżności z porównania ze źródłem (cytaty ze stron organizatorów) – poprawione ręcznie przed startem apki",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2987faab-e28c-40da-bba5-02b6c32f7d72",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7110e77e-2e83-4070-9296-3079a746f4fd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b2f5fb0-f669-450c-917f-d4a459e6f75e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9e448eb6-ae85-407e-8184-b25b66645c27",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ba0eaff-e570-4590-82e2-1fc07e3af435",
+   "set": {
+    "start_date": "2026-10-17"
+   }
+  },
+  {
+   "table": "events",
+   "id": "769ac58a-7fb0-4c88-a5a2-c4bf8265cf91",
+   "set": {
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-24"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6563311-9fa0-497c-af15-b31c71311fe1",
+   "set": {
+    "start_date": "2026-12-18",
+    "title": "Al Ain Racecourse Race Meeting (18 December)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f6f14656-ed10-40be-862b-cb68b0e2530f",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb1fbc54-78c3-47b9-bde6-13df1521e2ac",
+   "set": {
+    "start_date": "2026-12-02"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3822d197-30c4-42dd-ac9a-4ff4c3d659f5",
+   "set": {
+    "price_text": "From AED 15"
+   }
+  },
+  {
+   "table": "events",
+   "id": "87bcf94b-5974-4826-958f-72de9fd6ec42",
+   "set": {
+    "start_date": "2027-05-14",
+    "end_date": "2027-05-23"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da544776-c8ef-453b-b0ce-b33a771e93d7",
+   "set": {
+    "venue": "Emirates Palace Mandarin Oriental"
+   }
+  },
+  {
+   "table": "events",
+   "id": "163fe664-0a3f-4154-97b4-169d49e94f62",
+   "set": {
+    "start_time": "18:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "96d86049-8eed-4e93-9c2b-ce3adfe8942a",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "08996438-89c6-450d-a522-60a38401ac89",
+   "set": {
+    "area": "La Vie, JBR"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1607f729-cfd4-4c8f-ae41-d107a51e2faa",
+   "set": {
+    "hours_text": "Temporarily closed – check the official site before visiting"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c32141ca-273a-41d5-986b-894f9da02e18",
+   "set": {
+    "hours_text": "Restaurant: daily 9 AM – 7 PM"
+   }
+  },
+  {
+   "table": "places",
+   "id": "b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f",
+   "set": {
+    "area": "Al Hlaifat"
+   }
+  },
+  {
+   "table": "places",
+   "id": "907807b0-2bc6-48b2-acff-1be45a0dcdf7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "0661effa-f5cf-4b7e-81e7-c06cf1ef3a39",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f1f7ce72-18f0-4996-accf-533ef47dbcd4",
+   "set": {
+    "hours_text": "Temporarily closed – check the official site before visiting"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8dd0249b-1766-4a51-8bc1-2aeb7d747541",
+   "set": {
+    "hours_text": "Temporarily closed – check the official site before visiting"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c04bbd7b-5891-47a1-ae16-da61e0323805",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8aa7b28a-869c-4bf4-b6cf-55292c39e289",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "places",
+   "id": "eff8e443-d6e5-4502-8890-31ed829a6248",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "44b70416-be5f-4650-a37e-72f52a400568",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8a46d8f0-4864-49e1-a706-a21dc9c87b11",
+   "set": {
+    "hours_text": "Daily from sunrise to 11 AM and 6 PM to midnight"
+   }
+  }
+ ]
+}
