@@ -7,6 +7,10 @@ on:
         description: "po zbudowaniu wyślij do TestFlight (true/false)"
         type: string
         default: "true"
+      only_submit:
+        description: "nie buduj, wyślij ostatni gotowy build (true/false)"
+        type: string
+        default: "false"
 
 permissions:
   contents: write  # zapis zaszyfrowanego certyfikatu przy pierwszym uruchomieniu
@@ -73,6 +77,7 @@ jobs:
           git commit -m "iOS: zaszyfrowany certyfikat dystrybucyjny (tworzony automatycznie)"
           git pull --rebase -q && git push
       - name: Build iOS
+        if: ${{ inputs.only_submit != 'true' }}
         run: |
           node -e '
             const fs=require("fs"); const j=JSON.parse(fs.readFileSync("eas.json"));
