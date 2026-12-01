@@ -1,13 +1,8 @@
-# 1.12.2026 – listy wzorcowe cz. 2 + Cinema Space
-cs1 | https://letterboxd.com/cinemaspacead/
-cs2 | https://cinemaspace.org
-cs3 | https://manaratalsaadiyat.ae/en/seeanddo/cinemaspace/
-cs4 | https://manaratalsaadiyat.ae/en/seeanddo/weeklyschedule
-eta2 | https://www.etihadarena.ae/en/events
-shj2 | https://visitsharjah.com/en/event-calendar/
-rak2 | https://visitrasalkhaimah.com/festivals-events/
-exp2 | https://www.expocitydubai.com/en/whats-on/
-yas2 | https://www.yasisland.com/en/events?page=2
-dcal | https://www.visitdubai.com/en/whats-on/dubai-events-calendar
-nat | https://www.thenationalnews.com/arts-culture/music-stage/2026/11/10/concerts-events-uae-abu-dhabi-dubai/
-nye | https://www.visitdubai.com/en/articles/new-years-eve-in-dubai
+# 1.12.2026 – brakujące: potwierdzenie
+wc | https://dubai.platinumlist.net/event-tickets/109164/winter-city-disney-present-once-upon-a-holiday
+e88a | https://www.khaleejtimes.com/uae/sharjah-e88-outdoor-market-returns-december-17-2026
+e88b | https://www.gulftoday.ae/news/2026/09/23/jawaher-centre-announces-return-of-e88-market
+hk1 | https://www.etihadarena.ae/en/event-booking/hekayat-soutain
+hk2 | https://www.etihadarena.ae/en/events/hekayat-soutain
+dsf | https://www.visitdubai.com/en/dubai-shopping-festival-2027/signature-experiences
+nat2 | https://www.thenationalnews.com/arts-culture/music-stage/2026/11/30/concerts-events-uae-abu-dhabi-dubai/
