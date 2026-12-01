@@ -1,0 +1,7 @@
+{
+ "note": "Kontrola treści 2.12.2026 03:07 – Fairmont Ajman NYE: cena i opis wg nowej oficjalnej strony",
+ "fix_ids": [
+  {"table": "events", "id": "2e95a3a1-a439-4b42-b604-33f714b47d9c", "set": {"price_text": "Early bird from AED 899 per person; children 6–11 half price, under 6 free", "description": "New Year's Eve gala in the open-air Pearl Garden: international buffet with live cooking stations, live entertainment through the night and fireworks by the beach. Advance booking with full prepayment; elegant evening dress."}}
+ ],
+ "verified_event_ids": [{"id": "2e95a3a1-a439-4b42-b604-33f714b47d9c", "date": "2026-12-02"}, {"id": "e635c2e9-f1e5-4da0-a740-e1faf1cc509e", "date": "2026-12-02"}, {"id": "cc97ad19-4c9e-44df-a4af-6d274deeeeb9", "date": "2026-12-02"}]
+}
