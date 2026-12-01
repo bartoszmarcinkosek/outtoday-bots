@@ -4,7 +4,7 @@
 // Godziny w UTC (Dubaj = UTC+4). Klucze PLAN muszą być identyczne z wpisami w Settings → Triggers → Cron Triggers.
 const REPO = "bartoszmarcinkosek/outtoday-bots";
 const PLAN = {
-  "12 20 * * *": [                      // 00:12 Dubaj – nocne boty (5 min przed zadaniem Claude 00:17, które jest zapasem)
+  "17 20 * * *": [                      // 00:17 Dubaj – nocne boty (zadanie Claude 00:27 jest zapasem)
     ["events-bot.yml", { dry_run: "false" }],
     ["instagram.yml", { dry_run: "false", limit: "500" }],
     ["content-ai-check.yml", { recheck: "200" }],
