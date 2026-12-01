@@ -1,0 +1,6 @@
+{
+ "note": "1.12.2026 (Julka): link prowadził do strony hotelu Emirates Palace, gdzie tej łódki nie ma. Rejs prowadzi operator łodzi z Emirates Palace Marina (Gate 3, Dock C); bilety na Fever – tam jest ta oferta i cena od AED 74.25.",
+ "update_place_ids": [
+  {"id": "3339794c-db3e-47f2-b468-97e4c0882334", "set": {"official_url": "https://feverup.com/m/135772", "area": "Emirates Palace Marina"}}
+ ]
+}

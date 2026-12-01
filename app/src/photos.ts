@@ -1073,7 +1073,7 @@ function pool(item: Item): number[] {
 /** Zdjęcie dla karty albo null (wtedy karta pokazuje ikonkę). `avoid` = zdjęcie poprzedniej karty. */
 const STRICT_PLACE = new Set(['museums', 'attractions', 'parks', 'markets', 'daytrips']);
 const VENUE_PHOTO: [RegExp, string][] = [
-  [/conrad abu dhabi|etihad towers/i, 'lm_v_conrad_etihad'],
+  [/conrad abu dhabi|etihad towers(?! observation)/i, 'lm_v_conrad_etihad']  /* 1.12 Julka: taras widokowy → własne zdjęcia Etihad Towers */,
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
   [/\bthe institute\b/i, 'talk'],
   [/nyuad campus|nyu abu dhabi/i, 'lm_nyuad'],  // wydarzenia na kampusie NYUAD (1.12 – karty z ikonką)  // NYUAD Institute: wykłady i panele (1.12 – karty z ikonką)
