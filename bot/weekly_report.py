@@ -78,7 +78,7 @@ def gh_runs():
 
 def main():
     data = {}
-    for name, n in (("diag_gaps", 6000), ("diag_source_yield", 5000), ("diag_stats", 5000), ("diag_search0", 2500),
+    for name, n in (("diag_gaps", 6000), ("diag_source_found", 5000), ("diag_stats", 5000), ("diag_search0", 2500),
                     ("sanity", 3000), ("diag_costs", 2500)):
         data[name] = run(f"python3 bot/{name}.py", n)
     data["manual_7d"] = week_counts()
@@ -92,7 +92,7 @@ def main():
               "czego w danych nie ma, tego nie podawaj. Format: czysty HTML (h3, ul, li, p; bez stylów), do ~40 linii, sekcje: "
               "1) Tydzień w liczbach (odrzucone/poprawione, kontrola treści: poprawione/fałszywe/niepewne/otwarte, godziny uzupełnione, oferty porównane ze źródłem, przebiegi GitHub i ile nieudanych, koszt API jeśli jest w danych), "
               "2) Linki (liczba LK w nocnym raporcie), 3) Zdjęcia (karty z ikonką), "
-              "4) Czego brakuje (emiraty i dni bez wydarzeń z GD/GZ, puste kategorie, pokrycie list wzorcowych w porównaniu z poprzednim tygodniem, źródła które nic nie dają – do 8 nazw, najpierw te co kiedyś działały), "
+              "4) Czego brakuje (emiraty i dni bez wydarzeń z GD/GZ, puste kategorie, pokrycie list wzorcowych w porównaniu z poprzednim tygodniem, źródła z diag_source_found: ile daje nowe, ile tylko duplikaty (to w porządku – to samo wydarzenie przyszło z innego źródła), ile ma błąd/blokadę; wymień do 8 z błędem 404/403/pustą stroną, które NIE są zablokowane robots.txt (te czytamy przez Instagram)), "
               "5) Jak ludzie używają apki (otwarcia dziennie, najczęstsze zakładki, miasta, kategorie, udostępnienia, mapy, filtry, wyszukiwania bez wyników) i 1–2 praktyczne wnioski, "
               "6) Najwyżej 3 rzeczy do decyzji właściciela (tylko jeśli dane naprawdę na nie wskazują). "
               "Po raporcie dodaj dokładnie dwie sekcje oddzielone liniami: "
