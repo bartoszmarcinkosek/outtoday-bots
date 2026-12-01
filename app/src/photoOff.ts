@@ -83,4 +83,11 @@ export const PHOTO_OFF = new Set<string>([
   'a054b132-f28d-48ac-a5a0-61bcf009cd0f', // Dubai Investments Green Run 2027 - 3KM and 5KM – AI 2026-11-30: Seafront setting doesn't fit an inland business park venue like DIP (było running-1)
   '0d699ba4-f756-4c34-aa39-5b469006b364', // Aatmanaad – ragi i medytacja w ToDA, a zdjęcie festiwalu z laserami (tester A 1.12, było concert-1)
   '86f70f93-17af-412b-9583-904dc8d828f8', // Stephen Speaks Live w Miracle Garden – koncert, a zdjęcie alejki z kwiatów (tester A 1.12, było lm_miracle_garden-31)
+  '1b054777-a3d2-41fd-9eb5-463dae5f6935', // Al Ain Equestrian, Shooting & Golf Club Men's Amateur Open – AI 2026-12-01: Horse riding in the desert doesn't match a men's amateur golf open. (było horse-2)
+  '3a65fc80-0f31-47e7-a0ce-87ca5ad9b807', // Al Ain Equestrian, Shooting & Golf Club Junior Open – AI 2026-12-01: Horse racing photo for a junior golf tournament, a different kind of event. (było horse-1)
+  '4b1094c4-f8be-440c-8d73-a490e752b201', // Arabian Ranches Golf Club Ladies Open – AI 2026-12-01: Shows a man on a ladies-only golf tournament card. (było golf-1)
+  '5d508b20-bade-4c09-b06a-00a3c17a967b', // MASFOUT X Rowing Powered by Infinity Gym – AI 2026-12-01: Sunset scene for an 08:00 indoor rowing event; no rowing machines visible. (było fitness-1)
+  '6590967c-744b-4824-9994-149e117cc06b', // The Language of Love – A Vendamour Production – AI 2026-12-01: Daytime outdoor terrace, but the event is an 8pm indoor theatre show. (było lm_madinat-32)
+  '67b52fb5-62f8-4de4-87dc-ceae1f076a48', // Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open – AI 2026-12-01: Horse racing photo for a ladies' golf open; wrong activity and men shown on a ladies-only event. (było horse-1)
+  '7bf067ce-c82d-4358-9276-d46627b1a2df', // Christmas Tree Lighting at Sofitel Dubai Downtown – AI 2026-12-01: Card is an indoor hotel lobby tree lighting, but the photo shows a beach setting. (było xmas-9)
 ]);

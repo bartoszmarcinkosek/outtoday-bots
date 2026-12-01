@@ -52,3 +52,11 @@
 2026-11-30 | deal | 87f78776-fa49-4b1e-88b4-3b486c4d16a1 | Pool & Beach Pass with Breakfast – Taj Exotica The Palm | got lm_palm-30 | AI WEAK: Right area, but shows towers and marina at dusk, not a beach or pool day pass
 2026-11-30 | deal | f3c58035-304d-4c73-80cd-9a17dd27c1db | Ladies Night at Claw BBQ RAK | got lm_v_hampton_marjan-30 | AI WEAK: Shows a beach rather than the BBQ restaurant or its ladies night setting.
 2026-11-30 | event | a054b132-f28d-48ac-a5a0-61bcf009cd0f | Dubai Investments Green Run 2027 - 3KM and 5KM | got running-1 | AI: Seafront setting doesn't fit an inland business park venue like DIP
+2026-12-01 | event | 167cf99d-32e9-4fa1-bc9e-b913061697ad | Ras Al Khaimah Seniors Open (Mixed) - Al Hamra Golf Club | got lm_p_al_hamra_golf-2 | AI WEAK: Shows Al Hamra waterfront housing, not the golf course or club grounds
+2026-12-01 | event | 1b054777-a3d2-41fd-9eb5-463dae5f6935 | Al Ain Equestrian, Shooting & Golf Club Men's Amateur Open | got horse-2 | AI: Horse riding in the desert doesn't match a men's amateur golf open.
+2026-12-01 | event | 3a65fc80-0f31-47e7-a0ce-87ca5ad9b807 | Al Ain Equestrian, Shooting & Golf Club Junior Open | got horse-1 | AI: Horse racing photo for a junior golf tournament, a different kind of event.
+2026-12-01 | event | 4b1094c4-f8be-440c-8d73-a490e752b201 | Arabian Ranches Golf Club Ladies Open | got golf-1 | AI: Shows a man on a ladies-only golf tournament card.
+2026-12-01 | event | 5d508b20-bade-4c09-b06a-00a3c17a967b | MASFOUT X Rowing Powered by Infinity Gym | got fitness-1 | AI: Sunset scene for an 08:00 indoor rowing event; no rowing machines visible.
+2026-12-01 | event | 6590967c-744b-4824-9994-149e117cc06b | The Language of Love – A Vendamour Production | got lm_madinat-32 | AI: Daytime outdoor terrace, but the event is an 8pm indoor theatre show.
+2026-12-01 | event | 67b52fb5-62f8-4de4-87dc-ceae1f076a48 | Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open | got horse-1 | AI: Horse racing photo for a ladies' golf open; wrong activity and men shown on a ladies-only event.
+2026-12-01 | event | 7bf067ce-c82d-4358-9276-d46627b1a2df | Christmas Tree Lighting at Sofitel Dubai Downtown | got xmas-9 | AI: Card is an indoor hotel lobby tree lighting, but the photo shows a beach setting.
