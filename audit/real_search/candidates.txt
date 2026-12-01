@@ -1,46 +1,37 @@
-RS|lm_p_mina_markets|0|File:FishMarketAbuDhabi.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/FishMarketAbuDhabi.jpg/1920px-FishMarketAbuDhabi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2015x2194|CC BY-SA 4.0|Matciti
-RS|lm_p_mina_markets|1|File:Reflections - the beauty of Abu Dhabi 06.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Reflections_-_the_beauty_of_Abu_Dhabi_06.jpg/1920px-Reflections_-_the_beauty_of_Abu_Dhabi_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4032x3024|CC BY-SA 4.0|Jaga1971
-RS|lm_p_mina_markets|found 2
-RS|lm_p_mina_markets2|0|File:Dubai (Deira)- Fish Market - 14280857090.jpg|https://upload.wikimedia.org/wikipedia/commons/6/64/Dubai_%28Deira%29-_Fish_Market_-_14280857090.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1024x683|CC BY 2.0|Dr. Norbert Heidenbluth
-RS|lm_p_mina_markets2|1|File:Deira Fish market,Dubai.jpg|https://upload.wikimedia.org/wikipedia/commons/6/64/Deira_Fish_market%2CDubai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1024x575|CC BY-SA 3.0|Vicharam
-RS|lm_p_mina_markets2|2|File:Dubai (Deira)- Fish Market.jpg|https://upload.wikimedia.org/wikipedia/commons/d/d4/Dubai_%28Deira%29-_Fish_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1024x683|CC BY 2.0|Dr. Norbert Heidenbluth
-RS|lm_p_mina_markets2|3|File:Fish Section WATERFRONT MARKET.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Fish_Section_WATERFRONT_MARKET.jpg/1920px-Fish_Section_WATERFRONT_MARKET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6720x4480|CC BY-SA 4.0|Ithra Dubai
-RS|lm_p_mina_markets2|4|File:Fish 2 WATERFRONT MARKET.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Fish_2_WATERFRONT_MARKET.jpg/1920px-Fish_2_WATERFRONT_MARKET.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|6720x4480|CC BY-SA 4.0|Ithra Dubai
-RS|lm_p_mina_markets2|5|File:Deira Fish Market (3881144422).jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Deira_Fish_Market_%283881144422%29.jpg/1920px-Deira_Fish_Market_%283881144422%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4187x2780|CC BY-SA 2.0|Liji Jinaraj from San Francisco, USA
-RS|lm_p_mina_markets2|6|Unsplash: Handmade crafts and jewelry displayed at a market stall|unsplash:47GzC7B51d8|6016x4016|Unsplash License|Habib Beaini (https://unsplash.com/@hbeaini)
-RS|lm_p_mina_markets2|7|Unsplash: a blue truck parked in front of a building|unsplash:EVtFPwebHOo|6336x7920|Unsplash License|untldshots (https://unsplash.com/@rajabbarack)
-RS|lm_p_mina_markets2|8|Unsplash: a man sitting on a bench next to a pile of luggage|unsplash:DnRvhVysXvo|3264x4896|Unsplash License|Daniel Zacatenco (https://unsplash.com/@danielzacatenco)
-RS|lm_p_mina_markets2|9|Unsplash: a sign that says dubai marina with a dolphin statue in front of it|unsplash:rb9L3zvw_-U|6000x4000|Unsplash License|Katalin Salles (https://unsplash.com/@katalinsalles)
-RS|lm_p_mina_markets2|10|Unsplash: Modern city skyline across a wide blue bay|unsplash:Au_W5O2Cx4Y|6654x4436|Unsplash License|Dohyuk You (https://unsplash.com/@okdohyuk)
-RS|lm_p_mina_markets2|11|Unsplash: a boat is docked in a harbor with a city in the background|unsplash:g2kQ3kbfRrc|6000x4000|Unsplash License|Tabreez (https://unsplash.com/@tabreezzzzz)
-RS|lm_p_mina_markets2|12|Openverse/wikimedia: Deira Fish market,Dubai|https://upload.wikimedia.org/wikipedia/commons/6/64/Deira_Fish_market%2CDubai.jpg|1024x575|CC BY-SA 3.0|Vicharam (https://commons.wikimedia.org/w/index.php?curid=16889077)
-RS|lm_p_mina_markets2|13|Openverse/wikimedia: Renovated Margao Fish Market|https://upload.wikimedia.org/wikipedia/commons/5/56/Renovated_Margao_Fish_Market.jpg|1920x1080|CC BY-SA 2.0|Joegoauk Goa (https://commons.wikimedia.org/w/index.php?curid=135684915)
-RS|lm_p_mina_markets2|14|Openverse/wikimedia: Watermelon 1|https://upload.wikimedia.org/wikipedia/commons/3/31/Watermelon_1.jpg|1024x575|CC BY-SA 3.0|Vicharam (https://commons.wikimedia.org/w/index.php?curid=16889065)
-RS|lm_p_mina_markets2|15|Openverse/wikimedia: Dubai Fish Market 01|https://upload.wikimedia.org/wikipedia/commons/a/a7/Dubai_Fish_Market_01.jpg|4272x2856|CC BY-SA 3.0|Frank Schulenburg (https://commons.wikimedia.org/w/index.php?curid=22087440)
-RS|lm_p_mina_markets2|16|Openverse/wikimedia: Fish in basket|https://upload.wikimedia.org/wikipedia/commons/f/f8/Fish_in_basket.jpg|1350x900|CC BY-SA 4.0|Firoze Edassery (https://commons.wikimedia.org/w/index.php?curid=115225368)
-RS|lm_p_mina_markets2|found 17
-RS|lm_p_carpet_souk|0|File:Carpet shops - Fez Souks - Morocco (16658410058).jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Carpet_shops_-_Fez_Souks_-_Morocco_%2816658410058%29.jpg/1920px-Carpet_shops_-_Fez_Souks_-_Morocco_%2816658410058%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|4608x3456|CC BY 2.0|Esin Üstün from Istanbul, Turkey
-RS|lm_p_carpet_souk|1|File:Kerwen 09.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Kerwen_09.jpg/1920px-Kerwen_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5184x3456|CC BY-SA 4.0|Hommi2020
-RS|lm_p_carpet_souk|2|Unsplash: person in blue denim jeans standing on white blue and red area rug|unsplash:gB9hryu1q40|3010x2007|Unsplash License|Sina Saadatmand (https://unsplash.com/@sinasaadatmand)
-RS|lm_p_carpet_souk|3|Unsplash: red white and black tribal textile|unsplash:XB93BUnJtqA|5920x4000|Unsplash License|Robert Levonyan (https://unsplash.com/@robertlevonyan)
-RS|lm_p_carpet_souk|4|Unsplash: A pile of colorful rugs sitting on top of a wooden table|unsplash:24-buXr_1TE|3779x5848|Unsplash License|Mina Rad (https://unsplash.com/@miinrad)
-RS|lm_p_carpet_souk|5|Unsplash: a pile of rugs stacked on top of each other|unsplash:bwQ3V5pJe3g|3501x6223|Unsplash License|Amir Tohi (https://unsplash.com/@tohistudio)
-RS|lm_p_carpet_souk|6|Unsplash: Carpets are displayed in front of an ancient building|unsplash:iMMHXtry5dQ|4716x3372|Unsplash License|Tim Broadbent (https://unsplash.com/@timbrofrance)
-RS|lm_p_carpet_souk|7|Unsplash: a display of rugs and rugs in a store|unsplash:weK2JThjVH4|3368x6000|Unsplash License|Aslı Yaren Peker Kaya (https://unsplash.com/@asliyarenpekerkaya)
-RS|lm_p_carpet_souk|8|Openverse/wikimedia: Carpet shops - Fez Souks - Morocco (16658410058)|https://upload.wikimedia.org/wikipedia/commons/8/82/Carpet_shops_-_Fez_Souks_-_Morocco_%2816658410058%29.jpg|4608x3456|CC BY 2.0|Esin Üstün from Istanbul, Turkey (https://commons.wikimedia.org/w/index.php?curid=93786959)
-RS|lm_p_carpet_souk|found 9
-RS|lm_souk_real|0|File:Dubai Gold Souk on 31 May 2007 Pict 1.jpg|https://upload.wikimedia.org/wikipedia/commons/4/43/Dubai_Gold_Souk_on_31_May_2007_Pict_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1210x742|CC BY-SA 3.0|Imre Solt
-RS|lm_souk_real|1|File:Dubai Spice Souk 2.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Dubai_Spice_Souk_2.jpg/1920px-Dubai_Spice_Souk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3468x4624|CC BY-SA 4.0|Asd akhilesh
-RS|lm_souk_real|2|File:Dubai Gold Souk-Dubai UAE-Andres Larin.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Dubai_Gold_Souk-Dubai_UAE-Andres_Larin.jpg/1920px-Dubai_Gold_Souk-Dubai_UAE-Andres_Larin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3000x4000|CC BY-SA 4.0|Saaremees
-RS|lm_souk_real|3|File:Dubai Gold Souk (1).jpg|https://upload.wikimedia.org/wikipedia/commons/7/75/Dubai_Gold_Souk_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1392x960|CC BY-SA 3.0|Benutzer:Ug7t / Ug7t at German Wikipedia
-RS|lm_souk_real|4|File:Dubai Gold Souk Ring-Dubai UAE-Andres Larin'.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Dubai_Gold_Souk_Ring-Dubai_UAE-Andres_Larin%27.jpg/1920px-Dubai_Gold_Souk_Ring-Dubai_UAE-Andres_Larin%27.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3000x4000|CC BY-SA 4.0|Saaremees
-RS|lm_souk_real|5|File:The Gold Souk - Dubai - 2000 - panoramio.jpg|https://upload.wikimedia.org/wikipedia/commons/6/63/The_Gold_Souk_-_Dubai_-_2000_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1760x1145|CC BY 3.0|Jens Cederskjold
-RS|lm_souk_real|6|Unsplash: a bridge over a body of water with a building in the background|unsplash:2wjixcFp6ko|5326x6658|Unsplash License|Alim (https://unsplash.com/@apyfz)
-RS|lm_souk_real|7|Unsplash: a store filled with lots of different types of spices|unsplash:RQM1Y1UfCEM|4160x6240|Unsplash License|Rumman Amin (https://unsplash.com/@rumanamin)
-RS|lm_souk_real|8|Unsplash: a large sculpture in the middle of a city|unsplash:R2ujk2RgzgQ|3420x2796|Unsplash License|Rodrigo Castro (https://unsplash.com/@rcastro40)
-RS|lm_souk_real|9|Unsplash: a tall building sitting next to a body of water|unsplash:1WZYZiIwJVg|4000x6000|Unsplash License|Katalin Salles (https://unsplash.com/@katalinsalles)
-RS|lm_souk_real|10|Unsplash: a variety of spices are displayed in baskets|unsplash:l8RnGaOhImE|6000x4000|Unsplash License|Arjun Radeesh (https://unsplash.com/@aj_clicks)
-RS|lm_souk_real|11|Unsplash: People walk through a busy marketplace with stalls|unsplash:dFGPY1Om2PU|3132x5515|Unsplash License|Guillaume deguilhem (https://unsplash.com/@guillaume28017)
-RS|lm_souk_real|12|Openverse/wikimedia: Dubai Souk Al Kabir|https://upload.wikimedia.org/wikipedia/commons/2/21/Dubai_Souk_Al_Kabir.jpg|1024x768|CC BY-SA 4.0|AreJay (https://commons.wikimedia.org/w/index.php?curid=3622073)
-RS|lm_souk_real|13|Openverse/wikimedia: File:Bur Dubai Souk Cushions.jpg|https://upload.wikimedia.org/wikipedia/commons/1/1d/Bur_Dubai_Souk_Cushions.jpg|1536x2048|CC BY-SA 4.0|Clémence Jacqueri (https://commons.wikimedia.org/w/index.php?curid=68375872)
-RS|lm_souk_real|found 14
+RS|lm_p_kuwaiti_souq|0|Unsplash: Traditional mud brick architecture with a tall tower reflected in a gr|unsplash:kUANvJwGN4M|7360x4912|Unsplash License|Abdulrhman Alkhnaifer (https://unsplash.com/@alkhnaifer1991)
+RS|lm_p_kuwaiti_souq|1|Unsplash: Ancient desert fort illuminated by golden sunset light|unsplash:E-RG2f9IinQ|4000x4000|Unsplash License|Hussam Alshrif (https://unsplash.com/@tmazuj)
+RS|lm_p_kuwaiti_souq|2|Unsplash: sand dune and mountain scenery|unsplash:7vOpzRF33Zo|3264x2448|Unsplash License|Rabah Al Shammary (https://unsplash.com/@rabah_shammary)
+RS|lm_p_kuwaiti_souq|3|Unsplash: woman in white dress standing beside camel on desert during daytime|unsplash:CcMBS9CtPhw|5760x3840|Unsplash License|Godwin Bephin (https://unsplash.com/@godwin_2913)
+RS|lm_p_kuwaiti_souq|4|Unsplash: white concrete building near body of water during daytime|unsplash:dkvb29kDXfw|7952x4472|Unsplash License|Naveed Anjum (https://unsplash.com/@bynaveedanjum)
+RS|lm_p_kuwaiti_souq|5|Unsplash: an aerial view of a body of water|unsplash:qq4i_0HkeOU|4500x3212|Unsplash License|Visit Qatar (https://unsplash.com/@visitqatar)
+RS|lm_p_kuwaiti_souq|found 6
+RS|lm_p_souk_sharq|found 0
+RS|lm_p_souk_qaryat_al_beri|0|Unsplash: Entrance to a resort with palm trees|unsplash:wQronFjzrbo|2268x4032|Unsplash License|Salman Sidheek (https://unsplash.com/@salman_sidheek)
+RS|lm_p_souk_qaryat_al_beri|1|Unsplash: a building with towers and domes at night|unsplash:PhdSZ-pa6t0|5698x8548|Unsplash License|Spiffy Ports (https://unsplash.com/@spiffyports)
+RS|lm_p_souk_qaryat_al_beri|2|Unsplash: the sun is setting over a large city|unsplash:i5IMZsq9om0|5618x3745|Unsplash License|Damir (https://unsplash.com/@dacha_31)
+RS|lm_p_souk_qaryat_al_beri|3|Unsplash: aerial view of city buildings during daytime|unsplash:cav0TgMvyKo|3508x4961|Unsplash License|Manish Tulaskar (https://unsplash.com/@manish_tulaskar)
+RS|lm_p_souk_qaryat_al_beri|4|Unsplash: white and green boat on sea near city buildings during daytime|unsplash:rRsYoTYGRx4|5184x3456|Unsplash License|Anshul Hari (https://unsplash.com/@anshul_hari)
+RS|lm_p_souk_qaryat_al_beri|5|Unsplash: a large white building with a clock tower in the middle of it|unsplash:LWSQebv_bIo|3765x5274|Unsplash License|Alexander Psiuk (https://unsplash.com/@alexdeloy)
+RS|lm_p_souk_qaryat_al_beri|found 6
+RS|lm_p_souq_al_qattara|found 0
+RS|lm_p_old_souk_ad|found 0
+RS|lm_p_souq_al_kabeer|0|File:Bur Dubai Souk Cushions.jpg|https://upload.wikimedia.org/wikipedia/commons/1/1d/Bur_Dubai_Souk_Cushions.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1536x2048|CC BY-SA 4.0|Clémence Jacqueri
+RS|lm_p_souq_al_kabeer|1|File:Souk @ Bur Dubai (15267002553).jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Souk_%40_Bur_Dubai_%2815267002553%29.jpg/1920px-Souk_%40_Bur_Dubai_%2815267002553%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2976x3968|CC BY 2.0|Guilhem Vellut from Annecy, France
+RS|lm_p_souq_al_kabeer|2|File:Bur Dubai Souk.jpg|https://upload.wikimedia.org/wikipedia/commons/f/fc/Bur_Dubai_Souk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1536x2048|CC BY-SA 4.0|Clémence Jacqueri
+RS|lm_p_souq_al_kabeer|3|File:Dubai Textile Souk Sikka (Alleyway).jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Dubai_Textile_Souk_Sikka_%28Alleyway%29.jpg/1920px-Dubai_Textile_Souk_Sikka_%28Alleyway%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3840x2503|CC BY 2.0|Chris Waits
+RS|lm_p_souq_al_kabeer|4|File:One of the shops on the Textile Souk in Bur Dubai.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/One_of_the_shops_on_the_Textile_Souk_in_Bur_Dubai.jpg/1920px-One_of_the_shops_on_the_Textile_Souk_in_Bur_Dubai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|5472x3648|CC BY-SA 4.0|Iwona Rege
+RS|lm_p_souq_al_kabeer|5|File:Covered souks in Bur Dubai (5374108812).jpg|https://upload.wikimedia.org/wikipedia/commons/b/bd/Covered_souks_in_Bur_Dubai_%285374108812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled|1365x2048|CC BY 2.0|McKay Savage from London, UK
+RS|lm_p_souq_al_kabeer|6|Unsplash: A crowded boat sails on a body of water|unsplash:D5oGCe-60ec|6240x4160|Unsplash License|Afif Ramdhasuma (https://unsplash.com/@javaistan)
+RS|lm_p_souq_al_kabeer|found 7
+RS|lm_p_souq_dhaid|found 0
+RS|lm_p_fili_souq|found 0
+RS|lm_p_souq_zafarana|0|Unsplash: A large group of people standing in the desert|unsplash:Eiz9SvkIpi4|4896x3264|Unsplash License|Tasha Khalid (https://unsplash.com/@tashakhalid)
+RS|lm_p_souq_zafarana|1|Unsplash: people walking outside a dome mosque building|unsplash:YLdYVzHopto|2212x2948|Unsplash License|Ayse Bek (https://unsplash.com/@aysbektr)
+RS|lm_p_souq_zafarana|2|Unsplash: a man wearing a white and black outfit|unsplash:WkXjx_MQH9A|3703x5554|Unsplash License|Mouaadh Tobok (https://unsplash.com/@moaztobok)
+RS|lm_p_souq_zafarana|3|Unsplash: a man wearing a white and black outfit|unsplash:Yoa7OYW4Fr8|3703x5554|Unsplash License|Mouaadh Tobok (https://unsplash.com/@moaztobok)
+RS|lm_p_souq_zafarana|4|Unsplash: a book with arabic writing on it|unsplash:L14MxwGoG-s|3376x6000|Unsplash License|Madrosah Sunnah (https://unsplash.com/@26_ms)
+RS|lm_p_souq_zafarana|5|Unsplash: A young man standing in front of a mosque entrance|unsplash:BDLdbhJYvNQ|3024x4032|Unsplash License|MOHAMMAD AL JANNAT RAKIN (https://unsplash.com/@aljannatrakin)
+RS|lm_p_souq_zafarana|found 6
+RS|lm_p_al_ain_souk|0|File:Al Ain Camel Souk 青空らくだ市場 - panoramio.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Al_Ain_Camel_Souk_%E9%9D%92%E7%A9%BA%E3%82%89%E3%81%8F%E3%81%A0%E5%B8%82%E5%A0%B4_-_panoramio.jpg/1920px-Al_Ain_Camel_Souk_%E9%9D%92%E7%A9%BA%E3%82%89%E3%81%8F%E3%81%A0%E5%B8%82%E5%A0%B4_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|2657x1999|CC BY-SA 3.0|ykeiko
+RS|lm_p_al_ain_souk|1|File:Al Ain Camel Souk アルアインらくだ市 - panoramio.jpg|https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Al_Ain_Camel_Souk_%E3%82%A2%E3%83%AB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%89%E3%81%8F%E3%81%A0%E5%B8%82_-_panoramio.jpg/1920px-Al_Ain_Camel_Souk_%E3%82%A2%E3%83%AB%E3%82%A2%E3%82%A4%E3%83%B3%E3%82%89%E3%81%8F%E3%81%A0%E5%B8%82_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail|3264x2448|CC BY-SA 3.0|ykeiko
+RS|lm_p_al_ain_souk|found 2
