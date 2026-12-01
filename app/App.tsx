@@ -276,6 +276,7 @@ function Main({ fresh }: { fresh: boolean }) {
       const adding = !prev.includes(key);
       const it = adding ? all.find((i) => i.key === key) : undefined;
       if (adding) count('item', `fav:${it ? `${it.kind}:${it.catKey ?? ''}` : key.split(':')[0]}`, city);
+      if (adding) count('item', `favid:${key}`); // 1.12.2026: bot duplikatów zostawia wpis, który ludzie zapisali
       const next = prev.includes(key) ? prev.filter((k) => k !== key) : [...prev, key];
       AsyncStorage.setItem(FAVS_KEY, JSON.stringify(next)).catch(() => undefined);
       return next;
@@ -502,8 +503,16 @@ function Main({ fresh }: { fresh: boolean }) {
     // karty „Tonight for you”: dzisiejsze jednodniowe wydarzenia, które jeszcze się nie zaczęły (najpierw wybrane zainteresowania)
     const tonightFor = (c: string, ints: string[]) => {
       const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-      const ev = rankToday(sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === today && !endedToday(i, now)
+      let ev = rankToday(sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === today && !endedToday(i, now)
         && (!i.event.start_time || i.event.start_time.slice(0, 5) >= hm || !!i.event.end_date)), 'default'), now);
+      // 1.12.2026: późnym wieczorem (mniej niż 3 karty na dziś) – jutrzejsze wydarzenia
+      const withPh = ev.filter((i) => photoFor(i) !== null).length;
+      if (withPh === 0 || (now.getHours() >= 20 && withPh < 3)) {
+        const t = new Date(now); t.setDate(t.getDate() + 1);
+        const tm = todayIso(t);
+        const next = sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === tm), 'default');
+        if (next.filter((i) => photoFor(i) !== null).length > withPh) ev = next;
+      }
       const liked = (i: Item) => (ints.includes(i.catKey) ? 0 : 1);
       // 1.12.2026 (Bartosz): karta bez zdjęcia i bez godziny wygląda pusto – najpierw jednodniowe z godziną, bez zdjęcia wcale
       const timed = (i: Item) => (i.event!.start_time && !i.event!.end_date ? 0 : 1);

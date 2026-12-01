@@ -115,8 +115,16 @@ if not os.environ.get("DRY"):
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     table_of = {"event": "events", "place": "places", "deal": "deals"}
     pool = {("event", r["id"]): r for r in ev} | {("place", r["id"]): r for r in pl} | {("deal", r["id"]): r for r in dl}
+    # 1.12.2026: najpierw wpis zapisany przez ludzi w ulubionych (app_stats item=favid:<kind>:<id>), potem najpełniejszy
+    favn = {}
+    try:
+        for r in db.get("app_stats", {"select": "value", "name": "eq.item", "value": "like.favid:*", "limit": "50000"}):
+            favn[r["value"][6:]] = favn.get(r["value"][6:], 0) + 1
+    except Exception as e:
+        print("L|favid niedostępne:", e)
     for d in dupes:
-        rows = sorted((pool[(d["kind"], i)] for i in d["ids"]), key=lambda r: -sum(1 for v in r.values() if v))
+        rows = sorted((pool[(d["kind"], i)] for i in d["ids"]),
+                      key=lambda r: (-favn.get(f"{d['kind']}:{r['id']}", 0), -sum(1 for v in r.values() if v)))
         for r in rows[1:]:
             db.update(table_of[d["kind"]], {"id": r["id"]}, {"status": "rejected"})
             fixed.append(f"duplikat usunięty: {d['title']}")

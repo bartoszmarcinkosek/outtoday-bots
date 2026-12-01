@@ -7,7 +7,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { Item } from './logic';
+import { Item, todayIso } from './logic';
 import { photoFor, photoSource } from './photos';
 import { PHOTO_FILES } from './photos.gen';
 import { colors } from './theme';
@@ -31,8 +31,11 @@ const TILES: [string, string, string, string][] = [
   ['sport', 'Sport', 'Runs, matches, races', 'sport'],
   ['festivals', 'Festivals', 'Celebrations, fireworks', 'droneshow'],
 ];
+// 1.12.2026: najpierw zdjęcie z paczki apki (działa od razu, bez sieci), dopiero potem z serwera
 const img = (key: string) => {
-  const f = (PHOTO_FILES as Record<string, number[]>)[key]?.[0];
+  const fs = (PHOTO_FILES as Record<string, number[]>)[key] ?? [];
+  const local = fs.find((f) => typeof photoSource(f, false) === 'number');
+  const f = local ?? fs[0];
   return f ? photoSource(f, true) : undefined;
 };
 
@@ -291,7 +294,10 @@ function Tonight(p: { city: string; cards: Item[]; onEnd: (saved: string[]) => v
   const yes = pos.x.interpolate({ inputRange: [0, 100], outputRange: [0, 1], extrapolate: 'clamp' });
   const no = pos.x.interpolate({ inputRange: [-100, 0], outputRange: [1, 0], extrapolate: 'clamp' });
   const nextScale = pos.x.interpolate({ inputRange: [-200, 0, 200], outputRange: [1, 0.94, 1], extrapolate: 'clamp' });
-  const day = new Date().toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+  // po wieczornych wydarzeniach App podaje jutrzejsze – wtedy „Tomorrow for you”
+  const tmrw = !!p.cards[0]?.event && p.cards[0].event.start_date > todayIso();
+  const d = new Date(); if (tmrw) d.setDate(d.getDate() + 1);
+  const day = d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
   const card = (it: Item, top: boolean) => {
     const ph = photoFor(it);
     const when = [fmtTime(it.event?.start_time ?? null) ?? 'Today', it.event?.venue].filter(Boolean).join(' · ');
@@ -314,7 +320,7 @@ function Tonight(p: { city: string; cards: Item[]; onEnd: (saved: string[]) => v
     <SafeAreaView style={{ flex: 1, paddingHorizontal: 20 }} edges={['top', 'bottom']}>
       <Pop><Text style={[st.muted, { marginTop: 10 }]}>{day} · {p.city}</Text></Pop>
       <View style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
-        <Pop delay={60}><Text style={st.h2}>Tonight for you</Text></Pop>
+        <Pop delay={60}><Text style={st.h2}>{tmrw ? 'Tomorrow for you' : 'Tonight for you'}</Text></Pop>
         <Text style={st.muted}>{Math.min(i + 1, p.cards.length)} / {p.cards.length}</Text>
       </View>
       <View style={{ flex: 1, marginVertical: 14 }}>
@@ -365,7 +371,7 @@ function Done(p: { saved: string[]; cards: Item[]; onEnd: () => void }) {
       <Pop delay={400}><Text style={[st.h2, { textAlign: 'center', marginTop: 20 }]}>You're all set</Text></Pop>
       <Pop delay={500}>
         <Text style={[st.muted, { textAlign: 'center', paddingHorizontal: 30 }]}>
-          {n ? `${n} saved for tonight. Find them under the heart.` : 'Your feed is tuned. Here is today.'}
+          {n ? `${n} saved. Find them under the heart.` : 'Your feed is tuned. Here is today.'}
         </Text>
       </Pop>
       <Pop delay={600} style={{ flexDirection: 'row', marginTop: 14 }}>
