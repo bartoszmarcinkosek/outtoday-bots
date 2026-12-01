@@ -1,0 +1,23 @@
+{
+ "note": "1.12.2026: kontrola całej bazy (diag_qa_all). Duplikaty: Youssou N'Dour 7.12 ×2 (zostaje karta organizatora NYUAD) + karta z błędną datą 19.12; Paul Smith ×2 (zostaje Etihad Arena, godzina ze strony biletów); Candlelight Coldplay vs Imagine Dragons 20.02 ×2; oczekujące karty z datą innej pozycji (ten sam bilet): Mission Elf 18.12, Miscast Musicals 9.01, Alone in the Universe 17.12, Comedy Line Up 26.03, Ziad Rahbani 18.12. Oferty potwierdzone tylko na portalach – ukryte do potwierdzenia u lokalu.",
+ "reject_event_ids": [
+  "2cef77c6-81f4-46bf-8ac1-f58ded178f56",
+  "4afedddb-ee60-4d44-90c4-fb4c57bf44bf",
+  "ba2f7ce1-d6bf-432e-9fd1-bf02bb67eaeb",
+  "a9062935-3045-401e-b94d-ce29398f5e4f",
+  "15ee0f54-3499-477f-a34d-caff163f409e",
+  "df609c20-0ff2-4c5d-93e8-469ad592feb0",
+  "97d4559c-0a61-444e-9371-183ffd1fee68",
+  "5192eed3-1d12-4096-81ed-0c3e9e0b2a88",
+  "08f3af56-0bb9-4b3b-ac9d-c1997a8c0b8c"
+ ],
+ "update_event_ids": [
+  {"id": "57ee4466-fa75-4874-80f2-7969724f504e", "set": {"start_time": "21:30"}}
+ ],
+ "hide_deal_ids": [
+  "05402ca0-06f2-4afa-a4ba-1a9ece5bdaf6", "209f6e8a-b4a3-4871-8ae9-c9e758b79f6b", "262003f0-d074-4b4e-a358-e49d116bfa04",
+  "2876eedc-fb38-4b05-b299-34ca0648c19d", "477d6ab2-1de3-405d-8121-6d5a30412f8b", "4e47ebc5-94c4-4b2f-a8c6-3e948bdfdae3",
+  "683d6e6f-8a56-425b-8f9f-95c1f3fd60cd", "8c6c74fc-bf18-40d3-9bc8-5cf840ea0f56", "a5760f0c-f8fa-401b-abce-6bffb6ed0acc",
+  "b3321c50-15a3-4a6f-a0bf-cc78960a7e00", "d678bd9f-d6d3-4e77-89d7-4e28c2669df9", "e91eb6af-d2f1-4e22-a14c-6adf1890097f"
+ ]
+}
