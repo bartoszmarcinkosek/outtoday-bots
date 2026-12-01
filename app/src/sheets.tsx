@@ -99,27 +99,28 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
           <Ionicons name="chevron-forward" size={24} color={colors.text} />
         </Pressable>
       </View>
-      <View style={styles.calGrid}>
-        {['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((d) => (
-          <Text key={d} style={[styles.calCell, styles.calDow]}>{d}</Text>
-        ))}
-        {cells.map((iso, i) => {
-          const past = !!iso && iso < today;
-          const sel = !!iso && iso === props.selected;
-          return (
-            <Pressable key={i} style={styles.calCell} disabled={!iso || past}
-              onPress={() => { if (iso) { props.onPick(iso); props.onClose(); } }}>
-              {!!iso && (
-                <View style={[styles.calDay, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
-                  <Text style={{ color: sel ? colors.bg : past ? colors.border : colors.text, fontWeight: sel ? '700' : '400' }}>
-                    {Number(iso.slice(8))}
-                  </Text>
-                </View>
-              )}
-            </Pressable>
-          );
-        })}
-      </View>
+      {/* 1.12.2026: każdy tydzień to osobny wiersz (szerokość w % zawijała się na Androidzie po 6 dniach i dni tygodnia się przesuwały) */}
+      {[['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] as (string | null)[], ...Array.from({ length: cells.length / 7 }, (_, w) => cells.slice(w * 7, w * 7 + 7))].map((row, w) => (
+        <View key={w} style={styles.calRow}>
+          {row.map((iso, i) => {
+            if (w === 0) return <Text key={i} style={[styles.calCell, styles.calDow]} numberOfLines={1}>{iso}</Text>;
+            const past = !!iso && iso < today;
+            const sel = !!iso && iso === props.selected;
+            return (
+              <Pressable key={i} style={styles.calCell} disabled={!iso || past}
+                onPress={() => { if (iso) { props.onPick(iso); props.onClose(); } }}>
+                {!!iso && (
+                  <View style={[styles.calDay, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
+                    <Text style={{ color: sel ? colors.bg : past ? colors.border : colors.text, fontWeight: sel ? '700' : '400' }}>
+                      {Number(iso.slice(8))}
+                    </Text>
+                  </View>
+                )}
+              </Pressable>
+            );
+          })}
+        </View>
+      ))}
     </Sheet>
   );
 }
@@ -334,8 +335,8 @@ const styles = StyleSheet.create({
   bigText: { color: colors.bg, fontSize: 16, fontWeight: '700' },
   calHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 },
   calTitle: { color: colors.text, fontSize: 17, fontWeight: '700' },
-  calGrid: { flexDirection: 'row', flexWrap: 'wrap' },
-  calCell: { width: `${100 / 7}%`, height: 44, alignItems: 'center', justifyContent: 'center', textAlign: 'center' },
+  calRow: { flexDirection: 'row' },
+  calCell: { flex: 1, height: 44, alignItems: 'center', justifyContent: 'center', textAlign: 'center' },
   calDow: { color: colors.muted, fontSize: 12, height: 26, textAlignVertical: 'center' },
   calDay: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
   calToday: { borderWidth: 1, borderColor: colors.primary },
