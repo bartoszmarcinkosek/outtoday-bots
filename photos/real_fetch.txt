@@ -13,4 +13,3 @@
 # 30.11 partia 18 (okno APKA 4) – zamiast czekania na Canvę
 # 30.11 partia 19 – nowe miejsca z list urzędów turystyki (obejrzane na arkuszach audit/real_search)
 # 1.12 – Mina Zayed markets (zgłoszenie Julki: poprzednie zdjęcie wyglądało na AI)
-fishmarket-1 | https://upload.wikimedia.org/wikipedia/commons/7/7c/FishMarketAbuDhabi.jpg | Matciti, CC BY-SA 4.0, Wikimedia Commons | center
