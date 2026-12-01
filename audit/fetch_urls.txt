@@ -1,1 +1,2 @@
-vd | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/eid-al-etihad-al-khawaneej-last-exit
+am | https://www.airmaniax.com/
+am2 | https://airmaniax.com/locations/yas-mall/
