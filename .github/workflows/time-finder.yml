@@ -3,8 +3,7 @@ name: Time finder (godziny wydarzeń)
 # Szuka godzin startu dla wydarzeń bez godziny (organizator / miejsce / sprzedawca biletów; godzina sprawdzona na stronie).
 # Zgoda Bartosza 1.12.2026: jednorazowo ok. 5 USD, potem co noc tylko nowe (ok. 0,20 USD).
 on:
-  schedule:
-    - cron: "45 23 * * *"     # 03:45 Dubaj – nowe wydarzenia z nocnych botów
+  # 1.12.2026: próba 18 wydarzeń = 1 godzina (0,94 USD) – za drogo na noc; tylko ręcznie (bez harmonogramu)
   workflow_dispatch:
     inputs:
       limit:
