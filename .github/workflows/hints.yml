@@ -1,6 +1,8 @@
 name: Hints (Cobone/Groupon -> official pages)
 
 on:
+  schedule:
+    - cron: "40 2 1 * *"   # 1. dnia miesiąca 06:40 Dubaj (wcześniej uruchamiało zadanie Claude)
   workflow_dispatch:
     inputs:
       dry_run:

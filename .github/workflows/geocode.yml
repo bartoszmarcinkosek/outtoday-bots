@@ -3,6 +3,9 @@ name: Geocode (współrzędne miejsc z OpenStreetMap)
 on:
   schedule:
     - cron: "23 21 * * *"   # co noc 01:23 Dubaj – nowe wpisy dostają pinezki (darmowe, OpenStreetMap)
+  workflow_run:   # pinezki dla nowych wpisów zaraz po bocie wydarzeń (wcześniej uruchamiało zadanie Claude)
+    workflows: ["Events bot"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       limit:

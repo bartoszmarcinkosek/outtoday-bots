@@ -4,6 +4,8 @@ name: Backup bazy (co tydzień)
 # Repo jest publiczne, więc plik jest szyfrowany hasłem z sekretu SUPABASE_SECRET_KEY.
 # Odszyfrowanie: gpg --batch --passphrase "<SUPABASE_SECRET_KEY>" -d backup.json.gz.gpg | gunzip > backup.json
 on:
+  schedule:
+    - cron: "15 20 * * 6"   # niedziela 00:15 Dubaj (wcześniej uruchamiało zadanie Claude)
   workflow_dispatch:
 
 permissions:

@@ -1,6 +1,10 @@
 name: Events bot
 
 on:
+  # 1.12.2026 (Bartosz: zadanie Claude 06:13 ma nie czekać 3 godziny na boty): boty startują same w nocy,
+  # zadanie „codzienne boty” przychodzi na gotowe i tylko sprawdza, czy ruszyły (jeśli nie – uruchamia je).
+  schedule:
+    - cron: "10 22 * * *"   # codziennie 02:10 Dubaj (trwa ok. 3 h)
   workflow_dispatch:
     inputs:
       dry_run:
