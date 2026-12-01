@@ -11,7 +11,7 @@ const PRIVACY_URL = 'https://outtodayapp.github.io/privacy.html';
 const VERSION = '1.0.0';
 
 // Ekran "About": czym jest apka, skąd dane, prywatność, kontakt.
-export function AboutSheet(props: { visible: boolean; onClose: () => void; onSuggest: () => void }) {
+export function AboutSheet(props: { visible: boolean; onClose: () => void; onSuggest: () => void; onTour?: () => void }) {
   return (
     <Sheet visible={props.visible} onClose={props.onClose} title="About OutToday">
       <Text style={styles.p}>
@@ -22,6 +22,7 @@ export function AboutSheet(props: { visible: boolean; onClose: () => void; onSug
         and times can change, so please check the official page before you go.
       </Text>
       <Row icon="add-circle-outline" label="Suggest an event" onPress={() => { props.onClose(); setTimeout(props.onSuggest, 450); }} />
+      {props.onTour && <Row icon="sparkles-outline" label="Welcome tour" onPress={() => { props.onClose(); setTimeout(props.onTour!, 450); }} />}
       <Feedback />
       <Row icon="mail-outline" label="Email us"
         onPress={() => Linking.openURL(`mailto:${REPORT_EMAIL}?subject=${encodeURIComponent('OutToday feedback')}`)} />

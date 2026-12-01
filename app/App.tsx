@@ -21,6 +21,7 @@ import {
   endedToday,
 } from './src/logic';
 import { ZoneMap } from './src/map';
+import { CityStats, Onboarding } from './src/onboarding';
 import { deepLinkId, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
@@ -66,9 +67,13 @@ const KIND_OF: Record<ListTab, Item['kind']> = { events: 'event', places: 'place
 
 // Pierwsze uruchomienie po instalacji ze sklepu działa na wersji wbudowanej w paczkę (starej, bez nowych zdjęć).
 // Wtedy od razu pobieramy najnowszą aktualizację i przeładowujemy, zamiast czekać do następnego otwarcia.
-function useFreshOnFirstLaunch() {
+// Zwraca true, gdy sprawdzanie się skończyło (pierwsze uruchomienie czeka na to na ekranie z logo, maks. 7 s).
+function useFreshOnFirstLaunch(): boolean {
+  const skip = __DEV__ || !Updates.isEnabled || !Updates.isEmbeddedLaunch;
+  const [done, setDone] = useState(skip);
   useEffect(() => {
-    if (__DEV__ || !Updates.isEnabled || !Updates.isEmbeddedLaunch) return;
+    if (skip) return;
+    const t = setTimeout(() => setDone(true), 7000);
     (async () => {
       try {
         const r = await Updates.checkForUpdateAsync();
@@ -77,20 +82,26 @@ function useFreshOnFirstLaunch() {
           await Updates.reloadAsync();
         }
       } catch { /* brak sieci – zostaje wersja wbudowana */ }
+      setDone(true);
     })();
-  }, []);
+    return () => clearTimeout(t);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  return done;
 }
 
 export default function App() {
-  useFreshOnFirstLaunch();
+  const fresh = useFreshOnFirstLaunch();
   return (
     <SafeAreaProvider>
-      <Main />
+      <Main fresh={fresh} />
     </SafeAreaProvider>
   );
 }
 
-function Main() {
+const ONBOARD_KEY = 'outtoday.onboarded.v1';
+
+function Main({ fresh }: { fresh: boolean }) {
+  const [onboard, setOnboard] = useState<boolean | null>(null); // null = jeszcze nie wiadomo
   const [data, setData] = useState<AppData | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [refreshing, setRefreshing] = useState(false);
@@ -156,6 +167,7 @@ function Main() {
   useEffect(() => {
     (async () => {
       let hasCity = false; // czy użytkownik już kiedyś wybrał miasto
+      let firstRun = false;
       const cached = await loadCached();
       if (cached) setData(cached);
       try {
@@ -171,37 +183,43 @@ function Main() {
         // "Co nowego": licznik wpisów dodanych od poprzedniej wizyty.
         const ints = JSON.parse((await AsyncStorage.getItem(INTERESTS_KEY)) ?? 'null');
         if (Array.isArray(ints)) setInterests(ints); else setStrip(true);
+        // pierwsze uruchomienie (nowa instalacja): nic jeszcze nie zapisano
+        firstRun = !hasCity && !Array.isArray(ints) && !(await AsyncStorage.getItem(ONBOARD_KEY));
         const lv = Number(await AsyncStorage.getItem(VISIT_KEY));
         if (lv > 0) setPrevVisit(lv);
         AsyncStorage.setItem(VISIT_KEY, String(Date.now())).catch(() => undefined);
       } catch {
         // Brak zapisanych ustawień: zostają domyślne.
       }
+      setOnboard(firstRun);
       setProfileReady(true);
       load();
-      // Lokalizacja służy tylko do sortowania "najbliżej mnie". Bez zgody apka działa dalej.
-      try {
-        const { status } = await Location.requestForegroundPermissionsAsync();
-        if (status === 'granted') {
-          const pos = (await Location.getLastKnownPositionAsync()) ??
-            (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Low }));
-          if (pos) {
-            const here: [number, number] = [pos.coords.latitude, pos.coords.longitude];
-            setMe(here);
-            // Pierwsze uruchomienie: zaczynamy od najbliższego miasta.
-            if (!hasCity) {
-              const nearest = Object.entries(CITY_CENTER)
-                .map(([c, v]) => [c, distanceKm(here, [v[0], v[1]])] as const)
-                .sort((a, b) => a[1] - b[1])[0];
-              if (nearest && nearest[1] < 60) setCity(nearest[0]);
-            }
-          }
-        }
-      } catch {
-        // Brak lokalizacji: sortujemy po dacie i nazwie.
+      // 1.12.2026: przy pierwszym uruchomieniu nie pytamy o lokalizację od razu – tylko gdy ktoś stuknie „Near me”.
+      if (!firstRun) {
+        const c = await askLocation();
+        if (c && !hasCity) setCity(c);
       }
     })();
-  }, [load]);
+  }, [load]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Lokalizacja służy tylko do sortowania "najbliżej mnie". Bez zgody apka działa dalej. Zwraca najbliższe miasto (do 60 km).
+  const askLocation = async (): Promise<string | null> => {
+    try {
+      const { status } = await Location.requestForegroundPermissionsAsync();
+      if (status !== 'granted') return null;
+      const pos = (await Location.getLastKnownPositionAsync()) ??
+        (await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Low }));
+      if (!pos) return null;
+      const here: [number, number] = [pos.coords.latitude, pos.coords.longitude];
+      setMe(here);
+      const nearest = Object.entries(CITY_CENTER)
+        .map(([c, v]) => [c, distanceKm(here, [v[0], v[1]])] as const)
+        .sort((a, b) => a[1] - b[1])[0];
+      return nearest && nearest[1] < 60 ? nearest[0] : null;
+    } catch {
+      return null; // Brak lokalizacji: sortujemy po dacie i nazwie.
+    }
+  };
 
   const changeWhere = (c: string, z: string[]) => {
     setCity(c);
@@ -437,6 +455,44 @@ function Main() {
       onRefresh={async () => { setRefreshing(true); await load(); setRefreshing(false); }} />
   );
 
+  if (onboard === null) return <View style={{ flex: 1, backgroundColor: colors.bg }} />;
+  if (onboard) {
+    const now = new Date();
+    const today = todayIso(now);
+    const stats = (c: string): CityStats => {
+      const xs = all.filter((i) => i.city === c);
+      return {
+        events: xs.filter((i) => i.event && inRange(i.event, [today, today]) && !endedToday(i, now)).length,
+        deals: xs.filter((i) => i.deal && dealOnDay(i.deal, now.getDay()) && !dealEndedToday(i.deal, now)).length,
+        places: xs.filter((i) => i.kind === 'place').length,
+      };
+    };
+    // karty „Tonight for you”: dzisiejsze jednodniowe wydarzenia, które jeszcze się nie zaczęły (najpierw wybrane zainteresowania)
+    const tonightFor = (c: string, ints: string[]) => {
+      const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+      const ev = rankToday(sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === today && !endedToday(i, now)
+        && (!i.event.start_time || i.event.start_time.slice(0, 5) >= hm || !!i.event.end_date)), 'default'), now);
+      const liked = (i: Item) => (ints.includes(i.catKey) ? 0 : 1);
+      return ev.map((it, k) => ({ it, k })).sort((a, b) => liked(a.it) - liked(b.it) || a.k - b.k).map((x) => x.it);
+    };
+    return (
+      <>
+        <StatusBar style="light" />
+        <Onboarding ready={fresh && (all.length > 0 || !!error)} initialCity={city} stats={stats} tonight={tonightFor} askLocation={askLocation}
+          onDone={({ city: c, interests: ints, saved }) => {
+            changeWhere(c, []);
+            setInterests(ints); setStrip(false);
+            AsyncStorage.setItem(INTERESTS_KEY, JSON.stringify(ints)).catch(() => undefined);
+            for (const k of saved) if (!favs.includes(k)) toggleFav(k);
+            AsyncStorage.setItem(ONBOARD_KEY, '1').catch(() => undefined);
+            count('interests', `onboard:${c}|${ints.join(',') || 'none'}|${saved.length}`);
+            setTab('today');
+            setOnboard(false);
+          }} />
+      </>
+    );
+  }
+
   return (
     <SafeAreaView style={styles.screen} edges={['top', 'left', 'right']}>
       <StatusBar style="light" />
@@ -615,7 +671,7 @@ function Main() {
           <Text style={styles.section}>Sort by</Text>
           <View style={styles.wrap}>
             {(['default', 'near', 'price'] as SortKey[]).map((s) => (
-              <Chip key={s} label={SORT_LABEL[s]} active={sorts[tab] === s} onPress={() => setSorts({ ...sorts, [tab]: s })} />
+              <Chip key={s} label={SORT_LABEL[s]} active={sorts[tab] === s} onPress={() => { setSorts({ ...sorts, [tab]: s }); if (s === 'near' && !me) askLocation(); }} />
             ))}
           </View>
           {!me && <Text style={styles.hint}>Allow location access in Settings to sort by distance.</Text>}
@@ -701,7 +757,7 @@ function Main() {
             nearby={nearDeals} onPick={(n) => { setSelPhoto(photoFor(n)); setSelected(n); }} />
         } />
 
-      <AboutSheet visible={showAbout} onClose={() => setShowAbout(false)} onSuggest={() => setShowSuggest(true)} />
+      <AboutSheet visible={showAbout} onClose={() => setShowAbout(false)} onSuggest={() => setShowSuggest(true)} onTour={() => setOnboard(true)} />
       <SuggestSheet visible={showSuggest} onClose={() => setShowSuggest(false)} city={city} />
       <Modal visible={showFavs} animationType="slide" onRequestClose={() => setShowFavs(false)}>
         <SafeAreaProvider>
