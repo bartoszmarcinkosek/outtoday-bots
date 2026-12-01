@@ -1,0 +1,30 @@
+{
+ "note": "1.12.2026: kontrola filtra Free – Little Elves godziny wg strony Hudayriyat (16–20), Meetup: standardowy opis ceny",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "f6145b19-8f95-4578-9580-16061b41f21f",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8248f0f-db56-4129-803e-91ffc69f0135",
+   "set": {
+    "price_text": "Free to join on Meetup; venue or activity costs may apply"
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "37b65d53-23fe-4e7c-97dd-85dae0e644c3",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "f6145b19-8f95-4578-9580-16061b41f21f",
+   "date": "2026-12-01"
+  }
+ ]
+}
