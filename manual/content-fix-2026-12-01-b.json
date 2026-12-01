@@ -1,0 +1,28 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "72d36404-0c85-4c5a-b19e-a7e4ccc99f02",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8962de17-ac97-4e9b-9a98-7fe8cbd9467a",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2cef77c6-81f4-46bf-8ac1-f58ded178f56",
+   "set": {
+    "start_date": "2026-12-07",
+    "start_time": "19:30"
+   }
+  }
+ ]
+}
