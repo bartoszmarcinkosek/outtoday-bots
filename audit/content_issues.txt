@@ -300,3 +300,40 @@
 2026-11-30 | event | a054b132-f28d-48ac-a5a0-61bcf009cd0f | Dubai Investments Green Run 2027 - 3KM and 5KM | kid_friendly | Description says it is for all ages with a family village, but kid_friendly is false. | fixed
 2026-11-30 | event | bbda9dad-98b3-4511-a0d4-42775ca7954e | Juan Musika Festival | description | Describes the listing source, not the event itself; it says nothing about the festival's content. | fixed
 2026-11-30 | event | c95bc913-cd3b-44c0-b4ef-d2c578acf281 | Guinness World Record Attempt: Largest LEGO Brick Flag | kid_friendly | A LEGO brick flag record attempt is clearly family-oriented, but kid_friendly is false. | fixed
+2026-12-01 | event | c9e1b173-5eb0-46aa-b903-7e54f098271f | Abu Dhabi FBMA CSIY-A | title | Title is a raw competition code ("CSIY-A") with no readable event name. | open
+2026-12-01 | event | 92dbae1c-0a00-429e-bac3-7328151b3142 | RAK Night Market | kid_friendly | Description lists kids' rides and games, so kid_friendly false looks wrong. | open
+2026-12-01 | event | ec1ad952-dfdb-426f-afa0-1918a2935893 | Manchester City Abu Dhabi Cup | price_text | Team registration for participants is not a reason for the public to go out. | open
+2026-12-01 | event | 2987faab-e28c-40da-bba5-02b6c32f7d72 | Experience the Thrill of Dragon Boating | start_time | Start time 06:30 contradicts description saying sessions start at 6 am. | open
+2026-12-01 | event | 63abdba8-f02b-4b81-8a20-a0b3e28b7b27 | Candlelight: Coldplay vs. Imagine Dragons | title | Title implies Coldplay and Imagine Dragons perform, but it is a candlelight tribute concert. | open
+2026-12-01 | event | 8e23052b-42ee-4d0c-9c17-26038f08b803 | Khorfakkan Marine Festival | kid_friendly | Description says community events for all ages, yet kid_friendly is false. | open
+2026-12-01 | event | 1a060015-f863-4263-8269-c3991ee50842 | CSIU25-A Abu Dhabi | title | Title is an internal-looking code (CSIU25-A) meaningless to general readers. | open
+2026-12-01 | event | 1a060015-f863-4263-8269-c3991ee50842 | CSIU25-A Abu Dhabi | description | Text is an entry call for riders ('open for entries'), i.e. registration rather than a reason to go out. | open
+2026-12-01 | event | f9aa11b5-b757-441f-b2b9-276ed99d85ee | AKS Dance Festival | price_text | Price shows AED 150, but the description says gate tickets cost AED 250. | open
+2026-12-01 | event | 8db1400d-91ed-4270-bc30-adb7f138cd75 | Sergey Orlov at Jafza One Convention Centre | description | Description is generic and does not clearly describe the show content; read as placeholder-like. | open
+2026-12-01 | event | 4273046d-6310-47d0-9168-a7d3a1c49e30 | Iconic Representation II | description | Description only restates the title and dates, with no real information about the event. | open
+2026-12-01 | event | 1d6dab46-3c7d-4c52-b1cb-aabce9e0b86f | Christmas Tree Lighting Ceremony at Fairmont Fujairah | city | Description places the resort in Dibba, which belongs to Sharjah, but the city is listed as Fujairah. | open
+2026-12-01 | event | 79e59ab7-f29c-4e01-8a10-52b2d449f02c | UIM XCAT World Series - Dubai GP | venue | Venue name is misspelled as 'Dubai Offhsore'; should read 'Offshore'. | open
+2026-12-01 | event | ab02b3d6-f335-4ed6-839e-f9b2b3219208 | UAE National Day Workshop | kid_friendly | Category is family, a children's-style workshop, yet kid_friendly is false. | open
+2026-12-01 | event | 68b06b41-5f61-4e3c-b861-0d8d7cdda3ef | SKECHERS UAE National Day Run | title | Title is in ALL CAPS; it should use normal capitalisation. | open
+2026-12-01 | event | 1a5c7ada-e1d8-4909-ad3b-b31e715d72a8 | Oleg Torbosov's lecture "Pablo Picasso" in Dubai | price_text | Description says complimentary, but price_text shows 500.00 AED and is_free is false. | open
+2026-12-01 | event | 7efdacb3-4253-4cb2-b995-e897cc27daa7 | Afrobysara - Family of the Year in Dubai | kid_friendly | A family show is clearly child-friendly, but kid_friendly is false. | open
+2026-12-01 | event | b4366b20-06ba-4160-84d4-23d312c50d12 | Free Entry to Zayed National Museum for Commemoration Day and Eid Al Etihad | description | Booking via 'the link in the bio' is a social-media placeholder, not usable booking information. | open
+2026-12-01 | event | bcec95a1-fb24-4862-97ea-10cbf0c83798 | Ladies Basketball Social Game | description | Refers to listing metadata ('listed under Fitness community events') rather than describing the event itself. | open
+2026-12-01 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | price_text | Description says the festival is free; the price shown applies only to separately ticketed concerts. | open
+2026-12-01 | event | 43620806-1529-40b2-926b-5a12721f0d11 | CSIY-A Abu Dhabi | description | "Open for entries" describes registration to compete, not a reason for the public to go out. | open
+2026-12-01 | event | d9551b77-ab28-4a09-ab92-141ea04244e4 | CSI1* Abu Dhabi | description | "Open for entries" describes registration to compete, not a reason for the public to go out. | open
+2026-12-01 | event | 0cb7c761-654d-4c94-ae44-36aeb4336a35 | Dance Sport Championship | description | Description describes a 'Leisure, sport and travel championship', which does not match the Dance Sport title. | open
+2026-12-01 | event | a689f637-3b5e-46f2-a29a-f334c54fa2ab | Abu Dhabi CSI5*-W | description | Describes an open-for-entries competition, which reads as registration rather than a reason to attend. | open
+2026-12-01 | event | cb2e7a12-d6a8-4abf-818e-b422bd69c273 | Abu Dhabi FBMA CSICh-A | kid_friendly | Described as a children's show jumping competition but marked kid_friendly false. | open
+2026-12-01 | event | a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea | Children's Biennale | price_text | Description says free admission, but price_text and is_free say a paid AED 10 park entry applies. | open
+2026-12-01 | event | b602830d-9720-45cc-a4d6-6e11730b756a | Sunday Morning Cycling | is_free | Price text says free to join, but is_free is false. | open
+2026-12-01 | event | 6a68beb9-e89a-43a7-8dac-d47349aa2be5 | The Network on Gender, Politics, and Policy in the Middle East and North Africa: Annual Workshop | description | Invitation-only academic workshop; the public cannot attend, so it is not a reason to go out. | open
+2026-12-01 | event | 074d773f-4ad9-44b2-9a68-08f63fffe0f1 | Sunday Padel Tennis Social (Indoor) | is_free | price_text says free to join, but is_free is false; the two disagree. | open
+2026-12-01 | event | 1460d4c9-8cf3-463d-8bf2-cd2692c5d616 | CSICh-A Abu Dhabi | kid_friendly | Described as a children's competition, yet kid_friendly is false. | open
+2026-12-01 | event | 6a9d7e54-cde7-42e0-8063-8222042edb40 | MAMA ZONIA New Year's Eve 2027 Born Wild | end_time | End time 00:30 on the same end date as a 20:00 start is before the start; should be 1 January 2027. | open
+2026-12-01 | deal | db744180-ce5a-406d-843a-315434e994d7 | Day pass: ILIOS Beach Club | start_time | Start time 12:00 contradicts details saying it opens at 11am Friday to Sunday. | open
+2026-12-01 | deal | 42969671-d64b-4f02-ba3c-c52f7172a865 | Festive Afternoon Tea at Al Shorfa | deal_type | Afternoon tea is filed as 'lunch'; it is a separate afternoon offer, not a lunch deal. | open
+2026-12-01 | place | 3f38136d-2629-4ab1-b50c-2ff03fefa590 | Cinema Akil | category | An independent arthouse cinema is filed under 'museums'; it does not fit that category. | open
+2026-12-01 | place | b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | The Courtyard Playhouse | category | A community theatre for improv, comedy and screenings is filed under museums; it belongs in the performance/music category. | open
+2026-12-01 | place | 36de4b7e-8ae2-4208-8178-9dc9a1198a59 | Al Adwani Tower | price_text | Price is shown in US dollars, not the UAE dirham (AED) used across the app. | open
+2026-12-01 | place | 780e9451-0c40-410d-9f8e-320bf6188513 | Dubai Municipality Museum | hours_text | Monday to Friday hours overlap with the Friday hours, and Sunday is both closed and open 9 AM–5 PM. | open
