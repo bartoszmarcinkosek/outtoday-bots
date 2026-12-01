@@ -1,0 +1,47 @@
+{
+ "note": "Oficjalne strony dla miejsc bez linku (bot place_links, 1.12.2026) – strona sprawdzona: działa i wymienia miejsce",
+ "update_place_ids": [
+  {
+   "id": "031d648d-3c5f-4aaa-8134-fcbbf4759231",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/shopping/mina-markets"
+   }
+  },
+  {
+   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/nature/wadi-al-helo/"
+   }
+  },
+  {
+   "id": "08f6ab97-d79a-4891-a4d5-696818e1c4be",
+   "set": {
+    "official_url": "https://www.hiveboardgame.com/"
+   }
+  },
+  {
+   "id": "10830757-a6bb-46f9-bbac-b5d1c47a5256",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/heritage/khor-kalba-fort/"
+   }
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "031d648d-3c5f-4aaa-8134-fcbbf4759231",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "08f6ab97-d79a-4891-a4d5-696818e1c4be",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "10830757-a6bb-46f9-bbac-b5d1c47a5256",
+   "date": "2026-12-01"
+  }
+ ]
+}
