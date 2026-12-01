@@ -1,0 +1,4 @@
+{"note": "Aga 1.12: Air Maniax (Yas Mall) bez linku i bez wyraźnego położenia na karcie.",
+ "fix_ids": [
+  {"table":"places","id":"6c46cf95-a9a4-428a-a360-4e711d731b86","set":{"name":"Air Maniax Yas Mall","area":"Yas Mall, Yas Island","official_url":"https://airmaniax.com/","description":"Indoor inflatable adventure park on the ground floor of Yas Mall (next to Waitrose, Grand Prix parking), with obstacle courses, slides, a multi-sport arena and a toddler zone."}}
+ ]}
