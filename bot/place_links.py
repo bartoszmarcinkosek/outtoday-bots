@@ -7,7 +7,7 @@ import anthropic, requests
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 
-MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
+MODEL = os.environ.get("BOT_MODEL") or R.MODEL
 LIMIT = int(os.environ.get("LIMIT") or 100)
 TODAY = R.today_uae().isoformat()
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -56,13 +56,13 @@ def main():
         q = f"Place: {p['name']}\nArea: {p.get('area') or ''}\nEmirate/city: {p['city']}\nKind: {p.get('category')}"
         try:
             m = client.messages.create(model=MODEL, max_tokens=1500, system=RULES, messages=[{"role": "user", "content": q}],
-                                       tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3, "user_location": {"type": "approximate", "country": "AE"}}])
+                                       tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}])
             usage["in"] += m.usage.input_tokens; usage["out"] += m.usage.output_tokens
             usage["search"] += getattr(getattr(m.usage, "server_tool_use", None), "web_search_requests", 0) or 0
             t = "".join(getattr(b, "text", "") or "" for b in m.content if getattr(b, "type", "") == "text")
             res = json.JSONDecoder().raw_decode(t[t.index("{"):])[0]
         except Exception as e:
-            print(f"PLK|ERR|{p['id']}|{p['name']}|{type(e).__name__}")
+            print(f"PLK|ERR|{p['id']}|{p['name']}|{type(e).__name__}: {str(e)[:200]}")
             continue
         u = (res.get("url") or "").strip()
         if not u.startswith("http") or any(b in u.lower() for b in BAD):
