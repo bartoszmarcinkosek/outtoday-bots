@@ -406,8 +406,10 @@ const AREAS = new Set(['lm_rams', 'lm_palm', 'lm_saadiyat', 'lm_corniche', 'lm_r
 const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera', 'lm_nyuad', 'lm_expo_city', 'lm_louvre', 'lm_museum_future']);
 
 const RULES: [RegExp, string][] = [
+  // 1.12: turniej golfowy w klubie jeździecko-golfowym (Al Ain Equestrian, Shooting & Golf Club … Open) dostawał konia
+  [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
-  [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'running_kids'],
+  [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
   [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],
   // gala wręczenia nagród (IIFA Awards w Etihad Arena) to nie sala kinowa – wnętrze areny albo ikonka (kontrola 28.11)
   [/\bawards\b/i, 'awards'],
@@ -420,7 +422,7 @@ const RULES: [RegExp, string][] = [
   [/harbiya|ayy?ala|dabke|tanoura|tannoura|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
   // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
   [/dressage/i, 'dressage'],  // ujeżdżenie ≠ skoki przez przeszkody (Fujairah International Dressage – tester A 30.11; ikonka do zdjęcia 411)
-  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b/i, 'showjumping'],
+  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|\bcsi(y|yh|j|u\d*|ch|am|p)\d?\*?(?=[\s*-]|$)|\bcsi[a-z0-9]*-a\b/i, 'showjumping'],  // 1.12: też CSIYH1*, CSIJ-A, CSIU25-A, CSICh-A (Al Forsan, ADEC)
   [/matsuev|minsoo sohn/i, 'orchestra'],
   // obóz dla dzieci (Expo City Winter Camp): dzieci, nie scena teatralna z opisu (przegląd 28.11)
   [/\b(winter|summer|spring|holiday|kids'?|children'?s) camp\b/i, 'kids'],
@@ -540,6 +542,8 @@ const RULES: [RegExp, string][] = [
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
   [/football|soccer|super cup|\bfc\b|pro league|manchester city/i, 'football'],
   [/golf/i, 'golf'],
+  // 1.12: turnieje golfowe bez słowa „golf” (Yas Links Junior Open, Dubai Creek Ladies Amateur Open, The Els Club Men's Open, Tower Links Senior Open)
+  [/\b(yas|tower) links\b|\bels club\b|\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b[\s\S]*\b(creek|hills|ranches|links|club)\b|\b(dubai creek|dubai hills|arabian ranches)\b[\s\S]*\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b/i, 'golf'],
   // parada zabytkowych aut (Route 71 / Masar 71 Rally) – nie buggy na wydmach (tester A 27.11)
   [/classic cars?|vintage cars?|old cars?|masar 71|route 71/i, 'carshow'],
   [/desert challenge|\brally\b|\bbaja\b|dakar rally|rally dakar|off-?road|dune bash|drift(?! beach)/i, 'rally'],
@@ -610,7 +614,7 @@ const RULES: [RegExp, string][] = [
 // Czynność w tytule (joga, bieg, warsztaty) wygrywa z miejscem/klimatem w tytule (Time Out Market, targ, plaża):
 // „Yoga with POSTURE at Time Out Market” to joga, nie food trucki (Aga 27.11).
 const ACTIVITY = new Set(['facepaint', 'yoga', 'running', 'fitness', 'cycling', 'swimming', 'aquafit', 'padel', 'tennis', 'classes', 'painting',
-  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain', 'running_kids', 'football_kids']);
+  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain', 'running_kids', 'kidsrun', 'football_kids']);
 export function ruleFor(text: string): [RegExp, string] | undefined {
   // dekorowanie domków z piernika to święta, nie warsztat garncarski ani kuchnia (Aga 28.11)
   if (/gingerbread/i.test(text)) return [/gingerbread/i, 'xmas'];
@@ -1069,6 +1073,8 @@ const STRICT_PLACE = new Set(['museums', 'attractions', 'parks', 'markets', 'day
 const VENUE_PHOTO: [RegExp, string][] = [
   [/conrad abu dhabi|etihad towers/i, 'lm_v_conrad_etihad'],
   [/bab al qasr/i, 'lm_v_bab_al_qasr'],
+  [/\bthe institute\b/i, 'talk'],
+  [/nyuad campus|nyu abu dhabi/i, 'lm_nyuad'],  // wydarzenia na kampusie NYUAD (1.12 – karty z ikonką)  // NYUAD Institute: wykłady i panele (1.12 – karty z ikonką)
   [/dubai duty free tennis/i, 'tennis_dd'],  // zdjęcie Agi ze stadionu Dubai Duty Free
   [/bar du port beach/i, 'lm_v_bar_du_port_rak'],  // zdjęcia Julii z GPS (Bar du Port Beach, RAK); miasto pilnuje photo_city
   [/rove al marjan/i, 'lm_v_rove_marjan'], [/anantara mina/i, 'lm_v_anantara_mina'], [/25 minutes to tulum/i, 'lm_v_tulum'], [/hampton by hilton marjan/i, 'lm_v_hampton_marjan'],  // zdjęcia Julii po GPS
@@ -1199,6 +1205,9 @@ const PLACE_TYPE: [RegExp, string[]][] = [
 
 // wydarzenie bez rozpoznanego rodzaju: [tytuł, kategorie (opcjonalnie), pliki albo klucze]
 const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
+  // 1.12 (karty z ikonką): obchody Eid Al Etihad / 55 lat ZEA i duże wystawy architektury/sztuki
+  [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-1']],
+  [/triennial|biennial|biennale/i, null, ['culture-4', 'artfair-1']],
   [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
   [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7']],
   [/cinderella|peril at the glasshouse|game'?s afoot|musicals?\b|th[ée][âa]tre|\btheatre\b/i, /culture|family|festivals/, ['theatre-1', 'theatre-2']],
