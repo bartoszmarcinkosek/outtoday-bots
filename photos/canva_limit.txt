@@ -48,3 +48,4 @@
 2026-11-30T19:37:14Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (xmas-8)
 2026-11-30T21:07:38Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (xmas-9)
 2026-11-30T22:37:03Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (nye-3)
+2026-12-01T18:07:00Z | quota_cooldown: Your credit usage is cooling down. Please try again later. (restarea-1)
