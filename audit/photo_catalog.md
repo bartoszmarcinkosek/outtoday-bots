@@ -428,3 +428,4 @@ lm_p_wadi_shees-2 | wadi Shees: gaj palmowy w dolinie wśród skalistych gór
 lm_p_waterfront_market-1 | hala Waterfront Market z góry: stragany z owocami i warzywami, sprzedawcy w zielonych koszulkach
 parks-3 | alejka wzdłuż jeziora z palmami i ławką o zachodzie, wieżowce w tle
 skatepark-1 | (Unsplash) skater na rampie w krytym skateparku, graffiti
+lm_p_buraq_dam-1 | jezioro przy tamie o zachodzie, drzewko na wysepce i kamienie odbite w wodzie, góry w tle

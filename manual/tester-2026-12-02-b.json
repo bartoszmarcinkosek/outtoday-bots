@@ -1,0 +1,136 @@
+{
+ "note": "Tester B 2.12.2026: stand-up Afrobysara jako 'family' bez opisu; zakupowe targi mody/kosmetyków (Sajaya, ADNEC) jako wydarzenie; Dance Sport Championship z opisem z nagłówka DWTC; typy ofert (Steak Night, Tapas & Tipples → dinner, Sunday Roast → lunch); link do komunikatu oddziału w Irlandii (Sunset Sips) i Ladies & Gents Night bez dnia → ukryte; Flip Out Dubai – domena na sprzedaż i strona Visit Dubai usunięta → odrzucone; badges miejsc.",
+ "update_event_ids": [
+  {
+   "id": "7efdacb3-4253-4cb2-b995-e897cc27daa7",
+   "set": {
+    "category": "music",
+    "kid_friendly": false,
+    "description": "Stand-up comedy show 'Family of the Year' by comedian Afrobysara at The New Covent Garden Theatre; about 45 minutes."
+   }
+  },
+  {
+   "id": "0cb7c761-654d-4c94-ae44-36aeb4336a35",
+   "set": {
+    "venue": "Dubai World Trade Centre (Za'abeel Halls 4 & 6)",
+    "description": "International competitive dance championship run by the World Federation of Acrobatic Dances and Dance Sports (WFADS) over five days at Dubai World Trade Centre; open to the public."
+   }
+  },
+  {
+   "id": "5e35690b-98d6-4599-b958-68f57752e688",
+   "set": {
+    "title": "New Year's Eve at DOORS Dubai Mall"
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "5e35690b-98d6-4599-b958-68f57752e688"
+ ],
+ "reject_event_ids": [
+  "4c8a4b4f-6a3a-4dac-a368-096675ca96f3"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "574f0e36-1561-45e5-a9a9-3f9b87af8935",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "593d9ab3-46d5-4fda-9aa3-b02c8943503e",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "60e78924-ba64-4f3f-95cb-4c6b5ff438cb",
+   "set": {
+    "deal_type": "lunch"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "5e26dfd9-1f7d-4db0-a38a-ed543bad0cfa",
+  "5e9216bc-0a6b-4f35-8f67-9fbce45af319"
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "067bf726-a842-4853-80ca-d65c901ef7ea",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "id": "265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab",
+   "set": {
+    "area": "Zayed House for Islamic Culture, Abu Dhabi (register via TAMM; in person or online)"
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "067bf726-a842-4853-80ca-d65c901ef7ea"
+ ],
+ "reject_places": [
+  "562f5891-0afe-4b31-b28d-07382e0793a2"
+ ],
+ "verified_place_ids": [
+  "c32141ca-273a-41d5-986b-894f9da02e18",
+  "f1760312-5a85-401f-b7e9-915fe3ea2ebb",
+  "da4fc01a-0663-49d2-a88c-2c894f561b44",
+  "9333240f-3147-4725-8a1b-5e937522f402",
+  "c5cf693f-84c1-4c5b-b49f-0c7406713381",
+  "f1f7ce72-18f0-4996-accf-533ef47dbcd4",
+  "a81e0e58-e50d-4b12-960f-e3dd1beba9c1",
+  "c9c61846-029b-40d4-90b4-b67a79ff9046",
+  "d578dd42-e18a-41e7-b5e2-6718e81003dd",
+  "d3fd47bd-bc6e-4816-a12f-e6deb4b45adf",
+  "add7eabc-7419-4271-9c48-845bdb14d236",
+  "cf16e3a0-2176-4799-86c8-a1e771d384a2",
+  "a24b0d17-ddc8-47fb-804b-17d12700c576",
+  "960a8f9a-ee13-47c3-adea-eefc99baab78",
+  "e619506b-038f-41e7-a21d-911c14c3a550",
+  "a21cf10e-769c-47d1-ae6a-d65d773e00b7",
+  "cbd8a965-95c5-4dda-9f33-d95384d145fc"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "656e6ccd-3861-42c8-9a4a-dbc643bfe71f",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "69812193-e697-4b05-8302-3faccf737d20",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "315af5c4-0c5c-4125-b9cc-61077a819015",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "935bd4dd-f2a9-44e5-aa24-d7a7fe54a590",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "eb87cf34-f343-4f8a-84ca-b783a9c844c3",
+   "date": "2026-12-02"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "935bd4dd-f2a9-44e5-aa24-d7a7fe54a590",
+   "set": {
+    "lat": 24.818,
+    "lng": 56.048
+   }
+  },
+  {
+   "table": "places",
+   "id": "eb87cf34-f343-4f8a-84ca-b783a9c844c3",
+   "set": {
+    "lat": 25.0069,
+    "lng": 55.9824
+   }
+  }
+ ]
+}
