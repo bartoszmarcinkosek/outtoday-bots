@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
+  'souk-1', 'souk-2',
   // przegląd 30.11: xmas-5 to ten sam obraz co xmas-30 (powtórka)
   'xmas-5',
   'ladies_night-8', 'night_out-2', 'sport-2', 'lm_p_kalba_gardens-1', 
@@ -1165,7 +1167,8 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
   [/mina zayed markets|mina fish market|al mina fish/i, ['fishmarket-1']],  // 1.12 Julka: prawdziwe zdjęcie targu rybnego w Abu Zabi zamiast AI
   [/carpet souk/i, ['carpets-1']],
-  [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri/i, ['souk-1', 'souk-2']],
+  [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
+  [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri|fili heritage souq/i, ['souk-3', 'souk-4']],
   [/ripe market/i, ['market-3']],
   [/al jimi oasis|masfout oasis|al dhaid oasis/i, ['oasis-1', 'farm-1']],
   [/moon lake/i, ['lakes-1']],
