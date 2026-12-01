@@ -1163,7 +1163,9 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/sharjah science museum|sharjah discovery centre/i, ['science-1', 'kids-3']],
   [/dewa sustainability/i, ['science-1']],
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
-  [/carpet souk|^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|mina zayed markets|souk qaryat al beri/i, ['souk-1', 'souk-2']],
+  [/mina zayed markets|mina fish market|al mina fish/i, ['fishmarket-1']],  // 1.12 Julka: prawdziwe zdjęcie targu rybnego w Abu Zabi zamiast AI
+  [/carpet souk/i, ['carpets-1']],
+  [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri/i, ['souk-1', 'souk-2']],
   [/ripe market/i, ['market-3']],
   [/al jimi oasis|masfout oasis|al dhaid oasis/i, ['oasis-1', 'farm-1']],
   [/moon lake/i, ['lakes-1']],
