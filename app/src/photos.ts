@@ -1127,6 +1127,21 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
 // 29.11 (Bartosz: „Wariant 2”): miejsce bez prawdziwego zdjęcia dostaje OGÓLNY obraz rodzaju miejsca (fort, muzeum, souk, oaza…),
 // wybrane pliki, które nie udają konkretnego budynku. Nazwy jeszcze niewygenerowane (kolejka Canvy) zadziałają same po imporcie.
 const PLACE_TYPE: [RegExp, string[]][] = [
+  // 1.12 (Bartosz: „Canva nie może?”): nowe miejsca z list urzędów – ogólny obraz rodzaju miejsca (Wariant 2), obejrzane na planszy
+  [/al dhafra fort|hassa buweid|al murabbaa watchtower/i, ['fort-3']],
+  [/al adwani tower/i, ['fort-1']],
+  [/rashid al khader house|bait al serkal|shees heritage museum/i, ['heritage-1']],
+  [/kalba ice factory|dubai municipality museum|historical documents centre|sultan al-qasimi centre|holy quran academy/i, ['museums-1', 'museums-4']],
+  [/natural history & botanical museum|al dhaid wildlife museum/i, ['museums-3']],
+  [/sharjah public library/i, ['books-4']],
+  [/^big red$/i, ['desert-1', 'desert-30']],
+  [/sonara camp/i, ['desert-33', 'desert-34']],
+  [/al tallah camel/i, ['camel-1']],
+  [/al waraa lake|al hefaiyah lake/i, ['lakes-1']],
+  [/al zorah marina/i, ['mangrove-2', 'mangrove-3']],
+  [/^flag island$|^shajar$|kalba hanging gardens/i, ['parks-2']],
+  [/fili heritage souq|souq al kabeer/i, ['souk-1', 'souk-2']],
+  [/pearls kingdom/i, ['waterpark-1']],
   [/flag fort|hisn khor ?fakkan|dibba al hisn fort/i, ['fort-2', 'fort-3']],
   [/sharjah maritime museum/i, ['maritime_museum-1', 'museums-4']],
   [/coffee museum/i, ['coffee-1']],
