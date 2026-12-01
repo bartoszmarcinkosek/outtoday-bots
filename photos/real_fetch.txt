@@ -14,5 +14,3 @@
 # 30.11 partia 19 – nowe miejsca z list urzędów turystyki (obejrzane na arkuszach audit/real_search)
 # 1.12 – Mina Zayed markets (zgłoszenie Julki: poprzednie zdjęcie wyglądało na AI)
 # 1.12 – Souq Al Kabeer (Bur Dubai) – prawdziwe zdjęcia zamiast AI
-lm_p_souq_al_kabeer-1 | https://upload.wikimedia.org/wikipedia/commons/f/fc/Bur_Dubai_Souk.jpg | Clémence Jacqueri, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_souq_al_kabeer-2 | https://upload.wikimedia.org/wikipedia/commons/2/2e/Souk_%40_Bur_Dubai_%2815267002553%29.jpg | Guilhem Vellut, CC BY 2.0, Wikimedia Commons | center
