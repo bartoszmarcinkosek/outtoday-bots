@@ -4,7 +4,7 @@
 // Godziny w UTC (Dubaj = UTC+4). Klucze PLAN muszą być identyczne z wpisami w Settings → Triggers → Cron Triggers.
 const REPO = "bartoszmarcinkosek/outtoday-bots";
 const PLAN = {
-  "17 20 * * *": [                      // 00:17 Dubaj – nocne boty
+  "12 20 * * *": [                      // 00:12 Dubaj – nocne boty (5 min przed zadaniem Claude 00:17, które jest zapasem)
     ["events-bot.yml", { dry_run: "false" }],
     ["instagram.yml", { dry_run: "false", limit: "500" }],
     ["content-ai-check.yml", { recheck: "200" }],
@@ -45,7 +45,10 @@ async function dispatch(env, wf, inputs) {
 
 export default {
   async scheduled(event, env, ctx) {
-    const jobs = PLAN[event.cron] || [];
+    // Cloudflare może zapisać „SUN” jako liczbę – dopasowanie po minucie i godzinie, gdy pełny napis się nie zgadza.
+    const f = event.cron.trim().split(/\s+/);
+    const key = PLAN[event.cron] ? event.cron : Object.keys(PLAN).find((k) => k.split(" ")[0] === f[0] && k.split(" ")[1] === f[1]);
+    const jobs = key ? PLAN[key] : [];
     const out = [];
     for (const [wf, inputs] of jobs) out.push(await dispatch(env, wf, inputs));
     console.log(`${event.cron} → ${out.join(" | ") || "brak zadań dla tego crona"}`);
