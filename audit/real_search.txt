@@ -1,45 +1,5 @@
-# 30.11 partia 19 (okno APKA 4) – nowe miejsca z list urzędów turystyki (ikonka)
-lm_p_al_heera_beach | Al Heera Beach Sharjah
-lm_p_mangrove_national_park | Mangrove National Park Abu Dhabi
-lm_p_al_murabbaa_watchtower | Al Murabbaa watchtower Ajman
-lm_p_al_adwani_tower | Al Adwani Tower Khor Fakkan
-lm_p_al_zorah_marina | Al Zorah Ajman mangroves marina
-lm_p_jebel_faya | Jebel Faya Mleiha
-lm_p_museum_of_candy | Museum of Candy Dubai
-lm_p_hassa_buweid | Hassa Buweid castle Manama Ajman
-lm_p_al_qassimi_palace | Al Qasimi Palace Ras Al Khaimah
-lm_p_hatta_heritage_village | Hatta Heritage Village
-lm_p_rashid_al_khader | Rashid Al Khader House Ajman
-lm_p_arabias_wildlife | Arabia's Wildlife Centre Sharjah
-lm_p_kalba_hanging_gardens | Kalba Hanging Gardens
-lm_p_al_qurm_kalba | Khor Kalba mangroves
-lm_p_historical_documents_centre | Al Shindagha historical district Dubai
-lm_p_chaos_karts | Chaos Karts Dubai
-lm_p_dm_museum | Dubai Municipality Museum Deira
-lm_p_aamnah_mosque | Aamnah Bint Ahmad Al Ghurair Mosque Ajman
-lm_p_shees | Shees village Sharjah mountains
-lm_p_sharjah_public_library | Sharjah Public Library
-lm_p_wadi_shees | Wadi Shees
-lm_p_pearls_kingdom | Al Montazah Pearls Kingdom Sharjah
-lm_p_souq_al_jubail | Souq Al Jubail Sharjah
-lm_p_al_noor_mosque | Al Noor Mosque Sharjah
-lm_p_souq_al_kabeer | Bur Dubai old souk
-lm_p_fossil_rock | Fossil Rock Sharjah
-lm_p_ajman_stud | Arabian horses Ajman Stud
-lm_p_al_luluyah_beach | Al Luluyah beach Khorfakkan
-lm_p_fili_fort | Fili fort Sharjah
-lm_p_terra | Terra Sustainability Pavilion Expo
-lm_p_al_hefaiyah_lake | Al Hefaiyah Lake Kalba
-lm_p_ifly_dubai | iFly Dubai indoor skydiving
-lm_p_al_dhaid_wildlife | Al Dhaid Sharjah
-lm_p_sharjah_safari | Sharjah Safari park
-lm_p_maraya | Maraya Art Centre Al Qasba
-lm_p_kalba_ice_factory | Kalba Ice Factory
-lm_p_al_tallah_camel | camel racing Ajman Al Tallah
-lm_p_al_khan_beach | Al Khan beach Sharjah
-lm_p_tel_moreeb | Moreeb dune Liwa
-lm_p_island_of_legends | Island of Legends Sharjah
-lm_p_al_dhafra_fort | Al Dhafra Fort
-lm_p_flag_island | Flag Island Sharjah
-lm_p_flying_saucer | Flying Saucer Sharjah
-lm_p_big_red | Big Red dune Sharjah Dubai Hatta road
+# nounsplash
+lm_p_mina_markets | Abu Dhabi fish market Mina
+lm_p_mina_markets2 | Mina Zayed port market Abu Dhabi
+lm_p_carpet_souk | Abu Dhabi carpet souk
+lm_souk_real | souk market UAE traditional
