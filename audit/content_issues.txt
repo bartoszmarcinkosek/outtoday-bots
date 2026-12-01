@@ -386,3 +386,12 @@
 2026-12-01 | place | eff8e443-d6e5-4502-8890-31ed829a6248 | Al Dhafra Fort | src:price | Card says paid entry (is_free false), but the page says entry is free. [strona: „Yes, entry to Qasr Al Muwaiji is free”] | unsure
 2026-12-01 | place | 8a46d8f0-4864-49e1-a706-a21dc9c87b11 | The Dubai Balloon | src:time | Card hours (Mon–Thu 10:00–20:00, Fri–Sun 10:00–22:00) differ from the page's stated opening hours. [strona: „open daily from sunrise to 11am and 6pm to midnight”] | fixed
 2026-12-01 | place | 44b70416-be5f-4650-a37e-72f52a400568 | Madar | src:price | Card says the place is not free, but the page states entry is free. [strona: „Entry Is free.”] | fixed
+2026-12-02 | event | c592ee13-cc7e-416a-8369-d0d44a543333 | Candlelight: Christmas Classics | price_text | Price_text says 'From AED 260' but the description says tickets are from AED 245. | open
+2026-12-02 | event | eb61c118-42a8-42e3-90ef-5619d068a6bc | The Hour of the Frost – New Year's Eve at Rixos The Palm Dubai | kid_friendly | Marked kid-friendly, but it is a New Year's Eve gala with house drinks, an afterparty and BAR1 entry, which is nightlife. | open
+2026-12-02 | event | fb1fbc54-78c3-47b9-bde6-13df1521e2ac | Ladies Day at Wet Cherry by FIVE LUXE JBR | title | Ladies' day offer is not marked ladies_only, and the card gives no ladies-only flag or detail. | open
+2026-12-02 | event | a6547eb3-af24-4690-8f14-f510e183700b | Minsoo Sohn at Abu Dhabi Festival 2026 | price_text | Says "Sold out" but the description states tickets from 150 AED; the price is not shown. | open
+2026-12-02 | event | dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae | CamelPhat + Shimza + Darque at WHITE Abu Dhabi | start_time | Card says 22:00 but the description says the night starts from 21:00. | open
+2026-12-02 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | kid_friendly | Family festival with family games and workshops is marked kid_friendly false, which looks wrong. | open
+2026-12-02 | place | 1607f729-cfd4-4c8f-ae41-d107a51e2faa | Museum of the Future | hours_text | Venue is temporarily closed, so it is not a reason to go out now. | open
+2026-12-02 | place | f1f7ce72-18f0-4996-accf-533ef47dbcd4 | Sharjah Calligraphy Museum | hours_text | Museum is temporarily closed, so it is not a reason to go out now. | open
+2026-12-02 | place | 8dd0249b-1766-4a51-8bc1-2aeb7d747541 | Abrahamic Family House | hours_text | Venue is temporarily closed, so it is not a reason to go out now. | open
