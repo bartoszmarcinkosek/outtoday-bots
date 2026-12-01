@@ -1,0 +1,39 @@
+name: Time finder (godziny wydarzeń)
+
+# Szuka godzin startu dla wydarzeń bez godziny (organizator / miejsce / sprzedawca biletów; godzina sprawdzona na stronie).
+# Zgoda Bartosza 1.12.2026: jednorazowo ok. 5 USD, potem co noc tylko nowe (ok. 0,20 USD).
+on:
+  schedule:
+    - cron: "45 23 * * *"     # 03:45 Dubaj – nowe wydarzenia z nocnych botów
+  workflow_dispatch:
+    inputs:
+      limit:
+        type: string
+        default: "200"
+permissions:
+  contents: write
+  actions: write
+concurrency: time-finder
+jobs:
+  times:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          LIMIT: ${{ inputs.limit || '40' }}
+          ALLOW_SEARCH: "1"   # zgoda właściciela 1.12.2026
+        run: python bot/time_finder.py | tee /tmp/tf.log
+      - if: always()
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add manual/times-*.json audit/notime_checked.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Time finder" && (git push -q || (git pull -q --rebase && git push -q)))
+          F=$(grep -oE "TF\|FILE\|.*" /tmp/tf.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
