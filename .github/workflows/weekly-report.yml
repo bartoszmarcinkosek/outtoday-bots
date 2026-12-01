@@ -1,0 +1,44 @@
+name: Weekly report (raport tygodniowy)
+
+# Raport tygodniowy dla właściciela pisze bot przez API (Sonnet), nie zadanie Claude. Decyzja właściciela 1.12.2026.
+# Poprawki kart robi nocna kontrola 03:07 i wtorkowe zadanie, więc raport tylko zbiera liczby i je opisuje (ok. 0,10 USD).
+on:
+  schedule:
+    - cron: "20 9 * * 0"      # niedziela 13:20 Dubaj (GitHub bywa spóźniony; zadanie 06:13 sprawdza i w razie braku uruchamia)
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "1 = wyślij e-mail, 0 = tylko zapisz"
+        type: string
+        default: "1"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency: weekly-report
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          GH_TOKEN: ${{ github.token }}
+          SEND: ${{ inputs.send || '1' }}
+        run: python bot/weekly_report.py
+      - run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/weekly_stats.txt audit/gaps.txt notes/weekly-*.html 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Weekly report" && (git push -q || (git pull -q --rebase && git push -q)))

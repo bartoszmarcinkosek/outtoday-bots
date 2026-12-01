@@ -1,0 +1,32 @@
+name: App errors (błędy apki)
+
+# Codzienna kontrola automatycznych zgłoszeń błędów z apki, bez zadania Claude. Brak błędów = jedna linia w logu.
+# Są błędy → diagnoza Sonneta do audit/app_errors_open.txt; poprawkę kodu robi poranne zadanie 06:13. Decyzja właściciela 1.12.2026.
+on:
+  schedule:
+    - cron: "40 21 * * *"     # 01:40 Dubaj (przed zadaniem 06:13)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: app-errors
+
+jobs:
+  errors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python bot/app_errors.py
+      - run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/app_errors_log.txt audit/app_errors_open.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "App errors check" && (git push -q || (git pull -q --rebase && git push -q)))
