@@ -16,3 +16,4 @@
 2026-11-28 | The Galleria Al Maryah Island | HTTP 200, 51 znaków (pusta lub błąd)
 2026-11-28 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-11-28 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
+2026-12-01 | Etihad Arena (etihad_arena) | lista /en/events pokazuje Hekayat Soutain 26.12, a bot go nie dodał – sprawdzić odczyt pozycji bez opisu

@@ -1,0 +1,19 @@
+{
+ "note": "1.12.2026 (wtorek): brakujące względem list wzorcowych (Coca-Cola Arena, Etihad Arena, Dubai Opera, Visit Abu Dhabi, Yas Island, DWTC, ADNEC, DSF, Visit Dubai). Ok. 80 pozycji sprawdzonych, brakowało 1 potwierdzonej u organizatora.",
+ "events": [
+  {
+   "title": "Hekayat Soutain – Asel Hamem & Hussam Al Rasam",
+   "category": "music",
+   "start_date": "2026-12-26",
+   "venue": "Etihad Arena, Yas Island",
+   "city": "Abu Dhabi",
+   "description": "An evening of Arabic music at Etihad Arena with two well-known voices sharing one stage: Asel Hamem and Hussam Al Rasam. Doors open at 8 pm.",
+   "price_text": "From AED 195",
+   "is_free": false,
+   "kid_friendly": false,
+   "official_url": "https://www.etihadarena.ae/en/event-booking/hekayat-soutain",
+   "status": "approved",
+   "source_name": "Etihad Arena"
+  }
+ ]
+}
