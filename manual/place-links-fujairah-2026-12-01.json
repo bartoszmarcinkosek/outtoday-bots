@@ -1,0 +1,63 @@
+{
+ "note": "1.12.2026: miejsca w Fujairah potwierdzone na stronie rządowego departamentu turystyki (tourism.fujairah.ae). Al Aqah Heritage Village: link do bloga RAK usunięty (to nie strona oficjalna).",
+ "update_place_ids": [
+  {
+   "id": "6f902435-3e5d-4862-96ab-68cf5e5b2028",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/fujairah-museum"
+   }
+  },
+  {
+   "id": "1b69373d-beb0-41c2-bd1f-8c74cd5a877b",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/souq-al-juma"
+   }
+  },
+  {
+   "id": "a3762159-c158-4d2b-a17c-490bff079547",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/sheikh-zayed-mosque"
+   }
+  },
+  {
+   "id": "b3023289-6f64-4bac-9369-524d77c55a27",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/al-aqah-beach"
+   }
+  },
+  {
+   "id": "109cdc74-cc89-4a7e-b2b9-97cfbebfa162",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/parks"
+   }
+  },
+  {
+   "id": "ead8daca-663f-41bb-94c9-e400fdf69d3d",
+   "set": {
+    "official_url": null
+   }
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "6f902435-3e5d-4862-96ab-68cf5e5b2028",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "1b69373d-beb0-41c2-bd1f-8c74cd5a877b",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "a3762159-c158-4d2b-a17c-490bff079547",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "b3023289-6f64-4bac-9369-524d77c55a27",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "109cdc74-cc89-4a7e-b2b9-97cfbebfa162",
+   "date": "2026-12-01"
+  }
+ ]
+}
