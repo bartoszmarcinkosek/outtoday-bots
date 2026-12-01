@@ -2,8 +2,9 @@ name: Instagram (official accounts -> pending events)
 
 on:
   # CODZIENNIE od 29.11.2026 (decyzja właściciela: „Insta od dziś”, jakość najważniejsza), ~0,11 USD/uruchomienie
-  schedule:
-    - cron: "5 22 * * *"   # codziennie 02:05 Dubaj (od 1.12.2026; wcześniej dni nieparzyste + zadanie Claude w parzyste)
+  # 1.12.2026: harmonogram GitHuba w tym repo odpala się 5–8 godzin po czasie albo wcale (pomiar z 31 przebiegów).
+  # Dlatego ten bot uruchamia co noc zadanie Claude „nocny tester kart” (00:17 Dubaj) przez workflow_dispatch – bez crona,
+  # żeby spóźniony harmonogram nie puścił go drugi raz (koszt AI). Zgoda Bartosza 1.12: „ROBIĆ!”.
   workflow_dispatch:
     inputs:
       dry_run:

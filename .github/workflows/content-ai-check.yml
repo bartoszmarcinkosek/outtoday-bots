@@ -4,7 +4,7 @@ name: Content AI check (treść kart)
 # zgłoszenia: audit/content_issues.txt, poprawia je nocna kontrola 3. Decyzja właściciela 29.11.2026.
 on:
   schedule:
-    - cron: "10 19 * * *"   # 23:10 Dubaj
+    # nocny przebieg (recheck=200) uruchamia zadanie Claude „nocny tester kart” – harmonogram GitHuba spóźnia się 5–8 h
     - cron: "7 6 * * *"     # 10:07 Dubaj – nowe karty z porannych botow (decyzja 30.11.2026)
   workflow_dispatch:
     inputs:

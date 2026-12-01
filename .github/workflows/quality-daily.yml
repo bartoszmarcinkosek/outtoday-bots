@@ -4,8 +4,9 @@ name: Quality daily (linki, duplikaty, daty, pinezki, źródła)
 # Część AI: porównanie wydarzeń, miejsc i ofert ze stroną źródłową (400 kart na noc, każda karta raz na tydzień, ok. 0,10 USD za noc).
 # Nic nie zmienia w danych – raport: audit/quality_report.txt, sprzeczności ze źródłem: audit/content_issues.txt (open).
 on:
-  schedule:
-    - cron: "30 21 * * *"   # 01:30 Dubaj
+  # 1.12.2026: harmonogram GitHuba w tym repo odpala się 5–8 godzin po czasie albo wcale (pomiar z 31 przebiegów).
+  # Dlatego ten bot uruchamia co noc zadanie Claude „nocny tester kart” (00:17 Dubaj) przez workflow_dispatch – bez crona,
+  # żeby spóźniony harmonogram nie puścił go drugi raz (koszt AI). Zgoda Bartosza 1.12: „ROBIĆ!”.
   workflow_dispatch:
     inputs:
       max:

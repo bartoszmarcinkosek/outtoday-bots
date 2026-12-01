@@ -1,10 +1,9 @@
 name: Events bot
 
 on:
-  # 1.12.2026 (Bartosz: zadanie Claude 06:13 ma nie czekać 3 godziny na boty): boty startują same w nocy,
-  # zadanie „codzienne boty” przychodzi na gotowe i tylko sprawdza, czy ruszyły (jeśli nie – uruchamia je).
-  schedule:
-    - cron: "10 22 * * *"   # codziennie 02:10 Dubaj (trwa ok. 3 h)
+  # 1.12.2026: harmonogram GitHuba w tym repo odpala się 5–8 godzin po czasie albo wcale (pomiar z 31 przebiegów).
+  # Dlatego ten bot uruchamia co noc zadanie Claude „nocny tester kart” (00:17 Dubaj) przez workflow_dispatch – bez crona,
+  # żeby spóźniony harmonogram nie puścił go drugi raz (koszt AI). Zgoda Bartosza 1.12: „ROBIĆ!”.
   workflow_dispatch:
     inputs:
       dry_run:
