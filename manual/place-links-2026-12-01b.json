@@ -1,0 +1,27 @@
+{
+ "note": "1.12.2026: miejsca, których strony bot place_links nie odczytał – potwierdzone przeglądarką botów (strona działa i opisuje to miejsce). Odrzucone: Ajman Dhow Yard (domena przekierowuje do kasyna), Art House Cafe (domena wygasła), Hindu Temple (Coming Soon).",
+ "update_place_ids": [
+  {
+   "id": "5ab4df62-dafc-48f9-9f61-7ed6a30e7387",
+   "set": {
+    "official_url": "https://www.theworkshopdubai.com/"
+   }
+  },
+  {
+   "id": "6c46cf95-a9a4-428a-a360-4e711d731b86",
+   "set": {
+    "official_url": "https://airmaniax.com/yas-mall-abu-dhabi/"
+   }
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "5ab4df62-dafc-48f9-9f61-7ed6a30e7387",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "6c46cf95-a9a4-428a-a360-4e711d731b86",
+   "date": "2026-12-01"
+  }
+ ]
+}
