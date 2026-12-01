@@ -1,5 +1,6 @@
 # 1.12.2026: wszystkie linki z apki – które otwierają się w telefonie z ostrzeżeniem (brak https / zły certyfikat). Tylko raport.
 import datetime as dt
+import re
 import os
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -30,7 +31,8 @@ def check(u):
         if r.url.startswith("http://"):
             return u, "brak https", r.url
     except requests.exceptions.SSLError as e:
-        return u, "certyfikat: " + str(e)[:80], ""
+        m = re.search(r"certificate verify failed: ([^(]+)|(hostname[^']+)|(WRONG_VERSION_NUMBER|SSLV3_ALERT[A-Z_]*|TLSV1_ALERT[A-Z_]*)", str(e))
+        return u, "certyfikat: " + (m.group(0)[:90] if m else str(e)[-90:]), ""
     except requests.RequestException:
         return u, None, ""
     return u, None, ""

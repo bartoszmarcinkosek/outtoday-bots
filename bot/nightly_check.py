@@ -94,8 +94,11 @@ for u in todo:
             why = f"HTTP {r.status_code}"
         elif r.url.startswith("http://"):
             why = "TLS: brak https"  # 1.12.2026: telefon pokazuje ostrzeżenie „witryna nie obsługuje bezpiecznego połączenia”
-    except requests.exceptions.SSLError:
-        why = "TLS: zły certyfikat"   # np. wygasły (madcap.ae) – telefon pokazuje „connection is not private”
+    except requests.exceptions.SSLError as ex:
+        # tylko błędy, które telefon też pokaże (wygasły, cudzy, samopodpisany). „unable to get local issuer” to brak
+        # certyfikatu pośredniego – Chrome i iPhone go dociągają, więc strona w telefonie działa (np. dubaiculture.gov.ae)
+        if re.search(r"expired|hostname|mismatch|self.signed|SSLV3_ALERT|TLSV1_ALERT|WRONG_VERSION", str(ex), re.I):
+            why = "TLS: zły certyfikat"   # np. wygasły (madcap.ae) – telefon pokazuje „connection is not private”
     except requests.exceptions.ConnectionError as ex:
         if "Name or service not known" in str(ex) or "NameResolutionError" in str(ex):
             why = "domena nie istnieje"
