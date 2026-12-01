@@ -294,7 +294,7 @@ function Tonight(p: { city: string; cards: Item[]; onEnd: (saved: string[]) => v
   const day = new Date().toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
   const card = (it: Item, top: boolean) => {
     const ph = photoFor(it);
-    const when = [fmtTime(it.event?.start_time ?? null), it.event?.venue].filter(Boolean).join(' · ');
+    const when = [fmtTime(it.event?.start_time ?? null) ?? 'Today', it.event?.venue].filter(Boolean).join(' · ');
     return (
       <ImageBackground source={(ph ? photoSource(ph, true) : undefined) as any} style={st.card} imageStyle={{ borderRadius: 24 }} resizeMode="cover">
         <View style={[st.tileShade, { borderRadius: 24 }]} />

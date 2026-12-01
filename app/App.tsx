@@ -473,7 +473,10 @@ function Main({ fresh }: { fresh: boolean }) {
       const ev = rankToday(sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === today && !endedToday(i, now)
         && (!i.event.start_time || i.event.start_time.slice(0, 5) >= hm || !!i.event.end_date)), 'default'), now);
       const liked = (i: Item) => (ints.includes(i.catKey) ? 0 : 1);
-      return ev.map((it, k) => ({ it, k })).sort((a, b) => liked(a.it) - liked(b.it) || a.k - b.k).map((x) => x.it);
+      // 1.12.2026 (Bartosz): karta bez zdjęcia i bez godziny wygląda pusto – najpierw jednodniowe z godziną, bez zdjęcia wcale
+      const timed = (i: Item) => (i.event!.start_time && !i.event!.end_date ? 0 : 1);
+      return ev.filter((i) => photoFor(i) !== null).map((it, k) => ({ it, k }))
+        .sort((a, b) => timed(a.it) - timed(b.it) || liked(a.it) - liked(b.it) || a.k - b.k).map((x) => x.it);
     };
     return (
       <>
