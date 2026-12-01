@@ -227,10 +227,14 @@ for e in {x["id"]: x for x in events}.values():
         _vk = lambda v: re.sub(r"[^a-z]", "", (v or "").lower().split(",")[0].split("·")[0])[:12]
         if e["city"] not in _CITY_EV:
             _CITY_EV[e["city"]] = db.get("events", {"select": "id,title,start_date,end_date,venue", "status": "eq.approved", "city": f"eq.{e['city']}", "limit": "3000"})
+        # „Riverdance 2027 at Etihad Arena in Abu Dhabi” = „Riverdance” (pełna kontrola 1.12.2026): końcówka „at <to samo miejsce>” nie zmienia eventu
+        def _cut_at(t, v):
+            m = re.search(r"\s(?:at|@)\s+(.+)$", t, re.I)
+            return t[:m.start()] if m and _vk(v) and _vk(m.group(1))[:8] == _vk(v)[:8] else t
         for o in _CITY_EV[e["city"]]:
             if o["id"] == e["id"] or o["start_date"] == e["start_date"] or _vk(o.get("venue")) != _vk(e.get("venue")) or frozenset((o["id"], e["id"])) in NOT_DUPES:
                 continue
-            if _norm(o["title"]) and _norm(o["title"]) == _norm(e["title"]):
+            if _norm(_cut_at(o["title"], o.get("venue"))) and _norm(_cut_at(o["title"], o.get("venue"))) == _norm(_cut_at(e["title"], e.get("venue"))):
                 ov = o["start_date"] <= (e.get("end_date") or e["start_date"]) and e["start_date"] <= (o.get("end_date") or o["start_date"])
                 gap = abs((dt.date.fromisoformat(o["start_date"]) - dt.date.fromisoformat(e["start_date"])).days)
                 weekly = gap % 7 == 0  # cotygodniowe spotkania (Saturday Run, Sunday Padel) – osobne karty na każdy tydzień są OK

@@ -1,0 +1,124 @@
+{
+ "note": "1.12.2026 (wtorek): pełna kontrola bazy (CHECK z błędną datą) + kontrola 30 dni (80 wydarzeń sprawdzonych na stronach organizatorów/biletów). Riverdance/Charlie/CATS z Etihad Arena miały przesunięte daty sąsiedniej pozycji (duplikaty właściwych kart); Sharon Verma przeniesiony na 27.12 (karta już jest); godziny ze „Start” zamiast „Doors”; recitale Abu Dhabi Festival w Emirates Palace (strona festiwalu).",
+ "reject_event_ids": [
+  "4360a316-d9ab-4692-a773-16633ec05f30",
+  "87bcf94b-5974-4826-958f-72de9fd6ec42",
+  "7442360c-9508-40da-a8a2-0c9b0b097820",
+  "29fc458b-c4c6-4c05-a351-451309e94f8a"
+ ],
+ "hide_event_ids": [],
+ "hide_deal_ids": [],
+ "update_event_ids": [
+  {
+   "id": "769ac58a-7fb0-4c88-a5a2-c4bf8265cf91",
+   "set": {
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-24",
+    "price_text": "From AED 85"
+   }
+  },
+  {
+   "id": "78cddc2e-4f55-4eaf-a22d-efb3c111149f",
+   "set": {
+    "end_date": "2026-12-27"
+   }
+  },
+  {
+   "id": "a6547eb3-af24-4690-8f14-f510e183700b",
+   "set": {
+    "price_text": "Sold out",
+    "venue": "Emirates Palace Mandarin Oriental"
+   }
+  },
+  {
+   "id": "da544776-c8ef-453b-b0ce-b33a771e93d7",
+   "set": {
+    "venue": "Emirates Palace Mandarin Oriental",
+    "end_time": "21:30"
+   }
+  },
+  {
+   "id": "eb28d886-0a3c-438a-a58b-8b81b696a17f",
+   "set": {
+    "venue": "Emirates Palace Mandarin Oriental",
+    "end_time": "21:30"
+   }
+  },
+  {
+   "id": "eba2cf48-50ab-4785-b318-bf52ae8d905a",
+   "set": {
+    "price_text": "From AED 345"
+   }
+  },
+  {
+   "id": "9e448eb6-ae85-407e-8184-b25b66645c27",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "id": "b74c20e1-4eaf-46f4-a674-a57c5abc5e77",
+   "set": {
+    "price_text": "From AED 199"
+   }
+  },
+  {
+   "id": "7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "price_text": "Free festival entry; concerts ticketed separately",
+    "is_free": true
+   }
+  },
+  {
+   "id": "c592ee13-cc7e-416a-8369-d0d44a543333",
+   "set": {
+    "price_text": "From AED 260",
+    "start_time": "19:00"
+   }
+  },
+  {
+   "id": "a936a7c2-313e-4474-b1ec-c3230b20f563",
+   "set": {
+    "price_text": "From AED 245; selected dates",
+    "start_time": "21:00"
+   }
+  },
+  {
+   "id": "9eaa9360-3d8d-4a2d-b056-0045fc9dd31a",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "33a3a4f0-c750-484c-a736-f757e8700e35",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "6590967c-744b-4824-9994-149e117cc06b",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "0d08f18b-da68-460c-9425-3293df93e2c0",
+   "set": {
+    "start_time": "23:30"
+   }
+  },
+  {
+   "id": "bff73b73-f38f-4c5b-bad4-080c5ad6f309",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  }
+ ]
+}

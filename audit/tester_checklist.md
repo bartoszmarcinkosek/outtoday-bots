@@ -123,3 +123,4 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-01 | Kabaret z kolacją ze zdjęciem steku; turniej i bieg dla dzieci ze zdjęciem dorosłych | Paris Paradis Dinner Show & Live Cabaret; Manchester City Abu Dhabi Cup (U8–U16); Fujairah Kids Fun Run | photos.ts: cabaret/dinner show → theatre; klucze football_kids, running_kids (ikonki do zdjęć 447–448)
 2026-12-01 | Godzina otwarcia drzwi jako start (Platinumlist „Doors 18:00 Start 19:00”) | Wary Nichen, Hakim Jemili, New Year Miracles | poprawione; przy Platinumlist bierz „Start”, nie „Doors”
 2026-12-01 | Turniej drużyn (zapisy) jako darmowe wydarzenie bez opisu | Manchester City Abu Dhabi Cup | is_free false, opis ze strony Man City
+- [ ] Ten sam spektakl w tej samej arenie pod tytułem z „at <miejsce> in <miasto>” i z datą sąsiedniej pozycji listy (Riverdance/Charlie/CATS, Etihad Arena) → odrzuć kartę z błędną datą (pełna kontrola 1.12)
