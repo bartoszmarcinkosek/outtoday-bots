@@ -90,4 +90,5 @@ export const PHOTO_OFF = new Set<string>([
   '6590967c-744b-4824-9994-149e117cc06b', // The Language of Love – A Vendamour Production – AI 2026-12-01: Daytime outdoor terrace, but the event is an 8pm indoor theatre show. (było lm_madinat-32)
   '67b52fb5-62f8-4de4-87dc-ceae1f076a48', // Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open – AI 2026-12-01: Horse racing photo for a ladies' golf open; wrong activity and men shown on a ladies-only event. (było horse-1)
   '7bf067ce-c82d-4358-9276-d46627b1a2df', // Christmas Tree Lighting at Sofitel Dubai Downtown – AI 2026-12-01: Card is an indoor hotel lobby tree lighting, but the photo shows a beach setting. (było xmas-9)
+  'a80b55d4-3a1f-421c-b961-03f06cf0b5c4', // Bella's Big Emotion Playdate – poranny spektakl dla małych dzieci, a dostawał uliczkę Alserkal Avenue (tester A 2.12)
 ]);

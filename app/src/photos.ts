@@ -409,6 +409,9 @@ const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera
 
 const RULES: [RegExp, string][] = [
   // 1.12: turniej golfowy w klubie jeździecko-golfowym (Al Ain Equestrian, Shooting & Golf Club … Open) dostawał konia
+  // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
+  [/^(?![\s\S]*\bmen'?s\b)(?=[\s\S]*\b(ladies|women'?s?)\b)(?=[\s\S]*(golf|\blinks\b|els club|\bladies (amateur )?open\b))/i, 'golf_ladies'],
+  [/\bjunior (amateur )?open\b|\bajga\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
@@ -490,7 +493,7 @@ const RULES: [RegExp, string][] = [
   // namorzyny, mokradła, rezerwaty przyrody: własne zdjęcie (albo ikonka), nigdy miejski park z fontanną
   [/mangrove|wetland|nature reserve|bird sanctuary|flamingo(?! beach)/i, 'mangrove'],  // Flamingo Beach (RAK) to plaża, nie namorzyny (29.11)
   // wyścig żaglówek / dhow (Dubai Offshore Sailing Club) – nie paddleboard wśród namorzynów (tester 26.11)
-  [/dhow (sailing )?race|sailing race|dhow sailing|offshore sailing|sail ?gp|sail grand prix/i, 'sailing'],  // SailGP: katamarany, nie paddleboard (tester 26.11)
+  [/dhow (sailing )?race|sailing race|dhow sailing|offshore sailing|sail ?gp|sail grand prix|sailing championship|modern sailing/i, 'sailing'],  // SailGP: katamarany, nie paddleboard (tester 26.11)
   // wioślarstwo na ergometrach (Masfout X Indoor Rowing w siłowni) – nie kajaki (tester A 27.11)
   [/indoor rowing|rowing[\s\S]*\bgym\b|ergometer/i, 'fitness'],
   // fala w basenie (Surf Abu Dhabi): nie paddleboard wśród namorzynów (tester A 28.11) – ikonka do czasu zdjęcia
@@ -587,7 +590,7 @@ const RULES: [RegExp, string][] = [
   [/new year'?s day\b/i, 'dinner'],
   [/new year|\bnye\b|hogmanay/i, 'nye'],
   // świąteczny koncert / pokaz magii / warsztaty: rodzaj, nie choinka (przegląd 27.11)
-  [/\bmagic(ian)? show|magic phil/i, 'theatre'],
+  [/\bmagic(ian)? show|magic phil|magic (and|&) illusion|illusionist/i, 'theatre'],  // Joe Labero (iluzjonista) dostawał wokalistę – tester A 2.12
   [/\bmakers\b/i, 'workshop'],  // Little Christmas Makers (prace plastyczne) dostawał koło garncarskie (28.11)
   [/(christmas|xmas|festive)\b.*\bconcert\b/i, 'concert'],
   [/santa|christmas|xmas|\bnatale\b|\bno[eë]l\b/i, 'xmas'],  // brunch z Mikołajem → zdjęcie świąteczne (zgłoszenie 26.11)
@@ -618,7 +621,7 @@ const RULES: [RegExp, string][] = [
 // Czynność w tytule (joga, bieg, warsztaty) wygrywa z miejscem/klimatem w tytule (Time Out Market, targ, plaża):
 // „Yoga with POSTURE at Time Out Market” to joga, nie food trucki (Aga 27.11).
 const ACTIVITY = new Set(['facepaint', 'yoga', 'running', 'fitness', 'cycling', 'swimming', 'aquafit', 'padel', 'tennis', 'classes', 'painting',
-  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain', 'running_kids', 'kidsrun', 'football_kids']);
+  'cooking', 'workshop', 'quiz', 'boardgames', 'cleanup', 'dance', 'dance_ladies', 'sport_ladies', 'trampoline', 'obstacle', 'bodybuilding', 'trail_mountain', 'running_kids', 'kidsrun', 'football_kids', 'golf_ladies', 'golf_kids']);
 export function ruleFor(text: string): [RegExp, string] | undefined {
   // dekorowanie domków z piernika to święta, nie warsztat garncarski ani kuchnia (Aga 28.11)
   if (/gingerbread/i.test(text)) return [/gingerbread/i, 'xmas'];
@@ -655,7 +658,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
+const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)

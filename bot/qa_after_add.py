@@ -253,6 +253,9 @@ for e in {x["id"]: x for x in events}.values():
     # kod fazy turnieju zamiast nazwy („Final: Winner of Q1 v Winner of Q2”, „Qualifier 1: Seed 1 vs Seed 2”) – tester B 30.11.2026
     if re.search(r"\bwinner of (q|sf|qf|match)\s?\d|\bseed \d+ vs\.? seed \d+|\bloser of (q|match)\s?\d", e["title"], re.I):
         out("WARN", "event", e["id"], e["title"], "tytuł z kodem fazy turnieju – wpisz nazwę turnieju (np. „DP World ILT20 Final”)")
+    # zawody skoków rozbite na karty klas FEI („CSIJ-A Abu Dhabi”, „CSICh-A …”, „CSI1* …” – ten sam pokaz, te same dni) – tester A 2.12.2026
+    if re.match(r"^\s*(abu dhabi |[a-z]+ )?(fbma )?csi(o|ch|j|y|yh|u25|am)?\d?\*?(-[a-z]+)?\b", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tytuł zaczyna się kodem klasy FEI (CSI…) – jedna karta na zawody z czytelnym tytułem, np. „Al Forsan International Show Jumping (CSI4*)”")
     # pakiet pobytu w hotelu jako wydarzenie („National Day Stay with …”) – tester B 30.11.2026
     if re.search(r"\b(stay|staycation|room package|night stay)\b", e["title"], re.I) and re.search(r"\bbook (a|your) stay|\bper night\b|\broom\b", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "pakiet pobytu w hotelu – to oferta (staycation), nie wydarzenie")

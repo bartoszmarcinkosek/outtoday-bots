@@ -1,0 +1,185 @@
+{
+ "note": "Tester A 2.12.2026: zawody skoków (uaeerf) rozbite na karty klas (CSI1*, CSIJ-A, CSICh-A…) – jedna karta na zawody z czytelnym tytułem, '-W' to kwalifikacja Pucharu Świata, nie 'dla kobiet'; literówka 'Dubai Offhsore' i skróty miejsc (DIMC, DOSC, Dubai Creek); rok następnego roku w tytule sylwestra; iluzjonista jako koncert; zajęcia taneczne 'Latin Jazz' jako jazz; Saadiyat Nights z linkiem z maila (mimecast). Miejsca: 22 potwierdzone na stronie własnej/turystycznej (Verified); martwe linki: Al Ain Raceway (konto hostingu zawieszone) i Flip Out (domena na sprzedaż) → strona turystyczna.",
+ "update_event_ids": [
+  {
+   "id": "152266f5-eed6-42a5-a5ae-c85f7d1cdfba",
+   "set": {
+    "title": "Al Bahiya International Show Jumping (CSI2*, CSI1*, Young Horses)",
+    "description": "International FEI show jumping at Al Bahiya, ADEC, Abu Dhabi: CSI2*, CSI1* and young-horse classes over four days."
+   }
+  },
+  {
+   "id": "7428cd46-0902-47b3-b70d-bd7de5d8e1a6",
+   "set": {
+    "title": "Abu Dhabi International Show Jumping at Al Forsan (CSI4*)",
+    "description": "FEI show jumping week at Al Forsan Sports Resort: CSI4* and CSI1* plus junior, young rider, U25 and children classes."
+   }
+  },
+  {
+   "id": "560e58e6-efd9-4835-965a-b8694ef55d85",
+   "set": {
+    "title": "FBMA International Show Jumping at Al Forsan (CSI2*)",
+    "description": "Fatima Bint Mubarak Academy FEI show jumping at Al Forsan Sports Resort over New Year: CSI2*, young horses, U25, junior, young rider and children classes."
+   }
+  },
+  {
+   "id": "a689f637-3b5e-46f2-a29a-f334c54fa2ab",
+   "set": {
+    "title": "Abu Dhabi International Show Jumping (CSI5*-W)",
+    "description": "Top-level FEI show jumping at Abu Dhabi Equestrian Club: CSI5* World Cup qualifier (Arab League) and CSI2* classes over five days."
+   }
+  },
+  {
+   "id": "fa97a56e-b274-41bb-b80a-d3fc80595f11",
+   "set": {
+    "title": "Al Ain International Show Jumping (CSI3*-W)",
+    "description": "FEI show jumping at Al Ain Equestrian, Shooting & Golf Club: CSI3* World Cup qualifier (Arab League) and young-horse classes."
+   }
+  },
+  {
+   "id": "5fe87b19-9849-45cf-aed5-73b9da368614",
+   "set": {
+    "title": "Fujairah International Show Jumping (CSI3*)",
+    "description": "International FEI show jumping (CSI3*) in Fujairah over four days."
+   }
+  },
+  {
+   "id": "79e59ab7-f29c-4e01-8a10-52b2d449f02c",
+   "set": {
+    "venue": "Dubai International Marine Club, Mina Seyahi"
+   }
+  },
+  {
+   "id": "05ff170b-0998-4083-9fc8-92a4ffa3e423",
+   "set": {
+    "venue": "Dubai International Marine Club, Mina Seyahi"
+   }
+  },
+  {
+   "id": "b43b9344-cd6c-4fc4-865a-2d914d9260f3",
+   "set": {
+    "venue": "Dubai International Marine Club, Mina Seyahi"
+   }
+  },
+  {
+   "id": "ef42c37a-6822-4b69-b296-12930a2e4207",
+   "set": {
+    "venue": "Dubai Offshore Sailing Club"
+   }
+  },
+  {
+   "id": "5e35690b-98d6-4599-b958-68f57752e688",
+   "set": {
+    "title": "New Year's Eve at DOORS Dubai Mall"
+   }
+  },
+  {
+   "id": "4bdd8920-02d1-4c05-bf03-d6ac8166a4ab",
+   "set": {
+    "description": "Stand-up comedy from British comedian and prankster Simon Brodkin (known for his character Lee Nelson) at New Covent Garden Theatre."
+   }
+  },
+  {
+   "id": "497d640a-df9a-4565-95db-ed81fdc4f107",
+   "set": {
+    "category": "culture"
+   }
+  },
+  {
+   "id": "c8f1c1b3-d394-4b33-916e-ee7e204cd4ac",
+   "set": {
+    "title": "Latin Jazz Dance Class (Ladies)"
+   }
+  },
+  {
+   "id": "9ff03c0c-0624-461a-91ca-68158fc19e97",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/events/saadiyat-nights",
+    "description": "Saadiyat Nights, the open-air winter concert series on Saadiyat Island with international headliners; line-up and tickets on the official page."
+   }
+  },
+  {
+   "id": "1e5de90f-2ad0-4e0c-bdf9-5ef6e528f6eb",
+   "set": {
+    "venue": "Dubai Creek Golf & Yacht Club"
+   }
+  },
+  {
+   "id": "83f09ffc-ef3a-4bf6-a063-d37024cd1528",
+   "set": {
+    "venue": "Dubai Creek Golf & Yacht Club"
+   }
+  },
+  {
+   "id": "93692680-e749-4be5-bdad-a1e0a2426e1d",
+   "set": {
+    "venue": "Dubai Creek Golf & Yacht Club"
+   }
+  },
+  {
+   "id": "438179f2-e674-4ce1-bf86-723e20a7e2d7",
+   "set": {
+    "venue": "Dubai Hills Golf Club"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "06bc48e1-0686-411c-aaf0-0b0f12a48c7d",
+  "1c488a7a-76ef-47e7-b8e7-9708d4030381",
+  "1460d4c9-8cf3-463d-8bf2-cd2692c5d616",
+  "1a060015-f863-4263-8269-c3991ee50842",
+  "43620806-1529-40b2-926b-5a12721f0d11",
+  "71f8c399-e1ef-4d1c-ad49-a5d42a6fb190",
+  "d9551b77-ab28-4a09-ab92-141ea04244e4",
+  "4fc54d06-a890-4ab2-8cb4-0565676be313",
+  "a1d487f2-08d4-4ce9-90c1-4e84c350a090",
+  "acd27162-d4af-49aa-9a84-07ab88c2b316",
+  "c9e1b173-5eb0-46aa-b903-7e54f098271f",
+  "cb2e7a12-d6a8-4abf-818e-b422bd69c273",
+  "d7825342-7a46-48bd-a2ef-73e037e68127",
+  "ad114ae6-9878-4f4e-ac96-999125e7ba2b"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "067bf726-a842-4853-80ca-d65c901ef7ea",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/where-to-go/sports-clubs/al-ain-raceway"
+   }
+  },
+  {
+   "id": "562f5891-0afe-4b31-b28d-07382e0793a2",
+   "set": {
+    "official_url": "https://www.visitdubai.com/en/places-to-visit/flip-out-dubai"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "08996438-89c6-450d-a522-60a38401ac89",
+  "48650433-0c3e-4ebc-83b8-0ca52867957f",
+  "393cd622-5465-482a-851f-5d347cba5bc2",
+  "34381212-7fd8-4830-aadc-f25516a5af87",
+  "0773cf3c-412d-4beb-a7b4-72f95b310731",
+  "69227039-8435-4605-b526-6a6e9a290f98",
+  "0a21b4c4-b95e-4458-abd6-bdb349b4dc54",
+  "801b5a23-8788-4f99-83ae-857c77f11243",
+  "8a7091f2-e76c-4529-9179-98575bed4f2c",
+  "8adde3f6-2757-47a6-9421-bea2c79216bb",
+  "88a08e71-b9b1-4f27-bcd3-fca58de8ab1a",
+  "5febcc62-4a00-4689-a738-e9c0148baced",
+  "59ea99b9-ffb1-4884-80d6-308fc0c7adf5",
+  "0e10e40e-352d-431a-8a9b-945b6be18b71",
+  "1477e1db-b0fa-48dd-a453-0d0f9b6f58d7",
+  "8dd0249b-1766-4a51-8bc1-2aeb7d747541",
+  "144270c5-7967-4861-a46f-fa475c80d4d5",
+  "8a46d8f0-4864-49e1-a706-a21dc9c87b11",
+  "399d3568-9333-4054-bd64-88fa284346bb",
+  "4a87d9cf-4e1d-44fb-a65c-a9f8dc798bee",
+  "83101e8b-21b5-4ad8-9654-8acfd56fd9f6",
+  "29f6c88d-ac5d-46d7-b3d6-04592e903e16"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
