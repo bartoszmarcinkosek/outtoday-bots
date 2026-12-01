@@ -2,45 +2,355 @@
  "note": "Oficjalne strony dla miejsc bez linku (bot place_links, 1.12.2026) – strona sprawdzona: działa i wymienia miejsce",
  "update_place_ids": [
   {
-   "id": "031d648d-3c5f-4aaa-8134-fcbbf4759231",
+   "id": "1e9f88b3-4235-421d-b6d5-56456db9d39b",
    "set": {
-    "official_url": "https://visitabudhabi.ae/en/things-to-do/shopping/mina-markets"
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/fish-market"
    }
   },
   {
-   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
+   "id": "265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab",
    "set": {
-    "official_url": "https://www.visitsharjah.com/en/activities/nature/wadi-al-helo/"
+    "official_url": "https://www.zhic.gov.ae/en"
    }
   },
   {
-   "id": "08f6ab97-d79a-4891-a4d5-696818e1c4be",
+   "id": "266164d9-2228-4fe0-a0b2-18d5ca8190c7",
    "set": {
-    "official_url": "https://www.hiveboardgame.com/"
+    "official_url": "https://culturalmap.gov.ae/en/facilities/falaj-al-mualla-fort"
    }
   },
   {
-   "id": "10830757-a6bb-46f9-bbac-b5d1c47a5256",
+   "id": "2e0964f3-fec8-4f98-9077-5e34ed6d0954",
    "set": {
-    "official_url": "https://www.visitsharjah.com/activities/heritage/khor-kalba-fort/"
+    "official_url": "https://www.visitsharjah.com/en/activities/heritage/al-rabi-tower/"
+   }
+  },
+  {
+   "id": "4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/nature-and-wildlife/al-hefaiyah-mountain-conservation-centre/"
+   }
+  },
+  {
+   "id": "4efb4f2f-5c2e-4d95-b76b-f78d1d815f26",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/beaches/khorfakkan-beach/"
+   }
+  },
+  {
+   "id": "52fc5728-951f-4464-995c-eb97d533a894",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/culture/landmarks-and-architecture/sheikh-khalifa-bin-zayed-al-nahyan-mosque"
+   }
+  },
+  {
+   "id": "551d09b7-ba1e-4155-ad44-10d8f07e4816",
+   "set": {
+    "official_url": "https://abudhabiculture.ae/en/cultural-heritage/tangible/unesco-world-heritage-site/bidaa-bint-saud"
+   }
+  },
+  {
+   "id": "635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5",
+   "set": {
+    "official_url": "https://www.brownbearmagic.shop/"
+   }
+  },
+  {
+   "id": "64a7dfc3-7295-4325-95f9-02a4d049063f",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/family/hanging-gardens-in-kalba/"
+   }
+  },
+  {
+   "id": "66abb49d-fe05-45e5-a392-a3b162b37810",
+   "set": {
+    "official_url": "https://visitalain.ae/en/experiences/shopping/souq-al-qattara"
+   }
+  },
+  {
+   "id": "6cbc99d5-6655-431b-9376-124826d5528e",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/nature-and-wildlife/kalba-corniche-park/"
+   }
+  },
+  {
+   "id": "70aac5c5-1bc9-4bb3-bd41-eac1355f4e7d",
+   "set": {
+    "official_url": "https://sharjah24.ae/en/Articles/2023/01/02/Najd-Al-Maqsar-A-unique-tourist-attraction"
+   }
+  },
+  {
+   "id": "7238d021-03e6-44f0-bafd-eaeb82546b57",
+   "set": {
+    "official_url": "http://www.wearepicasso.com"
+   }
+  },
+  {
+   "id": "791ff1ca-cf2e-4aec-b015-a2710a84fc9a",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/nature-and-wildlife/khor-kalba-mangrove-centre/"
+   }
+  },
+  {
+   "id": "833210a7-de38-4f17-95fd-8ecdee747585",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/marsa-ajman"
+   }
+  },
+  {
+   "id": "97c7a335-709d-4f01-88ff-365f71a73391",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/nature/al-suhub-rest-house/"
+   }
+  },
+  {
+   "id": "9dd7def3-ea5b-45fb-bff9-669289909f3d",
+   "set": {
+    "official_url": "https://www.alzorahcity.com/mangrove-natural-reserve"
+   }
+  },
+  {
+   "id": "a8316631-7ebe-4716-9a8d-32ba8dfeb541",
+   "set": {
+    "official_url": "https://moccae.gov.ae/en/knowledge/ecotourism/ghail-kalba-dam"
+   }
+  },
+  {
+   "id": "b5b65fe1-65e2-49fe-af56-f0abe095650e",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/family/al-hefaiyah-lake/"
+   }
+  },
+  {
+   "id": "b740f9a1-d8d9-426e-a4b5-4efa0cc5341a",
+   "set": {
+    "official_url": "https://mediaoffice.ae/en/news/2024/july/07-07/jebel-ali-beach-development-project"
+   }
+  },
+  {
+   "id": "b906d314-29d1-4c92-9fb9-207ed16d003b",
+   "set": {
+    "official_url": "https://culturalmap.gov.ae/en/facilities/umm-al-quwain-fort"
+   }
+  },
+  {
+   "id": "b90d2947-4e0b-4057-9d29-2772eec6e8ee",
+   "set": {
+    "official_url": "https://poloniarestaurant.ae/"
+   }
+  },
+  {
+   "id": "bc1e1651-5707-4411-a6b3-8bfff8ec25e6",
+   "set": {
+    "official_url": "https://www.sharjahmuseums.ae/en-US/Museums/Monument-Museum"
+   }
+  },
+  {
+   "id": "bd7e2021-bd47-470f-b3ee-6d68db1e76ee",
+   "set": {
+    "official_url": "https://www.umbrella-beach.com/"
+   }
+  },
+  {
+   "id": "c190f815-85ae-4511-9043-186e9588d4dd",
+   "set": {
+    "official_url": "https://www.ssicerink.com/"
+   }
+  },
+  {
+   "id": "ce193a33-da5d-4157-aad5-a9a474abc004",
+   "set": {
+    "official_url": "https://kitesurfbeachcenter.ae/beach-access/"
+   }
+  },
+  {
+   "id": "dac1bc45-9212-4362-81d8-a4c84ace7a83",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/shopping/souk-al-zafarana"
+   }
+  },
+  {
+   "id": "db06e53c-d1b8-4219-987a-9d4f8232b585",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/nature-and-wildlife/kalba-birds-of-prey-centre/"
+   }
+  },
+  {
+   "id": "de59272c-7795-40a6-bfb2-15b76eabc049",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/parks/green-mubazzarah-park"
+   }
+  },
+  {
+   "id": "dee8396e-2a12-45e7-89d8-767c2fbbbe03",
+   "set": {
+    "official_url": "https://saa.shj.ae/en/excav/2024-dibba-al-hisn-fort/"
+   }
+  },
+  {
+   "id": "e06082af-9ce2-4f84-a742-e36e5565a198",
+   "set": {
+    "official_url": "https://potsnpaintscafe.com/"
+   }
+  },
+  {
+   "id": "e3557f26-9555-4308-8e86-d268b1b0f68f",
+   "set": {
+    "official_url": "https://www.straydogscenteruae.com/"
+   }
+  },
+  {
+   "id": "f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/family/kalba-clock-tower/"
+   }
+  },
+  {
+   "id": "fd418970-2798-46d7-81a8-6126763a87eb",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/family/shees-park/"
    }
   }
  ],
  "verified_place_ids": [
   {
-   "id": "031d648d-3c5f-4aaa-8134-fcbbf4759231",
+   "id": "1e9f88b3-4235-421d-b6d5-56456db9d39b",
    "date": "2026-12-01"
   },
   {
-   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
+   "id": "265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab",
    "date": "2026-12-01"
   },
   {
-   "id": "08f6ab97-d79a-4891-a4d5-696818e1c4be",
+   "id": "266164d9-2228-4fe0-a0b2-18d5ca8190c7",
    "date": "2026-12-01"
   },
   {
-   "id": "10830757-a6bb-46f9-bbac-b5d1c47a5256",
+   "id": "2e0964f3-fec8-4f98-9077-5e34ed6d0954",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "4efb4f2f-5c2e-4d95-b76b-f78d1d815f26",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "52fc5728-951f-4464-995c-eb97d533a894",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "551d09b7-ba1e-4155-ad44-10d8f07e4816",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "64a7dfc3-7295-4325-95f9-02a4d049063f",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "66abb49d-fe05-45e5-a392-a3b162b37810",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "6cbc99d5-6655-431b-9376-124826d5528e",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "70aac5c5-1bc9-4bb3-bd41-eac1355f4e7d",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "7238d021-03e6-44f0-bafd-eaeb82546b57",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "791ff1ca-cf2e-4aec-b015-a2710a84fc9a",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "833210a7-de38-4f17-95fd-8ecdee747585",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "97c7a335-709d-4f01-88ff-365f71a73391",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "9dd7def3-ea5b-45fb-bff9-669289909f3d",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "a8316631-7ebe-4716-9a8d-32ba8dfeb541",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "b5b65fe1-65e2-49fe-af56-f0abe095650e",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "b740f9a1-d8d9-426e-a4b5-4efa0cc5341a",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "b906d314-29d1-4c92-9fb9-207ed16d003b",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "b90d2947-4e0b-4057-9d29-2772eec6e8ee",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "bc1e1651-5707-4411-a6b3-8bfff8ec25e6",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "bd7e2021-bd47-470f-b3ee-6d68db1e76ee",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "c190f815-85ae-4511-9043-186e9588d4dd",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "ce193a33-da5d-4157-aad5-a9a474abc004",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dac1bc45-9212-4362-81d8-a4c84ace7a83",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "db06e53c-d1b8-4219-987a-9d4f8232b585",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "de59272c-7795-40a6-bfb2-15b76eabc049",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dee8396e-2a12-45e7-89d8-767c2fbbbe03",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "e06082af-9ce2-4f84-a742-e36e5565a198",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "e3557f26-9555-4308-8e86-d268b1b0f68f",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1",
+   "date": "2026-12-01"
+  },
+  {
+   "id": "fd418970-2798-46d7-81a8-6126763a87eb",
    "date": "2026-12-01"
   }
  ]
