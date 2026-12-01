@@ -66,16 +66,36 @@ def page(u):
 def main():
     ev = sb("events", {"select": "id,title,venue,city,start_date,end_date,start_time,end_time,price_text,is_free,official_url", "status": "eq.approved",
                        "or": f"(end_date.gte.{TODAY},and(end_date.is.null,start_date.gte.{TODAY}))"})
-    pl = sb("places", {"select": "id,name,area,city,price_text,is_free,hours_text,official_url", "status": "eq.approved"})
+    pl = sb("places", {"select": "id,name,area,city,price_text,is_free,hours_text,official_url,verified_at", "status": "eq.approved"})
     dl = sb("deals", {"select": "id,title,venue,area,city,deal_type,days_of_week,start_time,end_time,price_text,valid_until,official_url", "status": "eq.approved"})
     items = [("event", x) for x in ev] + [("place", x) for x in pl] + [("deal", x) for x in dl]
     items = [(k, x) for k, x in items if k in KINDS and str(x.get("official_url") or "").startswith("http") and not any(s in x["official_url"] for s in SOCIAL)]
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     week = (NOW.date() - dt.timedelta(days=7)).isoformat()
-    todo = sorted([(k, x) for k, x in items if state.get(x["id"], "") < week], key=lambda t: state.get(t[1]["id"], ""))[:MAX_ITEMS]
+    if os.environ.get("UNVERIFIED"):  # 1.12.2026: nadrabianie – tylko karty bez znaczka, niezależnie od daty ostatniego sprawdzenia
+        todo = [(k, x) for k, x in items if not x.get("verified_at")][:MAX_ITEMS]
+    else:
+        todo = sorted([(k, x) for k, x in items if state.get(x["id"], "") < week], key=lambda t: state.get(t[1]["id"], ""))[:MAX_ITEMS]
+    for _, x in todo:
+        x.pop("verified_at", None)
     print(f"SV|cards with page {len(items)} | to check tonight {len(todo)}")
     with cf.ThreadPoolExecutor(8) as ex:
         pages = list(ex.map(lambda t: page(t[1]["official_url"]), todo))
+    if os.environ.get("BROWSER"):  # strony, których zwykłe pobranie nie przeczytało (JS) – prawdziwa przeglądarka botów
+        import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import run as R
+        with R.Browser() as br:
+            for i, ((k, x), t) in enumerate(zip(todo, pages)):
+                if len(t) >= 400:
+                    continue
+                u = x["official_url"]
+                try:
+                    if R.robots_allows(u)[0]:
+                        p = br.fetch(u)
+                        if (p.get("status") or 0) < 400:
+                            pages[i] = re.sub(r"\s+", " ", p.get("full_text") or p.get("text") or "")[:8000]
+                except Exception:
+                    pass
     client = anthropic.Anthropic()
     found = n = 0
     verified = []

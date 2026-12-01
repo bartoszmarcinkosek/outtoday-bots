@@ -16,6 +16,10 @@ on:
         description: "Porównanie ze źródłem tylko dla: event,place,deal (puste = wszystkie)"
         type: string
         default: ""
+      unverified:
+        description: "1 = tylko karty bez znaczka Verified, przez przeglądarkę (nadrabianie)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -48,7 +52,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MAX_ITEMS: ${{ inputs.max || '400' }}
           KINDS: ${{ inputs.kinds }}
-        run: python bot/source_verify.py | tee /tmp/sv.log
+          UNVERIFIED: ${{ inputs.unverified }}
+          BROWSER: ${{ inputs.unverified }}
+        run: |
+          if [ -n "$BROWSER" ]; then python -m playwright install --with-deps chromium >/dev/null; fi
+          python bot/source_verify.py | tee /tmp/sv.log
       - if: always()
         run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
