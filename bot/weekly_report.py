@@ -71,7 +71,7 @@ def audit_counts():
 
 
 def gh_runs():
-    since = (dt.datetime.utcnow() - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M:%SZ")
     base = f"repos/{os.environ.get('GITHUB_REPOSITORY', 'bartoszmarcinkosek/outtoday-bots')}/actions/runs?per_page=1&created=>={since}"
     return {"wszystkie": run(f"gh api '{base}' --jq .total_count"), "nieudane": run(f"gh api '{base}&status=failure' --jq .total_count")}
 
@@ -102,6 +102,7 @@ def main():
     msg = client.messages.create(model=MODEL, max_tokens=4000, system=system,
                                  messages=[{"role": "user", "content": f"Dziś {TODAY}. Dane:\n" + json.dumps(data, ensure_ascii=False)[:60000]}])
     text = "".join(b.text for b in msg.content if getattr(b, "type", "") == "text").strip()
+    print(f"MODEL stop={msg.stop_reason} blocks={[getattr(b, 'type', '?') for b in msg.content]} chars={len(text)} in={msg.usage.input_tokens} out={msg.usage.output_tokens}")
     body, stats, gaps = text, "", ""
     if "=====GAPS=====" in body:
         body, gaps = body.split("=====GAPS=====", 1)
