@@ -35,6 +35,7 @@ export type EventRow = {
 export type PlaceRow = {
   id: string;
   verified_at?: string | null;
+  checked_at?: string | null; // „Checked by OutToday” – miejsca bez organizatora (1.12.2026)
   name: string;
   description: string | null;
   category: string;
@@ -109,7 +110,7 @@ async function getTable<T>(table: string, order: string, select: string, extra =
 }
 
 const EVENT_COLS = 'id,title,description,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,price_min_aed,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,registration_required,url,source_name,source_url,verified_at';
-const PLACE_COLS = 'id,name,description,category,area,city,hours_text,hours,price_text,is_free,kid_friendly,is_indoor,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,url,source_name,verified_at';
+const PLACE_COLS = 'id,name,description,category,area,city,hours_text,hours,price_text,is_free,kid_friendly,is_indoor,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,url,source_name,verified_at,checked_at';
 const DEAL_COLS = 'id,deal_type,title,details,venue,area,city,days_of_week,start_time,end_time,price_text,valid_until,kid_friendly,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,url,source_name,verified_at';
 
 // Zapis w kawałkach po ~500 KB: na Androidzie jedna wartość powyżej ~2 MB nie da się odczytać,

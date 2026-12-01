@@ -285,6 +285,9 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
       {item.verified && (
         <Text style={styles.note}>Verified with the organiser{item.checked ? ` · ${item.checked}` : ''}</Text>
       )}
+      {!item.verified && item.checkedByUs && (
+        <Text style={styles.note}>Checked by OutToday{item.checked ? ` · ${item.checked}` : ''}</Text>
+      )}
       {reporting === 'closed' && (
         <Pressable onPress={() => setReporting('open')} style={{ paddingVertical: 10 }}>
           <Text style={styles.report}>Something not right? Tell us</Text>
