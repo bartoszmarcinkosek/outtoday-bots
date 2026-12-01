@@ -148,3 +148,4 @@ lm_p_al_noor_mosque-1 | 0z4gI8tvUP8 | entropy
 lm_p_hatta_heritage_village-3 | anORHXkzH1Y | entropy
 lm_p_terra-1 | n5Hc-DTpCs0 | entropy
 lm_p_terra-2 | EL80tObJYQk | entropy
+carpets-1 | weK2JThjVH4 | entropy
