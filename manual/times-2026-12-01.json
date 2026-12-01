@@ -1,0 +1,12 @@
+{
+ "note": "Godziny startu znalezione przez bot time_finder (strona organizatora/miejsca/sprzedawcy biletów, godzina sprawdzona na stronie)",
+ "update_event_ids": [
+  {
+   "id": "8ab8341d-af9e-4d98-b36b-a7c05f60d330",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "18:00"
+   }
+  }
+ ]
+}
