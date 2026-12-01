@@ -1,0 +1,449 @@
+{
+ "note": "Kontrola treści 2.12.2026 03:07 – poprawki po sprawdzeniu na stronach organizatorów (A + B)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c592ee13-cc7e-416a-8369-d0d44a543333",
+   "set": {
+    "description": "A Candlelight concert by Fever at Emirates Palace Mandarin Oriental in Abu Dhabi: live musicians play Christmas classics and carols in a hall lit by hundreds of candles. The 12 December concert is sold out; on 20 December there are concerts at 19:00 and 21:00. Tickets from AED 260."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "price_text": "Free entry; evening concerts are ticketed separately",
+    "is_free": true,
+    "start_time": "16:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a5c7ada-e1d8-4909-ad3b-b31e715d72a8",
+   "set": {
+    "description": "Oleg Torbosov gives a two-hour illustrated lecture on the life and work of Pablo Picasso at the Theatre of Digital Art, with hundreds of archival photographs. In Russian; ages 12+. Doors open at 18:30.",
+    "price_text": "From AED 500"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b602830d-9720-45cc-a4d6-6e11730b756a",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "36de4b7e-8ae2-4208-8178-9dc9a1198a59",
+   "set": {
+    "price_text": null,
+    "hours_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6547eb3-af24-4690-8f14-f510e183700b",
+   "set": {
+    "description": "Pianist Minsoo Sohn performs a recital as part of Abu Dhabi Festival 2026 at Emirates Palace Mandarin Oriental. Doors open at 19:00. Tickets are sold out."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "set": {
+    "start_time": "22:00",
+    "description": "Race-weekend electronic music night at WHITE Abu Dhabi with CamelPhat, Shimza and Darque on Saturday 5 December. Doors open at 22:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a80b55d4-3a1f-421c-b961-03f06cf0b5c4",
+   "set": {
+    "start_time": "11:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6483a98e-924e-4719-b3af-8651474c4e53",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "70dba7f0-137c-4d8d-8144-9a6a47c1092a",
+   "set": {
+    "start_date": "2027-01-09"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c11c4d60-ed28-4c5a-bd80-473a5fb4922b",
+   "set": {
+    "description": "A festive musical-theatre revue by MTDXB at Meyana Theatre. Two performances, at 15:00 and 20:00 (doors open 30 minutes earlier); about 1 hour 45 minutes including an interval."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ee5b391-31e7-45a1-a5d4-7918f6a75e71",
+   "set": {
+    "end_date": "2027-01-26"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9e4dd414-b117-4220-a886-3cef7b311d55",
+   "set": {
+    "description": "Eid Al Etihad morning at Akawa on Hudayriyat Island from 8 am: a flag-hoisting ceremony, cake cutting, falconry displays, traditional Arabic treats, face painting and an Arabian horse showcase. Free, walk-in."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4e91e37c-c1c0-4a1b-997d-8434b09f6b43",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "set": {
+    "start_date": "2026-12-29",
+    "end_date": null,
+    "start_time": "20:00",
+    "price_text": "From AED 125",
+    "description": "An ABBA tribute Christmas special performed live at the Meyana Theatre: two 45-minute sets with a 15-minute interval. Doors open at 19:30."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b186001-c280-423e-856a-e1d23b2bde13",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "19:40",
+    "price_text": "From AED 350"
+   }
+  },
+  {
+   "table": "events",
+   "id": "38887220-0968-4538-8a16-3c3da1ed573f",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c4cc809b-83df-4838-a6fc-85ff03b67cc6",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e892452-b38b-448a-a7eb-a73ad9625387",
+   "set": {
+    "start_time": "20:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "price_text": "From AED 6,000 per adult; children 5–11 from AED 3,000"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f44279ea-9024-4faa-b180-eee34c897130",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1ad753c4-b906-4782-87b6-3e12979ae47a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "429835e8-769c-40ef-b371-1cd26f263d1c",
+   "set": {
+    "price_text": "Free general admission",
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e",
+   "set": {
+    "start_date": "2027-01-08"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f624e944-c1c0-400d-8943-4c817fe1da29",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a8316631-7ebe-4716-9a8d-32ba8dfeb541",
+   "set": {
+    "price_text": "Free",
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "bc1e1651-5707-4411-a6b3-8bfff8ec25e6",
+   "set": {
+    "price_text": "Free",
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "7238d021-03e6-44f0-bafd-eaeb82546b57",
+   "set": {
+    "area": "Times Square Center, Sheikh Zayed Road",
+    "hours_text": "Daily 10:00–21:00",
+    "description": "An art studio at Times Square Center running painting sessions and creative workshops for kids and adults, plus family sessions and art birthday parties. Check the schedule and book ahead.",
+    "lat": 25.139538,
+    "lng": 55.220043
+   }
+  },
+  {
+   "table": "places",
+   "id": "e06082af-9ce2-4f84-a742-e36e5565a198",
+   "set": {
+    "area": "Town Centre Jumeirah, Jumeirah 1",
+    "lat": 25.214997,
+    "lng": 55.25129
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5cd5c02e-8654-4641-8aff-11720ced978e",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "19:00",
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "ec1ad952-dfdb-426f-afa0-1918a2935893",
+   "set": {
+    "price_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a68beb9-e89a-43a7-8dac-d47349aa2be5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4273046d-6310-47d0-9168-a7d3a1c49e30",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4366b20-06ba-4160-84d4-23d312c50d12",
+   "set": {
+    "description": "The museum offers complimentary entry from 30 November to 2 December to mark Commemoration Day and Eid Al Etihad. Free tickets must be booked online in advance."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bcec95a1-fb24-4862-97ea-10cbf0c83798",
+   "set": {
+    "description": "A ladies-only basketball social for all levels, from beginners to regular players, on a fully closed, hijab-friendly court. Thursdays from 8 pm to 9 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a060015-f863-4263-8269-c3991ee50842",
+   "set": {
+    "description": "International show jumping for riders under 25 (FEI CSIU25-A) at Al Forsan Sports Resort over five days."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d9551b77-ab28-4a09-ab92-141ea04244e4",
+   "set": {
+    "description": "International one-star show jumping (FEI CSI1*) at Al Forsan Sports Resort over five days."
+   }
+  },
+  {
+   "table": "events",
+   "id": "43620806-1529-40b2-926b-5a12721f0d11",
+   "set": {
+    "description": "International show jumping for young riders (FEI CSIY-A) at Al Forsan Sports Resort over five days."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db1400d-91ed-4270-bc30-adb7f138cd75",
+   "set": {
+    "description": "Russian stand-up comedian Sergey Orlov brings his 2026 programme \"Star\" to Jafza One Convention Centre. Two shows, at 18:00 and 22:00, each about two hours; doors open 30 minutes before."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d5235606-fab7-4088-8753-8a618bf75ec3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "12d00efb-637d-46b0-8442-6dd6bf8ada12",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "02e3cef9-91ba-4e4f-871e-89e35c43a734",
+   "set": {
+    "official_url": "https://visitjebeljais.com/blog/1484-by-puro-one-of-the-best-restaurants-in-the-uae"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2e95a3a1-a439-4b42-b604-33f714b47d9c",
+   "set": {
+    "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season/new-years-eve-gala-dinner.html"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e747f1d1-5ada-4232-b5c1-55af65310c8c",
+   "set": {
+    "official_url": "https://www.421.online/whats-on/"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0774f8c3-68eb-431a-bf06-96c679e6ecd2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa97a56e-b274-41bb-b80a-d3fc80595f11",
+   "set": {
+    "price_text": "Free entry",
+    "is_free": true,
+    "description": "FEI show jumping at Al Ain Equestrian, Shooting & Golf Club, the December leg of the Union Cup: CSI3* World Cup qualifier (Arab League) and young-horse classes. Free entry for spectators."
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "a80b55d4-3a1f-421c-b961-03f06cf0b5c4",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "70dba7f0-137c-4d8d-8144-9a6a47c1092a",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "7ee5b391-31e7-45a1-a5d4-7918f6a75e71",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "4e91e37c-c1c0-4a1b-997d-8434b09f6b43",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "c4cc809b-83df-4838-a6fc-85ff03b67cc6",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "38887220-0968-4538-8a16-3c3da1ed573f",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "3e892452-b38b-448a-a7eb-a73ad9625387",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "f44279ea-9024-4faa-b180-eee34c897130",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "1b186001-c280-423e-856a-e1d23b2bde13",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "9e4dd414-b117-4220-a886-3cef7b311d55",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "1d6dab46-3c7d-4c52-b1cb-aabce9e0b86f",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "c11c4d60-ed28-4c5a-bd80-473a5fb4922b",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "date": "2026-12-02"
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "bc1e1651-5707-4411-a6b3-8bfff8ec25e6",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "7238d021-03e6-44f0-bafd-eaeb82546b57",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "e06082af-9ce2-4f84-a742-e36e5565a198",
+   "date": "2026-12-02"
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "5cd5c02e-8654-4641-8aff-11720ced978e",
+   "date": "2026-12-02"
+  }
+ ]
+}
