@@ -1,14 +1,13 @@
-# 1.12.2026 – listy wzorcowe (wtorek: czego brakuje)
-cca | https://www.coca-cola-arena.com/events
-eta | https://www.etihadarena.ae/en/event-booking
-dop | https://www.dubaiopera.com/en/events
-vad | https://visitabudhabi.ae/en/events
-vdx | https://www.visitdubai.com/en/whats-on/events
-shj | https://visitsharjah.com/en/events/
-rak | https://visitrasalkhaimah.com/events/
-yas | https://www.yasisland.com/en/events
-exp | https://www.expocitydubai.com/en/things-to-do/whats-on/
-adn | https://www.adnec.ae/en/eventlisting
-dwtc | https://www.dwtc.com/en/events/
-ala | https://www.adnec.ae/en/al-ain/events
-dsf | https://www.mydsf.ae/en/events
+# 1.12.2026 – listy wzorcowe cz. 2 + Cinema Space
+cs1 | https://letterboxd.com/cinemaspacead/
+cs2 | https://cinemaspace.org
+cs3 | https://manaratalsaadiyat.ae/en/seeanddo/cinemaspace/
+cs4 | https://manaratalsaadiyat.ae/en/seeanddo/weeklyschedule
+eta2 | https://www.etihadarena.ae/en/events
+shj2 | https://visitsharjah.com/en/event-calendar/
+rak2 | https://visitrasalkhaimah.com/festivals-events/
+exp2 | https://www.expocitydubai.com/en/whats-on/
+yas2 | https://www.yasisland.com/en/events?page=2
+dcal | https://www.visitdubai.com/en/whats-on/dubai-events-calendar
+nat | https://www.thenationalnews.com/arts-culture/music-stage/2026/11/10/concerts-events-uae-abu-dhabi-dubai/
+nye | https://www.visitdubai.com/en/articles/new-years-eve-in-dubai
