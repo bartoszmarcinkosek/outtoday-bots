@@ -1,0 +1,36 @@
+name: Place links (oficjalne strony miejsc)
+
+# Jednorazowo/na żądanie: miejsca bez strony dostają oficjalny link (urząd turystyki, gmina, własna strona) i znaczek Verified.
+# Płatne (Haiku + wyszukiwanie, ok. 0,015 USD na miejsce) – tylko za zgodą właściciela (1.12.2026: tak, ok. 1,3 USD).
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        type: string
+        default: "100"
+permissions:
+  contents: write
+  actions: write
+concurrency: place-links
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          LIMIT: ${{ inputs.limit }}
+        run: python bot/place_links.py | tee /tmp/pl.log
+      - if: always()
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add manual/place-links-*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Place links" && (git push -q || (git pull -q --rebase && git push -q)))
+          F=$(grep -oE "PLK\|FILE\|.*" /tmp/pl.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
