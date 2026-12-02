@@ -214,7 +214,8 @@ const styles = StyleSheet.create({
   cardSub: { fontSize: 13, marginTop: 1 },
   cardPrice: { fontSize: 13, fontWeight: '600', marginTop: 5 },
   heart: { position: 'absolute', top: 12, right: 12 },
-  bigImg: { width: BIG_W, height: BIG_W, borderRadius: 18 },
+  // 2.12 (Bartosz): zdjęcie w proporcji 4:5 (prawie całe, środek kadru) zamiast kwadratu, który obcinał górę i dół
+  bigImg: { width: BIG_W, height: Math.round(BIG_W * 1.25), borderRadius: 18 },
   bigTag: { position: 'absolute', top: 10, left: 10, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 8, maxWidth: BIG_W - 70 },
   bigTagText: { color: '#0B1020', fontSize: 12, fontWeight: '800' },
   bigHeart: { position: 'absolute', top: 10, right: 10, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(8,12,28,0.45)', alignItems: 'center', justifyContent: 'center' },
