@@ -1,0 +1,4 @@
+{"note": "Al Masar Garden to osobne, darmowe miejsce (ogród-ścieżka przed muzeum), nie duplikat Zayed National Museum. Zmiana nazwy, żeby QA nie myliło, i zatwierdzenie.",
+ "update_place_ids": [
+  {"id": "6b48008c-f0a7-43ac-896f-fe5136ee0d45", "set": {"name": "Al Masar Garden", "status": "approved"}}
+ ]}
