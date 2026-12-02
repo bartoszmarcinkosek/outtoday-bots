@@ -1,0 +1,12 @@
+{
+ "note": "2.12.2026: QA – strona oferty Salsa & Sip zwraca 404 dla bota; link na listę ofert Fairmont Ajman (ta sama oferta jest na liście, przeszła kontrolę przy Happy Hour at XOLO).",
+ "update_deal_ids": [
+  {
+   "id": "d7a40076-1701-47b5-87af-3e95d31027a5",
+   "set": {
+    "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html",
+    "status": "approved"
+   }
+  }
+ ]
+}
