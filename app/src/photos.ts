@@ -1277,6 +1277,8 @@ function photoPoolStrict(item: Item): number[] {
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
   // 2.12 uwagi Julki
+  ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-1']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
+  ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-1']],  // Fili Petting Farm
   ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-3']],  // RAK Animal Welfare Centre – pies bez krat
   ['a5c2cfb0-573d-483f-aec6-e3327f2d447c', ['lm_p_dubai_safari-2']],  // Dubai Safari Park – słonie zamiast nosorożca
   ['cbd8a965-95c5-4dda-9f33-d95384d145fc', ['lm_jazeera_hamra-2']],  // Al Jazeera Al Hamra – widać wioskę
