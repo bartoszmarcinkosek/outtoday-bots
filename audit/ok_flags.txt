@@ -96,3 +96,18 @@ CAME_BACK 57ee4466-fa75-4874-80f2-7969724f504e  # 1.12: rejected copy had a pres
 CAME_BACK 8962de17-ac97-4e9b-9a98-7fe8cbd9467a  # 1.12: City Walk celebration is a different event from Al Khawaneej heritage activities
 PRICE_SAYS_FREE 82059491-b2c1-4e13-b393-35cc883fa0b8  # 1.12: Meetup standard text – not free
 PRICE_SAYS_FREE de28ead0-7a9f-44a7-a9b7-54b4960199be  # 1.12: Meetup standard text – not free
+CAME_BACK 91609456-29c3-4da0-b36d-de7f2a091dd6  # 2.12: Rixos day use, different item than the rejected Saadiyat Beach Club ladies' day
+CAME_BACK 152266f5-eed6-42a5-a5ae-c85f7d1cdfba  # 2.12: rejected one was the poorer copy (UAEERF page entry kept)
+CAME_BACK 654d2c0f-7ed6-4025-8f21-cf5f6d3a3de8  # 2.12: Bla Bla Bar brunch, different from rejected arodes post
+CAME_BACK d08c7008-9392-4210-8b63-46570a338604  # 2.12: 2027 edition, rejected one was the 2026 edition
+DAY_MISSING 51cac061-f104-42ba-b9e8-24cdb944e02f  # 2.12: day pass every day, weekday/weekend prices only
+PRICE_MISMATCH 9c72f3a7-4b31-4f3d-8c95-bf88758e26e1  # 2.12: AED 15 is the charity share of the AED 100 fee
+PRICE_MISMATCH d1dcdcfc-2883-448e-a565-9fc463d1781d  # 2.12: AED 1,000 is the prize, ticket from AED 199
+TIME_MISMATCH 6964158a-6a08-4220-b2c1-6a1945d80097  # 2.12: 19:00-20:00 is the reception before the 20:00 dinner
+PRICE_SAYS_FREE 074d773f-4ad9-44b2-9a68-08f63fffe0f1  # 2.12: Meetup standard text, court costs apply
+PRICE_SAYS_FREE 82059491-b2c1-4e13-b393-35cc883fa0b8  # 2.12: Meetup standard text, venue costs apply
+PRICE_SAYS_FREE 8cbcdbf8-c822-43b6-b244-2d1598ecd8ba  # 2.12: Meetup standard text, court costs apply
+PRICE_SAYS_FREE de28ead0-7a9f-44a7-a9b7-54b4960199be  # 2.12: Meetup standard text, venue costs apply
+GEO_OTHER_EMIRATE 935bd4dd-f2a9-44e5-aa24-d7a7fe54a590  # 2.12: Muzaira'a is in Ajman's Al Manama exclave near Fujairah
+GEO_OTHER_EMIRATE eb87cf34-f343-4f8a-84ca-b783a9c844c3  # 2.12: Wadi Buraq dam lies in inland RAK near the Fujairah border
+GEO_OTHER_EMIRATE f45115f5-0a58-4ec3-a77f-9bc6f096139e  # 2.12: Fili is an inland Sharjah village, far from Sharjah city

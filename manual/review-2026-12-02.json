@@ -1,0 +1,111 @@
+{
+ "note": "Poranny przegląd 2.12.2026: read-back (Man City youth – price_text ponownie), oferty oczekujące (Bâoli), przegląd 232 wydarzeń i 24 ofert zatwierdzonych przez boty, spójność danych.",
+ "approve_deal_ids": [
+  "ab21c00a-a494-4f8a-8eb4-2c40687dd33f"
+ ],
+ "reject_deal_ids": [
+  "ab8507cc-0b76-4514-b204-35af56a5b50a",
+  "1e5a51b2-c43c-46f5-989c-fbd1f12decc8",
+  "af262a2c-bea4-4414-988d-542980e33879"
+ ],
+ "reject_event_ids": [
+  "414d77b8-b4ac-42b3-bd7e-cdce0336dc40",
+  "4a486893-15f6-469d-b0ce-c591c7925612",
+  "8736b337-64a5-42b4-8463-ab7d6069156d",
+  "e3e5de30-c77a-4591-bb86-233757e15ffe",
+  "6061e480-315a-44e3-9091-fda7ad8f457f",
+  "34d289de-e2cd-496a-a4e1-44933b3e8776",
+  "ff9fd784-1e44-4356-88cd-021682284ccf",
+  "058b6fb9-d3a3-444a-bb3f-20b1873f5473",
+  "91a0357f-d225-404a-b2cc-8582719d6ce8",
+  "7d5329c0-37b5-4135-ab7c-bfee0ab38c9f",
+  "77f7cf81-f8fc-4e43-97f3-8266cf53fe58",
+  "664bb5ed-cc37-42ee-9b8d-8cd2cb7ff5b0",
+  "97af7569-8e62-42f0-bbf7-efb44dfe0c5c",
+  "c8f1d210-3c15-4cb4-bd82-737000ea25dd",
+  "ac62c9c1-e3b1-40e8-883f-2021544e564e"
+ ],
+ "update_event_ids": [
+  {
+   "id": "ec1ad952-dfdb-426f-afa0-1918a2935893",
+   "set": {
+    "price_text": "Team registration on the Man City website"
+   }
+  },
+  {
+   "id": "ed96f967-bfb6-47a8-9ab9-bd7806fe3198",
+   "set": {
+    "city": "Al Ain"
+   }
+  },
+  {
+   "id": "497d640a-df9a-4565-95db-ed81fdc4f107",
+   "set": {
+    "category": "music"
+   }
+  },
+  {
+   "id": "90672b54-f314-40f4-b067-74342913b76e",
+   "set": {
+    "price_text": "AED 220 (1 day), AED 660 (3 days), AED 995 (full week)",
+    "price_min_aed": 220
+   }
+  },
+  {
+   "id": "a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea",
+   "set": {
+    "is_free": false
+   }
+  },
+  {
+   "id": "12217407-e18f-45e3-a74c-03dba3de3db7",
+   "set": {
+    "start_time": "09:00"
+   }
+  },
+  {
+   "id": "5b605ef9-6e0e-4671-bd71-c4ea4ebd0c46",
+   "set": {
+    "venue": "Wafi City"
+   }
+  },
+  {
+   "id": "5d508b20-bade-4c09-b06a-00a3c17a967b",
+   "set": {
+    "venue": "Masfout Museum"
+   }
+  },
+  {
+   "id": "bda12d57-481c-4e9b-a537-17aaafc08dd2",
+   "set": {
+    "venue": "Space42 Arena"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a6547eb3-af24-4690-8f14-f510e183700b",
+   "set": {
+    "lat": 24.46239,
+    "lng": 54.31747
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0f80c94-f1ad-4057-af2c-bc232d5d263d",
+   "set": {
+    "lat": 25.13522,
+    "lng": 55.18581
+   }
+  },
+  {
+   "table": "events",
+   "id": "968dff4d-c03b-4a09-92d0-b1d535cc3ed3",
+   "set": {
+    "lat": 25.70953,
+    "lng": 55.7961
+   }
+  }
+ ]
+}
