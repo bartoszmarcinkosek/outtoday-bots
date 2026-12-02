@@ -1,2 +1,7 @@
-znm | https://www.zayednationalmuseum.ae/en/visit/al-masar-garden
-znm2 | https://www.zayednationalmuseum.ae/en
+salt | https://visitabudhabi.ae/en/where-to-go/nature/al-wathba-salt-lake
+hatta | https://www.visitdubai.com/en/places-to-visit/hatta-dam
+liwa | https://visitabudhabi.ae/en/where-to-go/desert/liwa
+madinat | https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah/souk-madinat-jumeirah
+madinat2 | https://www.visitdubai.com/en/places-to-visit/souk-madinat-jumeirah
+hype | https://www.house-of-hype.com/
+world | https://www.visitdubai.com/en/places-to-visit/the-world-islands
