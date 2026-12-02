@@ -16,3 +16,6 @@
 # 1.12 – Souq Al Kabeer (Bur Dubai) – prawdziwe zdjęcia zamiast AI
 # 2.12 – uwagi Julki: golf bez gór, różne zdjęcia Alserkal, park solarny DEWA (bez dziecka)
 # 2.12 – miejsca bez zdjęcia (szukanie real-search, obejrzane arkusze)
+# 2.12 wieczór – Julka: Mina Zayed markets, ryba na wadze do zmiany
+lm_p_mina_market-1 | https://upload.wikimedia.org/wikipedia/commons/7/7a/Date_shop_at_Abu_Dhabi_Vegetable_Market.JPG | Jpbowen, CC BY-SA 4.0, Wikimedia Commons | center
+lm_p_mina_market-2 | https://upload.wikimedia.org/wikipedia/commons/e/e7/Zayed_Port_Bazaar.jpg | K4urram, CC BY-SA 4.0, Wikimedia Commons | center

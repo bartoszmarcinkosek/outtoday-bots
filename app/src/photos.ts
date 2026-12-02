@@ -40,6 +40,8 @@ const DISABLED = new Set([
   // panorama jak Manhattan za oknem; gotycka katedra; mecz koszykówki i mówca na scenie (prawdziwa osoba) przy koncertach w Coca-Cola Arena
   'breakfast-5', 'carols-1', 'lm_coca_cola_arena_in-3', 'lm_coca_cola_arena_in-4',
   // 2.12: golf-2 to teraz PRAWDZIWE zdjęcie (wózki golfowe, bez gór) – nie wyłączać, inaczej turnieje golfowe zostają bez zdjęcia
+  // 2.12 Julka: ryba na wadze (Mina Zayed) – do zmiany
+  'fishmarket-1',
   'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
   'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
@@ -1203,7 +1205,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/sharjah science museum|sharjah discovery centre/i, ['kids-3']],
   [/dewa sustainability/i, ['lm_p_solar_park-1']],
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
-  [/mina zayed markets|mina fish market|al mina fish/i, ['fishmarket-1']],  // 1.12 Julka: prawdziwe zdjęcie targu rybnego w Abu Zabi zamiast AI
+  [/mina zayed markets|mina fish market|al mina fish/i, ['lm_p_mina_market-1', 'lm_p_mina_market-2']],  // 2.12 Julka: ryba na wadze do zmiany → prawdziwe: stoisko z daktylami na targu w Mina i pasaż Zayed Port Bazaar
   [/carpet souk/i, ['carpets-1']],
   [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
   [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri|fili heritage souq/i, ['souk-3', 'souk-4']],
