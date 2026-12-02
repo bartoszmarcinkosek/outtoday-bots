@@ -42,6 +42,18 @@ const DISABLED = new Set([
   // 2.12: golf-2 to teraz PRAWDZIWE zdjęcie (wózki golfowe, bez gór) – nie wyłączać, inaczej turnieje golfowe zostają bez zdjęcia
   // 2.12 Julka: ryba na wadze (Mina Zayed) – do zmiany
   'fishmarket-1',
+  // 3.12 przegląd wszystkich prawdziwych zdjęć pod kątem WYGLĄDU (nie tylko miejsca): nudne/szare/ciemne kadry, zbliżenia jedzenia,
+  // same dłonie, twarz dziecka, kolejki i barierki, puste sale – wyłączone
+  'attractions-4', 'dance-2', 'improv-1', 'lm_jebel_jais-5', 'lm_khorfakkan_beach-3',
+  'lm_khorfakkan_beach-4', 'lm_jazeera_hamra-3', 'lm_heritage_village_ad-1', 'lm_p_ajman_fish_market-1', 'lm_p_al_khan_beach-1',
+  'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qassimi_palace-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2',
+  'lm_p_al_wathba_wetland_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_dalma-1', 'lm_p_dubai_safari-3', 'lm_p_eastern_mangroves_boardwalk-2',
+  'lm_p_emirates_park_zoo-1', 'lm_p_enam-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-2',
+  'lm_p_hili_archaeological_park-1', 'lm_p_hindu_temple_dubai-1', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-3', 'lm_p_kalba_bird_of_prey_centre-1',
+  'lm_p_love_lake-1', 'lm_p_manarat-1', 'lm_p_manarat-2', 'lm_p_masafi_market-1', 'lm_p_quranic_park-1',
+  'lm_p_safa_park-1', 'lm_p_saqr_park-1', 'lm_p_solar_park-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2',
+  'lm_p_umm_al_quwain_fort_and_museu-1', 'lm_p_world_islands-1', 'lm_rak_museum-33', 'lm_sharjah_water-2', 'lm_suhub-3',
+  'lm_suhub-4', 'lm_yas-4', 'lunch-30', 'studios-2', 'talk-2',
   'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
   'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
@@ -1070,7 +1082,7 @@ function pool(item: Item): number[] {
     const hit = EVENT_TYPE.find(([re, cats]) => re.test(tt) && (!cats || cats.test(item.catKey ?? '')));
     if (hit) {
       const fs = hit[2].flatMap((nm) => /-\d+$/.test(nm)
-        ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)
+        ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm))
         : [...(PHOTO_FILES[nm] ?? [])]);
       if (fs.length) return fs;
     }
@@ -1108,7 +1120,7 @@ const VENUE_PHOTO: [RegExp, string][] = [
 // 2.12: plik wybrany w PLACE_TYPE szukany też wśród zdjęć schowanych przez „własne zdjęcia najpierw” (camel-1 dla Al Tallah dawał ikonkę)
 function typeFiles(nm: string): number[] {
   const b = nm.replace(/-\d+$/, '');
-  return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm);
+  return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm));
 }
 
 /** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */
@@ -1116,7 +1128,7 @@ export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (pick0) return pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; });
+  if (pick0) return pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; });
   if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
@@ -1294,12 +1306,12 @@ function photoPoolStrict(item: Item): number[] {
   // 29.11 (Bartosz: „robić 2”): karta bez zdjęcia (zablokowana przez miejsce / brak rodzaju) – ręcznie wybrane ogólne zdjęcie, jeśli pasuje.
   // Nie dotyczy kart wyłączonych w photoOff.ts.
   const forced = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (forced) return forced.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm).slice(0, 1); });
+  if (forced) return forced.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1); });
   if (!p.length && !(row?.id && PHOTO_OFF.has(String(row.id)))) {
     const tt = item.rawTitle ?? item.title;
     const kc = `${item.kind}:${item.catKey ?? ''}`;
     const fb = FALLBACK_TYPE.find(([re, kinds]) => re.test(tt) && kinds.test(kc));
-    if (fb) p = fb[2].flatMap((nm) => /-\d+$/.test(nm) ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm) : [...(PHOTO_FILES[nm] ?? [])]).filter((f) => allowed(f, item, text, true));
+    if (fb) p = fb[2].flatMap((nm) => /-\d+$/.test(nm) ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)) : [...(PHOTO_FILES[nm] ?? [])]).filter((f) => allowed(f, item, text, true));
   }
   return p;
 }
