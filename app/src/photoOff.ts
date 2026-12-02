@@ -14,7 +14,6 @@ export const PHOTO_OFF = new Set<string>([
   'ca1bd774-a10b-4dd9-aac9-6388120a8873', // Book an Easel – rysowanie przy sztaludze w muzeum, a dostawało książkę w bibliotece
   'cab8c08c-03fe-4513-9ace-536f0efdae54', // XCAT World Championship: Fujairah Grand Prix – wyścig łodzi motorowych, a dostawał bolid F1
   '7f4f1304-e035-400c-a3c0-dc6e91d36c76', // UAE National Day Celebrations – kilka miejsc w Szardży, a dostawało plażę Chorfakkan (tester 26.11)
-  'b5b65fe1-65e2-49fe-af56-f0abe095650e', // Al Hefaiyah Lake – jezioro w górach, a dostawało miejski park z fontanną (tester 26.11)
   '0c4f5222-9e11-44fa-a2cf-18404a6123fd', // Abu Dhabi Festival 2026 – festiwal muzyki klasycznej i sztuki (cała jesień), a dostawał scenę z laserami (tester 26.11)
   '7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0', // Sharjah Desert Theatre Festival – teatr pod gołym niebem na pustyni, a dostawał salę teatru z czerwoną kurtyną
   '6c398092-e8f7-42b2-b59a-f597626c3f14', // Al Fursan Eid Al Etihad Airshow at Kite Beach – pokaz odrzutowców nad plażą, a dostawał awionetkę nad pustynią
@@ -57,7 +56,6 @@ export const PHOTO_OFF = new Set<string>([
   '8cf75e32-13fc-47aa-b6fb-257113df429a', // Business Lunch at Vera Versilia – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'a7d8db20-f4d0-46bc-9a35-58d3daaa4c15', // Skyline Pool Escape at Level 47 – kontrola AI całej bazy 29.11, potwierdzone ręcznie
   'fa3053fc-4598-431a-878c-87b4857e2d44', // Kanpai Hours – kontrola AI całej bazy 29.11, potwierdzone ręcznie
-  'b4195768-be79-40c4-8a52-18c686185475', // Al Waraa Lake (Masfut) – mały staw z drzewami, a dostawał wielką betonową zaporę w górach (dam-1) – tester A 30.11
   'b645768d-cc7d-4118-a870-6efcd0f88b54', // Archaeology of the UAE Conference 2026 – konferencja w sali muzeum, a dostawała uliczkę starej wioski (nocna kontrola 30.11)
   '386f4e3c-509c-49e2-86e4-4b7e8f860f6b', // DYSTINCT1 New Year's Eve Concert at MOTN Festival – koncert na festiwalu, a dostawał stół sylwestrowy (nocna kontrola 30.11)
   '58e25761-3e1c-4460-97f8-c9939c6d9468', // Christmas Festive Celebration at 261 Lawn & Terrace – AI 2026-11-30: Beach and sea backdrop for an inland golf-club lawn venue (było xmas-34)

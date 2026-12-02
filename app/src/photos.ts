@@ -510,9 +510,10 @@ const RULES: [RegExp, string][] = [
   [/(disney|home alone|harry potter|film|movie)\b.*\bin concert\b|film concert/i, 'cinema_indoor'],
   // zdjęcie świec tylko dla koncertów Candlelight; orkiestra, opera, recital: własne zdjęcie (albo ikonka) – przegląd 27.11
   [/\bcandlelight\b/i, 'candlelight'],
-  [/orchestra|symphon|philharmon|quartet|classical|\bbach\b|vivaldi|handel|mozart|beethoven|chopin|tchaikovsky|young maestro|(?<!of the )opera\b|recital|piano|violin/i, 'orchestra'],
+  [/orchestra|symphon|philharmon|quartet|classical|\bbach\b|vivaldi|handel|mozart|beethoven|chopin|tchaikovsky|young maestro|(?<!of the )opera\b|recital|\bpiano|violin/i, 'orchestra'],  // 2.12: \bpiano – „Amapiano Linkup” (impreza) dostawał salę koncertową
+  [/\b(and|in) conversation\b|\bconversation with\b/i, 'talk'],  // 2.12: rozmowa z artystką (Italian Cultural Institute) dostawała scenę opery
   [/comedy based on|based on the play/i, 'theatre'],
-  [/comedy|stand[- ]?up|comedian|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
+  [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
   [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
@@ -521,7 +522,7 @@ const RULES: [RegExp, string][] = [
   [/comic ?con\b/i, 'expo'],  // Film & Comic Con to targi, nie kino
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
-  [/\bdj\b|\btechno\b|afro ?house|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
+  [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
@@ -704,7 +705,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['happy_hour-30', /pool|beach|aperol|spritz|aperitivo|sunset|sundown/i],
   ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-35', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
   // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
-  ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
+  ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(sultan|diwan|taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
   ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
   // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
@@ -780,7 +781,8 @@ const ONLY_IF = new Map<string, RegExp>([
   // piwo i skrzydełka tylko przy pubie; zespół w pubie nie przy DJ/after party/karaoke; pełna orkiestra nie przy recitalu;
   // dhow tylko przy wyścigu dhow, katamaran SailGP tylko przy SailGP
   ['happy_hour-10', /^(?![\s\S]*(beach|sunset|sundown|golden hour|pool|piscine|rooftop))[\s\S]*(sport|\bpub\b|tavern|mcgettigan|irish|tap ?house|match|game|screens?|brew|beer|pint|guinness|bingo)/i],
-  ['happy_hour-5', /^(?![\s\S]*(aperitivo|ap[ée]ro|aperol|ros[ée]|champagne|prosecco|spritz|beach|pool|piscine|cocktail|sunset|sundown|rooftop))/i],
+  // 2.12: bar z nalewakami i meczem tylko przy pubie / barze sportowym (dostawały go LPM „Cinq à Sept”, CLAP, Li Jiang)
+  ['happy_hour-5', /^(?![\s\S]*(aperitivo|ap[ée]ro|aperol|ros[ée]|champagne|prosecco|spritz|beach|pool|piscine|cocktail|sunset|sundown|rooftop))[\s\S]*(\bpub\b|tavern|mcgettigan|irish|tap ?house|sports? bar|brew|beer|pint|guinness|crafty fox|armada|carine|belgian|foxy)/i],
   // pub w środku (happy_hour-1, -8) nie przy zachodzie słońca / basenie / dachu; taras nad morzem o zachodzie (-2, -3, -4, -9) nie przy pubie
   ['happy_hour-1', /^(?![\s\S]*(sunset|sundown|beach|pool|piscine|rooftop|terrace|sky))/i],
   ['happy_hour-8', /^(?![\s\S]*(sunset|sundown|beach|pool|piscine|rooftop|terrace|sky))/i],
@@ -791,6 +793,10 @@ const ONLY_IF = new Map<string, RegExp>([
   ['happy_hour-7', /wings?\b|burger|slider|patties|pint|beer|\bpub\b|sports? bar|mcgettigan|bingo|quiz|bedrock|tap ?house|gastropub/i],
   ['night_out-4', /^(?![\s\S]*(\bdj\b|after ?party|afterparty|karaoke|ap[ée]ro))/i],
   ['orchestra-1', /^(?![\s\S]*(recital|piano|violin|\bsolo\b))/i],
+  // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
+  // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
+  ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
+  ['concert-1', /^(?![\s\S]*(open mic|speakeasy|jazz ?bar))/i],
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -815,7 +821,8 @@ const MOUNTAIN_FILES = new Set(['beaches-7']);
 const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
-const SKYLINE_FILES = new Set(['ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
+// 2.12 przegląd: fajerwerki nad wieżowcami (nye-1, nye-3) dostawały kolacje sylwestrowe w Fudżajrze, RAK, Ajmanie i UAQ
+const SKYLINE_FILES = new Set(['nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
 // Zdjęcia wyłączone (pliki zostają do decyzji właściciela): AI narysowało inny budynek niż prawdziwy
 // – Etihad Arena ma pofalowaną, poziomo żłobkowaną fasadę, a nie kopułę ani „czaszę” (zgłoszenie 27.11.2026)
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
@@ -882,7 +889,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
   if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-31'].includes(n)) return false;
-  if (n === 'xmas-31' && !meal) return false;
+  // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
+  if ((n === 'xmas-31' || n === 'xmas-8' || n === 'xmas-9') && !meal) return false;
   return true;
 }
 
@@ -976,7 +984,9 @@ function pool(item: Item): number[] {
   // oferta, której tytuł mówi o czymś innym niż bar/kolacja (Saturday Run Club, Wellness Morning, Pasta Masterclass, Quiz): zdjęcie tej czynności (kontrola zdjęć 27.11)
   if (item.kind === 'deal') {
     const t = item.rawTitle ?? item.title;
-    const k = /kids zone|soft play|play area|hours? of play|play (&|and) pamper/i.test(t) ? 'kids'
+    // 2.12: warsztat czekolady w hotelu (Chocolate Creation Experience, Mövenpick Al Marjan) dostawał leżak przy basenie
+    const k = /chocolate (creation|making|workshop|experience|class)/i.test(t) ? 'chocolate'
+      : /kids zone|soft play|play area|hours? of play|play (&|and) pamper/i.test(t) ? 'kids'
       : /horse ?rid(e|ing)/i.test(t) ? 'horseriding' : /water ?park/i.test(`${t} ${item.where ?? ''}`) ? 'waterpark'
       // tester A 28.11: roast → ikonka do zdjęcia (dostawał bowl z awokado, rybę, fontannę czekolady); wings/burgery → pub; owoce morza; azjatycki brunch
       // roast w kategorii brunch („Sunday Roast” w Goose Island / Big Easy) też roast – zdjęcie już jest (kontrola 28.11)
@@ -1091,6 +1101,12 @@ const VENUE_PHOTO: [RegExp, string][] = [
   [/rove al marjan/i, 'lm_v_rove_marjan'], [/anantara mina/i, 'lm_v_anantara_mina'], [/25 minutes to tulum/i, 'lm_v_tulum'], [/hampton by hilton marjan/i, 'lm_v_hampton_marjan'],  // zdjęcia Julii po GPS
 ];
 
+// 2.12: plik wybrany w PLACE_TYPE szukany też wśród zdjęć schowanych przez „własne zdjęcia najpierw” (camel-1 dla Al Tallah dawał ikonkę)
+function typeFiles(nm: string): number[] {
+  const b = nm.replace(/-\d+$/, '');
+  return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm);
+}
+
 /** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */
 export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
@@ -1106,7 +1122,7 @@ export function photoPoolFor(item: Item): number[] {
     // ręcznie wybrany rodzaj (PLACE_TYPE) wygrywa z ogólną pulą kategorii (Orange Wheels dostawała taniec) – nie z prawdziwym zdjęciem (lm_*)
     const typ0 = PLACE_TYPE.find(([re]) => re.test(n));
     if (typ0 && !own.some((f) => (PHOTO_NAMES.get(f) ?? '').startsWith('lm_'))) {
-      const tp = typ0[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n, true));
+      const tp = typ0[1].flatMap((nm) => typeFiles(nm)).filter((f) => allowed(f, item, n, true));
       if (tp.length) return tp;
     }
     if (own.length) return own;
@@ -1114,7 +1130,7 @@ export function photoPoolFor(item: Item): number[] {
     const ap = act ? (PHOTO_FILES[act[1]] ?? []).filter((f) => allowed(f, item, n)) : [];
     if (ap.length) return ap;
     const typ = PLACE_TYPE.find(([re]) => re.test(n));
-    if (typ) return typ[1].flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm)).filter((f) => allowed(f, item, n, true));
+    if (typ) return typ[1].flatMap((nm) => typeFiles(nm)).filter((f) => allowed(f, item, n, true));
     return [];
   }
   return photoPoolStrict(item);
@@ -1144,6 +1160,16 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
 // 29.11 (Bartosz: „Wariant 2”): miejsce bez prawdziwego zdjęcia dostaje OGÓLNY obraz rodzaju miejsca (fort, muzeum, souk, oaza…),
 // wybrane pliki, które nie udają konkretnego budynku. Nazwy jeszcze niewygenerowane (kolejka Canvy) zadziałają same po imporcie.
 const PLACE_TYPE: [RegExp, string[]][] = [
+  // 2.12 przegląd nowych miejsc (Julka: Yas, lista top-55) i miejsc z ikonką: ogólny obraz rodzaju miejsca
+  [/^house of hype/i, ['immersive-2']],
+  [/^peaksy/i, ['kids_indoor-1']],
+  [/^fun ?works/i, ['kids-4']],
+  [/wadi al abadilah/i, ['trail_mountain-1']],
+  [/free arabic classes/i, ['talk-2']],
+  [/^saqr park/i, ['parks-2']],
+  [/maraya art cent/i, ['culture-4']],
+  [/shees rest area/i, ['restarea-1']],
+  [/museum of candy/i, ['candy_museum-1']],  // obraz w kolejce Canvy – do tego czasu ikonka
   // 1.12 (Bartosz: „Canva nie może?”): nowe miejsca z list urzędów – ogólny obraz rodzaju miejsca (Wariant 2), obejrzane na planszy
   [/al dhafra fort|hassa buweid|al murabbaa watchtower/i, ['fort-3']],
   [/al adwani tower/i, ['fort-1']],
@@ -1351,7 +1377,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['1477e1db-b0fa-48dd-a453-0d0f9b6f58d7', ['bee_garden-1']],  // czeka na zdjęcie z Canvy (bee_garden-1) – do tego czasu ikonka (30.11)
   ['8bdf228a-77ea-4b0a-b9be-a0318b43b137', ['music_camp-1']],  // czeka na zdjęcie z Canvy (music_camp-1) – do tego czasu ikonka (30.11)
   ['8d0dc0a1-e975-42c2-991b-2959a468c0f0', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
-  ['b0b05d58-0931-42e6-9e1f-fb2ac0419d99', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
+  ['b0b05d58-0931-42e6-9e1f-fb2ac0419d99', ['ropes-1']],  // 2.12: Adult Adventure Pass w Fudżajrze to park linowy (Fujairah Adventure Park), nie rafting w Al Ain
   ['8f9d6d1c-82fb-434e-8665-291eefc4bec3', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
   ['a02e6a7f-a3ac-4e82-9f2e-3d61c5a890ff', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
   ['1cfcb561-f3ef-4ca7-addc-4dabd7bb7c36', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)

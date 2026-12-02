@@ -2,4 +2,4 @@
 // Miejsce dodane PO tej chwili dostaje zdjęcie tylko wtedy, gdy jest to zdjęcie tego konkretnego miejsca (lm_*).
 // W innym razie ma ikonkę, dopóki przegląd zdjęć (codzienny) go nie obejrzy. Po przeglądzie tę datę przesuwa się na chwilę przeglądu
 // (czas UTC) i wysyła aktualizację apki.
-export const PHOTO_REVIEWED_AT = '2026-12-01T06:10:00Z';
+export const PHOTO_REVIEWED_AT = '2026-12-02T11:20:00Z';
