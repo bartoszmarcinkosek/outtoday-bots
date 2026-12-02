@@ -1,1 +1,3 @@
-riverland | https://www.dubaiparksandresorts.com/en/riverland/special-events/uae-national-day
+wc1 | https://nyuad.nyu.edu/en/the-arts-center/events/2026/december/winter-concert.html
+wc2 | https://nyuad.nyu.edu/en/the-arts-center/events/2026/december/uaeno-winter-concert.html
+wc3 | https://nyuad.nyu.edu/en/the-arts-center/events.html
