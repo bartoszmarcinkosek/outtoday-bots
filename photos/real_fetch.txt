@@ -15,7 +15,3 @@
 # 1.12 – Mina Zayed markets (zgłoszenie Julki: poprzednie zdjęcie wyglądało na AI)
 # 1.12 – Souq Al Kabeer (Bur Dubai) – prawdziwe zdjęcia zamiast AI
 # 2.12 – uwagi Julki: golf bez gór, różne zdjęcia Alserkal, park solarny DEWA (bez dziecka)
-golf-2 | https://upload.wikimedia.org/wikipedia/commons/9/9d/Perfection_in_details_Dubai_golf_club.jpg | Razanaljoudeh, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_alserkal_avenue-2 | https://upload.wikimedia.org/wikipedia/commons/b/bd/Alserkal_Avenue_Christina_Pravi.jpg | Pravichris, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_alserkal_avenue-3 | https://upload.wikimedia.org/wikipedia/commons/0/04/Bacio_Gelato_Food_Truck_%2822957012866%29.jpg | siska maria eviline, CC BY-SA 2.0, Wikimedia Commons | center
-lm_p_solar_park-1 | https://upload.wikimedia.org/wikipedia/commons/4/41/Al_Maktoum_Solar_Park.jpg | Anoop S, CC BY 2.0, Wikimedia Commons | center
