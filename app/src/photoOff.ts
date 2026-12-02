@@ -94,4 +94,5 @@ export const PHOTO_OFF = new Set<string>([
   'c8f1d210-3c15-4cb4-bd82-737000ea25dd', // Winter Camp 3 Days – AI 2026-12-02: Soft-play centre, not a cultural campus camp at Alliance Française. (było kids-4)
   'e42eae0e-7797-4d47-b935-ac096bc6454c', // New Year Miracles – Children's Musical – AI 2026-12-02: Nightclub-style adult cabaret, not a daytime children's New Year musical (było theatre-3)
   'ede06b5c-531a-4f73-b8cb-7884e2ee8568', // Fujairah Kids Fun Run 2026 – AI 2026-12-02: Background skyline with a Burj Khalifa-like tower suggests Dubai, not Fujairah (było kidsrun-1)
+  '40e0eb9f-2ad7-46cf-af57-ed8d9539030c', // Afternoon Lounge – AI 2026-12-02: Afternoon lounge at 16:00 shown as a late-night club scene (było dj-1)
 ]);

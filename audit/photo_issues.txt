@@ -65,3 +65,6 @@
 2026-12-02 | event | c8f1d210-3c15-4cb4-bd82-737000ea25dd | Winter Camp 3 Days | got kids-4 | AI: Soft-play centre, not a cultural campus camp at Alliance Française.
 2026-12-02 | event | e42eae0e-7797-4d47-b935-ac096bc6454c | New Year Miracles – Children's Musical | got theatre-3 | AI: Nightclub-style adult cabaret, not a daytime children's New Year musical
 2026-12-02 | event | ede06b5c-531a-4f73-b8cb-7884e2ee8568 | Fujairah Kids Fun Run 2026 | got kidsrun-1 | AI: Background skyline with a Burj Khalifa-like tower suggests Dubai, not Fujairah
+2026-12-02 | event | 226c3c79-e324-45a2-b420-8bc81ff1854d | Live Science Show with Tesla Experiments and Liquid Nitrogen Demonstra | got lm_madinat-31 | AI WEAK: Right area, but an outdoor dining terrace, not the indoor science theatre or a family show
+2026-12-02 | event | a2bad64d-36fa-48e5-a745-8154fd7ed503 | Live Science Show in the 360° Hall | got lm_madinat-32 | AI WEAK: Right Madinat Jumeirah area, but an outdoor terrace rather than the indoor 360° show hall
+2026-12-02 | event | 40e0eb9f-2ad7-46cf-af57-ed8d9539030c | Afternoon Lounge | got dj-1 | AI: Afternoon lounge at 16:00 shown as a late-night club scene
