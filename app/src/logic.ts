@@ -322,8 +322,12 @@ export function badgesFor(item: Item, now: Date = new Date()): string[] {
   return out;
 }
 
-export type SortKey = 'default' | 'near' | 'price';
-export const SORT_LABEL: Record<SortKey, string> = { default: 'Recommended', near: 'Nearest', price: 'Price' };
+// 2.12 (Bartosz): sortowanie widoczne nad listą – osobny zestaw dla każdej zakładki
+export type SortKey = 'default' | 'soon' | 'near' | 'price' | 'popular' | 'open' | 'ending';
+export const SORT_LABEL: Record<SortKey, string> = { default: 'For you', soon: 'Soonest', near: 'Nearest', price: 'Cheapest', popular: 'Popular', open: 'Open now', ending: 'Ending soon' };
+// popularność: ile razy wpis dodano do ulubionych / otwarto (data/popular.json, liczone co noc)
+let POP: Record<string, number> = {};
+export function setPopularity(p: Record<string, number>) { POP = p || {}; }
 
 const big = Number.MAX_SAFE_INTEGER;
 const byKm = (a: Item, b: Item) => (a.km ?? big) - (b.km ?? big);
@@ -345,7 +349,17 @@ export function sortItems(items: Item[], sort: SortKey, now: Date = new Date()):
   };
   const copy = [...items];
   if (sort === 'near') return copy.sort((a, b) => byKm(a, b) || base(a, b));
-  if (sort === 'price') return copy.sort((a, b) => byPrice(a, b) || base(a, b));
+  if (sort === 'price') return copy.sort((a, b) => (a.free ? 0 : 1) - (b.free ? 0 : 1) || byPrice(a, b) || base(a, b));
+  if (sort === 'popular') return copy.sort((a, b) => (POP[b.key] ?? 0) - (POP[a.key] ?? 0) || (a.top ?? 99) - (b.top ?? 99) || base(a, b));
+  if (sort === 'soon') {
+    // najbliższe najpierw: dzień rozpoczęcia, potem godzina (bez godziny na końcu dnia)
+    const t = (i: Item) => i.event?.start_time?.slice(0, 5) ?? '99:99';
+    return copy.sort((a, b) => eff(a).localeCompare(eff(b)) || t(a).localeCompare(t(b)) || a.title.localeCompare(b.title));
+  }
+  if (sort === 'ending') {
+    const end = (i: Item) => i.deal?.valid_until ?? i.event?.end_date ?? '9999';
+    return copy.sort((a, b) => end(a).localeCompare(end(b)) || base(a, b));
+  }
   copy.sort(base);
   return mixEvents(copy, today);
 }

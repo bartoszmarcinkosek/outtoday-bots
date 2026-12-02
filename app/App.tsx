@@ -16,7 +16,7 @@ import { EMPTY_PROFILE, MIN_SIGNAL, Profile, Rec, SIGNAL, learn, recommend } fro
 import { count } from './src/stats';
 import { DOW_CHIPS, fmtDate, inRange, rangeFor } from './src/dates';
 import {
-  Item, SORT_LABEL, Shortcut, SortKey, buildItems, dealEndedToday, dealOnDay, dealOnNow, searchItems, shortcutsFor, sortItems, todayIso,
+  Item, SORT_LABEL, Shortcut, SortKey, buildItems, setPopularity, dealEndedToday, dealOnDay, dealOnNow, searchItems, shortcutsFor, sortItems, todayIso,
   placeOpen, nearbyDeals,
   endedToday,
 } from './src/logic';
@@ -48,6 +48,16 @@ const DAY_CHIPS = [
   { key: 'all', label: 'All upcoming' },
 ];
 const PRICE_CAPS = [100, 200, 300];
+// 2.12 (Bartosz): sortowanie per zakładka; w Deals „For you” nazywa się „On now” (trwające teraz najpierw)
+const SORTS: Record<'events' | 'places' | 'deals', SortKey[]> = {
+  events: ['default', 'soon', 'near', 'price', 'popular'],
+  places: ['default', 'open', 'near', 'popular', 'price'],
+  deals: ['default', 'near', 'price', 'ending'],
+};
+const sortLabel = (t: string, k: SortKey) => (t === 'deals' && k === 'default' ? 'On now' : SORT_LABEL[k]);
+const SORT_ICON: Partial<Record<SortKey, React.ComponentProps<typeof Ionicons>['name']>> = {
+  default: 'sparkles-outline', soon: 'time-outline', near: 'navigate-outline', price: 'cash-outline', popular: 'flame-outline', open: 'storefront-outline', ending: 'hourglass-outline',
+};
 const PREFS_KEY = 'outtoday.prefs.v1';
 const FAVS_KEY = 'outtoday.favs.v1';
 // 1.12.2026: kopia zapisanych kart – gdy wpis zniknie z bazy (minął, duplikat scalony, oferta wygasła), zostaje w ulubionych
@@ -167,6 +177,9 @@ function Main({ fresh }: { fresh: boolean }) {
   const [usageSnap, setUsageSnap] = useState<Record<string, number>>({});
 
   const load = useCallback(async () => {
+    // 2.12: popularność do sortowania „Popular” (liczona co noc z ulubionych i otwarć; bez danych osobowych)
+    fetch('https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/main/data/popular.json')
+      .then((r) => (r.ok ? r.json() : {})).then((p) => setPopularity(p)).catch(() => undefined);
     try {
       setData(await fetchAll());
       setError(null);
@@ -485,9 +498,18 @@ function Main({ fresh }: { fresh: boolean }) {
         .filter((i) => t !== 'deals' || dealDay === null || dealOnDay(i.deal!, dealDay))
         .filter((i) => t === 'places' || cap === null || (i.price !== null && i.price <= cap));
       if (t === 'places' && topOnly && hasTop10(city) && sorts[t] === 'default') return [...filtered].sort((a, b) => (a.top ?? 99) - (b.top ?? 99));
-      const sorted0 = sortItems(filtered, sorts[t]);
+      let sorted0 = sortItems(filtered, sorts[t]);
+      if (t === 'places' && sorts[t] === 'open') {
+        const r = (i: Item) => { const o = placeOpen(i.place); return o?.open === true ? 0 : o?.open === false ? 2 : 1; };
+        sorted0 = sortItems(filtered, 'default').map((it, k) => ({ it, k })).sort((a, b) => r(a.it) - r(b.it) || a.k - b.k).map((x) => x.it);
+      }
+      if (t === 'deals' && sorts[t] === 'default') {
+        const now = new Date();
+        const r = (i: Item) => (dealOnNow(i.deal!, now) ? 0 : dealEndedToday(i.deal!, now) ? 2 : 1);
+        sorted0 = sorted0.map((it, k) => ({ it, k })).sort((a, b) => r(a.it) - r(b.it) || a.k - b.k).map((x) => x.it);
+      }
       // 2.12: miejsca i oferty – wybrany emirat najpierw, okolica niżej (wydarzenia zostają w kolejności dat)
-      const sorted = t === 'events' || sorts[t] === 'near' || (!radius && !extra.length) ? sorted0 : [...sorted0.filter((i) => i.city === city), ...sorted0.filter((i) => i.city !== city)];
+      const sorted = t === 'events' || sorts[t] !== 'default' || (!radius && !extra.length) ? sorted0 : [...sorted0.filter((i) => i.city === city), ...sorted0.filter((i) => i.city !== city)];
       // Widok „Today”: to, co dziś już się skończyło, znika; po „Show” wraca na sam dół listy (przygaszone).
       if (isTodayView(t)) {
         const now = new Date();
@@ -564,7 +586,7 @@ function Main({ fresh }: { fresh: boolean }) {
     const photo = photoFor(item, prev ? photoFor(prev) : null);
     return (
       <ItemCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)} why={why}
-        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); count('item', `open:${item.key}`); learnFrom(item, SIGNAL.open); }} />
     );
   };
   const card = (item: Item, idx?: number, arr?: readonly Item[]) => cardWith(item, arr && idx ? arr[idx - 1] : undefined);
@@ -573,7 +595,7 @@ function Main({ fresh }: { fresh: boolean }) {
     const photo = photoFor(item, prev ? photoFor(prev) : null);
     return (
       <BigCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)} why={why}
-        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); count('item', `open:${item.key}`); learnFrom(item, SIGNAL.open); }} />
     );
   };
   const bigCard = (item: Item, idx?: number, arr?: readonly Item[]) => bigWith(item, arr && idx ? arr[idx - 1] : undefined);
@@ -582,7 +604,7 @@ function Main({ fresh }: { fresh: boolean }) {
     const photo = photoFor(item, prev ? photoFor(prev) : null);
     return (
       <RowCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)}
-        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); count('item', `open:${item.key}`); learnFrom(item, SIGNAL.open); }} />
     );
   };
   const bigRec = (r: Rec, idx: number, arr: readonly Rec[]) => bigWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
@@ -737,6 +759,16 @@ function Main({ fresh }: { fresh: boolean }) {
             </View>
           )}
 
+          {/* 2.12 (Bartosz): sortowanie zawsze widoczne – jedno stuknięcie */}
+          <View style={styles.chipRow}>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.chipRowIn, { alignItems: 'center' }]}>
+              <Ionicons name="swap-vertical" size={18} color={colors.muted} style={{ marginRight: 6, marginBottom: 8 }} />
+              {SORTS[tab].filter((k) => !(free && k === 'price')).map((k) => (
+                <Chip key={k} label={sortLabel(tab, k)} icon={SORT_ICON[k]} active={sorts[tab] === k}
+                  onPress={() => { setSorts({ ...sorts, [tab]: k }); count('filter', `sort:${tab}:${k}`, city); if (k === 'near' && !me) askLocation(); }} />
+              ))}
+            </ScrollView>
+          </View>
           <View style={styles.toolbar}>
             <Pressable onPress={openFilters} style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={19} color={activeCount > 0 ? colors.bg : colors.text} />
@@ -817,14 +849,6 @@ function Main({ fresh }: { fresh: boolean }) {
       {tab !== 'today' && (
         <Sheet visible={showFilters} onClose={() => setShowFilters(false)} title="Filters"
           footer={<BigButton label={`Show ${list.length} ${list.length === 1 ? 'result' : 'results'}`} onPress={() => setShowFilters(false)} />}>
-          <Text style={styles.section}>Sort by</Text>
-          <View style={styles.wrap}>
-            {((free ? ['default', 'near'] : ['default', 'near', 'price']) as SortKey[]).map((s) => (
-              <Chip key={s} label={SORT_LABEL[s]} active={sorts[tab] === s} onPress={() => { setSorts({ ...sorts, [tab]: s }); if (s === 'near' && !me) askLocation(); }} />
-            ))}
-          </View>
-          {!me && <Text style={styles.hint}>Allow location access in Settings to sort by distance.</Text>}
-
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
