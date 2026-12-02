@@ -1,0 +1,5 @@
+{"note": "Duplikat: koncert 12.12 już był w bazie jako 97342bac 'Winter Concert: A Festive Evening with the Orchestra'. Odrzucam nowy wpis; poprawiam tytuł starego, żeby było widać, że to UAE National Orchestra.",
+ "update_event_ids": [
+  {"id": "261b3e86-def9-4ec5-80b6-6f636fdf9b5b", "set": {"status": "rejected"}},
+  {"id": "97342bac-78ba-433a-a5b5-0405189b0c1c", "set": {"title": "UAE National Orchestra – Winter Concert: A Festive Evening with the Orchestra"}}
+ ]}
