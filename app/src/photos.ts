@@ -1307,6 +1307,14 @@ const PHOTO_PICK = new Map<string, string[]>([
   // 2.12 uwagi Julki
   ['1eaf3cf4-0c02-4938-aebe-531f1b9b26c0', ['lm_p_mohammed_bin_salem_mosque-1']],  // Mohammed Bin Salem Mosque (RAK) – prawdziwe zdjęcie z Wikimedia
   ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['lm_p_world_islands-1']],  // The World Islands – prawdziwe zdjęcie z samolotu
+  // 2.12: ogólne zdjęcia rodzaju (Bartosz: Julka i Aga nie będą w tych miejscach). Pliki z Canvy (467–471) dojdą po imporcie – do tego czasu ikonka
+  ['8a46d8f0-4864-49e1-a706-a21dc9c87b11', ['tethered_balloon-1']],  // The Dubai Balloon – balon na uwięzi (nie balon nad pustynią)
+  ['d3419435-7245-42e9-b2de-0b4fe252027b', ['quiz_room-1']],  // Quiz Room Abu Dhabi – teleturniej, nie quiz w pubie
+  ['7edfb67b-cfda-4ca4-9589-51317356ee6c', ['football_skills-1']],  // Manchester City Challenge
+  ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['flowerfarm-1']],  // UAE Flower Farm (RAK)
+  ['cc900674-70b0-471f-a795-16487ce64709', ['safari-1']],  // Sharjah Safari – bez panoramy miasta (zoo-1 ma wieżowce)
+  ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['bungee-1']],  // Bungee at Yas Bay – skok nad mariną
+  ['bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf', ['flying-1']],  // ActionFlight RAK – lot mikrolotem nad wydmami i górami
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
   ['893eeab1-e716-4d2a-a3fb-ffb691ac03c1', ['golf-2']],  // Emirates Golf Club
   ['9b68b624-9229-48de-88bb-ebdf71f1af3e', ['golf-2']],  // Meydan Golf (The Track)
