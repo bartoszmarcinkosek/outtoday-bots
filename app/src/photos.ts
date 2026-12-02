@@ -44,7 +44,10 @@ const DISABLED = new Set([
   'fishmarket-1',
   // 3.12 przegląd wszystkich prawdziwych zdjęć pod kątem WYGLĄDU (nie tylko miejsca): nudne/szare/ciemne kadry, zbliżenia jedzenia,
   // same dłonie, twarz dziecka, kolejki i barierki, puste sale – wyłączone
-  'lm_p_safa_park-2', 'lm_p_hili_archaeological_park-2',  // zamienniki też słabe (po przycięciu: alejka / ściana z bliska)
+  'lm_p_safa_park-2', 'lm_p_hili_archaeological_park-2',
+  // 3.12 przegląd zdjęć z Canvy: twarze dzieci (Mikołaj, malowanie twarzy, piknik, laboratorium, kulki, bieg dzieci, motyle), same dłonie (garncarstwo, tkanie, planszówki), plama tuszu, szara panorama Reem
+  'santa-1', 'santa-3', 'facepaint-1', 'family-2', 'kids-2', 'kids-3', 'running_kids-1', 'butterfly-1',
+  'classes-1', 'studios-1', 'weaving-1', 'boardgames-1', 'culture-5', 'lm_reem-2',  // zamienniki też słabe (po przycięciu: alejka / ściana z bliska)
   'attractions-4', 'dance-2', 'improv-1', 'lm_jebel_jais-5', 'lm_khorfakkan_beach-3',
   'lm_khorfakkan_beach-4', 'lm_jazeera_hamra-3', 'lm_heritage_village_ad-1', 'lm_p_ajman_fish_market-1', 'lm_p_al_khan_beach-1',
   'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qassimi_palace-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2',
@@ -1119,6 +1122,163 @@ const VENUE_PHOTO: [RegExp, string][] = [
 ];
 
 // 2.12: plik wybrany w PLACE_TYPE szukany też wśród zdjęć schowanych przez „własne zdjęcia najpierw” (camel-1 dla Al Tallah dawał ikonkę)
+// 3.12 Bartosz: 100% kart ze zdjęciem, bez ikonek. Zapas: używany TYLKO gdy karta nie dostała żadnego zdjęcia (np. obraz z Canvy jeszcze nie doszedł albo wyłączony)
+const PHOTO_FALLBACK = new Map<string, string[]>([
+  ['0d5b0671-d4e1-4be8-8d36-b87564137fff', ['golf']],  // Yas Links Abu Dhabi Junior Open
+  ['ec2c45a7-effa-467c-83bc-039a107795f7', ['kids_indoor']],  // Playscape: I Dreamt of a City Everyone Calls Home
+  ['ac6dc233-20b2-46c3-8dad-85bc101ebc15', ['culture']],  // Sharjah Architecture Triennial: Architecture Otherwise
+  ['877d7b78-b10e-4bd4-9f43-201b1639b8bd', ['yoga']],  // Unicorn Yogalates
+  ['da95204e-8980-4412-8222-e477e98657fe', ['coffee']],  // 22:22 coffee residency at Raffles Salon
+  ['b4396ce9-1328-4c6c-8e87-8bb5d72cf995', ['waterpark']],  // Splash Park Face Painting
+  ['4fcd48b9-a639-432f-9666-469de8d4e181', ['xmas']],  // Meet Santa & Snow Park at Ski Dubai
+  ['c1cd6770-e8cd-43af-9c20-6f538dbc6a8d', ['motorsport']],  // Race Week at Amazónico (Yas Marina)
+  ['a7340248-f84d-42f9-89c2-96d62cbc2994', ['culture']],  // El Hewwi by Manarat Al Saadiyat x 5alifa's Archive
+  ['4bedc8f4-a3a8-4e8d-ae88-c94b644dbc60', ['lunch']],  // Zuma Ras Al Khaimah Desert Pop-up Lunch
+  ['b19b44b9-a1d3-423e-8a39-075066bf4529', ['lunch']],  // National Day Lunch at Zuma, Al Wadi Desert
+  ['f46887ee-f1b8-4268-848f-9f66b20fb6b7', ['festivals']],  // UAE National Day Celebrations at Emirates Park Zoo
+  ['bcec95a1-fb24-4862-97ea-10cbf0c83798', ['basketball']],  // Ladies Basketball Social Game
+  ['3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb', ['xmas']],  // Meet Santa at Snow Abu Dhabi
+  ['05c52f3f-534e-4a84-850b-6a20191bcc0b', ['immersive']],  // Alone in the Universe at Jumeirah Beach Hotel
+  ['df901f22-30e3-40d8-9586-5ac7af0f7b49', ['motorsport']],  // Abu Dhabi Race Weekend Pop-Up with Whispering Angel
+  ['40e0eb9f-2ad7-46cf-af57-ed8d9539030c', ['night_out']],  // Afternoon Lounge
+  ['2509a424-94f1-428d-9142-283e95991f80', ['motorsport']],  // Race Weekend at Mika
+  ['8ff396b5-4f53-4b84-8d37-92ef686e236c', ['motorsport']],  // Race Weekend Free Lounge at Yas Marina
+  ['cce87b2d-d9cc-4d94-a1e5-e6d0e614f250', ['motorsport']],  // Race Weekend VIP Terrace at Ishtar
+  ['5f6e7ace-0cf5-4f29-b444-9c2536c40082', ['watersports']],  // Ocean Warriors Weekend Sessions for Kids
+  ['8cbcdbf8-c822-43b6-b244-2d1598ecd8ba', ['sport']],  // Friday Indoor Badminton
+  ['a02eac3e-17cb-43c2-bf53-441ade0295ca', ['obstacle']],  // Challenge Peak
+  ['1672ace7-55e8-40f6-bcce-e45a3c5be3c7', ['kids']],  // Tesla Science Show at TODA in Dubai
+  ['15b5ff43-250f-4e64-9f24-4af98acf299d', ['xmas']],  // Santa's Secret Workshop
+  ['92d65815-3d1f-4376-b8da-2b644b6b8dac', ['xmas']],  // Meet Santa by the Sea
+  ['73341530-bcb8-4297-998d-fc1540b9aeca', ['music']],  // Ppito's Spotlight at Flashback Speakeasy
+  ['5ab53761-b7b1-4cb5-9c8a-69577586220a', ['music']],  // A Very Merry Open Mic
+  ['ef42c37a-6822-4b69-b296-12930a2e4207', ['sailing']],  // UAE Modern Sailing Championship - Heat 1
+  ['ba80fc79-c4e0-4a76-8923-948fcb37900a', ['golf']],  // Sharjah Golf & Shooting Club Ladies Open
+  ['19eb362a-d306-49b3-b5e7-2db5224db10e', ['workshop']],  // Tatreez Circle
+  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['xmas']],  // Santa's Grotto at Wafi City
+  ['074d773f-4ad9-44b2-9a68-08f63fffe0f1', ['padel']],  // Sunday Padel Tennis Social (Indoor)
+  ['9a82760b-db8c-49bb-8336-5973f4f4ba6d', ['culture']],  // Julien's Auction: Celebrity & Culture Week
+  ['a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3', ['workshop']],  // December Drop-In Sessions
+  ['e547beea-daa2-4ace-b098-7ba8eda6e2c2', ['dinner']],  // The Shucking Shed
+  ['d566947c-c768-44c7-ad33-1fb095d147fc', ['yoga']],  // The Wellness Circle House of Longevity
+  ['7bf067ce-c82d-4358-9276-d46627b1a2df', ['xmas']],  // Christmas Tree Lighting at Sofitel Dubai Downtown
+  ['79e59ab7-f29c-4e01-8a10-52b2d449f02c', ['powerboat']],  // UIM XCAT World Series - Dubai GP
+  ['817798ba-9f85-46e9-b248-c6fb4455e568', ['museums-2']],  // Guggenheim Abu Dhabi opening
+  ['69cd86d5-c5fc-4195-9da8-c9d1c8176047', ['culture']],  // Art That Connects People and Cultures
+  ['eba2cf48-50ab-4785-b318-bf52ae8d905a', ['festivals']],  // Sole DXB 2026 in Dubai
+  ['3ec51386-fb14-40c4-9c72-a4a3514a627b', ['xmas']],  // Breakfast with Santa
+  ['615a9348-5b73-4700-bfe5-fb4a0e6fe9fb', ['festivals']],  // FP Runway Show at Palazzo Versace Dubai
+  ['1f01d403-2c7c-4ced-ba75-799d48a9ee99', ['xmas']],  // Brunch with Santa Claus
+  ['a80b55d4-3a1f-421c-b961-03f06cf0b5c4', ['kids_indoor']],  // Bella's Big Emotion Playdate
+  ['ad4f6b09-3597-4763-8e23-0ed46d227395', ['xmas']],  // Breakfast with Santa
+  ['ede06b5c-531a-4f73-b8cb-7884e2ee8568', ['running']],  // Fujairah Kids Fun Run 2026
+  ['e42eae0e-7797-4d47-b935-ac096bc6454c', ['theatre']],  // New Year Miracles – Children's Musical
+  ['84f4817b-c2ae-46b8-ba57-7fdbd76bde96', ['workshop']],  // How to Make a Magazine Today
+  ['b645768d-cc7d-4118-a870-6efcd0f88b54', ['talk']],  // Archaeology of the UAE Conference 2026
+  ['b6553531-747b-4534-84df-3a05f2ac557c', ['workshop']],  // Al Sadu Weaving Workshop with Sawada Alkhyeli
+  ['597d6f4d-43d9-47b6-9602-56cbc3eafc8b', ['football']],  // Arsenal Worldwide Dubai: Fan Zone
+  ['0d699ba4-f756-4c34-aa39-5b469006b364', ['music']],  // Aatmanaad - Inner Peace Through Ragas and Rhythm in Dubai
+  ['64f9f5e4-3401-4f9b-b6ed-320bf26fff90', ['workshop']],  // Making a Place: From Observation to Publication
+  ['e827091b-e278-460f-be7f-181c71426e90', ['waterpark']],  // Winter Splash Camp
+  ['5cfe4e96-2761-4429-9200-9dfeb194b443', ['kids_indoor']],  // Abu Dhabi Culture Winter Camps
+  ['726493bc-8c15-44ec-8833-abfcde33bdc4', ['kids_indoor']],  // Inventshop Winter Camps
+  ['eee90aad-142d-4877-b752-60e188fe3ba9', ['workshop']],  // Digital Creator Lab
+  ['ce8a4558-f03b-48bd-9be2-3c9c2f3fd931', ['kids_indoor']],  // Expo City Dubai Winter Camp
+  ['49e8888a-894d-4436-8f79-041dff76680b', ['workshop']],  // December Drop-In Sessions
+  ['4939e0cc-987b-41a0-8d44-e4a7a82eb22a', ['culture']],  // World Arabic Language Day
+  ['8bc441c9-8475-4f43-a3ad-d0549eee2b3d', ['festivals']],  // Shams Creative Fest
+  ['6590967c-744b-4824-9994-149e117cc06b', ['music']],  // The Language of Love – A Vendamour Production
+  ['8b62547c-9901-4a2a-b7e5-03c3f4e43843', ['yoga']],  // Sound Bath & Manifestation Bonfire in Dubai
+  ['c4cc809b-83df-4838-a6fc-85ff03b67cc6', ['comedy']],  // Love, Improvised
+  ['e976f548-ccbb-4d39-8ea1-fb071f4e7436', ['yoga']],  // Crystalline Kids: Yoga, Creativity, Nature & Horses in Dubai
+  ['94452f84-3d5b-47a5-b147-80c01ee7cec4', ['kids_indoor']],  // Etihad Museum Winter Camp (Week 2)
+  ['64f22575-b561-4559-a239-493dfdc74577', ['workshop']],  // December Drop-In Sessions
+  ['ee8471b4-5573-4943-8343-728543019ec4', ['theatre']],  // Arabian Tale (EN)
+  ['8e23052b-42ee-4d0c-9c17-26038f08b803', ['festivals']],  // Khorfakkan Marine Festival
+  ['e7c803e0-5d70-478b-b1db-bad10ee5ed43', ['xmas']],  // Christmas Lunch with Santa at Ibn AlBahr
+  ['11032540-304b-4cb6-b77a-3d9c4f215843', ['xmas']],  // Christmas Day with Santa at Palm Tree Court
+  ['b72e87b2-7712-468f-ac36-86974311a226', ['dinner']],  // Boxing Day at Seagrill Bistro
+  ['d389bb40-cf66-47a5-b673-96ed61b4575f', ['workshop']],  // Family Sundays at the Jameel: Best of 2026!
+  ['5cc2fc09-0a9b-4cf6-a6bf-dc7105dd404d', ['theatre']],  // V Gostyakh u Morozko (In Russian)
+  ['d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1', ['workshop']],  // Night School 2027: Afterimage
+  ['8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e', ['golf']],  // AJGA x Tommy Fleetwood International Pathway Series x EMAAR South Golf
+  ['df208256-9d8c-4504-919c-126c41a6b390', ['sailing']],  // UAE Modern Sailing Championship - Heat 2
+  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['workshop']],  // Artist-Led Masterclass with Mivan Makia: Reworking the Moving Image
+  ['9ff03c0c-0624-461a-91ca-68158fc19e97', ['night_out']],  // Saadiyat Nights
+  ['cea0abc1-c8ba-4d11-a4d9-eaf0937ad436', ['kids_indoor']],  // FamilyBeatz - Studio One Hotel, Dubai Studio City
+  ['86f70f93-17af-412b-9583-904dc8d828f8', ['music']],  // Right On Time - Stephen Speaks Live in Dubai
+  ['768eac50-c503-426a-ac38-a6949b22d66d', ['food']],  // Taste of SLS 2027
+  ['97475181-92a9-43f3-b7a7-a0daf17831b1', ['theatre']],  // Breast of Luck in Dubai
+  ['ffc7d0dc-4280-482b-9c6b-dde2cbeb6586', ['golf']],  // Abu Dhabi City Golf Club Junior Open
+  ['1b054777-a3d2-41fd-9eb5-463dae5f6935', ['golf']],  // Al Ain Equestrian, Shooting & Golf Club Men's Amateur Open
+  ['67b52fb5-62f8-4de4-87dc-ceae1f076a48', ['golf']],  // Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open
+  ['062f23f0-486a-4e8f-91a9-da637b699511', ['workshop']],  // Family Sundays at the Jameel: Familiar Faces and Places
+  ['8a775105-ef83-44cd-83e7-e01d62c1fad9', ['golf']],  // Arabian Ranches Golf Club Junior Open
+  ['d08c7008-9392-4210-8b63-46570a338604', ['food']],  // Taste of Dubai 2027
+  ['3a65fc80-0f31-47e7-a0ce-87ca5ad9b807', ['golf']],  // Al Ain Equestrian, Shooting & Golf Club Junior Open
+  ['a054b132-f28d-48ac-a5a0-61bcf009cd0f', ['running']],  // Dubai Investments Green Run 2027 - 3KM and 5KM
+  ['483865a0-209b-4e8e-b706-010b401fb8ea', ['golf']],  // AJGA x Tommy Fleetwood International Pathway Series x Saadiyat Beach G
+  ['11ae35b0-df5a-4af9-8bd0-46e8ae857b74', ['workshop']],  // Family Sundays at the Jameel: Traces, Threads and Tales
+  ['4b1094c4-f8be-440c-8d73-a490e752b201', ['golf']],  // Arabian Ranches Golf Club Ladies Open
+  ['f5f7647d-5cb6-47e6-9e1f-0c42c961234a', ['golf']],  // Saadiyat Beach Golf Club Junior Open
+  ['dd1fb90d-4cd9-45fa-b19d-8ab888641402', ['golf']],  // Jumeirah Golf Estates Junior Open
+  ['117f9fae-8c7f-4d94-a7ca-951211642e11', ['golf']],  // Sharjah Golf & Shooting Club Junior Open
+  ['be5e4061-6614-48a7-9516-c30f68f30f02', ['workshop']],  // Family Sundays at the Jameel: Appearing in Colors and Traces
+  ['9f1f34ba-09c1-47c5-b4a7-7ef2a00a99cd', ['festivals']],  // Come on Keralam
+  ['7d51caef-5faf-4bfe-8954-b1e8cd72a1ce', ['mosque']],  // Aamnah Bint Ahmad Al Ghurair Mosque
+  ['74af1429-501a-4f73-af65-0497c55c6df7', ['workshop']],  // Abu Dhabi Pottery
+  ['1e9f88b3-4235-421d-b6d5-56456db9d39b', ['market-3']],  // Ajman Fish Market
+  ['e80c2ed8-63bd-4fde-9c4b-c11a426cd115', ['beaches']],  // Al Khan Beach
+  ['4c4a9c34-af64-4fb4-9b45-8c7363e2e9dc', ['heritage']],  // Al Qassimi Palace
+  ['f7d6be1c-457f-4831-a515-a36caca9c573', ['lakes']],  // Al Wathba Salt Lake
+  ['635ec3c5-cb6e-4e2f-8713-8caebc18ffc9', ['attractions']],  // Aljada
+  ['551d09b7-ba1e-4155-ad44-10d8f07e4816', ['ruins']],  // Bida Bint Saud
+  ['669abeb1-02b9-4e8a-bd14-31374f125189', ['mosque']],  // Bin Sultan Mosque
+  ['635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5', ['kids_indoor']],  // Brown Bear Magic Cafe & Shop
+  ['bf16f379-af00-4a1f-b387-144fcc038538', ['beaches']],  // Dalma Island
+  ['5c569953-230f-439e-8067-da075b712612', ['museums']],  // DEWA Sustainability and Innovation Centre
+  ['f45115f5-0a58-4ec3-a77f-9bc6f096139e', ['fort']],  // Fili Fort
+  ['265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab', ['talk']],  // Free Arabic Classes – Zayed House for Islamic Culture
+  ['c9c61846-029b-40d4-90b4-b67a79ff9046', ['museums-2']],  // Guggenheim Abu Dhabi
+  ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['culture']],  // Hindu Temple Dubai
+  ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['skydive']],  // iFLY Dubai
+  ['d1014fc1-12fc-4f5b-96bb-6820697ce23d', ['coffee']],  // Kefi Books, Board Games & Coffee
+  ['44b70416-be5f-4650-a37e-72f52a400568', ['attractions']],  // Madar
+  ['00b1d305-35b2-467b-90b4-0bca1c50ba54', ['museums']],  // Manarat Al Saadiyat
+  ['7edfb67b-cfda-4ca4-9589-51317356ee6c', ['football']],  // Manchester City Challenge
+  ['1b69373d-beb0-41c2-bd1f-8c74cd5a877b', ['market-3']],  // Masafi Friday Market
+  ['a7340182-7b47-4a5a-8fe2-2a318dc53d6e', ['heritage']],  // Masfout Gate
+  ['4420ab76-c2f4-42fc-98f3-e11b5f318919', ['kids_indoor']],  // Museum of Candy
+  ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['theatre']],  // Musical Road
+  ['d3419435-7245-42e9-b2de-0b4fe252027b', ['quiz']],  // Quiz Room Abu Dhabi
+  ['cc900674-70b0-471f-a795-16487ce64709', ['zoo']],  // Sharjah Safari
+  ['b2022ba9-84c2-4eca-bc36-49791e1a8185', ['museums']],  // Sharjah Science Museum
+  ['791cc180-8743-4559-93e7-2a91a784f3a2', ['workshop']],  // Studio Clay
+  ['ebc59fe1-7104-4bb3-9173-c4bb9342d93b', ['desert']],  // Tel Moreeb (Moreeb Dune)
+  ['8a46d8f0-4864-49e1-a706-a21dc9c87b11', ['balloon']],  // The Dubai Balloon
+  ['edfc80ac-3063-4978-b09f-6d968407548e', ['attractions']],  // The Island of Legends
+  ['5ab4df62-dafc-48f9-9f61-7ed6a30e7387', ['workshop']],  // The Workshop
+  ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['cropfarm']],  // UAE Flower Farm
+  ['b906d314-29d1-4c92-9fb9-207ed16d003b', ['fort']],  // Umm Al Quwain Fort and Museum
+  ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['skydive']],  // Yas SkyDive Arena
+  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays
+  ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['food']],  // c.taste · Filipino Night
+  ['ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3', ['dinner']],  // The Blacksmith Bar & Eatery Business Bay · Got the Schnitz
+  ['25040f74-214b-4087-9f4f-e9441d7709a6', ['night_out']],  // Bâoli Dubai · House of Baoli Sunday
+  ['3246299e-1824-4d31-bbef-7fa818bcecbc', ['dinner']],  // Italian Night at Zest
+  ['3f77985a-d517-4e7c-a728-a451c81400cd', ['dinner']],  // Mama Zonia · Lazy Sunday
+  ['89cff76e-b686-4737-97fd-7576a22ad3a5', ['night_out']],  // Mama After Dark - Night Swim
+  ['963dce26-95a5-4bf3-8520-2f1f04d00623', ['night_out']],  // Soluna Free Flow
+  ['f6fbf9a8-a938-4e70-b6f4-0442193358ef', ['night_out']],  // Laguna Beach Taverna & Lounge · Spritz & Sips
+  ['bd7ee7f1-b427-4d57-9bce-91d700a59c40', ['food']],  // c.taste · Street Food Night
+  ['64006c7f-e77d-4da1-9d9d-9947728da72a', ['night_out']],  // Cooper's Abu Dhabi · Thirsty Thursday
+  ['6b9e77c6-fb62-4b16-b103-6f996843a363', ['golf']],  // Tower Links Junior Open
+  ['83f09ffc-ef3a-4bf6-a063-d37024cd1528', ['golf']],  // Dubai Creek Ladies Amateur Open
+  ['1e5de90f-2ad0-4e0c-bdf9-5ef6e528f6eb', ['golf']],  // Dubai Creek Junior Open
+  ['438179f2-e674-4ce1-bf86-723e20a7e2d7', ['golf']],  // Dubai Hills Ladies Amateur Open
+  ['907abc4b-c74b-476c-aa0f-1b4b511ba4c0', ['golf']],  // The Els Club Ladies Open
+]);
+
 function typeFiles(nm: string): number[] {
   const b = nm.replace(/-\d+$/, '');
   return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm));
@@ -1126,6 +1286,19 @@ function typeFiles(nm: string): number[] {
 
 /** Wszystkie zdjęcia, które karta MOŻE dostać (apka wybiera jedno; sąsiednie karty dostają różne). Kontrola zdjęć ogląda całą pulę. */
 export function photoPoolFor(item: Item): number[] {
+  const got = photoPoolFor0(item);
+  if (got.length) return got;
+  const row: any = item.event ?? item.deal ?? item.place;
+  const fb = row?.id ? PHOTO_FALLBACK.get(String(row.id)) : undefined;
+  const viaFb = fb ? fb.flatMap((nm) => /-\d+$/.test(nm) ? typeFiles(nm).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]) : [];
+  if (viaFb.length) return viaFb;
+  // ostatnia siatka (3.12 Bartosz: bez ikonek): nowa karta bez dopasowania dostaje ogólne zdjęcie swojej kategorii
+  const ck = String((item as any).catKey ?? '');
+  const LAST: Record<string, string> = { classes: 'workshop', studios: 'workshop', family: 'family', kids: 'kids_indoor', museums: 'museums', culture: 'culture', festivals: 'festivals', food: 'food', dinner: 'dinner', lunch: 'lunch', brunch: 'brunch', breakfast: 'breakfast', night_out: 'night_out', nightlife: 'nightlife', happy_hour: 'happy_hour', ladies_night: 'ladies_night', music: 'music', sport: 'sport', active: 'active', attractions: 'attractions', markets: 'market', daytrips: 'daytrips', beaches: 'beaches', parks: 'parks', community: 'community', day_pass: 'day_pass', staycation: 'staycation' };
+  return [...(PHOTO_FILES[LAST[ck] ?? ck] ?? PHOTO_FILES['attractions'] ?? [])];
+}
+
+function photoPoolFor0(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
