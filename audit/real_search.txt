@@ -1,6 +1,4 @@
-# 2.12 wieczór – Julka: Mina Zayed markets, ryba na wadze do zmiany
-# nounsplash
-lm_p_mina_fish | Mina Zayed fish market Abu Dhabi
-lm_p_mina_dates | Mina Zayed dates market Abu Dhabi
-lm_p_mina_plant | Mina Zayed plant souk Abu Dhabi
-lm_p_mina_port | Mina Zayed port Abu Dhabi dhow
+lm_p_mina_fish | Abu Dhabi fish market
+lm_p_mina_dates | Abu Dhabi dates market
+lm_p_mina_port | Mina Zayed
+lm_p_mina_souk | Abu Dhabi Mina market
