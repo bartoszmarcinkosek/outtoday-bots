@@ -16,5 +16,3 @@
 # 1.12 – Souq Al Kabeer (Bur Dubai) – prawdziwe zdjęcia zamiast AI
 # 2.12 – uwagi Julki: golf bez gór, różne zdjęcia Alserkal, park solarny DEWA (bez dziecka)
 # 2.12 – miejsca bez zdjęcia (szukanie real-search, obejrzane arkusze)
-lm_p_mohammed_bin_salem_mosque-1 | https://upload.wikimedia.org/wikipedia/commons/1/10/Sheikh_Mohammed_Bin_Salem_Al-Qasimi_Mosque_-_Historic_Friday_Mosque%2C_18th-20th_century.jpg | Sainul Abid, CC BY-SA 4.0, Wikimedia Commons | center
-lm_p_world_islands-1 | https://upload.wikimedia.org/wikipedia/commons/1/12/Looking_out_over_Dubais_The_World_artificial_islands_%285373745497%29.jpg | McKay Savage, CC BY 2.0, Wikimedia Commons | center
