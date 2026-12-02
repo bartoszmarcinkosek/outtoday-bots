@@ -3,8 +3,7 @@ name: App errors (błędy apki)
 # Codzienna kontrola automatycznych zgłoszeń błędów z apki, bez zadania Claude. Brak błędów = jedna linia w logu.
 # Są błędy → diagnoza Sonneta do audit/app_errors_open.txt; poprawkę kodu robi poranne zadanie 06:13. Decyzja właściciela 1.12.2026.
 on:
-  schedule:
-    - cron: "40 21 * * *"     # 01:40 Dubaj (przed zadaniem 06:13)
+  # 2.12.2026: bez crona GitHuba – uruchamia Cloudflare Worker outtoday-cron (bez podwójnych przebiegów)
   workflow_dispatch:
 
 permissions:

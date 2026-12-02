@@ -3,8 +3,7 @@ name: Weekly report (raport tygodniowy)
 # Raport tygodniowy dla właściciela pisze bot przez API (Sonnet), nie zadanie Claude. Decyzja właściciela 1.12.2026.
 # Poprawki kart robi nocna kontrola 03:07 i wtorkowe zadanie, więc raport tylko zbiera liczby i je opisuje (ok. 0,10 USD).
 on:
-  schedule:
-    - cron: "20 9 * * 0"      # niedziela 13:20 Dubaj (GitHub bywa spóźniony; zadanie 06:13 sprawdza i w razie braku uruchamia)
+  # 2.12.2026: bez crona GitHuba – uruchamia Cloudflare Worker outtoday-cron (bez podwójnych przebiegów)
   workflow_dispatch:
     inputs:
       send:
