@@ -1277,6 +1277,7 @@ function photoPoolStrict(item: Item): number[] {
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
   // 2.12 uwagi Julki
+  ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-30', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
   ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-1']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
   ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-1']],  // Fili Petting Farm
   ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-3']],  // RAK Animal Welfare Centre – pies bez krat
