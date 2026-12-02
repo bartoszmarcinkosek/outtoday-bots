@@ -1,10 +1,7 @@
-# 3.12 kontrola tresci 03:07
-tsar | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/the-tsars-bride
-lpm | https://lpmrestaurants.com/abu-dhabi/menus/brunch
-sobe | https://www.marriott.com/en-us/hotels/dxbtp-w-dubai-the-palm/dining/
-camel | https://www.wam.ae/en/article/c2qm3mr-zayed-national-museum-announces-tracks-through
-camel2 | https://www.mediaoffice.abudhabi/en/arts-culture/zayed-national-museum-announces-tracks-through-time-the-camel-in-society-trade-and-art-exhibition-showcasing-camel-history-in-region/
-pj | https://www.morecravings.com/en/venues/pj-o-reilly-s
-ilios | https://www.iliosbeachclubuae.com/
-fairmont | https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm/offers.html
-bask | https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm/offers/BASK-Happy-Hour.html
+# 3.12 kontrola tresci 03:07 (2)
+after | https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm/offers/The-Great-Garden-Brunch-After-Party-at-Bask-Beach-Club.html
+karma | https://visitrasalkhaimah.com/discover/food-drinks/karma-kafe
+karma2 | https://visitrasalkhaimah.com/blog/best-brunches-in-ras-al-khaimah
+lpmhome | https://lpmrestaurants.com/abu-dhabi/
+lpmmenus | https://lpmrestaurants.com/abu-dhabi/menus/
+ilios | https://privilee.ae/insider/now-on-privilee-ilios-beach-club-abu-dhabi
