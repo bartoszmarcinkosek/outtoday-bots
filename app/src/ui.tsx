@@ -89,45 +89,84 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
   );
 }
 
-// 2.12 (Bartosz): ekran Today – karuzele z dużymi zdjęciami. Zdjęcie na całą kartę, napisy na przyciemnionym dole.
-export const BIG_W = 236;
+// 2.12 (Bartosz, wzór: Platinumlist): ekran główny – duże karty (zdjęcie u góry, tekst pod spodem),
+// kolumny po 3 wiersze z miniaturą i kafelki kategorii. Wszystko przewijane w bok.
+export const BIG_W = 280;
+export const ROW_W = 330;
+export const TILE_W = 128;
+function useImgFail(photo?: number | null) {
+  const [failed, setFailed] = useState(false);
+  useEffect(() => setFailed(false), [photo]);
+  return [failed, () => setFailed(true)] as const;
+}
+function Photo(props: { item: Item; photo?: number | null; style: any; icon: number }) {
+  const [failed, fail] = useImgFail(props.photo);
+  const c = props.item.look;
+  return (
+    <View style={[props.style, { backgroundColor: c.card, overflow: 'hidden' }]}>
+      {props.photo && !failed
+        ? <Image source={photoSource(props.photo, false)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
+        : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={props.item.icon} size={props.icon} color={c.accent} /></View>}
+    </View>
+  );
+}
+function accentLine(item: Item, why?: string): { text: string; color: string } | null {
+  if (why) return { text: why, color: item.look.accent };
+  if (item.free) return { text: 'Free', color: colors.free };
+  const b = badgesFor(item)[0];
+  return b ? { text: b, color: '#C6F37A' } : null;
+}
 export function BigCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void; why?: string }) {
   const { item } = props;
-  const c = item.look;
-  const badges = badgesFor(item).slice(0, 1);
-  const [failed, setFailed] = useState(false);
-  useEffect(() => setFailed(false), [props.photo]);
-  const meta = [item.when, item.where].filter(Boolean).join(' · ');
+  const tag = item.top != null ? `TOP 10 · #${item.top}` : item.look.label;
+  const acc = accentLine(item, props.why);
   return (
-    <Pressable onPress={props.onPress} style={[styles.big, { backgroundColor: c.card }]} accessibilityLabel={item.title}>
-      {props.photo && !failed ? (
-        <Image source={photoSource(props.photo, false)} onError={() => setFailed(true)} style={StyleSheet.absoluteFill} resizeMode="cover" />
-      ) : (
-        <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
-          <Ionicons name={item.icon} size={56} color={c.accent} />
+    <Pressable onPress={props.onPress} style={{ width: BIG_W, marginRight: 14 }} accessibilityLabel={item.title}>
+      <View>
+        <Photo item={item} photo={props.photo} style={styles.bigImg} icon={64} />
+        <View style={[styles.bigTag, { backgroundColor: item.top != null ? '#FFD166' : item.look.accent }]}>
+          <Text style={styles.bigTagText} numberOfLines={1}>{tag}</Text>
         </View>
-      )}
-      {/* miękkie przyciemnienie od dołu (bez dodatkowej biblioteki): kilka pasów o rosnącej nieprzezroczystości */}
-      <View style={styles.bigShade} pointerEvents="none">
-        <View style={{ flex: 1, backgroundColor: 'rgba(8,12,28,0.10)' }} />
-        <View style={{ flex: 1, backgroundColor: 'rgba(8,12,28,0.35)' }} />
-        <View style={{ flex: 3, backgroundColor: 'rgba(8,12,28,0.78)' }} />
+        <Pressable onPress={props.onFav} hitSlop={12} style={styles.bigHeart} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
+          <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={24} color={props.fav ? '#FF8FA3' : '#FFFFFF'} />
+        </Pressable>
       </View>
-      <View style={styles.bigText}>
-        <View style={[styles.pillRow, { paddingRight: 0 }]}>
-          {item.top != null && <Pill text={`TOP 10 · #${item.top}`} color="#FFD166" solid />}
-          <Pill text={c.label} color={c.accent} solid />
-          {item.free && <Pill text="FREE" color={colors.free} solid />}
-          {badges.map((b) => <Pill key={b} text={b} color="#FFFFFF" solid />)}
-        </View>
-        <Text style={styles.bigTitle} numberOfLines={2}>{item.title}</Text>
-        {!!meta && <Text style={styles.bigSub} numberOfLines={2}>{meta}</Text>}
-        {!!item.priceText && !item.free && <Text style={styles.bigPrice} numberOfLines={1}>{item.priceText}</Text>}
-        {!!props.why && <Text style={[styles.bigSub, { color: c.accent, fontStyle: 'italic' }]} numberOfLines={1}>{props.why}</Text>}
+      <Text style={styles.bigTitle} numberOfLines={2}>{item.title}</Text>
+      {!!item.priceText && !item.free && <Text style={styles.bigPrice} numberOfLines={1}>{item.priceText}</Text>}
+      {!!item.when && <Text style={styles.bigSub} numberOfLines={1}>{item.when}</Text>}
+      {!!acc && <Text style={[styles.bigAcc, { color: acc.color }]} numberOfLines={1}>{acc.text}</Text>}
+    </Pressable>
+  );
+}
+export function RowCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void; why?: string }) {
+  const { item } = props;
+  const acc = accentLine(item, props.why);
+  return (
+    <Pressable onPress={props.onPress} style={styles.row} accessibilityLabel={item.title}>
+      <Photo item={item} photo={props.photo} style={styles.rowImg} icon={34} />
+      <View style={{ flex: 1, paddingRight: 30 }}>
+        <Text style={styles.rowTitle} numberOfLines={2}>{item.title}</Text>
+        {!!item.priceText && !item.free && <Text style={styles.rowPrice} numberOfLines={1}>{item.priceText}</Text>}
+        {!!item.when && <Text style={styles.rowSub} numberOfLines={1}>{item.when}</Text>}
+        {!!acc && <Text style={[styles.rowAcc, { color: acc.color }]} numberOfLines={1}>{acc.text}</Text>}
       </View>
-      <Pressable onPress={props.onFav} hitSlop={12} style={styles.bigHeart} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
-        <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={22} color={props.fav ? '#FF8FA3' : '#FFFFFF'} />
+      <Pressable onPress={props.onFav} hitSlop={12} style={{ position: 'absolute', top: 2, right: 0 }} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
+        <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={24} color={props.fav ? '#FF8FA3' : colors.muted} />
       </Pressable>
+    </Pressable>
+  );
+}
+export function CatTile(props: { label: string; photo?: number | null; accent: string; icon: any; count?: number; onPress: () => void }) {
+  const [failed, fail] = useImgFail(props.photo);
+  return (
+    <Pressable onPress={props.onPress} style={styles.tile} accessibilityLabel={props.label}>
+      <View style={styles.tileImg}>
+        {props.photo && !failed
+          ? <Image source={photoSource(props.photo, false)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={props.icon} size={34} color={props.accent} /></View>}
+      </View>
+      <Text style={styles.tileLabel} numberOfLines={2}>{props.label}</Text>
+      {props.count != null && <Text style={styles.tileCount}>{props.count}</Text>}
     </Pressable>
   );
 }
@@ -176,13 +215,24 @@ const styles = StyleSheet.create({
   cardSub: { fontSize: 13, marginTop: 1 },
   cardPrice: { fontSize: 13, fontWeight: '600', marginTop: 5 },
   heart: { position: 'absolute', top: 12, right: 12 },
-  big: { width: BIG_W, height: 330, borderRadius: 18, overflow: 'hidden', marginRight: 12 },
-  bigShade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '62%' },
-  bigText: { position: 'absolute', left: 12, right: 12, bottom: 12 },
-  bigTitle: { color: '#FFFFFF', fontSize: 18, fontWeight: '800', marginTop: 2 },
-  bigSub: { color: 'rgba(255,255,255,0.85)', fontSize: 13, marginTop: 3 },
-  bigPrice: { color: '#FFFFFF', fontSize: 13, fontWeight: '700', marginTop: 4 },
-  bigHeart: { position: 'absolute', top: 10, right: 10, width: 38, height: 38, borderRadius: 19, backgroundColor: 'rgba(8,12,28,0.55)', alignItems: 'center', justifyContent: 'center' },
+  bigImg: { width: BIG_W, height: BIG_W, borderRadius: 18 },
+  bigTag: { position: 'absolute', top: 10, left: 10, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 8, maxWidth: BIG_W - 70 },
+  bigTagText: { color: '#0B1020', fontSize: 12, fontWeight: '800' },
+  bigHeart: { position: 'absolute', top: 10, right: 10, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(8,12,28,0.45)', alignItems: 'center', justifyContent: 'center' },
+  bigTitle: { color: colors.text, fontSize: 20, fontWeight: '800', marginTop: 10 },
+  bigPrice: { color: colors.text, fontSize: 16, marginTop: 3 },
+  bigSub: { color: colors.muted, fontSize: 14, marginTop: 2 },
+  bigAcc: { fontSize: 14, fontWeight: '700', marginTop: 3 },
+  row: { width: ROW_W, flexDirection: 'row', alignItems: 'center', marginBottom: 12 },
+  rowImg: { width: 96, height: 96, borderRadius: 14, marginRight: 12 },
+  rowTitle: { color: colors.text, fontSize: 16, fontWeight: '700' },
+  rowPrice: { color: colors.text, fontSize: 14, marginTop: 2 },
+  rowSub: { color: colors.muted, fontSize: 13, marginTop: 2 },
+  rowAcc: { fontSize: 13, fontWeight: '700', marginTop: 2 },
+  tile: { width: TILE_W, marginRight: 12, backgroundColor: colors.chip, borderRadius: 16, padding: 8, alignItems: 'center' },
+  tileImg: { width: TILE_W - 16, height: TILE_W - 16, borderRadius: 12, overflow: 'hidden', backgroundColor: 'rgba(0,0,0,0.22)' },
+  tileLabel: { color: colors.text, fontSize: 14, fontWeight: '700', textAlign: 'center', marginTop: 8 },
+  tileCount: { color: colors.muted, fontSize: 12, marginTop: 2 },
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.55)' },
   sheet: {
     backgroundColor: colors.surface, borderTopLeftRadius: 22, borderTopRightRadius: 22,

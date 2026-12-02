@@ -28,7 +28,7 @@ import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
 import { cat, colors, dealStyle } from './src/theme';
-import { BIG_W, BigCard, Chip, Empty, ItemCard, Sheet } from './src/ui';
+import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
 import { CITY_CENTER, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
@@ -37,7 +37,7 @@ type ListTab = Exclude<Tab, 'today'>;
 type InOut = 'all' | 'in' | 'out';
 
 const TABS: { key: Tab; label: string; icon: React.ComponentProps<typeof Ionicons>['name'] }[] = [
-  { key: 'today', label: 'Today', icon: 'sunny-outline' },
+  { key: 'today', label: 'Discover', icon: 'compass-outline' },
   { key: 'events', label: 'Events', icon: 'calendar-outline' },
   { key: 'places', label: 'Places', icon: 'location-outline' },
   { key: 'deals', label: 'Deals', icon: 'pricetag-outline' },
@@ -549,6 +549,14 @@ function Main({ fresh }: { fresh: boolean }) {
     );
   };
   const bigCard = (item: Item, idx?: number, arr?: readonly Item[]) => bigWith(item, arr && idx ? arr[idx - 1] : undefined);
+  const rowCard = (item: Item, idx?: number, arr?: readonly Item[]) => {
+    const prev = arr && idx ? arr[idx - 1] : undefined;
+    const photo = photoFor(item, prev ? photoFor(prev) : null);
+    return (
+      <RowCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)}
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
+    );
+  };
   const bigRec = (r: Rec, idx: number, arr: readonly Rec[]) => bigWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
   const recCard = (r: Rec, idx: number, arr: readonly Rec[]) => cardWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
   const refreshControl = (
@@ -652,7 +660,7 @@ function Main({ fresh }: { fresh: boolean }) {
       {!data ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: 60 }} />
       ) : tab === 'today' ? (
-        <TodayScreen local={local} card={bigCard} recCard={bigRec} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
+        <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
@@ -969,7 +977,7 @@ function rankToday(items: Item[], now: Date): Item[] {
 
 // Ekran startowy: co dzieje się dziś w wybranym mieście.
 function TodayScreen(props: {
-  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
+  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; rowCard: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
   interests: string[]; onInterests: () => void;
   recCard: (r: Rec, idx: number, arr: readonly Rec[]) => React.ReactNode; profile: Profile; favs: string[];
   strip: boolean; onPick: (k: string) => void; onCloseStrip: () => void;
@@ -1017,42 +1025,84 @@ function TodayScreen(props: {
         .sort((a, b) => a.s - b.s || a.k - b.k).map((x) => x.it)
     : [];
 
-  // 2.12 (Bartosz): każda sekcja to karuzela dużych kart (przewijana w bok); „See all” otwiera pełną listę
+  // 2.12 (Bartosz, wzór Platinumlist): sekcje przewijane w bok – duże karty albo kolumny po 3 wiersze; „See all” otwiera pełną listę
   const CAROUSEL_MAX = 12;
-  const carousel = (key: string, nodes: React.ReactNode[]) => (
+  const carousel = (key: string, nodes: React.ReactNode[], step: number) => (
     <ScrollView key={key} horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -16 }}
-      contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: 4 }} snapToInterval={BIG_W + 12} decelerationRate="fast" snapToAlignment="start">
+      contentContainerStyle={{ paddingHorizontal: 16 }} snapToInterval={step} decelerationRate="fast" snapToAlignment="start">
       {nodes}
     </ScrollView>
   );
+  const head = (title: string, n: number, onAll?: () => void) => (
+    <View style={[styles.secHead, { alignItems: 'center', marginBottom: 12 }]}>
+      <Text style={[styles.secTitle, { fontSize: 26, letterSpacing: -0.5, flex: 1 }]} numberOfLines={1}>{title}</Text>
+      {!!onAll && n > 1 && (
+        <Pressable onPress={onAll} hitSlop={10} style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Text style={styles.seeAll}>See all</Text>
+          <Ionicons name="arrow-forward" size={16} color={colors.primary} style={{ marginLeft: 4 }} />
+        </Pressable>
+      )}
+    </View>
+  );
+  // duże karty: najważniejsze sekcje
   const section = (title: string, items: Item[], _max: number, onAll: () => void) =>
     items.length === 0 ? null : (
-      <View key={title} style={{ marginBottom: 18 }}>
-        <View style={styles.secHead}>
-          <Text style={styles.secTitle}>{title}</Text>
-          {items.length > 1 && (
-            <Pressable onPress={onAll} hitSlop={10}>
-              <Text style={styles.seeAll}>{items.length > CAROUSEL_MAX ? `See all ${items.length}` : 'See all'}</Text>
-            </Pressable>
-          )}
-        </View>
-        {carousel(title, items.slice(0, CAROUSEL_MAX).map((it, k, arr) => props.card(it, k, arr)))}
+      <View key={title} style={{ marginBottom: 26 }}>
+        {head(title, items.length, onAll)}
+        {carousel(title, items.slice(0, CAROUSEL_MAX).map((it, k, arr) => props.card(it, k, arr)), BIG_W + 14)}
       </View>
     );
+  // kolumny po 3 wiersze z miniaturą (jak w Platinumlist) – mieści więcej na ekranie
+  const rows = (title: string, items: Item[], onAll: () => void) => {
+    if (items.length === 0) return null;
+    const shown = items.slice(0, 15);
+    const pages: Item[][] = [];
+    for (let k = 0; k < shown.length; k += 3) pages.push(shown.slice(k, k + 3));
+    return (
+      <View key={title} style={{ marginBottom: 22 }}>
+        {head(title, items.length, onAll)}
+        {carousel(title, pages.map((pg, pi) => (
+          <View key={pi} style={{ width: ROW_W, marginRight: 16 }}>
+            {pg.map((it, k) => props.rowCard(it, pi * 3 + k, shown))}
+          </View>
+        )), ROW_W + 16)}
+      </View>
+    );
+  };
+  // kafelki kategorii: co dzieje się w najbliższym tygodniu, najliczniejsze najpierw
+  const catTiles = (() => {
+    const pool = props.local.filter((i) => i.event && inRange(i.event, week) && !endedToday(i, now));
+    const by = new Map<string, Item[]>();
+    for (const i of pool) by.set(i.catKey, [...(by.get(i.catKey) ?? []), i]);
+    const keys = [...by.keys()].filter((k) => (by.get(k)?.length ?? 0) >= 2).sort((a, b) => (props.interests.includes(b) ? 1 : 0) - (props.interests.includes(a) ? 1 : 0) || by.get(b)!.length - by.get(a)!.length).slice(0, 10);
+    if (keys.length < 3) return null;
+    return (
+      <View key="Categories" style={{ marginBottom: 26 }}>
+        {head('Categories', 0)}
+        {carousel('Categories', keys.map((k) => {
+          const its = by.get(k)!;
+          const withPhoto = its.find((i) => photoFor(i) !== null) ?? its[0];
+          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={photoFor(withPhoto)} count={its.length}
+            onPress={() => props.jump({ tab: 'events', key: k, day: 'all' })} />;
+        }), TILE_W + 12)}
+      </View>
+    );
+  })();
 
   const blocks = [
     section('Tonight', tonight, 5, () => props.jump({ tab: 'events', day: 'today' })),
     forYou.length < 3 ? null : (
-      <View key="For you" style={{ marginBottom: 18 }}>
-        <View style={styles.secHead}><Text style={styles.secTitle}>For you</Text></View>
-        {carousel('For you', forYou.map(props.recCard))}
+      <View key="For you" style={{ marginBottom: 26 }}>
+        {head('For you', forYou.length)}
+        {carousel('For you', forYou.map(props.recCard), BIG_W + 14)}
       </View>
     ),
-    section(tonight.length ? 'Also on today' : 'On today', onToday, tonight.length ? 3 : 5, () => props.jump({ tab: 'events', day: 'today' })),
+    tonight.length ? rows('Also on today', onToday, () => props.jump({ tab: 'events', day: 'today' })) : section('On today', onToday, 5, () => props.jump({ tab: 'events', day: 'today' })),
+    catTiles,
     section('This weekend', byInterest(weekend), 5, () => props.jump({ tab: 'events', day: 'weekend' })),
-    section('Last chance', ending, 4, () => props.jump({ tab: 'events', day: 'all', ending: true })),
-    section('Free today', freeToday, 4, () => props.jump({ tab: 'events', day: 'today', free: true })),
-    section('Deals today', dealsSorted, 5, () => props.jump({ tab: 'deals', dealDay: now.getDay() })),
+    rows('Free today', freeToday, () => props.jump({ tab: 'events', day: 'today', free: true })),
+    rows('Deals today', dealsSorted, () => props.jump({ tab: 'deals', dealDay: now.getDay() })),
+    rows('Last chance', ending, () => props.jump({ tab: 'events', day: 'all', ending: true })),
   ].filter(Boolean);
   // 28.11.2026: gdy dziś nie ma żadnych wydarzeń ani ofert (np. Hatta), zamiast pustego ekranu pokazujemy miejsca z tego rejonu (otwarte teraz najpierw).
   if (onToday.length === 0 && tonight.length === 0 && dealsSorted.length === 0) {
