@@ -44,6 +44,7 @@ jobs:
         run: |
           { echo "# Raport jakości $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') (Dubaj) – nadpisywany co noc"; 
             python bot/linkcheck.py | grep -E "^(LK|LA)\|" || true;
+            python bot/link_tls_fix.py | grep -E "^LT\|" || true;
             python bot/diag_dupes2.py | python bot/dupes_ai.py | grep -E "^DUP\|" || true;
             python bot/quality_free.py | grep -E "^QF\|" || true; } > audit/quality_report.txt
           grep -cE "^LK\|" audit/quality_report.txt || true

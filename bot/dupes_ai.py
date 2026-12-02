@@ -48,6 +48,21 @@ def main():
             state[k] = (n + 1) in dup
             if state[k]:
                 print("DUP|" + l)
+    # 2.12.2026: ile osób zapisało każdy wpis w ulubionych (app_stats item=favid:<kind>:<id>) – przy scalaniu zostaje zapisany
+    try:
+        sys.path.insert(0, os.path.dirname(__file__))
+        import run as R
+        db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+        favn = {}
+        for r in db.get("app_stats", {"select": "value", "name": "eq.item", "value": "like.favid:*", "limit": "50000"}):
+            i = r["value"].split(":")[-1]
+            favn[i] = favn.get(i, 0) + 1
+        dup_ids = {i for k, v in state.items() if v for i in k.split("|")}
+        for i in sorted(dup_ids):
+            if favn.get(i):
+                print(f"DUP|FAV|{i}|{favn[i]} zapisów – przy scalaniu zostaw ten wpis")
+    except Exception as e:
+        print(f"DUP|FAV|ERR|{type(e).__name__}")
     json.dump(state, open(STATE, "w", encoding="utf-8"), indent=0, sort_keys=True)
     print(f"DUP|SUMMARY|candidates {len(lines)}|new judged {len(todo)}|duplicates {sum(1 for v in state.values() if v)}")
 
