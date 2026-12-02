@@ -135,3 +135,4 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-03 | Ten sam wieczór dwa razy z dwóch postów (inna pisownia: „After Party”/„Afterparty”, „Afternoon Lounge”/„Race Weekend at Mika”) | Above Eleven Feliz Navidad, Mika 4–6.12 | słabsza karta odrzucona
 2026-12-03 | Pole golfowe Yas Links przy salonie gier w Yas Mall i przy Central Yas Bay; marokańska herbata przy brytyjskim afternoon tea | True Gamers, Central Yas Bay; Christmas Afternoon Tea (Raffles) | photos.ts ONLY_IF lm_yas-3 (golf/links), afternoon_tea-30 (arab/morocc/karak…)
 2026-12-03 | Tancerze ludowi przy wystawie sztuki w muzeum | Guggenheim Abu Dhabi: Art That Connects People and Cultures | photoOff + tytuł z nazwą muzeum
+2026-12-03 | Sesja wydarzenia sezonowego po jego końcu (Dubai Fitness Challenge 1–30.11) wciąż jako oferta | Dubai Fitness Challenge Session (Topgolf) | odrzucone; przy ofertach z 'DFC'/'Fitness Challenge' sprawdzaj valid_until

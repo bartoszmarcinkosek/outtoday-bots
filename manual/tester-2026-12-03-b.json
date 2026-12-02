@@ -1,0 +1,39 @@
+{
+ "note": "Tester B 3.12.2026: 140 ofert (śniadania, brunche, day passy, kolacje). Miejsce z surowego tekstu strony (Sheraton 'recreation (pool and beach)', McGettigan's dwa razy, dwa lokale Els Club); High Tea jako kolacja → lunch (jak afternoon tea); sesja Dubai Fitness Challenge po końcu DFC (30.11) → odrzucona. Miejsca: 5 Verified (visitrasalkhaimah – Shimal, RAK Nature's Treasures; visitsharjah – Madar; NYUAD Art Gallery; Kyma Beach).",
+ "update_deal_ids": [
+  {
+   "id": "87271428-0ab8-4f4b-a063-74e776e3e107",
+   "set": {
+    "venue": "Sheraton Jumeirah Beach Resort"
+   }
+  },
+  {
+   "id": "6221b64c-b71f-463d-8626-77d9660b9a3a",
+   "set": {
+    "venue": "McGettigan's, Dubai Production City"
+   }
+  },
+  {
+   "id": "8db1fc23-dd17-4c83-9398-2095a8706251",
+   "set": {
+    "venue": "Big Easy Bar & Grill, The Els Club"
+   }
+  },
+  {
+   "id": "433139cd-4394-4a97-a0b6-2903b9bf493f",
+   "set": {
+    "deal_type": "lunch"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "b01d89e5-4d4d-4b84-ba7b-192f5244fef8"
+ ],
+ "verified_place_ids": [
+  "0643e5ff-ee8a-4588-8602-6f6b28ea5f4a",
+  "10af6295-a94d-48c2-8008-dadc47283de4",
+  "44b70416-be5f-4650-a37e-72f52a400568",
+  "cd13eb94-4b5e-497d-9de4-9f6b9bc92888",
+  "e120652b-48f9-450f-852e-6402f538c80e"
+ ]
+}
