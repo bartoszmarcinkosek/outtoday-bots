@@ -1,0 +1,50 @@
+{
+ "note": "Środa 2.12.2026: luki z diag_coverage (Ajman ladies_night i happy_hour, Fujairah). Potwierdzone na oficjalnych stronach Fairmont (lista ofert z datami 2026). Glam Hour (XOLO) pominięty – był już odrzucony.",
+ "deals": [
+  {
+   "title": "Salsa & Sip: Ladies Night",
+   "deal_type": "ladies_night",
+   "venue": "Xolo Sports Bar, Fairmont Ajman",
+   "area": "Ajman Corniche",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/salsa-sip-ladies-night.html",
+   "days_of_week": [3],
+   "start_time": "20:00",
+   "end_time": "00:00",
+   "price_text": "3 complimentary cocktails for ladies",
+   "details": "Wednesday ladies' night with salsa at the hotel's sports bar: ladies get three cocktails from a selected menu on the house.",
+   "status": "approved",
+   "source_name": "fairmont.com"
+  },
+  {
+   "title": "Happy Hour at XOLO",
+   "deal_type": "happy_hour",
+   "venue": "Xolo Sports Bar, Fairmont Ajman",
+   "area": "Ajman Corniche",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html",
+   "days_of_week": [0, 1, 2, 3, 4, 5, 6],
+   "start_time": "13:00",
+   "end_time": "20:00",
+   "price_text": "Special prices on selected drinks",
+   "details": "Daily afternoon happy hour at the sports bar with live sports on screen and reduced prices on a selection of drinks.",
+   "status": "approved",
+   "source_name": "fairmont.com"
+  },
+  {
+   "title": "Karaoke Night at Arena",
+   "deal_type": "night_out",
+   "venue": "Arena Sports Bar, Fairmont Fujairah Beach Resort",
+   "area": "Fujairah Corniche",
+   "city": "Fujairah",
+   "official_url": "https://www.fairmont.com/fujairah/offers/karaoke-night",
+   "days_of_week": [6],
+   "start_time": "22:00",
+   "end_time": "00:00",
+   "price_text": "30% off food and drinks",
+   "details": "Saturday karaoke night at the resort's sports bar, with 30% off food and drinks during the session.",
+   "status": "approved",
+   "source_name": "fairmont.com"
+  }
+ ]
+}
