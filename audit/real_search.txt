@@ -1,28 +1,6 @@
-# 2.12 – 27 miejsc bez zdjęcia
-lm_p_aamnah_mosque | Aamnah Bint Ahmad Al Ghurair Mosque Ajman
-lm_p_actionflight | ActionFlight Ras Al Khaimah zipline paramotor
-lm_p_al_wathba_salt_lake | Al Wathba salt lake Abu Dhabi
-lm_p_al_zorah_golf | Al Zorah golf club Ajman
-lm_p_aljada | Aljada Sharjah
-lm_p_bin_sultan_mosque | Bin Sultan mosque Ajman
-lm_p_brown_bear | Brown Bear Magic Cafe Dubai
-lm_p_bungee_yas | bungee Yas Bay Abu Dhabi
-lm_p_emirates_golf | Emirates Golf Club Dubai Majlis
-lm_p_guggenheim | Guggenheim Abu Dhabi Saadiyat
-lm_p_ifly_dubai | iFLY Dubai indoor skydiving City Centre Mirdif
-lm_p_madar | Madar Sharjah Al Suyoh
-lm_p_man_city_challenge | Manchester City Challenge Yas Mall
-lm_p_masfout_gate | Masfout gate Ajman
-lm_p_meydan_golf | Meydan golf The Track Dubai
-lm_p_mohammed_bin_salem_mosque | Mohammed Bin Salem mosque Ras Al Khaimah
-lm_p_museum_of_candy | Museum of Candy Dubai
-lm_p_musical_road | musical road Fujairah
-lm_p_quiz_room | Quiz Room Abu Dhabi
-lm_p_sharjah_safari | Sharjah Safari Al Dhaid
-lm_p_dubai_balloon | Dubai Balloon Atlantis Palm
-lm_p_island_of_legends | Island of Legends Sharjah
-lm_p_the_workshop | The Workshop Dubai Jumeirah
-lm_p_world_islands | The World islands Dubai aerial
-lm_p_topgolf_dubai | Topgolf Dubai Meydan
-lm_p_flower_farm | UAE Flower Farm Ras Al Khaimah
-lm_p_yas_skydive | Yas SkyDive Arena CLYMB Abu Dhabi
+# 2.12 wieczór – Julka: Mina Zayed markets, ryba na wadze do zmiany
+# nounsplash
+lm_p_mina_fish | Mina Zayed fish market Abu Dhabi
+lm_p_mina_dates | Mina Zayed dates market Abu Dhabi
+lm_p_mina_plant | Mina Zayed plant souk Abu Dhabi
+lm_p_mina_port | Mina Zayed port Abu Dhabi dhow
