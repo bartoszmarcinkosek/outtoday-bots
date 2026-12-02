@@ -1277,6 +1277,7 @@ function photoPoolStrict(item: Item): number[] {
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
   // 2.12 uwagi Julki
+  ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-3']],  // RAK Animal Welfare Centre – pies bez krat
   ['a5c2cfb0-573d-483f-aec6-e3327f2d447c', ['lm_p_dubai_safari-2']],  // Dubai Safari Park – słonie zamiast nosorożca
   ['cbd8a965-95c5-4dda-9f33-d95384d145fc', ['lm_jazeera_hamra-2']],  // Al Jazeera Al Hamra – widać wioskę
   ['ba49757a-ecfb-4b75-b120-dfcc79c88d24', ['cinema_indoor-1', 'cinema_indoor-2']],  // Snow Cinema – kino, nie zjeżdżalnia
