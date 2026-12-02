@@ -408,13 +408,16 @@ function Main({ fresh }: { fresh: boolean }) {
     const inSel = (i: Item) => cities.includes(i.city) && (extra.length > 0 || zones.length === 0 || (!!i.zone && zones.includes(i.zone)));
     const mine = all.filter(inSel);
     if (!radius) return extra.length ? mine.map((i) => (i.city === city ? i : { ...i, where: i.where && !i.where.includes(i.city) ? `${i.where}, ${i.city}` : i.city })) : mine;
-    const c = CITY_CENTER[city];
+    // 2.12 (Bartosz): promień liczy się od wybranych dzielnic (np. Saadiyat), a gdy ich nie ma – od środka emiratu
+    const pts: [number, number][] = (zones.length && !extra.length ? zones.map((z) => ZONE_CENTER[z]).filter(Boolean) : [])
+      .map((z) => [z[0], z[1]] as [number, number]);
+    if (!pts.length && CITY_CENTER[city]) pts.push([CITY_CENTER[city][0], CITY_CENTER[city][1]]);
     const near = all.filter((i) => !inSel(i)).flatMap((i) => {
-      if (i.geo && c) {
-        const d = distanceKm([c[0], c[1]], i.geo);
-        return d <= radius ? [{ ...i, where: `${i.city} · ${Math.round(d)} km` }] : [];
+      if (i.geo && pts.length) {
+        const d = Math.min(...pts.map((p) => distanceKm(p, i.geo!)));
+        return d <= radius ? [{ ...i, where: i.city === city && i.where ? `${i.where} · ${Math.round(d)} km` : `${i.city} · ${Math.round(d)} km` }] : [];
       }
-      return (NEIGHBOURS[city] ?? []).includes(i.city) && !i.geo ? [{ ...i, where: i.where ? `${i.where}, ${i.city}` : i.city }] : [];
+      return !zones.length && (NEIGHBOURS[city] ?? []).includes(i.city) && !i.geo ? [{ ...i, where: i.where ? `${i.where}, ${i.city}` : i.city }] : [];
     });
     const tag = (i: Item) => (i.city === city || !extra.length ? i : { ...i, where: i.where && !i.where.includes(i.city) ? `${i.where}, ${i.city}` : i.city });
     return [...mine.map(tag), ...near];

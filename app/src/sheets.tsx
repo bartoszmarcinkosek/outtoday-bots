@@ -53,7 +53,9 @@ export function LocationSheet(props: {
           active={sel.includes(c)} onPress={() => toggleCity(c)} />
       ))}
       <Text style={styles.section}>Include nearby</Text>
-      <Text style={styles.hint}>Also show what is around {props.city}, measured from its centre.</Text>
+      <Text style={styles.hint}>{props.zones.length && !props.extra.length
+        ? `Also show what is around ${props.zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ')}.`
+        : `Also show what is around ${props.city}, measured from its centre.`}</Text>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginBottom: 6 }}>
         {[0, ...RADII].map((r) => (
           <Pressable key={r} onPress={() => props.onChange(props.city, props.zones, props.extra, r)}
