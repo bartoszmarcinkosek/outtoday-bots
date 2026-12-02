@@ -694,7 +694,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['community-5', /clean|litter|eco\b|sustainab|plastic|beach day/i],
   // porządna kontrola 29.11: kort pod gołym niebem nie dla zajęć „(Indoor)”; dzienny targ nie dla nocnego; buggy nie dla pokazu motocross;
   // joga na plaży nie dla studia, stajni ani dzielnicy biurowej
-  ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i], ['padel-4', /\bindoor\b|padel kingdom/i],  // 1.12: kort w hali tylko dla padla w hali
+  ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i], ['padel-4', /\bindoor\b|padel kingdom/i], ['classes-1', /pottery|ceramic|clay|wheel throwing/i] /* 2.12 Aga: koło garncarskie tylko dla ceramiki */,  // 1.12: kort w hali tylko dla padla w hali
   ['market-3', /^(?![\s\S]*night market)/i],
   ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
   ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],
