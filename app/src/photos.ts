@@ -795,8 +795,8 @@ const ONLY_IF = new Map<string, RegExp>([
   ['orchestra-1', /^(?![\s\S]*(recital|piano|violin|\bsolo\b))/i],
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
-  ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
-  ['concert-1', /^(?![\s\S]*(open mic|speakeasy|jazz ?bar))/i],
+  ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
+  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -1264,7 +1264,7 @@ const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   [/maritime heritage/i, null, ['boat-2', 'heritage-1']],
   [/sheikh zayed festival|al hosn festival|arabian days festival|mansour festival/i, /festivals|family|culture|community/, ['festivals-1', 'heritage-1']],
   [/mother of the nation|\bmotn\b|winterfest|winter garden by marjan/i, null, ['festivals-4', 'festivals-2']],
-  [/fireworks|new year'?s eve celebrations|welcome 20\d\d/i, null, ['nye-1']],
+  [/fireworks|new year'?s eve celebrations|welcome 20\d\d/i, null, ['nye-1', 'nye-4']],  // 2.12: nye-4 (fajerwerki nad morzem bez wieżowców) dla emiratów bez wieżowców
   [/wellness festival|festival of health|sound bath|first light at marsana/i, null, ['yoga-1', 'yoga-2']],
   [/skating lessons/i, null, ['ice_rink-1']],
   [/social games|board ?games/i, null, ['boardgames']],
