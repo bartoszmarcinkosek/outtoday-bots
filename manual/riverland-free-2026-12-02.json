@@ -1,0 +1,20 @@
+{
+ "note": "2.12.2026: oficjalna strona Dubai Parks and Resorts (riverland/special-events/uae-national-day) – 'Register for Free Tickets. Free entry for families — no payment required.' Daty 2–6.12 z ogłoszeń; zwykle wstęp AED 25.",
+ "events": [
+  {
+   "title": "Eid Al Etihad at The World of Riverland – free entry",
+   "category": "family",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-06",
+   "venue": "The World of Riverland, Dubai Parks and Resorts",
+   "city": "Dubai",
+   "description": "Free entry to The World of Riverland for Eid Al Etihad, with fireworks and a laser show on 2 and 3 December. Entry usually costs AED 25. Register online for free tickets first; rides and activities are paid separately.",
+   "price_text": "Free entry with online registration",
+   "is_free": true,
+   "kid_friendly": true,
+   "official_url": "https://www.dubaiparksandresorts.com/en/riverland/special-events/uae-national-day",
+   "status": "approved",
+   "source_name": "Dubai Parks and Resorts (official)"
+  }
+ ]
+}
