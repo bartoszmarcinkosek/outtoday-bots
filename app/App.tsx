@@ -6,7 +6,7 @@ import * as Location from 'expo-location';
 import { StatusBar } from 'expo-status-bar';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Alert, FlatList, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Alert, FlatList, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
@@ -133,6 +133,12 @@ function Main({ fresh }: { fresh: boolean }) {
   const [ladies, setLadies] = useState(false);
   const [inOut, setInOut] = useState<InOut>('all');
   const [cap, setCap] = useState<number | null>(null);
+  // 2.12 Bartosz: przy „Free” cena nie ma sensu – sekcja Price i sortowanie po cenie znikają, a wybrany limit się kasuje
+  useEffect(() => {
+    if (!free) return;
+    setCap(null);
+    setSorts((o) => (Object.values(o).includes('price') ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v === 'price' ? 'default' : v])) as typeof o : o));
+  }, [free]);
   const [evening, setEvening] = useState(false);
   const [showEnded, setShowEnded] = useState(false); // widoki „Today”: pokaż też to, co dziś już się skończyło
   const [lastChance, setLastChance] = useState(false); // tylko eventy, które wkrótce się kończą
@@ -767,7 +773,7 @@ function Main({ fresh }: { fresh: boolean }) {
           footer={<BigButton label={`Show ${list.length} ${list.length === 1 ? 'result' : 'results'}`} onPress={() => setShowFilters(false)} />}>
           <Text style={styles.section}>Sort by</Text>
           <View style={styles.wrap}>
-            {(['default', 'near', 'price'] as SortKey[]).map((s) => (
+            {((free ? ['default', 'near'] : ['default', 'near', 'price']) as SortKey[]).map((s) => (
               <Chip key={s} label={SORT_LABEL[s]} active={sorts[tab] === s} onPress={() => { setSorts({ ...sorts, [tab]: s }); if (s === 'near' && !me) askLocation(); }} />
             ))}
           </View>
@@ -784,7 +790,7 @@ function Main({ fresh }: { fresh: boolean }) {
               .sort((a, b) => (usageSnap[`toggle:${b.key}`] ?? 0) - (usageSnap[`toggle:${a.key}`] ?? 0) || a.label.localeCompare(b.label))
               .map((t) => (
                 <Chip key={t.key} label={t.label} active={t.on} color={t.color}
-                  onPress={() => { if (!t.on) bump(`toggle:${t.key}`); t.set(!t.on); }} />
+                  onPress={() => { if (!t.on) bump(`toggle:${t.key}`); if (t.key === 'free') LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); t.set(!t.on); }} />
               ))}
           </View>
 
@@ -799,7 +805,7 @@ function Main({ fresh }: { fresh: boolean }) {
             </>
           )}
 
-          {(tab === 'deals' || tab === 'events') && (
+          {(tab === 'deals' || tab === 'events') && !free && (
             <>
               <Text style={styles.section}>Price</Text>
               <View style={styles.wrap}>
