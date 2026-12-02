@@ -1,14 +1,1 @@
-# 1.12 miejsca – strony oficjalne do potwierdzenia przeglądarką
-1b69373d-beb0-41c2-bd1f-8c74cd5a877b | https://tourism.fujairah.ae/destinations/souq-al-juma
-5ab4df62-dafc-48f9-9f61-7ed6a30e7387 | https://www.theworkshopdubai.com
-6c46cf95-a9a4-428a-a360-4e711d731b86 | https://airmaniax.com/yas-mall-abu-dhabi/
-6f902435-3e5d-4862-96ab-68cf5e5b2028 | https://tourism.fujairah.ae/destinations/fujairah-museum
-75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | https://fun-world.ae/
-781d3018-ceec-4c87-aec4-954c7d8667b7 | https://discoverfujairah.ae/destinations/tayibah/detail/flag-fort-and-al-qalaa-lodge
-a3762159-c158-4d2b-a17c-490bff079547 | https://tourism.fujairah.ae/destinations/sheikh-zayed-mosque
-a9487299-c84c-4813-a73a-7851c47e35c3 | https://ajman.travel/en/destinations/ajman-city/dhow-yard
-b3023289-6f64-4bac-9369-524d77c55a27 | https://tourism.fujairah.ae/destinations/al-aqah-beach
-bd4b1ae8-7916-4e1c-9164-5332e8cc60ee | https://www.alqasba.ae/
-c96cb8d8-780a-4364-836f-a4bbd542ae42 | https://hindutempledubai.com/
-ce066a32-f5ef-42b7-bcdd-cd1dfb480f4d | https://arthousecafead.com/about/
-f89c0c60-0d82-4889-9f66-fc043c0c2d4e | https://www.almajaz.ae/
+https://www.dubaiparksandresorts.com/en/riverland/special-events/uae-national-day
