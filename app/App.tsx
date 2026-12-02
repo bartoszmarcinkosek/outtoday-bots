@@ -6,7 +6,7 @@ import * as Location from 'expo-location';
 import { StatusBar } from 'expo-status-bar';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Alert, FlatList, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Alert, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
@@ -686,9 +686,6 @@ function Main({ fresh }: { fresh: boolean }) {
         <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn}>
           <Ionicons name="search" size={27} color={colors.text} />
         </Pressable>
-        <Pressable onPress={() => setShowFavs(true)} hitSlop={10} style={styles.headBtn}>
-          <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={27} color={favs.length ? '#FF8FA3' : colors.text} />
-        </Pressable>
       </View>
 
       {error && (
@@ -831,16 +828,42 @@ function Main({ fresh }: { fresh: boolean }) {
       )}
 
       <SafeAreaView edges={['bottom']} style={styles.tabBar}>
-        {TABS.map((t) => (
-          <Pressable key={t.key} style={styles.tabBtn} onPress={() => { setTab(t.key); setView('list'); count('tab', t.key, city); }}>
-            {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
-            {tab === t.key && <View style={styles.tabMark} />}
-            <View style={[styles.tabPill, tab === t.key && styles.tabPillOn]}>
-              <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={26} color={tab === t.key ? colors.primary : colors.muted} />
-            </View>
-            <Text style={[styles.tabText, tab === t.key && { color: colors.primary, fontWeight: '800' }]}>{t.label}</Text>
-          </Pressable>
-        ))}
+        {/* 2.12 (Bartosz): Events · Places · [logo = strona główna, na środku] · Deals · Favourites */}
+        {(['events', 'places', 'today', 'deals', 'favs'] as const).map((k) => {
+          if (k === 'today') {
+            const on = tab === 'today';
+            return (
+              <Pressable key={k} style={styles.tabBtn} onPress={() => { setTab('today'); setView('list'); count('tab', 'today', city); }} accessibilityLabel="Home">
+                <View style={[styles.homeBtn, on && styles.homeBtnOn]}>
+                  <Image source={require('./assets/icon.png')} style={{ width: 50, height: 50, borderRadius: 25 }} />
+                </View>
+                <Text style={[styles.tabText, on && { color: colors.primary, fontWeight: '800' }]}>Home</Text>
+              </Pressable>
+            );
+          }
+          if (k === 'favs') {
+            return (
+              <Pressable key={k} style={styles.tabBtn} onPress={() => { setShowFavs(true); count('tab', 'favs', city); }} accessibilityLabel="Favourites">
+                <View style={styles.tabPill}>
+                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={26} color={favs.length ? '#FF8FA3' : colors.muted} />
+                  {favs.length > 0 && <View style={styles.favBadge}><Text style={styles.favBadgeText}>{favs.length > 99 ? '99+' : favs.length}</Text></View>}
+                </View>
+                <Text style={styles.tabText}>Favourites</Text>
+              </Pressable>
+            );
+          }
+          const t = TABS.find((x) => x.key === k)!;
+          return (
+            <Pressable key={t.key} style={styles.tabBtn} onPress={() => { setTab(t.key); setView('list'); count('tab', t.key, city); }}>
+              {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
+              {tab === t.key && <View style={styles.tabMark} />}
+              <View style={[styles.tabPill, tab === t.key && styles.tabPillOn]}>
+                <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={26} color={tab === t.key ? colors.primary : colors.muted} />
+              </View>
+              <Text style={[styles.tabText, tab === t.key && { color: colors.primary, fontWeight: '800' }]}>{t.label}</Text>
+            </Pressable>
+          );
+        })}
       </SafeAreaView>
 
       <LocationSheet visible={showWhere} onClose={() => setShowWhere(false)} city={city} zones={zones} extra={extra} radius={radius} available={available} counts={cityCounts} onChange={changeWhere} me={me} />
@@ -1323,6 +1346,10 @@ const styles = StyleSheet.create({
   tabBar: { flexDirection: 'row', backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.border },
   tabBtn: { flex: 1, alignItems: 'center', paddingTop: 5, paddingBottom: 6 },
   tabText: { color: colors.muted, fontSize: 12, marginTop: 2 },
+  homeBtn: { width: 58, height: 58, borderRadius: 29, marginTop: -22, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 3, borderColor: colors.border },
+  homeBtnOn: { borderColor: colors.primary },
+  favBadge: { position: 'absolute', top: -4, right: -10, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
+  favBadgeText: { color: colors.bg, fontSize: 11, fontWeight: '800' },
   section: { color: colors.muted, fontSize: 13, fontWeight: '700', marginTop: 10, marginBottom: 8, textTransform: 'uppercase' },
   wrap: { flexDirection: 'row', flexWrap: 'wrap' },
   hint: { color: colors.muted, fontSize: 12, marginBottom: 4 },

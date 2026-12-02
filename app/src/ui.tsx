@@ -105,7 +105,7 @@ function Photo(props: { item: Item; photo?: number | null; style: any; icon: num
   return (
     <View style={[props.style, { backgroundColor: c.card, overflow: 'hidden' }]}>
       {props.photo && !failed
-        ? <Image source={photoSource(props.photo, false)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
+        ? <Image source={photoSource(props.photo, true)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
         : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={props.item.icon} size={props.icon} color={c.accent} /></View>}
     </View>
   );
@@ -162,7 +162,7 @@ export function CatTile(props: { label: string; photo?: number | null; accent: s
     <Pressable onPress={props.onPress} style={styles.tile} accessibilityLabel={props.label}>
       <View style={styles.tileImg}>
         {props.photo && !failed
-          ? <Image source={photoSource(props.photo, false)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
+          ? <Image source={photoSource(props.photo, true)} onError={fail} style={StyleSheet.absoluteFill} resizeMode="cover" />
           : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={props.icon} size={34} color={props.accent} /></View>}
       </View>
       <Text style={styles.tileLabel} numberOfLines={2}>{props.label}</Text>
