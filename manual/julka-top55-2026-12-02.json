@@ -1,0 +1,21 @@
+{"note": "Julka 2.12: lista 'Top 55 Places to Explore in UAE'. 46 było w bazie. Dodane 6 sprawdzonych. Pominięte: Liwa Desert (jest Tel Moreeb; brak oficjalnej strony Liwa), Wadi Al Milh (brak wiarygodnego źródła), Half Desert Road (nieoficjalne miejsce na drodze zasypanej piaskiem).",
+ "places": [
+  {"name": "Hatta Dam", "category": "daytrips", "area": "Hatta", "city": "Dubai", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "A turquoise reservoir in the Hajar Mountains, Hatta's best-known sight. Free to visit; kayaks and pedal boats are rented by Hatta Wadi Hub. Swimming and fishing are not allowed.",
+   "source_name": "visitdubai.com", "official_url": "https://www.visitdubai.com/en/hatta"},
+  {"name": "Al Wathba Salt Lake", "category": "daytrips", "area": "Al Wathba South, near the Fossil Dunes", "city": "Abu Dhabi", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "Emerald-green pools edged with white salt crusts in the desert south of the city, popular at sunset for photos. The last stretch is a dirt track; there are no facilities, so bring water.",
+   "source_name": "The National", "official_url": "https://www.thenationalnews.com/lifestyle/2026/01/29/chasing-turquoise-in-the-desert-a-day-at-al-wathba-salt-lakes"},
+  {"name": "Wadi Al Abadilah Trail", "category": "active", "area": "Masafi (Dibba–Masafi road)", "city": "Fujairah", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "An easy-to-moderate wadi hike through palm groves, farms and small spring-fed pools near Masafi, with an optional longer route past old watchtowers and petroglyphs. Best on cool mornings; avoid after rain.",
+   "source_name": "Gulf News", "official_url": "https://gulfnews.com/living-in-uae/ask-us/uae-six-must-visit-attractions-in-fujairah-for-outdoor-adventure-and-family-fun-1.1729763343725"},
+  {"name": "Souk Madinat Jumeirah", "category": "markets", "area": "Madinat Jumeirah, Umm Suqeim", "city": "Dubai", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "A traditional-style covered souk with winding alleys, shops, cafes and waterfront restaurants along canals, with views of the Burj Al Arab.",
+   "source_name": "visitdubai.com", "official_url": "https://www.visitdubai.com/en/places-to-visit/souk-madinat"},
+  {"name": "House of Hype", "category": "attractions", "area": "Dubai Mall (Fountain Views, Level 1)", "city": "Dubai", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "An immersive entertainment venue with 25 interactive worlds, live moments, hidden rooms and photo spots inside Dubai Mall.",
+   "source_name": "house-of-hype.com", "official_url": "https://www.house-of-hype.com/"},
+  {"name": "The World Islands", "category": "daytrips", "area": "Off the Jumeirah coast", "city": "Dubai", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "A man-made archipelago shaped like a world map, a few kilometres offshore. Reached only by boat; beach clubs and resorts on some islands offer day trips.",
+   "source_name": "visitdubai.com", "official_url": "https://www.visitdubai.com/en/places-to-visit/the-world-islands"}
+ ]}
