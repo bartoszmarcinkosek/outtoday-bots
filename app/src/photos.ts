@@ -1205,7 +1205,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/sharjah science museum|sharjah discovery centre/i, ['kids-3']],
   [/dewa sustainability/i, ['lm_p_solar_park-1']],
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
-  [/mina zayed markets|mina fish market|al mina fish/i, ['lm_p_mina_market-1', 'lm_p_mina_market-2']],  // 2.12 Julka: ryba na wadze do zmiany → prawdziwe: stoisko z daktylami na targu w Mina i pasaż Zayed Port Bazaar
+  [/mina zayed markets|mina fish market|al mina fish/i, ['lm_p_mina_market-1']],  // 2.12 Julka: ryba na wadze do zmiany → prawdziwe: stoisko z daktylami na targu w Mina (pasaż Port Bazaar odrzucony – w tle wzgórza, nie pasuje do Mina)
   [/carpet souk/i, ['carpets-1']],
   [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
   [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri|fili heritage souq/i, ['souk-3', 'souk-4']],
