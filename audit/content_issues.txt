@@ -462,3 +462,20 @@
 2026-12-02 | deal | af262a2c-bea4-4414-988d-542980e33879 | Padel Club Active Membership | deal_type | A monthly padel membership is a product or subscription, not a reason to go out. | open
 2026-12-02 | deal | 1e5a51b2-c43c-46f5-989c-fbd1f12decc8 | Bachata Festival Weekender Pass | city | Venue is AVANI Ibn Battuta in Dubai, but the card is filed under Fujairah. | open
 2026-12-02 | place | 265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab | Free Arabic Classes – Zayed House for Islamic Culture | description | Mainly a multi-month course registration process in TAMM, not a reason to go out. | open
+2026-12-03 | event | 497d640a-df9a-4565-95db-ed81fdc4f107 | Joe Labero: An Evening of Magic and Illusion | category | A magic and illusion show is filed under music, which is the wrong category. | open
+2026-12-03 | event | ec1ad952-dfdb-426f-afa0-1918a2935893 | Manchester City Abu Dhabi Cup | price_text | Team registration is not a reason for the public to go out; it describes entry for teams, not an attraction. | open
+2026-12-03 | deal | d7a40076-1701-47b5-87af-3e95d31027a5 | Salsa & Sip: Ladies Night | ladies_only | A ladies' night offer for women only, but ladies_only is false. | open
+2026-12-03 | place | 490a6521-082a-4914-a07e-50bece34890f | Hatta Dam | is_free | Description says Hatta Dam is free to visit, but is_free is false. | open
+2026-12-03 | event | 17420a30-dd8f-456a-b04c-5b18e4133d90 | Wa'ad Luxury Event | category | A shopping exhibition of brands is a shop or sale, not a reason to go out. | open
+2026-12-03 | event | 3f01a3a8-72f1-4145-91c6-94c977dd4f60 | Madinat Jumeirah Festive Market | start_time | Start date 2026-12-04 is a Friday, when the description says the market opens at noon, not 3 pm. | open
+2026-12-03 | event | 6b338ba3-2992-4091-8bf2-59984a0a77d7 | Winterfields | kid_friendly | Marked not kid-friendly, but the description highlights inflatable attractions for children and an outdoor cinema. | open
+2026-12-03 | event | b084a431-421d-405a-8604-0d28b78723a8 | Ladies Night Every Friday With Live DJ by HUSHH | category | Ladies-only night has no ladies_only marker, so the ladies offer is not flagged as such. | open
+2026-12-03 | event | 72fbcd20-52cc-4522-886f-742624a6ba80 | Saturday Board Gaming at South Market (Gate Avenue, DIFC) | venue | Venue holds raw scraped address text with dashes instead of a clean venue name. | open
+2026-12-03 | event | 26889d74-d2d9-4b52-8563-56009e6bd175 | Souq Al Warraqeen | description | Describes the listing source rather than the souq itself; reads as scraped website text with no real event details. | open
+2026-12-03 | event | 0bdde117-c5f6-4d36-a0d6-5af299821761 | Carnival Day: Brunch, Splash & Party All Day in Dubai | end_time | Title promises 'Party All Day' but the end time is 16:00, contradicting the all-day claim. | open
+2026-12-03 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | title | 'Book an Easel' reads as a booking call-to-action, not an event name, and the description is vague. | open
+2026-12-03 | event | 30ae7b45-916c-47ae-b36e-1cfbb0481af7 | Al Jazira FC vs Al Ain FC | description | Refers to a ticketing site listing instead of describing the match; reads as raw source text, not an editorial description. | open
+2026-12-03 | event | 5f0d4037-6820-4cb8-8cae-98d4358b8469 | Celebrate the 55th Eid Al Etihad at Bluewaters | end_time | End time 21:30 conflicts with the text's drone show at 22:00 on 2 and 3 December. | open
+2026-12-03 | event | a5e88d38-534e-42b3-b057-37599c02bdee | Biodiversity Across the UAE Painting Workshop | description | Registration instruction 'link in the bio' is social-media placeholder text, not usable booking information. | open
+2026-12-03 | event | a0967e5d-1d6c-4e96-b7ac-2ab3f30b8c99 | Emirati Shorts | description | "Link in bio" is a placeholder-style instruction, not usable event information. | open
+2026-12-03 | event | a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3 | December Drop-In Sessions | description | "Link in the bio" is a placeholder-style instruction instead of actual registration details. | open
