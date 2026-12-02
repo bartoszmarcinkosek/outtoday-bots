@@ -1,0 +1,186 @@
+{
+ "note": "Tester A 3.12.2026: miejsca sklejone z kilku lokali hotelu (Above Eleven / Cucina / Smoki Moto w Marriott Resort Palm Jumeirah; The Croft / Prime52 w Dubai Marriott Harbour – 'Observatory Lounge' to stara nazwa) → jeden lokal + hotel; ten sam afterparty Above Eleven dwa razy i ten sam Afternoon Lounge Miki dwa razy → odrzucone słabsze; Yas Marina dopisana do lokali z postów yasmarinaabudhabi; literówka 'Firewocks'; tytuł z Meetup z '!!'; cena Shang Palace (308, nie 298). Miejsca: 12 Verified na stronie własnej/turystycznej, 2 Checked by OutToday (brak strony oficjalnej, OSM potwierdza pin).",
+ "update_event_ids": [
+  {
+   "id": "f4c1720e-0181-49e3-8a82-f755c1009dad",
+   "set": {
+    "venue": "Above Eleven, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "d6e6f1dd-3209-46bc-a1d6-51055f926928",
+   "set": {
+    "venue": "Above Eleven, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "4ff3acb9-946b-4dfe-9712-d2e596cc201b",
+   "set": {
+    "venue": "Above Eleven, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "6964158a-6a08-4220-b2c1-6a1945d80097",
+   "set": {
+    "venue": "Smoki Moto, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "b3bda62f-d788-4863-ba85-f31bec2f7937",
+   "set": {
+    "venue": "Cucina, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "095f87d2-d706-426d-9968-8c35d4d043b8",
+   "set": {
+    "venue": "The Croft, Dubai Marriott Harbour Hotel & Suites",
+    "title": "Boxing Day Roast at The Croft"
+   }
+  },
+  {
+   "id": "ff1cff93-e776-4dae-8b53-8f3cfd0e8d0a",
+   "set": {
+    "venue": "The Croft, Dubai Marriott Harbour Hotel & Suites"
+   }
+  },
+  {
+   "id": "6c7dfdce-4ea2-4ef3-b98a-2a4bffb35b83",
+   "set": {
+    "venue": "Prime52, Dubai Marriott Harbour Hotel & Suites"
+   }
+  },
+  {
+   "id": "db99e9cf-1277-4d25-bdf7-9c2b514eed64",
+   "set": {
+    "title": "Christmas Eve & Christmas Day Dinner at Shang Palace",
+    "venue": "Shang Palace, Shangri-La Abu Dhabi",
+    "price_text": "From AED 308 per person"
+   }
+  },
+  {
+   "id": "40e0eb9f-2ad7-46cf-af57-ed8d9539030c",
+   "set": {
+    "title": "Race Weekend Afternoon Lounge at Mika",
+    "venue": "Mika, Yas Marina",
+    "price_text": "AED 850 per person"
+   }
+  },
+  {
+   "id": "cce87b2d-d9cc-4d94-a1e5-e6d0e614f250",
+   "set": {
+    "venue": "Ishtar, Yas Marina"
+   }
+  },
+  {
+   "id": "d38d0a9c-94db-472d-b080-571d08813cc2",
+   "set": {
+    "venue": "Bla Bla Bar, Yas Marina"
+   }
+  },
+  {
+   "id": "654d2c0f-7ed6-4025-8f21-cf5f6d3a3de8",
+   "set": {
+    "venue": "Bla Bla Bar, Yas Marina"
+   }
+  },
+  {
+   "id": "2f94f21a-df32-4482-9068-33cdf041f213",
+   "set": {
+    "venue": "Bla Bla Bar, Yas Marina"
+   }
+  },
+  {
+   "id": "76b14223-71d1-4519-b61a-64a6946253c6",
+   "set": {
+    "venue": "Bla Bla Bar, Yas Marina"
+   }
+  },
+  {
+   "id": "41e7575d-b060-4f7a-b79d-aaed8a764a47",
+   "set": {
+    "venue": "Bla Bla Bar, Yas Marina"
+   }
+  },
+  {
+   "id": "df901f22-30e3-40d8-9586-5ac7af0f7b49",
+   "set": {
+    "venue": "North Oasis (Gate 22), Yas Marina Circuit"
+   }
+  },
+  {
+   "id": "35d1ecf5-6482-4678-8163-bd5b013d9b33",
+   "set": {
+    "venue": "Al Safia, Ajman"
+   }
+  },
+  {
+   "id": "ed96f967-bfb6-47a8-9ab9-bd7806fe3198",
+   "set": {
+    "title": "Jebel Hafeet Winter BBQ, Bonfire & Games (Meetup)"
+   }
+  },
+  {
+   "id": "fc42a9dc-e982-45e0-b45f-e22dfa134fcb",
+   "set": {
+    "title": "New Year's Eve Fireworks & Brunch at Atlon"
+   }
+  },
+  {
+   "id": "69cd86d5-c5fc-4195-9da8-c9d1c8176047",
+   "set": {
+    "title": "Guggenheim Abu Dhabi: Art That Connects People and Cultures",
+    "description": "Guggenheim Abu Dhabi on Saadiyat Island shows art that connects people and cultures from 11 December; tickets on the museum's website."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "bc5d2982-ced2-4c39-a2dd-b0524f2cad31",
+  "2509a424-94f1-428d-9142-283e95991f80"
+ ],
+ "update_place_ids": [
+  {
+   "id": "d3419435-7245-42e9-b2de-0b4fe252027b",
+   "set": {
+    "area": "Al Wahda City Walk, Abu Dhabi"
+   }
+  },
+  {
+   "id": "bd4b1ae8-7916-4e1c-9164-5332e8cc60ee",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/regions/sharjah-city/al-qasba/"
+   }
+  },
+  {
+   "id": "f89c0c60-0d82-4889-9f66-fc043c0c2d4e",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/regions/sharjah-city/al-majaz-waterfront/"
+   }
+  }
+ ],
+ "verified_place_ids": [
+  "46587602-910e-4c3f-b44b-28de4cf4a668",
+  "236d0e8a-654a-4207-b80d-ecb9bce126b1",
+  "683badee-78fd-4857-8958-007a665cc113",
+  "7edfb67b-cfda-4ca4-9589-51317356ee6c",
+  "396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a",
+  "d9fbd787-00f6-4583-877c-dbd3f21d30e4",
+  "c36b6d8e-3006-45ee-9092-bdf428694f65",
+  "490a6521-082a-4914-a07e-50bece34890f",
+  "dff12197-8a5d-4bf3-8277-cd0d676c2df8",
+  "e74526fc-ae5c-4906-9166-486ce528d0eb",
+  "bd4b1ae8-7916-4e1c-9164-5332e8cc60ee",
+  "f89c0c60-0d82-4889-9f66-fc043c0c2d4e",
+  "d3419435-7245-42e9-b2de-0b4fe252027b"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "ead8daca-663f-41bb-94c9-e400fdf69d3d",
+   "date": "2026-12-03"
+  },
+  {
+   "id": "f451d2ca-fb3d-417e-8925-d5c925e2c036",
+   "date": "2026-12-03"
+  }
+ ]
+}

@@ -717,6 +717,8 @@ const ONLY_IF = new Map<string, RegExp>([
   // joga na plaży nie dla studia, stajni ani dzielnicy biurowej
   ['padel-1', /^(?![\s\S]*\bindoor\b)/i], ['padel-3', /^(?![\s\S]*\bindoor\b)/i], ['padel-4', /\bindoor\b|padel kingdom/i], ['classes-1', /pottery|ceramic|clay|wheel throwing/i] /* 2.12 Aga: koło garncarskie tylko dla ceramiki */,  // 1.12: kort w hali tylko dla padla w hali
   ['market-3', /^(?![\s\S]*night market)/i],
+  // tester A 3.12: pole golfowe Yas Links nie dla salonu gier w Yas Mall ani nabrzeża Yas Bay; marokańska herbata nie dla brytyjskiego afternoon tea (Raffles Salon)
+  ['lm_yas-3', /golf|links/i], ['afternoon_tea-30', /morocc|arab|emirati|karak|chai|majlis|mint tea|oriental|bedouin/i],
   ['rally-2', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-3', /^(?![\s\S]*(nitro circus|motocross))/i], ['rally-4', /^(?![\s\S]*(nitro circus|motocross))/i],
   ['yoga-1', /^(?![\s\S]*(studio|equine|horses|\bdifc\b))/i],
   // zdjęcia Julii o konkretnej treści

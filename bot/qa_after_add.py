@@ -279,6 +279,9 @@ for e in {x["id"]: x for x in events}.values():
     # nazwa portalu biletowego albo powtórzona nazwa w polu miejsca („Umm Al Emarat Park, Virgin Megastore Tickets”) – tester A 29.11.2026
     if re.search(r"virgin megastore|platinumlist|ticketmaster|tickets?\b", e.get("venue") or "", re.I):
         out("WARN", "event", e["id"], e["title"], f"portal biletowy w polu miejsca: '{e.get('venue')}'")
+    # miejsce sklejone z kilku lokali hotelu („Above Eleven, Lobby Lounge and Cucina, Marriott Resort…”, „The Croft, Observatory Lounge, …”) – tester A 3.12.2026
+    if len([p for p in (e.get("venue") or "").split(",") if p.strip()]) >= 3 and re.search(r"\b(lounge|cucina|bar|restaurant|terrace)\b.*,.*\b(hotel|resort|marriott|hilton|rotana|sls|raffles)\b", e.get("venue") or "", re.I):
+        out("WARN", "event", e["id"], e["title"], f"miejsce wygląda na listę kilku lokali hotelu: '{e.get('venue')}' – zostaw jeden lokal + hotel")
     # miejsce jako zastępczy tekst („Dubai (venue on the ticket page)”, TBA) – karta nie mówi, dokąd iść (tester A 1.12.2026)
     if re.search(r"venue on the ticket|see (the )?(ticket|website)|\btb[ac]\b|to be (announced|confirmed)", e.get("venue") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"brak prawdziwego miejsca: '{e.get('venue')}' – wpisz lokal ze strony biletów")

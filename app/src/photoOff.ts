@@ -3,6 +3,7 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '69cd86d5-c5fc-4195-9da8-c9d1c8176047', // Guggenheim Abu Dhabi: Art That Connects People and Cultures – sztuka w muzeum, a dostawała tancerzy ludowych na dziedzińcu (tester A 3.12)
   '38f91abf-65c2-417a-ad93-33712cb12a69', // Spartan Kids at Tomorrow Run & Ride – bieg dla dzieci, a dostawał dorosłych na przeszkodach (porządna kontrola 29.11)
   '2f8edaef-3b8b-4cf6-9ab6-4072c081cc56', // Shisha With Mezzeh and Mocktail – sziszę i mocktaile, a dostawało pub z piwem i zespół rockowy (porządna kontrola 29.11)
   '89cff76e-b686-4737-97fd-7576a22ad3a5', // Mama After Dark - Night Swim – nocne pływanie w basenie, a dostawało klub i pub (porządna kontrola 29.11)
