@@ -1,9 +1,2 @@
-clymb | https://www.clymbabudhabi.com/
-kart | https://yasmarinacircuit.com/en/kart
-peaksy | https://www.yasbay.ae/en/peaksy
-central | https://visitabudhabi.ae/en/where-to-go/dining-and-restaurants/central-yas-bay
-funworks | https://www.yasmall.ae/en/entertainment/fun-works
-truegamers | https://truegamers.world/?p=4112
-mancity | https://www.yasmall.ae/en/entertainment/manchester-city
-funfit | https://funfitclub.ae/
-play360 | https://www.yasmall.ae/en/entertainment/360-play
+znm | https://www.zayednationalmuseum.ae/en/visit/al-masar-garden
+znm2 | https://www.zayednationalmuseum.ae/en
