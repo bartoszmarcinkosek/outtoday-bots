@@ -1,0 +1,9 @@
+{"note": "Julka 2.12: post 'Abu Dhabi on a budget' (Wahat Al Karama, Mina Market, Bassam Freiha – już są) + Al Masar Garden (brak) + Al Ittihad Park, Palm Jumeirah (brak).",
+ "places": [
+  {"name": "Al Masar Garden (Zayed National Museum)", "category": "parks", "area": "Saadiyat Cultural District, Saadiyat Island", "city": "Abu Dhabi", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "A 600-metre landscaped walkway from the Saadiyat coast, between Louvre Abu Dhabi and the Natural History Museum, up to Zayed National Museum. Treated as one of the museum's outdoor galleries, it tells the UAE's story through native plants such as the ghaf tree, with art along the way.",
+   "source_name": "Zayed National Museum", "official_url": "https://zayednationalmuseum.ae/en"},
+  {"name": "Al Ittihad Park", "category": "parks", "area": "Palm Jumeirah (trunk), next to Golden Mile Galleria", "city": "Dubai", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "The green park along the trunk of Palm Jumeirah with native trees, a long jogging loop, a cycling track, kids' playgrounds and outdoor gym equipment. Has its own Palm Monorail station.",
+   "source_name": "palmmonorail.com", "official_url": "https://www.palmmonorail.com/attractions/al-ittihad-park"}
+ ]}
