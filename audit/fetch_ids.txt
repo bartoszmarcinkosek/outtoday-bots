@@ -1,9 +1,2 @@
-# 2.12 kontrola tresci 03:07 – D + nowe linki
-c8f1d210-3c15-4cb4-bd82-737000ea25dd
-e635c2e9-f1e5-4da0-a740-e1faf1cc509e
-cc97ad19-4c9e-44df-a4af-6d274deeeeb9
-2e95a3a1-a439-4b42-b604-33f714b47d9c
-e747f1d1-5ada-4232-b5c1-55af65310c8c
-02e3cef9-91ba-4e4f-871e-89e35c43a734
-dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae
-9d97a2ab-1bfb-41dd-95e9-c800992424a7
+# 2.12 kontrola tresci 11:07 – D
+dad28eb6-55e5-412e-b448-8c8a15173b0b
