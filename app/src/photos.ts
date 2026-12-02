@@ -160,6 +160,7 @@ const LANDMARKS: [RegExp, string][] = [
   // 30.11 partia 19: nowe miejsca z list urzędów turystyki (zdjęcia obejrzane na arkuszach)
   [/mangrove national park/i, 'lm_p_mangrove_national_park'],
   [/fossil rock/i, 'lm_p_fossil_rock'],
+  [/jebel faya|faya palaeolandscape/i, 'lm_p_jebel_faya'],  // 2.12: prawdziwe zdjęcie (Wikimedia, David Joseph Esola CC BY-SA)
   [/al noor mosque/i, 'lm_p_al_noor_mosque'],
   [/flying saucer/i, 'lm_p_flying_saucer'],
   [/souq al jubail/i, 'lm_p_souq_al_jubail'],
