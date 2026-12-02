@@ -1,0 +1,31 @@
+{"note": "Julka 2.12 (Instagram): UAE National Orchestra Winter Concert w Abu Dhabi (12.12, NYUAD) i lista atrakcji Yas. Sprawdzone na stronach oficjalnych. Pominięte na razie: 360 Play, Pop In & Play, Rolling Wheels, Orca Boats, FunFIT (brak pewnej strony z lokalizacją na Yas).",
+ "events": [
+  {"title": "UAE National Orchestra – Winter Concert (Abu Dhabi)", "category": "music", "start_date": "2026-12-12", "start_time": "20:00",
+   "venue": "The Red Theater, The Arts Center at NYU Abu Dhabi", "city": "Abu Dhabi",
+   "description": "A festive evening with the UAE National Orchestra, its choir and combined choirs under guest conductor Nayer Nagui: seasonal classics, festive favourites and Arabic works for audiences of all ages. Doors open at 7:30 pm.",
+   "kid_friendly": true, "official_url": "https://nyuad.nyu.edu/en/the-arts-center/events/2026/december/winter-concert.html",
+   "status": "approved", "source_name": "The Arts Center at NYU Abu Dhabi"}
+ ],
+ "places": [
+  {"name": "Yas SkyDive Arena (formerly CLYMB)", "category": "active", "area": "Yas Mall, Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "Indoor skydiving in a record-breaking flight chamber and climbing on the region's tallest indoor wall, under one roof next to Yas Mall. Suits and gear provided; book online ahead.",
+   "source_name": "yasskydivearena.com", "official_url": "https://www.yasskydivearena.com/"},
+  {"name": "Yas Kartzone", "category": "active", "area": "Yas Marina Circuit, Yas Island", "city": "Abu Dhabi", "is_indoor": false, "status": "approved", "kid_friendly": true,
+   "description": "Arrive-and-drive go-karting on purpose-built tracks at Yas Marina Circuit, with pro-spec karts for adults and juniors and timed laps.",
+   "source_name": "yasmarinacircuit.com", "official_url": "https://www.yasmarinacircuit.com/en/kart"},
+  {"name": "Peaksy", "category": "kids", "area": "Yas Bay Waterfront, Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "A family dining and adventure spot on Yas Bay: an indoor adventure zone and soft play for kids, all-day dining for parents, and party rooms.",
+   "source_name": "yasbay.ae", "official_url": "https://www.yasbay.ae/dine-in/peaksy/"},
+  {"name": "Central Yas Bay", "category": "attractions", "area": "Yas Bay Waterfront, Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "A New York-themed food-and-fun venue on Yas Bay with bowling lanes, a gaming arcade, burgers and live music.",
+   "source_name": "visitabudhabi.ae", "official_url": "https://visitabudhabi.ae/en/where-to-go/dining-and-restaurants/central-yas-bay"},
+  {"name": "Fun Works Yas Mall", "category": "kids", "area": "Yas Mall (First Floor), Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "A big indoor play and learning centre by Landmark: rides, a multi-level soft-play structure, a toddler area, video games and hands-on workshop zones.",
+   "source_name": "yasmall.ae", "official_url": "https://www.yasmall.ae/en/entertainment/fun-works"},
+  {"name": "True Gamers Yas Mall", "category": "attractions", "area": "Yas Mall (Level 1), Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "An esports and gaming club with gaming PCs, a PS5 area and racing simulators; book a slot or just walk in.",
+   "source_name": "truegamers.world", "official_url": "https://truegamers.world/arena/abu-dhabi-clubs/yas-mall/"},
+  {"name": "Manchester City Challenge", "category": "attractions", "area": "Yas Mall (Sports Boulevard), Yas Island", "city": "Abu Dhabi", "is_indoor": true, "status": "approved", "kid_friendly": true,
+   "description": "An interactive football experience with 14 challenges testing speed, reflexes and skill, including a penalty against a robot goalkeeper, plus club history displays.",
+   "source_name": "yasmall.ae", "official_url": "https://www.yasmall.ae/en/entertainment/manchester-city-challenge"}
+ ]}
