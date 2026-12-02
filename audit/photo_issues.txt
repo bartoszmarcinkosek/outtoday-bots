@@ -60,3 +60,8 @@
 2026-12-01 | event | 6590967c-744b-4824-9994-149e117cc06b | The Language of Love – A Vendamour Production | got lm_madinat-32 | AI: Daytime outdoor terrace, but the event is an 8pm indoor theatre show.
 2026-12-01 | event | 67b52fb5-62f8-4de4-87dc-ceae1f076a48 | Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open | got horse-1 | AI: Horse racing photo for a ladies' golf open; wrong activity and men shown on a ladies-only event.
 2026-12-01 | event | 7bf067ce-c82d-4358-9276-d46627b1a2df | Christmas Tree Lighting at Sofitel Dubai Downtown | got xmas-9 | AI: Card is an indoor hotel lobby tree lighting, but the photo shows a beach setting.
+2026-12-02 | event | ab02b3d6-f335-4ed6-839e-f9b2b3219208 | UAE National Day Workshop | got workshop-2 | AI: Looks like an office meeting, not a family art workshop at an art foundation.
+2026-12-02 | event | bcec95a1-fb24-4862-97ea-10cbf0c83798 | Ladies Basketball Social Game | got sport_ladies-1 | AI: Shows football, not basketball; the card is a basketball event.
+2026-12-02 | event | c8f1d210-3c15-4cb4-bd82-737000ea25dd | Winter Camp 3 Days | got kids-4 | AI: Soft-play centre, not a cultural campus camp at Alliance Française.
+2026-12-02 | event | e42eae0e-7797-4d47-b935-ac096bc6454c | New Year Miracles – Children's Musical | got theatre-3 | AI: Nightclub-style adult cabaret, not a daytime children's New Year musical
+2026-12-02 | event | ede06b5c-531a-4f73-b8cb-7884e2ee8568 | Fujairah Kids Fun Run 2026 | got kidsrun-1 | AI: Background skyline with a Burj Khalifa-like tower suggests Dubai, not Fujairah

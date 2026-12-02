@@ -91,4 +91,9 @@ export const PHOTO_OFF = new Set<string>([
   '67b52fb5-62f8-4de4-87dc-ceae1f076a48', // Al Ain Equestrian, Shooting & Golf Club Ladies Amateur Open – AI 2026-12-01: Horse racing photo for a ladies' golf open; wrong activity and men shown on a ladies-only event. (było horse-1)
   '7bf067ce-c82d-4358-9276-d46627b1a2df', // Christmas Tree Lighting at Sofitel Dubai Downtown – AI 2026-12-01: Card is an indoor hotel lobby tree lighting, but the photo shows a beach setting. (było xmas-9)
   'a80b55d4-3a1f-421c-b961-03f06cf0b5c4', // Bella's Big Emotion Playdate – poranny spektakl dla małych dzieci, a dostawał uliczkę Alserkal Avenue (tester A 2.12)
+  'ab02b3d6-f335-4ed6-839e-f9b2b3219208', // UAE National Day Workshop – AI 2026-12-02: Looks like an office meeting, not a family art workshop at an art foundation. (było workshop-2)
+  'bcec95a1-fb24-4862-97ea-10cbf0c83798', // Ladies Basketball Social Game – AI 2026-12-02: Shows football, not basketball; the card is a basketball event. (było sport_ladies-1)
+  'c8f1d210-3c15-4cb4-bd82-737000ea25dd', // Winter Camp 3 Days – AI 2026-12-02: Soft-play centre, not a cultural campus camp at Alliance Française. (było kids-4)
+  'e42eae0e-7797-4d47-b935-ac096bc6454c', // New Year Miracles – Children's Musical – AI 2026-12-02: Nightclub-style adult cabaret, not a daytime children's New Year musical (było theatre-3)
+  'ede06b5c-531a-4f73-b8cb-7884e2ee8568', // Fujairah Kids Fun Run 2026 – AI 2026-12-02: Background skyline with a Burj Khalifa-like tower suggests Dubai, not Fujairah (było kidsrun-1)
 ]);
