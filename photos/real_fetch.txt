@@ -17,3 +17,9 @@
 # 2.12 – uwagi Julki: golf bez gór, różne zdjęcia Alserkal, park solarny DEWA (bez dziecka)
 # 2.12 – miejsca bez zdjęcia (szukanie real-search, obejrzane arkusze)
 # 2.12 wieczór – Julka: Mina Zayed markets, ryba na wadze do zmiany
+# 3.12 – zamienniki po przeglądzie wyglądu (obejrzane arkusze)
+lm_p_al_qurm_kalba-3 | https://upload.wikimedia.org/wikipedia/commons/c/c9/Mangroves_in_Kalba_Sharjah.jpg | Missnarjesss, CC BY-SA 4.0, Wikimedia Commons | center
+lm_p_al_wathba_wetland_reserve-2 | https://upload.wikimedia.org/wikipedia/commons/0/0a/Greater_Flamingos_1.jpg | AhmedAlAwadhi7, CC BY-SA 4.0, Wikimedia Commons | center
+lm_p_hili_archaeological_park-2 | https://upload.wikimedia.org/wikipedia/commons/a/af/Hili-Grand-Tomb-1.jpg | SUNILKUMAR NAIR, CC BY-SA 4.0, Wikimedia Commons | center
+lm_p_safa_park-2 | https://upload.wikimedia.org/wikipedia/commons/c/c5/Safa_Park_-_Hadika_es_Safa.JPG | Babatolian, Public domain, Wikimedia Commons | center
+lm_p_world_islands-2 | https://upload.wikimedia.org/wikipedia/commons/5/5b/Dubai_2011-03-23_%E2%80%93_The_World_%E2%80%93_Artificial_Islands_%E2%80%93_America%2C_Atlantic_and_Africa_-_%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85_-_%D8%A7%D9%84%D8%AC%D8%B2%D8%B1_%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9_%D8%8C_%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%8A%D8%B7_%D8%A7%D9%84%D8%A3%D8%B7%D9%84%D8%B3%D9%8A_%D9%88%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7_-_panoramio.jpg | Edgar El, CC BY 3.0, Wikimedia Commons | center

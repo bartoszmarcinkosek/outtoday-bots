@@ -1320,7 +1320,7 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   // 2.12 uwagi Julki
   ['1eaf3cf4-0c02-4938-aebe-531f1b9b26c0', ['lm_p_mohammed_bin_salem_mosque-1']],  // Mohammed Bin Salem Mosque (RAK) – prawdziwe zdjęcie z Wikimedia
-  ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['lm_p_world_islands-1']],  // The World Islands – prawdziwe zdjęcie z samolotu
+  ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['lm_p_world_islands-2']],  // The World Islands – wyspy z góry (3.12: -1 szare, wyłączone)
   // 2.12: ogólne zdjęcia rodzaju (Bartosz: Julka i Aga nie będą w tych miejscach). Pliki z Canvy (467–471) dojdą po imporcie – do tego czasu ikonka
   ['8a46d8f0-4864-49e1-a706-a21dc9c87b11', ['tethered_balloon-1']],  // The Dubai Balloon – balon na uwięzi (nie balon nad pustynią)
   ['d3419435-7245-42e9-b2de-0b4fe252027b', ['quiz_room-1']],  // Quiz Room Abu Dhabi – teleturniej, nie quiz w pubie
