@@ -1494,6 +1494,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
   ['1eaf3cf4-0c02-4938-aebe-531f1b9b26c0', ['lm_p_mohammed_bin_salem_mosque-1']],  // Mohammed Bin Salem Mosque (RAK) – prawdziwe zdjęcie z Wikimedia
   ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['lm_p_world_islands-2']],  // The World Islands – wyspy z góry (3.12: -1 szare, wyłączone)
