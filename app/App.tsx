@@ -28,7 +28,7 @@ import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
 import { cat, colors, dealStyle } from './src/theme';
-import { Chip, Empty, ItemCard, Sheet } from './src/ui';
+import { BIG_W, BigCard, Chip, Empty, ItemCard, Sheet } from './src/ui';
 import { hasTop10 } from './src/top10';
 import { CITY_CENTER, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
@@ -540,6 +540,16 @@ function Main({ fresh }: { fresh: boolean }) {
     );
   };
   const card = (item: Item, idx?: number, arr?: readonly Item[]) => cardWith(item, arr && idx ? arr[idx - 1] : undefined);
+  // 2.12: duże karty do karuzel na ekranie Today (te same akcje co zwykła karta)
+  const bigWith = (item: Item, prev?: Item, why?: string) => {
+    const photo = photoFor(item, prev ? photoFor(prev) : null);
+    return (
+      <BigCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)} why={why}
+        onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); learnFrom(item, SIGNAL.open); }} />
+    );
+  };
+  const bigCard = (item: Item, idx?: number, arr?: readonly Item[]) => bigWith(item, arr && idx ? arr[idx - 1] : undefined);
+  const bigRec = (r: Rec, idx: number, arr: readonly Rec[]) => bigWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
   const recCard = (r: Rec, idx: number, arr: readonly Rec[]) => cardWith(r.item, idx ? arr[idx - 1].item : undefined, r.why);
   const refreshControl = (
     <RefreshControl refreshing={refreshing} tintColor={colors.primary}
@@ -642,7 +652,7 @@ function Main({ fresh }: { fresh: boolean }) {
       {!data ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: 60 }} />
       ) : tab === 'today' ? (
-        <TodayScreen local={local} card={card} recCard={recCard} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
+        <TodayScreen local={local} card={bigCard} recCard={bigRec} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
@@ -959,7 +969,7 @@ function rankToday(items: Item[], now: Date): Item[] {
 
 // Ekran startowy: co dzieje się dziś w wybranym mieście.
 function TodayScreen(props: {
-  local: Item[]; card: (i: Item) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
+  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
   interests: string[]; onInterests: () => void;
   recCard: (r: Rec, idx: number, arr: readonly Rec[]) => React.ReactNode; profile: Profile; favs: string[];
   strip: boolean; onPick: (k: string) => void; onCloseStrip: () => void;
@@ -1007,28 +1017,35 @@ function TodayScreen(props: {
         .sort((a, b) => a.s - b.s || a.k - b.k).map((x) => x.it)
     : [];
 
-  const section = (title: string, items: Item[], max: number, onAll: () => void) =>
+  // 2.12 (Bartosz): każda sekcja to karuzela dużych kart (przewijana w bok); „See all” otwiera pełną listę
+  const CAROUSEL_MAX = 12;
+  const carousel = (key: string, nodes: React.ReactNode[]) => (
+    <ScrollView key={key} horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -16 }}
+      contentContainerStyle={{ paddingHorizontal: 16, paddingBottom: 4 }} snapToInterval={BIG_W + 12} decelerationRate="fast" snapToAlignment="start">
+      {nodes}
+    </ScrollView>
+  );
+  const section = (title: string, items: Item[], _max: number, onAll: () => void) =>
     items.length === 0 ? null : (
-      <View key={title} style={{ marginBottom: 10 }}>
+      <View key={title} style={{ marginBottom: 18 }}>
         <View style={styles.secHead}>
           <Text style={styles.secTitle}>{title}</Text>
-          {/* 25.11.2026: link tylko gdy coś jest ukryte, z liczbą ukrytych pozycji */}
-          {items.length > max && (
+          {items.length > 1 && (
             <Pressable onPress={onAll} hitSlop={10}>
-              <Text style={styles.seeAll}>+{items.length - max} more</Text>
+              <Text style={styles.seeAll}>{items.length > CAROUSEL_MAX ? `See all ${items.length}` : 'See all'}</Text>
             </Pressable>
           )}
         </View>
-        {items.slice(0, max).map(props.card)}
+        {carousel(title, items.slice(0, CAROUSEL_MAX).map((it, k, arr) => props.card(it, k, arr)))}
       </View>
     );
 
   const blocks = [
     section('Tonight', tonight, 5, () => props.jump({ tab: 'events', day: 'today' })),
     forYou.length < 3 ? null : (
-      <View key="For you" style={{ marginBottom: 10 }}>
+      <View key="For you" style={{ marginBottom: 18 }}>
         <View style={styles.secHead}><Text style={styles.secTitle}>For you</Text></View>
-        {forYou.map(props.recCard)}
+        {carousel('For you', forYou.map(props.recCard))}
       </View>
     ),
     section(tonight.length ? 'Also on today' : 'On today', onToday, tonight.length ? 3 : 5, () => props.jump({ tab: 'events', day: 'today' })),

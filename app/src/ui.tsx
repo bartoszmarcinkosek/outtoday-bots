@@ -89,6 +89,49 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
   );
 }
 
+// 2.12 (Bartosz): ekran Today – karuzele z dużymi zdjęciami. Zdjęcie na całą kartę, napisy na przyciemnionym dole.
+export const BIG_W = 236;
+export function BigCard(props: { item: Item; photo?: number | null; fav: boolean; onFav: () => void; onPress: () => void; why?: string }) {
+  const { item } = props;
+  const c = item.look;
+  const badges = badgesFor(item).slice(0, 1);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => setFailed(false), [props.photo]);
+  const meta = [item.when, item.where].filter(Boolean).join(' · ');
+  return (
+    <Pressable onPress={props.onPress} style={[styles.big, { backgroundColor: c.card }]} accessibilityLabel={item.title}>
+      {props.photo && !failed ? (
+        <Image source={photoSource(props.photo, false)} onError={() => setFailed(true)} style={StyleSheet.absoluteFill} resizeMode="cover" />
+      ) : (
+        <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}>
+          <Ionicons name={item.icon} size={56} color={c.accent} />
+        </View>
+      )}
+      {/* miękkie przyciemnienie od dołu (bez dodatkowej biblioteki): kilka pasów o rosnącej nieprzezroczystości */}
+      <View style={styles.bigShade} pointerEvents="none">
+        <View style={{ flex: 1, backgroundColor: 'rgba(8,12,28,0.10)' }} />
+        <View style={{ flex: 1, backgroundColor: 'rgba(8,12,28,0.35)' }} />
+        <View style={{ flex: 3, backgroundColor: 'rgba(8,12,28,0.78)' }} />
+      </View>
+      <View style={styles.bigText}>
+        <View style={[styles.pillRow, { paddingRight: 0 }]}>
+          {item.top != null && <Pill text={`TOP 10 · #${item.top}`} color="#FFD166" solid />}
+          <Pill text={c.label} color={c.accent} solid />
+          {item.free && <Pill text="FREE" color={colors.free} solid />}
+          {badges.map((b) => <Pill key={b} text={b} color="#FFFFFF" solid />)}
+        </View>
+        <Text style={styles.bigTitle} numberOfLines={2}>{item.title}</Text>
+        {!!meta && <Text style={styles.bigSub} numberOfLines={2}>{meta}</Text>}
+        {!!item.priceText && !item.free && <Text style={styles.bigPrice} numberOfLines={1}>{item.priceText}</Text>}
+        {!!props.why && <Text style={[styles.bigSub, { color: c.accent, fontStyle: 'italic' }]} numberOfLines={1}>{props.why}</Text>}
+      </View>
+      <Pressable onPress={props.onFav} hitSlop={12} style={styles.bigHeart} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
+        <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={22} color={props.fav ? '#FF8FA3' : '#FFFFFF'} />
+      </Pressable>
+    </Pressable>
+  );
+}
+
 // Wysuwany od dołu panel na filtry, wybór miasta, kalendarz i szczegóły.
 export function Sheet(props: { visible: boolean; onClose: () => void; title?: string; children: React.ReactNode; footer?: React.ReactNode }) {
   return (
@@ -133,6 +176,13 @@ const styles = StyleSheet.create({
   cardSub: { fontSize: 13, marginTop: 1 },
   cardPrice: { fontSize: 13, fontWeight: '600', marginTop: 5 },
   heart: { position: 'absolute', top: 12, right: 12 },
+  big: { width: BIG_W, height: 330, borderRadius: 18, overflow: 'hidden', marginRight: 12 },
+  bigShade: { position: 'absolute', left: 0, right: 0, bottom: 0, height: '62%' },
+  bigText: { position: 'absolute', left: 12, right: 12, bottom: 12 },
+  bigTitle: { color: '#FFFFFF', fontSize: 18, fontWeight: '800', marginTop: 2 },
+  bigSub: { color: 'rgba(255,255,255,0.85)', fontSize: 13, marginTop: 3 },
+  bigPrice: { color: '#FFFFFF', fontSize: 13, fontWeight: '700', marginTop: 4 },
+  bigHeart: { position: 'absolute', top: 10, right: 10, width: 38, height: 38, borderRadius: 19, backgroundColor: 'rgba(8,12,28,0.55)', alignItems: 'center', justifyContent: 'center' },
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.55)' },
   sheet: {
     backgroundColor: colors.surface, borderTopLeftRadius: 22, borderTopRightRadius: 22,
