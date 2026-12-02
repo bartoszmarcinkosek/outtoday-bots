@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
+  'golf-1', 'science-1',
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
   // przegląd 30.11: xmas-5 to ten sam obraz co xmas-30 (powtórka)
@@ -55,6 +57,8 @@ const REPLACED: [string, string][] = [['concert-3', 'concert-6'], ['concert-4', 
   const have = new Set(PHOTO_NAMES.values());
   for (const [oldN, newN] of REPLACED) if (have.has(newN)) DISABLED.add(oldN);
 }
+// 2.12: kopia pul sprzed filtrów (własne/prawdziwe) – ręcznie wybrane zdjęcie (PHOTO_PICK) zawsze się znajdzie
+const ORIG_FILES: Record<string, number[]> = Object.fromEntries(Object.entries(PHOTO_FILES as Record<string, number[]>).map(([k, v]) => [k, [...v]]));
 export const REMOTE = new Map<number, RemotePhoto>();
 {
   const F = PHOTO_FILES as Record<string, number[]>;
@@ -1092,7 +1096,7 @@ export function photoPoolFor(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (pick0) return pick0.flatMap((nm) => /-\d+$/.test(nm) ? (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm) : [...(PHOTO_FILES[nm] ?? [])]);
+  if (pick0) return pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; });
   if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
@@ -1120,7 +1124,7 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
   [/board games?|game cafe|\bkefi\b/i, 'boardgames'],
   // Quiz Room (gra w pokoju z teleturniejem, rodziny) – nie quiz w pubie z piwem (kontrola 29.11): ikonka
   [/^(?!hili)(.*fun ?city)|funworks|adventure zone|madcap|oli ?oli|splash 'n' party|play ?(area|zone|land)|soft play/i, 'kids'],
-  [/^snow abu dhabi|snow cinema|ski dubai/i, 'snow'],
+  [/^snow abu dhabi|ski dubai/i, 'snow'],
   [/aquarium/i, 'aquarium'],
   [/picasso artists|the jam jar|art studio|paint/i, 'painting'],
   [/cooking studio|top chef|chocolat|chocolate makers/i, 'cooking'],
@@ -1165,9 +1169,11 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/flag fort|hisn khor ?fakkan|dibba al hisn fort/i, ['fort-2', 'fort-3']],
   [/sharjah maritime museum/i, ['maritime_museum-1', 'museums-4']],
   [/coffee museum/i, ['coffee-1']],
-  [/sharjah archaeology museum|masfout museum|manama museum|crossroads of civilizations|rak nature's treasures|al qasimia school/i, ['museums-1', 'museums-4']],
-  [/sharjah science museum|sharjah discovery centre/i, ['science-1', 'kids-3']],
-  [/dewa sustainability/i, ['science-1']],
+  [/sharjah archaeology museum|masfout museum|manama museum|crossroads of civilizations|al qasimia school/i, ['museums-1', 'museums-4']],
+  [/rak nature's treasures/i, ['farm-1']],
+  [/^flamingo beach/i, ['beaches-4']],  // 2.12 Julka: na plaży przy Corniche RAK nie widać gór  // 2.12 Julka: to ogród/plener, nie sala muzeum
+  [/sharjah science museum|sharjah discovery centre/i, ['kids-3']],
+  [/dewa sustainability/i, ['lm_p_solar_park-1']],
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
   [/mina zayed markets|mina fish market|al mina fish/i, ['fishmarket-1']],  // 1.12 Julka: prawdziwe zdjęcie targu rybnego w Abu Zabi zamiast AI
   [/carpet souk/i, ['carpets-1']],
@@ -1258,7 +1264,7 @@ function photoPoolStrict(item: Item): number[] {
   // 29.11 (Bartosz: „robić 2”): karta bez zdjęcia (zablokowana przez miejsce / brak rodzaju) – ręcznie wybrane ogólne zdjęcie, jeśli pasuje.
   // Nie dotyczy kart wyłączonych w photoOff.ts.
   const forced = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (forced) return forced.flatMap((nm) => (PHOTO_FILES[nm.replace(/-\d+$/, '')] ?? []).filter((f) => PHOTO_NAMES.get(f) === nm));
+  if (forced) return forced.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm).slice(0, 1); });
   if (!p.length && !(row?.id && PHOTO_OFF.has(String(row.id)))) {
     const tt = item.rawTitle ?? item.title;
     const kc = `${item.kind}:${item.catKey ?? ''}`;
@@ -1270,6 +1276,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 2.12 uwagi Julki
+  ['a5c2cfb0-573d-483f-aec6-e3327f2d447c', ['lm_p_dubai_safari-2']],  // Dubai Safari Park – słonie zamiast nosorożca
+  ['cbd8a965-95c5-4dda-9f33-d95384d145fc', ['lm_jazeera_hamra-2']],  // Al Jazeera Al Hamra – widać wioskę
+  ['ba49757a-ecfb-4b75-b120-dfcc79c88d24', ['cinema_indoor-1', 'cinema_indoor-2']],  // Snow Cinema – kino, nie zjeżdżalnia
+  ['10af6295-a94d-48c2-8008-dadc47283de4', ['farm-1']],  // RAK Nature's Treasures – ogród/plener, nie sala muzeum
+  ['e0e95d4f-8153-4afb-950c-a76f1f0dacaf', ['beaches-4']],  // Flamingo Beach RAK – bez gór
+  ['5c569953-230f-439e-8067-da075b712612', ['lm_p_solar_park-1']],  // DEWA – park solarny, bez dziecka
   ['c4cc809b-83df-4838-a6fc-85ff03b67cc6', ['improv-1']],  // Love, Improvised (The Junction) – improwizacja (30.11)
   ['d8d22006-29a4-4d78-8623-eb6d5da9a984', ['theatre-1']],  // arabska sztuka teatralna, World Trade Centre (30.11)
   ['03bd20b0-38dd-43a4-9f4f-04cfdc9d0e07', ['ladies_night-6']],  // Her Table Gathering – kobiety przy stole na tarasie (30.11)
