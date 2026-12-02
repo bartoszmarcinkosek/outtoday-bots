@@ -39,7 +39,8 @@ const DISABLED = new Set([
   'lm_p_dubai_safari-1', 'lm_p_motiongate_dubai-1', 'lm_p_hudayriyat-2',
   // panorama jak Manhattan za oknem; gotycka katedra; mecz koszykówki i mówca na scenie (prawdziwa osoba) przy koncertach w Coca-Cola Arena
   'breakfast-5', 'carols-1', 'lm_coca_cola_arena_in-3', 'lm_coca_cola_arena_in-4',
-  'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'golf-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
+  // 2.12: golf-2 to teraz PRAWDZIWE zdjęcie (wózki golfowe, bez gór) – nie wyłączać, inaczej turnieje golfowe zostają bez zdjęcia
+  'padel-2', 'flying-2', 'yoga-2', 'staycation-3', 'nature-2', 'jazz-2', 'lm_p_khor_kalba_fort-3', 'lm_p_hudayriyat-1', 'lm_p_al_bateen_beach-1', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5',
   'dinner-2', 'happy_hour-6', 'lunch-3', 'cinema-2', 'staycation-4', 'parks-4', 'festivals-4', 'food-3', 'santa-2', 'culture-3', 'community-2', 'community-4',
   'lm_etihad_arena-1', 'lm_etihad_arena-2', 'lm_dubai_opera-1', 'lm_saadiyat-4', 'lm_yas-1',
   // amfiteatr Khor Fakkan: AI dorysowało wodospad i inną bryłę (zgłoszenie Agi 27.11)
