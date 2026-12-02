@@ -1,7 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import * as Calendar from 'expo-calendar/legacy';
-import React, { useEffect, useState } from 'react';
-import { Image, Linking, Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { Image, Linking, PanResponder, Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import { sendSuggestion } from './api';
 import { fmtDate } from './dates';
 import { IconName, Item, todayIso } from './logic';
@@ -11,7 +11,7 @@ import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
 import { colors } from './theme';
 import { Pill, Sheet, badgesFor } from './ui';
-import { CITIES, RADII, ZONES, ZONE_CENTER, distanceKm } from './zones';
+import { CITIES, ZONES, ZONE_CENTER, distanceKm } from './zones';
 
 // ---------- Wybór miasta i dzielnic ----------
 
@@ -56,14 +56,7 @@ export function LocationSheet(props: {
       <Text style={styles.hint}>{props.zones.length && !props.extra.length
         ? `Also show what is around ${props.zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ')}.`
         : `Also show what is around ${props.city}, measured from its centre.`}</Text>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginBottom: 6 }}>
-        {[0, ...RADII].map((r) => (
-          <Pressable key={r} onPress={() => props.onChange(props.city, props.zones, props.extra, r)}
-            style={[styles.radChip, props.radius === r && { backgroundColor: colors.primary, borderColor: colors.primary }]}>
-            <Text style={{ color: props.radius === r ? colors.bg : colors.text, fontWeight: props.radius === r ? '700' : '400' }}>{r ? `${r} km` : 'Off'}</Text>
-          </Pressable>
-        ))}
-      </View>
+      <KmSlider value={props.radius} onChange={(r) => props.onChange(props.city, props.zones, props.extra, r)} />
       {zoneList.length > 1 && props.extra.length === 0 && (
         <>
           <Text style={styles.section}>Areas in {props.city}</Text>
@@ -76,6 +69,42 @@ export function LocationSheet(props: {
         </>
       )}
     </Sheet>
+  );
+}
+
+// 2.12 (Bartosz): suwak promienia 0–50 km co 5 km (0 = wyłączone). Własny, bez natywnego modułu – działa przez aktualizację.
+const KM_MAX = 50;
+function KmSlider(props: { value: number; onChange: (km: number) => void }) {
+  const [w, setW] = useState(0);
+  const [v, setV] = useState(props.value);
+  useEffect(() => setV(props.value), [props.value]);
+  const wRef = useRef(0); wRef.current = w;
+  const vRef = useRef(v); vRef.current = v;
+  const cbRef = useRef(props.onChange); cbRef.current = props.onChange; // zawsze aktualne miasto/dzielnice
+  const at = (x: number) => Math.max(0, Math.min(KM_MAX, Math.round(((x / Math.max(1, wRef.current)) * KM_MAX) / 5) * 5));
+  const pan = useRef(PanResponder.create({
+    onStartShouldSetPanResponder: () => true,
+    onMoveShouldSetPanResponder: () => true,
+    onPanResponderTerminationRequest: () => false,
+    onPanResponderGrant: (e) => setV(at(e.nativeEvent.locationX)),
+    onPanResponderMove: (e) => setV(at(e.nativeEvent.locationX)),
+    onPanResponderRelease: () => cbRef.current(vRef.current),
+  })).current;
+  const pos = w ? (v / KM_MAX) * w : 0;
+  return (
+    <View style={{ marginBottom: 10 }}>
+      <Text style={{ color: colors.text, fontSize: 22, fontWeight: '800', marginBottom: 6 }}>{v ? `${v} km` : 'Off'}</Text>
+      <View onLayout={(e) => setW(e.nativeEvent.layout.width)} {...pan.panHandlers} style={{ height: 40, justifyContent: 'center' }}>
+        <View pointerEvents="none" style={{ height: 6, borderRadius: 3, backgroundColor: colors.border }} />
+        <View pointerEvents="none" style={{ position: 'absolute', left: 0, width: pos, height: 6, borderRadius: 3, backgroundColor: colors.primary }} />
+        <View pointerEvents="none" style={{ position: 'absolute', left: Math.max(0, pos - 14), width: 28, height: 28, borderRadius: 14, backgroundColor: colors.primary, borderWidth: 3, borderColor: colors.bg }} />
+      </View>
+      <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ color: colors.muted, fontSize: 12 }}>Off</Text>
+        <Text style={{ color: colors.muted, fontSize: 12 }}>25 km</Text>
+        <Text style={{ color: colors.muted, fontSize: 12 }}>50 km</Text>
+      </View>
+    </View>
   );
 }
 

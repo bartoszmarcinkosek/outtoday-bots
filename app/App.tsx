@@ -653,9 +653,9 @@ function Main({ fresh }: { fresh: boolean }) {
             <Ionicons name="information-circle-outline" size={18} color={colors.muted} style={{ marginLeft: 6, marginTop: 4 }} />
           </Pressable>
           <Pressable onPress={() => setShowWhere(true)} style={styles.where} hitSlop={8}>
-            <Ionicons name="location" size={15} color={colors.primary} />
+            <Ionicons name="location" size={20} color={colors.primary} />
             <Text style={styles.whereText} numberOfLines={1}>{whereLabel}</Text>
-            <Ionicons name="chevron-down" size={15} color={colors.primary} />
+            <Ionicons name="chevron-down" size={18} color={colors.primary} />
           </Pressable>
         </View>
         <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
@@ -1270,8 +1270,9 @@ const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10 },
   brand: { color: colors.text, fontSize: 26, fontWeight: '800' },
-  where: { flexDirection: 'row', alignItems: 'center', marginTop: 2 },
-  whereText: { color: colors.primary, fontSize: 15, fontWeight: '600', marginHorizontal: 4, flexShrink: 1 },
+  // 2.12 (Bartosz): lokalizacja większa i bardziej widoczna – przycisk w ramce
+  where: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%', marginTop: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 20, backgroundColor: colors.chip, borderWidth: 1.5, borderColor: colors.primary },
+  whereText: { color: colors.text, fontSize: 18, fontWeight: '800', marginHorizontal: 6, flexShrink: 1 },
   headBtn: { marginLeft: 18, padding: 4 },
   errorBox: { backgroundColor: colors.errorBg, marginHorizontal: 16, marginBottom: 8, padding: 10, borderRadius: 10 },
   newBanner: {

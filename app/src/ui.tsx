@@ -166,7 +166,6 @@ export function CatTile(props: { label: string; photo?: number | null; accent: s
           : <View style={[StyleSheet.absoluteFill, { alignItems: 'center', justifyContent: 'center' }]}><Ionicons name={props.icon} size={34} color={props.accent} /></View>}
       </View>
       <Text style={styles.tileLabel} numberOfLines={2}>{props.label}</Text>
-      {props.count != null && <Text style={styles.tileCount}>{props.count}</Text>}
     </Pressable>
   );
 }
