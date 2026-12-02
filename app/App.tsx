@@ -668,23 +668,24 @@ function Main({ fresh }: { fresh: boolean }) {
     <SafeAreaView style={styles.screen} edges={['top', 'left', 'right']}>
       <StatusBar style="light" />
 
-      <View style={styles.header}>
-        <View style={{ flex: 1 }}>
-          <Pressable onPress={() => setShowAbout(true)} hitSlop={6} accessibilityLabel="About OutToday" style={{ flexDirection: 'row', alignItems: 'center' }}>
+      {/* 2.12 (Bartosz): ikonki w jednym rzędzie z nazwą, lokalizacja na całą szerokość pod spodem */}
+      <View style={[styles.header, { flexDirection: 'column', alignItems: 'stretch' }]}>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Pressable onPress={() => setShowAbout(true)} hitSlop={6} accessibilityLabel="About OutToday" style={{ flexDirection: 'row', alignItems: 'center', flex: 1 }}>
             <Text style={styles.brand}>OutToday</Text>
             <Ionicons name="information-circle-outline" size={18} color={colors.muted} style={{ marginLeft: 6, marginTop: 4 }} />
           </Pressable>
-          <Pressable onPress={() => setShowWhere(true)} style={styles.where} hitSlop={8}>
-            <Ionicons name="location" size={20} color={colors.primary} />
-            <Text style={styles.whereText} numberOfLines={1}>{whereLabel}</Text>
-            <Ionicons name="chevron-down" size={18} color={colors.primary} />
+          <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
+            <Ionicons name="add-circle-outline" size={28} color={colors.text} />
+          </Pressable>
+          <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn}>
+            <Ionicons name="search" size={27} color={colors.text} />
           </Pressable>
         </View>
-        <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
-          <Ionicons name="add-circle-outline" size={28} color={colors.text} />
-        </Pressable>
-        <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn}>
-          <Ionicons name="search" size={27} color={colors.text} />
+        <Pressable onPress={() => setShowWhere(true)} style={styles.where} hitSlop={8}>
+          <Ionicons name="location" size={20} color={colors.primary} />
+          <Text style={styles.whereText} numberOfLines={1}>{whereLabel}</Text>
+          <Ionicons name="chevron-down" size={18} color={colors.primary} />
         </Pressable>
       </View>
 
@@ -1348,7 +1349,7 @@ const styles = StyleSheet.create({
   tabText: { color: colors.muted, fontSize: 12, marginTop: 2 },
   homeBtn: { width: 58, height: 58, borderRadius: 29, marginTop: -22, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 3, borderColor: colors.border },
   homeBtnOn: { borderColor: colors.primary },
-  favBadge: { position: 'absolute', top: -4, right: -10, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
+  favBadge: { position: 'absolute', top: -2, right: 2, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
   favBadgeText: { color: colors.bg, fontSize: 11, fontWeight: '800' },
   section: { color: colors.muted, fontSize: 13, fontWeight: '700', marginTop: 10, marginBottom: 8, textTransform: 'uppercase' },
   wrap: { flexDirection: 'row', flexWrap: 'wrap' },
