@@ -11,15 +11,16 @@ import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
 import { colors } from './theme';
 import { Pill, Sheet, badgesFor } from './ui';
-import { CITIES, ZONES, ZONE_CENTER, distanceKm } from './zones';
+import { CITIES, RADII, ZONES, ZONE_CENTER, distanceKm } from './zones';
 
 // ---------- Wybór miasta i dzielnic ----------
 
 export function LocationSheet(props: {
   visible: boolean; onClose: () => void; city: string; zones: string[];
+  extra: string[]; radius: number; // 2.12: dodatkowe emiraty i promień „w okolicy” (0 = wyłączone)
   available: Record<string, string[]>; // miasto -> rejony, w których coś jest
   counts: Record<string, number>; // miasto -> liczba pozycji
-  onChange: (city: string, zones: string[]) => void;
+  onChange: (city: string, zones: string[], extra?: string[], radius?: number) => void;
   me?: [number, number] | null; // lokalizacja telefonu: najbliższe rejony na górze
 }) {
   // Rejony: najbliższy pierwszy (gdy znamy lokalizację), inaczej alfabetycznie.
@@ -31,16 +32,37 @@ export function LocationSheet(props: {
     const next = props.zones.includes(key) ? props.zones.filter((z) => z !== key) : [...props.zones, key];
     props.onChange(props.city, next);
   };
+  // 2.12: kilka emiratów naraz – pierwszy wybrany jest „główny” (od niego liczy się promień)
+  const sel = [props.city, ...props.extra];
+  const toggleCity = (c: string) => {
+    if (c === props.city) {
+      if (!props.extra.length) return; // zawsze zostaje co najmniej jeden
+      const [first, ...rest] = props.extra;
+      props.onChange(first, [], rest);
+    } else if (props.extra.includes(c)) props.onChange(props.city, props.zones, props.extra.filter((x) => x !== c), props.radius);
+    else props.onChange(props.city, [], [...props.extra, c], props.radius);
+  };
   return (
     <Sheet visible={props.visible} onClose={props.onClose} title="Where?"
       footer={<BigButton label="Done" onPress={props.onClose} />}>
-      <Text style={styles.section}>City</Text>
+      <Text style={styles.section}>Emirates</Text>
+      <Text style={styles.hint}>Pick one or more.</Text>
       {CITIES.map((c) => (
         <Row key={c} label={props.counts[c] ? c : `${c} · coming soon`}
-          icon={props.city === c ? 'radio-button-on' : 'radio-button-off'}
-          active={props.city === c} onPress={() => props.onChange(c, [])} />
+          icon={sel.includes(c) ? 'checkbox' : 'square-outline'}
+          active={sel.includes(c)} onPress={() => toggleCity(c)} />
       ))}
-      {zoneList.length > 1 && (
+      <Text style={styles.section}>Include nearby</Text>
+      <Text style={styles.hint}>Also show what is around {props.city}, measured from its centre.</Text>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', marginBottom: 6 }}>
+        {[0, ...RADII].map((r) => (
+          <Pressable key={r} onPress={() => props.onChange(props.city, props.zones, props.extra, r)}
+            style={[styles.radChip, props.radius === r && { backgroundColor: colors.primary, borderColor: colors.primary }]}>
+            <Text style={{ color: props.radius === r ? colors.bg : colors.text, fontWeight: props.radius === r ? '700' : '400' }}>{r ? `${r} km` : 'Off'}</Text>
+          </Pressable>
+        ))}
+      </View>
+      {zoneList.length > 1 && props.extra.length === 0 && (
         <>
           <Text style={styles.section}>Areas in {props.city}</Text>
           <Row label={`All ${props.city}`} icon={props.zones.length === 0 ? 'checkbox' : 'square-outline'}
@@ -321,6 +343,8 @@ function Action(props: { icon: IconName; label: string; onPress: () => void }) {
 }
 
 const styles = StyleSheet.create({
+  hint: { color: colors.muted, fontSize: 13, marginTop: -4, marginBottom: 8 },
+  radChip: { paddingHorizontal: 14, paddingVertical: 8, borderRadius: 18, backgroundColor: colors.chip, borderWidth: 1, borderColor: colors.border, marginRight: 8, marginBottom: 8 },
   // całe zdjęcie kategorii (kwadrat) na górze szczegółów
   bigPhoto: { width: '100%', maxWidth: 420, alignSelf: 'center', borderRadius: 14, overflow: 'hidden', marginBottom: 12, backgroundColor: 'rgba(0,0,0,0.22)' },
   section: { color: colors.muted, fontSize: 13, fontWeight: '700', marginTop: 12, marginBottom: 4, textTransform: 'uppercase' },

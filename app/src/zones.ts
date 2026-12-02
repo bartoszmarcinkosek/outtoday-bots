@@ -134,3 +134,16 @@ export function distanceKm(a: [number, number], b: [number, number]): number {
   const h = Math.sin(dLat / 2) ** 2 + Math.cos(rad(a[0])) * Math.cos(rad(b[0])) * Math.sin(dLon / 2) ** 2;
   return 6371 * 2 * Math.asin(Math.sqrt(h));
 }
+
+// 2.12 (Bartosz): kilka emiratów naraz + „Include nearby” w promieniu.
+// Małe emiraty mają mało pozycji, więc promień jest u nich od razu włączony.
+export const SMALL_CITIES = ['Al Ain', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'];
+export const RADII = [15, 30, 50];
+// Ajman: 15 km wystarczy (30 km to już pół Dubaju); Szardża, Dubaj, Abu Zabi: wyłączone, i tak mają dużo
+export const DEFAULT_RADIUS = (city: string) => (city === 'Ajman' ? 15 : SMALL_CITIES.includes(city) ? 30 : 0);
+// sąsiedzi: dla pozycji bez współrzędnych (liczą się, gdy promień jest włączony)
+export const NEIGHBOURS: Record<string, string[]> = {
+  'Dubai': ['Sharjah'], 'Sharjah': ['Dubai', 'Ajman'], 'Ajman': ['Sharjah', 'Umm Al Quwain'],
+  'Umm Al Quwain': ['Ajman', 'Ras Al Khaimah'], 'Ras Al Khaimah': ['Umm Al Quwain'], 'Fujairah': [],
+  'Abu Dhabi': [], 'Al Ain': [],
+};

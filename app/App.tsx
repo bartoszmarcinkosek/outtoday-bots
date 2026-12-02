@@ -30,7 +30,7 @@ import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/shee
 import { cat, colors, dealStyle } from './src/theme';
 import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
-import { CITY_CENTER, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
+import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
 type Tab = 'today' | 'events' | 'places' | 'deals';
 type ListTab = Exclude<Tab, 'today'>;
@@ -113,6 +113,8 @@ function Main({ fresh }: { fresh: boolean }) {
 
   const [tab, setTab] = useState<Tab>('today');
   const [city, setCity] = useState('Abu Dhabi');
+  const [extra, setExtra] = useState<string[]>([]); // 2.12: dodatkowe emiraty (kilka naraz)
+  const [radius, setRadius] = useState(0); // 2.12: „Include nearby” w km od środka emiratu, 0 = wyłączone
   const [zones, setZones] = useState<string[]>([]);
   const [favs, setFavs] = useState<string[]>([]);
   const [favSnap, setFavSnap] = useState<Record<string, Item>>({});
@@ -201,6 +203,8 @@ function Main({ fresh }: { fresh: boolean }) {
         const prefs = JSON.parse((await AsyncStorage.getItem(PREFS_KEY)) ?? 'null');
         if (prefs?.city) { setCity(prefs.city); hasCity = true; }
         if (Array.isArray(prefs?.zones)) setZones(prefs.zones);
+        if (Array.isArray(prefs?.extra)) setExtra(prefs.extra);
+        setRadius(typeof prefs?.radius === 'number' ? prefs.radius : DEFAULT_RADIUS(prefs?.city ?? 'Abu Dhabi'));
         const u = JSON.parse((await AsyncStorage.getItem(USAGE_KEY)) ?? '{}');
         if (u && typeof u === 'object') setUsage(u);
         const f = JSON.parse((await AsyncStorage.getItem(FAVS_KEY)) ?? '[]');
@@ -250,10 +254,15 @@ function Main({ fresh }: { fresh: boolean }) {
     }
   };
 
-  const changeWhere = (c: string, z: string[]) => {
+  const changeWhere = (c: string, z: string[], ex: string[] = extra, r?: number) => {
+    // nowy główny emirat → domyślny promień dla niego (małe emiraty: 30 km)
+    const rad = r ?? (c !== city ? DEFAULT_RADIUS(c) : radius);
+    const exClean = ex.filter((x) => x !== c);
     setCity(c);
-    setZones(z);
-    AsyncStorage.setItem(PREFS_KEY, JSON.stringify({ city: c, zones: z })).catch(() => undefined);
+    setZones(exClean.length ? [] : z);
+    setExtra(exClean);
+    setRadius(rad);
+    AsyncStorage.setItem(PREFS_KEY, JSON.stringify({ city: c, zones: exClean.length ? [] : z, extra: exClean, radius: rad })).catch(() => undefined);
   };
   const pickInterest = (k: string) => {
     const next = (interests ?? []).includes(k) ? (interests ?? []).filter((x) => x !== k) : [...(interests ?? []), k];
@@ -392,11 +401,24 @@ function Main({ fresh }: { fresh: boolean }) {
     return out;
   }, [all]);
 
-  // Wszystko w wybranym mieście i dzielnicach, przed pozostałymi filtrami.
-  const local = useMemo(
-    () => all.filter((i) => i.city === city && (zones.length === 0 || (!!i.zone && zones.includes(i.zone)))),
-    [all, city, zones],
-  );
+  // Wszystko w wybranych emiratach (i dzielnicach), plus „w okolicy” w promieniu – przed pozostałymi filtrami.
+  // Pozycje z okolicy mają w opisie miasto i odległość („Sharjah · 18 km”).
+  const local = useMemo(() => {
+    const cities = [city, ...extra];
+    const inSel = (i: Item) => cities.includes(i.city) && (extra.length > 0 || zones.length === 0 || (!!i.zone && zones.includes(i.zone)));
+    const mine = all.filter(inSel);
+    if (!radius) return extra.length ? mine.map((i) => (i.city === city ? i : { ...i, where: i.where && !i.where.includes(i.city) ? `${i.where}, ${i.city}` : i.city })) : mine;
+    const c = CITY_CENTER[city];
+    const near = all.filter((i) => !inSel(i)).flatMap((i) => {
+      if (i.geo && c) {
+        const d = distanceKm([c[0], c[1]], i.geo);
+        return d <= radius ? [{ ...i, where: `${i.city} · ${Math.round(d)} km` }] : [];
+      }
+      return (NEIGHBOURS[city] ?? []).includes(i.city) && !i.geo ? [{ ...i, where: i.where ? `${i.where}, ${i.city}` : i.city }] : [];
+    });
+    const tag = (i: Item) => (i.city === city || !extra.length ? i : { ...i, where: i.where && !i.where.includes(i.city) ? `${i.where}, ${i.city}` : i.city });
+    return [...mine.map(tag), ...near];
+  }, [all, city, extra, zones, radius]);
 
   // obejrzane „nowe” znikają: zamknięcie listy = nowa data ostatniej wizyty (zgłoszenie właściciela 27.11.2026)
   const closeNew = () => {
@@ -460,7 +482,9 @@ function Main({ fresh }: { fresh: boolean }) {
         .filter((i) => t !== 'deals' || dealDay === null || dealOnDay(i.deal!, dealDay))
         .filter((i) => t === 'places' || cap === null || (i.price !== null && i.price <= cap));
       if (t === 'places' && topOnly && hasTop10(city) && sorts[t] === 'default') return [...filtered].sort((a, b) => (a.top ?? 99) - (b.top ?? 99));
-      const sorted = sortItems(filtered, sorts[t]);
+      const sorted0 = sortItems(filtered, sorts[t]);
+      // 2.12: miejsca i oferty – wybrany emirat najpierw, okolica niżej (wydarzenia zostają w kolejności dat)
+      const sorted = t === 'events' || sorts[t] === 'near' || (!radius && !extra.length) ? sorted0 : [...sorted0.filter((i) => i.city === city), ...sorted0.filter((i) => i.city !== city)];
       // Widok „Today”: to, co dziś już się skończyło, znika; po „Show” wraca na sam dół listy (przygaszone).
       if (isTodayView(t)) {
         const now = new Date();
@@ -469,7 +493,7 @@ function Main({ fresh }: { fresh: boolean }) {
       }
       return sorted;
     },
-    [local, all, cats, free, kid, pet, ladies, day, inOut, dealDay, cap, sorts, topOnly, openOnly, city, evening, lastChance, showEnded],
+    [local, all, cats, free, kid, pet, ladies, day, inOut, dealDay, cap, sorts, topOnly, openOnly, city, evening, lastChance, showEnded, radius, extra],
   );
 
   const list = useMemo(() => (tab === 'today' ? [] : listFor(tab)), [tab, listFor]);
@@ -526,9 +550,10 @@ function Main({ fresh }: { fresh: boolean }) {
     setTab(s.tab);
   };
 
-  const whereLabel = zones.length === 0
-    ? city
-    : `${city} · ${zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ')}`;
+  const whereLabel = (extra.length
+    ? `${city} + ${extra.length}`
+    : zones.length === 0 ? city : `${city} · ${zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ')}`)
+    + (radius ? ` · +${radius} km` : '');
   const isDate = /^\d{4}-\d{2}-\d{2}$/.test(day);
   const labelFor = (t: ListTab, key: string) => (t === 'deals' ? dealStyle(key) : cat(key));
   // idx/arr przychodzą z .map() i FlatList – dzięki nim sąsiednie karty dostają różne zdjęcia
@@ -762,7 +787,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 </Pressable>
               ) : undefined}
               ListHeaderComponent={!list.length && nearby.length ? (
-                <Text style={styles.todayDate}>Nothing in {whereLabel.split(' · ')[1] ?? 'this area'} for these filters. Closest to it:</Text>
+                <Text style={styles.todayDate}>Nothing in {zones.length ? zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ') : 'this area'} for these filters. Closest to it:</Text>
               ) : undefined}
               ListEmptyComponent={<Empty text="Nothing matches these filters. Try another day, area or fewer filters." />}
             />
@@ -783,7 +808,7 @@ function Main({ fresh }: { fresh: boolean }) {
         ))}
       </SafeAreaView>
 
-      <LocationSheet visible={showWhere} onClose={() => setShowWhere(false)} city={city} zones={zones} available={available} counts={cityCounts} onChange={changeWhere} me={me} />
+      <LocationSheet visible={showWhere} onClose={() => setShowWhere(false)} city={city} zones={zones} extra={extra} radius={radius} available={available} counts={cityCounts} onChange={changeWhere} me={me} />
       <CalendarSheet visible={showCal} onClose={() => setShowCal(false)} selected={isDate ? day : null} onPick={setDay} />
 
       {tab !== 'today' && (
