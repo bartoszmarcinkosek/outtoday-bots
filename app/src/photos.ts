@@ -44,6 +44,7 @@ const DISABLED = new Set([
   'fishmarket-1',
   // 3.12 przegląd wszystkich prawdziwych zdjęć pod kątem WYGLĄDU (nie tylko miejsca): nudne/szare/ciemne kadry, zbliżenia jedzenia,
   // same dłonie, twarz dziecka, kolejki i barierki, puste sale – wyłączone
+  'lm_p_safa_park-2', 'lm_p_hili_archaeological_park-2',  // zamienniki też słabe (po przycięciu: alejka / ściana z bliska)
   'attractions-4', 'dance-2', 'improv-1', 'lm_jebel_jais-5', 'lm_khorfakkan_beach-3',
   'lm_khorfakkan_beach-4', 'lm_jazeera_hamra-3', 'lm_heritage_village_ad-1', 'lm_p_ajman_fish_market-1', 'lm_p_al_khan_beach-1',
   'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qassimi_palace-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2',
