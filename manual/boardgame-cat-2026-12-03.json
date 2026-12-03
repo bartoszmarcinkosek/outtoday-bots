@@ -1,0 +1,5 @@
+{"note": "3.12 Bartosz: 'A Board Game Adventure' to wystawa o grach planszowych w Luwrze (Children's Museum), nie 'Family' – kategoria Culture & Art, dalej kid_friendly. Wieczór planszówek w Cyber cafe był w Nightlife – Community.",
+ "update_event_ids": [
+  {"id": "bab6e402-b970-4e3b-a035-dd601b26e762", "set": {"category": "culture"}},
+  {"id": "c4139b49-a242-4325-9bf7-9d0435f3b780", "set": {"category": "community"}}
+ ]}
