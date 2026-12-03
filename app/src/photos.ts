@@ -724,6 +724,8 @@ const ONLY_IF = new Map<string, RegExp>([
   ['brunch-50', /^(?!.*\bnight\b)/i],  // przegląd Home 4.12: brunch przy basenie w dzień – nie dla „Night Brunch”
   ['concert-50', /^(?!.*(speakeasy|lounge|jazz|acoustic|open mic|cafe|café|piano|candlelight|intimate|unplugged))/i],
   ['concert-51', /^(?!.*(speakeasy|open mic|acoustic|cafe|café|unplugged))/i],
+  ['indian_dance-60', /indian|bharat|kathak|ramayana|bollywood|diwali|odissi|kuchipudi|mohiniyattam|classical dance/i],
+  ['bbq-60', /bbq|barbecue|barbeque|grill/i],
   ['theatre-50', /ballet|nutcracker|swan lake|giselle|sleeping beauty|bolshoi|dance/i],
   ['concert-52', /jazz|sax|trio|lounge music|swing|blues/i],
   ['exhibition-51', /museum|antiq|archae|histor|ancient|louvre|artefact|artifact|civili[sz]ation/i],
@@ -903,7 +905,7 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
+const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
@@ -1542,6 +1544,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['d6d4e76a-6054-4097-98f9-db234e06e945', ['indian_dance-60']],  // Ramayana w Hili Oasis – taniec indyjski (dance-1 to salsa)
+  ['6b82434d-bb9f-4404-b7a4-9f18ac0596df', ['bbq-60']],  // B&B Bites & Barbecue Night, Al Hamra Residence
   ['c6dfdbe5-bcfe-4d03-8164-3a9e33423cfa', ['arabic-60']],  // Arabic Music Night 2026 – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
   ['7cfad5c2-953a-425b-81ac-2a4209f3da23', ['arabic-60']],  // Arabic Music Night at TODA – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
   ['4fcd48b9-a639-432f-9666-469de8d4e181', ['snow-2']],  // Meet Santa & Snow Park at Ski Dubai – stok Ski Dubai, nie lobby hotelu (przegląd Home 4.12)

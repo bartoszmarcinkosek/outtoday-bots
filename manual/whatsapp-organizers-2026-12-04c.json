@@ -1,0 +1,9 @@
+{
+ "note": "Naprawa pomyłki w 04b (zamienione id): Ramayana wraca do Hili Oasis, Al Hamra – miejsce hotelu.",
+ "update_event_ids": [
+  {"id": "d6d4e76a-6054-4097-98f9-db234e06e945", "set": {"venue": "Hili Oasis"}},
+  {"id": "a30eb926-9728-4276-ba6d-0034bfd4a33e", "set": {"venue": "Al Hamra Residence (by White Beach), Al Hamra Village"}},
+  {"id": "b1fa44cf-7899-46af-92ea-4b154b098172", "set": {"venue": "Al Hamra Residence (by White Beach), Al Hamra Village"}},
+  {"id": "6b82434d-bb9f-4404-b7a4-9f18ac0596df", "set": {"venue": "Al Hamra Residence, Al Hamra Village"}}
+ ]
+}
