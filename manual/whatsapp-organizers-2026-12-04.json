@@ -1,0 +1,79 @@
+{
+ "note": "Plakaty i wiadomości od organizatorów z WhatsApp (4.12.2026). Zasada Bartosza: materiał od organizatora = potwierdzenie.",
+ "events": [
+  {
+   "title": "Al Hamra Residences Festival",
+   "category": "festivals",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-26",
+   "start_time": "16:00",
+   "end_time": "22:00",
+   "venue": "Al Hamra Residence (by White Beach), Al Jazeera Al Hamra",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "pet_friendly": true,
+   "price_text": "Tickets: +971 54 584 2275",
+   "description": "A four-week Christmas festival at Al Hamra Residence with festive markets, food and drinks, a kids' corner and a pet festival (Paws at Al Hamra). The Battle of the Bands live music competition runs from 5 December: one stage, 12 bands and prizes. Daily from 4 pm to 10 pm.",
+   "official_url": "https://www.instagram.com/alhamraresidence/",
+   "status": "approved",
+   "source_name": "Al Hamra Residence / NOYZ Events (plakat organizatora)"
+  },
+  {
+   "title": "Christmas Tree Lighting at Al Hamra Residences Festival",
+   "category": "family",
+   "start_date": "2026-12-05",
+   "venue": "Al Hamra Residence (by White Beach), Al Jazeera Al Hamra",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "price_text": "Tickets: +971 54 584 2275",
+   "description": "The Christmas tree lighting that opens the festive season at the Al Hamra Residences Festival, part of a four-week programme with markets, live music and family activities.",
+   "official_url": "https://www.instagram.com/alhamraresidence/",
+   "status": "approved",
+   "source_name": "Al Hamra Residence / NOYZ Events (plakat organizatora)"
+  },
+  {
+   "title": "B&B Bites & Barbecue Night at Al Hamra Residence",
+   "category": "food",
+   "start_date": "2026-12-12",
+   "start_time": "16:00",
+   "end_time": "22:00",
+   "venue": "Al Hamra Residence, Al Jazeera Al Hamra",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "description": "A barbecue evening at the Al Hamra Residences Festival with grilled food, drinks, live music and family fun.",
+   "official_url": "https://www.instagram.com/alhamraresidence/",
+   "status": "approved",
+   "source_name": "Al Hamra Residence / NOYZ Events (plakat organizatora)"
+  },
+  {
+   "title": "Ramayana – Indian Classical Dance Ensemble at Hili Oasis",
+   "category": "music",
+   "start_date": "2026-12-05",
+   "start_time": "19:00",
+   "end_time": "21:00",
+   "venue": "Hili Oasis",
+   "city": "Al Ain",
+   "is_free": true,
+   "price_text": "Free entry",
+   "kid_friendly": true,
+   "description": "An open-air Indian classical dance performance in the UNESCO-listed Hili Oasis, exploring the Ramayana and other themes of Indian mythology and philosophy. Bharatanatyam and Kathak ensembles from Kala Sammridhi Centre for Dance perform together. Presented with Abu Dhabi Culture.",
+   "official_url": "https://www.instagram.com/abudhabiculture/",
+   "status": "approved",
+   "source_name": "Abu Dhabi Culture / Kala Sammridhi (plakat i wiadomość organizatora)"
+  },
+  {
+   "title": "Festive Market with Tree Lighting Ceremony at Marriott Al Forsan",
+   "category": "markets",
+   "start_date": "2026-12-04",
+   "start_time": "15:00",
+   "end_time": "21:00",
+   "venue": "The Lobby, Marriott Hotel Al Forsan, Khalifa City A",
+   "city": "Abu Dhabi",
+   "kid_friendly": true,
+   "description": "A festive evening with a Christmas market, Christmas carols at 6 pm as the tree is lit, gingerbread cookie making, letters to Santa and festive food and drinks. Reservations: 02 201 4131.",
+   "official_url": "https://www.marriott.com/en-us/hotels/auhal-marriott-hotel-al-forsan-abu-dhabi/experiences/holidays",
+   "status": "approved",
+   "source_name": "Marriott Hotel Al Forsan (plakat hotelu)"
+  }
+ ]
+}

@@ -39,3 +39,9 @@ Wszystkie reguły działają same, bez AI i bez kosztów (8 reguł, stan 26.11.2
    u lokalu / organizatora i nigdy nie daję ich jako linku. Raz w miesiącu `diag_brands`: marki lokali,
    które mamy w jednym emiracie, sprawdzam w innych (tak przeoczyliśmy CLAW BBQ RAK). Konta Instagram
    znalezionych lokali trafiają do bota.
+
+## Materiały od organizatora (decyzja Bartosza 4.12.2026: „jak coś jest od organizatora, to trzeba dodać”)
+Plakat, ulotka albo wiadomość, która pochodzi od samego organizatora, lokalu lub urzędu (jego logo/marka na plakacie,
+jego telefon, wiadomość podpisana przez organizatora), jest potwierdzeniem – dodajemy bez szukania strony.
+Dane tylko z plakatu (bez dopisków z przewodników). Gdy brak strony wydarzenia, official_url = oficjalny profil organizatora
+(Instagram/strona). Przewodniki i agregatory (WOW-RAK, Time Out, What's On itd.) nadal są tylko wskazówką.
