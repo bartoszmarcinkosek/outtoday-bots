@@ -1768,8 +1768,14 @@ export function photoForUnique(item: Item, used: Map<string, number>, taken: Set
     // 3.12: NIE sięgać po całą pulę kategorii (np. „community” = sprzątanie plaży przy święcie narodowym).
     // Tylko bezpieczne zamienniki tematu; inaczej zostaje własne zdjęcie (lepiej powtórka niż złe zdjęcie).
     const t = `${item.title} ${(item as any).rawTitle ?? ''}`;
+    // 3.12 (Julka): dwa takie same zdjęcia obok siebie nie mogą być – bezpieczne ogólne pule dla kategorii,
+    // w których każde zdjęcie z puli pasuje (galeria, koncert, jedzenie, nocne życie, festyn). Inne kategorie – bez zamienników.
+    const SAFE: Record<string, string[]> = {
+      culture: ['culture', 'artfair'], music: ['concert'], food: ['food', 'dinner'], nightlife: ['nightlife'], festivals: ['festivals'],
+    };
     const alt = /eid al etihad|national day|union day|\b55\b/i.test(t) ? ['festivals-1', 'festivals-2', 'festivals-3', 'fireworks-1'] : [];
-    const more = alt.flatMap((nm) => typeFiles(nm)).filter((x) => !taken.has(x));
+    const fam = (SAFE[String((item as any).catKey ?? '')] ?? []).flatMap((k) => [...(PHOTO_FILES[k] ?? [])]);
+    const more = [...alt.flatMap((nm) => typeFiles(nm)), ...fam].filter((x) => !taken.has(x));
     pick = more.length ? more[0] : p[start];
   }
   used.set(item.key, pick);
