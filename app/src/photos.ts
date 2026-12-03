@@ -17,6 +17,7 @@ const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
+  'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
   // przegląd 30.11: xmas-5 to ten sam obraz co xmas-30 (powtórka)
@@ -1445,7 +1446,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
 const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   // 1.12 (karty z ikonką): obchody Eid Al Etihad / 55 lat ZEA i duże wystawy architektury/sztuki
   [/fireworks|drone show/i, null, ['fireworks-1', 'nye-1', 'nye-4']],  // 3.12 Bartosz: pokaz fajerwerków to fajerwerki, nie flaga (przed regułą Eid Al Etihad)
-  [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-1']],
+  [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-2', 'festivals-1', 'festivals-2', 'fireworks-1']],
   [/triennial|biennial|biennale/i, null, ['culture-4', 'artfair-1']],
   [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
   [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7']],
