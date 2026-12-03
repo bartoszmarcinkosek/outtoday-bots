@@ -1,7 +1,11 @@
-name: GPT images (płatne, ręcznie)
+name: GPT images (płatne)
 # Zdjęcia z API OpenAI (GPT Image) z photos/lista_gpt.txt. PŁATNE – uruchamiać tylko po zgodzie właściciela.
+# 3.12.2026 zgoda Bartosza („1 2 3 włączyć”): CO TYDZIEŃ automatycznie do 10 zdjęć dla kart bez pasującego zdjęcia
+# (photoOff.ts, QUEUE_OFF) – ok. 0,40 USD/tydzień. Claude ogląda każde przed wstawieniem.
 # Wynik: artefakt "gpt-photos" (PNG). Do apki trafiają dopiero po obejrzeniu (photos/apply.py).
 on:
+  schedule:
+    - cron: "5 21 * * 0"   # poniedziałek 01:05 Dubaj – kolejka kart bez zdjęcia, max 10
   workflow_dispatch:
     inputs:
       limit:
@@ -16,6 +20,9 @@ on:
       only:
         description: "Tylko te nazwy (po przecinku), opcjonalnie"
         default: ""
+      queue_off:
+        description: "1 = karty bez pasującego zdjęcia (photoOff.ts) zamiast listy"
+        default: "0"
 permissions:
   contents: read
 jobs:
@@ -27,10 +34,13 @@ jobs:
       - name: Generate
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          LIMIT: ${{ inputs.limit }}
-          QUALITY: ${{ inputs.quality }}
-          MODEL: ${{ inputs.model }}
+          LIMIT: ${{ inputs.limit || '10' }}
+          QUALITY: ${{ inputs.quality || 'high' }}
+          MODEL: ${{ inputs.model || 'gpt-image-2.5-flare' }}
           ONLY: ${{ inputs.only }}
+          QUEUE_OFF: ${{ github.event_name == 'schedule' && '1' || inputs.queue_off }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           OUT: gpt_out
         run: python3 photos/gpt_gen.py
       - uses: actions/upload-artifact@v4

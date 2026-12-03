@@ -1,0 +1,2 @@
+# Karty z photoOff.ts, których NIE generować ponownie w cotygodniowej kolejce GPT (zdjęcie odrzucone przy przeglądzie).
+# Jedna linia: <id albo 8 pierwszych znaków> powód

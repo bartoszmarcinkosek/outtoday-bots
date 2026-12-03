@@ -151,8 +151,38 @@ def load(db: DB) -> dict:
                 queue[k.strip()] = rest.strip()
     pending = [dict(e, why=queue[f"event:{e['id']}"]) for e in pending if f"event:{e['id']}" in queue]
     changes = [c for c in changes if f"change:{c['id']}" in queue]
+    icons = load_icons()
     return {"pending": pending, "changes": changes, "events_by_id": titles, "sample": [], "auto_changes": [],
-            "runs": runs, "suggestions": [], "stats": stats}
+            "runs": runs, "suggestions": [], "stats": stats, "icons": icons}
+
+
+def load_icons() -> dict | None:
+    """3.12.2026 (Bartosz: „trzeba to wiedzieć”): karty, którym kontrola zabrała złe zdjęcie (photoOff.ts)
+    i które pokazują tylko zdjęcie zastępcze kategorii. Liczba, nowe od wczoraj, alarm powyżej ALARM."""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import icon_cards
+        ids = icon_cards.off_ids()
+        act = icon_cards.active(ids)
+        before = icon_cards.off_ids_before(25)
+        new = [c for c in act if before is not None and c["id"] not in before]
+        return {"active": act, "new": new, "alarm": len(act) > icon_cards.ALARM, "limit": icon_cards.ALARM}
+    except Exception as e:
+        print("ikonki: błąd", e)
+        return None
+
+
+def icons_html(ic: dict | None) -> str:
+    if not ic:
+        return ""
+    act, new = ic["active"], ic["new"]
+    head = (f'<b style="color:{C["warn"]}">ALARM: {len(act)} kart (limit {ic["limit"]})</b>. ' if ic["alarm"] else f"{len(act)} kart. ")
+    note = (head + f"Nowe od wczoraj: {len(new)}. Każda trafia do kolejki zdjęć GPT (co tydzień do 10 zdjęć); "
+            "Claude ogląda każde zdjęcie przed wstawieniem.")
+    rows = [f'{html.escape(c["kind"])}: <b>{html.escape(c["title"])}</b> – {html.escape(c.get("city") or "")}'
+            f'<br><span style="color:{C["muted"]};font-size:12px">{html.escape(c.get("why") or "")[:160]}</span>'
+            for c in (new or act)[:15]]
+    return section("Karty bez pasującego zdjęcia" + (" – nowe" if new else ""), note, rows, max(0, len(new or act) - 15))
 
 
 def suggestion_row(s: dict) -> str:
@@ -402,7 +432,8 @@ def build(data: dict, key: str) -> tuple[str, str, str, int]:
     gaps = [e for e in data["pending"] if e.get("gaps")]
     changes = data["changes"]
     sugg = data.get("suggestions", [])
-    total = len(ready) + len(gaps) + len(changes) + len(data.get("sample", [])) + len(sugg)
+    ic = data.get("icons") or {}
+    total = len(ready) + len(gaps) + len(changes) + len(data.get("sample", [])) + len(sugg) + len(ic.get("new") or []) + (1 if ic.get("alarm") else 0)
     today = dt.datetime.now(UAE_TZ).date()
 
     budget = MAX_ROWS
@@ -433,6 +464,7 @@ def build(data: dict, key: str) -> tuple[str, str, str, int]:
         + section("5. Uzupełnione automatycznie w tym tygodniu", "Telefony i godziny z oficjalnych stron, potwierdzone cytatem.",
                   [auto_change_row(c, data["events_by_id"].get(c["row_id"])) for c in data.get("auto_changes", [])[:40]],
                   max(0, len(data.get("auto_changes", [])) - 40))
+        + icons_html(data.get("icons"))
         + stats_html(data.get("stats", []))
         + nightly_html(data.get("runs", []))
         + health_html(data.get("runs", []))
@@ -441,6 +473,11 @@ def build(data: dict, key: str) -> tuple[str, str, str, int]:
     )
     _d, _m = cost_day_month(data.get("runs", []))
     warn = "⚠ AI 80% limitu · " if _m >= 0.8 * AI_LIMIT else ""
+    ic = data.get("icons") or {}
+    if ic.get("alarm"):
+        warn += f"⚠ {len(ic['active'])} kart bez pasującego zdjęcia · "
+    elif ic.get("new"):
+        warn += f"{len(ic['new'])} nowych kart bez pasującego zdjęcia · "
     subject = warn + (f"OutToday: {len(sugg)} {plural(len(sugg), 'zgłoszenie', 'zgłoszenia', 'zgłoszeń')}, " if sugg else "OutToday: ") + f"{len(ready) + len(gaps)} do sprawdzenia" + (f", {len(changes)} {plural(len(changes), 'zmiana', 'zmiany', 'zmian')}" if changes else "") + f" · {today.day} {MONTHS_PL[today.month - 1]}"
     text = (f"OutToday {today.isoformat()}: {len(ready)} gotowe, {len(gaps)} do uzupełnienia, {len(changes)} zmian. "
             "Otwórz ten e-mail w widoku HTML, żeby zobaczyć przyciski.")

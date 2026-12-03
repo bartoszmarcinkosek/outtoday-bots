@@ -34,6 +34,25 @@ for line in open(os.path.join(ROOT, "photos/lista_gpt.txt"), encoding="utf-8"):
     if name in have and not ONLY:
         continue
     todo.append((name, prompt))
+# 3.12.2026 (Bartosz: „1 2 3 włączyć”): kolejka kart bez pasującego zdjęcia (photoOff.ts) – QUEUE_OFF=1.
+# Nazwy off-<8 znaków id>; plik off_manifest.json w artefakcie mówi, która karta. Pomija karty, które już mają taki plik.
+if os.environ.get("QUEUE_OFF") == "1":
+    sys.path.insert(0, os.path.join(ROOT, "bot"))
+    import icon_cards
+    cards = icon_cards.active(icon_cards.off_ids())
+    sk = os.path.join(ROOT, "photos/off_skip.txt")  # karty, dla których zdjęcie już odrzucono – nie generować co tydzień od nowa
+    skip = {l.split()[0] for l in open(sk, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(sk) else set()
+    cards = [c for c in cards if c["id"] not in skip and c["id"][:8] not in skip]
+    todo, manifest = [], {}
+    for c in cards:
+        name = "off-" + c["id"][:8]
+        if name in have:
+            continue
+        todo.append((name, icon_cards.prompt_for(c)))
+        manifest[name] = {"id": c["id"], "kind": c["kind"], "title": c["title"], "city": c.get("city"), "why": c.get("why")}
+    print(f"kolejka kart bez zdjęcia: {len(cards)} aktywnych, do zrobienia {len(todo)}")
+    todo = todo[:LIMIT]
+    json.dump({n: manifest[n] for n, _ in todo}, open(os.path.join(OUT, "off_manifest.json"), "w"), ensure_ascii=False, indent=1)
 todo = todo[:LIMIT]
 print(f"do zrobienia: {len(todo)} (model {MODEL}, jakość {QUALITY})")
 done, usage = [], []
