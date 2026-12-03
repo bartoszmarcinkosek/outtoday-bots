@@ -97,12 +97,16 @@ export async function syncReminders(saved: Item[]) {
   } catch { /* powiadomienia nigdy nie psują apki */ }
 }
 
+const WEEKEND_DIGEST = false;
+
 /** Czwartek 17:00: propozycje na 3 najbliższe weekendy (treść liczona przy każdym otwarciu apki). */
 export async function syncWeekend(city: string, picksFor: (fri: Date) => Item[]) {
   const n = N();
   if (!n || !(await notifyGranted())) return;
   try {
     for (const r of await n.getAllScheduledNotificationsAsync()) if (r.identifier.startsWith('weekend:')) await n.cancelScheduledNotificationAsync(r.identifier);
+    // 3.12.2026 (Bartosz): czwartkowe podsumowanie wyłączone – tylko kasujemy już zaplanowane.
+    if (!WEEKEND_DIGEST) return;
     const now = new Date();
     for (let w = 0; w < 3; w++) {
       const thu = new Date(now.getFullYear(), now.getMonth(), now.getDate() + ((4 - now.getDay() + 7) % 7) + 7 * w, 17, 0);
