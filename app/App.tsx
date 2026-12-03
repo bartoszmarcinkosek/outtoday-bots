@@ -832,7 +832,7 @@ function Main({ fresh }: { fresh: boolean }) {
       )}
 
       {/* 3.12 (Bartosz): pasek niżej – tylko część dolnego marginesu systemowego */}
-      <View style={[styles.tabWrap, { paddingBottom: Math.max(insetsBottom - 22, 6) }]}>
+      <View style={[styles.tabWrap, { paddingBottom: Platform.OS === 'android' ? insetsBottom + 6 : Math.max(insetsBottom - 22, 6) }]}>
         <View style={styles.tabBar}>
         {/* 2.12 (Bartosz): Events · Places · [logo = strona główna, na środku] · Deals · Favourites */}
         {(['events', 'places', 'today', 'deals', 'favs'] as const).map((k) => {
@@ -1344,7 +1344,7 @@ const styles = StyleSheet.create({
   toolText: { color: colors.text, fontSize: 14, marginLeft: 5 },
   count: { color: colors.muted, fontSize: 13 },
   activeCat: { color: colors.muted, fontSize: 13, paddingHorizontal: 16, marginBottom: 6 },
-  list: { paddingHorizontal: 16, paddingBottom: 110, paddingTop: 4 },
+  list: { paddingHorizontal: 16, paddingBottom: Platform.OS === 'android' ? 150 : 110, paddingTop: 4 },
   // 3.12 (Bartosz): pływający pasek w kształcie kapsuły (jak w nowoczesnych apkach biletowych)
   tabWrap: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 12 },
   tabBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(30,40,70,0.94)', borderRadius: 34, borderWidth: 1, borderColor: 'rgba(255,255,255,0.10)', paddingHorizontal: 6, paddingVertical: 6,
