@@ -16,6 +16,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
+  'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
   // przegląd 30.11: xmas-5 to ten sam obraz co xmas-30 (powtórka)
@@ -584,6 +585,7 @@ const RULES: [RegExp, string][] = [
   [/nitro circus|motocross|freestyle ?mx/i, 'rally'],  // pokaz motocross, nie bolid F1 (przegląd 27.11)
   [/light village|light festival|festival of lights|lantern festival/i, 'lightfest'],  // instalacje świetlne (The Light Village) – ikonka do czasu zdjęcia (kontrola 29.11)
   [/(f1|grand prix|race) (weekend )?(after-?)?party|house movement/i, 'dj'],  // impreza w weekend F1 to impreza, nie bolid (kontrola 29.11)
+  [/abu dhabi grand prix|etihad airways[\s\S]*grand prix/i, 'lm_yas_marina_circuit'],  // 3.12 Bartosz: F1 to nie prototyp wyścigowy – prawdziwy tor Yas Marina
   [/grand prix|formula|\bf1\b|motor|karting|kartdrome|autodrome|driving experience/i, 'motorsport'],
   [/^(?![\s\S]*(exhibition|museum|through time|in society|trade and art|history of))[\s\S]*\bcamels?\b/i, 'camel'],  // wystawa o wielbłądach w muzeum ≠ żywy wielbłąd na uwięzi (Tracks Through Time, ZNM – tester B 30.11)
   [/karaoke/i, 'night_out'],
@@ -1498,7 +1500,17 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   // 3.12 przegląd strony głównej (Abu Dhabi):
   ['ca441e59-3acd-413a-9760-493933804991', ['orchestra-1']],  // koncert orkiestry w Luwrze – orkiestra, nie puste schody
-  ['3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb', ['santa-4', 'xmas-5']],  // Meet Santa – Mikołaj (Canva) / choinka, nie stół z jedzeniem
+  ['3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb', ['snow-1']],  // Meet Santa at Snow Abu Dhabi – śnieg (3.12 przegląd Home: był stół na plaży)
+  // 3.12 przegląd wszystkich zdjęć z Home (Bartosz: „miałeś sprawdzić wszystkie”)
+  ['cb9e3e0f-9ba0-40d7-b381-e26d835da58d', ['food-1']],  // Emirati and Arabic Buffet – arabski stół, nie wrapy z frytkami
+  ['0f45d4b8-80be-44b1-a634-f107258a9f01', ['lm_p_abra_creek-1']],  // Creek Sightseeing Cruise – łódź na Creeku, nie mezze
+  ['226c3c79-e324-45a2-b420-8bc81ff1854d', ['science_show-1']],  // Live Science Show (Tesla) – pokaz naukowy, nie taras Madinat
+  ['a2bad64d-36fa-48e5-a745-8154fd7ed503', ['science_show-1']],  // Live Science Show in the 360° Hall
+  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['xmas-6']],  // Santa's Grotto at Wafi – choinka, nie świąteczne ciasto
+  ['793f8cfa-b55e-4b32-9d8b-b149487fb225', ['painting-1']],  // Abstract Art of UAE – malowanie, nie dziecięce wycinanki
+  ['8ff396b5-4f53-4b84-8d37-92ef686e236c', ['lm_yas_marina_circuit-3', 'lm_yas_marina_circuit-4']],  // Race Weekend Free Lounge – tor Yas Marina, nie prototyp
+  ['cce87b2d-d9cc-4d94-a1e5-e6d0e614f250', ['lm_yas_marina_circuit-3', 'lm_yas_marina_circuit-4']],  // Race Weekend VIP Terrace at Ishtar
+  ['b5d626d9-c842-4d37-bb7a-c767045e05f6', ['market-1']],  // RAK Eats Festival – nocny targ z jedzeniem, nie korytarz galerii
   ['6a05ba38-1ff3-4c52-9299-38dcedf7df80', ['food-1']],  // Arabian Theme Night – arabskie dania, nie tacos
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['parks-1', 'parks-2']],  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
