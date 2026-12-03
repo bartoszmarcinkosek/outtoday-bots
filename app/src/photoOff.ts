@@ -106,4 +106,9 @@ export const PHOTO_OFF = new Set<string>([
   'e74526fc-ae5c-4906-9166-486ce528d0eb', // Central Yas Bay – AI 2026-12-03: Shows an outdoor ride, but the venue is an indoor bowling, arcade and dining spot. (było attractions-2)
   '64006c7f-e77d-4da1-9d9d-9947728da72a', // Thirsty Thursday – AI 2026-12-03: Burj Khalifa skyline on a card for an Abu Dhabi venue (było night_out-7)
   '803f80e6-e496-466a-81de-8f1ed34b61d0', // Women's Day Friday Entry – AI 2026-12-03: Beach and sea suggest a coastal resort, but this is an inland Al Warqa waterpark. (było day_pass-6)
+  '4958e9d0-b545-4b9b-9d64-f7df80b0dc24', // Dassai Sake Tasting Dinner – AI 2026-12-03: Shows steak, Italian pasta and red wine, not a Japanese sake tasting dinner (było dinner-1)
+  'e547beea-daa2-4ace-b098-7ba8eda6e2c2', // The Shucking Shed – AI 2026-12-03: Oyster takeover shows generic Asian dishes with no oysters or seafood. (było dinner-11)
+  '4d429a6c-4b80-47ea-af24-c4b42f42c85c', // Streets of Japan Brunch at Gohan – AI 2026-12-03: Western brunch food doesn't match a Japanese street-food brunch with kushiyaki and hand rolls (było brunch-2)
+  '68d761d3-9826-4a7d-b340-db664476bd22', // SHIO Sunday Lunch at Sea Fu – AI 2026-12-03: Dessert spread for a Japanese sushi brunch at a beachfront resort; wrong cuisine. (było brunch-7)
+  'e6143600-50e1-4875-9ae3-e341e93386b9', // Business Lunch Buffet – AI 2026-12-03: Sea view shown for an inland Al Ain venue. (było lunch-6)
 ]);
