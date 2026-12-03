@@ -104,3 +104,4 @@ food-50 | Photorealistic photo of a street food festival with rows of food truck
 food-51 | Photorealistic photo of a table of shared plates: burgers, tacos, fries and dips, friends' hands reaching, casual restaurant
 sport-50 | Photorealistic photo of a padel tennis match on a blue court under floodlights, players mid-rally, evening
 sport-51 | Photorealistic photo of a five-a-side football game on an artificial pitch at night, adult players, floodlights
+arabic-60 | Photorealistic photo of an Arabic music night in a warm majlis-style venue in the UAE: an Emirati or Arab oud player in a white kandura and a qanun player seated on low cushions, a darbuka drummer beside them, warm lantern light, a few adult guests listening, intimate and elegant, vertical composition
