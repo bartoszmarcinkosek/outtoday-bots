@@ -1,0 +1,24 @@
+{
+ "note": "Trop: plakaty z WhatsApp od Bartosza (4.12.2026). Corniche potwierdzone na Visit Ras Al Khaimah (visitrasalkhaimah.com/uae55): parada 2.12 15-16, obchody 16-23, galeria zdjęć, folklor i zabawy do 6.12. Anantara: cena i godzina końca z plakatu hotelu (ten sam co w oficjalnym reelu). Al Hamra Residence Festival – brak oficjalnej strony, NIE dodane.",
+ "events": [
+  {
+   "title": "55th Union Day Celebrations at Al Qawasim Corniche",
+   "category": "festivals",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-06",
+   "start_time": "16:00",
+   "venue": "Flag Square (Al-Alam Square), Al Qawasim Corniche",
+   "city": "Ras Al Khaimah",
+   "is_free": true,
+   "price_text": "Free",
+   "kid_friendly": true,
+   "description": "Ras Al Khaimah's main Eid Al Etihad celebration on the Corniche. On 2 December: the 55th Union Day Parade from 3 pm to 4 pm, then celebrations until 11 pm with the Ras Al Khaimah Police Band, national operettas, school performances about the Union and the play \"A Prosperous Family, A Prosperous Nation\". The Union Photo Gallery 55, traditional folk arts, entertainment, competitions and prizes continue until 6 December. Free parking.",
+   "official_url": "https://visitrasalkhaimah.com/uae55/",
+   "status": "approved",
+   "source_name": "Visit Ras Al Khaimah (oficjalna strona)"
+  }
+ ],
+ "update_event_ids": [
+  {"id": "b79838fd-7704-4115-880d-1f377501cd60", "set": {"end_time": "19:00", "price_text": "AED 75 per adult; children free", "is_free": false}}
+ ]
+}
