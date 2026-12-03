@@ -1,7 +1,12 @@
-# 3.12 kontrola tresci 03:07 (2)
-after | https://www.fairmont.com/en/hotels/dubai/fairmont-the-palm/offers/The-Great-Garden-Brunch-After-Party-at-Bask-Beach-Club.html
-karma | https://visitrasalkhaimah.com/discover/food-drinks/karma-kafe
-karma2 | https://visitrasalkhaimah.com/blog/best-brunches-in-ras-al-khaimah
-lpmhome | https://lpmrestaurants.com/abu-dhabi/
-lpmmenus | https://lpmrestaurants.com/abu-dhabi/menus/
-ilios | https://privilee.ae/insider/now-on-privilee-ilios-beach-club-abu-dhabi
+# 4.12 kontrola tresci 03:07
+nikki | https://nikkibeach.com/dubai/happenings/saturday-brunch-at-cafe-nikki/
+nikki2 | https://nikkibeach.com/dubai/happenings/
+sips | https://www.mcgettigans.com/souk-madinat-jumeirah-dubai/whats-on.html
+sips2 | https://mcgettigans.com/souk-madinat-jumeirah-dubai.html
+sobe | https://www.marriott.com/en-us/hotels/dxbtp-w-dubai-the-palm/dining/
+sobe2 | https://opentable.ae/r/sobe-w-dubai-the-palm-dubai
+twi | https://rakcalendar.ae/?s=twilight
+twi2 | https://rakcalendar.ae/events/
+dc | https://www.thewbabudhabi.ae/offers/
+rose | https://roseandcrowndubai.com/offers/
+rose2 | https://roseandcrowndubai.com/happy-hour/
