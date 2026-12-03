@@ -1441,6 +1441,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
 // wydarzenie bez rozpoznanego rodzaju: [tytuł, kategorie (opcjonalnie), pliki albo klucze]
 const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   // 1.12 (karty z ikonką): obchody Eid Al Etihad / 55 lat ZEA i duże wystawy architektury/sztuki
+  [/fireworks|drone show/i, null, ['fireworks-1', 'nye-1', 'nye-4']],  // 3.12 Bartosz: pokaz fajerwerków to fajerwerki, nie flaga (przed regułą Eid Al Etihad)
   [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-1']],
   [/triennial|biennial|biennale/i, null, ['culture-4', 'artfair-1']],
   [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
@@ -1734,6 +1735,25 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
   [/pool day|pool access|pool pass/i, /^deal:day_pass$/, ['day_pass-1', 'day_pass-4']],
   [/getaway|escape|fall in love|staycation|bed (&|and) breakfast/i, /^deal:staycation$/, ['day_pass-7']],
 ];
+
+// 3.12 (Bartosz): na ekranie głównym żadne zdjęcie nie może się powtórzyć – bierze pierwsze wolne z puli karty,
+// a gdy cała pula zajęta, wolne zdjęcie z puli jej kategorii. Ten sam wpis w dwóch sekcjach ma to samo zdjęcie.
+export function photoForUnique(item: Item, used: Map<string, number>, taken: Set<number>): number | null {
+  const had = used.get(item.key);
+  if (had !== undefined) return had;
+  const p = photoPoolFor(item);
+  if (!p.length) return null;
+  const start = hash(item.key) % p.length;
+  let pick: number | null = null;
+  for (let k = 0; k < p.length && pick === null; k++) if (!taken.has(p[(start + k) % p.length])) pick = p[(start + k) % p.length];
+  if (pick === null) {
+    const more = [...(PHOTO_FILES[String((item as any).catKey ?? '')] ?? [])].filter((x) => !taken.has(x));
+    pick = more.length ? more[hash(item.key) % more.length] : p[start];
+  }
+  used.set(item.key, pick);
+  taken.add(pick);
+  return pick;
+}
 
 export function photoFor(item: Item, avoid?: number | null): number | null {
   const p = photoPoolFor(item);

@@ -11,7 +11,7 @@ import {
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
 import { reportError } from './src/errors';
-import { photoFor } from './src/photos';
+import { photoFor, photoForUnique } from './src/photos';
 import { EMPTY_PROFILE, MIN_SIGNAL, Profile, Rec, SIGNAL, learn, recommend } from './src/recommend';
 import { count } from './src/stats';
 import { DOW_CHIPS, fmtDate, inRange, rangeFor } from './src/dates';
@@ -592,8 +592,11 @@ function Main({ fresh }: { fresh: boolean }) {
   };
   const card = (item: Item, idx?: number, arr?: readonly Item[]) => cardWith(item, arr && idx ? arr[idx - 1] : undefined);
   // 2.12: duże karty do karuzel na ekranie Today (te same akcje co zwykła karta)
-  const bigWith = (item: Item, prev?: Item, why?: string) => {
-    const photo = photoFor(item, prev ? photoFor(prev) : null);
+  // 3.12: ekran główny – bez powtórek zdjęć (zerowane przy każdym rysowaniu ekranu)
+  const homePh = useRef({ used: new Map<string, number>(), taken: new Set<number>() }).current;
+  const homeUsed = homePh.used; const homeTaken = homePh.taken;
+  const bigWith = (item: Item, _prev?: Item, why?: string) => {
+    const photo = photoForUnique(item, homeUsed, homeTaken);
     return (
       <BigCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)} why={why}
         onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${why ? 'foryou:' : ''}${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); count('item', `open:${item.key}`); learnFrom(item, SIGNAL.open); }} />
@@ -601,8 +604,7 @@ function Main({ fresh }: { fresh: boolean }) {
   };
   const bigCard = (item: Item, idx?: number, arr?: readonly Item[]) => bigWith(item, arr && idx ? arr[idx - 1] : undefined);
   const rowCard = (item: Item, idx?: number, arr?: readonly Item[]) => {
-    const prev = arr && idx ? arr[idx - 1] : undefined;
-    const photo = photoFor(item, prev ? photoFor(prev) : null);
+    const photo = photoForUnique(item, homeUsed, homeTaken);
     return (
       <RowCard key={item.key} item={item} photo={photo} fav={favs.includes(item.key)}
         onFav={() => toggleFav(item.key)} onPress={() => { setSelPhoto(photo); setSelected(item); count('item', `today:${item.kind}:${item.catKey ?? ''}`, city); noteItemOpened(); count('item', `open:${item.key}`); learnFrom(item, SIGNAL.open); }} />
@@ -709,7 +711,7 @@ function Main({ fresh }: { fresh: boolean }) {
       {!data ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: 60 }} />
       ) : tab === 'today' ? (
-        <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
+        <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} uniquePhoto={(i: Item) => photoForUnique(i, homeUsed, homeTaken)} resetPhotos={() => { homeUsed.clear(); homeTaken.clear(); }} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
@@ -1055,11 +1057,12 @@ function rankToday(items: Item[], now: Date): Item[] {
 
 // Ekran startowy: co dzieje się dziś w wybranym mieście.
 function TodayScreen(props: {
-  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; rowCard: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; jump: Jump; refreshControl: React.ReactElement<any>;
+  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; rowCard: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; uniquePhoto: (i: Item) => number | null; resetPhotos: () => void; jump: Jump; refreshControl: React.ReactElement<any>;
   interests: string[]; onInterests: () => void;
   recCard: (r: Rec, idx: number, arr: readonly Rec[]) => React.ReactNode; profile: Profile; favs: string[];
   strip: boolean; onPick: (k: string) => void; onCloseStrip: () => void;
 }) {
+  props.resetPhotos(); // 3.12: każde rysowanie ekranu głównego zaczyna z pustą listą użytych zdjęć
   const now = new Date();
   const today = todayIso(now);
   const range: [string, string] = [today, today];
@@ -1160,7 +1163,7 @@ function TodayScreen(props: {
         {carousel('Categories', keys.map((k) => {
           const its = by.get(k)!;
           const withPhoto = its.find((i) => photoFor(i) !== null) ?? its[0];
-          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={photoFor(withPhoto)} count={its.length}
+          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={props.uniquePhoto({ ...withPhoto, key: `tile:${k}` })}
             onPress={() => props.jump({ tab: 'events', key: k, day: 'all' })} />;
         }), TILE_W + 12)}
       </View>
