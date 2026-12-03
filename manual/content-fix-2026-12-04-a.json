@@ -1,0 +1,398 @@
+{
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "e0de8a90-94b9-4575-aa64-362657f504c6",
+   "set": {
+    "price_text": "AED 120 package: two hours of free-flowing Aperol Spritz, Contessa and Campari Spritz, with chef's mini bites"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8983a845-160b-41c2-8d5c-10fd3e5f3129",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b8667a2d-8aae-40a8-aaa1-2b415d939361",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "02296d61-46d8-4ca4-b7d5-530f2d52123a",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f052a851-b428-4cce-8353-22069cc0b517",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "add37ab4-59f4-42c7-b3be-15c9d3ad8c26",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c270293c-0f45-4409-895e-acc1c074c8d6",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fabb2988-3898-4ef0-a494-254479c2f5e0",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "set": {
+    "details": "Discounted drinks during the daily happy hour at the JBR venue: Monday to Friday 12pm to 9pm, Saturday and Sunday 12pm to 8pm."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1174afc9-530f-4863-a067-38abf5471b68",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dfd287b7-b01f-4788-be4a-e658c1e33fe6",
+   "set": {
+    "price_text": "AED 350 soft beverages, AED 430 house beverages, AED 489 premium, AED 599 bubbly"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "82448ce8-468d-4d14-91d4-d5fa606f39f0",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ab0e9259-1bcb-422e-9bb6-8a967bbd49f8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "422534f1-4e70-41ab-a14d-75a93e93a18f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5e26dfd9-1f7d-4db0-a38a-ed543bad0cfa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "af262a2c-bea4-4414-988d-542980e33879",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4d429a6c-4b80-47ea-af24-c4b42f42c85c",
+   "set": {
+    "details": "A Japanese street-food market brunch with live cooking stations, kushiyaki skewers, hand rolls, Japanese-inspired cocktails and live hip-hop and R&B. Every Saturday, 1 pm to 5 pm."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "803f80e6-e496-466a-81de-8f1ed34b61d0",
+   "set": {
+    "ladies_only": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d7a40076-1701-47b5-87af-3e95d31027a5",
+   "set": {
+    "ladies_only": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "17cd3833-a8f1-4f5b-a193-58d00f86cace",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9bab00f9-c769-4183-9b88-9e5b839b466a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "226c3c79-e324-45a2-b420-8bc81ff1854d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0f80c94-f1ad-4057-af2c-bc232d5d263d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "97af7569-8e62-42f0-bbf7-efb44dfe0c5c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "77f7cf81-f8fc-4e43-97f3-8266cf53fe58",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c3af132e-31df-4656-92b0-7bd36dfe4a4d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e3e5de30-c77a-4591-bb86-233757e15ffe",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4a486893-15f6-469d-b0ce-c591c7925612",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "91a0357f-d225-404a-b2cc-8582719d6ce8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e0a437ee-7295-466b-8c1c-105f1ecc1706",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db1400d-91ed-4270-bc30-adb7f138cd75",
+   "set": {
+    "description": "Russian stand-up comedian Sergey Orlov brings his 2026 programme \"Star\" to Jafza One Convention Centre. Two shows, at 19:00 and 22:00, each about two hours; doors open 30 minutes before each show."
+   }
+  },
+  {
+   "table": "events",
+   "id": "654d2c0f-7ed6-4025-8f21-cf5f6d3a3de8",
+   "set": {
+    "price_text": "Brunch packages: soft AED 349, house AED 449, premium AED 579, champagne AED 749"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5582761-0226-4738-be07-0fe5b33af0a6",
+   "set": {
+    "description": "A one-day live event with Tony Robbins at Coca-Cola Arena, focused on energy, clarity and practical tools for life, business and relationships."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbdf0868-2d68-4fd4-91cd-3359a9c46621",
+   "set": {
+    "description": "Notre Dame headlines the Vagabond night at Surf Club with emotive melodies, hypnotic rhythms and deep house grooves under the open sky, joined by a line-up of supporting DJs."
+   }
+  },
+  {
+   "table": "events",
+   "id": "768eac50-c503-426a-ac38-a6949b22d66d",
+   "set": {
+    "start_time": "19:00",
+    "description": "A multi-venue SLS Dubai celebration with elevated dining, signature drinks and entertainment. Akon and Haddaway perform at Privilege, and Untold Festival Dubai joins this year's edition. Doors open at 7 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a5e88d38-534e-42b3-b057-37599c02bdee",
+   "set": {
+    "description": "A painting workshop where participants pick an illustration of native UAE plants and animals by Lateefa bint Maktoum and paint it on canvas with guidance from the studio team. Each booking covers four hours; advance booking is needed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0967e5d-1d6c-4e96-b7ac-2ab3f30b8c99",
+   "set": {
+    "description": "A special screening of six short films rooted in the UAE, presented in collaboration with Meylas Aflam. Tickets are sold by Cinema Akil."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3",
+   "set": {
+    "description": "Drop-in improv-style workshops focused on confidence, creativity, communication and storytelling through interactive exercises. Sessions run on 8, 15 and 22 December; registration is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "26889d74-d2d9-4b52-8563-56009e6bd175",
+   "set": {
+    "description": "Three evenings of books and culture at Al Qasimia School – Museum of Education: browse a wide selection of books, join creative workshops and take guided tours on the history of education in the UAE. Held with Sharjah City for Humanitarian Services."
+   }
+  },
+  {
+   "table": "events",
+   "id": "270e8f43-4ee8-4914-8280-4c0fd03607e9",
+   "set": {
+    "description": "Valeron Music plays a night of hypnotic rhythms at Be Beach on Dubai Harbour, with Rayan Woods opening from sunset into the night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e",
+   "set": {
+    "description": "A three-round junior golf tournament at EMAAR South Golf Club, played from 8 to 10 January as part of the AJGA x Tommy Fleetwood International Pathway Series."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c9e1b173-5eb0-46aa-b903-7e54f098271f",
+   "set": {
+    "title": "Abu Dhabi FBMA Young Riders Show Jumping (CSIY-A)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a060015-f863-4263-8269-c3991ee50842",
+   "set": {
+    "title": "Abu Dhabi Under-25 International Show Jumping (CSIU25-A)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "price_text": "Free entry with a festival pass; evening concerts are ticketed separately",
+    "is_free": true,
+    "kid_friendly": true,
+    "start_time": "16:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c34b3d1-93da-44fa-841c-6ae604d46883",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b338ba3-2992-4091-8bf2-59984a0a77d7",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb2e7a12-d6a8-4abf-818e-b422bd69c273",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1460d4c9-8cf3-463d-8bf2-cd2692c5d616",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e23052b-42ee-4d0c-9c17-26038f08b803",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "92dbae1c-0a00-429e-bac3-7328151b3142",
+   "set": {
+    "kid_friendly": true
+   }
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "e0de8a90-94b9-4575-aa64-362657f504c6",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "dfd287b7-b01f-4788-be4a-e658c1e33fe6",
+   "date": "2026-12-04"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "e0a437ee-7295-466b-8c1c-105f1ecc1706",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "8db1400d-91ed-4270-bc30-adb7f138cd75",
+   "date": "2026-12-04"
+  },
+  {
+   "id": "26889d74-d2d9-4b52-8563-56009e6bd175",
+   "date": "2026-12-04"
+  }
+ ]
+}
