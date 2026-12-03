@@ -68,3 +68,13 @@
 2026-12-02 | event | 226c3c79-e324-45a2-b420-8bc81ff1854d | Live Science Show with Tesla Experiments and Liquid Nitrogen Demonstra | got lm_madinat-31 | AI WEAK: Right area, but an outdoor dining terrace, not the indoor science theatre or a family show
 2026-12-02 | event | a2bad64d-36fa-48e5-a745-8154fd7ed503 | Live Science Show in the 360° Hall | got lm_madinat-32 | AI WEAK: Right Madinat Jumeirah area, but an outdoor terrace rather than the indoor 360° show hall
 2026-12-02 | event | 40e0eb9f-2ad7-46cf-af57-ed8d9539030c | Afternoon Lounge | got dj-1 | AI: Afternoon lounge at 16:00 shown as a late-night club scene
+2026-12-03 | event | 0f45d4b8-80be-44b1-a634-f107258a9f01 | Creek Sightseeing Cruise with Unlimited Pizza | got food-1 | AI: Card promises unlimited pizza on a Creek cruise; photo shows a non-Italian mezze spread, not pizza or a cruise.
+2026-12-03 | event | 13e0e753-a5a4-4100-8a6c-7c10080ce379 | UAE National Day Traditional Emirati Handcrafting Celebration | got workshop-2 | AI: Corporate meeting room, not a traditional handcrafting showcase with artisans
+2026-12-03 | event | 4bedc8f4-a3a8-4e8d-ae88-c94b644dbc60 | Zuma Ras Al Khaimah Desert Pop-up Lunch | got lunch-6 | AI: Desert pop-up lunch shown with a sea view, which doesn't fit a desert venue.
+2026-12-03 | event | bfc73174-6a1f-4eb4-8dfe-a33ef463fb57 | F1 Weekend House Music at Stardeck | got motorsport-2 | AI: Motorsport track shown for a nightclub house music event at Stardeck
+2026-12-03 | event | db99e9cf-1277-4d25-bdf7-9c2b514eed64 | Christmas Eve & Christmas Day Dinner at Shang Palace | got xmas-31 | AI: Italian panettone does not match a Chinese cuisine Christmas dinner at Shang Palace.
+2026-12-03 | place | 396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a | Souk Madinat Jumeirah | got lm_madinat-30 | AI: Looks like a themed fantasy-park alley, not Souk Madinat Jumeirah's canal-side souk
+2026-12-03 | place | 683badee-78fd-4857-8958-007a665cc113 | True Gamers Yas Mall | got attractions-2 | AI: Outdoor amusement ride shown for an indoor esports and gaming club
+2026-12-03 | place | e74526fc-ae5c-4906-9166-486ce528d0eb | Central Yas Bay | got attractions-2 | AI: Shows an outdoor ride, but the venue is an indoor bowling, arcade and dining spot.
+2026-12-03 | deal | 64006c7f-e77d-4da1-9d9d-9947728da72a | Thirsty Thursday | got night_out-7 | AI: Burj Khalifa skyline on a card for an Abu Dhabi venue
+2026-12-03 | deal | 803f80e6-e496-466a-81de-8f1ed34b61d0 | Women's Day Friday Entry | got day_pass-6 | AI: Beach and sea suggest a coastal resort, but this is an inland Al Warqa waterpark.
