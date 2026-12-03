@@ -1544,6 +1544,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b1fa44cf-7899-46af-92ea-4b154b098172', ['market-51']],  // Al Hamra Residences Festival – wieczorne stoiska z jedzeniem i światełkami
   ['d6d4e76a-6054-4097-98f9-db234e06e945', ['indian_dance-60']],  // Ramayana w Hili Oasis – taniec indyjski (dance-1 to salsa)
   ['6b82434d-bb9f-4404-b7a4-9f18ac0596df', ['bbq-60']],  // B&B Bites & Barbecue Night, Al Hamra Residence
   ['c6dfdbe5-bcfe-4d03-8164-3a9e33423cfa', ['arabic-60']],  // Arabic Music Night 2026 – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
