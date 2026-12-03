@@ -30,6 +30,17 @@ def main() -> int:
         if table == "events":
             q["or"] = f"(end_date.gte.{today},and(end_date.is.null,start_date.gte.{today}))"
         rows += [(table, r["id"], (r.get(col) or "").strip(), r.get("city") or "", (r["lat"], r["lng"])) for r in db.get(table, q)]
+    # 3.12.2026: pinezki poprawione ręcznie (manual/pins-*.json, fix_ids z lat/lng) są potwierdzone – nie ruszać
+    import glob
+    manual_ok = set()
+    for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "manual", "pins-*.json")):
+        try:
+            for fx in json.load(open(f, encoding="utf-8")).get("fix_ids", []):
+                if "lat" in fx.get("set", {}):
+                    manual_ok.add(fx["id"])
+        except Exception:
+            pass
+    rows = [t for t in rows if t[1] not in manual_ok]
     by_venue = collections.defaultdict(list)
     for t in rows:
         by_venue[(t[2], t[3])].append(t)
