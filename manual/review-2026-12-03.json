@@ -1,0 +1,88 @@
+{
+ "note": "Poranny przegląd 3.12.2026: read-back (odrzucenie 261b3e86 przez update nie zmienia statusu – ponownie przez reject_event_ids), 14 ukrytych ofert sprawdzonych u lokali (13 bez potwierdzenia na stronie lokalu → odrzucone, Sunset Sips McGettigan's Souk Madinat potwierdzone na stronie lokalu → zatwierdzone z godzinami), przegląd 134 wydarzeń i 26 ofert zatwierdzonych przez boty (danie z menu, zapowiedź kolaboracji, stoisko promocyjne, branżowe gale nagród → odrzucone), spójność danych.",
+ "reject_event_ids": [
+  "261b3e86-def9-4ec5-80b6-6f636fdf9b5b",
+  "8430bc8e-ebb3-4af9-a634-6bf674cbce65",
+  "7fc8a495-b9d2-4bca-b173-56facd392ac1",
+  "c8847f19-cf89-4f17-893e-2ac7f9ab0930",
+  "6ab574df-b7d9-4bee-b99e-86b1d57644cf",
+  "82eb879e-4c6e-4733-8efd-3ebc09884557"
+ ],
+ "reject_deal_ids": [
+  "b3321c50-15a3-4a6f-a0bf-cc78960a7e00",
+  "2876eedc-fb38-4b05-b299-34ca0648c19d",
+  "e91eb6af-d2f1-4e22-a14c-6adf1890097f",
+  "4e47ebc5-94c4-4b2f-a8c6-3e948bdfdae3",
+  "8c6c74fc-bf18-40d3-9bc8-5cf840ea0f56",
+  "683d6e6f-8a56-425b-8f9f-95c1f3fd60cd",
+  "a5760f0c-f8fa-401b-abce-6bffb6ed0acc",
+  "05402ca0-06f2-4afa-a4ba-1a9ece5bdaf6",
+  "209f6e8a-b4a3-4871-8ae9-c9e758b79f6b",
+  "262003f0-d074-4b4e-a358-e49d116bfa04",
+  "477d6ab2-1de3-405d-8121-6d5a30412f8b",
+  "d678bd9f-d6d3-4e77-89d7-4e28c2669df9",
+  "5e9216bc-0a6b-4f35-8f67-9fbce45af319"
+ ],
+ "approve_deal_ids": [
+  "5e26dfd9-1f7d-4db0-a38a-ed543bad0cfa"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "5e26dfd9-1f7d-4db0-a38a-ed543bad0cfa",
+   "set": {
+    "official_url": "https://www.mcgettigans.com/souk-madinat-jumeirah-dubai/whats-on/sunset-sips.html",
+    "days_of_week": [
+     5
+    ],
+    "start_time": "13:00",
+    "end_time": "17:00",
+    "price_text": "From AED 249; Premium AED 299",
+    "details": "Friday afternoon package: three hours of unlimited selected drinks plus one food item; the premium upgrade adds selected draught beers and sparkling wine."
+   }
+  },
+  {
+   "id": "1f1a6d5c-1555-4842-9685-87bb855485c3",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "id": "6221b64c-b71f-463d-8626-77d9660b9a3a",
+   "set": {
+    "venue": "McGettigan's Dubai Production City"
+   }
+  }
+ ],
+ "update_event_ids": [
+  {
+   "id": "a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea",
+   "set": {
+    "is_free": false,
+    "price_min_aed": 10
+   }
+  },
+  {
+   "id": "4bedc8f4-a3a8-4e8d-ae88-c94b644dbc60",
+   "set": {
+    "venue": "Zuma Desert Pop-up"
+   }
+  },
+  {
+   "id": "930ea6bb-af37-4547-80db-3aad6e87b305",
+   "set": {
+    "venue": "ARTE Museum Dubai"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "da544776-c8ef-453b-b0ce-b33a771e93d7",
+   "set": {
+    "lat": 24.4615,
+    "lng": 54.3172
+   }
+  }
+ ]
+}

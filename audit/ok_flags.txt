@@ -111,3 +111,6 @@ PRICE_SAYS_FREE de28ead0-7a9f-44a7-a9b7-54b4960199be  # 2.12: Meetup standard te
 GEO_OTHER_EMIRATE 935bd4dd-f2a9-44e5-aa24-d7a7fe54a590  # 2.12: Muzaira'a is in Ajman's Al Manama exclave near Fujairah
 GEO_OTHER_EMIRATE eb87cf34-f343-4f8a-84ca-b783a9c844c3  # 2.12: Wadi Buraq dam lies in inland RAK near the Fujairah border
 GEO_OTHER_EMIRATE f45115f5-0a58-4ec3-a77f-9bc6f096139e  # 2.12: Fili is an inland Sharjah village, far from Sharjah city
+CAME_BACK 40e0eb9f-2ad7-46cf-af57-ed8d9539030c  # 3.12: rejected 2509a424 was the weaker duplicate (tester 3.12)
+PRICE_SAYS_FREE 4b2ce446-630e-4885-ae94-12c6e7111842  # 3.12: Meetup standard text, is_free false – fine
+PRICE_SAYS_FREE a1ccff1b-55d8-4f92-a267-e6695aa5d20f  # 3.12: Meetup standard text, is_free false – fine
