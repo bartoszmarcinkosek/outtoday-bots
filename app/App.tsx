@@ -11,7 +11,7 @@ import {
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
 import { reportError } from './src/errors';
-import { photoFor, photoForUnique } from './src/photos';
+import { photoFor, photoForUnique, tilePhoto } from './src/photos';
 import { EMPTY_PROFILE, MIN_SIGNAL, Profile, Rec, SIGNAL, learn, recommend } from './src/recommend';
 import { count } from './src/stats';
 import { DOW_CHIPS, fmtDate, inRange, rangeFor } from './src/dates';
@@ -711,7 +711,7 @@ function Main({ fresh }: { fresh: boolean }) {
       {!data ? (
         <ActivityIndicator color={colors.primary} style={{ marginTop: 60 }} />
       ) : tab === 'today' ? (
-        <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} uniquePhoto={(i: Item) => photoForUnique(i, homeUsed, homeTaken)} resetPhotos={() => { homeUsed.clear(); homeTaken.clear(); }} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
+        <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} uniquePhoto={(i: Item) => photoForUnique(i, homeUsed, homeTaken)} resetPhotos={() => { homeUsed.clear(); homeTaken.clear(); }} tilePhoto={(k: string) => tilePhoto(k, homeTaken)} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
@@ -1057,7 +1057,7 @@ function rankToday(items: Item[], now: Date): Item[] {
 
 // Ekran startowy: co dzieje się dziś w wybranym mieście.
 function TodayScreen(props: {
-  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; rowCard: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; uniquePhoto: (i: Item) => number | null; resetPhotos: () => void; jump: Jump; refreshControl: React.ReactElement<any>;
+  local: Item[]; card: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; rowCard: (i: Item, idx?: number, arr?: readonly Item[]) => React.ReactNode; uniquePhoto: (i: Item) => number | null; tilePhoto: (k: string) => number | null; resetPhotos: () => void; jump: Jump; refreshControl: React.ReactElement<any>;
   interests: string[]; onInterests: () => void;
   recCard: (r: Rec, idx: number, arr: readonly Rec[]) => React.ReactNode; profile: Profile; favs: string[];
   strip: boolean; onPick: (k: string) => void; onCloseStrip: () => void;
@@ -1163,7 +1163,7 @@ function TodayScreen(props: {
         {carousel('Categories', keys.map((k) => {
           const its = by.get(k)!;
           const withPhoto = its.find((i) => photoFor(i) !== null) ?? its[0];
-          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={props.uniquePhoto({ ...withPhoto, key: `tile:${k}` })}
+          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={props.tilePhoto(k) ?? props.uniquePhoto({ ...withPhoto, key: `tile:${k}` })}
             onPress={() => props.jump({ tab: 'events', key: k, day: 'all' })} />;
         }), TILE_W + 12)}
       </View>

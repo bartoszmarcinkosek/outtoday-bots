@@ -1738,6 +1738,19 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
 
 // 3.12 (Bartosz): na ekranie głównym żadne zdjęcie nie może się powtórzyć – bierze pierwsze wolne z puli karty,
 // a gdy cała pula zajęta, wolne zdjęcie z puli jej kategorii. Ten sam wpis w dwóch sekcjach ma to samo zdjęcie.
+// 3.12 (Bartosz): kafelki kategorii na ekranie głównym – stałe, wybrane ręcznie zdjęcia (nie zdjęcie przypadkowego wydarzenia)
+const TILE_PHOTO: Record<string, string> = {
+  sport: 'running-3', festivals: 'festivals-2', music: 'concert-6', culture: 'culture-2', food: 'food-1', nightlife: 'nightlife-3',
+  family: 'family-3', kids: 'family-3', classes: 'workshop-1', community: 'community-3', markets: 'market-2',
+};
+export function tilePhoto(catKey: string, taken: Set<number>): number | null {
+  const nm = TILE_PHOTO[catKey];
+  const f = nm ? typeFiles(nm)[0] : undefined;
+  if (f === undefined) return null;
+  taken.add(f);
+  return f;
+}
+
 export function photoForUnique(item: Item, used: Map<string, number>, taken: Set<number>): number | null {
   const had = used.get(item.key);
   if (had !== undefined) return had;
