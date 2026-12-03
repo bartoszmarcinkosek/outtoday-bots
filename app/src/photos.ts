@@ -45,6 +45,7 @@ const DISABLED = new Set([
   // 3.12 przegląd wszystkich prawdziwych zdjęć pod kątem WYGLĄDU (nie tylko miejsca): nudne/szare/ciemne kadry, zbliżenia jedzenia,
   // same dłonie, twarz dziecka, kolejki i barierki, puste sale – wyłączone
   'lm_p_safa_park-2', 'lm_p_hili_archaeological_park-2',
+  'lm_louvre_in-12', 'lm_louvre_in-13',  // 3.12: szare schody w Luwrze po przycięciu – nudne, są lepsze zdjęcia Luwru
   // 3.12 przegląd zdjęć z Canvy: twarze dzieci (Mikołaj, malowanie twarzy, piknik, laboratorium, kulki, bieg dzieci, motyle), same dłonie (garncarstwo, tkanie, planszówki), plama tuszu, szara panorama Reem
   'santa-1', 'santa-3', 'facepaint-1', 'family-2', 'kids-2', 'kids-3', 'running_kids-1', 'butterfly-1',
   'classes-1', 'studios-1', 'weaving-1', 'boardgames-1', 'culture-5', 'lm_reem-2',  // zamienniki też słabe (po przycięciu: alejka / ściana z bliska)
@@ -1495,6 +1496,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 3.12 przegląd strony głównej (Abu Dhabi):
+  ['ca441e59-3acd-413a-9760-493933804991', ['orchestra-1']],  // koncert orkiestry w Luwrze – orkiestra, nie puste schody
+  ['3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb', ['santa-4', 'xmas-5']],  // Meet Santa – Mikołaj (Canva) / choinka, nie stół z jedzeniem
+  ['6a05ba38-1ff3-4c52-9299-38dcedf7df80', ['food-1']],  // Arabian Theme Night – arabskie dania, nie tacos
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['parks-1', 'parks-2']],  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
