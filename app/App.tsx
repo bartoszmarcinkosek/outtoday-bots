@@ -113,6 +113,8 @@ export default function App() {
 }
 
 const ONBOARD_KEY = 'outtoday.onboarded.v1';
+// 3.12.2026 (Bartosz): testerzy z Androidem mają raz zobaczyć ekran powitalny, nawet jeśli już używali apki.
+const ONBOARD_ANDROID_KEY = 'outtoday.onboarded.android2';
 
 function Main({ fresh }: { fresh: boolean }) {
   const [onboard, setOnboard] = useState<boolean | null>(null); // null = jeszcze nie wiadomo
@@ -232,6 +234,7 @@ function Main({ fresh }: { fresh: boolean }) {
         if (Array.isArray(ints)) setInterests(ints); else setStrip(true);
         // pierwsze uruchomienie (nowa instalacja): nic jeszcze nie zapisano
         firstRun = !hasCity && !Array.isArray(ints) && !(await AsyncStorage.getItem(ONBOARD_KEY));
+        if (Platform.OS === 'android' && !(await AsyncStorage.getItem(ONBOARD_ANDROID_KEY))) firstRun = true;
         const lv = Number(await AsyncStorage.getItem(VISIT_KEY));
         if (lv > 0) setPrevVisit(lv);
         AsyncStorage.setItem(VISIT_KEY, String(Date.now())).catch(() => undefined);
@@ -658,6 +661,7 @@ function Main({ fresh }: { fresh: boolean }) {
             AsyncStorage.setItem(INTERESTS_KEY, JSON.stringify(ints)).catch(() => undefined);
             for (const k of saved) if (!favs.includes(k)) toggleFav(k);
             AsyncStorage.setItem(ONBOARD_KEY, '1').catch(() => undefined);
+            AsyncStorage.setItem(ONBOARD_ANDROID_KEY, '1').catch(() => undefined);
             count('interests', `onboard:${c}|${ints.join(',') || 'none'}|${saved.length}`);
             setTab('today');
             setOnboard(false);
