@@ -1,0 +1,101 @@
+{
+ "note": "3.12 Bartosz: obchody \u015bwi\u0119ta narodowego (Eid Al Etihad / National Day) by\u0142y w 'Community & Business' i dostawa\u0142y zdj\u0119cie sprz\u0105tania pla\u017cy \u2013 kategoria Festivals.",
+ "update_event_ids": [
+  {
+   "id": "9b521347-79c6-46cf-84f7-52126105ef14",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "b9b2723e-b975-4ef2-ac45-d32ff0cfd4e6",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "cc3ffea4-2c49-4a40-8388-35114a4aed60",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "95c1b255-2e00-43e6-9045-ace600f24b31",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "e727c2fa-0e89-457e-bd54-238967c6966a",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "62d13a90-3d6d-48c0-a8d8-73189307aba0",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "3b601688-9c8b-4d2d-8af4-b1caf3acf096",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "9d5d46f9-4726-4186-9f2f-6d6e884b40b9",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "13e0e753-a5a4-4100-8a6c-7c10080ce379",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "cb699016-8701-437c-be77-2560c0a50abd",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "ac917c30-cd40-41b5-8d8e-ece92dd6578c",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "d683fc77-098e-4dd3-bd77-88fab7103886",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "054c0885-b714-4fde-8945-dfef749d9e2d",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "09197efc-f7af-4dba-a3b2-a53f6d125353",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "222f74c1-361d-4dd2-b564-f8e8b84f45d3",
+   "set": {
+    "category": "festivals"
+   }
+  },
+  {
+   "id": "9e4dd414-b117-4220-a886-3cef7b311d55",
+   "set": {
+    "category": "festivals"
+   }
+  }
+ ]
+}

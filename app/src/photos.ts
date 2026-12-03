@@ -1760,8 +1760,12 @@ export function photoForUnique(item: Item, used: Map<string, number>, taken: Set
   let pick: number | null = null;
   for (let k = 0; k < p.length && pick === null; k++) if (!taken.has(p[(start + k) % p.length])) pick = p[(start + k) % p.length];
   if (pick === null) {
-    const more = [...(PHOTO_FILES[String((item as any).catKey ?? '')] ?? [])].filter((x) => !taken.has(x));
-    pick = more.length ? more[hash(item.key) % more.length] : p[start];
+    // 3.12: NIE sięgać po całą pulę kategorii (np. „community” = sprzątanie plaży przy święcie narodowym).
+    // Tylko bezpieczne zamienniki tematu; inaczej zostaje własne zdjęcie (lepiej powtórka niż złe zdjęcie).
+    const t = `${item.title} ${(item as any).rawTitle ?? ''}`;
+    const alt = /eid al etihad|national day|union day|\b55\b/i.test(t) ? ['festivals-1', 'festivals-2', 'festivals-3', 'fireworks-1'] : [];
+    const more = alt.flatMap((nm) => typeFiles(nm)).filter((x) => !taken.has(x));
+    pick = more.length ? more[0] : p[start];
   }
   used.set(item.key, pick);
   taken.add(pick);
