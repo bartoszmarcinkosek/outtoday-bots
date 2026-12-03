@@ -1542,6 +1542,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c6dfdbe5-bcfe-4d03-8164-3a9e33423cfa', ['arabic-60']],  // Arabic Music Night 2026 – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
+  ['7cfad5c2-953a-425b-81ac-2a4209f3da23', ['arabic-60']],  // Arabic Music Night at TODA – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
   ['4fcd48b9-a639-432f-9666-469de8d4e181', ['snow-2']],  // Meet Santa & Snow Park at Ski Dubai – stok Ski Dubai, nie lobby hotelu (przegląd Home 4.12)
   // 4.12 GPT partia 2: karty bez pasującego zdjęcia (photoOff) dostają obejrzane zdjęcie
   ['69cd86d5-c5fc-4195-9da8-c9d1c8176047', ['exhibition-40']],  // Guggenheim AD – galeria rzeźby
