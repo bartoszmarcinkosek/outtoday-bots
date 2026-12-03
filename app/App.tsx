@@ -828,7 +828,8 @@ function Main({ fresh }: { fresh: boolean }) {
         </>
       )}
 
-      <SafeAreaView edges={['bottom']} style={styles.tabBar}>
+      <SafeAreaView edges={['bottom']} style={styles.tabWrap}>
+        <View style={styles.tabBar}>
         {/* 2.12 (Bartosz): Events · Places · [logo = strona główna, na środku] · Deals · Favourites */}
         {(['events', 'places', 'today', 'deals', 'favs'] as const).map((k) => {
           if (k === 'today') {
@@ -836,9 +837,8 @@ function Main({ fresh }: { fresh: boolean }) {
             return (
               <Pressable key={k} style={styles.tabBtn} onPress={() => { setTab('today'); setView('list'); count('tab', 'today', city); }} accessibilityLabel="Home">
                 <View style={[styles.homeBtn, on && styles.homeBtnOn]}>
-                  <Image source={require('./assets/icon.png')} style={{ width: 50, height: 50, borderRadius: 25 }} />
+                  <Image source={require('./assets/icon.png')} style={{ width: 44, height: 44, borderRadius: 22 }} />
                 </View>
-                <Text style={[styles.tabText, on && { color: colors.primary, fontWeight: '800' }]}>Home</Text>
               </Pressable>
             );
           }
@@ -855,16 +855,16 @@ function Main({ fresh }: { fresh: boolean }) {
           }
           const t = TABS.find((x) => x.key === k)!;
           return (
-            <Pressable key={t.key} style={styles.tabBtn} onPress={() => { setTab(t.key); setView('list'); count('tab', t.key, city); }}>
+            <Pressable key={t.key} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => { setTab(t.key); setView('list'); count('tab', t.key, city); }}>
               {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
-              {tab === t.key && <View style={styles.tabMark} />}
-              <View style={[styles.tabPill, tab === t.key && styles.tabPillOn]}>
-                <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={26} color={tab === t.key ? colors.primary : colors.muted} />
+              <View style={styles.tabPill}>
+                <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={24} color={tab === t.key ? colors.primary : colors.text} />
               </View>
               <Text style={[styles.tabText, tab === t.key && { color: colors.primary, fontWeight: '800' }]}>{t.label}</Text>
             </Pressable>
           );
         })}
+        </View>
       </SafeAreaView>
 
       <LocationSheet visible={showWhere} onClose={() => setShowWhere(false)} city={city} zones={zones} extra={extra} radius={radius} available={available} counts={cityCounts} onChange={changeWhere} me={me} />
@@ -1340,15 +1340,17 @@ const styles = StyleSheet.create({
   toolText: { color: colors.text, fontSize: 14, marginLeft: 5 },
   count: { color: colors.muted, fontSize: 13 },
   activeCat: { color: colors.muted, fontSize: 13, paddingHorizontal: 16, marginBottom: 6 },
-  list: { paddingHorizontal: 16, paddingBottom: 24, paddingTop: 4 },
-  tabPill: { paddingHorizontal: 18, paddingVertical: 3, borderRadius: 16 },
-  tabPillOn: { backgroundColor: colors.primary + '33' },
-  tabMark: { position: 'absolute', top: 0, width: 40, height: 3, borderRadius: 2, backgroundColor: colors.primary },
-  tabBar: { flexDirection: 'row', backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.border },
-  tabBtn: { flex: 1, alignItems: 'center', paddingTop: 5, paddingBottom: 6 },
-  tabText: { color: colors.muted, fontSize: 12, marginTop: 2 },
-  homeBtn: { width: 58, height: 58, borderRadius: 29, marginTop: -22, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 3, borderColor: colors.border },
-  homeBtnOn: { borderColor: colors.primary },
+  list: { paddingHorizontal: 16, paddingBottom: 110, paddingTop: 4 },
+  // 3.12 (Bartosz): pływający pasek w kształcie kapsuły (jak w nowoczesnych apkach biletowych)
+  tabWrap: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 12, paddingBottom: 6 },
+  tabBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(30,40,70,0.94)', borderRadius: 34, borderWidth: 1, borderColor: 'rgba(255,255,255,0.10)', paddingHorizontal: 6, paddingVertical: 6,
+    shadowColor: '#000', shadowOpacity: 0.35, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 12 },
+  tabBtn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 6, borderRadius: 26 },
+  tabBtnOn: { backgroundColor: 'rgba(255,255,255,0.10)' },
+  tabPill: { alignItems: 'center', justifyContent: 'center', height: 28 },
+  tabText: { color: colors.text, fontSize: 11, marginTop: 3, fontWeight: '600' },
+  homeBtn: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 2, borderColor: 'rgba(255,255,255,0.15)' },
+  homeBtnOn: { borderColor: colors.primary, borderWidth: 2.5 },
   favBadge: { position: 'absolute', top: -2, right: 2, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
   favBadgeText: { color: colors.bg, fontSize: 11, fontWeight: '800' },
   section: { color: colors.muted, fontSize: 13, fontWeight: '700', marginTop: 10, marginBottom: 8, textTransform: 'uppercase' },
