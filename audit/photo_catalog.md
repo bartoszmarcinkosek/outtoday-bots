@@ -508,3 +508,28 @@ polish_food-2 | schabowy z ziemniakami i surówką, żurek w chlebie
 workshop-1 | warsztat rękodzieła: ludzie przy długim stole z farbami i papierem
 xmas-8 | bufet świąteczny z indykiem i choinką w hotelowym lobby
 xmas-9 | długi stół świąteczny na tarasie nad morzem o zachodzie
+basketball-1 | wsad do kosza w hali z widownią, zawodnicy w niebieskich i czerwonych strojach (mecz zawodowy)
+cooking-1 | kurs gotowania: ludzie wałkują ciasto i robią makaron przy drewnianym stole w jasnej kuchni
+desert-31 | wydmy o zachodzie słońca, pusta pustynia (bez ludzi)
+desert-34 | obóz na pustyni nocą: oświetlone namioty-tipi z drewnianych żerdzi, lampiony
+dinner-10 | sushi i sashimi na czarnym talerzu, sos sojowy, pałeczki (kuchnia japońska)
+dinner-12 | pizza margherita, makaron i drinki na drewnianym stole (kuchnia włoska)
+dinner-33 | shawarma w picie, frytki i sosy (kuchnia arabska, uliczna)
+dinner-34 | hummus z granatem, marynowane warzywa, sałata (meze arabskie)
+dinner-35 | talerz z grillowanym mięsem na tarasie, Burj Al Arab w tle, girlanda lampek (tylko okolice Burj Al Arab)
+dinner-40 | stek z warzywami na stole przy oknie, nocna panorama wieżowców, świeca (steakhouse)
+dj-41 | DJ przy konsoli od tyłu, tłum w klubie, różowe i złote światła
+food-1 | arabskie meze z góry: hummus, falafel, szaszłyki kofta, pita
+happy_hour-31 | koktajl z grejpfrutem i plastrem pomarańczy w kieliszku na stoliku baru
+happy_hour_dubai-1 | kolorowe koktajle i przekąski na tarasie, panorama Dubaju z Burj Khalifą o zachodzie
+lm_downtown-32 | prawdziwe zdjęcie: Burj Khalifa i Downtown Dubai w dzień, chmury
+lm_p_abra_creek-1 | prawdziwe zdjęcie: abry z pasażerami na Dubai Creek, budynki Deiry
+lm_p_etihad_museum-2 | prawdziwe zdjęcie: wnętrze Etihad Museum, napis na posadzce, przeszklona ściana
+lm_v_bab_al_qasr-1 | zdjęcie z lotu ptaka: hotel nad morzem, baseny, marina, Corniche Abu Zabi
+lm_v_bar_du_port_rak-34 | prawdziwe zdjęcie: plaża Bar du Port RAK, parasole z trawy, rzeźba z białego kamienia
+lm_v_bar_du_port_rak-35 | prawdziwe zdjęcie: plaża Bar du Port RAK spod parasola z trawy, palmy, morze
+lm_v_hampton_marjan-30 | prawdziwe zdjęcie: plaża hotelu z leżakami i palmą, Marjan Island
+night_out-60 | grupa przyjaciół na tarasie z lampkami nocą, panorama wieżowców (tylko miasta z wieżowcami)
+night_out-7 | lounge w ciemnym barze, goście w fotelach, okno na Burj Khalifę nocą (tylko Dubaj)
+night_out-8 | plażowy lounge nocą: ognisko w misie, poduchy, girlanda żarówek, w tle światła miasta
+staycation-2 | jasny pokój hotelowy: białe łóżko, okno balkonowe na morze w dzień

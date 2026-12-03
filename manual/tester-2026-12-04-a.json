@@ -1,0 +1,145 @@
+{
+ "note": "Tester A 4.12.2026: zdjęcia z nocną panoramą/Burj Khalifą przy kartach w RAK i Abu Zabi (Socials RAK, Crafty Fox) i stek przy bufetach azjatyckich/filipińskich → reguły w photos.ts; tancerze ludowi przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey → music); rejs dhow po Creek od Al Seef (start 4.12); zniżki tylko dla nauczycieli/pracowników hoteli bez linku (Socials RAK) odrzucone; pizza za 10 AED nie potwierdzona na stronie hotelu → ukryta; miejsca sklejone (Big Easy/261, Cooper's ×2, McGettigan's ×2); typy ofert (Tomahawk, Mangal, Josper, Arabian Theme Night → dinner). Miejsca: 6 Verified (Visit Ajman – Corniche, Masfout Castle/Gate/Museum, Manama Museum; Infinity des Lumières).",
+ "update_event_ids": [
+  {
+   "id": "b6ae539d-569f-418a-8bb5-39cfe2ed10b6",
+   "set": {
+    "category": "culture",
+    "description": "Two-woman play at The Junction (Alserkal Avenue): when war strikes their city, Lisa leaves with her family while her therapist Susan stays; months later they meet again and struggle to go back to how things were. In English, ages 13+."
+   }
+  },
+  {
+   "id": "d3aa07e5-a44f-4fe6-8771-6817fef9a769",
+   "set": {
+    "title": "Alaipayuthey Season 1 – Malayalam Music & Comedy Show",
+    "category": "music",
+    "description": "Anniversary show of Malayalam music, dance, comedy and mimicry featuring the Dileep Nadir Shah Show, with singers including Anu Sithara and Nithya Mammen. Doors 15:00, show 17:00."
+   }
+  },
+  {
+   "id": "0f45d4b8-80be-44b1-a634-f107258a9f01",
+   "set": {
+    "venue": "Al Seef, Dubai Creek",
+    "start_date": "2026-12-04",
+    "description": "One-hour sightseeing cruise on a traditional dhow along Dubai Creek from Al Seef, with unlimited pizza on board. Departures between 10:00 and 17:00."
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {
+   "id": "809f5e01-f077-4413-9995-eea35bd5a453",
+   "set": {
+    "venue": "Big Easy Bar & Grill, The Els Club, Dubai Sports City"
+   }
+  },
+  {
+   "id": "64006c7f-e77d-4da1-9d9d-9947728da72a",
+   "set": {
+    "venue": "Cooper's, Park Rotana Abu Dhabi"
+   }
+  },
+  {
+   "id": "76fc038e-5b39-4347-abe3-84d982ac08f3",
+   "set": {
+    "venue": "Cooper's, Park Rotana Abu Dhabi"
+   }
+  },
+  {
+   "id": "71c4133c-b49b-49a5-b93f-ed37134fb0c8",
+   "set": {
+    "venue": "McGettigan's Souk Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "61b0dba9-e2f1-4be7-be5c-12c645ea995d",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "74b12312-1059-4516-8040-c97dcbe1fa6a",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "947c145e-b534-44e7-9d8b-c8fa26c39cbe",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "6a05ba38-1ff3-4c52-9299-38dcedf7df80",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "74cbf1d9-1a3f-425b-9bb3-43b5aec65e09",
+   "set": {
+    "deal_type": "other"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "717a0180-c041-4436-8ebd-ddce93affd35",
+  "9727d0a8-495b-42e1-bfe3-555d30678347"
+ ],
+ "hide_deal_ids": [
+  "a3dafcb2-f1fd-41a2-9936-0329935a46a0"
+ ],
+ "update_place_ids": [
+  {
+   "id": "c371c437-ae00-4b4f-8770-bc14be4072d0",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/corniche",
+    "area": "Ajman Corniche, Ajman city"
+   }
+  },
+  {
+   "id": "d5191b33-4fb2-413f-828e-6fb6b56f8b8d",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/masfout/masfout-castle/"
+   }
+  },
+  {
+   "id": "a7340182-7b47-4a5a-8fe2-2a318dc53d6e",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/masfout/masfout-gate/"
+   }
+  },
+  {
+   "id": "a253a6b7-d3d1-435d-8109-ba41d32b34b6",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/masfout/masfout-museum/"
+   }
+  },
+  {
+   "id": "cc306842-ba73-4429-ae46-b4622f3dda27",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/al-manama/manama-museum/"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "c371c437-ae00-4b4f-8770-bc14be4072d0",
+  "d5191b33-4fb2-413f-828e-6fb6b56f8b8d",
+  "a7340182-7b47-4a5a-8fe2-2a318dc53d6e",
+  "a253a6b7-d3d1-435d-8109-ba41d32b34b6",
+  "cc306842-ba73-4429-ae46-b4622f3dda27",
+  "d70d782d-9fa6-4492-8fdd-f7c2ca41f1d4"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "c371c437-ae00-4b4f-8770-bc14be4072d0",
+   "set": {
+    "lat": 25.41933,
+    "lng": 55.44276
+   }
+  }
+ ]
+}

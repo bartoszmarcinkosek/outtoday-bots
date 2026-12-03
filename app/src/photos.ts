@@ -695,6 +695,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
+  'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
   [PHOTO_FILES.running?.[1], 'Dubai'],  // running-2
@@ -711,6 +712,11 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // tester 4.12: dinner-40 (stek, nocna panorama) dawało Filipino/Polynesian/Asian buffet, Wine and Cheese i grill w Fudżajrze; dinner-35 (Burj Al Arab w tle) przy Arabic Night w Al Barsha;
+  // culture-6 (tancerze ludowi) przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey)
+  ['dinner-40', /steak|tomahawk|wagyu|entrec|wellington|welly|ribeye|sirloin|\bgrill\b|grill house|chophouse|\bmeat/i],
+  ['dinner-35', /burj al arab|madinat|umm suqeim|jumeirah beach hotel|jumeirah al naseem|al qasr|mina a.salam|marsa al arab|al sufouh/i],
+  ['culture-6', /folk|folklore|heritage|traditional|harbiya|ayala|ayyala|dabke|eid al etihad|national day|cultural festival|emirati/i],
   ['dj-60', /beach|pool|day ?party|daytime|sunday|be beach|club \w* beach|cove|sunset/i],  // 4.12: impreza przy basenie, nie klub nocny
   ['italian-2', /beach|mare|\bsea\b|saadiyat|palm|lunch|aperitivo|workcation|pool/i],  // taras przy plaży w dzień – nie dla pubu/klubu golfowego (AI 29.11)
   ['nightlife-3', /beach|surf club|bar du port|\bbdp\b|sunset|sundown|pool|playa|barbossa|aloha/i],
@@ -850,7 +856,7 @@ const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
 // 2.12 przegląd: fajerwerki nad wieżowcami (nye-1, nye-3) dostawały kolacje sylwestrowe w Fudżajrze, RAK, Ajmanie i UAQ
-const SKYLINE_FILES = new Set(['nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
+const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
 // Zdjęcia wyłączone (pliki zostają do decyzji właściciela): AI narysowało inny budynek niż prawdziwy
 // – Etihad Arena ma pofalowaną, poziomo żłobkowaną fasadę, a nie kopułę ani „czaszę” (zgłoszenie 27.11.2026)
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
