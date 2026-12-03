@@ -502,3 +502,15 @@
 2026-12-03 | deal | 9b84cfcc-beed-4497-b2b3-5d3ac36148b0 | Turkish Night Buffet | src:status | The only listed date for this Turkish Night Buffet, 14 November, has already passed as of 3 December 2026. [strona: „Turkish Night Buffet Saturday, 14 NOVEMber – 7:00 PM”] | fixed
 2026-12-03 | deal | 5a555f0e-7ec0-42e0-ae1c-ff406b63bf03 | Business Lunch | src:price | Card lists 3-course AED 80 and 4-course AED 99; page gives AED 129 and AED 139 for the same lunch deal. [strona: „Enjoy a 3-course meal for AED 129 or a 4-course meal for AED 139.”] | fixed
 2026-12-03 | deal | e51e14c3-8edc-4c1c-9ea5-4d7afb8899b6 | Daycation Weekend | src:date | Card limits the deal to Saturday and Sunday, but the page says the pass runs daily, with weekday pricing too. [strona: „Daily from 10:00 until 18:00”] | false
+2026-12-03 | event | 8db1400d-91ed-4270-bc30-adb7f138cd75 | Sergey Orlov at Jafza One Convention Centre | start_time | Start time 19:00 contradicts the description, which lists shows at 18:00 and 22:00. | open
+2026-12-03 | event | 76b14223-71d1-4519-b61a-64a6946253c6 | Ladies Night at Bla Bla Bar | ladies_only | Ladies-only drinks offer is not marked ladies_only; the field is missing from the card. | open
+2026-12-03 | event | 654d2c0f-7ed6-4025-8f21-cf5f6d3a3de8 | Race Weekend Brunch Party | price_text | "SOFT — AED 349" contains a meaningless raw word; the price should read as a clear package price. | open
+2026-12-03 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | price_text | Festival is described as free, but price_text says From AED 95 and is_free is false. | open
+2026-12-03 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | kid_friendly | Description lists family games and workshops, yet kid_friendly is false. | open
+2026-12-03 | event | c816c8dd-07b9-42e8-96a5-9e9c758a80d5 | URBN Thursday Nights at Be Beach | description | Description says details are to be announced; no real information about the event. | open
+2026-12-03 | event | dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae | CamelPhat + Shimza + Darque at WHITE Abu Dhabi | start_time | Start time is 21:00 but the description says doors open at 22:00. | open
+2026-12-03 | event | a1ccff1b-55d8-4f92-a267-e6695aa5d20f | Monday Indoor Basketball | is_free | is_free is false, but price_text says it is free to join on Meetup. | open
+2026-12-03 | event | 4b2ce446-630e-4885-ae94-12c6e7111842 | Afrobeats Dance Class (Ladies) | is_free | Marked not free, but price_text says 'Free to join on Meetup'. Contradicts the price field. | open
+2026-12-03 | event | b6ae539d-569f-418a-8bb5-39cfe2ed10b6 | This Room | description | Refers to a ticketing platform listing ('listed as new on Platinumlist'), which is website text, not a reason to attend. | open
+2026-12-03 | deal | 433139cd-4394-4a97-a0b6-2903b9bf493f | High Tea | deal_type | Afternoon high tea is filed as 'lunch'; it should be a tea or afternoon-tea category. | open
+2026-12-03 | deal | 89589254-f45e-4c5a-9896-a4ad99c970d1 | Taco Tuesday Karaoke | ladies_only | Details and price_text describe a cheaper rate for ladies, but the card is not marked ladies_only. | open
