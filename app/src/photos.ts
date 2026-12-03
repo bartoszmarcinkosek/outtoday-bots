@@ -692,7 +692,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
 const CITY_ONLY = new Map<number, string>([
@@ -710,6 +710,7 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  ['dj-60', /beach|pool|day ?party|daytime|sunday|be beach|club \w* beach|cove|sunset/i],  // 4.12: impreza przy basenie, nie klub nocny
   ['italian-2', /beach|mare|\bsea\b|saadiyat|palm|lunch|aperitivo|workcation|pool/i],  // taras przy plaży w dzień – nie dla pubu/klubu golfowego (AI 29.11)
   ['nightlife-3', /beach|surf club|bar du port|\bbdp\b|sunset|sundown|pool|playa|barbossa|aloha/i],
   // 29.11 nowe z Canvy: kuchnie tylko przy swojej kuchni, ring tylko przy walkach, wieczorny brunch tylko wieczorem, sprzątanie plaży tylko przy akcjach eko
@@ -862,7 +863,7 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
 const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
 const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33']);
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
-const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2']);
+const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60']);
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -1507,7 +1508,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0f45d4b8-80be-44b1-a634-f107258a9f01', ['lm_p_abra_creek-1']],  // Creek Sightseeing Cruise – łódź na Creeku, nie mezze
   ['226c3c79-e324-45a2-b420-8bc81ff1854d', ['science_show-1']],  // Live Science Show (Tesla) – pokaz naukowy, nie taras Madinat
   ['a2bad64d-36fa-48e5-a745-8154fd7ed503', ['science_show-1']],  // Live Science Show in the 360° Hall
-  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['xmas-6']],  // Santa's Grotto at Wafi – choinka, nie świąteczne ciasto
+  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['santa-61', 'xmas-6']],  // Santa's Grotto at Wafi – choinka, nie świąteczne ciasto
   ['793f8cfa-b55e-4b32-9d8b-b149487fb225', ['painting-1']],  // Abstract Art of UAE – malowanie, nie dziecięce wycinanki
   ['8ff396b5-4f53-4b84-8d37-92ef686e236c', ['lm_yas_marina_circuit-3', 'lm_yas_marina_circuit-4']],  // Race Weekend Free Lounge – tor Yas Marina, nie prototyp
   ['cce87b2d-d9cc-4d94-a1e5-e6d0e614f250', ['lm_yas_marina_circuit-3', 'lm_yas_marina_circuit-4']],  // Race Weekend VIP Terrace at Ishtar
@@ -1674,7 +1675,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0038f5ea-505a-4dd4-bc93-969c96609560', ['lm_etihad_arena_in-1']],  // Disney's Encanto Live in Concert – wnętrze Etihad Arena (30.11 – karty z ikonką)
   ['9c097fec-dbe9-4ded-b6d5-710d58d5aabb', ['lm_etihad_arena_in-1']],  // Disney's The Lion King Live in Concert – wnętrze Etihad Arena (30.11 – karty z ikonką)
   ['a0240b60-9103-4c39-a83f-9611b91a33a8', ['lm_etihad_arena_in-1']],  // Disney's Frozen Live in Concert – wnętrze Etihad Arena (30.11 – karty z ikonką)
-  ['15b5ff43-250f-4e64-9f24-4af98acf299d', ['santa-4']],  // Santa's Secret Workshop – Mikołaj z dziećmi (30.11 – karty z ikonką)
+  ['15b5ff43-250f-4e64-9f24-4af98acf299d', ['santa-60', 'santa-4']],  // Santa's Secret Workshop – Mikołaj z dziećmi (30.11 – karty z ikonką)
   ['1672ace7-55e8-40f6-bcce-e45a3c5be3c7', ['science_show-1']],  // Tesla Science Show – dzieci i eksperyment (30.11 – karty z ikonką)
   ['3fb592c6-6302-4b8f-bfb2-5c9a81b40c02', ['festivals-2']],  // Chinese New Year – czerwone lampiony (30.11 – karty z ikonką)
   ['58e25761-3e1c-4460-97f8-c9939c6d9468', ['xmas-31']],  // Christmas at 261 Lawn & Terrace – świąteczny stół na dziedzińcu (30.11 – karty z ikonką)
