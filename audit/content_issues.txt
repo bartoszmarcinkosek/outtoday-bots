@@ -514,3 +514,8 @@
 2026-12-03 | event | b6ae539d-569f-418a-8bb5-39cfe2ed10b6 | This Room | description | Refers to a ticketing platform listing ('listed as new on Platinumlist'), which is website text, not a reason to attend. | open
 2026-12-03 | deal | 433139cd-4394-4a97-a0b6-2903b9bf493f | High Tea | deal_type | Afternoon high tea is filed as 'lunch'; it should be a tea or afternoon-tea category. | open
 2026-12-03 | deal | 89589254-f45e-4c5a-9896-a4ad99c970d1 | Taco Tuesday Karaoke | ladies_only | Details and price_text describe a cheaper rate for ladies, but the card is not marked ladies_only. | open
+2026-12-04 | deal | 4d429a6c-4b80-47ea-af24-c4b42f42c85c | Streets of Japan Brunch at Gohan | details | Ends with placeholder-style 'Book online via Delano Dubai' instead of a real booking reference or link. | open
+2026-12-04 | event | 8c9142dc-3708-4669-a54b-d3f75c3ffe92 | Why Do I Love Like This? | description | Women-only registration-based group session, not marked ladies_only; reads as a sign-up rather than a going-out event. | open
+2026-12-04 | event | 270e8f43-4ee8-4914-8280-4c0fd03607e9 | Valeron Music at Be Beach Dubai | description | Raw social media handle 'rayanwoodsmusic' left in the text instead of the performer's name. | open
+2026-12-04 | event | 594dd642-c9be-4273-a37e-6484121c32ca | The Comedy Lab by Mad Cat Comedy | category | Stand-up comedy night is filed under music; it belongs in the comedy-related category, not music. | open
+2026-12-04 | event | 82059491-b2c1-4e13-b393-35cc883fa0b8 | TIMBATOMA Friday Latin Party | is_free | is_free is false, but price_text says free to join on Meetup. | open
