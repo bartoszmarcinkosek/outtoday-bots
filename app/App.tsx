@@ -8,7 +8,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   ActivityIndicator, Alert, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
-import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
 import { reportError } from './src/errors';
 import { photoFor } from './src/photos';
@@ -167,6 +167,7 @@ function Main({ fresh }: { fresh: boolean }) {
   const [showSearch, setShowSearch] = useState(false);
   const [showNew, setShowNew] = useState(false);
   const [prevVisit, setPrevVisit] = useState<number | null>(null);
+  const insetsBottom = useSafeAreaInsets().bottom;
   const [showFavs, setShowFavs] = useState(false);
   const [showSuggest, setShowSuggest] = useState(false);
   const [showAbout, setShowAbout] = useState(false);
@@ -828,7 +829,8 @@ function Main({ fresh }: { fresh: boolean }) {
         </>
       )}
 
-      <SafeAreaView edges={['bottom']} style={styles.tabWrap}>
+      {/* 3.12 (Bartosz): pasek niżej – tylko część dolnego marginesu systemowego */}
+      <View style={[styles.tabWrap, { paddingBottom: Math.max(insetsBottom - 22, 6) }]}>
         <View style={styles.tabBar}>
         {/* 2.12 (Bartosz): Events · Places · [logo = strona główna, na środku] · Deals · Favourites */}
         {(['events', 'places', 'today', 'deals', 'favs'] as const).map((k) => {
@@ -865,7 +867,7 @@ function Main({ fresh }: { fresh: boolean }) {
           );
         })}
         </View>
-      </SafeAreaView>
+      </View>
 
       <LocationSheet visible={showWhere} onClose={() => setShowWhere(false)} city={city} zones={zones} extra={extra} radius={radius} available={available} counts={cityCounts} onChange={changeWhere} me={me} />
       <CalendarSheet visible={showCal} onClose={() => setShowCal(false)} selected={isDate ? day : null} onPick={setDay} />
@@ -1342,7 +1344,7 @@ const styles = StyleSheet.create({
   activeCat: { color: colors.muted, fontSize: 13, paddingHorizontal: 16, marginBottom: 6 },
   list: { paddingHorizontal: 16, paddingBottom: 110, paddingTop: 4 },
   // 3.12 (Bartosz): pływający pasek w kształcie kapsuły (jak w nowoczesnych apkach biletowych)
-  tabWrap: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 12, paddingBottom: 6 },
+  tabWrap: { position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 12 },
   tabBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(30,40,70,0.94)', borderRadius: 34, borderWidth: 1, borderColor: 'rgba(255,255,255,0.10)', paddingHorizontal: 6, paddingVertical: 6,
     shadowColor: '#000', shadowOpacity: 0.35, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 12 },
   tabBtn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 6, borderRadius: 26 },
