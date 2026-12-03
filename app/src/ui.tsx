@@ -37,7 +37,7 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
   // zdjęcie z internetu (Unsplash) bez sieci → ikonka zamiast pustego pola
   const [failed, setFailed] = useState(false);
   useEffect(() => setFailed(false), [props.photo]);
-  const meta = [item.where, item.km != null ? `~${Math.max(1, Math.round(item.km))} km` : null].filter(Boolean).join(' · ');
+  const meta = [item.where, item.km != null && item.km <= 400 ? `~${Math.max(1, Math.round(item.km))} km` : null  /* 3.12: z Polski ~4173 km nic nie mówi */].filter(Boolean).join(' · ');
   return (
     <Pressable onPress={props.onPress} style={[styles.card, { backgroundColor: c.card }]}>
       {props.photo && !failed ? (

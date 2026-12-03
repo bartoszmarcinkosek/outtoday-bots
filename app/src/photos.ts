@@ -1756,6 +1756,11 @@ export function tilePhoto(catKey: string, taken: Set<number>): number | null {
   return f;
 }
 
+// pule, w których każde zdjęcie pasuje do każdego wpisu kategorii (galeria, koncert, jedzenie, nocne życie, festyn)
+const SAFE_POOLS: Record<string, string[]> = {
+  culture: ['culture', 'artfair'], music: ['concert'], food: ['food', 'dinner'], nightlife: ['nightlife'], festivals: ['festivals'],
+};
+
 export function photoForUnique(item: Item, used: Map<string, number>, taken: Set<number>): number | null {
   const had = used.get(item.key);
   if (had !== undefined) return had;
@@ -1770,9 +1775,7 @@ export function photoForUnique(item: Item, used: Map<string, number>, taken: Set
     const t = `${item.title} ${(item as any).rawTitle ?? ''}`;
     // 3.12 (Julka): dwa takie same zdjęcia obok siebie nie mogą być – bezpieczne ogólne pule dla kategorii,
     // w których każde zdjęcie z puli pasuje (galeria, koncert, jedzenie, nocne życie, festyn). Inne kategorie – bez zamienników.
-    const SAFE: Record<string, string[]> = {
-      culture: ['culture', 'artfair'], music: ['concert'], food: ['food', 'dinner'], nightlife: ['nightlife'], festivals: ['festivals'],
-    };
+    const SAFE = SAFE_POOLS;
     const alt = /eid al etihad|national day|union day|\b55\b/i.test(t) ? ['festivals-1', 'festivals-2', 'festivals-3', 'fireworks-1'] : [];
     const fam = (SAFE[String((item as any).catKey ?? '')] ?? []).flatMap((k) => [...(PHOTO_FILES[k] ?? [])]);
     const more = [...alt.flatMap((nm) => typeFiles(nm)), ...fam].filter((x) => !taken.has(x));
@@ -1788,5 +1791,10 @@ export function photoFor(item: Item, avoid?: number | null): number | null {
   if (!p.length) return null;
   let i = hash(item.key) % p.length;
   if (p.length > 1 && p[i] === avoid) i = (i + 1) % p.length;
+  if (p[i] === avoid && avoid != null) {
+    // 3.12 (Bartosz): na listach dwa takie same zdjęcia pod sobą – zamiennik z bezpiecznej puli kategorii
+    const fam = (SAFE_POOLS[String((item as any).catKey ?? '')] ?? []).flatMap((k) => [...(PHOTO_FILES[k] ?? [])]).filter((x) => x !== avoid);
+    if (fam.length) return fam[hash(item.key) % fam.length];
+  }
   return p[i];
 }
