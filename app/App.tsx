@@ -1181,7 +1181,8 @@ function TodayScreen(props: {
         {carousel('For you', forYou.map(props.recCard), BIG_W + 14)}
       </View>
     ),
-    tonight.length ? rows('Also on today', onToday, () => props.jump({ tab: 'events', day: 'today' })) : section('On today', onToday, 5, () => props.jump({ tab: 'events', day: 'today' })),
+    // 3.12.2026 (Bartosz): bez „Also on today” – zostają Tonight i For you; „On today” tylko, gdy wieczorem nic już nie ma.
+    tonight.length ? null : section('On today', onToday, 5, () => props.jump({ tab: 'events', day: 'today' })),
     catTiles,
     section('This weekend', byInterest(weekend), 5, () => props.jump({ tab: 'events', day: 'weekend' })),
     rows('Free today', freeToday, () => props.jump({ tab: 'events', day: 'today', free: true })),
