@@ -1,0 +1,53 @@
+{
+ "note": "Tester B 4.12.2026: 140 ofert (ladies nights, happy hours, kolacje, roasty). Coworking w lobby jako lunch (Dine & Deliver Pass) odrzucony; miejsca sklejone/podwójne (McGettigan's Souk Madinat ×2, LPM Abu Dhabi); typy ofert (Moules Frites, Arabic Night buffet, Asian Theme Night → dinner). Zdjęcia: stek z panoramą przy Feast for Two (Fudżajra), Journey To The Orient, Got the Schnitz, Wine and Cheese; Burj Khalifa przy Industry Night w Abu Zabi; Burj Al Arab przy Arabic Night w Al Barsha – naprawione regułami z połowy A. Alaypayuthey z Platinumlist to duplikat karty 4982aa3d (wykryty przez QA po poprawce tytułu) → odrzucony.",
+ "update_event_ids": [],
+ "reject_event_ids": [
+  "d3aa07e5-a44f-4fe6-8771-6817fef9a769"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "ab4bf879-76c3-4148-9e7d-71a8942e448f",
+   "set": {
+    "venue": "McGettigan's Souk Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "e51e0353-0cb0-4491-b343-775bda275354",
+   "set": {
+    "venue": "McGettigan's Souk Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "b9a428e6-7609-4013-a0ad-9274507404cf",
+   "set": {
+    "venue": "LPM Restaurant & Bar, The Galleria Al Maryah Island"
+   }
+  },
+  {
+   "id": "b5a23c3f-ba61-4e83-81ff-135b1b3738df",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "f21c346d-59ac-42e6-bb85-9c4372ede138",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "e65f6a6d-dbf0-4b36-94fa-00bccfeb0b80",
+   "set": {
+    "deal_type": "dinner"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "b152f224-7395-4120-91f5-5fbd50ca18a8"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
