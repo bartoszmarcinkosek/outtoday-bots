@@ -1,0 +1,42 @@
+name: GPT images (płatne, ręcznie)
+# Zdjęcia z API OpenAI (GPT Image) z photos/lista_gpt.txt. PŁATNE – uruchamiać tylko po zgodzie właściciela.
+# Wynik: artefakt "gpt-photos" (PNG). Do apki trafiają dopiero po obejrzeniu (photos/apply.py).
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Ile zdjęć (max 200)"
+        default: "10"
+      quality:
+        description: "low / medium / high"
+        default: "high"
+      model:
+        description: "Model OpenAI"
+        default: "gpt-image-2.5-flare"
+      only:
+        description: "Tylko te nazwy (po przecinku), opcjonalnie"
+        default: ""
+permissions:
+  contents: read
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+          QUALITY: ${{ inputs.quality }}
+          MODEL: ${{ inputs.model }}
+          ONLY: ${{ inputs.only }}
+          OUT: gpt_out
+        run: python3 photos/gpt_gen.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gpt-photos
+          path: gpt_out/
+          if-no-files-found: ignore
+          retention-days: 14
