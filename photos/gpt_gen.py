@@ -41,6 +41,8 @@ for name, prompt in todo:
     text = prompt if prompt.lower().startswith("photorealistic") else "Photorealistic photo of " + prompt
     if "no text" not in text:
         text += SUFFIX
+    if "Burj" not in text:
+        text += ", no Burj Khalifa, no recognisable landmarks or skylines, no visible children's faces"
     body = json.dumps({"model": MODEL, "prompt": text, "size": "1024x1536", "quality": QUALITY, "n": 1}).encode()
     req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=body,
                                  headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})

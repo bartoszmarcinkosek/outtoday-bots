@@ -19,3 +19,88 @@ ladies_night-40 | Photorealistic photo of three women in their thirties toasting
 brunch-40 | Photorealistic photo of a lavish Friday brunch buffet in a Dubai hotel: seafood station with oysters and prawns, carving station, glasses of bubbly, guests in the background, bright and lively, natural colours, candid documentary photography, no text, no logos
 running-40 | Photorealistic photo of a group of adult runners with race bibs running along a beach promenade at sunrise, palm trees, sea on the side, motion and energy, natural colours, candid documentary photography, no text, no logos
 comedy-40 | Photorealistic photo of a stand-up comedian with a microphone on a small stage under a single spotlight, brick wall behind, audience silhouettes laughing in the foreground, natural colours, candid documentary photography, no text, no logos
+golf-50 | Photorealistic photo of a golfer putting on a manicured green at a desert golf course in the UAE, sand dunes and palm trees around, warm late-afternoon light
+golf-51 | Photorealistic photo of two friends walking down a golf fairway pulling golf trolleys, palm-lined course, clear blue sky, relaxed morning atmosphere
+golf-52 | Photorealistic photo of close-up of a golf ball on a tee with a driver behind it, blurred green fairway and palms in the background, morning sun
+golf_kids-50 | Photorealistic photo of a junior golf lesson on a sunny practice green, coach showing a young player how to hold a putter, child seen from behind, no child's face visible
+roast-50 | Photorealistic photo of a carvery station with a whole roast beef joint being sliced by a chef, roast potatoes and Yorkshire puddings in trays, British gastropub
+roast-51 | Photorealistic photo of a family-style Sunday roast spread on a wooden table: roast chicken, roast lamb, vegetables, gravy jugs, hands passing dishes, cosy pub
+exhibition-50 | Photorealistic photo of a large modern art installation of hanging fabric in a bright white gallery hall, a few adult visitors walking through, soft daylight
+exhibition-51 | Photorealistic photo of a museum gallery with ancient artefacts in glass cases under spotlights, an adult visitor reading a label, calm atmosphere
+exhibition-52 | Photorealistic photo of an immersive digital art room with colourful projections on walls and floor, silhouettes of adult visitors
+nationalday-50 | Photorealistic photo of a UAE National Day street celebration in daylight, people waving small UAE flags, green white red and black decorations, festive crowd seen from behind
+nationalday-51 | Photorealistic photo of traditional Emirati men performing the Ayyala dance with bamboo canes at a heritage festival, sunny day, crowd watching
+dj-50 | Photorealistic photo of a rooftop sunset party with a DJ at decks, adults dancing with drinks, warm orange sky, city lights starting to glow
+dj-51 | Photorealistic photo of a beach club party at dusk, DJ booth on the sand, adults dancing barefoot, string lights and palm trees
+nye-50 | Photorealistic photo of a New Year's Eve gala dinner in a hotel ballroom, tables with gold decorations and champagne glasses, confetti in the air, adults celebrating
+nye-51 | Photorealistic photo of a crowd of adults on a rooftop at midnight raising glasses as fireworks burst over the sea, seen from behind
+nye-52 | Photorealistic photo of a New Year's Eve beach party with fireworks over the water, people with sparklers on the sand, seen from behind
+painting-50 | Photorealistic photo of an adult painting class in a bright studio, people at easels painting colourful canvases, palettes and brushes, relaxed atmosphere
+painting-51 | Photorealistic photo of close-up of hands painting a watercolour landscape on paper at a workshop table, paints and water jars around
+kids_indoor-50 | Photorealistic photo of a colourful indoor soft play area with slides, ball pit and climbing frames, bright lighting, no visible children's faces
+kids_indoor-51 | Photorealistic photo of an indoor trampoline park with neon lights and padded trampolines, kids jumping seen from behind or far away, no visible faces
+expo-50 | Photorealistic photo of a busy trade exhibition hall with modern booths, screens and visitors in business attire walking the aisles
+expo-51 | Photorealistic photo of a consumer expo with stands displaying products, visitors browsing, bright convention centre lighting
+heritage-50 | Photorealistic photo of a traditional Emirati heritage village with mud-brick houses and a wind tower, palm fronds, afternoon sunlight, a few visitors
+heritage-51 | Photorealistic photo of an old stone fort courtyard in the UAE with wooden doors and cannons, golden-hour light, a few visitors seen from behind
+talk-50 | Photorealistic photo of a speaker on stage giving a talk with a large screen behind, audience seated in rows seen from behind, modern auditorium
+talk-51 | Photorealistic photo of a small panel discussion with four people in armchairs on a stage, microphones, attentive audience, warm lighting
+xmas-50 | Photorealistic photo of a festive Christmas market at night with wooden chalets, fairy lights, a tall decorated tree, adults browsing stalls with mulled drinks
+xmas-51 | Photorealistic photo of a festive Christmas brunch table in a hotel with roast turkey, decorations, crackers and glasses of bubbly, warm light
+xmas-52 | Photorealistic photo of a Christmas tree lighting ceremony in a hotel lobby, tall tree glowing with lights, guests watching from behind
+xmas-53 | Photorealistic photo of a carol choir in red and white singing by a Christmas tree in a mall atrium, shoppers watching
+brunch-50 | Photorealistic photo of a sunny poolside brunch with a table of sharing plates, avocado toast, pastries, fresh juices and bubbly, friends' hands reaching for food
+brunch-51 | Photorealistic photo of a lively evening brunch at a restaurant with live band, tables of adults toasting, festive lighting
+brunch-52 | Photorealistic photo of a Mediterranean brunch spread of mezze, grilled seafood, burrata and salads on a long table, sea view terrace
+brunch-53 | Photorealistic photo of an Asian brunch with dim sum baskets, sushi platters and noodle bowls on a table, modern restaurant
+comedy-50 | Photorealistic photo of a comedy club audience laughing, seen from the side, stage lights in the background, drinks on small tables
+comedy-51 | Photorealistic photo of a comedian performing on a stage with a neon-lit backdrop, microphone stand, audience silhouettes
+day_pass-50 | Photorealistic photo of a beach club with white sunbeds and umbrellas on golden sand, turquoise sea, a few adults relaxing, sunny day
+day_pass-51 | Photorealistic photo of an infinity pool overlooking the sea at a resort, sun loungers, palm trees, a couple swimming seen from behind
+day_pass-52 | Photorealistic photo of a rooftop pool with cabanas and sun loungers, adults relaxing with drinks, clear blue sky
+ladies_night-50 | Photorealistic photo of a group of women friends sharing cocktails and sharing plates at a restaurant table, laughing, warm evening light, hands and glasses in focus
+ladies_night-51 | Photorealistic photo of colourful cocktails lined up on a bar counter being poured by a bartender, pink neon light, ladies' night atmosphere
+ladies_night-52 | Photorealistic photo of women dancing on a terrace at night with string lights and a DJ in the background, festive mood, seen from behind
+happy_hour-50 | Photorealistic photo of a sports bar happy hour with pints of beer and wings on the table, screens in the background, friends cheering
+happy_hour-51 | Photorealistic photo of a waterfront bar terrace at golden hour, glasses of wine and spritzes, marina boats blurred behind
+happy_hour-52 | Photorealistic photo of a bartender pouring a cocktail into a coupe glass, bar shelves with bottles behind, warm moody lighting
+concert-50 | Photorealistic photo of a large outdoor concert at night, crowd with hands raised, stage with bright lights and smoke, seen from the crowd
+concert-51 | Photorealistic photo of an indoor arena concert with a band on stage under colourful lights, audience silhouettes in the foreground
+concert-52 | Photorealistic photo of a small jazz trio playing in an intimate lounge, double bass, piano and saxophone, warm amber light
+lunch-50 | Photorealistic photo of a business lunch set menu: elegant starter, main course and dessert on a white tablecloth, bright restaurant with large windows
+lunch-51 | Photorealistic photo of a casual lunch of grilled fish, salad and lemonade on a terrace table by the sea, midday sun
+theatre-50 | Photorealistic photo of a ballet performance on stage with dancers in white costumes, dramatic stage lighting, audience heads in silhouette
+theatre-51 | Photorealistic photo of an opera house interior with red seats and gold balconies, audience taking seats before a show, warm lights
+running-50 | Photorealistic photo of a night run with runners wearing headlamps and glow sticks on a lit-up road, city lights blurred
+running-51 | Photorealistic photo of a trail run in rocky desert mountains with adult runners on a dusty path, morning light
+night_out-50 | Photorealistic photo of a speakeasy cocktail bar with dim lighting, leather seats, bartender shaking a cocktail, adults chatting
+night_out-51 | Photorealistic photo of a lively restaurant at night with diners, open kitchen flames, warm lighting, buzzing atmosphere
+night_out-52 | Photorealistic photo of a rooftop terrace bar at night with fire pits, lounge sofas and adults chatting, glittering skyline blurred far away
+workshop-50 | Photorealistic photo of a pottery workshop with adults shaping clay on pottery wheels, aprons, natural light from big windows
+workshop-51 | Photorealistic photo of a candle-making workshop table with jars, wax, dried flowers and essential oils, hands pouring wax
+yoga-50 | Photorealistic photo of an outdoor yoga class on a beach at sunrise, adults on mats in a pose, calm sea behind
+yoga-51 | Photorealistic photo of a rooftop yoga session at sunset with adults on mats, plants around, soft golden light
+waterpark-50 | Photorealistic photo of a big water park with colourful slides and a wave pool, people having fun, bright sunny day, no close-up faces
+dinner-50 | Photorealistic photo of a romantic beachfront dinner table set with candles and lanterns on the sand at dusk, sea in the background
+dinner-51 | Photorealistic photo of a lively Arabic dinner spread with grilled meats, mezze, flatbread and dates on a long table, lanterns
+parks-50 | Photorealistic photo of a green city park with walking paths, palm trees and lawns, families picnicking in the distance, late afternoon light
+parks-51 | Photorealistic photo of a lake in a park with people on paddle boats, fountain and palm trees, sunny weekend
+horseriding-50 | Photorealistic photo of horse riding on a desert trail at sunset, riders seen from behind, golden dunes
+kids-50 | Photorealistic photo of a family fun day with bouncy castles and games stalls on a lawn, colourful balloons, kids seen from behind or far away, no visible faces
+kids-51 | Photorealistic photo of a children's craft activity table with paper, glue, colourful pompoms and crayons, small hands working, no faces
+afternoon_tea-50 | Photorealistic photo of an elegant afternoon tea stand with finger sandwiches, scones, macarons and pastries, teapot and cups, hotel lounge
+afternoon_tea-51 | Photorealistic photo of afternoon tea on a garden terrace with flowers, three-tier stand, porcelain cups, soft daylight
+market-50 | Photorealistic photo of a weekend farmers market with fresh produce stalls, baskets of fruit and vegetables, shoppers browsing, sunny day
+market-51 | Photorealistic photo of a night market with food stalls, string lights and steam rising from grills, people queuing
+beaches-50 | Photorealistic photo of a calm public beach with turquoise water, white sand, a lifeguard tower and a few swimmers, sunny morning
+beaches-51 | Photorealistic photo of a beach at sunset with people walking along the shoreline, palm trees silhouetted, soft orange sky
+desert-50 | Photorealistic photo of a desert safari camp at night with Bedouin tents, lanterns, carpets and a campfire, adults relaxing
+desert-51 | Photorealistic photo of 4x4 vehicles driving over golden sand dunes, dust spraying, late afternoon sun
+family-50 | Photorealistic photo of a family walking together along a waterfront promenade, seen from behind, parents and kids holding hands, palm trees, sunny evening
+family-51 | Photorealistic photo of a family picnic on a blanket in a park with a basket of food, seen from a distance, no visible children's faces
+cinema-50 | Photorealistic photo of an outdoor cinema with bean bags on grass facing a big screen under the stars, audience seen from behind
+cinema-51 | Photorealistic photo of a luxury cinema hall with recliner seats and a big screen glowing, audience silhouettes
+food-50 | Photorealistic photo of a street food festival with rows of food trucks, people holding plates of food, string lights, evening
+food-51 | Photorealistic photo of a table of shared plates: burgers, tacos, fries and dips, friends' hands reaching, casual restaurant
+sport-50 | Photorealistic photo of a padel tennis match on a blue court under floodlights, players mid-rally, evening
+sport-51 | Photorealistic photo of a five-a-side football game on an artificial pitch at night, adult players, floodlights
