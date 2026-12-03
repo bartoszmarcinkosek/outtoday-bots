@@ -39,6 +39,62 @@ DATE_HINT = re.compile(r"\b\d{1,2}(st|nd|rd|th)?\s*(-|–|to|&)?\s*(\d{1,2}(st|n
                        r"\.?\s+\d{1,2}(st|nd|rd|th)?\b|\b\d{1,2}[./]\d{1,2}([./]\d{2,4})?\b|\btonight\b|\btomorrow\b|this (weekend|friday|saturday|sunday)", re.I)
 RECUR = re.compile(r"\bevery\b|\bweekly\b|\bdaily\b|\beach\b|\b(mon|tues|wednes|thurs|fri|satur|sun)days\b|all week|7 days", re.I)
 
+# 4.12.2026 (Bartosz: „tak”): daty po arabsku też liczą się jako data w opisie
+AR_DATE = re.compile(r"يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر|"
+                     r"الاثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت|الأحد|[٠-٩]{1,2}\s*/\s*[٠-٩]{1,2}")
+
+# --- 4.12.2026 (decyzja Bartosza „tak”): CZYTANIE PLAKATÓW ---
+# Konta (urzędy, hotele, organizatorzy) podają datę, godzinę i miejsce na GRAFICE, a pod postem piszą „Join us!” albo po arabsku.
+# Gdy opis nie ma daty, AI (ten sam model, z obrazem) przepisuje tekst z plakatu; przepisany tekst dokleja się do opisu
+# i idzie dalej zwykłą drogą (cytaty sprawdzane są wobec opisu + tekstu z plakatu). Limit: MAX_POSTERS obrazków na przebieg
+# (~0,003–0,004 USD za obrazek, ok. 0,40 USD na noc).
+MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "120"))
+POSTER_PROMPT = ("Transcribe ALL text visible on this Instagram image exactly as written, line by line (titles, dates, times, "
+                 "venue, prices, phone numbers). For every Arabic line, write the Arabic text and then an English translation "
+                 "in square brackets, keeping numbers and dates exact. Do not add anything that is not on the image. "
+                 "If the image has no readable text, answer NO TEXT.")
+
+
+def poster_url(p: dict) -> str | None:
+    t = p.get("media_type")
+    if t == "IMAGE":
+        return p.get("media_url")
+    if t == "VIDEO":
+        return p.get("thumbnail_url")
+    if t == "CAROUSEL_ALBUM":
+        for ch in ((p.get("children") or {}).get("data") or []):
+            if ch.get("media_type") == "IMAGE" and ch.get("media_url"):
+                return ch["media_url"]
+    return None
+
+
+def read_poster(client, url: str, usage: dict) -> str:
+    import base64
+    try:
+        r = requests.get(url, timeout=30)
+        if r.status_code != 200 or len(r.content) < 2000:
+            return ""
+        mt = (r.headers.get("content-type") or "image/jpeg").split(";")[0]
+        if mt not in ("image/jpeg", "image/png", "image/webp", "image/gif"):
+            mt = "image/jpeg"
+        resp = client.messages.create(model=R.MODEL, max_tokens=900, messages=[{"role": "user", "content": [
+            {"type": "image", "source": {"type": "base64", "media_type": mt, "data": base64.b64encode(r.content).decode()}},
+            {"type": "text", "text": POSTER_PROMPT}]}])
+    except Exception as e:
+        print(f"   [plakat] błąd: {type(e).__name__}: {str(e)[:120]}")
+        return ""
+    usage["input"] += resp.usage.input_tokens
+    usage["output"] += resp.usage.output_tokens
+    usage["calls"] += 1
+    usage["posters"] = usage.get("posters", 0) + 1
+    try:
+        R.cachefix.add_cost(resp.usage.input_tokens, resp.usage.output_tokens)
+    except Exception:
+        pass
+    txt = "".join(b.text for b in resp.content if getattr(b, "type", "") == "text").strip()
+    return "" if not txt or txt.upper().startswith("NO TEXT") else txt
+
+
 OFFER_HINT = re.compile(r"brunch|happy hour|ladies|business lunch|set menu|breakfast|day pass|pool pass|beach pass|staycation|"
                         r"quiz|unlimited|free.?flow|\bdeal\b|offer|aed|dhs", re.I)
 
@@ -57,7 +113,7 @@ _waited: dict = {}
 
 def recent_posts(tok: str, ig: str, username: str) -> tuple[dict | None, str]:
     fields = (f"business_discovery.username({username})"
-              f"{{username,name,followers_count,media.limit({POSTS_PER_ACCOUNT}){{caption,timestamp,permalink}}}}")
+              f"{{username,name,followers_count,media.limit({POSTS_PER_ACCOUNT}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}")
     for attempt in range(3):
         try:
             r = requests.get(f"{G}/{ig}", params={"fields": fields, "access_token": tok}, timeout=40).json()
@@ -176,6 +232,11 @@ def main() -> int:
             if not a.dry_run:
                 db.upsert("bot_pages", {"url": url, "content_hash": h, "last_fetched_at": now_iso, "last_status": "instagram"}, "url")
             seen.add(url)
+            if not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
+                img = poster_url(p)
+                ptxt = read_poster(client, img, usage) if img else ""
+                if ptxt:
+                    cap = (cap + "\n\nText on the post's image (poster):\n" + ptxt).strip()
             if len(cap) < 40:
                 continue
             text = f"Instagram post by @{u} ({name}), posted on {posted.isoformat()}.\n\n{cap}"
@@ -286,6 +347,7 @@ def main() -> int:
             print(f"- @{u}: {e}")
     c = usage["input"] / 1e6 * 1.0 + usage["output"] / 1e6 * 5.0 + H.cost(usage_h)
     print(f"\nKonta: {len(accounts)}. Nowe eventy (do zatwierdzenia): {added}. Nowe oferty (do zatwierdzenia): {deals_added}. AI: {usage['calls']} wywołań, koszt ok. ${c:.2f}"
+          + f", plakaty przeczytane: {usage.get('posters', 0)}"
           + (" [próba – nic nie zapisano]" if a.dry_run else ""))
     return 0
 
