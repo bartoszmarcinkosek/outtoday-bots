@@ -17,6 +17,7 @@ const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
+  'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
