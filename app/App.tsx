@@ -1174,15 +1174,15 @@ function TodayScreen(props: {
   })();
 
   const blocks = [
-    section('Tonight', tonight, 5, () => props.jump({ tab: 'events', day: 'today' })),
+    // 3.12.2026 (Bartosz): „Today” zamiast „Tonight” – najważniejsze dzisiejsze wydarzenia (duże, zaraz się zaczynające, potem trwające).
+    section('Today', ranked, 5, () => props.jump({ tab: 'events', day: 'today' })),
     forYou.length < 3 ? null : (
       <View key="For you" style={{ marginBottom: 26 }}>
         {head('For you', forYou.length)}
         {carousel('For you', forYou.map(props.recCard), BIG_W + 14)}
       </View>
     ),
-    // 3.12.2026 (Bartosz): bez „Also on today” – zostają Tonight i For you; „On today” tylko, gdy wieczorem nic już nie ma.
-    tonight.length ? null : section('On today', onToday, 5, () => props.jump({ tab: 'events', day: 'today' })),
+
     catTiles,
     section('This weekend', byInterest(weekend), 5, () => props.jump({ tab: 'events', day: 'weekend' })),
     rows('Free today', freeToday, () => props.jump({ tab: 'events', day: 'today', free: true })),
