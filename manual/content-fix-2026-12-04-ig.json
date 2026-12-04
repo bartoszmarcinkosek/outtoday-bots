@@ -1,0 +1,162 @@
+{
+ "note": "Start times taken from the organisers' own Instagram posts (owner decision 4.12.2026)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "4c75ec1d-ec26-4656-b275-bc72a2883480",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "63898411-9bc9-49c2-9234-f2c085d656ed",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "91ec8111-7c43-426b-97b1-2af4e2422d2a",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da335667-a5c6-4647-b5d9-563491c095ea",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c097868-f644-4957-af0d-e5af1a0b3a4d",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d1dcdcfc-2883-448e-a565-9fc463d1781d",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "266bb84f-eab3-4ab1-9658-4e29db9e7e89",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "29140c6b-624d-4064-9f84-fd0099d32b4c",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f52f38f-a9e5-43fc-ad0d-74f6894234fe",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "905fb095-a18a-45c8-a823-efc501a4884b",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "58e25761-3e1c-4460-97f8-c9939c6d9468",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9491657f-03cc-43ce-a8d3-22a4f182f38f",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5223ae9e-2f33-4690-b5f0-5b914d26a77a",
+   "set": {
+    "start_time": "20:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86966878-614a-4944-a1ca-4724d34c3aaf",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "01:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a635e999-b53f-440e-a807-00b0d42e8d5f",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb560e14-5b94-41ed-bc68-042cb876aa92",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eee90aad-142d-4877-b752-60e188fe3ba9",
+   "set": {
+    "start_time": "18:30",
+    "end_time": "20:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c470df6-8626-408f-99bc-2ee1300d6bb0",
+   "set": {
+    "start_time": "18:30",
+    "end_time": "22:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d8031281-bf45-4036-a0aa-f3b16f4a3da7",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fba4982-d78f-4542-92ba-3e1d507a6d6f",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "18:00"
+   }
+  }
+ ]
+}
