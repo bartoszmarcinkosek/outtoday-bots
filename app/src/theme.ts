@@ -1,4 +1,5 @@
 // Ciemny motyw: granatowe tło, karty w przygaszonych kolorach kategorii.
+// 4.12 Bartosz: w każdej zakładce kategorie mają wyraźnie różne kolory (odstęp odcienia ≥ ~25°)
 export const colors = {
   bg: '#0D1B33',
   surface: '#132544',
@@ -28,8 +29,8 @@ export const categories: Record<string, CategoryStyle> = {
   sport: { label: 'Sport', card: '#0F5A44', title: '#E6FBF3', sub: '#A8E8D0', accent: '#8FE3C3' },
   food: { label: 'Food', card: '#7A2327', title: '#FFECEC', sub: '#FFC4C6', accent: '#FFB3B6' },
   festivals: { label: 'Festivals', card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
-  nightlife: { label: 'Nightlife', card: '#5A1E86', title: '#F6EBFF', sub: '#DDBFFF', accent: '#D2ABFF' },
-  classes: { label: 'Classes', card: '#6B4A00', title: '#FFF6E0', sub: '#FFE2A6', accent: '#FFD98A' },
+  nightlife: { label: 'Nightlife', card: '#6E1F7A', title: '#FCEBFF', sub: '#EBC0F5', accent: '#E2A8F0' },
+  classes: { label: 'Classes', card: '#6B5A00', title: '#FFF8DC', sub: '#F0E2A0', accent: '#E8D47A' },
   nature: { label: 'Outdoors', card: '#3A5F0E', title: '#F0FADF', sub: '#CDEBA0', accent: '#BFE38A' },
   community: { label: 'Community', card: '#7A3A0C', title: '#FFF0E5', sub: '#FFCFAD', accent: '#FFBE94' },
   // Places
@@ -38,12 +39,12 @@ export const categories: Record<string, CategoryStyle> = {
   museums: { label: 'Museums', card: '#1C3A7A', title: '#EAF1FF', sub: '#B7CEFF', accent: '#A9C6FF' },
   attractions: { label: 'Attractions', card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
   active: { label: 'Active', card: '#0F5A44', title: '#E6FBF3', sub: '#A8E8D0', accent: '#8FE3C3' },
-  kids: { label: 'Kids', card: '#6B4A00', title: '#FFF6E0', sub: '#FFE2A6', accent: '#FFD98A' },
+  kids: { label: 'Kids', card: '#6B5A00', title: '#FFF8DC', sub: '#F0E2A0', accent: '#E8D47A' },
   markets: { label: 'Shopping', card: '#7A3A0C', title: '#FFF0E5', sub: '#FFCFAD', accent: '#FFBE94' },
-  studios: { label: 'Studios', card: '#5A1E86', title: '#F6EBFF', sub: '#DDBFFF', accent: '#D2ABFF' },
+  studios: { label: 'Studios', card: '#6E1F7A', title: '#FCEBFF', sub: '#EBC0F5', accent: '#E2A8F0' },
   daytrips: { label: 'Day Trips', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
   // Stare klucze: zostają, żeby apka działała także przed uruchomieniem 05_categories.sql.
-  family: { label: 'Family', card: '#6B4A00', title: '#FFF6E0', sub: '#FFE2A6', accent: '#FFD98A' },
+  family: { label: 'Family', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
   festival: { label: 'Festivals', card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
   market: { label: 'Markets', card: '#0B5F68', title: '#E3FAFC', sub: '#A5E6EC', accent: '#8FDEE6' },
   business: { label: 'Business', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
@@ -53,14 +54,14 @@ export const categories: Record<string, CategoryStyle> = {
 export const dealTypes: Record<string, CategoryStyle> = {
   day_pass: { label: 'Day pass', card: '#0B5F68', title: '#E3FAFC', sub: '#A5E6EC', accent: '#8FDEE6' },
   ladies_night: { label: "Ladies' night", card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
-  brunch: { label: 'Brunch', card: '#6B4A00', title: '#FFF6E0', sub: '#FFE2A6', accent: '#FFD98A' },
+  brunch: { label: 'Brunch', card: '#6B5A00', title: '#FFF8DC', sub: '#F0E2A0', accent: '#E8D47A' },
   happy_hour: { label: 'Happy hour', card: '#7A3A0C', title: '#FFF0E5', sub: '#FFCFAD', accent: '#FFBE94' },
-  night_out: { label: 'Night out', card: '#5A1E86', title: '#F6EBFF', sub: '#DDBFFF', accent: '#D2ABFF' },
+  night_out: { label: 'Night out', card: '#6E1F7A', title: '#FCEBFF', sub: '#EBC0F5', accent: '#E2A8F0' },
   lunch: { label: 'Lunch', card: '#0F5A44', title: '#E6FBF3', sub: '#A8E8D0', accent: '#8FE3C3' },
   dinner: { label: 'Dinner', card: '#7A2327', title: '#FFECEC', sub: '#FFC4C6', accent: '#FFB3B6' },
   quiz: { label: 'Quiz night', card: '#46308F', title: '#F0EBFF', sub: '#CFC2FF', accent: '#C0B0FF' },
-  breakfast: { label: 'Breakfast', card: '#6A5410', title: '#FFF8E1', sub: '#F2DE9C', accent: '#EBD07A' },
-  staycation: { label: 'Staycation', card: '#1E4F7A', title: '#E8F3FF', sub: '#B3D4F5', accent: '#9CC7F2' },
+  breakfast: { label: 'Breakfast', card: '#3A5F0E', title: '#F0FADF', sub: '#CDEBA0', accent: '#BFE38A' },
+  staycation: { label: 'Staycation', card: '#1C3A7A', title: '#EAF1FF', sub: '#B7CEFF', accent: '#A9C6FF' },
 };
 export const DEAL_TYPE_ORDER = ['day_pass', 'brunch', 'ladies_night', 'happy_hour', 'night_out', 'quiz', 'breakfast', 'lunch', 'dinner', 'staycation'];
 
