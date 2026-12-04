@@ -28,6 +28,7 @@ import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
 import { cat, colors, dealStyle } from './src/theme';
+import { iconFor, type IconName } from './src/logic';
 import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
 import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
@@ -42,6 +43,8 @@ const TABS: { key: Tab; label: string; icon: React.ComponentProps<typeof Ionicon
   { key: 'places', label: 'Places', icon: 'location-outline' },
   { key: 'deals', label: 'Deals', icon: 'pricetag-outline' },
 ];
+// 4.12 (Bartosz): ikonki we wszystkich filtrach
+const DAY_ICON: Record<string, IconName> = { today: 'today-outline', weekend: 'sunny-outline', week: 'calendar-outline', all: 'infinite-outline', month: 'calendar-number-outline' };
 const DAY_CHIPS = [
   { key: 'today', label: 'Today' },
   { key: 'weekend', label: 'Weekend' },
@@ -724,11 +727,11 @@ function Main({ fresh }: { fresh: boolean }) {
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               {/* 25.11.2026: bez Tomorrow; Pick a date zaraz po Today */}
               {DAY_CHIPS.slice(0, 1).map((d) => (
-                <Chip key={d.key} label={d.label} active={day === d.key} onPress={() => setDay(d.key)} />
+                <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
               <Chip label={isDate ? fmtDate(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
               {DAY_CHIPS.slice(1).map((d) => (
-                <Chip key={d.key} label={d.label} active={day === d.key} onPress={() => setDay(d.key)} />
+                <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
               <View style={styles.chipSep} />
               <Chip label="Evening" icon="moon-outline" active={evening} onPress={() => { setEvening(!evening); count('filter', 'quick:evening', city); }} />
@@ -739,7 +742,7 @@ function Main({ fresh }: { fresh: boolean }) {
           {tab === 'places' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
-              <Chip label="All places" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
+              <Chip label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
               <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
               {(OUTDOOR_SEASON ? (['out', 'in'] as const) : (['in', 'out'] as const)).map((v) => (
                 <Chip key={v} label={v === 'out' ? 'Outdoor' : 'Indoor (AC)'} icon={v === 'out' ? 'sunny-outline' : 'snow-outline'}
@@ -754,16 +757,35 @@ function Main({ fresh }: { fresh: boolean }) {
           {tab === 'deals' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
-              <Chip label="Any day" active={dealDay === null} onPress={() => setDealDay(null)} />
-              <Chip label="Today" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
+              <Chip label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
+              <Chip label="Today" icon="today-outline" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
               {/* po „Today” kolejne 6 dni po kolei od jutra (sugestia testerki Karoliny 27.11: w piątek najpierw Sat, Sun…) */}
               {[1, 2, 3, 4, 5, 6].map((i) => DOW_CHIPS.find((d) => d.dow === (new Date().getDay() + i) % 7)!).map((d) => (
-                <Chip key={d.dow} label={d.label} active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
+                <Chip key={d.dow} label={d.label} icon="calendar-clear-outline" active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
               ))}
             </ScrollView>
             </View>
           )}
 
+          {/* 4.12 (Bartosz, wzór Platinumlist): kategorie jako kafelki z ikonką i podpisem – jedno stuknięcie */}
+          <View style={styles.catRow}>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 12 }}>
+              {['__all', ...catKeys].map((k) => {
+                const all = k === '__all';
+                const c = all ? { label: 'All', accent: colors.primary } : labelFor(tab, k);
+                const on = all ? cats[tab].length === 0 : cats[tab].length === 1 && cats[tab][0] === k;
+                return (
+                  <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label}
+                    onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all || on ? [] : [k] }); count('filter', `cat:${tab}:${k}`, city); }}>
+                    <View style={[styles.catIcon, { backgroundColor: c.accent + '2E' }, on && { borderColor: c.accent, borderWidth: 2 }]}>
+                      <Ionicons name={all ? 'apps' : iconFor(k)} size={24} color={c.accent} />
+                    </View>
+                    <Text numberOfLines={1} style={[styles.catLabel, on && { color: c.accent, fontWeight: '700' }]}>{c.label}</Text>
+                  </Pressable>
+                );
+              })}
+            </ScrollView>
+          </View>
           {/* 2.12 (Bartosz): sortowanie zawsze widoczne – jedno stuknięcie */}
           <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.chipRowIn, { alignItems: 'center' }]}>
@@ -883,14 +905,14 @@ function Main({ fresh }: { fresh: boolean }) {
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
-              { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free },
-              { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid },
-              { key: 'ladies', label: 'Ladies only', on: ladies, set: setLadies },
-              { key: 'pet', label: 'Pet-friendly', on: pet, set: setPet },
-            ] as { key: string; label: string; on: boolean; set: (v: boolean) => void; color?: string }[])
+              { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free, icon: 'pricetag-outline' },
+              { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid, icon: 'happy-outline' },
+              { key: 'ladies', label: 'Ladies only', on: ladies, set: setLadies, icon: 'woman-outline' },
+              { key: 'pet', label: 'Pet-friendly', on: pet, set: setPet, icon: 'paw-outline' },
+            ] as { key: string; label: string; on: boolean; set: (v: boolean) => void; color?: string; icon: IconName }[])
               .sort((a, b) => (usageSnap[`toggle:${b.key}`] ?? 0) - (usageSnap[`toggle:${a.key}`] ?? 0) || a.label.localeCompare(b.label))
               .map((t) => (
-                <Chip key={t.key} label={t.label} active={t.on} color={t.color}
+                <Chip key={t.key} label={t.label} icon={t.icon} active={t.on} color={t.color}
                   onPress={() => { if (!t.on) bump(`toggle:${t.key}`); if (t.key === 'free') LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); t.set(!t.on); }} />
               ))}
           </View>
@@ -899,9 +921,9 @@ function Main({ fresh }: { fresh: boolean }) {
             <>
               <Text style={styles.section}>Indoor or outdoor</Text>
               <View style={styles.wrap}>
-                <Chip label="Both" active={inOut === 'all'} onPress={() => setInOut('all')} />
-                <Chip label="Indoor" active={inOut === 'in'} onPress={() => setInOut('in')} />
-                <Chip label="Outdoor" active={inOut === 'out'} onPress={() => setInOut('out')} />
+                <Chip label="Both" icon="swap-horizontal-outline" active={inOut === 'all'} onPress={() => setInOut('all')} />
+                <Chip label="Indoor" icon="snow-outline" active={inOut === 'in'} onPress={() => setInOut('in')} />
+                <Chip label="Outdoor" icon="sunny-outline" active={inOut === 'out'} onPress={() => setInOut('out')} />
               </View>
             </>
           )}
@@ -910,9 +932,9 @@ function Main({ fresh }: { fresh: boolean }) {
             <>
               <Text style={styles.section}>Price</Text>
               <View style={styles.wrap}>
-                <Chip label="Any price" active={cap === null} onPress={() => setCap(null)} />
+                <Chip label="Any price" icon="infinite-outline" active={cap === null} onPress={() => setCap(null)} />
                 {PRICE_CAPS.map((p) => (
-                  <Chip key={p} label={`Up to AED ${p}`} active={cap === p} onPress={() => setCap(p)} />
+                  <Chip key={p} label={`Up to AED ${p}`} icon="cash-outline" active={cap === p} onPress={() => setCap(p)} />
                 ))}
               </View>
             </>
@@ -925,7 +947,7 @@ function Main({ fresh }: { fresh: boolean }) {
             const chip = (k: string) => {
               const c = labelFor(tab, k);
               return (
-                <Chip key={k} label={c.label} color={c.accent} active={cats[tab].includes(k)}
+                <Chip key={k} label={c.label} icon={iconFor(k)} color={c.accent} active={cats[tab].includes(k)}
                   onPress={() => {
                     const on = cats[tab].includes(k);
                     if (!on) bump(`${tab}:${k}`);
@@ -943,7 +965,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 )}
                 <Text style={styles.section}>{tab === 'deals' ? 'All types' : 'All categories'}</Text>
                 <View style={styles.wrap}>
-                  <Chip label="All" active={cats[tab].length === 0} onPress={() => setCats({ ...cats, [tab]: [] })} />
+                  <Chip label="All" icon="apps-outline" active={cats[tab].length === 0} onPress={() => setCats({ ...cats, [tab]: [] })} />
                   {rest.map(chip)}
                 </View>
               </>
@@ -1255,7 +1277,7 @@ function InterestsSheet(props: { visible: boolean; initial: string[]; onSave: (k
       <Text style={styles.todayDate}>Pick a few. We will show them first on the Today screen. You can change it any time.</Text>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap' }}>
         {INTEREST_KEYS.map((k) => (
-          <Chip key={k} label={cat(k).label} active={sel.includes(k)} color={cat(k).accent} onPress={() => toggle(k)} />
+          <Chip key={k} label={cat(k).label} icon={iconFor(k)} active={sel.includes(k)} color={cat(k).accent} onPress={() => toggle(k)} />
         ))}
       </View>
       <BigButton label={sel.length ? 'Done' : 'Skip'} icon="checkmark" onPress={() => props.onSave(sel)} />
@@ -1339,6 +1361,10 @@ const styles = StyleSheet.create({
   newBannerText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: '600' },
   errorText: { color: colors.errorText, fontSize: 13 },
   chipRow: { height: 50, flexGrow: 0, flexShrink: 0 },
+  catRow: { height: 86, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
+  catTile: { width: 74, alignItems: 'center', marginHorizontal: 2 },
+  catIcon: { width: 54, height: 54, borderRadius: 16, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
+  catLabel: { color: colors.muted, fontSize: 12, marginTop: 5, maxWidth: 72 },
   chipRowIn: { paddingHorizontal: 16, alignItems: 'flex-start' },
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
