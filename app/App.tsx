@@ -31,6 +31,12 @@ import { cat, colors, dealStyle } from './src/theme';
 import { iconFor, type IconName } from './src/logic';
 import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, PriceSlider, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
+import * as SplashScreen from 'expo-splash-screen';
+
+// 4.12 Bartosz: przy uruchomieniu logo na chwilkę (jak Platinumlist), potem płynne zniknięcie
+const BOOT = Date.now();
+SplashScreen.preventAutoHideAsync().catch(() => {});
+try { SplashScreen.setOptions({ duration: 350, fade: true }); } catch {}
 import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
 type Tab = 'today' | 'events' | 'places' | 'deals';
@@ -106,6 +112,10 @@ function useFreshOnFirstLaunch(): boolean {
 }
 
 export default function App() {
+  useEffect(() => {
+    const t = setTimeout(() => { SplashScreen.hideAsync().catch(() => {}); }, Math.max(0, 900 - (Date.now() - BOOT)));
+    return () => clearTimeout(t);
+  }, []);
   const fresh = useFreshOnFirstLaunch();
   return (
     <SafeAreaProvider>
@@ -180,6 +190,7 @@ function Main({ fresh }: { fresh: boolean }) {
   // 4.12 Bartosz: przy przewijaniu listy chowamy belki (dni/top, sortowanie, filtry) – zostaje miasto i kategorie
   const [bars, setBars] = useState(true);
   const lastY = useRef(0);
+  const listRef = useRef<FlatList<Item>>(null);
   useEffect(() => { setBars(true); lastY.current = 0; }, [tab]);
   const onListScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
     const y = e.nativeEvent.contentOffset.y; const dy = y - lastY.current; lastY.current = y;
@@ -853,6 +864,7 @@ function Main({ fresh }: { fresh: boolean }) {
               ) : card(item, index, list.length ? list : nearby))}
               contentContainerStyle={styles.list}
               refreshControl={refreshControl}
+              ref={listRef}
               onScroll={onListScroll}
               scrollEventThrottle={32}
               ListFooterComponent={endedCount > 0 ? (
@@ -896,7 +908,10 @@ function Main({ fresh }: { fresh: boolean }) {
           }
           const t = TABS.find((x) => x.key === k)!;
           return (
-            <Pressable key={t.key} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => { setTab(t.key); setView('list'); count('tab', t.key, city); }}>
+            <Pressable key={t.key} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
+              // 4.12 Bartosz: ponowne stuknięcie w aktywną zakładkę – płynnie na górę i belki filtrów wracają
+              if (tab === t.key) { listRef.current?.scrollToOffset({ offset: 0, animated: true }); LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); return; }
+              setTab(t.key); setView('list'); count('tab', t.key, city); }}>
               {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
               <View style={styles.tabPill}>
                 <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={24} color={tab === t.key ? colors.primary : colors.text} />
