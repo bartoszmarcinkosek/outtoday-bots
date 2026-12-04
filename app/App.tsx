@@ -828,16 +828,7 @@ function Main({ fresh }: { fresh: boolean }) {
               })}
             </ScrollView>
           </View>
-          {/* 2.12 (Bartosz): sortowanie – jedno stuknięcie; 4.12 chowa się przy przewijaniu */}
-          {bars && <View style={styles.chipRow}>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.chipRowIn, { alignItems: 'center' }]}>
-              <Ionicons name="swap-vertical" size={18} color={colors.muted} style={{ marginRight: 6, marginBottom: 8 }} />
-              {SORTS[tab].filter((k) => !(free && k === 'price')).map((k) => (
-                <Chip small key={k} label={sortLabel(tab, k)} icon={SORT_ICON[k]} active={sorts[tab] === k}
-                  onPress={() => { setSorts({ ...sorts, [tab]: k }); count('filter', `sort:${tab}:${k}`, city); if (k === 'near' && !me) askLocation(); }} />
-              ))}
-            </ScrollView>
-          </View>}
+          {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
           {bars && <View style={styles.toolbar}>
             <Pressable onPress={openFilters} style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
