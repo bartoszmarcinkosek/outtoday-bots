@@ -582,8 +582,15 @@ function Main({ fresh }: { fresh: boolean }) {
     if (tab === 'today') return [];
     const present = new Set(local.filter((i) => i.kind === KIND_OF[tab]).map((i) => i.catKey));
     const lbl = (k: string) => (tab === 'deals' ? dealStyle(k) : cat(k)).label;
-    return [...present].filter(Boolean).sort((a, b) => lbl(a).localeCompare(lbl(b)));
-  }, [tab, local]);
+    // 4.12 Bartosz: najpierw kategorie wybrane na powitaniu, potem te najczęściej klikane, potem te z największą liczbą pozycji.
+    // Kolejność liczona przy zmianie zakładki/danych – nie przeskakuje w trakcie klikania.
+    const n: Record<string, number> = {};
+    for (const i of local) if (i.kind === KIND_OF[tab]) n[i.catKey] = (n[i.catKey] ?? 0) + 1;
+    const liked = (k: string) => ((interests ?? []).includes(k) ? 0 : 1);
+    const used = (k: string) => usage[`${tab}:${k}`] ?? 0;
+    return [...present].filter(Boolean).sort((a, b) =>
+      liked(a) - liked(b) || used(b) - used(a) || (n[b] ?? 0) - (n[a] ?? 0) || lbl(a).localeCompare(lbl(b)));
+  }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeCount =
     (tab === 'events' ? 0 : Number(free) + Number(kid)) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
