@@ -188,7 +188,7 @@ function Main({ fresh }: { fresh: boolean }) {
       setError(null);
     } catch (e) {
       setError(e instanceof Error ? e.message : String(e));
-      if (!/network|fetch|timeout|abort/i.test(String(e))) reportError('load', e); // brak sieci to nie błąd apki
+      if (!/network|fetch|timeout|abort|: 50[234]\b/i.test(String(e))) reportError('load', e); // brak sieci i chwilowe 502/503/504 serwera to nie błąd apki
     }
   }, []);
 

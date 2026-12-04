@@ -1,8 +1,1 @@
-# 2026-12-03 – błędy apki do poprawienia przez zadanie 06:13 (po poprawce wyczyść plik)
-ER|1|AppError: load: places: 504|android 30 · runtime 1.0.0 · update 01a23c94 ⏎ Error: places: 504  ⏎     at ?anon_0_getTable (address at /data/user/0/ae.outtoday.app/files/.expo-internal/17c5a7ca551ca8bc05124d04e82990ad:1:1372668) ⏎     at next (native) ⏎     at anonymous (address at InternalBytecode.js:1:42307) ⏎     at step (address at InternalBytecode.js:1:40105) ⏎     at anonymous (address at InternalBytecode.js:1:41206) ⏎     at tryCallOne (address at InternalBytecode.js:1:27784) ⏎     at anonymous (address at InternalBytecode.js:1:37199)
-
-**ER|1| AppError: load: places: 504** (android 30, runtime 1.0.0, update 01a23c94)
-
-Błąd pochodzi z funkcji `getTable` (w stosie `?anon_0_getTable`), która wczytuje tabelę `places` i rzuca `AppError`, gdy odpowiedź ma status inny niż 2xx. Plik jest nieznany, bo stos wskazuje tylko offsety w bundlu Hermes bez source map, a po „Kod:” nic nie przyszło. Wystąpił 1 raz w 26 godzinach, na jednym urządzeniu. 504 to Gateway Timeout po stronie backendu lub proxy, więc to problem sieci/serwera, a nie logiki apki. Jeśli chcesz małą poprawkę, w `getTable` można dodać 1–2 ponowienia z krótkim backoffem dla 502/503/504 i nie zgłaszać pojedynczego 504 jako błędu, dopiero po wyczerpaniu ponowień. Dokładniejszej wskazówki nie podam bez kodu.
-
-STATUS: sieć
+# 2026-12-04 – błędy apki: poprawione (504 – ponowienie w getTable, filtr zgłoszeń)

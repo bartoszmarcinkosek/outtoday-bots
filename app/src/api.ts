@@ -96,9 +96,14 @@ const CACHE_KEY = 'outtoday.data.v1';
 async function getTable<T>(table: string, order: string, select: string, extra = ''): Promise<T[]> {
   const out: T[] = [];
   for (let from = 0; from < 20000; from += 1000) {
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?select=${select}&order=${order}${extra}`, {
-      headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, Range: `${from}-${from + 999}` },
-    });
+    const url = `${SUPABASE_URL}/rest/v1/${table}?select=${select}&order=${order}${extra}`;
+    const headers = { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, Range: `${from}-${from + 999}` };
+    let res = await fetch(url, { headers });
+    // Chwilowy błąd serwera/bramki (502/503/504) – jedna ponowna próba po krótkiej przerwie.
+    for (let retry = 0; retry < 2 && [502, 503, 504].includes(res.status); retry++) {
+      await new Promise((r) => setTimeout(r, 1500 * (retry + 1)));
+      res = await fetch(url, { headers });
+    }
     if (!res.ok) {
       throw new Error(`${table}: ${res.status} ${await res.text()}`);
     }
