@@ -754,29 +754,29 @@ function Main({ fresh }: { fresh: boolean }) {
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               {/* 25.11.2026: bez Tomorrow; Pick a date zaraz po Today */}
               {DAY_CHIPS.slice(0, 1).map((d) => (
-                <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
-              <Chip label={isDate ? fmtDate(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
+              <Chip small label={isDate ? fmtDate(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
               {DAY_CHIPS.slice(1).map((d) => (
-                <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
               <View style={styles.chipSep} />
-              <Chip label="Evening" icon="moon-outline" active={evening} onPress={() => { setEvening(!evening); count('filter', 'quick:evening', city); }} />
-              <Chip label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => { setLastChance(!lastChance); count('filter', 'quick:last', city); }} />
+              <Chip small label="Evening" icon="moon-outline" active={evening} onPress={() => { setEvening(!evening); count('filter', 'quick:evening', city); }} />
+              <Chip small label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => { setLastChance(!lastChance); count('filter', 'quick:last', city); }} />
             </ScrollView>
             </View>
           )}
           {bars && tab === 'places' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
-              <Chip label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
-              <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
+              <Chip small label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
+              <Chip small label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
               {(OUTDOOR_SEASON ? (['out', 'in'] as const) : (['in', 'out'] as const)).map((v) => (
-                <Chip key={v} label={v === 'out' ? 'Outdoor' : 'Indoor (AC)'} icon={v === 'out' ? 'sunny-outline' : 'snow-outline'}
+                <Chip small key={v} label={v === 'out' ? 'Outdoor' : 'Indoor (AC)'} icon={v === 'out' ? 'sunny-outline' : 'snow-outline'}
                   active={inOut === v} onPress={() => { setInOut(inOut === v ? 'all' : v); count('filter', `quick:${v}`, city); }} />
               ))}
               {hasTop10(city) && (
-                <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />
+                <Chip small label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />
               )}
             </ScrollView>
             </View>
@@ -784,11 +784,11 @@ function Main({ fresh }: { fresh: boolean }) {
           {bars && tab === 'deals' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
-              <Chip label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
-              <Chip label="Today" icon="today-outline" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
+              <Chip small label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
+              <Chip small label="Today" icon="today-outline" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
               {/* po „Today” kolejne 6 dni po kolei od jutra (sugestia testerki Karoliny 27.11: w piątek najpierw Sat, Sun…) */}
               {[1, 2, 3, 4, 5, 6].map((i) => DOW_CHIPS.find((d) => d.dow === (new Date().getDay() + i) % 7)!).map((d) => (
-                <Chip key={d.dow} label={d.label} icon="calendar-clear-outline" active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
+                <Chip small key={d.dow} label={d.label} icon="calendar-clear-outline" active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
               ))}
             </ScrollView>
             </View>
@@ -826,7 +826,7 @@ function Main({ fresh }: { fresh: boolean }) {
           </View>}
           {bars && <View style={styles.toolbar}>
             <Pressable onPress={openFilters} style={[styles.tool, activeCount > 0 && styles.toolOn]}>
-              <Ionicons name="options-outline" size={19} color={activeCount > 0 ? colors.bg : colors.text} />
+              <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
                 Filters{activeCount > 0 ? ` (${activeCount})` : ''}
               </Text>
@@ -841,13 +841,13 @@ function Main({ fresh }: { fresh: boolean }) {
               return (
                 <Pressable key={k} style={[styles.tool, on && styles.toolOn]}
                   onPress={() => { if (k === 'free') setFree(!free); else setKid(!kid); count('filter', `quick:${k}`, city); }}>
-                  <Ionicons name={k === 'free' ? 'pricetag-outline' : 'happy-outline'} size={17} color={on ? colors.bg : colors.text} />
+                  <Ionicons name={k === 'free' ? 'pricetag-outline' : 'happy-outline'} size={15} color={on ? colors.bg : colors.text} />
                   <Text style={[styles.toolText, on && { color: colors.bg, fontWeight: '700' }]}>{k === 'free' ? 'Free' : 'Kids'}</Text>
                 </Pressable>
               );
             })}
             {MAP_OK && <Pressable onPress={() => setView(view === 'list' ? 'map' : 'list')} style={styles.tool} accessibilityLabel={view === 'list' ? 'Map' : 'List'}>
-              <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={19} color={colors.text} />
+              <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={16} color={colors.text} />
               <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>
             </Pressable>}
             <View style={{ flex: 1 }} />
@@ -1364,7 +1364,7 @@ const styles = StyleSheet.create({
   },
   newBannerText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: '600' },
   errorText: { color: colors.errorText, fontSize: 13 },
-  chipRow: { height: 58, flexGrow: 0, flexShrink: 0 },
+  chipRow: { height: 44, flexGrow: 0, flexShrink: 0 },
   catRow: { height: 74, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
   catTile: { width: 70, alignItems: 'center', marginHorizontal: 0 },
   catIcon: { width: 44, height: 44, borderRadius: 13, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
@@ -1373,10 +1373,10 @@ const styles = StyleSheet.create({
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
     flexDirection: 'row', alignItems: 'center', backgroundColor: colors.chip, borderColor: colors.border, borderWidth: 1,
-    borderRadius: 18, paddingHorizontal: 13, paddingVertical: 8, marginRight: 8,
+    borderRadius: 16, paddingHorizontal: 11, paddingVertical: 6, marginRight: 8,
   },
   toolOn: { backgroundColor: colors.primary, borderColor: colors.primary },
-  toolText: { color: colors.text, fontSize: 14, marginLeft: 5 },
+  toolText: { color: colors.text, fontSize: 13, marginLeft: 5 },
   count: { color: colors.muted, fontSize: 13 },
   activeCat: { color: colors.muted, fontSize: 13, paddingHorizontal: 16, marginBottom: 6 },
   list: { paddingHorizontal: 16, paddingBottom: Platform.OS === 'android' ? 150 : 130, paddingTop: 4 },
