@@ -1,0 +1,21 @@
+{
+ "note": "Bartosz 5.12: lista @dxb_hun (przewodnik) sprawdzona u źródeł. Carols by Candlelight potwierdzone na stronie biletów Winter City (21-23.12). Duplikat Cinderella usunięty (zostaje Live Nation, 4-24.12).",
+ "events": [
+  {
+   "title": "Carols by Candlelight Under the Tree at Winter City",
+   "category": "concerts",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-23",
+   "venue": "Al Wasl Plaza (under Al Wasl Dome), Expo City Dubai",
+   "city": "Dubai",
+   "kid_friendly": true,
+   "description": "A three-day festive carol celebration beneath the Al Wasl Dome, part of Winter City at Expo City Dubai. A Carols by Candlelight ticket also includes same-day entry to Winter City.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/89792/winter-city",
+   "status": "approved",
+   "source_name": "Platinumlist (bilety Winter City)"
+  }
+ ],
+ "fix_ids": [
+  {"table": "events", "id": "3a18fbd9-2c45-4863-992d-8bae75dab16a", "set": {"status": "rejected"}}
+ ]
+}
