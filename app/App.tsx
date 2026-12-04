@@ -953,24 +953,76 @@ function Main({ fresh }: { fresh: boolean }) {
       {tab !== 'today' && (
         <Sheet visible={showFilters} onClose={() => setShowFilters(false)} title="Filters"
           footer={<BigButton label={`Show ${list.length} ${list.length === 1 ? 'result' : 'results'}`} onPress={() => setShowFilters(false)} />}>
-          {/* 4.12 Bartosz: nic z belek na ekranie nie dubluje się w Filtrach (dni, sortowanie, open now, indoor/outdoor, Free/Kids w Events) */}
+          {/* 4.12 Bartosz: w Filtrach wszystko rozpisane (mniejsza czcionka) – po przewinięciu belki znikają, a tu wszystko jest pod ręką */}
+          {tab === 'events' && (
+            <>
+              <Text style={styles.section}>When</Text>
+              <View style={styles.wrap}>
+                {DAY_CHIPS.slice(0, 1).map((d) => (
+                  <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                ))}
+                <Chip small label={isDate ? fmtPick(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => { setShowFilters(false); setShowCal(true); }} />
+                {DAY_CHIPS.slice(1).map((d) => (
+                  <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                ))}
+                <Chip small label="Evening" icon="moon-outline" active={evening} onPress={() => setEvening(!evening)} />
+                <Chip small label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => setLastChance(!lastChance)} />
+              </View>
+            </>
+          )}
+          {tab === 'places' && (
+            <>
+              <Text style={styles.section}>Open and top picks</Text>
+              <View style={styles.wrap}>
+                <Chip small label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
+                {hasTop10(city) && <Chip small label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />}
+              </View>
+            </>
+          )}
+          {tab === 'deals' && (
+            <>
+              <Text style={styles.section}>Day</Text>
+              <View style={styles.wrap}>
+                <Chip small label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
+                <Chip small label="Today" icon="today-outline" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
+                {[1, 2, 3, 4, 5, 6].map((i) => DOW_CHIPS.find((d) => d.dow === (new Date().getDay() + i) % 7)!).map((d) => (
+                  <Chip small key={d.dow} label={d.label} icon="calendar-clear-outline" active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
+                ))}
+              </View>
+            </>
+          )}
+          <Text style={styles.section}>Sort by</Text>
+          <View style={styles.wrap}>
+            {SORTS[tab as ListTab].filter((k) => !(free && k === 'price')).map((k) => (
+              <Chip small key={k} label={sortLabel(tab as ListTab, k)} icon={SORT_ICON[k]} active={sorts[tab as ListTab] === k}
+                onPress={() => { setSorts({ ...sorts, [tab]: k }); if (k === 'near' && !me) askLocation(); }} />
+            ))}
+          </View>
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
-              ...(tab === 'events' ? [] : [
-                { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free, icon: 'pricetag-outline' as IconName },
-                { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid, icon: 'happy-outline' as IconName },
-              ]),
+              { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free, icon: 'pricetag-outline' },
+              { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid, icon: 'happy-outline' },
               { key: 'ladies', label: 'Ladies only', on: ladies, set: setLadies, icon: 'woman-outline' },
               { key: 'pet', label: 'Pet-friendly', on: pet, set: setPet, icon: 'paw-outline' },
             ] as { key: string; label: string; on: boolean; set: (v: boolean) => void; color?: string; icon: IconName }[])
               .sort((a, b) => (usageSnap[`toggle:${b.key}`] ?? 0) - (usageSnap[`toggle:${a.key}`] ?? 0) || a.label.localeCompare(b.label))
               .map((t) => (
-                <Chip key={t.key} label={t.label} icon={t.icon} active={t.on} color={t.color}
+                <Chip small key={t.key} label={t.label} icon={t.icon} active={t.on} color={t.color}
                   onPress={() => { if (!t.on) bump(`toggle:${t.key}`); if (t.key === 'free') LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); t.set(!t.on); }} />
               ))}
           </View>
 
+          {tab === 'places' && (
+            <>
+              <Text style={styles.section}>Indoor or outdoor</Text>
+              <View style={styles.wrap}>
+                <Chip small label="Both" icon="swap-horizontal-outline" active={inOut === 'all'} onPress={() => setInOut('all')} />
+                <Chip small label="Indoor" icon="snow-outline" active={inOut === 'in'} onPress={() => setInOut('in')} />
+                <Chip small label="Outdoor" icon="sunny-outline" active={inOut === 'out'} onPress={() => setInOut('out')} />
+              </View>
+            </>
+          )}
 
           {(tab === 'deals' || tab === 'events') && !free && (
             <>
