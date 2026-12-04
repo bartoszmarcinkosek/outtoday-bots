@@ -1,0 +1,151 @@
+{
+ "note": "Tester A 5.12.2026: 140 kart (85 nowych + najdawniej oglądane). Christmas Madness Festive Brunch (McGettigan's JLT) jako 3 karty na każdą sobotę → jedna (5–19.12); Re-Launch Broglio dwa razy (druga z martwego posta IG) i Harry Potter Goblet of Fire obok karty całej serii → odrzucone; zakupowe targi mody/abai/biżuterii w ADNEC Al Ain i Expo Sharjah (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Jewels of Emirates, Watch & Jewellery 59th) → odrzucone (zasada 2.12, nowa kontrola w qa_after_add); typy ofert (Signature Afternoon Tea → lunch, theme/sushi/steak/Italian nights → dinner); tytuły z nazwą miejsca skrócone; Ramayana (taniec) → culture. Miejsca: Verified 5 (Founder's Memorial, Al Shindagha Museum, Snow Cinema, Coins Museum, iFLY Dubai), Checked by OutToday 4 (Moon Lake – pinezka 29 km obok poprawiona wg OSM, Al Labsah Camel Racetrack, Capital Garden, Al Sharia Rest Area Hatta – pinezka z OSM).",
+ "update_event_ids": [
+  {
+   "id": "266bb84f-eab3-4ab1-9658-4e29db9e7e89",
+   "set": {
+    "end_date": "2026-12-19",
+    "description": "Four-hour festive brunch at McGettigan's JLT every Saturday 5, 12 and 19 December (12:00–16:00) with festive food, unlimited drinks and live music. AED 379 premium package."
+   }
+  },
+  {
+   "id": "5bdd1026-6e2d-48fb-bb57-4345ac862bd9",
+   "set": {
+    "title": "Re-Launch Luigi Broglio – Immersive Cinema from the Venice Biennale"
+   }
+  },
+  {
+   "id": "f4435d19-0211-4efe-9f8f-fe7143c070a5",
+   "set": {
+    "title": "Snegurochka – The Snow Maiden (Russian State Ballet Mari El)"
+   }
+  },
+  {
+   "id": "f8515355-8bd6-4d5e-9035-8a8419aa0fc7",
+   "set": {
+    "title": "La Esmeralda – Russian State Ballet Mari El"
+   }
+  },
+  {
+   "id": "cea0abc1-c8ba-4d11-a4d9-eaf0937ad436",
+   "set": {
+    "title": "FamilyBeatz"
+   }
+  },
+  {
+   "id": "d6d4e76a-6054-4097-98f9-db234e06e945",
+   "set": {
+    "category": "culture"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "3f52f38f-a9e5-43fc-ad0d-74f6894234fe",
+  "29140c6b-624d-4064-9f84-fd0099d32b4c",
+  "e35d3243-2b02-41a8-b89b-b7082f7435b8",
+  "108b7298-2327-40a9-a639-6ed68ae1de7a",
+  "ede88791-78d7-417e-9f0a-6c5969d2ba8d",
+  "c147a449-59a5-4df9-b99b-501bd79cd8a6",
+  "8c5a800a-5127-4a4a-8f2a-03ed4bdeef16",
+  "0238993b-1262-4536-8c69-607219ece872",
+  "138e32e1-a330-489e-b8bd-e63e55f7f92d"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "65c2d1eb-d874-4c37-a70b-6af55c41f675",
+   "set": {
+    "deal_type": "lunch"
+   }
+  },
+  {
+   "id": "6f2ce19b-581a-417e-8b71-671199cac60d",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "1582501d-4016-492b-9503-397e63939f5e",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "d59b02be-6f95-4395-9f3d-dcbf3194caae",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "fbbd6d1e-8b3f-4d60-a541-3d6d50933acc",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "fc5782bd-10bb-4115-be27-eef29fe8bb2e",
+   "set": {
+    "deal_type": "dinner",
+    "title": "Italian Mondays"
+   }
+  },
+  {
+   "id": "15b3bcb9-5b2c-4d02-891b-6513f05ecda7",
+   "set": {
+    "venue": "Khalidia Palace Hotel Dubai"
+   }
+  }
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "2a978417-20e9-4d38-9b3c-3db5ab0de44f",
+   "set": {
+    "official_url": "https://www.visitdubai.com/en/places-to-visit/coins-museum"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "cd8d82ab-2a05-432b-9ad9-8ceb32d0e21f",
+  "f2f8661e-e422-40ba-954c-ee6696014361",
+  "ba49757a-ecfb-4b75-b120-dfcc79c88d24",
+  "2a978417-20e9-4d38-9b3c-3db5ab0de44f",
+  "bc8c32c4-44c9-47d1-93d3-bd60426063d6"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "05b376a2-6228-4263-8686-b3214609fc29",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "68639982-c1a6-43be-a2fc-dc4be41e4bf3",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "a7ec0b70-ed20-4e5c-84eb-662f58221e4d",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "5e2c568a-8599-461a-a81b-e5605fc7674b",
+   "date": "2026-12-05"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "05b376a2-6228-4263-8686-b3214609fc29",
+   "set": {
+    "lat": 24.7868,
+    "lng": 55.3067
+   }
+  },
+  {
+   "table": "places",
+   "id": "5e2c568a-8599-461a-a81b-e5605fc7674b",
+   "set": {
+    "lat": 24.7973,
+    "lng": 56.1192
+   }
+  }
+ ]
+}

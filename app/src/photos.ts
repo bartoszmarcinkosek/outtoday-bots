@@ -576,7 +576,7 @@ const RULES: [RegExp, string][] = [
   // zawody kulturystyczne na scenie – nie trening na plaży (tester 26.11); po biegach („Run ... Bodybuilding Federation” to bieg)
   [/bodybuilding|physique|mr\.? olympia/i, 'bodybuilding'],
   [/yoga|pilates|meditat(e|ion\b|ing)|breathwork|sound bath|sound healing/i, 'yoga'],
-  [/bootcamp|hiit|workout|fitness|crossfit|strength training|circuit training/i, 'fitness'],
+  [/bootcamp|hiit|workout|fitness|crossfit|strength training|circuit training|\bdeka\b|hyrox/i, 'fitness'],  // tester 5.12: DEKA STRONG dostawał kort tenisowy
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
   [/football|soccer|super cup|\bfc\b|pro league|manchester city/i, 'football'],
   [/golf/i, 'golf'],
@@ -716,6 +716,16 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
+  // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
+  ['sport-3', /tennis/i],
+  // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
+  ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
+  ['market-80', /flea|vintage|pre-?loved|second.?hand|car ?boot|antique|thrift|book/i],
+  ['books-80', /book ?fair|book festival|literature festival|reading festival|bookends|house of wisdom|book market|book sale/i],
+  ['xmas-60', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
+  ['xmas-71', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
+  ['food-4', /market|street food|food truck|festival|hawker|night bazaar|carnival/i],
   // 4.12 GPT zamienniki: tematyczne zdjęcia tylko przy pasujących kartach
   ['dinner-80', /arabic|arabian|turkish|lebanese|mezze|emirati|mangal|levant|ottoman|persian|iranian|middle east/i],
   ['dinner-81', /arabic|arabian|emirati|iftar|ouzi|majlis|bedouin|khaleeji/i],
@@ -920,7 +930,7 @@ const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
-const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'market-80', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
@@ -1064,6 +1074,9 @@ function pool(item: Item): number[] {
   // kontrola 29.11: koncert w parku / muzeum z prawdziwym zdjęciem miejsca (Namma UAE w Khalifa Park, Hamad Alameri w Al Ain Museum) – scena, nie brama parku
   if (lm && item.kind === 'event' && item.catKey === 'music' && PHOTO_FILES.concert
     && (lm[1].startsWith('lm_p_') || lm[1] === 'lm_louvre' || lm[1] === 'lm_museum_future' || lm[1] === 'lm_nyuad' || (lm[1] === 'lm_expo_city' && !/al wasl/i.test(placeText)))) return [...PHOTO_FILES.concert];
+  // tester B 5.12: występy w The Arts Center NYUAD (Face Aux Murs – cyrk, Knot – taniec, Cycles – Boy Blue) dostawały zdjęcia kampusu (lm_nyuad-2/3) – scena teatralna
+  if (lm && lm[1] === 'lm_nyuad' && item.kind === 'event' && ['culture', 'family'].includes(String(item.catKey)) && PHOTO_FILES.theatre
+    && /black box|red theat|blue hall|arts cent|perform|dance|circus|acrobat|theat|play\b|show/i.test(`${placeText} ${item.event?.description ?? ''}`)) return [...PHOTO_FILES.theatre].filter((f) => !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));
   // event w arenie bez rozpoznanego rodzaju: wnętrze tej areny (lm_<arena>_in) + jej zdjęcia z zewnątrz
   if (lm && item.kind === 'event' && VENUES.has(lm[1])) {
     // mecz / walka w arenie (koszykówka, boks, darts): nie wnętrze z koncertu (kontrola zdjęć 27.11)
@@ -1362,13 +1375,21 @@ export function photoPoolFor(item: Item): number[] {
   if (got.length) return got;
   const row: any = item.event ?? item.deal ?? item.place;
   const fb = row?.id ? PHOTO_FALLBACK.get(String(row.id)) : undefined;
-  const viaFb = fb ? fb.flatMap((nm) => /-\d+$/.test(nm) ? typeFiles(nm).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]) : [];
+  const viaFb0 = fb ? fb.flatMap((nm) => /-\d+$/.test(nm) ? typeFiles(nm).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]) : [];
+  // tester B 5.12: cała pula klucza (np. 'workshop') bez warunków dawała robienie świec przy masterclassie wideo – ONLY_IF też tutaj
+  const fbTxt = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
+  const viaFb = viaFb0.filter((f) => allowed(f, item, fbTxt, fb!.some((nm) => /-\d+$/.test(nm))));
   if (viaFb.length) return viaFb;
   // ostatnia siatka (3.12 Bartosz: bez ikonek): nowa karta bez dopasowania dostaje ogólne zdjęcie swojej kategorii
   const ck = String((item as any).catKey ?? '');
   const LAST: Record<string, string> = { classes: 'workshop', studios: 'workshop', family: 'family', kids: 'kids_indoor', museums: 'museums', culture: 'culture', festivals: 'festivals', food: 'food', dinner: 'dinner', lunch: 'lunch', brunch: 'brunch', breakfast: 'breakfast', night_out: 'night_out', nightlife: 'nightlife', happy_hour: 'happy_hour', ladies_night: 'ladies_night', music: 'music', sport: 'sport', active: 'active', attractions: 'attractions', markets: 'market', daytrips: 'daytrips', beaches: 'beaches', parks: 'parks', community: 'community', day_pass: 'day_pass', staycation: 'staycation' };
   const pool = [...(PHOTO_FILES[LAST[ck] ?? ck] ?? PHOTO_FILES['attractions'] ?? [])];
   const ok = pool.filter((f) => !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));  // 4.12: wyłączone (np. zastąpione GPT) nie wracają tylną furtką
+  // tester A 5.12: ostatnia siatka też przez allowed() (ONLY_IF, miasto, noc/dzień, posiłek) – karty z photoOff dostawały z puli kategorii
+  // dokładnie to, co wyłączono: szisza przy karaoke (Sunday All Star Night), tancerze ludowi przy pokazie VR (Re-Launch Broglio), kort tenisowy przy DEKA
+  const txt = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
+  const fit = ok.filter((f) => allowed(f, item, txt));
+  if (fit.length) return fit;
   return ok.length ? ok : pool;
 }
 
@@ -1567,6 +1588,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['83d6c337-f2b7-4a05-9732-14a2aa1d052a', ['xmas-74']],  // Santa's Arrival by the Beach (Anantara) – Mikołaj w saniach wśród palm, nie europejski jarmark (tester A 5.12)
+  ['64717288-a088-421c-867e-59b13b76e510', ['theatre-40']],  // Cycles – Boy Blue (taniec w The Arts Center NYUAD) – scena, nie kampus (tester A 5.12)
   ['d4f89e03-a8f2-4011-84c0-5f4ec13f70f3', ['f1screen-60']],  // GP Abu Dhabi – pokazy w Buffalo Wings (Bartosz 4.12: było zdjęcie piłki)
   ['9b68b624-9229-48de-88bb-ebdf71f1af3e', ['golf-1', 'golf-50']],  // Meydan Golf
   ['893eeab1-e716-4d2a-a3fb-ffb691ac03c1', ['golf-50', 'golf-1']],  // Emirates Golf Club
@@ -1780,13 +1803,14 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['affd0f8e-28a0-4a78-b5e9-ee097d9aafbd', ['happy_hour-2']],  // Sundown Splash Al Maya – drinki na plaży (30.11 – karty z ikonką)
   ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['happy_hour-5']],  // Moules Frites Belgian Beer Cafe – pub z piwem (30.11 – karty z ikonką)
   ['f6fbf9a8-a938-4e70-b6f4-0442193358ef', ['happy_hour-4']],  // Spritz & Sips Laguna Beach – spritz nad morzem (30.11 – karty z ikonką)
-  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-2']],  // Masterclass Mivan Makia – wykład (30.11 – karty z ikonką)
+  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-50']],  // tester 5.12: talk-2 niedostępne → dostawał robienie świec (workshop-51)
+  // było: ['talk-2']  // Masterclass Mivan Makia – wykład (30.11 – karty z ikonką)
   ['813cb08f-c2d3-4b6c-ac29-5ebbf0ff4094', ['painting-1']],  // Paper Collage Workshop – pracownia plastyczna (30.11 – karty z ikonką)
   ['d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1', ['talk-2']],  // Night School Jameel – wykład (30.11 – karty z ikonką)
   ['32c260fe-62c3-48d2-900e-d7d5bb868c27', ['expo-1']],  // Ataya Exhibition ADNEC – targi (30.11 – karty z ikonką)
   ['561178f5-9073-496a-8f17-736ce1f4d8fc', ['expo-1']],  // Sharjah Education Week – targi (30.11 – karty z ikonką)
   ['7383f66e-1b13-496f-9ad0-f546a9208dfc', ['talk-1']],  // Abu Dhabi Sustainability Week – konferencja (30.11 – karty z ikonką)
-  ['8595aa44-084a-4e0c-a0dd-e26aed60942e', ['family-3']],  // Polski Piknik – piknik rodzinny w parku (30.11 – karty z ikonką)
+  ['8595aa44-084a-4e0c-a0dd-e26aed60942e', ['parks-60']],  // Polski Piknik – piknik w parku (tester A 5.12: family-3 wyłączone → dostawał sprzątanie plaży z wieżowcami)
   ['0238993b-1262-4536-8c69-607219ece872', ['expo-1']],  // Jewels of Emirates Al Ain – targi (30.11 – karty z ikonką)
   ['dd20472b-c1c1-4f34-be92-d3b95c8349d7', ['expo-1']],  // Jewels of Emirates Abu Dhabi – targi (30.11 – karty z ikonką)
   ['1f4c18ca-f89a-4069-8139-ad184f3f7b93', ['horseshow-1']],  // Furusiyya – pokaz koni arabskich (30.11 – karty z ikonką)

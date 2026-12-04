@@ -269,6 +269,10 @@ for e in {x["id"]: x for x in events}.values():
     # jedzenie na wynos / produkt, pakiet, godziny otwarcia – to nie wyjście (Turkey Takeaway, Extended Park Hours – tester A 29.11.2026)
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
+    # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,
+    # Watch & Jewellery Middle East Show) – sprzedaż, nie powód do wyjścia (zasada 2.12, tester A 5.12.2026)
+    if re.search(r"\bsajaya\b|perfumes? (and|&) oud|\bjewel(le)?ry (middle east )?(show|exhibition)|\bjewels of emirates\b|\bwatch (and|&) jewel|\bluxury event\b|\b(fashion|abaya|modest fashion) (exhibition|showcase|show)\b", e["title"] + " " + (e.get("description") or ""), re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "zakupowe targi (moda, abaje, perfumy, biżuteria) – sprzedaż, nie wydarzenie; odrzuć")
     # część większego wydarzenia jako osobna karta: sesje i turnieje „GITEX Global” (miejsce = targi), Pit Lane Walk tylko dla posiadaczy biletów GP (tester B 29.11.2026)
     _bigev = re.search(r",\s*(gitex global|abu dhabi grand prix|world art dubai|art dubai)\b", e.get("venue") or "", re.I)
     if (_bigev and _bigev.group(1).lower() not in e["title"].lower()) or re.search(r"\b(available|open|exclusive) (only )?to (all )?[\w\s-]{0,25}ticket[- ]?holders\b|\b(main|cyber|conference)[- ]stage (session|talk)", e.get("description") or "", re.I):

@@ -533,3 +533,108 @@ night_out-60 | grupa przyjaciół na tarasie z lampkami nocą, panorama wieżowc
 night_out-7 | lounge w ciemnym barze, goście w fotelach, okno na Burj Khalifę nocą (tylko Dubaj)
 night_out-8 | plażowy lounge nocą: ognisko w misie, poduchy, girlanda żarówek, w tle światła miasta
 staycation-2 | jasny pokój hotelowy: białe łóżko, okno balkonowe na morze w dzień
+arabic-60 | muzycy w kanadurach z oudem i darbuką w majlisie z lampionami, publiczność na poduszkach
+bbq-60 | kucharze przy dużym grillu na trawniku z palmami o zachodzie nad morzem, goście przy stołach
+beaches-51 | plaża o zachodzie słońca, spacerowicze przy brzegu, palmy
+books-2 | otwarte książki, kawa i croissant na drewnianym stole w kawiarni z regałami (klub książki)
+books-80 | hala targów książki ze stoiskami, kobiety w abajach i mężczyźni w kanadurach
+brunch-51 | wieczorny brunch w zielonej restauracji, toast winem, zespół na żywo w tle
+brunch-60 | bufet z ostrygami, krewetkami i pieczenią, kucharz, goście, okna na wieżowce
+carshow-80 | wystawa samochodów w hali (sportowe i klasyczne), zwiedzający w kanadurach
+comedy-40 | stand-uper z mikrofonem przy ceglanej ścianie w świetle punktowym
+comedy-50 | publiczność śmiejąca się przy stolikach z piwem i świecami (klub komediowy)
+comedy-60 | stand-uper w marynarce na małej scenie z perkusją w tle
+community-5 | sprzątanie plaży (worki, chwytaki), panorama wieżowców Dubaju
+concert-50 | wielka scena plenerowa nocą, światła, tłum z rękami w górze
+concert-51 | koncert w hali, kolorowe reflektory, zespół, sylwetki publiczności
+darts-1 | zawodnik rzuca lotką na scenie, tarcza, pełna widownia (turniej darta)
+day_pass-40 | basen hotelowy z leżakami i parasolami wśród palm w dzień
+day_pass-60 | basen resortu z leżakami, kobieta na leżaku, nowoczesny budynek
+desert_nye-1 | fajerwerki nad górami i pustynią, goście na dywanach przy ognisku i lampionach
+desert_theatre-1 | spektakl na piasku pustyni nocą pod gwiazdami, widownia na krzesłach
+dj-40 | DJ przy konsoli przy basenie, tańczący ludzie w strojach kąpielowych, dzień
+dj-51 | DJ na plaży o zachodzie, ludzie tańczą na piasku, lampki
+dj-60 | DJ przy basenie beach clubu, tłum w wodzie, panorama Dubaju z Burj Khalifą
+exhibition-40 | jasna galeria z rzeźbą z brązu i abstrakcyjnymi obrazami, zwiedzający
+exhibition-41 | czarno-białe fotografie na betonowej ścianie galerii, dwoje zwiedzających
+exhibition-61 | czarno-białe portrety na betonowej ścianie, para zwiedzających
+exhibition-80 | Emiratczyk w kanadurze i kobieta w abai oglądają fotografie pustyni w galerii
+expo-50 | hala targowa ze stoiskami, ludzie w garniturach (targi branżowe)
+expo-51 | hala targowa ze stoiskami (meble/kuchnie), zwiedzający
+f1screen-60 | bar z ekranem pokazującym wyścig F1, kibice z piwem i skrzydełkami
+facepaint-2 | farby do malowania twarzy, pędzle, wzory motyla i tygrysa na stole w parku
+fireworks-1 | fajerwerki nad wodą i nabrzeżem z palmami, ludzie na promenadzie
+food-4 | targ uliczny nocą: grill z szaszłykami, dym, tłum pod lampkami (street food)
+food-50 | food trucki o zmierzchu, ludzie z jedzeniem, lampki (festiwal jedzenia)
+happy_hour-40 | toast piwem i koktajlami przy barze na tarasie o zachodzie nad morzem
+happy_hour-52 | barman nalewa koktajl z shakera przy barze z butelkami
+happy_hour-61 | dwa spritzy, oliwki i pieczywo na tarasie o zachodzie nad morzem
+happy_hour-80 | toast koktajlami i piwem przy ruchliwym barze wieczorem
+horseriding-50 | jazda konna gęsiego przez pustynię o zachodzie słońca
+horseshow-1 | siwy koń arabski prowadzony przez opiekuna w bieli, namioty, palmy (pokaz koni)
+indian_dance-60 | tancerki tańca klasycznego indyjskiego na scenie w ogrodzie z palmami nocą
+kids_art-80 | dzieci robią świąteczne wycinanki i malują choinki (zajęcia plastyczne)
+ladies_night-40 | trzy kobiety z koktajlami przy barze, wieczór
+ladies_night-50 | kobiety z koktajlami przy stole z przekąskami na tarasie w dzień
+ladies_night-51 | barman nalewa kolorowe koktajle na barze w różowym świetle
+ladies_night-52 | kobiety tańczą na tarasie nocą przy DJ-u, lampki
+lm_khorfakkan_amph-30 | amfiteatr Khor Fakkan (biały, kolumny) u stóp góry, plac
+lm_khorfakkan_beach-31 | plaża Khor Fakkan z dwiema palmami, góry w tle
+lm_louvre_in-11 | Luwr Abu Zabi: kopuła z ażurowym dachem, ściana z kamienia, rzeźba
+lm_nyuad-2 | kampus NYUAD: aleja z palmami między budynkami, kładka (bez występu)
+lm_nyuad-3 | kampus NYUAD: dziedziniec z palmami i oczkiem wodnym (bez występu)
+lm_p_al_hefaiyah_mountain_conserv-1 | lampart arabski leżący na skale (Al Hefaiyah)
+lm_p_al_rabi_tower_and_hiking_trail-1 | okrągła kamienna wieża Al Rabi na skale, drewniana barierka, góry
+lm_p_al_shindagha_museum-1 | Al Shindagha: piaskowy budynek z wieżą i flagą ZEA, trawnik
+lm_p_alserkal_avenue-2 | kawiarnia/bar pod sufitem z lampkami, zielone siedziska (Alserkal)
+lm_p_fujairah_heritage_village-2 | gliniany budynek z flagami ZEA, armata, palmy (wioska dziedzictwa Fudżajra)
+lm_p_kalba_bird_of_prey_centre-2 | wejście z sylwetką sokoła, żółte kwiaty (Kalba Bird of Prey Centre)
+lm_p_khor_kalba_fort-1 | piaskowy fort Kalba z flagą ZEA i schodami
+lm_p_khorfakkan_amphitheatre_and_waterfall-3 | wodospad Khor Fakkan spływający po skałach, plac
+lm_p_najd_al_maqsar_heritage_vill-1 | kamienna wioska na zboczu z wieżą na szczycie (Najd Al Maqsar)
+lm_p_qasr_al_hosn_fort_museum-2 | Qasr Al Hosn: biały fort z wieżą, plac, wieżowce w tle
+lm_p_resistance_monument-1 | Pomnik Oporu w Khor Fakkan na wzgórzu, góry
+lm_p_ritz_al_wadi-8 | aleja z kanałem wody wśród drzew ghaf o zachodzie (Ritz-Carlton Al Wadi)
+lm_p_shees_park-30 | Shees Park: wodospady na skałach, zielona trawa, góry
+lm_rafisah-30 | zapora Al Rafisah: jezioro w górach, rząd zadaszeń nad brzegiem
+lm_suhub-2 | Al Suhub Rest House: okrągły budynek z drewnianym dachem na szczycie, bruk
+mangrove-61 | kajaki w turkusowym kanale wśród namorzynów
+market-51 | wieczorny targ ze stoiskami z jedzeniem pod lampkami, tłum
+market-80 | targ staroci w dzień: wieszaki z ubraniami, książki, obrazy (pchli targ)
+mountain_lake-1 | jezioro u stóp gór, palmy, drewniana pergola i alejka
+night_out-50 | ciemny bar w stylu speakeasy, skórzane fotele, ludzie przy barze
+night_out-51 | restauracja z otwartą kuchnią i ogniem, ludzie przy stolikach wieczorem
+nightlife-61 | lounge nocą z panoramą miasta, DJ, ludzie przy barze
+nye-40 | fajerwerki nad zatoką i wieżowcami, tłum na nabrzeżu
+orchestra-61 | skrzypaczka i pianista na scenie sali koncertowej (recital)
+orchestra-80 | orkiestra symfoniczna z dyrygentem w sali z drewnem
+padel-4 | kryty kort padla z niebieską nawierzchnią, czterech graczy
+painting-51 | malowanie akwarelą krajobrazu przy stole, farby (warsztat malarski)
+parks-60 | park z trawnikiem, palmami i stawem, ludzie na pikniku o zachodzie
+parks-64 | trawnik z palmami i zadaszeniami w parku w dzień
+powerboat-1 | czerwona łódź wyścigowa F1H2O na turkusowej wodzie, palmy na brzegu
+roast-40 | pieczeń wołowa z yorkshire pudding i warzywami, piwo, pub
+santa-4 | Mikołaj na tronie przy choince w lobby, dzieci w świątecznych swetrach
+santa-40 | Mikołaj przy choince w lobby, dwoje dzieci podchodzi
+santa-60 | Mikołaj w fotelu przy choince w hotelowym lobby, dzieci
+science_show-1 | pokaz naukowy na scenie: kolorowy dym z kolb, widownia
+sport-3 | kort tenisowy nocą, tenisistka odbija piłkę (tylko tenis)
+sport-4 | ring bokserski w hali w świetle reflektorów, widownia
+sushi-80 | sushi i koktajle na stole przy oknie na marinę z wieżowcami
+talk-50 | prelegentka na scenie przed ekranem, widownia w auli
+theatre-40 | scena teatru z kolorową dekoracją i aktorami, czerwone fotele
+theatre-50 | balet: baleriny w białych paczkach na scenie
+theatre-81 | taniec ludowy w kolorowych strojach na scenie teatru
+walking_tour-1 | grupa z przewodnikiem w kanadurze przy rzeźbie w starej dzielnicy z wieżami wiatrowymi
+waterpark-50 | park wodny: zjeżdżalnie i basen z falą, kąpiący się ludzie
+workshop-51 | ręczne robienie świec/kosmetyków: słoiki, olejki, zioła (warsztat)
+workshop-81 | dorośli i dziecko rysują przy stole w jasnej galerii z obrazami
+xmas-51 | świąteczny stół z indykiem, szampanem, choinka w tle (posiłek)
+xmas-52 | wysoka choinka w hotelowym lobby, goście
+xmas-6 | choinka na dziedzińcu z łukami i palmami o zmierzchu
+xmas-60 | europejski jarmark bożonarodzeniowy, ludzie w płaszczach i czapkach Mikołaja (tylko jarmarki)
+xmas-70 | choinka w lobby i domek z piernika na stole (posiłki)
+xmas-71 | nocny jarmark świąteczny ze stoiskami wśród palm (tylko jarmarki)
+xmas-72 | duża choinka nocą nad wodą, tłum (zapalanie choinki)
+xmas-74 | Mikołaj w saniach w ogrodzie z palmami, rodziny w dzień
+xmas-80 | choinka nocą między palmami, ludzie robią zdjęcia (zapalanie choinki)
