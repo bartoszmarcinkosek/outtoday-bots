@@ -17,7 +17,10 @@ const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
-  'lm_p_eastern_mangroves_boardwalk-3', 'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
+  'lm_p_eastern_mangroves_boardwalk-3', 
+  // 4.12 Bartosz: szare, same trawy/krzaki, mgła i duplikaty – nie zachęcają
+  'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
+  'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
