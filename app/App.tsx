@@ -177,6 +177,16 @@ function Main({ fresh }: { fresh: boolean }) {
   const [showAbout, setShowAbout] = useState(false);
   const [query, setQuery] = useState('');
   const [view, setView] = useState<'list' | 'map'>('list');
+  // 4.12 Bartosz: przy przewijaniu listy chowamy belki (dni/top, sortowanie, filtry) – zostaje miasto i kategorie
+  const [bars, setBars] = useState(true);
+  const lastY = useRef(0);
+  useEffect(() => { setBars(true); lastY.current = 0; }, [tab]);
+  const onListScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
+    const y = e.nativeEvent.contentOffset.y; const dy = y - lastY.current; lastY.current = y;
+    if (y < 20) { if (!bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); } return; }
+    if (dy > 12 && bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(false); }
+    else if (dy < -24 && !bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); }
+  };
   // Ile razy użyto każdego filtra. Najczęstsze trafiają na górę panelu filtrów.
   const [usage, setUsage] = useState<Record<string, number>>({});
   const [usageSnap, setUsageSnap] = useState<Record<string, number>>({});
@@ -721,7 +731,7 @@ function Main({ fresh }: { fresh: boolean }) {
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
-          {tab === 'events' && (
+          {bars && tab === 'events' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               {/* 25.11.2026: bez Tomorrow; Pick a date zaraz po Today */}
@@ -738,8 +748,22 @@ function Main({ fresh }: { fresh: boolean }) {
             </ScrollView>
             </View>
           )}
-          {/* 4.12 Bartosz: Open now / Indoor / Outdoor / Top 10 przeniesione do Filtrów – więcej miejsca */}
-          {tab === 'deals' && (
+          {bars && tab === 'places' && (
+            <View style={styles.chipRow}>
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
+              <Chip label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
+              <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
+              {(OUTDOOR_SEASON ? (['out', 'in'] as const) : (['in', 'out'] as const)).map((v) => (
+                <Chip key={v} label={v === 'out' ? 'Outdoor' : 'Indoor (AC)'} icon={v === 'out' ? 'sunny-outline' : 'snow-outline'}
+                  active={inOut === v} onPress={() => { setInOut(inOut === v ? 'all' : v); count('filter', `quick:${v}`, city); }} />
+              ))}
+              {hasTop10(city) && (
+                <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />
+              )}
+            </ScrollView>
+            </View>
+          )}
+          {bars && tab === 'deals' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               <Chip label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
@@ -772,8 +796,8 @@ function Main({ fresh }: { fresh: boolean }) {
               })}
             </ScrollView>
           </View>
-          {/* 2.12 (Bartosz): sortowanie zawsze widoczne – jedno stuknięcie */}
-          <View style={styles.chipRow}>
+          {/* 2.12 (Bartosz): sortowanie – jedno stuknięcie; 4.12 chowa się przy przewijaniu */}
+          {bars && <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.chipRowIn, { alignItems: 'center' }]}>
               <Ionicons name="swap-vertical" size={18} color={colors.muted} style={{ marginRight: 6, marginBottom: 8 }} />
               {SORTS[tab].filter((k) => !(free && k === 'price')).map((k) => (
@@ -781,8 +805,8 @@ function Main({ fresh }: { fresh: boolean }) {
                   onPress={() => { setSorts({ ...sorts, [tab]: k }); count('filter', `sort:${tab}:${k}`, city); if (k === 'near' && !me) askLocation(); }} />
               ))}
             </ScrollView>
-          </View>
-          <View style={styles.toolbar}>
+          </View>}
+          {bars && <View style={styles.toolbar}>
             <Pressable onPress={openFilters} style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={19} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
@@ -810,7 +834,7 @@ function Main({ fresh }: { fresh: boolean }) {
             </Pressable>}
             <View style={{ flex: 1 }} />
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
-          </View>
+          </View>}
           {cats[tab].length > 0 && (
             <Text style={styles.activeCat}>Showing: {cats[tab].map((k) => labelFor(tab, k).label).join(', ')}</Text>
           )}
@@ -829,6 +853,8 @@ function Main({ fresh }: { fresh: boolean }) {
               ) : card(item, index, list.length ? list : nearby))}
               contentContainerStyle={styles.list}
               refreshControl={refreshControl}
+              onScroll={onListScroll}
+              scrollEventThrottle={32}
               ListFooterComponent={endedCount > 0 ? (
                 <Pressable onPress={() => setShowEnded((v) => !v)} hitSlop={10} style={{ paddingVertical: 14, alignItems: 'center' }}>
                   <Text style={styles.endedLine}>{endedCount} ended earlier today · <Text style={styles.seeAll}>{showEnded ? 'Hide' : 'Show'}</Text></Text>
@@ -910,11 +936,6 @@ function Main({ fresh }: { fresh: boolean }) {
                 <Chip label="Both" icon="swap-horizontal-outline" active={inOut === 'all'} onPress={() => setInOut('all')} />
                 <Chip label="Indoor" icon="snow-outline" active={inOut === 'in'} onPress={() => setInOut('in')} />
                 <Chip label="Outdoor" icon="sunny-outline" active={inOut === 'out'} onPress={() => setInOut('out')} />
-              </View>
-              <Text style={styles.section}>Open and top picks</Text>
-              <View style={styles.wrap}>
-                <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
-                {hasTop10(city) && <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />}
               </View>
             </>
           )}
