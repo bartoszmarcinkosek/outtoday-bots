@@ -919,7 +919,7 @@ function Main({ fresh }: { fresh: boolean }) {
             return (
               <Pressable key={k} style={styles.tabBtn} onPress={() => { setShowFavs(true); count('tab', 'favs', city); }} accessibilityLabel="Favourites">
                 <View style={styles.tabPill}>
-                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={26} color={favs.length ? '#FF8FA3' : colors.muted} />
+                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={26} color="#FF3B30" />
                 </View>
                 <Text style={styles.tabText}>Favourites</Text>
               </Pressable>
