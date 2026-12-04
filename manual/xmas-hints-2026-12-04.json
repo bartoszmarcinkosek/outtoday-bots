@@ -1,0 +1,47 @@
+{
+ "note": "4.12.2026 – sprawdzenie 11 świątecznych kart z audit/hints_pending.json na oficjalnych stronach (przeglądarka bota, diag_hints11). Zatwierdzone tylko z datą i godziną na stronie.",
+ "approve_event_ids": [
+  {
+   "id": "ca7ca188-c42f-4ff8-9560-d6e2c6e8f563",
+   "set": {
+    "start_date": "2026-12-04",
+    "end_date": "2026-12-04",
+    "start_time": "17:00",
+    "end_time": "20:00",
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "id": "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad",
+   "set": {
+    "price_text": "Soft package AED 399; Premium package AED 599 (high-top tables only)"
+   }
+  },
+  {
+   "id": "0fe5641c-65fb-4753-904c-2bccec839fd8",
+   "set": {
+    "description": "McGettigan's Ibn Battuta Gate holds a family-friendly Christmas Day brunch with a festive buffet featuring roast turkey and the classic trimmings. Live festive entertainment runs through the afternoon."
+   }
+  },
+  "6595f378-3353-4753-96b7-3f26ae69706a",
+  "e0ed8f9f-1026-4f6e-856a-2ac843376aec",
+  {
+   "id": "8a843814-4ed3-4687-a1e7-796a4257c821",
+   "set": {
+    "kid_friendly": true,
+    "description": "A beachside Christmas Day brunch at Casita by Casa Amor, with Mediterranean-inspired sharing dishes and a live bossa nova band. Three drinks packages are offered, and children have their own lower rate.",
+    "price_text": "AED 525 (non-alcoholic); AED 795 (house beverages); AED 895 (alcoholic and Champagne); children 4–12 AED 250; 3 and under free"
+   }
+  },
+  "c0c525d7-2a48-454e-ad2c-211cbce98cc5"
+ ],
+ "verified_event_ids": [
+  "ca7ca188-c42f-4ff8-9560-d6e2c6e8f563",
+  "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad",
+  "0fe5641c-65fb-4753-904c-2bccec839fd8",
+  "6595f378-3353-4753-96b7-3f26ae69706a",
+  "e0ed8f9f-1026-4f6e-856a-2ac843376aec",
+  "8a843814-4ed3-4687-a1e7-796a4257c821",
+  "c0c525d7-2a48-454e-ad2c-211cbce98cc5"
+ ]
+}
