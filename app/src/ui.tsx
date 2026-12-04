@@ -13,7 +13,8 @@ export function Chip(props: { label: string; active: boolean; onPress: () => voi
       style={[styles.chip, props.active && { backgroundColor: tint, borderColor: tint }]}
     >
       {props.icon && (
-        <Ionicons name={props.icon} size={16} color={props.active ? colors.bg : colors.muted} style={{ marginRight: 5 }} />
+        // 4.12 (Bartosz, wzór Platinumlist): ikonka pełna, kolorowa i większa
+        <Ionicons name={String(props.icon).replace(/-outline$/, '') as IconName} size={21} color={props.active ? colors.bg : tint} style={{ marginRight: 7 }} />
       )}
       <Text style={[styles.chipText, props.active && { color: colors.bg, fontWeight: '700' }]}>{props.label}</Text>
     </Pressable>
@@ -199,10 +200,10 @@ export function Empty(props: { text: string }) {
 
 const styles = StyleSheet.create({
   chip: {
-    flexDirection: 'row', alignItems: 'center', paddingHorizontal: 13, paddingVertical: 8, borderRadius: 18,
+    flexDirection: 'row', alignItems: 'center', paddingHorizontal: 15, paddingVertical: 10, borderRadius: 22,
     backgroundColor: colors.chip, borderWidth: 1, borderColor: colors.border, marginRight: 8, marginBottom: 8,
   },
-  chipText: { color: colors.text, fontSize: 14 },
+  chipText: { color: colors.text, fontSize: 15, fontWeight: '600' },
   pill: { paddingHorizontal: 8, paddingVertical: 2, borderRadius: 9, marginRight: 6, marginBottom: 4 },
   pillText: { fontSize: 11, fontWeight: '700' },
   pillRow: { flexDirection: 'row', flexWrap: 'wrap', marginBottom: 4, paddingRight: 26 },

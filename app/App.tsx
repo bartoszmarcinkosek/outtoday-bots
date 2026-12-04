@@ -778,7 +778,7 @@ function Main({ fresh }: { fresh: boolean }) {
                   <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label}
                     onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all || on ? [] : [k] }); count('filter', `cat:${tab}:${k}`, city); }}>
                     <View style={[styles.catIcon, { backgroundColor: c.accent + '2E' }, on && { borderColor: c.accent, borderWidth: 2 }]}>
-                      <Ionicons name={all ? 'apps' : iconFor(k)} size={24} color={c.accent} />
+                      <Ionicons name={all ? 'apps' : iconFor(k)} size={30} color={c.accent} />
                     </View>
                     <Text numberOfLines={1} style={[styles.catLabel, on && { color: c.accent, fontWeight: '700' }]}>{c.label}</Text>
                   </Pressable>
@@ -1360,11 +1360,11 @@ const styles = StyleSheet.create({
   },
   newBannerText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: '600' },
   errorText: { color: colors.errorText, fontSize: 13 },
-  chipRow: { height: 50, flexGrow: 0, flexShrink: 0 },
-  catRow: { height: 86, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
-  catTile: { width: 74, alignItems: 'center', marginHorizontal: 2 },
-  catIcon: { width: 54, height: 54, borderRadius: 16, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
-  catLabel: { color: colors.muted, fontSize: 12, marginTop: 5, maxWidth: 72 },
+  chipRow: { height: 58, flexGrow: 0, flexShrink: 0 },
+  catRow: { height: 100, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
+  catTile: { width: 80, alignItems: 'center', marginHorizontal: 2 },
+  catIcon: { width: 62, height: 62, borderRadius: 18, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
+  catLabel: { color: colors.text, fontSize: 13, marginTop: 6, maxWidth: 78 },
   chipRowIn: { paddingHorizontal: 16, alignItems: 'flex-start' },
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
