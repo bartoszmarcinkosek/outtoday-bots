@@ -1,8 +1,35 @@
 {
- "note": "Poprawka miejsca: 'Al Jazeera Al Hamra' dawało zdjęcie opuszczonej wioski (lm_jazeera_hamra), a festiwal jest w hotelu Al Hamra Residence.",
- "update_event_ids": [
-  {"id": "d6d4e76a-6054-4097-98f9-db234e06e945", "set": {"venue": "Al Hamra Residence (by White Beach), Al Hamra Village"}},
-  {"id": "6b82434d-bb9f-4404-b7a4-9f18ac0596df", "set": {"venue": "Al Hamra Residence (by White Beach), Al Hamra Village"}},
-  {"id": "b1fa44cf-7899-46af-92ea-4b154b098172", "set": {"venue": "Al Hamra Residence, Al Hamra Village"}}
+ "note": "Bartosz 4.12: wiadomość i plakat od organizatorów z WhatsApp (grupa ABU DHABI COOL EVENTS). Materiał od organizatora = potwierdzenie. Bez numerów telefonów prywatnych osób.",
+ "events": [
+  {
+   "title": "Christmas Porcelain Workshop with Hajar Alblooshi",
+   "category": "classes",
+   "start_date": "2026-12-19",
+   "start_time": "12:00",
+   "venue": "COBA, Nation Towers Mall",
+   "city": "Abu Dhabi",
+   "kid_friendly": true,
+   "registration_required": true,
+   "price_text": "Book by DM to COBA",
+   "description": "A festive porcelain decorating workshop at COBA led by Emirati porcelain artist Hajar Alblooshi. Decorate your own teacup, mug or small platter with Christmas-themed decals to keep or give as a gift. For adults and children aged 5+, no experience needed. Places are booked by direct message.",
+   "status": "approved",
+   "source_name": "COBA / Hajar Alblooshi (wiadomość organizatora)"
+  },
+  {
+   "title": "Creating an Ocean – social art project at the UN Water Conference",
+   "category": "community",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-10",
+   "start_time": "10:00",
+   "venue": "The Climate Tribe Hub (MiZa, port area) and EU Pavilion, ADNEC",
+   "city": "Abu Dhabi",
+   "is_free": true,
+   "registration_required": true,
+   "price_text": "Free, registration required",
+   "description": "An inclusive art project for people aged 14+ of all abilities, part of the 2026 UN Water Conference. Mon 7 Dec, Explore and create: The Climate Tribe Hub, MiZa area (port area), 10:00–12:00 or 12:30–14:00. Thu 10 Dec, Present and contribute: European Union Pavilion, ADNEC, 16:30–18:30. Certificate for joining both days. Access support available on request. By the Institute for Inclusion and Accessibility and The Climate Tribe.",
+   "official_url": "https://form.jotform.com/263233669491061",
+   "status": "approved",
+   "source_name": "FIA Institute for Inclusion and Accessibility / The Climate Tribe (plakat organizatora)"
+  }
  ]
 }
