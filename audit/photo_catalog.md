@@ -256,8 +256,8 @@ sailing-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 santa-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 santa-2 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 skydive-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
-sport_ladies-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
-sport_ladies-2 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
+sport_ladies-1 | kobiety grają w piłkę nożną na boisku wieczorem, panorama wieżowców
+sport_ladies-2 | kolarki na promenadzie nad morzem, panorama Dubaju (tylko Dubaj)
 surfpark-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 tennis-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
 trail_mountain-1 | Canva 28.11, sprawdzone wizualnie – pasuje do klucza
@@ -638,3 +638,4 @@ xmas-71 | nocny jarmark świąteczny ze stoiskami wśród palm (tylko jarmarki)
 xmas-72 | duża choinka nocą nad wodą, tłum (zapalanie choinki)
 xmas-74 | Mikołaj w saniach w ogrodzie z palmami, rodziny w dzień
 xmas-80 | choinka nocą między palmami, ludzie robią zdjęcia (zapalanie choinki)
+cycling-60 | kolarze na drodze przez pustynię o zachodzie, na czele kolarka

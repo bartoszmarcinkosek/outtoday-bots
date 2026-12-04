@@ -1588,6 +1588,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // tester 5.12 (po sprawdzeniu photo-audit): karty, które po regułach wciąż miały złe zdjęcie
+  ['cded4c15-8ff4-4163-8c60-5a5b4473114f', ['night_out-5']],  // Sunday All Star Night (Lucky Voice – karaoke) – nie plażowy lounge
+  ['230683ef-f60c-45c4-b6e7-9d7e76e6d21c', ['theatre-50']],  // Knot / Just One Tile – taniec w Black Box NYUAD, nie kampus
+  ['3cf05b0e-e81e-4f72-9d40-8becaa3f565c', ['theatre-40']],  // Face Aux Murs – cyrk w Red Theater NYUAD, nie kampus
+  ['7311686c-af14-413f-b937-1663f22dc3f9', ['cycling-60']],  // Hudayriyat Women's Cycling – kolarka na czele na drodze przez pustynię, nie sami mężczyźni
+  ['f3171b67-9c46-44c6-be9e-af66445d6e1c', ['xmas-51']],  // Wagyu, Fire & Mistletoe – świąteczna kolacja, nie arabskie meze
   ['83d6c337-f2b7-4a05-9732-14a2aa1d052a', ['xmas-74']],  // Santa's Arrival by the Beach (Anantara) – Mikołaj w saniach wśród palm, nie europejski jarmark (tester A 5.12)
   ['64717288-a088-421c-867e-59b13b76e510', ['theatre-40']],  // Cycles – Boy Blue (taniec w The Arts Center NYUAD) – scena, nie kampus (tester A 5.12)
   ['d4f89e03-a8f2-4011-84c0-5f4ec13f70f3', ['f1screen-60']],  // GP Abu Dhabi – pokazy w Buffalo Wings (Bartosz 4.12: było zdjęcie piłki)
