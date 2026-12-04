@@ -94,40 +94,50 @@ def photo_for(kind: str, key: str, title: str, place_text: str, cat: str, city: 
     return pool[i]
 
 
-def _font(size: int):
+def _font(size: int, black: bool = False):
     from PIL import ImageFont
-    for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/System/Library/Fonts/Helvetica.ttc"):
-        if os.path.exists(f):
+    names = ([os.path.join(ROOT, "bot/fonts/InterDisplay-Black.otf")] if black else [os.path.join(ROOT, "bot/fonts/Inter-SemiBold.otf")]) + [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/System/Library/Fonts/Helvetica.ttc"]
+    for f in names:
+        try:
             return ImageFont.truetype(f, size)
+        except OSError:
+            continue
     return ImageFont.load_default(size=size)
 
 
 def share_card(src: str | None, out: str) -> None:
-    """Obrazek podglądu linku (WhatsApp, Instagram, Facebook): zdjęcie 1200x630 + logo OutToday w rogu."""
+    """Obrazek podglądu linku (WhatsApp, Instagram, Facebook) 1200x630.
+    4.12.2026 (Bartosz wybrał wariant A): zdjęcie u góry, granatowy pas u dołu z dużym logo i nazwą."""
     from PIL import Image, ImageDraw
-    W, H = 1200, 630
+    W, H, TOP = 1200, 630, 370
+    NAVY, GOLD = (30, 40, 70), (255, 179, 107)
+    im = Image.new("RGB", (W, H), NAVY)
     if src:
-        im = Image.open(src).convert("RGB")
-        k = max(W / im.width, H / im.height)
-        im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
-        x, y = (im.width - W) // 2, (im.height - H) // 3
-        im = im.crop((x, y, x + W, y + H))
-    else:
-        im = Image.new("RGB", (W, H), (17, 24, 39))
-    shade = Image.new("L", (W, H), 0)
-    d = ImageDraw.Draw(shade)
-    for i in range(300):  # ciemny pasek u dołu pod logo
-        d.line([(0, H - i), (W, H - i)], fill=int(235 * (1 - i / 300)))
-    im = Image.composite(Image.new("RGB", (W, H), (0, 0, 0)), im, shade)
-    # logo większe (prośba właściciela 26.11.2026 – w podglądzie WhatsApp było za małe)
-    S = 170
+        ph = Image.open(src).convert("RGB")
+        k = max(W / ph.width, TOP / ph.height)
+        ph = ph.resize((round(ph.width * k) + 1, round(ph.height * k) + 1), Image.LANCZOS)
+        x, y = (ph.width - W) // 2, (ph.height - TOP) // 3
+        im.paste(ph.crop((x, y, x + W, y + TOP)), (0, 0))
+    if not src:  # bez zdjęcia: logo i nazwa na środku granatowego tła
+        S = 260
+        logo = Image.open(os.path.join(ROOT, "app/assets/icon.png")).convert("RGBA").resize((S, S), Image.LANCZOS)
+        mask = Image.new("L", (S, S), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, S - 1, S - 1), radius=56, fill=255)
+        im.paste(logo, ((W - S) // 2, 60), mask)
+        dr = ImageDraw.Draw(im)
+        for txt, fn, col, y in (("OutToday", _font(110, black=True), (255, 255, 255), 350), ("What's on in the UAE · free app", _font(40), GOLD, 495)):
+            dr.text(((W - dr.textlength(txt, font=fn)) / 2, y), txt, font=fn, fill=col)
+        im.save(out, "JPEG", quality=72, optimize=True, progressive=True)
+        return
+    S = 230
     logo = Image.open(os.path.join(ROOT, "app/assets/icon.png")).convert("RGBA").resize((S, S), Image.LANCZOS)
     mask = Image.new("L", (S, S), 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, S - 1, S - 1), radius=38, fill=255)
-    im.paste(logo, (44, H - S - 40), mask)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, S - 1, S - 1), radius=50, fill=255)
+    im.paste(logo, (50, 330), mask)
     dr = ImageDraw.Draw(im)
-    dr.text((44 + S + 30, H - S - 30), "OutToday", font=_font(86), fill=(255, 255, 255))
-    dr.text((44 + S + 34, H - 92), "What's on in the UAE · free app", font=_font(38), fill=(225, 230, 242))
+    dr.text((310, 400), "OutToday", font=_font(110, black=True), fill=(255, 255, 255))
+    dr.text((316, 535), "What's on in the UAE · free app", font=_font(40), fill=GOLD)
     im.save(out, "JPEG", quality=72, optimize=True, progressive=True)
 
 
@@ -388,7 +398,7 @@ with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
 with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as fh:
     fh.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
 
-OG_MARK = os.path.join(OUT, "img", "og-v2.txt")  # zmiana wyglądu podglądu → wszystkie obrazki od nowa
+OG_MARK = os.path.join(OUT, "img", "og-v3.txt")  # zmiana wyglądu podglądu → wszystkie obrazki od nowa
 # usuń strony wpisów, które już się skończyły albo zostały wycofane
 for f in os.listdir(os.path.join(OUT, "e")):
     if f.endswith(".html") and f not in keep:
