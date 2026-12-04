@@ -19,6 +19,7 @@ import {
   Item, SORT_LABEL, Shortcut, SortKey, buildItems, setPopularity, dealEndedToday, dealOnDay, dealOnNow, searchItems, shortcutsFor, sortItems, todayIso,
   placeOpen, nearbyDeals,
   endedToday,
+  eventOnNow,
 } from './src/logic';
 import { ZoneMap } from './src/map';
 import { CityStats, Onboarding } from './src/onboarding';
@@ -166,6 +167,7 @@ function Main({ fresh }: { fresh: boolean }) {
     setSorts((o) => (Object.values(o).includes('price') ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v === 'price' ? 'default' : v])) as typeof o : o));
   }, [free]);
   const [evening, setEvening] = useState(false);
+  const [onNowEv, setOnNowEv] = useState(false);
   const [showEnded, setShowEnded] = useState(false); // widoki „Today”: pokaż też to, co dziś już się skończyło
   const [lastChance, setLastChance] = useState(false); // tylko eventy, które wkrótce się kończą
   const [interests, setInterests] = useState<string[] | null>(null); // null = jeszcze nie wybrano
@@ -527,6 +529,7 @@ function Main({ fresh }: { fresh: boolean }) {
         .filter((i) => !ladies || i.ladies)
         .filter((i) => t !== 'events' || inRange(i.event!, range))
         .filter((i) => t !== 'events' || !evening || (i.event!.start_time ?? '') >= '17:00')
+        .filter((i) => t !== 'events' || !onNowEv || eventOnNow(i.event!))
         .filter((i) => t !== 'events' || !lastChance || i.endsSoon)
         .filter((i) => t !== 'places' || inOut === 'all' || i.indoor === (inOut === 'in'))
         .filter((i) => t !== 'places' || !topOnly || !hasTop10(city) || i.top != null)
@@ -554,7 +557,7 @@ function Main({ fresh }: { fresh: boolean }) {
       }
       return sorted;
     },
-    [local, all, cats, free, kid, pet, ladies, day, inOut, dealDay, cap, sorts, topOnly, openOnly, city, evening, lastChance, showEnded, radius, extra],
+    [local, all, cats, free, kid, pet, ladies, day, inOut, dealDay, cap, sorts, topOnly, openOnly, city, evening, onNowEv, lastChance, showEnded, radius, extra],
   );
 
   const list = useMemo(() => (tab === 'today' ? [] : listFor(tab)), [tab, listFor]);
@@ -596,12 +599,12 @@ function Main({ fresh }: { fresh: boolean }) {
   }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeCount =
-    (tab === 'events' ? 0 : Number(free) + Number(kid)) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
+    (tab === 'events' ? 0 : Number(free) + Number(kid)) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
     (tab === 'places' && inOut !== 'all' ? 1 : 0) + (tab === 'places' && topOnly ? 1 : 0) + (tab === 'places' && openOnly ? 1 : 0) +
     ((tab === 'deals' || tab === 'events') && cap !== null ? 1 : 0);
 
   const clearFilters = () => {
-    setFree(false); setKid(false); setPet(false); setLadies(false); setEvening(false); setLastChance(false); setInOut('all'); setCap(null); setTopOnly(false); setOpenOnly(false);
+    setFree(false); setKid(false); setPet(false); setLadies(false); setEvening(false); setOnNowEv(false); setLastChance(false); setInOut('all'); setCap(null); setTopOnly(false); setOpenOnly(false);
     setCats({ events: [], places: [], deals: [] });
   };
 
@@ -766,6 +769,7 @@ function Main({ fresh }: { fresh: boolean }) {
               {DAY_CHIPS.slice(0, 1).map((d) => (
                 <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
+              <Chip small label="On now" icon="radio-outline" active={onNowEv} onPress={() => { if (!onNowEv) setDay('today'); setOnNowEv(!onNowEv); count('filter', 'quick:onnow', city); }} />
               <Chip small label={isDate ? fmtPick(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
               {DAY_CHIPS.slice(1).map((d) => (
                 <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
@@ -965,6 +969,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 {DAY_CHIPS.slice(1).map((d) => (
                   <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
                 ))}
+                <Chip small label="On now" icon="radio-outline" active={onNowEv} onPress={() => { if (!onNowEv) setDay('today'); setOnNowEv(!onNowEv); }} />
                 <Chip small label="Evening" icon="moon-outline" active={evening} onPress={() => setEvening(!evening)} />
                 <Chip small label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => setLastChance(!lastChance)} />
               </View>

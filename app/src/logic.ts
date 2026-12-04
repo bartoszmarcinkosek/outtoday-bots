@@ -284,6 +284,16 @@ export function eventOverToday(e: EventRow, now: Date = new Date()): boolean {
   if (e.start_time && end === e.start_date) return mins > toMin(e.start_time) + 180;
   return false;
 }
+/** 4.12 Bartosz: wydarzenie trwa teraz – dziś w jego datach, znana godzina startu już minęła i jeszcze się nie skończyło. */
+export function eventOnNow(e: EventRow, now: Date = new Date()): boolean {
+  const today = todayIso(now);
+  const end = e.end_date ?? e.start_date;
+  if (e.start_date > today || end < today || !e.start_time) return false;
+  const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+  const st = e.start_time.slice(0, 5);
+  if (e.end_time && e.end_time.slice(0, 5) <= st) return hm >= st || hm < e.end_time.slice(0, 5); // po północy
+  return hm >= st && !eventOverToday(e, now);
+}
 /** Pozycja, która dziś już się skończyła (do chowania w widokach „Today”). */
 export function endedToday(i: Item, now: Date = new Date()): boolean {
   if (i.deal) return dealEndedToday(i.deal, now);
