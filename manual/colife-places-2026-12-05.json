@@ -1,0 +1,30 @@
+{
+ "note": "Bartosz 5.12: podpowiedź z @colife.ae (przewodnik); każde miejsce sprawdzone u operatora/oficjalnie. Al Qudra Lakes, Love Lake, Alserkal, Miracle Garden, Hatta, Kite Beach już były.",
+ "places": [
+  {"name": "Marsa Boulevard", "category": "attractions", "area": "Dubai Creek, Marsa Al Khor (near Dubai Festival City Mall)", "city": "Dubai",
+   "hours_text": "Seasonal (winter): weekdays 4pm–12am, weekends 4pm–1am", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.instagram.com/marsaboulevard/",
+   "description": "Seasonal waterfront destination on Dubai Creek with 20+ homegrown food and coffee concepts, pop-ups, wellness and family activities. Best around sunset.",
+   "status": "approved", "source_name": "Al-Futtaim (operator) + @marsaboulevard"},
+  {"name": "Roofline by DIFC", "category": "attractions", "area": "DIFC podium between Gate Avenue and Gate District", "city": "Dubai",
+   "hours_text": "Season 1 Nov 2026 – 30 Apr 2027; hours vary by venue", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/roofline-difc",
+   "description": "Open-air rooftop strip in DIFC with homegrown speciality coffee, dining, pop-ups and skyline views of Burj Khalifa. Free entry; Financial Centre Metro is a short walk away.",
+   "status": "approved", "source_name": "Visit Dubai (official calendar)"},
+  {"name": "ZETA Seventy Seven", "category": "attractions", "area": "Level 77, Address Beach Resort, JBR", "city": "Dubai",
+   "hours_text": "Breakfast 8–11.30am, lunch 12.30–4pm, dinner 8.30pm–12am; 21+", "is_free": false, "kid_friendly": false, "is_indoor": false,
+   "official_url": "https://www.addresshotels.com/en/restaurant/address-beach-resort/zeta-seventy-seven/",
+   "description": "Open-air Asian-fusion rooftop restaurant on the 77th floor beside the world's highest outdoor infinity pool, with views of Bluewaters, Ain Dubai and Palm Jumeirah. Pool day passes available.",
+   "status": "approved", "source_name": "Address Hotels (official site)"},
+  {"name": "Hidden Desert Café", "category": "daytrips", "area": "Al Lisaili (near Al Qudra Road)", "city": "Dubai",
+   "hours_text": "Seasonal winter pop-up, evenings; check @hidden_dubai", "is_free": false, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.instagram.com/hidden_dubai/",
+   "description": "Seasonal boho café in the dunes with a mirrored installation, bonfires and sunset views; coffee, hot chocolate, desserts and casual bites. About 45 minutes from the city.",
+   "status": "approved", "source_name": "@hidden_dubai (official account)"},
+  {"name": "Green Trend Landscape & Mihbash Café", "category": "parks", "area": "Warsan 3", "city": "Dubai",
+   "hours_text": "Café 9am–9pm", "is_free": true, "kid_friendly": true, "is_indoor": false,
+   "official_url": "https://www.instagram.com/mihbash.ae/",
+   "description": "Plant nursery that feels like a hidden garden: palms, tropical plants, koi ponds and peacocks, with Mihbash Café for coffee and light meals.",
+   "status": "approved", "source_name": "@greentrendlandscape / @mihbash.ae (official accounts)"}
+ ]
+}
