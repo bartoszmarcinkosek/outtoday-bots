@@ -19,7 +19,7 @@ const DISABLED = new Set([
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
   'lm_p_eastern_mangroves_boardwalk-3', 
   // 4.12 Bartosz: szare, same trawy/krzaki, mgła i duplikaty – nie zachęcają
-  'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_yas_marina_circuit-4', 'parks-1', 'parks-2', 'parks-3', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
+  'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_yas_marina_circuit-4', 'xmas-31', 'xmas-33', 'xmas-30', 'xmas-32', 'xmas-35', 'happy_hour-31', 'theatre-3', 'orchestra-2', 'nightlife-4', 'books-4', 'daytrips-2', 'parks-1', 'parks-2', 'parks-3', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
   'beaches-2', 'golf-2', 'market-3', 'attractions-2', 'lm_p_seaworld_yas_island-1', 'lm_p_mina_market-1',  // 4.12 przegląd miejsc: różowa szara plaża, wózki golfowe, europejski jarmark, szara kolejka, flamingi z wężem, szyld
   'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
@@ -697,7 +697,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'island_trip-60': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -716,6 +716,7 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  ['theatre-62', /circus|acrobat|aerial|cirque|trapeze/i],  // 4.12: akrobaci tylko przy cyrku
   // tester 4.12: dinner-40 (stek, nocna panorama) dawało Filipino/Polynesian/Asian buffet, Wine and Cheese i grill w Fudżajrze; dinner-35 (Burj Al Arab w tle) przy Arabic Night w Al Barsha;
   // culture-6 (tancerze ludowi) przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey)
   ['dinner-40', /steak|tomahawk|wagyu|entrec|wellington|welly|ribeye|sirloin|\bgrill\b|grill house|chophouse|\bmeat/i],
@@ -811,7 +812,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['museums-4', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
   ['daytrips-4', /musandam|khasab|dhow|boat|cruise|fjord/i],
   // pustynne safari 4x4 tylko przy safari/wydmach – wędrówka po wadi to nie dune bashing; boisko amatorskie tylko przy grze amatorskiej, nie przy meczu ligi (28.11)
-  ['daytrips-2', /safari|dune|desert|4x4|off.?road/i],
+  ['daytrips-61', /safari|dune|desert|4x4|off.?road/i],
   ['daytrips-3', /safari|dune|desert|4x4|off.?road/i],
   ['football-2', /amateur|social|casual|pick.?up|futsal|5.?a.?side|7.?a.?side|kick.?about|league night|beginners?/i],
   ['yoga-2', /beach|sunrise|sea\b|shore/i],
@@ -908,7 +909,7 @@ const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
-const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-4', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
@@ -968,9 +969,9 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
-  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-31', 'xmas-51'].includes(n)) return false;
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51'].includes(n)) return false;
   // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
-  if ((n === 'xmas-31' || n === 'xmas-8' || n === 'xmas-9') && !meal) return false;
+  if ((n === 'xmas-70' || n === 'xmas-8' || n === 'xmas-9') && !meal) return false;
   return true;
 }
 
@@ -1426,7 +1427,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/rashid al khader house|bait al serkal|shees heritage museum/i, ['heritage-1']],
   [/kalba ice factory|dubai municipality museum|historical documents centre|sultan al-qasimi centre|holy quran academy/i, ['museums-1', 'museums-4']],
   [/natural history & botanical museum|al dhaid wildlife museum/i, ['museums-3']],
-  [/sharjah public library/i, ['books-4']],
+  [/sharjah public library/i, ['books-61']],
   [/^big red$/i, ['desert-1', 'desert-30']],
   [/sonara camp/i, ['desert-33', 'desert-34']],
   [/al tallah camel/i, ['camel-1']],
@@ -1465,7 +1466,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/yas island boat tour|yellow boats?|speed ?boat/i, ['speedboat-1']],
   [/\babra\b/i, ['boat-1']],
   [/boat tour/i, ['boat-1', 'boat-2']],
-  [/sunset desert safari|platinum heritage/i, ['daytrips-2', 'daytrips-3']],
+  [/sunset desert safari|platinum heritage/i, ['daytrips-61', 'daytrips-3']],
   [/sharjah safari/i, ['zoo-1']],
   [/kalba corniche|fujairah sea view|al khor waterfront|sira khorfakkan/i, ['beaches-2']],
   [/musical road/i, ['daytrips-1']],
@@ -1485,7 +1486,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al ain raceway/i, ['karting-1']],
   [/falcon hospital/i, ['falcon-1']],
   [/cat cafe/i, ['catcafe-1']],
-  [/bookends|house of wisdom/i, ['books-3', 'books-4']],
+  [/bookends|house of wisdom/i, ['books-3', 'books-61']],
   [/courtyard playhouse/i, ['theatre-1', 'theatre-2']],
   [/time out market/i, ['foodhall-1']],
   [/reem flora|flower market/i, ['flowermarket-1']],
@@ -1630,11 +1631,11 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['cce87b2d-d9cc-4d94-a1e5-e6d0e614f250', ['lm_yas_marina_circuit-1']],  // Race Weekend VIP Terrace at Ishtar
   ['b5d626d9-c842-4d37-bb7a-c767045e05f6', ['market-1']],  // RAK Eats Festival – nocny targ z jedzeniem, nie korytarz galerii
   ['6a05ba38-1ff3-4c52-9299-38dcedf7df80', ['food-1']],  // Arabian Theme Night – arabskie dania, nie tacos
+  ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['island_trip-60']],  // The World Islands – 4.12 Bartosz: zamiast zdjęcia z Wikimedia
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['kids_art_park-60']],  // 4.12: naturalne zdjęcie wystawy w parku  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
   ['1eaf3cf4-0c02-4938-aebe-531f1b9b26c0', ['lm_p_mohammed_bin_salem_mosque-1']],  // Mohammed Bin Salem Mosque (RAK) – prawdziwe zdjęcie z Wikimedia
-  ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['lm_p_world_islands-2']],  // The World Islands – wyspy z góry (3.12: -1 szare, wyłączone)
   // 2.12: ogólne zdjęcia rodzaju (Bartosz: Julka i Aga nie będą w tych miejscach). Pliki z Canvy (467–471) dojdą po imporcie – do tego czasu ikonka
   ['8a46d8f0-4864-49e1-a706-a21dc9c87b11', ['tethered_balloon-40', 'tethered_balloon-1']],  // The Dubai Balloon – balon na uwięzi (nie balon nad pustynią)
   ['d3419435-7245-42e9-b2de-0b4fe252027b', ['quiz_room-1']],  // Quiz Room Abu Dhabi – teleturniej, nie quiz w pubie
@@ -1646,7 +1647,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['indoor_skydive-1']],  // Yas SkyDive Arena
-  ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-30', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
+  ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-72', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
   ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-1']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
   ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-1']],  // Fili Petting Farm
   ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-3']],  // RAK Animal Welfare Centre – pies bez krat
@@ -1790,10 +1791,10 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['15b5ff43-250f-4e64-9f24-4af98acf299d', ['santa-60', 'santa-4']],  // Santa's Secret Workshop – Mikołaj z dziećmi (30.11 – karty z ikonką)
   ['1672ace7-55e8-40f6-bcce-e45a3c5be3c7', ['science_show-1']],  // Tesla Science Show – dzieci i eksperyment (30.11 – karty z ikonką)
   ['3fb592c6-6302-4b8f-bfb2-5c9a81b40c02', ['festivals-2']],  // Chinese New Year – czerwone lampiony (30.11 – karty z ikonką)
-  ['58e25761-3e1c-4460-97f8-c9939c6d9468', ['xmas-31']],  // Christmas at 261 Lawn & Terrace – świąteczny stół na dziedzińcu (30.11 – karty z ikonką)
+  ['58e25761-3e1c-4460-97f8-c9939c6d9468', ['xmas-70']],  // Christmas at 261 Lawn & Terrace – świąteczny stół na dziedzińcu (30.11 – karty z ikonką)
   ['6598c402-7edc-42ba-8b3c-d13b5562928f', ['cinema_indoor-1']],  // Ciné-goûter – sala kinowa (30.11 – karty z ikonką)
   ['75f6cffa-b317-4697-9d20-4a1665a27757', ['festivals-1']],  // National Day Family Festival Mina Al Arab – arabski festiwal (30.11 – karty z ikonką)
-  ['d69315f1-a896-429d-9cbb-25f1d718501b', ['xmas-30']],  // Christmas Tree Lighting Swissôtel – choinka w hotelowym lobby (30.11 – karty z ikonką)
+  ['d69315f1-a896-429d-9cbb-25f1d718501b', ['xmas-72']],  // Christmas Tree Lighting Swissôtel – choinka w hotelowym lobby (30.11 – karty z ikonką)
   ['e12fb032-125c-48b8-b65d-df984f1f11ff', ['kids-4']],  // Boo Boo Laand – sala zabaw (30.11 – karty z ikonką)
   ['f2a2836c-f1b3-45d0-ad4f-7b8f53839191', ['family-4']],  // Family Fun Day Al Maya – rodzina na plaży (30.11 – karty z ikonką)
   ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-1']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)

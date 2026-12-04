@@ -1,6 +1,6 @@
 import { Ionicons } from '@expo/vector-icons';
 import React, { useState } from 'react';
-import { Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
+import { Image, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { sendSuggestion } from './api';
 import { REPORT_EMAIL } from './config';
 import { IconName } from './logic';
@@ -14,6 +14,8 @@ const VERSION = '1.0.0';
 export function AboutSheet(props: { visible: boolean; onClose: () => void; onSuggest: () => void; onTour?: () => void }) {
   return (
     <Sheet visible={props.visible} onClose={props.onClose} title="About OutToday">
+      {/* 4.12 Bartosz: logo także w „About” */}
+      <Image source={require('../assets/icon.png')} style={{ width: 84, height: 84, borderRadius: 20, alignSelf: 'center', marginBottom: 14 }} accessibilityLabel="OutToday logo" />
       <Text style={styles.p}>
         OutToday shows events, places and deals across all seven emirates, in one free app with no account and no ads.
       </Text>

@@ -197,11 +197,14 @@ function Main({ fresh }: { fresh: boolean }) {
   const restoreTo = useRef<number | null>(null);
   const lastY = useRef(0);
   const listRef = useRef<FlatList<Item>>(null);
+  const listH = useRef({ content: 0, view: 0 });
   useEffect(() => { const y = offsets.current[tab] ?? 0; lastY.current = y; restoreTo.current = y > 0 ? y : null; const t = setTimeout(() => { restoreTo.current = null; }, 800); return () => clearTimeout(t); }, [tab]);
   const onListScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
     const y = e.nativeEvent.contentOffset.y; const dy = y - lastY.current; lastY.current = y;
     if (restoreTo.current == null) offsets.current[tab] = y;
     if (y < 20) { if (!bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); } return; }
+    // krótka lista: nie chowamy belek, bo ekran by przeskakiwał (4.12)
+    if (listH.current.content - listH.current.view < 250) return;
     if (dy > 12 && bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(false); }
   };
   // Ile razy użyto każdego filtra. Najczęstsze trafiają na górę panelu filtrów.
@@ -881,7 +884,9 @@ function Main({ fresh }: { fresh: boolean }) {
               ref={listRef}
               key={`list-${tab}`}
               onScroll={onListScroll}
+              onLayout={(e) => { listH.current.view = e.nativeEvent.layout.height; }}
               onContentSizeChange={(_w, h) => {
+                listH.current.content = h;
                 const y = restoreTo.current;
                 if (y != null && h > y) { restoreTo.current = null; listRef.current?.scrollToOffset({ offset: y, animated: false }); }
               }}
@@ -919,7 +924,7 @@ function Main({ fresh }: { fresh: boolean }) {
             return (
               <Pressable key={k} style={styles.tabBtn} onPress={() => { setShowFavs(true); count('tab', 'favs', city); }} accessibilityLabel="Favourites">
                 <View style={styles.tabPill}>
-                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={26} color="#FF3B30" />
+                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={26} color={favs.length ? '#FF8FA3' : colors.muted} />
                 </View>
                 <Text style={styles.tabText}>Favourites</Text>
               </Pressable>
