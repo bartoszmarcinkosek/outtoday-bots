@@ -1,1 +1,8 @@
-# 2026-12-04 – błędy apki: poprawione (504 – ponowienie w getTable, filtr zgłoszeń)
+# 2026-12-04 – błędy apki do poprawienia przez zadanie 06:13 (po poprawce wyczyść plik)
+ER|1|AppError: load: The request timed out.|ios 27.2.1 · runtime 1.0.0 · update 01a240b5 ⏎ Error: The request timed out.
+
+**AppError: load: The request timed out.** (ios 27.2.1, runtime 1.0.0, update 01a240b5)
+
+Wystąpił 1 raz w ciągu 26 godzin (zakładam, że „1" to licznik), więc to pojedynczy przypadek. „The request timed out" to standardowy komunikat przekroczenia czasu żądania z warstwy sieciowej iOS (NSURLErrorTimedOut), a nie wyjątek logiki apki. Prefiks `load:` sugeruje, że błąd opakowała funkcja o takiej nazwie, ale kodu nie dołączyłeś, więc pliku ani funkcji nie wskażę. Przy jednym zdarzeniu nie ma podstaw do zmian w kodzie. Jeśli licznik zacznie rosnąć, warto sprawdzić, czy `load` ma retry z backoffem i czy użytkownik widzi sensowny komunikat zamiast zgłoszenia błędu.
+
+STATUS: sieć
