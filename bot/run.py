@@ -806,13 +806,20 @@ def copied_text(desc: str | None, page_norm: str, n: int = 7) -> bool:
     return any(" ".join(words[i:i + n]) in page_norm for i in range(0, max(0, len(words) - n + 1)))
 
 
+# 4.12.2026: plakaty po arabsku (czytanie plakatów z Instagrama) – arabskie nazwy miesięcy i cyfry arabsko-indyjskie
+AR_MONTHS = [("يناير", "كانون الثاني"), ("فبراير", "شباط"), ("مارس", "آذار"), ("أبريل", "ابريل", "نيسان"), ("مايو", "أيار"),
+             ("يونيو", "حزيران"), ("يوليو", "تموز"), ("أغسطس", "اغسطس", "آب"), ("سبتمبر", "أيلول"), ("أكتوبر", "اكتوبر", "تشرين الأول"),
+             ("نوفمبر", "تشرين الثاني"), ("ديسمبر", "كانون الأول")]
+_AR_DIG = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+
+
 def date_matches_quote(sd: dt.date, ed: dt.date | None, quote: str) -> bool:
-    q = norm(quote)
+    q = norm(quote).translate(_AR_DIG)
     nums = {int(n) for n in re.findall(r"\d{1,4}", q)}
 
     def ok(d: dt.date) -> bool:
         full, short = MONTHS[d.month - 1]
-        month_ok = full in q or re.search(rf"\b{short}\b", q) or d.month in nums
+        month_ok = full in q or re.search(rf"\b{short}\b", q) or d.month in nums or any(m in q for m in AR_MONTHS[d.month - 1])
         return d.day in nums and bool(month_ok)
 
     return ok(sd) and (ed is None or ok(ed))

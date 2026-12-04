@@ -236,6 +236,7 @@ def main() -> int:
                 img = poster_url(p)
                 ptxt = read_poster(client, img, usage) if img else ""
                 if ptxt:
+                    print(f"   [plakat] @{u} {url}: {ptxt[:160].replace(chr(10), ' / ')}")
                     cap = (cap + "\n\nText on the post's image (poster):\n" + ptxt).strip()
             if len(cap) < 40:
                 continue
