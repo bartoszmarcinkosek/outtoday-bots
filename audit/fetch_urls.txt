@@ -1,6 +1,13 @@
-# 4.12 kontrola tresci 03:07 (2)
-https://roseandcrowndubai.com/
-https://www.thewbabudhabi.ae/dining/the-directors-club/
-https://armadaavenuehotel.com/
-https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort
-https://www.marriott.com/en-us/hotels/dxbtp-w-dubai-the-palm/experiences/taste-of-w/
+# 5.12 kontrola tresci 03:07
+jazz1 | https://jazzbar.ae/
+jazz2 | https://jazzbar.ae/whats-on/
+dist1 | https://distillerydubai.com/
+dist2 | https://distillerydubai.com/events/
+filia1 | https://slshotels.com/dubai/events
+filia2 | https://slshotels.com/dubai/restaurants-and-bars/
+filia3 | https://slshotels.com/dubai/restaurants-and-bars/filia/
+egf1 | https://egfgolf.ae/tournaments
+egf2 | https://www.golfandshootingshj.com/
+carl1 | https://www.carltondowntown.com/dining
+mek1 | https://www.anantara.com/en/palm-dubai/restaurants/mekong
+mek2 | https://www.anantara.com/en/palm-dubai/experiences
