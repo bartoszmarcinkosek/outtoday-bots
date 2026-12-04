@@ -697,7 +697,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -1218,7 +1218,6 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['4fcd48b9-a639-432f-9666-469de8d4e181', ['xmas']],  // Meet Santa & Snow Park at Ski Dubai
   ['c1cd6770-e8cd-43af-9c20-6f538dbc6a8d', ['motorsport']],  // Race Week at Amazónico (Yas Marina)
   ['a7340248-f84d-42f9-89c2-96d62cbc2994', ['culture']],  // El Hewwi by Manarat Al Saadiyat x 5alifa's Archive
-  ['4bedc8f4-a3a8-4e8d-ae88-c94b644dbc60', ['lunch']],  // Zuma Ras Al Khaimah Desert Pop-up Lunch
   ['b19b44b9-a1d3-423e-8a39-075066bf4529', ['lunch']],  // National Day Lunch at Zuma, Al Wadi Desert
   ['f46887ee-f1b8-4268-848f-9f66b20fb6b7', ['festivals']],  // UAE National Day Celebrations at Emirates Park Zoo
   ['bcec95a1-fb24-4862-97ea-10cbf0c83798', ['basketball']],  // Ladies Basketball Social Game
@@ -1254,21 +1253,17 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['3ec51386-fb14-40c4-9c72-a4a3514a627b', ['xmas']],  // Breakfast with Santa
   ['615a9348-5b73-4700-bfe5-fb4a0e6fe9fb', ['festivals']],  // FP Runway Show at Palazzo Versace Dubai
   ['1f01d403-2c7c-4ced-ba75-799d48a9ee99', ['xmas']],  // Brunch with Santa Claus
-  ['a80b55d4-3a1f-421c-b961-03f06cf0b5c4', ['kids_indoor']],  // Bella's Big Emotion Playdate
   ['ad4f6b09-3597-4763-8e23-0ed46d227395', ['xmas']],  // Breakfast with Santa
-  ['ede06b5c-531a-4f73-b8cb-7884e2ee8568', ['running']],  // Fujairah Kids Fun Run 2026
   ['e42eae0e-7797-4d47-b935-ac096bc6454c', ['theatre']],  // New Year Miracles – Children's Musical
   ['84f4817b-c2ae-46b8-ba57-7fdbd76bde96', ['workshop']],  // How to Make a Magazine Today
   ['b645768d-cc7d-4118-a870-6efcd0f88b54', ['talk']],  // Archaeology of the UAE Conference 2026
   ['b6553531-747b-4534-84df-3a05f2ac557c', ['workshop']],  // Al Sadu Weaving Workshop with Sawada Alkhyeli
   ['597d6f4d-43d9-47b6-9602-56cbc3eafc8b', ['football']],  // Arsenal Worldwide Dubai: Fan Zone
-  ['0d699ba4-f756-4c34-aa39-5b469006b364', ['music']],  // Aatmanaad - Inner Peace Through Ragas and Rhythm in Dubai
   ['64f9f5e4-3401-4f9b-b6ed-320bf26fff90', ['workshop']],  // Making a Place: From Observation to Publication
   ['e827091b-e278-460f-be7f-181c71426e90', ['waterpark']],  // Winter Splash Camp
   ['5cfe4e96-2761-4429-9200-9dfeb194b443', ['kids_indoor']],  // Abu Dhabi Culture Winter Camps
   ['726493bc-8c15-44ec-8833-abfcde33bdc4', ['kids_indoor']],  // Inventshop Winter Camps
   ['eee90aad-142d-4877-b752-60e188fe3ba9', ['workshop']],  // Digital Creator Lab
-  ['ce8a4558-f03b-48bd-9be2-3c9c2f3fd931', ['kids_indoor']],  // Expo City Dubai Winter Camp
   ['49e8888a-894d-4436-8f79-041dff76680b', ['workshop']],  // December Drop-In Sessions
   ['4939e0cc-987b-41a0-8d44-e4a7a82eb22a', ['culture']],  // World Arabic Language Day
   ['8bc441c9-8475-4f43-a3ad-d0549eee2b3d', ['festivals']],  // Shams Creative Fest
@@ -1301,7 +1296,6 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['8a775105-ef83-44cd-83e7-e01d62c1fad9', ['golf']],  // Arabian Ranches Golf Club Junior Open
   ['d08c7008-9392-4210-8b63-46570a338604', ['food']],  // Taste of Dubai 2027
   ['3a65fc80-0f31-47e7-a0ce-87ca5ad9b807', ['golf']],  // Al Ain Equestrian, Shooting & Golf Club Junior Open
-  ['a054b132-f28d-48ac-a5a0-61bcf009cd0f', ['running']],  // Dubai Investments Green Run 2027 - 3KM and 5KM
   ['483865a0-209b-4e8e-b706-010b401fb8ea', ['golf']],  // AJGA x Tommy Fleetwood International Pathway Series x Saadiyat Beach G
   ['11ae35b0-df5a-4af9-8bd0-46e8ae857b74', ['workshop']],  // Family Sundays at the Jameel: Traces, Threads and Tales
   ['4b1094c4-f8be-440c-8d73-a490e752b201', ['golf']],  // Arabian Ranches Golf Club Ladies Open
@@ -1334,7 +1328,7 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['1b69373d-beb0-41c2-bd1f-8c74cd5a877b', ['market-3']],  // Masafi Friday Market
   ['a7340182-7b47-4a5a-8fe2-2a318dc53d6e', ['heritage']],  // Masfout Gate
   ['4420ab76-c2f4-42fc-98f3-e11b5f318919', ['kids_indoor']],  // Museum of Candy
-  ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['theatre']],  // Musical Road
+  ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['daytrips-81']],  // Musical Road
   ['d3419435-7245-42e9-b2de-0b4fe252027b', ['quiz']],  // Quiz Room Abu Dhabi
   ['cc900674-70b0-471f-a795-16487ce64709', ['zoo']],  // Sharjah Safari
   ['b2022ba9-84c2-4eca-bc36-49791e1a8185', ['museums']],  // Sharjah Science Museum
@@ -1679,6 +1673,16 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6e9f2d5e-ca23-4335-8d2d-561558b8130d', ['rooftop_dining-60']],  // ZETA Seventy Seven (5.12)
   ['03de5f18-1db5-4443-aa21-23980ae9b4e5', ['desert_cafe-60']],  // Hidden Desert Café (5.12)
   ['63bae767-ac00-46cb-80f3-3ebc449b72db', ['plant_nursery-60']],  // Green Trend Landscape & Mihbash Café (5.12)
+  ['0d699ba4-f756-4c34-aa39-5b469006b364', ['ragas-60']],  // Aatmanaad - Inner Peace Through Ragas and Rhythm in Dubai (5.12 GPT)
+  ['1582501d-4016-492b-9503-397e63939f5e', ['seafood_night-60']],  // Saturday Ocean Bounty Theme Night (5.12 GPT)
+  ['299e23b4-3f71-4442-81db-516b157410c7', ['wellness_villa-60']],  // Private Wellness Villa (5.12 GPT)
+  ['4bedc8f4-a3a8-4e8d-ae88-c94b644dbc60', ['desert_lunch-60']],  // Zuma Ras Al Khaimah Desert Pop-up Lunch (5.12 GPT)
+  ['a054b132-f28d-48ac-a5a0-61bcf009cd0f', ['green_run-60']],  // Dubai Investments Green Run 2027 - 3KM and 5KM (5.12 GPT)
+  ['a80b55d4-3a1f-421c-b961-03f06cf0b5c4', ['kids_emotions-60']],  // Bella's Big Emotion Playdate (5.12 GPT)
+  ['aa59dc36-c63d-4429-8663-d47cb59a6cc6', ['sports_bar-60']],  // Double Shift Happy Hour (5.12 GPT)
+  ['ce8a4558-f03b-48bd-9be2-3c9c2f3fd931', ['winter_camp-60']],  // Expo City Dubai Winter Camp (5.12 GPT)
+  ['ede06b5c-531a-4f73-b8cb-7884e2ee8568', ['kids_run-60']],  // Fujairah Kids Fun Run 2026 (5.12 GPT)
+  ['f0befb82-ba8a-47a1-95a9-2bb053807816', ['south_asian_buffet-60']],  // South Asian Night (5.12 GPT)
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['kids_art_park-60']],  // 4.12: naturalne zdjęcie wystawy w parku  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
