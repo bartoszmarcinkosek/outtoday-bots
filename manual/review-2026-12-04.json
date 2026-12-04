@@ -1,0 +1,68 @@
+{
+ "note": "Poranny przegląd 4.12.2026: zatwierdzenie oferty z oficjalnej strony, odrzucenie produktów/promocji i zwykłych cen z autozatwierdzonych, poprawki dat/godzin (Tom Jones 23.01, Cinderella bez godziny), zgłoszenie z apki (Arbat – promocja letnia), ujednolicenie miejsc.",
+ "approve_deal_ids": [
+  "a3dafcb2-f1fd-41a2-9936-0329935a46a0"
+ ],
+ "reject_event_ids": [
+  "be0794c1-a076-45f8-b224-38a5a051a392",
+  "812f0209-446b-4ffd-9ad4-8ddb3e5202a1",
+  "0f45d4b8-80be-44b1-a634-f107258a9f01"
+ ],
+ "reject_deal_ids": [
+  "05869f08-3d1b-4e60-8f30-fb00f37d1acf",
+  "574df80d-d246-46c5-be96-614133ac2cc8",
+  "97c46efe-f394-4abb-8cf6-04ed22db8931",
+  "a6622fda-60fa-434e-98b8-55ecb0e87aa1",
+  "e2a9b572-053f-40d1-a898-ce164300f240",
+  "4b441db6-b6d7-46e1-b276-b22610514aff"
+ ],
+ "update_event_ids": [
+  {
+   "id": "7df1052c-3238-43ae-ba4e-cd9e35349d07",
+   "set": {
+    "start_date": "2027-01-23",
+    "start_time": null
+   }
+  },
+  {
+   "id": "c28436f3-123f-463b-b319-447771a8da15",
+   "set": {
+    "start_time": null
+   }
+  },
+  {
+   "id": "a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3",
+   "set": {
+    "end_date": "2026-12-22"
+   }
+  },
+  {
+   "id": "228dea0a-baf3-4d93-8181-1327d02f5fa7",
+   "set": {
+    "venue": "Flipped Popup, Sahara Centre"
+   }
+  },
+  {
+   "id": "9eb9efed-e0e4-4ca0-972c-6abeafa7b764",
+   "set": {
+    "venue": "Italian Cultural Institute Abu Dhabi"
+   }
+  },
+  {
+   "id": "b084a431-421d-405a-8604-0d28b78723a8",
+   "set": {
+    "venue": "Hushh"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "eb28d886-0a3c-438a-a58b-8b81b696a17f",
+   "set": {
+    "lat": 24.4615,
+    "lng": 54.3173
+   }
+  }
+ ]
+}

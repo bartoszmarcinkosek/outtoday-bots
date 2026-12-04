@@ -114,3 +114,8 @@ GEO_OTHER_EMIRATE f45115f5-0a58-4ec3-a77f-9bc6f096139e  # 2.12: Fili is an inlan
 CAME_BACK 40e0eb9f-2ad7-46cf-af57-ed8d9539030c  # 3.12: rejected 2509a424 was the weaker duplicate (tester 3.12)
 PRICE_SAYS_FREE 4b2ce446-630e-4885-ae94-12c6e7111842  # 3.12: Meetup standard text, is_free false – fine
 PRICE_SAYS_FREE a1ccff1b-55d8-4f92-a267-e6695aa5d20f  # 3.12: Meetup standard text, is_free false – fine
+CAME_BACK 9d97a2ab-1bfb-41dd-95e9-c800992424a7  # 4.12: rejected e4199c6c was its duplicate copy
+PRICE_SAYS_FREE 4b2ce446-630e-4885-ae94-12c6e7111842  # 4.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 602c63bc-4a49-4ebb-b6ed-3580c1787ddb  # 4.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE a1ccff1b-55d8-4f92-a267-e6695aa5d20f  # 4.12: Meetup standard text, venue/activity costs may apply – not free
+TIME_MISMATCH 2a62a55e-c8cc-4695-a4d0-3ad243add952  # 4.12: 15:00 parade was 2.12 only; daily celebrations from 16:00
