@@ -148,6 +148,11 @@ function geoOf(r: { lat?: number | null; lng?: number | null }): [number, number
 }
 
 // Odległość: do dokładnego miejsca, gdy znamy współrzędne; inaczej do środka dzielnicy.
+/** 4.12 (Aga): miejsca, które Google po samej nazwie myli – szukamy po pewnym punkcie obok. */
+const MAP_QUERY: Record<string, string> = {
+  'a4a41f29-b56f-4306-8289-df81a59de0ee': 'Umm Al Quwain National Museum, Umm Al Quwain', // UAQ Ghost Village – stare miasto przy forcie, nie plaża
+};
+
 function kmFor(zone: string | null, me: [number, number] | null, geo: [number, number] | null = null): number | null {
   if (!me) return null;
   if (geo) return distanceKm(me, geo);
@@ -199,7 +204,7 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
     out.push({
       key: `place:${p.id}`, kind: 'place', title: p.name, catKey: p.category, look: cat(p.category),
       icon: iconFor(p.category), when: p.hours_text, whenFull: p.hours_text, where: p.area,
-      mapQuery: `${p.name}, ${p.city}`, description: p.description, priceText: p.price_text, price,
+      mapQuery: MAP_QUERY[p.id] ?? `${p.name}, ${p.city}`, description: p.description, priceText: p.price_text, price,
       free: p.is_free || price === 0, kid: p.kid_friendly === true, pet: p.pet_friendly === true,
       ladies: p.ladies_only === true || LADIES_RE.test(p.name), indoor: p.is_indoor ?? (OUT_CATS.includes(p.category ?? '') ? false : IN_CATS.includes(p.category ?? '') ? true : null), top: topRank(itemCity, p.name), zone, city: itemCity,
       km: kmFor(zone, me, geoOf(p)), geo: geoOf(p), officialUrl: p.official_url ?? null, phone: p.phone ?? null,
