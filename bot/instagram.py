@@ -232,10 +232,12 @@ def main() -> int:
             if not a.dry_run:
                 db.upsert("bot_pages", {"url": url, "content_hash": h, "last_fetched_at": now_iso, "last_status": "instagram"}, "url")
             seen.add(url)
+            poster_used = False
             if not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
                 img = poster_url(p)
                 ptxt = read_poster(client, img, usage) if img else ""
                 if ptxt:
+                    poster_used = True
                     print(f"   [plakat] @{u} {url}: {ptxt[:160].replace(chr(10), ' / ')}")
                     cap = (cap + "\n\nText on the post's image (poster):\n" + ptxt).strip()
             if len(cap) < 40:
@@ -271,6 +273,7 @@ def main() -> int:
                             continue
                     deals.append(row)
                     deals_added += 1
+                    usage["from_poster"] = usage.get("from_poster", 0) + (1 if poster_used else 0)
                     new_here += 1
                     report.append((u, f"[oferta] {row['title']}", f"✓ {venue} — {row.get('price_text') or 'bez ceny'}"))
             if is_offer or not DATE_HINT.search(cap):
@@ -322,8 +325,9 @@ def main() -> int:
                         continue
                 existing.append({"title": item["title"], "start_date": sd, "bot_key": key})
                 added += 1
+                usage["from_poster"] = usage.get("from_poster", 0) + (1 if poster_used else 0)
                 new_here += 1
-                report.append((u, item["title"], f"{'✓' if full else '?'} {sd} {item.get('start_time') or ''} {item.get('venue') or ''} {item.get('price_text') or ''}".strip()))
+                report.append((u, item["title"], f"{'[z plakatu] ' if poster_used else ''}{'✓' if full else '?'} {sd} {item.get('start_time') or ''} {item.get('venue') or ''} {item.get('price_text') or ''}".strip()))
             time.sleep(1)
         print(f"@{u} ({name}): postów {len(posts)}, nowych eventów/ofert {new_here}")
 
@@ -348,7 +352,7 @@ def main() -> int:
             print(f"- @{u}: {e}")
     c = usage["input"] / 1e6 * 1.0 + usage["output"] / 1e6 * 5.0 + H.cost(usage_h)
     print(f"\nKonta: {len(accounts)}. Nowe eventy (do zatwierdzenia): {added}. Nowe oferty (do zatwierdzenia): {deals_added}. AI: {usage['calls']} wywołań, koszt ok. ${c:.2f}"
-          + f", plakaty przeczytane: {usage.get('posters', 0)}"
+          + f", plakaty przeczytane: {usage.get('posters', 0)}, nowe z plakatów (eventy+oferty): {usage.get('from_poster', 0)}"
           + (" [próba – nic nie zapisano]" if a.dry_run else ""))
     return 0
 
