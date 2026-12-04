@@ -697,7 +697,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -1668,6 +1668,11 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['b5d626d9-c842-4d37-bb7a-c767045e05f6', ['market-1']],  // RAK Eats Festival – nocny targ z jedzeniem, nie korytarz galerii
   ['6a05ba38-1ff3-4c52-9299-38dcedf7df80', ['food-1']],  // Arabian Theme Night – arabskie dania, nie tacos
   ['d9fbd787-00f6-4583-877c-dbd3f21d30e4', ['island_trip-60']],  // The World Islands – 4.12 Bartosz: zamiast zdjęcia z Wikimedia
+  ['1017aa7c-f38c-4df6-bc18-38a6fd436103', ['creek_boulevard-60']],  // Marsa Boulevard (5.12)
+  ['5f2d6e2a-7c0f-43a8-993b-2f3aecc25ee6', ['rooftop_cafe-60']],  // Roofline by DIFC (5.12)
+  ['6e9f2d5e-ca23-4335-8d2d-561558b8130d', ['rooftop_dining-60']],  // ZETA Seventy Seven (5.12)
+  ['03de5f18-1db5-4443-aa21-23980ae9b4e5', ['desert_cafe-60']],  // Hidden Desert Café (5.12)
+  ['63bae767-ac00-46cb-80f3-3ebc449b72db', ['plant_nursery-60']],  // Green Trend Landscape & Mihbash Café (5.12)
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['kids_art_park-60']],  // 4.12: naturalne zdjęcie wystawy w parku  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
