@@ -778,7 +778,7 @@ function Main({ fresh }: { fresh: boolean }) {
                     onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all || on ? [] : [k] }); count('filter', `cat:${tab}:${k}`, city); }}>
                     <View style={[styles.catIcon, { backgroundColor: c.card }, on && { borderColor: '#FFFFFF', borderWidth: 2 }]}>
                       {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
-                      <Ionicons name={all ? 'apps' : iconFor(k)} size={30} color="#FFFFFF" />
+                      <Ionicons name={all ? 'apps' : iconFor(k)} size={22} color="#FFFFFF" />
                     </View>
                     <Text numberOfLines={1} style={[styles.catLabel, on && { color: '#FFFFFF', fontWeight: '800' }]}>{c.label}</Text>
                   </Pressable>
@@ -1356,10 +1356,10 @@ const styles = StyleSheet.create({
   newBannerText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: '600' },
   errorText: { color: colors.errorText, fontSize: 13 },
   chipRow: { height: 58, flexGrow: 0, flexShrink: 0 },
-  catRow: { height: 100, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
-  catTile: { width: 80, alignItems: 'center', marginHorizontal: 2 },
-  catIcon: { width: 62, height: 62, borderRadius: 18, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
-  catLabel: { color: colors.text, fontSize: 13, marginTop: 6, maxWidth: 78 },
+  catRow: { height: 74, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
+  catTile: { width: 62, alignItems: 'center', marginHorizontal: 1 },
+  catIcon: { width: 44, height: 44, borderRadius: 13, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
+  catLabel: { color: colors.text, fontSize: 11, marginTop: 4, maxWidth: 60 },
   chipRowIn: { paddingHorizontal: 16, alignItems: 'flex-start' },
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
