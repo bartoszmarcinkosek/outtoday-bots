@@ -730,6 +730,11 @@ const ONLY_IF = new Map<string, RegExp>([
   ['concert-51', /^(?!.*(speakeasy|open mic|acoustic|cafe|café|unplugged))/i],
   ['indian_dance-60', /indian|bharat|kathak|ramayana|bollywood|diwali|odissi|kuchipudi|mohiniyattam|classical dance/i],
   ['bbq-60', /bbq|barbecue|barbeque|grill/i],
+  ['beaches-61', /ras al khaimah|\brak\b|fujairah|khor ?fakkan|dibba|kalba|marjan|hamra|mina al arab/i],  // góry w tle
+  ['fishmarket-60', /fish|seafood|catch/i],
+  ['museums-60', /heritage|histor|archaeolog|maritime|pearl|national museum|sharjah museum|emirati|civili[sz]ation|islamic|sustainab|dewa/i],
+  ['market-60', /fruit|vegetable|\bdates?\b|mina|fresh|farmers|organic|souq al jubail|jubail/i],
+  ['market-61', /ripe|farmers|organic|food|winter|family|artisan|bread|produce/i],
   ['theatre-50', /ballet|nutcracker|swan lake|giselle|sleeping beauty|bolshoi|dance/i],
   ['concert-52', /jazz|sax|trio|lounge music|swing|blues/i],
   ['exhibition-51', /museum|antiq|archae|histor|ancient|louvre|artefact|artifact|civili[sz]ation/i],
@@ -1548,6 +1553,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['9b68b624-9229-48de-88bb-ebdf71f1af3e', ['golf-1', 'golf-50']],  // Meydan Golf
+  ['893eeab1-e716-4d2a-a3fb-ffb691ac03c1', ['golf-50', 'golf-1']],  // Emirates Golf Club
+  ['de593fb3-9bbf-462e-84e8-439339709ee8', ['golf-51', 'golf-1']],  // Al Zorah Golf Club
+  ['7616215a-5a76-4a4e-b44f-8dad4d63fa0b', ['watersports-1', 'watersports-2']],  // Sira Khorfakkan – woda, nie ścianka
+  ['031d648d-3c5f-4aaa-8134-fcbbf4759231', ['market-60', 'fishmarket-60']],  // Mina Zayed – stoisko z bliska (Bartosz 4.12)
+  ['1e9f88b3-4235-421d-b6d5-56456db9d39b', ['fishmarket-60']],  // Ajman Fish Market
+  ['87b6ce51-c716-4e5c-a15e-d86952cdd5c0', ['market-61']],  // Ripe Market
   ['683badee-78fd-4857-8958-007a665cc113', ['gaming-1']],  // True Gamers – gaming zamiast kolejki (Julka/Bartosz 4.12)
   ['58f40a05-9870-4c7c-9fac-9a54f8099d1e', ['lm_p_seaworld_yas_island-2', 'dolphin-1']],  // SeaWorld – bez flamingów z wężem (Julka/Bartosz 4.12)
   ['b99bc8bc-dcb9-4f93-8796-1b3a9ec58714', ['workshop-50']],  // Ceramics Studio Manarat – koło garncarskie zamiast leżaków (Julka/Bartosz 4.12)
@@ -1631,10 +1643,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['bungee-1']],  // Bungee at Yas Bay – skok nad mariną
   ['bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf', ['flying-1']],  // ActionFlight RAK – lot mikrolotem nad wydmami i górami
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
-  ['893eeab1-e716-4d2a-a3fb-ffb691ac03c1', ['golf-2']],  // Emirates Golf Club
-  ['9b68b624-9229-48de-88bb-ebdf71f1af3e', ['golf-2']],  // Meydan Golf (The Track)
-  ['de593fb3-9bbf-462e-84e8-439339709ee8', ['golf-2']],  // Al Zorah Golf Club
-  ['6bec31a0-ff01-4832-9b59-e9f02a1ff839', ['golf-2']],  // Topgolf Dubai
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['indoor_skydive-1']],  // Yas SkyDive Arena
   ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-30', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
