@@ -17,7 +17,7 @@ const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
-  'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
+  'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
@@ -1544,6 +1544,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b77e3943-3824-4cf9-93d2-2a36cc18a5c2', ['science_show-1']],  // Gabby's Dollhouse Bubble Festival Stage Show (przegląd Home 4.12 po wyłączeniu family-3)
+  ['228dea0a-baf3-4d93-8181-1327d02f5fa7', ['kids_indoor-1']],  // Madagascar Theme Party (przegląd Home 4.12 po wyłączeniu family-3)
+  ['84bc3038-f017-411c-9b70-893eeed9d6ee', ['xmas-52']],  // Christmas Tree Lighting Ceremony (przegląd Home 4.12 po wyłączeniu family-3)
   ['b1fa44cf-7899-46af-92ea-4b154b098172', ['market-51']],  // Al Hamra Residences Festival – wieczorne stoiska z jedzeniem i światełkami
   ['d6d4e76a-6054-4097-98f9-db234e06e945', ['indian_dance-60']],  // Ramayana w Hili Oasis – taniec indyjski (dance-1 to salsa)
   ['6b82434d-bb9f-4404-b7a4-9f18ac0596df', ['bbq-60']],  // B&B Bites & Barbecue Night, Al Hamra Residence
@@ -1831,8 +1834,8 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
 // a gdy cała pula zajęta, wolne zdjęcie z puli jej kategorii. Ten sam wpis w dwóch sekcjach ma to samo zdjęcie.
 // 3.12 (Bartosz): kafelki kategorii na ekranie głównym – stałe, wybrane ręcznie zdjęcia (nie zdjęcie przypadkowego wydarzenia)
 const TILE_PHOTO: Record<string, string> = {
-  sport: 'running-3', festivals: 'festivals-2', music: 'concert-6', culture: 'culture-2', food: 'food-1', nightlife: 'nightlife-3',
-  family: 'family-3', kids: 'family-3', classes: 'workshop-1', community: 'community-3', markets: 'market-2',
+  sport: 'running-3', festivals: 'festivals-1', music: 'concert-6', culture: 'culture-2', food: 'food-1', nightlife: 'nightlife-3',
+  family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki) classes: 'workshop-1', community: 'community-3', markets: 'market-2',
 };
 export function tilePhoto(catKey: string, taken: Set<number>): number | null {
   const nm = TILE_PHOTO[catKey];
