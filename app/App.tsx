@@ -948,6 +948,51 @@ function Main({ fresh }: { fresh: boolean }) {
       {tab !== 'today' && (
         <Sheet visible={showFilters} onClose={() => setShowFilters(false)} title="Filters"
           footer={<BigButton label={`Show ${list.length} ${list.length === 1 ? 'result' : 'results'}`} onPress={() => setShowFilters(false)} />}>
+          {/* 4.12 Bartosz: w Filtrach wszystko z górnych belek – po przewinięciu belki znikają, a tu wszystko jest pod ręką */}
+          {tab === 'events' && (
+            <>
+              <Text style={styles.section}>When</Text>
+              <View style={styles.wrap}>
+                {DAY_CHIPS.slice(0, 1).map((d) => (
+                  <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                ))}
+                <Chip label={isDate ? fmtPick(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => { setShowFilters(false); setShowCal(true); }} />
+                {DAY_CHIPS.slice(1).map((d) => (
+                  <Chip key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
+                ))}
+                <Chip label="Evening" icon="moon-outline" active={evening} onPress={() => setEvening(!evening)} />
+                <Chip label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => setLastChance(!lastChance)} />
+              </View>
+            </>
+          )}
+          {tab === 'places' && (
+            <>
+              <Text style={styles.section}>Open and top picks</Text>
+              <View style={styles.wrap}>
+                <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
+                {hasTop10(city) && <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />}
+              </View>
+            </>
+          )}
+          {tab === 'deals' && (
+            <>
+              <Text style={styles.section}>Day</Text>
+              <View style={styles.wrap}>
+                <Chip label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
+                <Chip label="Today" icon="today-outline" active={dealDay === new Date().getDay()} onPress={() => setDealDay(new Date().getDay())} />
+                {[1, 2, 3, 4, 5, 6].map((i) => DOW_CHIPS.find((d) => d.dow === (new Date().getDay() + i) % 7)!).map((d) => (
+                  <Chip key={d.dow} label={d.label} icon="calendar-clear-outline" active={dealDay === d.dow} onPress={() => setDealDay(d.dow)} />
+                ))}
+              </View>
+            </>
+          )}
+          <Text style={styles.section}>Sort by</Text>
+          <View style={styles.wrap}>
+            {SORTS[tab as ListTab].filter((k) => !(free && k === 'price')).map((k) => (
+              <Chip key={k} label={sortLabel(tab as ListTab, k)} icon={SORT_ICON[k]} active={sorts[tab as ListTab] === k}
+                onPress={() => { setSorts({ ...sorts, [tab]: k }); if (k === 'near' && !me) askLocation(); }} />
+            ))}
+          </View>
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
