@@ -30,7 +30,7 @@ export function PriceSlider(props: { value: number | null; onChange: (v: number 
         <View pointerEvents="none" style={{ height: 6, borderRadius: 3, backgroundColor: colors.border }}>
           <View style={{ width: `${pct}%`, height: 6, borderRadius: 3, backgroundColor: colors.primary }} />
         </View>
-        <View pointerEvents="none" style={{ position: 'absolute', left: (pct / 100) * w - 14, width: 28, height: 28, borderRadius: 14, backgroundColor: colors.primary, borderWidth: 3, borderColor: colors.bg }} />
+        <View pointerEvents="none" style={{ position: 'absolute', left: Math.min(Math.max((pct / 100) * w - 14, 0), Math.max(w - 28, 0)), width: 28, height: 28, borderRadius: 14, backgroundColor: colors.primary, borderWidth: 3, borderColor: colors.bg }} />
       </View>
       <View pointerEvents="none" style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
         <Text style={{ color: colors.muted, fontSize: 12 }}>AED {STEP}</Text>
@@ -40,18 +40,19 @@ export function PriceSlider(props: { value: number | null; onChange: (v: number 
   );
 }
 
-export function Chip(props: { label: string; active: boolean; onPress: () => void; color?: string; icon?: IconName }) {
+export function Chip(props: { label: string; active: boolean; onPress: () => void; color?: string; icon?: IconName; small?: boolean }) {
   const tint = props.color ?? colors.primary;
+  const sm = props.small;
   return (
     <Pressable
       onPress={props.onPress}
-      style={[styles.chip, props.active && { backgroundColor: tint, borderColor: tint }]}
+      style={[styles.chip, sm && { paddingHorizontal: 11, paddingVertical: 6, borderRadius: 16 }, props.active && { backgroundColor: tint, borderColor: tint }]}
     >
       {props.icon && (
         // 4.12 (Bartosz, wzór Platinumlist): ikonka pełna, kolorowa i większa
-        <Ionicons name={String(props.icon).replace(/-outline$/, '') as IconName} size={21} color={props.active ? colors.bg : tint} style={{ marginRight: 7 }} />
+        <Ionicons name={String(props.icon).replace(/-outline$/, '') as IconName} size={sm ? 15 : 21} color={props.active ? colors.bg : tint} style={{ marginRight: sm ? 5 : 7 }} />
       )}
-      <Text style={[styles.chipText, props.active && { color: colors.bg, fontWeight: '700' }]}>{props.label}</Text>
+      <Text style={[styles.chipText, sm && { fontSize: 13 }, props.active && { color: colors.bg, fontWeight: '700' }]}>{props.label}</Text>
     </Pressable>
   );
 }

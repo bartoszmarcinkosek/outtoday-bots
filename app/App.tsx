@@ -772,10 +772,10 @@ function Main({ fresh }: { fresh: boolean }) {
               {['__all', ...catKeys].map((k) => {
                 const all = k === '__all';
                 const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' } : labelFor(tab, k);
-                const on = all ? cats[tab].length === 0 : cats[tab].length === 1 && cats[tab][0] === k;
+                const on = all ? cats[tab].length === 0 : cats[tab].includes(k);  // 4.12 Bartosz: kilka kategorii naraz
                 return (
                   <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label}
-                    onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all || on ? [] : [k] }); count('filter', `cat:${tab}:${k}`, city); }}>
+                    onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all ? [] : on ? cats[tab].filter((x) => x !== k) : [...cats[tab], k] }); count('filter', `cat:${tab}:${k}`, city); }}>
                     <View style={[styles.catIcon, { backgroundColor: c.card }, on && { borderColor: '#FFFFFF', borderWidth: 2 }]}>
                       {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
                       <Ionicons name={all ? 'apps' : iconFor(k)} size={22} color="#FFFFFF" />
@@ -791,7 +791,7 @@ function Main({ fresh }: { fresh: boolean }) {
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={[styles.chipRowIn, { alignItems: 'center' }]}>
               <Ionicons name="swap-vertical" size={18} color={colors.muted} style={{ marginRight: 6, marginBottom: 8 }} />
               {SORTS[tab].filter((k) => !(free && k === 'price')).map((k) => (
-                <Chip key={k} label={sortLabel(tab, k)} icon={SORT_ICON[k]} active={sorts[tab] === k}
+                <Chip small key={k} label={sortLabel(tab, k)} icon={SORT_ICON[k]} active={sorts[tab] === k}
                   onPress={() => { setSorts({ ...sorts, [tab]: k }); count('filter', `sort:${tab}:${k}`, city); if (k === 'near' && !me) askLocation(); }} />
               ))}
             </ScrollView>
@@ -935,37 +935,7 @@ function Main({ fresh }: { fresh: boolean }) {
             </>
           )}
 
-          {(() => {
-            const use = (k: string) => usageSnap[`${tab}:${k}`] ?? 0;
-            const top = [...catKeys].filter((k) => use(k) >= 2).sort((a, b) => use(b) - use(a)).slice(0, 4);
-            const rest = catKeys.filter((k) => !top.includes(k));
-            const chip = (k: string) => {
-              const c = labelFor(tab, k);
-              return (
-                <Chip key={k} label={c.label} icon={iconFor(k)} color={c.accent} active={cats[tab].includes(k)}
-                  onPress={() => {
-                    const on = cats[tab].includes(k);
-                    if (!on) bump(`${tab}:${k}`);
-                    setCats({ ...cats, [tab]: on ? cats[tab].filter((x) => x !== k) : [...cats[tab], k] });
-                  }} />
-              );
-            };
-            return (
-              <>
-                {top.length > 0 && (
-                  <>
-                    <Text style={styles.section}>Your favourites</Text>
-                    <View style={styles.wrap}>{top.map(chip)}</View>
-                  </>
-                )}
-                <Text style={styles.section}>{tab === 'deals' ? 'All types' : 'All categories'}</Text>
-                <View style={styles.wrap}>
-                  <Chip label="All" icon="apps-outline" active={cats[tab].length === 0} onPress={() => setCats({ ...cats, [tab]: [] })} />
-                  {rest.map(chip)}
-                </View>
-              </>
-            );
-          })()}
+          {/* 4.12 Bartosz: kategorie są na wierzchu (kafelki) – w filtrach zbędne */}
           {activeCount > 0 && <BigButton label="Clear all filters" quiet onPress={clearFilters} />}
         </Sheet>
       )}
