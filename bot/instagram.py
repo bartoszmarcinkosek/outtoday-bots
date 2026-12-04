@@ -48,6 +48,8 @@ AR_DATE = re.compile(r"يناير|فبراير|مارس|أبريل|ابريل|م
 # Gdy opis nie ma daty, AI (ten sam model, z obrazem) przepisuje tekst z plakatu; przepisany tekst dokleja się do opisu
 # i idzie dalej zwykłą drogą (cytaty sprawdzane są wobec opisu + tekstu z plakatu). Limit: MAX_POSTERS obrazków na przebieg
 # (~0,003–0,004 USD za obrazek, ok. 0,40 USD na noc).
+PSTATS: dict = {}  # konto -> [przeczytane plakaty, nowe pozycje z plakatów] – statystyka opłacalności (Bartosz 4.12)
+POSTER_STATS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "ig_poster_stats.csv")
 MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "120"))
 POSTER_PROMPT = ("Transcribe ALL text visible on this Instagram image exactly as written, line by line (titles, dates, times, "
                  "venue, prices, phone numbers). For every Arabic line, write the Arabic text and then an English translation "
@@ -233,9 +235,12 @@ def main() -> int:
                 db.upsert("bot_pages", {"url": url, "content_hash": h, "last_fetched_at": now_iso, "last_status": "instagram"}, "url")
             seen.add(url)
             poster_used = False
+            _pst = PSTATS.setdefault(u, [0, 0])
             if not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
                 img = poster_url(p)
                 ptxt = read_poster(client, img, usage) if img else ""
+                if img:
+                    _pst[0] += 1
                 if ptxt:
                     poster_used = True
                     print(f"   [plakat] @{u} {url}: {ptxt[:160].replace(chr(10), ' / ')}")
@@ -274,6 +279,8 @@ def main() -> int:
                     deals.append(row)
                     deals_added += 1
                     usage["from_poster"] = usage.get("from_poster", 0) + (1 if poster_used else 0)
+                    if poster_used:
+                        _pst[1] += 1
                     new_here += 1
                     report.append((u, f"[oferta] {row['title']}", f"✓ {venue} — {row.get('price_text') or 'bez ceny'}"))
             if is_offer or not DATE_HINT.search(cap):
@@ -326,6 +333,8 @@ def main() -> int:
                 existing.append({"title": item["title"], "start_date": sd, "bot_key": key})
                 added += 1
                 usage["from_poster"] = usage.get("from_poster", 0) + (1 if poster_used else 0)
+                if poster_used:
+                    _pst[1] += 1
                 new_here += 1
                 report.append((u, item["title"], f"{'[z plakatu] ' if poster_used else ''}{'✓' if full else '?'} {sd} {item.get('start_time') or ''} {item.get('venue') or ''} {item.get('price_text') or ''}".strip()))
             time.sleep(1)
@@ -338,6 +347,15 @@ def main() -> int:
         if new_l:
             open(cp, "a", encoding="utf-8").write("\n".join(new_l) + "\n")
         print(f"[rozbieżności z postami] {len(new_l)} nowych → audit/content_issues_ig.txt")
+    if not a.dry_run and PSTATS:
+        # statystyka plakatów: data | konto | przeczytane | nowe z plakatów – decyzja, czy czytać obrazki tylko tam, gdzie się opłaca
+        new_file = not os.path.exists(POSTER_STATS)
+        with open(POSTER_STATS, "a", encoding="utf-8") as f:
+            if new_file:
+                f.write("date,account,posters_read,found_from_posters\n")
+            for acc, (rd, fd) in sorted(PSTATS.items()):
+                if rd:
+                    f.write(f"{dt.date.today().isoformat()},{acc},{rd},{fd}\n")
     if not a.dry_run:
         try:
             json.dump(state, open(state_path, "w"), indent=0, sort_keys=True)
