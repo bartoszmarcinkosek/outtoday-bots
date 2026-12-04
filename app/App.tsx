@@ -780,7 +780,7 @@ function Main({ fresh }: { fresh: boolean }) {
                       {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
                       <Ionicons name={all ? 'apps' : iconFor(k)} size={22} color="#FFFFFF" />
                     </View>
-                    <Text numberOfLines={1} style={[styles.catLabel, on && { color: '#FFFFFF', fontWeight: '800' }]}>{c.label}</Text>
+                    <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={[styles.catLabel, on && { color: '#FFFFFF', fontWeight: '800' }]}>{c.label}</Text>
                   </Pressable>
                 );
               })}
@@ -820,7 +820,7 @@ function Main({ fresh }: { fresh: boolean }) {
             })}
             {MAP_OK && <Pressable onPress={() => setView(view === 'list' ? 'map' : 'list')} style={styles.tool} accessibilityLabel={view === 'list' ? 'Map' : 'List'}>
               <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={19} color={colors.text} />
-              {tab !== 'events' && <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>}
+              <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>
             </Pressable>}
             <View style={{ flex: 1 }} />
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
@@ -1357,9 +1357,9 @@ const styles = StyleSheet.create({
   errorText: { color: colors.errorText, fontSize: 13 },
   chipRow: { height: 58, flexGrow: 0, flexShrink: 0 },
   catRow: { height: 74, flexGrow: 0, flexShrink: 0, marginBottom: 4 },
-  catTile: { width: 62, alignItems: 'center', marginHorizontal: 1 },
+  catTile: { width: 70, alignItems: 'center', marginHorizontal: 0 },
   catIcon: { width: 44, height: 44, borderRadius: 13, alignItems: 'center', justifyContent: 'center', borderWidth: 2, borderColor: 'transparent' },
-  catLabel: { color: colors.text, fontSize: 11, marginTop: 4, maxWidth: 60 },
+  catLabel: { color: colors.text, fontSize: 11, marginTop: 4, maxWidth: 68 },
   chipRowIn: { paddingHorizontal: 16, alignItems: 'flex-start' },
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
