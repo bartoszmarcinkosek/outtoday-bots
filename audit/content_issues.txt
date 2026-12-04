@@ -544,3 +544,24 @@
 2026-12-04 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:price | Card gives AED 450 for house beverages; page gives AED 500. [strona: „AED 500 package with in house beverages”] | unsure
 2026-12-04 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:price | Card gives AED 550 for bubbly and cocktails; page gives AED 700 for Champagne. [strona: „AED 700 package with Champagne”] | unsure
 2026-12-04 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:other | Card child price applies to ages 6-11; page says ages 3-12. [strona: „AED 175 per child (3-12 years old)”] | unsure
+2026-12-04 | event | 9d97a2ab-1bfb-41dd-95e9-c800992424a7 | ABBA Reunion - A Christmas Special Live at Meyana Theatre, Jumeirah Beach Hotel | title | Title says 'ABBA Reunion' but the description says it is a tribute show, which may mislead buyers. | open
+2026-12-04 | event | 29029d25-fb77-4403-a29b-798e063fb527 | Théâtre – Rencontre de Cléopâtre et de la reine de Saba | start_time | Start time 20:00 conflicts with the text, which gives 7 pm for the 31 January show. | open
+2026-12-04 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | is_free | Description says the festival is free, but is_free is false and price_text reads 'From AED 0.00'. | open
+2026-12-04 | event | a30eb926-9728-4276-ba6d-0034bfd4a33e | Christmas Tree Lighting at Al Hamra Residences Festival | price_text | Contains a phone number instead of a price; is_free is false with no stated price. | open
+2026-12-04 | event | b1fa44cf-7899-46af-92ea-4b154b098172 | Al Hamra Residences Festival | price_text | Contains a phone number for tickets, not a price; price information is missing. | open
+2026-12-04 | event | 602c63bc-4a49-4ebb-b6ed-3580c1787ddb | Tuesday Padel Tennis Social (Indoor) | is_free | Marked not free, but price_text says free to join; the two contradict each other. | open
+2026-12-04 | event | f3171b67-9c46-44c6-be9e-af66445d6e1c | Wagyu, Fire & Mistletoe | description | Describes the event at Smoki Moto, but the venue is Lobby Lounge and Cucina at Marriott Palm Jumeirah. | open
+2026-12-04 | event | b084a431-421d-405a-8604-0d28b78723a8 | Ladies Night Every Friday With Live DJ by HUSHH | ladies_only | A ladies night offer, but the card has no ladies_only flag set. | open
+2026-12-04 | event | c0c525d7-2a48-454e-ad2c-211cbce98cc5 | Christmas Day Brunch at Bounty Beets | price_text | Children aged 6 to 12 are listed with no price, so the kids' rate is unclear. | open
+2026-12-04 | event | 86966878-614a-4944-a1ca-4724d34c3aaf | Cato Anaya Ladies' Night | ladies_only | Drinks-on-the-house offer is for ladies, but the card is not marked ladies_only. | open
+2026-12-04 | event | ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e | Christmas Porcelain Workshop with Hajar Alblooshi | price_text | Shows a booking instruction, not a price, and is_free is false with no price stated. | open
+2026-12-04 | event | 4200bb1d-f3fa-412e-b620-9dcf3011a720 | Vagabond featuring Josh Baker | description | Support acts listed as raw social media handles (kay_tek vs audiokult_ofc, versa__music) rather than readable artist names. | open
+2026-12-04 | event | 29140c6b-624d-4064-9f84-fd0099d32b4c | Christmas Madness Festive Brunch | description | Refers to a link in the venue's bio, which is not usable booking information for readers. | open
+2026-12-04 | event | 266bb84f-eab3-4ab1-9658-4e29db9e7e89 | Christmas Madness Festive Brunch | description | Refers to a link in the venue's bio, which is not usable booking information for readers. | open
+2026-12-04 | event | 3f52f38f-a9e5-43fc-ad0d-74f6894234fe | Christmas Madness Festive Brunch | description | Refers to a link in the venue's bio, which is not usable booking information for readers. | open
+2026-12-04 | deal | ef8bdfb3-b4fd-488a-9f5c-6875e9020d29 | Afternoon Serenity | deal_type | Afternoon tea with a spa treatment is not a staycation; no overnight stay is described. | open
+2026-12-04 | deal | 65c2d1eb-d874-4c37-a70b-6af55c41f675 | Signature Afternoon Tea | deal_type | Afternoon tea (15:30-18:00) is filed as night_out; it does not fit that category. | open
+2026-12-04 | deal | 047833ed-9521-44d9-8d9e-31cc5c45a4f6 | Daily Happy Hour | end_time | end_time 21:00 applies to all days, but details say weekend happy hour ends at 8pm. | open
+2026-12-04 | deal | eed26949-6beb-423f-8b3e-31f4fccf2dbc | Pool & Beach Day Pass | price_text | Price text uses a raw "/" separator, which is a formatting artifact. | open
+2026-12-04 | deal | 947c145e-b534-44e7-9d8b-c8fa26c39cbe | Josper Grill Steak | details | Details say 'selected grapes' but the price_text and offer are about selected wines. | open
+2026-12-04 | place | c371c437-ae00-4b4f-8770-bc14be4072d0 | Ajman Corniche | is_free | Marked not free, but the description calls it a long public beach and promenade, which suggests free access. | open
