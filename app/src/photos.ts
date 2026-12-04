@@ -20,6 +20,7 @@ const DISABLED = new Set([
   'lm_p_eastern_mangroves_boardwalk-3', 
   // 4.12 Bartosz: szare, same trawy/krzaki, mgła i duplikaty – nie zachęcają
   'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
+  'beaches-2', 'golf-2', 'market-3', 'attractions-2', 'lm_p_seaworld_yas_island-1', 'lm_p_mina_market-1',  // 4.12 przegląd miejsc: różowa szara plaża, wózki golfowe, europejski jarmark, szara kolejka, flamingi z wężem, szyld
   'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
@@ -1547,6 +1548,17 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['683badee-78fd-4857-8958-007a665cc113', ['gaming-1']],  // True Gamers – gaming zamiast kolejki (Julka/Bartosz 4.12)
+  ['58f40a05-9870-4c7c-9fac-9a54f8099d1e', ['lm_p_seaworld_yas_island-2', 'dolphin-1']],  // SeaWorld – bez flamingów z wężem (Julka/Bartosz 4.12)
+  ['b99bc8bc-dcb9-4f93-8796-1b3a9ec58714', ['workshop-50']],  // Ceramics Studio Manarat – koło garncarskie zamiast leżaków (Julka/Bartosz 4.12)
+  ['e118608a-964f-4dd7-b48e-9a34d89ad2f3', ['quiz_room-1']],  // TEPfactor – gry ruchowe w pokojach, nie ścianka (przegląd miejsc 4.12)
+  ['e74526fc-ae5c-4906-9166-486ce528d0eb', ['lm_yas-1', 'lm_yas-2']],  // Central Yas Bay – Yas zamiast kolejki (przegląd miejsc 4.12)
+  ['7f4ff6b3-df04-441e-9b41-7517bf797f5e', ['zoo-1']],  // Emirates Park Zoo – zoo zamiast fontanny (przegląd miejsc 4.12)
+  ['c73a7995-0dec-47ea-8044-7580d74d2e56', ['ruins-1', 'heritage-1']],  // Hili Archaeological Park – wykopaliska zamiast fontanny (przegląd miejsc 4.12)
+  ['d578dd42-e18a-41e7-b5e2-6718e81003dd', ['museums-1', 'museums-2']],  // Kalba Ice Factory (przegląd miejsc 4.12)
+  ['b2022ba9-84c2-4eca-bc36-49791e1a8185', ['science_show-1']],  // Sharjah Science Museum (przegląd miejsc 4.12)
+  ['6bec31a0-ff01-4832-9b59-e9f02a1ff839', ['golf-41']],  // Topgolf (przegląd miejsc 4.12)
+  ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-1', 'lm_madinat-2']],  // Souk Madinat – prawdziwy Madinat, nie europejski jarmark (przegląd miejsc 4.12)
   ['35bae0be-d310-4202-a375-3c16f3ef1244', ['cycling-60']],  // Al Qudra Cycle Track – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['125d8b6c-948a-46c8-ad12-9ac87a6ecf98', ['beach_lake-60']],  // Al Qudra Lakes – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['b237a4b4-a601-4275-a66b-17e24414211d', ['beach_lake-60']],  // Love Lake – GPT 4.12 (szare zdjęcia trawy wyłączone)
