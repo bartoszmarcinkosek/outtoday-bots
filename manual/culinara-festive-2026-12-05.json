@@ -1,0 +1,21 @@
+{
+ "note": "Bartosz 5.12: wskazówka z @journaldubai (przewodnik); potwierdzone na oficjalnej stronie culinaradubai.com (Festive Market Dec 07 - Jan 07, 12pm-11.30pm).",
+ "events": [
+  {
+   "title": "Culinara Festive Market at The Link, One Za'abeel",
+   "category": "market",
+   "start_date": "2026-12-07",
+   "end_date": "2027-01-07",
+   "start_time": "12:00",
+   "end_time": "23:30",
+   "venue": "Culinara, The Link (24th floor), One Za'abeel",
+   "city": "Dubai",
+   "is_indoor": true,
+   "kid_friendly": true,
+   "description": "An indoor Christmas market in the Culinara food hall, 100 metres above the city at The Link, One Za'abeel. Festive treats from the hall's homegrown kitchens, live music and seasonal decorations. Open daily 12pm to 11.30pm.",
+   "official_url": "https://www.culinaradubai.com",
+   "status": "approved",
+   "source_name": "culinaradubai.com (oficjalna strona)"
+  }
+ ]
+}
