@@ -1,0 +1,257 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "e3a4b217-457a-4708-b4fc-fcc2b6ee9fca",
+   "set": {
+    "start_date": "2026-12-19",
+    "start_time": "23:30",
+    "description": "Psytrance duo Vini Vici play Troy in Dubai. Doors open at 22:00 and the set starts at 23:30."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5bdd1026-6e2d-48fb-bb57-4345ac862bd9",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d322e6ec-2efc-4bff-904b-d1bb17b835f9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "73d2e2f2-fea4-4c9c-ad30-7b752055f7fa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2564c36e-fe29-4850-b567-38a09980b12d",
+   "set": {
+    "price_text": "From AED 450"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7efdacb3-4253-4cb2-b995-e897cc27daa7",
+   "set": {
+    "kid_friendly": true,
+    "description": "A musical comedy for the whole family, written and directed by Sara Abdo (Afrobysara), with songs, laughs and live choreography about a family trying to look picture-perfect for one day. About 45 minutes; ages 2 and up."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry; evening concerts ticketed separately"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3171b67-9c46-44c6-be9e-af66445d6e1c",
+   "set": {
+    "venue": "Smoki Moto, Marriott Resort Palm Jumeirah, Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0c525d7-2a48-454e-ad2c-211cbce98cc5",
+   "set": {
+    "price_text": "AED 595 with Prosecco; AED 225 for kids aged 6 to 12; free for kids under 6"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86966878-614a-4944-a1ca-4724d34c3aaf",
+   "set": {
+    "venue": "Canary Club, Banyan Tree Residences, JLT",
+    "description": "Ladies' Night at Canary Club with DJ Cato Anaya, joined by Mr Goodalf, Agusttin and Eche. Drinks are on the house for ladies from 7 PM till 1 AM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e",
+   "set": {
+    "price_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "4200bb1d-f3fa-412e-b620-9dcf3011a720",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "266bb84f-eab3-4ab1-9658-4e29db9e7e89",
+   "set": {
+    "end_date": "2026-12-05",
+    "description": "A four-hour festive brunch at McGettigan's JLT with festive food, unlimited drinks and live music. AED 379 premium package. Also on 12 and 19 December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f52f38f-a9e5-43fc-ad0d-74f6894234fe",
+   "set": {
+    "description": "A four-hour festive brunch at McGettigan's JLT with festive food, unlimited drinks and live music. AED 379 premium package. Also on 19 December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "29140c6b-624d-4064-9f84-fd0099d32b4c",
+   "set": {
+    "description": "A four-hour festive brunch at McGettigan's JLT with festive food, unlimited drinks and live music. AED 379 premium package."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ef8bdfb3-b4fd-488a-9f5c-6875e9020d29",
+   "set": {
+    "deal_type": "lunch"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "65c2d1eb-d874-4c37-a70b-6af55c41f675",
+   "set": {
+    "deal_type": "lunch"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "eed26949-6beb-423f-8b3e-31f4fccf2dbc",
+   "set": {
+    "price_text": "AED 200 single; AED 350 couple (fully redeemable on food and drinks)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "947c145e-b534-44e7-9d8b-c8fa26c39cbe",
+   "set": {
+    "details": "Thirty percent off Josper-grilled steak and selected wines on Tuesdays, 6 pm to 10:30 pm."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c371c437-ae00-4b4f-8770-bc14be4072d0",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "5f3d55eb-dc23-433f-bb22-f1fc413ccafd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f680130f-0b92-4d65-933c-91a7e6ad786d",
+   "set": {
+    "official_url": "https://jazzbar.ae/events/"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "161710e7-194c-414a-b232-9034434c1d19",
+   "set": {
+    "official_url": "https://slshotels.com/dubai/experiences/"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b39976a2-9b8b-42c4-b68d-6776ba6a1a49",
+   "set": {
+    "official_url": "https://www.carltondowntown.com/offers"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba80fc79-c4e0-4a76-8923-948fcb37900a",
+   "set": {
+    "official_url": "https://egfgolf.ae/tournaments"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0feaff62-2346-4396-8f6b-49c5be57ad50",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "e3a4b217-457a-4708-b4fc-fcc2b6ee9fca",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "5bdd1026-6e2d-48fb-bb57-4345ac862bd9",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "7efdacb3-4253-4cb2-b995-e897cc27daa7",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "c0c525d7-2a48-454e-ad2c-211cbce98cc5",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "29029d25-fb77-4403-a29b-798e063fb527",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "b084a431-421d-405a-8604-0d28b78723a8",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "date": "2026-12-05"
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "f680130f-0b92-4d65-933c-91a7e6ad786d",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "161710e7-194c-414a-b232-9034434c1d19",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "b39976a2-9b8b-42c4-b68d-6776ba6a1a49",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "65c2d1eb-d874-4c37-a70b-6af55c41f675",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "ef8bdfb3-b4fd-488a-9f5c-6875e9020d29",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "eed26949-6beb-423f-8b3e-31f4fccf2dbc",
+   "date": "2026-12-05"
+  },
+  {
+   "id": "947c145e-b534-44e7-9d8b-c8fa26c39cbe",
+   "date": "2026-12-05"
+  }
+ ]
+}
