@@ -19,7 +19,7 @@ const DISABLED = new Set([
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
   'lm_p_eastern_mangroves_boardwalk-3', 
   // 4.12 Bartosz: szare, same trawy/krzaki, mgła i duplikaty – nie zachęcają
-  'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_yas_marina_circuit-4', 'xmas-31', 'xmas-33', 'xmas-30', 'xmas-32', 'xmas-35', 'happy_hour-31', 'theatre-3', 'orchestra-2', 'nightlife-4', 'books-4', 'daytrips-2', 'parks-1', 'parks-2', 'parks-3', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
+  'lm_al_majaz-2', 'lm_khorfakkan_beach-3', 'lm_khorfakkan_beach-4', 'lm_p_al_bateen_beach-1', 'lm_p_al_gurm_corniche_park-1', 'lm_p_al_khan_beach-1', 'lm_p_al_marmoom_desert_conservati-1', 'lm_p_al_qudra_cycle-1', 'lm_p_al_qudra_cycle-2', 'lm_p_al_qudra_lakes-1', 'lm_p_al_qurm_kalba-1', 'lm_p_al_qurm_kalba-2', 'lm_p_al_wathba_wetland_reserve-1', 'lm_p_al_zorah_nature_reserve-1', 'lm_p_bida_bint_saud-1', 'lm_p_eastern_mangroves_boardwalk-1', 'lm_p_eastern_mangroves_boardwalk-2', 'lm_p_eastern_mangroves_boardwalk-3', 'lm_p_etihad_museum-1', 'lm_p_fili_fort-1', 'lm_p_fossil_rock-1', 'lm_p_fossil_rock-2', 'lm_p_hudayriyat-1', 'lm_p_jebel_hafit_desert_park-1', 'lm_p_jebel_hafit_desert_park-2', 'lm_p_khor_kalba_mangrove-1', 'lm_p_khor_kalba_mangrove-2', 'lm_p_khor_kalba_mangrove-3', 'lm_p_manarat-2', 'lm_p_mangrove_national_park-2', 'lm_p_mirfa-1', 'lm_p_mirfa-2', 'lm_p_quranic_park-1', 'lm_p_reem_central-1', 'lm_p_ritz_al_wadi-1', 'lm_p_ritz_al_wadi-30', 'lm_p_saqr_park-1', 'lm_p_souq_al_jubail-1', 'lm_p_tel_moreeb-1', 'lm_p_uaq_mangrove-2', 'lm_p_wadi_wurayah_national_park-2', 'lm_saadiyat-7', 'lm_suhub-4', 'lm_yas-4', 'lm_yas_marina_circuit-2', 'lm_yas_marina_circuit-4', 'dolphin-2', 'theatre-4', 'kids_art-1', 'souk-4', 'exhibition-2', 'snow-2', 'market-4', 'workshop-1', 'cricket-4', 'books-3', 'souk-3', 'museums-4', 'orchestra-1', 'nationalday-2', 'carshow-1', 'workshop-2', 'dolphin-1', 'sportscreen-1', 'museums-3', 'petting-1', 'chocolate-1', 'diving-1', 'sushi-1', 'crab-1', 'wreath-1', 'football-2', 'music_camp-1', 'nightlife-4', 'theatre-3', 'triathlon-1', 'murals-1', 'horse-2', 'bee_garden-1', 'carpets-1', 'daytrips-3', 'daytrips-2', 'skatepark-1', 'shelter-3', 'active-2', 'shelter-1', 'pizza_beer-1', 'xmas-31', 'xmas-33', 'xmas-30', 'xmas-32', 'xmas-35', 'happy_hour-31', 'theatre-82', 'orchestra-2', 'nightlife-80', 'books-4', 'daytrips-81', 'parks-1', 'parks-2', 'parks-3', 'lm_p_hili_archaeological_park-2', 'lm_p_masfout_castle-4', 'lm_p_masfout_castle-5', 'lm_suhub-30', 'lm_p_la_perle-2', 'lm_p_la_perle-30',
   'beaches-2', 'golf-2', 'market-3', 'attractions-2', 'lm_p_seaworld_yas_island-1', 'lm_p_mina_market-1',  // 4.12 przegląd miejsc: różowa szara plaża, wózki golfowe, europejski jarmark, szara kolejka, flamingi z wężem, szyld
   'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
@@ -697,7 +697,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'island_trip-60': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -716,6 +716,17 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // 4.12 GPT zamienniki: tematyczne zdjęcia tylko przy pasujących kartach
+  ['dinner-80', /arabic|arabian|turkish|lebanese|mezze|emirati|mangal|levant|ottoman|persian|iranian|middle east/i],
+  ['dinner-81', /arabic|arabian|emirati|iftar|ouzi|majlis|bedouin|khaleeji/i],
+  ['dinner-82', /arabic|arabian|oud|emirati|lebanese|tarab/i],
+  ['dinner-83', /arabic|arabian|shawarma|emirati|lebanese|syrian/i],
+  ['xmas-80', /tree lighting|light(s|ing)? up|illumination/i],
+  ['xmas-72', /tree lighting|light(s|ing)? up|illumination/i],
+  ['theatre-81', /musical|ballet|dance|dancers|nutcracker|snegurochka|snow maiden|operetta|folk/i],
+  ['theatre-82', /russian|snegurochka|morozko|snow maiden|ded moroz|winter tale/i],
+  ['museums-81', /natural history|wildlife|fossil|dinosaur|botanical/i],
+  ['diving-80', /khorfakkan|fujairah|dibba|reef|snorkel|\bsea\b|ocean|east coast/i],
   ['theatre-62', /circus|acrobat|aerial|cirque|trapeze/i],  // 4.12: akrobaci tylko przy cyrku
   // tester 4.12: dinner-40 (stek, nocna panorama) dawało Filipino/Polynesian/Asian buffet, Wine and Cheese i grill w Fudżajrze; dinner-35 (Burj Al Arab w tle) przy Arabic Night w Al Barsha;
   // culture-6 (tancerze ludowi) przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey)
@@ -791,7 +802,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
   ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
-  ['horse-2', /^(?![\s\S]*(race|racing|racecourse|derby|stakes|polo))/i],  // amazonka na pustyni nie dla dnia wyścigów (Al Ain Racecourse, tester A 1.12)
+  ['horse-80', /^(?![\s\S]*(race|racing|racecourse|derby|stakes|polo))/i],  // amazonka na pustyni nie dla dnia wyścigów (Al Ain Racecourse, tester A 1.12)
   ['nationalday-1', /^(?![\s\S]*(kids|children|family|morning|workshop|activities))/i],  // nocna flaga nie dla dziennych zajęć dla dzieci (mycaboodle, tester A 1.12)
   ['nye-2', /gala|dinner|degustation|brunch|party|feast|buffet|lounge|restaurant|hotel|resort/i],  // stół sylwestrowy nie dla publicznych fajerwerków (Manar Mall, tester A 1.12)
   ['ladies_night-6', /^(?![\s\S]*(pool|beach|ladies'? day))/i],  // wieczorny dach z panoramą nie dla dziennych ladies day przy basenie
@@ -808,13 +819,13 @@ const ONLY_IF = new Map<string, RegExp>([
   ['lm_p_sharjah_museum_of_islamic_ci-2', /(?!)/],
   ['lm_p_emirates_park_zoo-2', /(?!)/],  // słoń przy murze – wygląda jak budowa (Bartosz 29.11)
   // prawdziwe zdjęcia ogólne z 28.11 – tylko gdy pasują do treści (Biennale to nie dinozaury, wędrówka po wadi to nie rejs dhow)
-  ['museums-3', /natural history|dinosaur|fossil/i],
-  ['museums-4', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
+  ['museums-81', /natural history|dinosaur|fossil/i],
+  ['museums-80', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
   ['daytrips-4', /musandam|khasab|dhow|boat|cruise|fjord/i],
   // pustynne safari 4x4 tylko przy safari/wydmach – wędrówka po wadi to nie dune bashing; boisko amatorskie tylko przy grze amatorskiej, nie przy meczu ligi (28.11)
   ['daytrips-61', /safari|dune|desert|4x4|off.?road/i],
-  ['daytrips-3', /safari|dune|desert|4x4|off.?road/i],
-  ['football-2', /amateur|social|casual|pick.?up|futsal|5.?a.?side|7.?a.?side|kick.?about|league night|beginners?/i],
+  ['daytrips-80', /safari|dune|desert|4x4|off.?road/i],
+  ['football-80', /amateur|social|casual|pick.?up|futsal|5.?a.?side|7.?a.?side|kick.?about|league night|beginners?/i],
   ['yoga-2', /beach|sunrise|sea\b|shore/i],
   // kryty basen spa nocą i basen wśród wydm – tylko gdy oferta jest o spa / pustynnym kurorcie (Al Maya, Hilton Yas dostawały spa, 28.11)
   ['day_pass-8', /desert|dune|bab al shams|qasr al sarab|al wadi|telal|mleiha|liwa/i],
@@ -873,7 +884,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['happy_hour-9', /^(?![\s\S]*(\bpub\b|tavern|gastropub|irish|mcgettigan|sports bar|distillery|guinness))/i],
   ['happy_hour-7', /wings?\b|burger|slider|patties|pint|beer|\bpub\b|sports? bar|mcgettigan|bingo|quiz|bedrock|tap ?house|gastropub/i],
   ['night_out-4', /^(?![\s\S]*(\bdj\b|after ?party|afterparty|karaoke|ap[ée]ro))/i],
-  ['orchestra-1', /^(?![\s\S]*(recital|piano|violin|\bsolo\b))/i],
+  ['orchestra-80', /^(?![\s\S]*(recital|piano|violin|\bsolo\b))/i],
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
@@ -909,12 +920,12 @@ const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
-const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'market-4', 'sport-1', 'football-2', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'market-80', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const ALCOHOL_FILES = new Set(['pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
 const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
@@ -1356,7 +1367,9 @@ export function photoPoolFor(item: Item): number[] {
   // ostatnia siatka (3.12 Bartosz: bez ikonek): nowa karta bez dopasowania dostaje ogólne zdjęcie swojej kategorii
   const ck = String((item as any).catKey ?? '');
   const LAST: Record<string, string> = { classes: 'workshop', studios: 'workshop', family: 'family', kids: 'kids_indoor', museums: 'museums', culture: 'culture', festivals: 'festivals', food: 'food', dinner: 'dinner', lunch: 'lunch', brunch: 'brunch', breakfast: 'breakfast', night_out: 'night_out', nightlife: 'nightlife', happy_hour: 'happy_hour', ladies_night: 'ladies_night', music: 'music', sport: 'sport', active: 'active', attractions: 'attractions', markets: 'market', daytrips: 'daytrips', beaches: 'beaches', parks: 'parks', community: 'community', day_pass: 'day_pass', staycation: 'staycation' };
-  return [...(PHOTO_FILES[LAST[ck] ?? ck] ?? PHOTO_FILES['attractions'] ?? [])];
+  const pool = [...(PHOTO_FILES[LAST[ck] ?? ck] ?? PHOTO_FILES['attractions'] ?? [])];
+  const ok = pool.filter((f) => !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));  // 4.12: wyłączone (np. zastąpione GPT) nie wracają tylną furtką
+  return ok.length ? ok : pool;
 }
 
 function photoPoolFor0(item: Item): number[] {
@@ -1425,8 +1438,8 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al dhafra fort|hassa buweid|al murabbaa watchtower/i, ['fort-3']],
   [/al adwani tower/i, ['fort-1']],
   [/rashid al khader house|bait al serkal|shees heritage museum/i, ['heritage-1']],
-  [/kalba ice factory|dubai municipality museum|historical documents centre|sultan al-qasimi centre|holy quran academy/i, ['museums-1', 'museums-4']],
-  [/natural history & botanical museum|al dhaid wildlife museum/i, ['museums-3']],
+  [/kalba ice factory|dubai municipality museum|historical documents centre|sultan al-qasimi centre|holy quran academy/i, ['museums-1', 'museums-80']],
+  [/natural history & botanical museum|al dhaid wildlife museum/i, ['museums-81']],
   [/sharjah public library/i, ['books-61']],
   [/^big red$/i, ['desert-1', 'desert-30']],
   [/sonara camp/i, ['desert-33', 'desert-34']],
@@ -1434,7 +1447,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al zorah marina/i, ['mangrove-2', 'mangrove-3']],
   [/^flag island$|^shajar$|kalba hanging gardens/i, ['parks-63', 'parks-64']],
   [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
-  [/fili heritage souq/i, ['souk-3', 'souk-4']],
+  [/fili heritage souq/i, ['souk-81', 'souk-80']],
   [/pearls kingdom/i, ['waterpark-1']],
   // 1.12: obrazy w kolejce Canvy (pojawią się same po wygenerowaniu; do tego czasu ikonka)
   [/chaos karts/i, ['karting_indoor-1']],
@@ -1444,18 +1457,18 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al waraa lake|al hefaiyah lake/i, ['mountain_lake-1']],
   [/al tallah camel/i, ['camel_track-1']],
   [/flag fort|hisn khor ?fakkan|dibba al hisn fort/i, ['fort-2', 'fort-3']],
-  [/sharjah maritime museum/i, ['maritime_museum-1', 'museums-4']],
+  [/sharjah maritime museum/i, ['maritime_museum-1', 'museums-80']],
   [/coffee museum/i, ['coffee-1']],
-  [/sharjah archaeology museum|masfout museum|manama museum|crossroads of civilizations|al qasimia school/i, ['museums-1', 'museums-4']],
+  [/sharjah archaeology museum|masfout museum|manama museum|crossroads of civilizations|al qasimia school/i, ['museums-1', 'museums-80']],
   [/rak nature's treasures/i, ['farm-1']],
   [/^flamingo beach/i, ['beaches-4']],  // 2.12 Julka: na plaży przy Corniche RAK nie widać gór  // 2.12 Julka: to ogród/plener, nie sala muzeum
   [/sharjah science museum|sharjah discovery centre/i, ['kids-3']],
   [/dewa sustainability/i, ['lm_p_solar_park-1']],
   [/421 arts campus|nyu abu dhabi art gallery|bassam freiha|jameel arts centre|art house cafe|art tour at hotel indigo|cultural foundation/i, ['culture-1', 'culture-4']],
   [/mina zayed markets|mina fish market|al mina fish/i, ['lm_p_mina_market-1']],  // 2.12 Julka: ryba na wadze do zmiany → prawdziwe: stoisko z daktylami na targu w Mina (pasaż Port Bazaar odrzucony – w tle wzgórza, nie pasuje do Mina)
-  [/carpet souk/i, ['carpets-1']],
+  [/carpet souk/i, ['carpets-80']],
   [/souq al kabeer/i, ['lm_p_souq_al_kabeer-1', 'lm_p_souq_al_kabeer-2']],
-  [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri|fili heritage souq/i, ['souk-3', 'souk-4']],
+  [/^old souk$|al ain souk|souq al qattara|souq al zafarana|kuwaiti souq|souk sharq|souq sharia't al dhaid|souk qaryat al beri|fili heritage souq/i, ['souk-81', 'souk-80']],
   [/ripe market/i, ['market-3']],
   [/al jimi oasis|masfout oasis|al dhaid oasis/i, ['oasis-1', 'farm-1']],
   [/moon lake/i, ['lakes-1']],
@@ -1466,7 +1479,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/yas island boat tour|yellow boats?|speed ?boat/i, ['speedboat-1']],
   [/\babra\b/i, ['boat-1']],
   [/boat tour/i, ['boat-1', 'boat-2']],
-  [/sunset desert safari|platinum heritage/i, ['daytrips-61', 'daytrips-3']],
+  [/sunset desert safari|platinum heritage/i, ['daytrips-61', 'daytrips-80']],
   [/sharjah safari/i, ['zoo-1']],
   [/kalba corniche|fujairah sea view|al khor waterfront|sira khorfakkan/i, ['beaches-2']],
   [/musical road/i, ['daytrips-1']],
@@ -1486,22 +1499,22 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/al ain raceway/i, ['karting-1']],
   [/falcon hospital/i, ['falcon-1']],
   [/cat cafe/i, ['catcafe-1']],
-  [/bookends|house of wisdom/i, ['books-3', 'books-61']],
+  [/bookends|house of wisdom/i, ['books-80', 'books-61']],
   [/courtyard playhouse/i, ['theatre-1', 'theatre-2']],
   [/time out market/i, ['foodhall-1']],
   [/reem flora|flower market/i, ['flowermarket-1']],
   [/ajman dhow yard/i, ['dhowyard-1']],
-  [/ajman murals/i, ['murals-1']],
+  [/ajman murals/i, ['murals-80']],
   [/san enertech farm/i, ['cropfarm-1']],
   [/masaar track/i, ['cycling-1']],
-  [/dolphin park/i, ['dolphin-1', 'dolphin-2']],
+  [/dolphin park/i, ['dolphin-80', 'dolphin-2']],
 ];
 
 // wydarzenie bez rozpoznanego rodzaju: [tytuł, kategorie (opcjonalnie), pliki albo klucze]
 const EVENT_TYPE: [RegExp, RegExp | null, string[]][] = [
   // 1.12 (karty z ikonką): obchody Eid Al Etihad / 55 lat ZEA i duże wystawy architektury/sztuki
   [/fireworks|drone show/i, null, ['fireworks-1', 'nye-1', 'nye-4']],  // 3.12 Bartosz: pokaz fajerwerków to fajerwerki, nie flaga (przed regułą Eid Al Etihad)
-  [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-2', 'festivals-1', 'festivals-2', 'fireworks-1']],
+  [/eid al etihad|national day|union day|55 years of the uae|\b55th\b/i, /community|festivals|culture|family/, ['nationalday-80', 'festivals-1', 'festivals-2', 'fireworks-1']],
   [/triennial|biennial|biennale/i, null, ['culture-4', 'artfair-1']],
   [/carol|christmas concert|christmas sing|\bchoir\b|season of wonder/i, null, ['choir-1', 'xmas-3']],
   [/christmas day|christmas tree lighting/i, null, ['xmas-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7']],
@@ -1563,7 +1576,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['1e9f88b3-4235-421d-b6d5-56456db9d39b', ['fishmarket-60']],  // Ajman Fish Market
   ['87b6ce51-c716-4e5c-a15e-d86952cdd5c0', ['market-61']],  // Ripe Market
   ['683badee-78fd-4857-8958-007a665cc113', ['gaming-1']],  // True Gamers – gaming zamiast kolejki (Julka/Bartosz 4.12)
-  ['58f40a05-9870-4c7c-9fac-9a54f8099d1e', ['lm_p_seaworld_yas_island-2', 'dolphin-1']],  // SeaWorld – bez flamingów z wężem (Julka/Bartosz 4.12)
+  ['58f40a05-9870-4c7c-9fac-9a54f8099d1e', ['lm_p_seaworld_yas_island-2', 'dolphin-80']],  // SeaWorld – bez flamingów z wężem (Julka/Bartosz 4.12)
   ['b99bc8bc-dcb9-4f93-8796-1b3a9ec58714', ['workshop-50']],  // Ceramics Studio Manarat – koło garncarskie zamiast leżaków (Julka/Bartosz 4.12)
   ['e118608a-964f-4dd7-b48e-9a34d89ad2f3', ['quiz_room-1']],  // TEPfactor – gry ruchowe w pokojach, nie ścianka (przegląd miejsc 4.12)
   ['e74526fc-ae5c-4906-9166-486ce528d0eb', ['lm_yas-1', 'lm_yas-2']],  // Central Yas Bay – Yas zamiast kolejki (przegląd miejsc 4.12)
@@ -1594,7 +1607,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6b82434d-bb9f-4404-b7a4-9f18ac0596df', ['bbq-60']],  // B&B Bites & Barbecue Night, Al Hamra Residence
   ['c6dfdbe5-bcfe-4d03-8164-3a9e33423cfa', ['arabic-60']],  // Arabic Music Night 2026 – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
   ['7cfad5c2-953a-425b-81ac-2a4209f3da23', ['arabic-60']],  // Arabic Music Night at TODA – oud, kanun i darbuka w majlisie (Bartosz 4.12: muzyk wyglądał europejsko)
-  ['4fcd48b9-a639-432f-9666-469de8d4e181', ['snow-2']],  // Meet Santa & Snow Park at Ski Dubai – stok Ski Dubai, nie lobby hotelu (przegląd Home 4.12)
+  ['4fcd48b9-a639-432f-9666-469de8d4e181', ['snow-80']],  // Meet Santa & Snow Park at Ski Dubai – stok Ski Dubai, nie lobby hotelu (przegląd Home 4.12)
   // 4.12 GPT partia 2: karty bez pasującego zdjęcia (photoOff) dostają obejrzane zdjęcie
   ['69cd86d5-c5fc-4195-9da8-c9d1c8176047', ['exhibition-40']],  // Guggenheim AD – galeria rzeźby
   ['7bf067ce-c82d-4358-9276-d46627b1a2df', ['xmas-52']],  // Sofitel – choinka w lobby
@@ -1618,7 +1631,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['68d761d3-9826-4a7d-b340-db664476bd22', ['brunch-53']],  // SHIO Sea Fu – sushi
 
   // 3.12 przegląd strony głównej (Abu Dhabi):
-  ['ca441e59-3acd-413a-9760-493933804991', ['orchestra-1']],  // koncert orkiestry w Luwrze – orkiestra, nie puste schody
+  ['ca441e59-3acd-413a-9760-493933804991', ['orchestra-80']],  // koncert orkiestry w Luwrze – orkiestra, nie puste schody
   ['3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb', ['snow-1']],  // Meet Santa at Snow Abu Dhabi – śnieg (3.12 przegląd Home: był stół na plaży)
   // 3.12 przegląd wszystkich zdjęć z Home (Bartosz: „miałeś sprawdzić wszystkie”)
   ['cb9e3e0f-9ba0-40d7-b381-e26d835da58d', ['food-1']],  // Emirati and Arabic Buffet – arabski stół, nie wrapy z frytkami
@@ -1648,9 +1661,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['indoor_skydive-1']],  // Yas SkyDive Arena
   ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-72', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
-  ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-1']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
-  ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-1']],  // Fili Petting Farm
-  ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-3']],  // RAK Animal Welfare Centre – pies bez krat
+  ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-80']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
+  ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-80']],  // Fili Petting Farm
+  ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-80']],  // RAK Animal Welfare Centre – pies bez krat
   ['a5c2cfb0-573d-483f-aec6-e3327f2d447c', ['lm_p_dubai_safari-2']],  // Dubai Safari Park – słonie zamiast nosorożca
   ['cbd8a965-95c5-4dda-9f33-d95384d145fc', ['lm_jazeera_hamra-2']],  // Al Jazeera Al Hamra – widać wioskę
   ['ba49757a-ecfb-4b75-b120-dfcc79c88d24', ['cinema_indoor-1', 'cinema_indoor-2']],  // Snow Cinema – kino, nie zjeżdżalnia
@@ -1684,33 +1697,33 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['1deb9a6f-5119-4edf-bc18-3699a545cea6', ['day_pass-3']],  // Bla Bla Dubai (JBR) – plaża z leżakami i wieżowcami (30.11)
   ['854b43dc-4779-4b74-b3bc-a8ffae3da5e6', ['lm_rafisah']],  // Al Khor Kayak – zapora Al Rafisah (30.11)
   ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-2']],  // Dolphin Park – park z trawnikiem i palmami (30.11)
-  ['468be126-c222-4408-a4f6-cad6214f330e', ['kids_art-1']],  // La Fontaine's Fables camp – czeka na zdjęcie z Canvy (30.11)
-  ['85581204-ba42-498c-9c83-b5ce8aefc3da', ['kids_art-1']],  // Little Christmas Makers – czeka na zdjęcie z Canvy (30.11)
-  ['f6145b19-8f95-4578-9580-16061b41f21f', ['kids_art-1']],  // Little Elves Workshop – czeka na zdjęcie z Canvy (30.11)
-  ['81b8af65-8340-4a26-a8a2-efc817cf4e81', ['sushi-1']],  // Sundown at Turtle Bay (sushi) – czeka na zdjęcie z Canvy (30.11)
-  ['fa3053fc-4598-431a-878c-87b4857e2d44', ['sushi-1']],  // Kanpai Hours (japońskie) – czeka na zdjęcie z Canvy (30.11)
-  ['764f4ac6-e3fa-44ec-88d0-e97563c41c6b', ['crab-1']],  // Thursday Crab Club – czeka na zdjęcie z Canvy (30.11)
-  ['985b0d2d-a2c7-453b-b23a-454038afcd76', ['crab-1']],  // Midnight Crab Club – czeka na zdjęcie z Canvy (30.11)
+  ['468be126-c222-4408-a4f6-cad6214f330e', ['kids_art-80']],  // La Fontaine's Fables camp – czeka na zdjęcie z Canvy (30.11)
+  ['85581204-ba42-498c-9c83-b5ce8aefc3da', ['kids_art-80']],  // Little Christmas Makers – czeka na zdjęcie z Canvy (30.11)
+  ['f6145b19-8f95-4578-9580-16061b41f21f', ['kids_art-80']],  // Little Elves Workshop – czeka na zdjęcie z Canvy (30.11)
+  ['81b8af65-8340-4a26-a8a2-efc817cf4e81', ['sushi-80']],  // Sundown at Turtle Bay (sushi) – czeka na zdjęcie z Canvy (30.11)
+  ['fa3053fc-4598-431a-878c-87b4857e2d44', ['sushi-80']],  // Kanpai Hours (japońskie) – czeka na zdjęcie z Canvy (30.11)
+  ['764f4ac6-e3fa-44ec-88d0-e97563c41c6b', ['crab-80']],  // Thursday Crab Club – czeka na zdjęcie z Canvy (30.11)
+  ['985b0d2d-a2c7-453b-b23a-454038afcd76', ['crab-80']],  // Midnight Crab Club – czeka na zdjęcie z Canvy (30.11)
   ['7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0', ['desert_theatre-1']],  // Sharjah Desert Theatre Festival – czeka na zdjęcie z Canvy (30.11)
-  ['894fa971-1439-4468-8971-580a641ec3a1', ['pizza_beer-1']],  // Pizza & Brew – czeka na zdjęcie z Canvy (30.11)
+  ['894fa971-1439-4468-8971-580a641ec3a1', ['pizza_beer-80']],  // Pizza & Brew – czeka na zdjęcie z Canvy (30.11)
   ['315fcd0a-ca86-4555-b413-beac32a60889', ['lego-1']],  // czeka na zdjęcie z Canvy (lego-1) – do tego czasu ikonka (30.11)
   ['c95bc913-cd3b-44c0-b4ef-d2c578acf281', ['lego-1']],  // czeka na zdjęcie z Canvy (lego-1) – do tego czasu ikonka (30.11)
   ['de28ead0-7a9f-44a7-a9b7-54b4960199be', ['chess-1']],  // czeka na zdjęcie z Canvy (chess-1) – do tego czasu ikonka (30.11)
-  ['f6427c77-4d34-4b56-b3ac-34efcf67f002', ['skatepark-1']],  // czeka na zdjęcie z Canvy (skatepark-1) – do tego czasu ikonka (30.11)
-  ['688179de-cce8-4acf-bf7c-7d7af6953974', ['kids_art-1']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
-  ['04a5c899-51c1-4a39-ba32-d1b2bfbdfaf2', ['kids_art-1']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
-  ['10fbc772-0bb4-4c0c-83ad-1cbc795d5727', ['kids_art-1']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
+  ['f6427c77-4d34-4b56-b3ac-34efcf67f002', ['skatepark-80']],  // czeka na zdjęcie z Canvy (skatepark-1) – do tego czasu ikonka (30.11)
+  ['688179de-cce8-4acf-bf7c-7d7af6953974', ['kids_art-80']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
+  ['04a5c899-51c1-4a39-ba32-d1b2bfbdfaf2', ['kids_art-80']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
+  ['10fbc772-0bb4-4c0c-83ad-1cbc795d5727', ['kids_art-80']],  // czeka na zdjęcie z Canvy (kids_art-1) – do tego czasu ikonka (30.11)
   ['19eb362a-d306-49b3-b5e7-2db5224db10e', ['weaving-2']],  // czeka na zdjęcie z Canvy (weaving-1) – do tego czasu ikonka (30.11)
   ['b6553531-747b-4534-84df-3a05f2ac557c', ['weaving-2']],  // czeka na zdjęcie z Canvy (weaving-1) – do tego czasu ikonka (30.11)
-  ['0686576c-ad94-493b-b26a-2e34cdcd3e04', ['wreath-1']],  // czeka na zdjęcie z Canvy (wreath-1) – do tego czasu ikonka (30.11)
+  ['0686576c-ad94-493b-b26a-2e34cdcd3e04', ['wreath-80']],  // czeka na zdjęcie z Canvy (wreath-1) – do tego czasu ikonka (30.11)
   ['49e8888a-894d-4436-8f79-041dff76680b', ['improv-1']],  // czeka na zdjęcie z Canvy (improv-1) – do tego czasu ikonka (30.11)
   ['64f22575-b561-4559-a239-493dfdc74577', ['improv-1']],  // czeka na zdjęcie z Canvy (improv-1) – do tego czasu ikonka (30.11)
   ['a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3', ['improv-1']],  // czeka na zdjęcie z Canvy (improv-1) – do tego czasu ikonka (30.11)
   ['3735b58c-5a79-41ab-9576-be1850103d24', ['parade-1']],  // czeka na zdjęcie z Canvy (parade-1) – do tego czasu ikonka (30.11)
   ['fc5d2d67-4fd4-4d71-8693-c09027894d53', ['parade-1']],  // czeka na zdjęcie z Canvy (parade-1) – do tego czasu ikonka (30.11)
-  ['3d445bb8-2824-49ee-8433-3a0c24c8f57a', ['triathlon-1']],  // czeka na zdjęcie z Canvy (triathlon-1) – do tego czasu ikonka (30.11)
-  ['10c67c12-82d6-4cf1-aa64-6f05ebc3c992', ['chocolate-1']],  // czeka na zdjęcie z Canvy (chocolate-1) – do tego czasu ikonka (30.11)
-  ['70f9ea87-dde6-4bfa-a7eb-3561bfa77457', ['chocolate-1']],  // czeka na zdjęcie z Canvy (chocolate-1) – do tego czasu ikonka (30.11)
+  ['3d445bb8-2824-49ee-8433-3a0c24c8f57a', ['triathlon-80']],  // czeka na zdjęcie z Canvy (triathlon-1) – do tego czasu ikonka (30.11)
+  ['10c67c12-82d6-4cf1-aa64-6f05ebc3c992', ['chocolate-80']],  // czeka na zdjęcie z Canvy (chocolate-1) – do tego czasu ikonka (30.11)
+  ['70f9ea87-dde6-4bfa-a7eb-3561bfa77457', ['chocolate-80']],  // czeka na zdjęcie z Canvy (chocolate-1) – do tego czasu ikonka (30.11)
   ['a2c0488f-a8ee-4042-aa65-a1b1fa84f67a', ['mtb-1']],  // czeka na zdjęcie z Canvy (mtb-1) – do tego czasu ikonka (30.11)
   ['b33ca189-4d37-4f01-8b31-93af61ff5e67', ['rowing-1']],  // czeka na zdjęcie z Canvy (rowing-1) – do tego czasu ikonka (30.11)
   ['ff56c7bf-b513-44b2-93ca-cbea41821e05', ['saluki-1']],  // czeka na zdjęcie z Canvy (saluki-1) – do tego czasu ikonka (30.11)
@@ -1718,8 +1731,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['02c64c07-4c73-444d-bd42-32d016ce370b', ['desert_nye-1']],  // czeka na zdjęcie z Canvy (desert_nye-1) – do tego czasu ikonka (30.11)
   ['022f7691-5353-4534-918a-5413f3a5eeda', ['walking_tour-1']],  // czeka na zdjęcie z Canvy (walking_tour-1) – do tego czasu ikonka (30.11)
   ['d2f30bd1-3718-47f1-a2bf-12eab7038682', ['walking_tour-1']],  // czeka na zdjęcie z Canvy (walking_tour-1) – do tego czasu ikonka (30.11)
-  ['1477e1db-b0fa-48dd-a453-0d0f9b6f58d7', ['bee_garden-1']],  // czeka na zdjęcie z Canvy (bee_garden-1) – do tego czasu ikonka (30.11)
-  ['8bdf228a-77ea-4b0a-b9be-a0318b43b137', ['music_camp-1']],  // czeka na zdjęcie z Canvy (music_camp-1) – do tego czasu ikonka (30.11)
+  ['1477e1db-b0fa-48dd-a453-0d0f9b6f58d7', ['bee_garden-80']],  // czeka na zdjęcie z Canvy (bee_garden-1) – do tego czasu ikonka (30.11)
+  ['8bdf228a-77ea-4b0a-b9be-a0318b43b137', ['music_camp-80']],  // czeka na zdjęcie z Canvy (music_camp-1) – do tego czasu ikonka (30.11)
   ['8d0dc0a1-e975-42c2-991b-2959a468c0f0', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
   ['b0b05d58-0931-42e6-9e1f-fb2ac0419d99', ['ropes-1']],  // 2.12: Adult Adventure Pass w Fudżajrze to park linowy (Fujairah Adventure Park), nie rafting w Al Ain
   ['8f9d6d1c-82fb-434e-8665-291eefc4bec3', ['rafting-1']],  // czeka na zdjęcie z Canvy (rafting-1) – do tego czasu ikonka (30.11)
@@ -1729,9 +1742,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['d55b884c-1bb7-4adb-87f7-b6512bd126f9', ['kidzania-1']],  // czeka na zdjęcie z Canvy (kidzania-1) – do tego czasu ikonka (30.11)
   ['0bf12b17-83d6-46e9-9ddb-1ce9f092517a', ['falcon-1']],  // czeka na zdjęcie z Canvy (falcon-1) – do tego czasu ikonka (30.11)
   ['47a65c95-2066-43bf-b386-87e37f40ae26', ['rollerskate-1']],  // czeka na zdjęcie z Canvy (rollerskate-1) – do tego czasu ikonka (30.11)
-  ['0c287570-5a1c-463e-ae45-aa19fc0eeb4d', ['carshow-1']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
-  ['8e1c35ad-56a1-4bc7-9e3d-929a087f3cae', ['carshow-1']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
-  ['56c582da-6cdc-4c7b-be1d-4032c15da8ae', ['carshow-1']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
+  ['0c287570-5a1c-463e-ae45-aa19fc0eeb4d', ['carshow-80']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
+  ['8e1c35ad-56a1-4bc7-9e3d-929a087f3cae', ['carshow-80']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
+  ['56c582da-6cdc-4c7b-be1d-4032c15da8ae', ['carshow-80']],  // czeka na zdjęcie z Canvy (carshow-1) – do tego czasu ikonka (30.11)
   ['2987faab-e28c-40da-bba5-02b6c32f7d72', ['dragonboat-1']],  // czeka na zdjęcie z Canvy (dragonboat-1) – do tego czasu ikonka (30.11)
   ['cab8c08c-03fe-4513-9ace-536f0efdae54', ['powerboat-1']],  // czeka na zdjęcie z Canvy (powerboat-1) – do tego czasu ikonka (30.11)
   ['eba12564-03cc-41d0-b0e5-1307313f1f5d', ['powerboat-1']],  // czeka na zdjęcie z Canvy (powerboat-1) – do tego czasu ikonka (30.11)
@@ -1812,7 +1825,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['fb1fbc54-78c3-47b9-bde6-13df1521e2ac', ['ladies_night-4']],  // Ladies Day Wet Cherry FIVE LUXE JBR – koktajle nad morzem (30.11 – karty z ikonką)
   ['17420a30-dd8f-456a-b04c-5b18e4133d90', ['expo-1']],  // Wa'ad Luxury Event – targi (30.11 – karty z ikonką)
   ['c5ebfc86-5c0e-4e6e-bff6-f7a645c15af0', ['market-3']],  // Ripe Market przy Grand Prix – targ rękodzieła (30.11 – karty z ikonką)
-  ['0c4f5222-9e11-44fa-a2cf-18404a6123fd', ['orchestra-1']],  // Abu Dhabi Festival – muzyka klasyczna (30.11 – karty z ikonką)
+  ['0c4f5222-9e11-44fa-a2cf-18404a6123fd', ['orchestra-80']],  // Abu Dhabi Festival – muzyka klasyczna (30.11 – karty z ikonką)
   ['386f4e3c-509c-49e2-86e4-4b7e8f860f6b', ['music-1']],  // DYSTINCT1 NYE Concert – koncert festiwalowy (30.11 – karty z ikonką)
   ['3b3b2703-038d-49dd-9e19-97e59dd020a8', ['lm_khorfakkan_amph-30']],  // Koncert w Khorfakkan Amphitheatre – amfiteatr (30.11 – karty z ikonką)
   ['e1ef4108-d4ce-4a86-aadc-5df16bb3e96e', ['lm_coca_cola_arena_in-1']],  // Hala Mohanlal w Coca-Cola Arena – wnętrze areny (30.11 – karty z ikonką)
@@ -1851,7 +1864,7 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
   [/seed \d vs seed|loser of q1|winner of q1/i, /^event:sport$/, ['cricket']],
   [/abu dhabi championship/i, /^event:sport$/, ['golf']],
   [/run series|race run|road run/i, /^event:sport$/, ['running']],
-  [/arabian horse/i, /^event:sport$/, ['horse-2']],
+  [/arabian horse/i, /^event:sport$/, ['horse-80']],
   [/women'?s cycling/i, /^event:sport$/, ['cycling-1']],
   [/aloha under the stars/i, /^event:/, ['nightlife-3']],
   [/barrio fiesta|samaa festival|paddy'?s fest/i, /^event:/, ['festivals-4', 'festivals-3']],
@@ -1873,7 +1886,7 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
 // 3.12 (Bartosz): kafelki kategorii na ekranie głównym – stałe, wybrane ręcznie zdjęcia (nie zdjęcie przypadkowego wydarzenia)
 const TILE_PHOTO: Record<string, string> = {
   sport: 'running-3', festivals: 'festivals-1', music: 'concert-6', culture: 'culture-2', food: 'food-1', nightlife: 'nightlife-3',
-  family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki) classes: 'workshop-1', community: 'community-3', markets: 'market-2',
+  family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki) classes: 'workshop-80', community: 'community-3', markets: 'market-2',
 };
 export function tilePhoto(catKey: string, taken: Set<number>): number | null {
   const nm = TILE_PHOTO[catKey];
@@ -1920,7 +1933,7 @@ export function photoFor(item: Item, avoid?: number | null): number | null {
   if (p.length > 1 && p[i] === avoid) i = (i + 1) % p.length;
   if (p[i] === avoid && avoid != null) {
     // 3.12 (Bartosz): na listach dwa takie same zdjęcia pod sobą – zamiennik z bezpiecznej puli kategorii
-    const fam = (SAFE_POOLS[String((item as any).catKey ?? '')] ?? []).flatMap((k) => [...(PHOTO_FILES[k] ?? [])]).filter((x) => x !== avoid);
+    const fam = (SAFE_POOLS[String((item as any).catKey ?? '')] ?? []).flatMap((k) => [...(PHOTO_FILES[k] ?? [])]).filter((x) => x !== avoid && !DISABLED.has(PHOTO_NAMES.get(x) ?? ''));
     if (fam.length) return fam[hash(item.key) % fam.length];
   }
   return p[i];
