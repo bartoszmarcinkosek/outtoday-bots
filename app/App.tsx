@@ -560,7 +560,7 @@ function Main({ fresh }: { fresh: boolean }) {
 
   const activeCount =
     (tab === 'events' ? 0 : Number(free) + Number(kid)) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
-    (tab !== 'today' ? cats[tab].length : 0) + (tab === 'places' && inOut !== 'all' ? 1 : 0) + (tab === 'places' && topOnly ? 1 : 0) + (tab === 'places' && openOnly ? 1 : 0) +
+    (tab === 'places' && inOut !== 'all' ? 1 : 0) + (tab === 'places' && topOnly ? 1 : 0) + (tab === 'places' && openOnly ? 1 : 0) +
     ((tab === 'deals' || tab === 'events') && cap !== null ? 1 : 0);
 
   const clearFilters = () => {
@@ -738,21 +738,7 @@ function Main({ fresh }: { fresh: boolean }) {
             </ScrollView>
             </View>
           )}
-          {tab === 'places' && (
-            <View style={styles.chipRow}>
-            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
-              <Chip label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
-              <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
-              {(OUTDOOR_SEASON ? (['out', 'in'] as const) : (['in', 'out'] as const)).map((v) => (
-                <Chip key={v} label={v === 'out' ? 'Outdoor' : 'Indoor (AC)'} icon={v === 'out' ? 'sunny-outline' : 'snow-outline'}
-                  active={inOut === v} onPress={() => { setInOut(inOut === v ? 'all' : v); count('filter', `quick:${v}`, city); }} />
-              ))}
-              {hasTop10(city) && (
-                <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />
-              )}
-            </ScrollView>
-            </View>
-          )}
+          {/* 4.12 Bartosz: Open now / Indoor / Outdoor / Top 10 przeniesione do Filtrów – więcej miejsca */}
           {tab === 'deals' && (
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
@@ -924,6 +910,11 @@ function Main({ fresh }: { fresh: boolean }) {
                 <Chip label="Both" icon="swap-horizontal-outline" active={inOut === 'all'} onPress={() => setInOut('all')} />
                 <Chip label="Indoor" icon="snow-outline" active={inOut === 'in'} onPress={() => setInOut('in')} />
                 <Chip label="Outdoor" icon="sunny-outline" active={inOut === 'out'} onPress={() => setInOut('out')} />
+              </View>
+              <Text style={styles.section}>Open and top picks</Text>
+              <View style={styles.wrap}>
+                <Chip label="Open now" icon="time-outline" active={openOnly} onPress={() => setOpenOnly(!openOnly)} />
+                {hasTop10(city) && <Chip label={`Top 10 in ${city}`} icon="trophy-outline" active={topOnly} onPress={() => setTopOnly(!topOnly)} />}
               </View>
             </>
           )}
