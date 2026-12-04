@@ -188,15 +188,21 @@ function Main({ fresh }: { fresh: boolean }) {
   const [query, setQuery] = useState('');
   const [view, setView] = useState<'list' | 'map'>('list');
   // 4.12 Bartosz: przy przewijaniu listy chowamy belki (dni/top, sortowanie, filtry) – zostaje miasto i kategorie
-  const [bars, setBars] = useState(true);
+  // 4.12: każda zakładka pamięta swoje przewinięcie i belki – przełączanie bez animacji, ostatnio widoczny ekran;
+  // belki wracają tylko na samej górze albo po ponownym stuknięciu w aktywną zakładkę na dole
+  const [barsBy, setBarsBy] = useState<Record<string, boolean>>({});
+  const bars = barsBy[tab] ?? true;
+  const setBars = (v: boolean) => setBarsBy((b) => (b[tab] === v ? b : { ...b, [tab]: v }));
+  const offsets = useRef<Record<string, number>>({});
+  const restoreTo = useRef<number | null>(null);
   const lastY = useRef(0);
   const listRef = useRef<FlatList<Item>>(null);
-  useEffect(() => { setBars(true); lastY.current = 0; }, [tab]);
+  useEffect(() => { const y = offsets.current[tab] ?? 0; lastY.current = y; restoreTo.current = y > 0 ? y : null; const t = setTimeout(() => { restoreTo.current = null; }, 800); return () => clearTimeout(t); }, [tab]);
   const onListScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
     const y = e.nativeEvent.contentOffset.y; const dy = y - lastY.current; lastY.current = y;
+    if (restoreTo.current == null) offsets.current[tab] = y;
     if (y < 20) { if (!bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); } return; }
     if (dy > 12 && bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(false); }
-    else if (dy < -24 && !bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); }
   };
   // Ile razy użyto każdego filtra. Najczęstsze trafiają na górę panelu filtrów.
   const [usage, setUsage] = useState<Record<string, number>>({});
@@ -599,6 +605,7 @@ function Main({ fresh }: { fresh: boolean }) {
     if (s.ending) setLastChance(true);
     setShowSearch(false);
     setQuery('');
+    offsets.current[s.tab] = 0; setBarsBy((b) => ({ ...b, [s.tab]: true }));
     setTab(s.tab);
   };
 
@@ -865,7 +872,12 @@ function Main({ fresh }: { fresh: boolean }) {
               contentContainerStyle={styles.list}
               refreshControl={refreshControl}
               ref={listRef}
+              key={`list-${tab}`}
               onScroll={onListScroll}
+              onContentSizeChange={(_w, h) => {
+                const y = restoreTo.current;
+                if (y != null && h > y) { restoreTo.current = null; listRef.current?.scrollToOffset({ offset: y, animated: false }); }
+              }}
               scrollEventThrottle={32}
               ListFooterComponent={endedCount > 0 ? (
                 <Pressable onPress={() => setShowEnded((v) => !v)} hitSlop={10} style={{ paddingVertical: 14, alignItems: 'center' }}>
@@ -910,7 +922,7 @@ function Main({ fresh }: { fresh: boolean }) {
           return (
             <Pressable key={t.key} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
               // 4.12 Bartosz: ponowne stuknięcie w aktywną zakładkę – płynnie na górę i belki filtrów wracają
-              if (tab === t.key) { listRef.current?.scrollToOffset({ offset: 0, animated: true }); LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); return; }
+              if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); return; }
               setTab(t.key); setView('list'); count('tab', t.key, city); }}>
               {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
               <View style={styles.tabPill}>
