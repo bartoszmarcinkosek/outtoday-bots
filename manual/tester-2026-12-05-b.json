@@ -1,0 +1,61 @@
+{
+ "note": "Tester B 5.12.2026: 140 kart (muzyka, kultura, sport, oferty, miejsca wschodniej Szardży). Zakupowe targi (Wa'ad Luxury Event, Emirates Perfumes and Oud, Watch & Jewellery 60th) i pakiet Workcation (praca w restauracji z lunchem) odrzucone; musicale z kategorii music → culture (Charlie and the Chocolate Factory, Peter Pan); tytuły z nazwą miejsca skrócone (Elf, A Christmas Carol, Hussain Al Jassmi, Snegurochka), literówka w Firdaus (Signers → Singers). Zdjęcia: występy w NYUAD → scena zamiast kampusu, Polski Piknik → park, masterclass → wykład, kolarki → bez mężczyzn, RAK Night Market → bez pchlego targu w dzień (reguły w photos.ts).",
+ "update_event_ids": [
+  {
+   "id": "2c4b020c-88e1-4c41-a92e-304d10f5fdc2",
+   "set": {
+    "title": "Elf The Musical"
+   }
+  },
+  {
+   "id": "2163e35b-a470-412f-af52-b67302c545f6",
+   "set": {
+    "title": "Charles Dickens's A Christmas Carol"
+   }
+  },
+  {
+   "id": "35a4dc41-87cc-4c5c-ad41-9725d5c111ee",
+   "set": {
+    "title": "Snegurochka – The Snow Maiden (Russian State Ballet Mari El)"
+   }
+  },
+  {
+   "id": "a4710c98-e951-4350-b0a9-aecd46ad2b35",
+   "set": {
+    "title": "Hussain Al Jassmi & Adam – Live at Khorfakkan Amphitheatre"
+   }
+  },
+  {
+   "id": "b6f4c8a2-06c7-4769-8279-a0387aeb563a",
+   "set": {
+    "title": "Firdaus Orchestra: Holiday Classics Around The World ft. NAS Giocoso Singers"
+   }
+  },
+  {
+   "id": "14ab0fa9-bfa3-46f3-a1e5-fabdcf11c2e4",
+   "set": {
+    "category": "culture"
+   }
+  },
+  {
+   "id": "1822b6dc-371e-40fa-9d59-444a1eaa6165",
+   "set": {
+    "category": "culture"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "17420a30-dd8f-456a-b04c-5b18e4133d90",
+  "1e71f381-8ee0-4df2-b190-c9755de14ea0",
+  "357517df-4476-4a4f-9164-b67b27fc0943"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [
+  "05a2ff08-8e06-416a-8fbc-51533030eb1c"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
