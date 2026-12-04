@@ -181,7 +181,7 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
     // już minione (dane z pamięci podręcznej z poprzednich dni) – nie w wyszukiwarce, Zapisanych ani w „Share plan”
     if (end < today || eventOverToday(e, now)) continue;
     out.push({
-      key: `event:${e.id}`, kind: 'event', title: e.title, catKey: e.category, look: cat(e.category),
+      key: `event:${e.id}`, kind: 'event', title: e.title, catKey: e.category === 'markets' ? 'market' : e.category, look: cat(e.category === 'markets' ? 'market' : e.category),  // 4.12 Bartosz: „Markets” i „Markets & Malls” dublowały się w filtrach wydarzeń
       icon: iconFor(e.category), when: fmtCardWhen(e, now), whenFull: fmtWhen(e),
       where: placeLine(e.venue, e.area), mapQuery: `${e.venue ?? e.area ?? e.title}, ${e.city}`,
       description: e.description, priceText: e.price_text, price, free: e.is_free || price === 0,

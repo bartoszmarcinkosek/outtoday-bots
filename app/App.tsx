@@ -823,7 +823,7 @@ function Main({ fresh }: { fresh: boolean }) {
               {tab !== 'events' && <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>}
             </Pressable>}
             <View style={{ flex: 1 }} />
-            <Text style={styles.count}>{list.length}{tab === 'events' ? '' : list.length === 1 ? ' result' : ' results'}</Text>
+            {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
           </View>
           {cats[tab].length > 0 && (
             <Text style={styles.activeCat}>Showing: {cats[tab].map((k) => labelFor(tab, k).label).join(', ')}</Text>
