@@ -111,4 +111,12 @@ export const PHOTO_OFF = new Set<string>([
   '4d429a6c-4b80-47ea-af24-c4b42f42c85c', // Streets of Japan Brunch at Gohan – AI 2026-12-03: Western brunch food doesn't match a Japanese street-food brunch with kushiyaki and hand rolls (było brunch-2)
   '68d761d3-9826-4a7d-b340-db664476bd22', // SHIO Sunday Lunch at Sea Fu – AI 2026-12-03: Dessert spread for a Japanese sushi brunch at a beachfront resort; wrong cuisine. (było brunch-7)
   'e6143600-50e1-4875-9ae3-e341e93386b9', // Business Lunch Buffet – AI 2026-12-03: Sea view shown for an inland Al Ain venue. (było lunch-6)
+  '29140c6b-624d-4064-9f84-fd0099d32b4c', // Christmas Madness Festive Brunch – AI 2026-12-04: Sea view for a city-centre Irish pub in JLT, which is clearly inland. (było xmas-9)
+  '84bc3038-f017-411c-9b70-893eeed9d6ee', // Christmas Tree Lighting Ceremony – AI 2026-12-04: Shows an outdoor beach, but the event is an indoor hotel lobby ceremony. (było xmas-34)
+  'e35d3243-2b02-41a8-b89b-b7082f7435b8', // Re-Launch Broglio (Italian Space Day) – AI 2026-12-04: Shows a cultural dance performance, not an individual 3D headset viewing at an Italian institute. (było culture-6)
+  '1582501d-4016-492b-9503-397e63939f5e', // Saturday Ocean Bounty Theme Night – AI 2026-12-04: Shows steak and pasta, not the seafood spread a Saturday Ocean Bounty night promises. (było dinner-1)
+  '299e23b4-3f71-4442-81db-516b157410c7', // Private Wellness Villa – AI 2026-12-04: Ladies-only villa deal shows men and a couple in the photo (było day_pass-60)
+  'aa59dc36-c63d-4429-8663-d47cb59a6cc6', // Double Shift Happy Hour – AI 2026-12-04: Shows an evening wine-and-cheese setting, not a daytime sports bar happy hour starting at 15:00. (było happy_hour-8)
+  'cded4c15-8ff4-4163-8c60-5a5b4473114f', // Sunday All Star Night – AI 2026-12-04: Shows a beachfront venue, but the deal is at an indoor karaoke bar in a city hotel (było night_out-8)
+  'f0befb82-ba8a-47a1-95a9-2bb053807816', // South Asian Night – AI 2026-12-04: Shows East and Southeast Asian dishes, not South Asian buffet food. (było dinner-11)
 ]);
