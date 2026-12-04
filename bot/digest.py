@@ -172,6 +172,24 @@ def load_icons() -> dict | None:
         return None
 
 
+def sources_html() -> str:
+    """W poniedziałki: skąd są dane (bot/source_stats.py) – decyzja Bartosza 4.12.2026."""
+    if dt.datetime.now(dt.timezone.utc).weekday() != 0:
+        return ""
+    try:
+        import source_stats as S
+        res = S.stats()
+    except Exception as e:
+        print("źródła: błąd", e)
+        return ""
+    out = ""
+    for t, d in res.items():
+        rows = [f"<b>{html.escape(g)}</b>: {n} ({100 * n / max(d['total'], 1):.0f}%), nowe 7 dni: {d['new7'].get(g, 0)}"
+                for g, n in d["active"].most_common()]
+        out += section(f"Skąd są dane – {t} ({d['total']})", "", rows, 0)
+    return out
+
+
 def icons_html(ic: dict | None) -> str:
     if not ic:
         return ""
@@ -465,6 +483,7 @@ def build(data: dict, key: str) -> tuple[str, str, str, int]:
                   [auto_change_row(c, data["events_by_id"].get(c["row_id"])) for c in data.get("auto_changes", [])[:40]],
                   max(0, len(data.get("auto_changes", [])) - 40))
         + icons_html(data.get("icons"))
+        + sources_html()
         + stats_html(data.get("stats", []))
         + nightly_html(data.get("runs", []))
         + health_html(data.get("runs", []))
