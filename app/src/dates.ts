@@ -20,6 +20,9 @@ function addDays(d: Date, n: number): Date {
 export function rangeFor(filter: DayFilter, now: Date = new Date()): [string, string] {
   const today = addDays(now, 0);
   if (/^\d{4}-\d{2}-\d{2}$/.test(filter)) return [filter, filter];
+  // 4.12 Bartosz: widełki dat „RRRR-MM-DD..RRRR-MM-DD”
+  const m = /^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$/.exec(filter);
+  if (m) return [m[1], m[2]];
   if (filter === 'today') return [iso(today), iso(today)];
   if (filter === 'tomorrow') return [iso(addDays(today, 1)), iso(addDays(today, 1))];
   if (filter === 'weekend') {
@@ -136,3 +139,13 @@ export const DOW_CHIPS: { dow: number; label: string }[] = [
   { dow: 6, label: 'Sat' },
   { dow: 0, label: 'Sun' },
 ];
+
+/** Etykieta wybranej daty lub widełek: "Sat 5 Dec" albo "5–9 Dec". */
+export function fmtPick(day: string): string {
+  const m = /^(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})$/.exec(day);
+  if (!m) return fmtDate(day);
+  const a = parse(m[1]), b = parse(m[2]);
+  return a.getMonth() === b.getMonth()
+    ? `${a.getDate()}–${b.getDate()} ${MONTHS[b.getMonth()]}`
+    : `${a.getDate()} ${MONTHS[a.getMonth()]} – ${b.getDate()} ${MONTHS[b.getMonth()]}`;
+}

@@ -14,7 +14,7 @@ import { reportError } from './src/errors';
 import { photoFor, photoForUnique, tilePhoto } from './src/photos';
 import { EMPTY_PROFILE, MIN_SIGNAL, Profile, Rec, SIGNAL, learn, recommend } from './src/recommend';
 import { count } from './src/stats';
-import { DOW_CHIPS, fmtDate, inRange, rangeFor } from './src/dates';
+import { DOW_CHIPS, fmtDate, fmtPick, inRange, rangeFor } from './src/dates';
 import {
   Item, SORT_LABEL, Shortcut, SortKey, buildItems, setPopularity, dealEndedToday, dealOnDay, dealOnNow, searchItems, shortcutsFor, sortItems, todayIso,
   placeOpen, nearbyDeals,
@@ -620,7 +620,7 @@ function Main({ fresh }: { fresh: boolean }) {
     ? `${city} + ${extra.length}`
     : zones.length === 0 ? city : `${city} · ${zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ')}`)
     + (radius ? ` · +${radius} km` : '');
-  const isDate = /^\d{4}-\d{2}-\d{2}$/.test(day);
+  const isDate = /^\d{4}-\d{2}-\d{2}(\.\.\d{4}-\d{2}-\d{2})?$/.test(day);
   const labelFor = (t: ListTab, key: string) => (t === 'deals' ? dealStyle(key) : cat(key));
   // idx/arr przychodzą z .map() i FlatList – dzięki nim sąsiednie karty dostają różne zdjęcia
   const cardWith = (item: Item, prev?: Item, why?: string) => {
@@ -763,7 +763,7 @@ function Main({ fresh }: { fresh: boolean }) {
               {DAY_CHIPS.slice(0, 1).map((d) => (
                 <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}
-              <Chip small label={isDate ? fmtDate(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
+              <Chip small label={isDate ? fmtPick(day) : 'Pick a date'} icon="calendar-outline" active={isDate} onPress={() => setShowCal(true)} />
               {DAY_CHIPS.slice(1).map((d) => (
                 <Chip small key={d.key} label={d.label} icon={DAY_ICON[d.key]} active={day === d.key} onPress={() => setDay(d.key)} />
               ))}

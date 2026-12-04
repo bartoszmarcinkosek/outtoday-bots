@@ -3,7 +3,7 @@ import * as Calendar from 'expo-calendar/legacy';
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, Linking, PanResponder, Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import { sendSuggestion } from './api';
-import { fmtDate } from './dates';
+import { fmtDate, fmtPick } from './dates';
 import { IconName, Item, todayIso } from './logic';
 import { mapLinks, reminderWindow, shareContent } from './actions';
 import { PHOTO_FULL, PHOTO_CREDIT, PHOTO_RATIO, PHOTO_URL } from './photos.gen';
@@ -133,6 +133,19 @@ const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'Ju
 export function CalendarSheet(props: { visible: boolean; onClose: () => void; selected: string | null; onPick: (iso: string) => void }) {
   const now = new Date();
   const [offset, setOffset] = useState(0);
+  // 4.12 Bartosz: widełki dat – pierwsze stuknięcie = początek, drugie = koniec; „Show” po jednym = jeden dzień
+  const [from, setFrom] = useState<string | null>(null);
+  const [to, setTo] = useState<string | null>(null);
+  useEffect(() => { if (props.visible) { setFrom(null); setTo(null); } }, [props.visible]);
+  const sel0 = props.selected ? props.selected.split('..') : [];
+  const lo = from ?? sel0[0] ?? null;
+  const hi = from ? to : (sel0[1] ?? sel0[0] ?? null);
+  const finish = (a: string, b: string | null) => { props.onPick(b && b !== a ? `${a}..${b}` : a); props.onClose(); };
+  const tap = (iso: string) => {
+    if (!from || to) { setFrom(iso); setTo(null); return; }
+    if (iso < from) { setFrom(iso); return; }
+    finish(from, iso);
+  };
   const first = new Date(now.getFullYear(), now.getMonth() + offset, 1);
   const days = new Date(first.getFullYear(), first.getMonth() + 1, 0).getDate();
   const lead = (first.getDay() + 6) % 7; // tydzień zaczyna się w poniedziałek
@@ -142,7 +155,11 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
   for (let d = 1; d <= days; d++) cells.push(todayIso(new Date(first.getFullYear(), first.getMonth(), d)));
   while (cells.length % 7 !== 0) cells.push(null);
   return (
-    <Sheet visible={props.visible} onClose={props.onClose} title="Pick a date">
+    <Sheet visible={props.visible} onClose={props.onClose} title="Pick dates"
+      footer={from ? <BigButton label={`Show ${fmtPick(from)}`} onPress={() => finish(from, null)} /> : undefined}>
+      <Text style={{ color: colors.muted, fontSize: 13, marginBottom: 8 }}>
+        {from ? 'Now tap the last day, or show just this day.' : 'Tap one day, or a first and last day.'}
+      </Text>
       <View style={styles.calHead}>
         <Pressable onPress={() => setOffset(Math.max(0, offset - 1))} hitSlop={12} disabled={offset === 0}>
           <Ionicons name="chevron-back" size={24} color={offset === 0 ? colors.border : colors.text} />
@@ -158,12 +175,13 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
           {row.map((iso, i) => {
             if (w === 0) return <Text key={i} style={[styles.calCell, styles.calDow]} numberOfLines={1}>{iso}</Text>;
             const past = !!iso && iso < today;
-            const sel = !!iso && iso === props.selected;
+            const sel = !!iso && (iso === lo || iso === hi);
+            const mid = !!iso && !!lo && !!hi && iso > lo && iso < hi;
             return (
               <Pressable key={i} style={styles.calCell} disabled={!iso || past}
-                onPress={() => { if (iso) { props.onPick(iso); props.onClose(); } }}>
+                onPress={() => { if (iso) tap(iso); }}>
                 {!!iso && (
-                  <View style={[styles.calDay, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
+                  <View style={[styles.calDay, mid && { backgroundColor: 'rgba(143,179,255,0.25)' }, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
                     <Text style={{ color: sel ? colors.bg : past ? colors.border : colors.text, fontWeight: sel ? '700' : '400' }}>
                       {Number(iso.slice(8))}
                     </Text>
