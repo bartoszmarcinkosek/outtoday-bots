@@ -29,7 +29,7 @@ import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
 import { cat, colors, dealStyle } from './src/theme';
 import { iconFor, type IconName } from './src/logic';
-import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
+import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, PriceSlider, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
 import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
@@ -50,7 +50,6 @@ const DAY_CHIPS = [
   { key: 'weekend', label: 'Weekend' },
   { key: 'all', label: 'All upcoming' },
 ];
-const PRICE_CAPS = [100, 200, 300];
 // 2.12 (Bartosz): sortowanie per zakładka; w Deals „For you” nazywa się „On now” (trwające teraz najpierw)
 const SORTS: Record<'events' | 'places' | 'deals', SortKey[]> = {
   events: ['default', 'soon', 'near', 'price', 'popular'],
@@ -772,15 +771,16 @@ function Main({ fresh }: { fresh: boolean }) {
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 12 }}>
               {['__all', ...catKeys].map((k) => {
                 const all = k === '__all';
-                const c = all ? { label: 'All', accent: colors.primary } : labelFor(tab, k);
+                const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' } : labelFor(tab, k);
                 const on = all ? cats[tab].length === 0 : cats[tab].length === 1 && cats[tab][0] === k;
                 return (
                   <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label}
                     onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all || on ? [] : [k] }); count('filter', `cat:${tab}:${k}`, city); }}>
-                    <View style={[styles.catIcon, { backgroundColor: c.accent + '2E' }, on && { borderColor: c.accent, borderWidth: 2 }]}>
-                      <Ionicons name={all ? 'apps' : iconFor(k)} size={30} color={c.accent} />
+                    <View style={[styles.catIcon, { backgroundColor: c.card }, on && { borderColor: '#FFFFFF', borderWidth: 2 }]}>
+                      {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
+                      <Ionicons name={all ? 'apps' : iconFor(k)} size={30} color="#FFFFFF" />
                     </View>
-                    <Text numberOfLines={1} style={[styles.catLabel, on && { color: c.accent, fontWeight: '700' }]}>{c.label}</Text>
+                    <Text numberOfLines={1} style={[styles.catLabel, on && { color: '#FFFFFF', fontWeight: '800' }]}>{c.label}</Text>
                   </Pressable>
                 );
               })}
@@ -931,12 +931,7 @@ function Main({ fresh }: { fresh: boolean }) {
           {(tab === 'deals' || tab === 'events') && !free && (
             <>
               <Text style={styles.section}>Price</Text>
-              <View style={styles.wrap}>
-                <Chip label="Any price" icon="infinite-outline" active={cap === null} onPress={() => setCap(null)} />
-                {PRICE_CAPS.map((p) => (
-                  <Chip key={p} label={`Up to AED ${p}`} icon="cash-outline" active={cap === p} onPress={() => setCap(p)} />
-                ))}
-              </View>
+              <PriceSlider value={cap} onChange={setCap} />
             </>
           )}
 

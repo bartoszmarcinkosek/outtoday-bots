@@ -1,9 +1,44 @@
 import { Ionicons } from '@expo/vector-icons';
-import React, { useEffect, useState } from 'react';
-import { Image, Modal, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
+import React, { useEffect, useRef, useState } from 'react';
+import { Image, Modal, PanResponder, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { IconName, Item, badgesFor } from './logic';
 import { colors } from './theme';
 import { photoSource } from './photos';
+
+// 4.12 (Bartosz): cena w filtrach jako suwak. value = null oznacza „Any price” (suwak na końcu).
+export function PriceSlider(props: { value: number | null; onChange: (v: number | null) => void; max?: number; step?: number }) {
+  const MAX = props.max ?? 500, STEP = props.step ?? 25;
+  const [w, setW] = useState(1);
+  const [v, setV] = useState<number>(props.value ?? MAX);
+  const start = useRef(0);
+  const wRef = useRef(1); wRef.current = w;
+  useEffect(() => { setV(props.value ?? MAX); }, [props.value]);
+  const toVal = (x: number) => Math.max(STEP, Math.min(MAX, Math.round((x / wRef.current) * MAX / STEP) * STEP));
+  const pr = useRef(PanResponder.create({
+    onStartShouldSetPanResponder: () => true,
+    onMoveShouldSetPanResponder: () => true,
+    onPanResponderTerminationRequest: () => false,
+    onPanResponderGrant: (e) => { start.current = e.nativeEvent.locationX; setV(toVal(start.current)); },
+    onPanResponderMove: (_e, g) => setV(toVal(start.current + g.dx)),
+    onPanResponderRelease: (_e, g) => { const nv = toVal(start.current + g.dx); setV(nv); props.onChange(nv >= MAX ? null : nv); },
+  })).current;
+  const pct = (v / MAX) * 100;
+  return (
+    <View style={{ marginTop: 4, marginBottom: 12 }}>
+      <Text style={{ color: colors.text, fontSize: 16, fontWeight: '700', marginBottom: 12 }}>{v >= MAX ? 'Any price' : `Up to AED ${v}`}</Text>
+      <View onLayout={(e) => setW(e.nativeEvent.layout.width)} {...pr.panHandlers} style={{ height: 36, justifyContent: 'center' }}>
+        <View pointerEvents="none" style={{ height: 6, borderRadius: 3, backgroundColor: colors.border }}>
+          <View style={{ width: `${pct}%`, height: 6, borderRadius: 3, backgroundColor: colors.primary }} />
+        </View>
+        <View pointerEvents="none" style={{ position: 'absolute', left: (pct / 100) * w - 14, width: 28, height: 28, borderRadius: 14, backgroundColor: colors.primary, borderWidth: 3, borderColor: colors.bg }} />
+      </View>
+      <View pointerEvents="none" style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
+        <Text style={{ color: colors.muted, fontSize: 12 }}>AED {STEP}</Text>
+        <Text style={{ color: colors.muted, fontSize: 12 }}>Any</Text>
+      </View>
+    </View>
+  );
+}
 
 export function Chip(props: { label: string; active: boolean; onPress: () => void; color?: string; icon?: IconName }) {
   const tint = props.color ?? colors.primary;
