@@ -958,6 +958,13 @@ function Main({ fresh }: { fresh: boolean }) {
         <Sheet visible={showFilters} onClose={() => setShowFilters(false)} title="Filters"
           footer={<BigButton label={`Show ${list.length} ${list.length === 1 ? 'result' : 'results'}`} onPress={() => setShowFilters(false)} />}>
           {/* 4.12 Bartosz: w Filtrach wszystko rozpisane (mniejsza czcionka) – po przewinięciu belki znikają, a tu wszystko jest pod ręką */}
+          <Text style={styles.section}>Sort by</Text>
+          <View style={styles.wrap}>
+            {SORTS[tab as ListTab].filter((k) => !(free && k === 'price')).map((k) => (
+              <Chip small key={k} label={sortLabel(tab as ListTab, k)} icon={SORT_ICON[k]} active={sorts[tab as ListTab] === k}
+                onPress={() => { setSorts({ ...sorts, [tab]: k }); if (k === 'near' && !me) askLocation(); }} />
+            ))}
+          </View>
           {tab === 'events' && (
             <>
               <Text style={styles.section}>When</Text>
@@ -996,13 +1003,6 @@ function Main({ fresh }: { fresh: boolean }) {
               </View>
             </>
           )}
-          <Text style={styles.section}>Sort by</Text>
-          <View style={styles.wrap}>
-            {SORTS[tab as ListTab].filter((k) => !(free && k === 'price')).map((k) => (
-              <Chip small key={k} label={sortLabel(tab as ListTab, k)} icon={SORT_ICON[k]} active={sorts[tab as ListTab] === k}
-                onPress={() => { setSorts({ ...sorts, [tab]: k }); if (k === 'near' && !me) askLocation(); }} />
-            ))}
-          </View>
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
