@@ -908,7 +908,7 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['pizza_beer-1', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
+const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
@@ -1547,8 +1547,19 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
-  ['c3bfa8b6-c61a-4124-88e2-26b2d4c9d5f7', ['mangrove-1', 'mangrove-2', 'lm_p_eastern_mangroves_boardwalk-2']],  // Eastern Mangroves boardwalk – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
-  ['ca5e557b-876b-4dae-bd9c-f2033dc534e6', ['mangrove-2', 'mangrove-1', 'lm_p_eastern_mangroves_boardwalk-2']],  // Kayaking the Eastern Mangroves – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
+  ['35bae0be-d310-4202-a375-3c16f3ef1244', ['cycling-60']],  // Al Qudra Cycle Track – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['125d8b6c-948a-46c8-ad12-9ac87a6ecf98', ['beach_lake-60']],  // Al Qudra Lakes – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['b237a4b4-a601-4275-a66b-17e24414211d', ['beach_lake-60']],  // Love Lake – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['29f6c88d-ac5d-46d7-b3d6-04592e903e16', ['mangrove-61', 'mangrove-60']],  // Mangrove National Park – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['791ff1ca-cf2e-4aec-b015-a2710a84fc9a', ['mangrove-61']],  // Khor Kalba Mangrove Centre – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['423f893a-426f-45fa-9589-bbc5f3c8be21', ['mangrove-60']],  // Umm Al Quwain Mangrove Beach – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['9f2ddb76-215e-4d83-875e-19ea07130526', ['wetland-60', 'mangrove-60']],  // Al Zorah Nature Reserve – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['9dd7def3-ea5b-45fb-bff9-669289909f3d', ['mangrove-61']],  // Al Zorah Mangrove Kayaking – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['d1192884-64d2-485c-bfe0-3dda198924b6', ['wetland-60']],  // Ras Al Khor Wildlife Sanctuary – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['13b64412-c7e8-4e62-8e3c-1ac78bff423a', ['desert_reserve-60']],  // Al Marmoom Desert Conservation Reserve – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['39867cb3-4d3e-4a6a-8c5d-558e320a7f27', ['coastal_park-60']],  // Al Gurm Corniche Park – GPT 4.12 (szare zdjęcia trawy wyłączone)
+  ['c3bfa8b6-c61a-4124-88e2-26b2d4c9d5f7', ['mangrove-60', 'mangrove-1']],  // Eastern Mangroves boardwalk – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
+  ['ca5e557b-876b-4dae-bd9c-f2033dc534e6', ['mangrove-61', 'mangrove-2']],  // Kayaking the Eastern Mangroves – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
   ['b77e3943-3824-4cf9-93d2-2a36cc18a5c2', ['science_show-1']],  // Gabby's Dollhouse Bubble Festival Stage Show (przegląd Home 4.12 po wyłączeniu family-3)
   ['228dea0a-baf3-4d93-8181-1327d02f5fa7', ['kids_indoor-1']],  // Madagascar Theme Party (przegląd Home 4.12 po wyłączeniu family-3)
   ['84bc3038-f017-411c-9b70-893eeed9d6ee', ['xmas-52']],  // Christmas Tree Lighting Ceremony (przegląd Home 4.12 po wyłączeniu family-3)
