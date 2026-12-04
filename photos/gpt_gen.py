@@ -36,7 +36,7 @@ for line in open(os.path.join(ROOT, "photos/lista_gpt.txt"), encoding="utf-8"):
     todo.append((name, prompt))
 # 3.12.2026 (Bartosz: „1 2 3 włączyć”): kolejka kart bez pasującego zdjęcia (photoOff.ts) – QUEUE_OFF=1.
 # Nazwy off-<8 znaków id>; plik off_manifest.json w artefakcie mówi, która karta. Pomija karty, które już mają taki plik.
-if os.environ.get("QUEUE_OFF") == "1":
+if os.environ.get("QUEUE_OFF") in ("1", "true"):  # 5.12: z ręcznego uruchomienia przychodzi "true"
     sys.path.insert(0, os.path.join(ROOT, "bot"))
     import icon_cards
     cards = icon_cards.active(icon_cards.off_ids())
