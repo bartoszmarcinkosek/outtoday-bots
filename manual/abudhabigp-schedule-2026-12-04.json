@@ -1,0 +1,7 @@
+{
+ "note": "Bartosz 4.12: oficjalny harmonogram dnia z @abudhabigp (organizator = potwierdzenie). Sob/Nd: czasy sesji z formula1.com.",
+ "update_event_ids": [
+  {"id": "", "set": {"start_time": "09:00", "description": "The final race of the Formula 1 season at Yas Marina Circuit. Gates open 09:00 every day; all fan zones and Oasis areas are open to all ticket holders. Fri 4 Dec: F2 practice 11:05, F1 Pirelli hot laps 12:30, F1 Practice 1 13:30–14:30, F2 qualifying 15:00, F1 Practice 2 17:00–18:00. Sat 5 Dec: F1 Practice 3 14:30, F1 Qualifying 18:00. Sun 6 Dec: drivers' parade 15:00, Grand Prix 17:00. After-race concerts at Etihad Live from 18:00 (gates)."}},
+  {"id": "", "set": {"end_time": "05:00", "description": "Anyma presents Æden, the official Abu Dhabi Grand Prix after-party at Yas Gateway Park. Gates open 21:00, runs until 05:00. Line-up also includes Kevin De Vries, Recondite (Live), 8KAYS and Dish Dash."}}
+ ]
+}
