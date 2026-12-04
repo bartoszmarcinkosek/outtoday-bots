@@ -119,3 +119,4 @@ PRICE_SAYS_FREE 4b2ce446-630e-4885-ae94-12c6e7111842  # 4.12: Meetup standard te
 PRICE_SAYS_FREE 602c63bc-4a49-4ebb-b6ed-3580c1787ddb  # 4.12: Meetup standard text, venue/activity costs may apply – not free
 PRICE_SAYS_FREE a1ccff1b-55d8-4f92-a267-e6695aa5d20f  # 4.12: Meetup standard text, venue/activity costs may apply – not free
 TIME_MISMATCH 2a62a55e-c8cc-4695-a4d0-3ad243add952  # 4.12: 15:00 parade was 2.12 only; daily celebrations from 16:00
+DATE_MISMATCH a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3  # 4.12: card for 8 Dec; 15 and 22 Dec have their own cards
