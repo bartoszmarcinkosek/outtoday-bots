@@ -17,7 +17,7 @@ const DISABLED = new Set([
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
-  'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
+  'lm_p_eastern_mangroves_boardwalk-3', 'festivals-2', 'family-3', 'happy_hour-60', 'ladies_night-60', 'ladies_night-61',  // 4.12 Bartosz: logo Aperol na kieliszku
   'nationalday-1',  // 3.12 Bartosz: flaga na nocnym niebie – prawie czarna miniaturka
   // 1.12 Julka: souk-1/2 wyglądają na AI – zastąpione prawdziwymi souk-3/4 (Unsplash)
   'souk-1', 'souk-2',
@@ -1544,6 +1544,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c3bfa8b6-c61a-4124-88e2-26b2d4c9d5f7', ['mangrove-1', 'mangrove-2', 'lm_p_eastern_mangroves_boardwalk-2']],  // Eastern Mangroves boardwalk – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
+  ['ca5e557b-876b-4dae-bd9c-f2033dc534e6', ['mangrove-2', 'mangrove-1', 'lm_p_eastern_mangroves_boardwalk-2']],  // Kayaking the Eastern Mangroves – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
   ['b77e3943-3824-4cf9-93d2-2a36cc18a5c2', ['science_show-1']],  // Gabby's Dollhouse Bubble Festival Stage Show (przegląd Home 4.12 po wyłączeniu family-3)
   ['228dea0a-baf3-4d93-8181-1327d02f5fa7', ['kids_indoor-1']],  // Madagascar Theme Party (przegląd Home 4.12 po wyłączeniu family-3)
   ['84bc3038-f017-411c-9b70-893eeed9d6ee', ['xmas-52']],  // Christmas Tree Lighting Ceremony (przegląd Home 4.12 po wyłączeniu family-3)
