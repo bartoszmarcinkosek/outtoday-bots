@@ -1582,6 +1582,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0727d0e8-5f58-4dcf-9628-5568a43ff424', ['nationalday-50']],  // Eid Al Etihad (final day), Umm Al Emarat Park – 5.12: była ikonka zamiast zdjęcia
+  ['8f143759-5067-46a8-ad4a-18733d8c85da', ['nationalday-51', 'nationalday-50']],  // Eid Al Etihad, Umm Al Emarat Park – inne zdjęcie niż karta obok
   ['c32141ca-273a-41d5-986b-894f9da02e18', ['day_pass-2', 'day_pass-1']],  // Drift Beach Dubai – 5.12 Aga: klub z basenem infinity, nie zatłoczona plaża (zdjęcie ogólne, nie udaje miejsca)
   // tester 5.12 (po sprawdzeniu photo-audit): karty, które po regułach wciąż miały złe zdjęcie
   ['cded4c15-8ff4-4163-8c60-5a5b4473114f', ['night_out-5']],  // Sunday All Star Night (Lucky Voice – karaoke) – nie plażowy lounge
