@@ -1,0 +1,99 @@
+{
+ "note": "Tester A 6.12.2026: 140 kart (58 miejsc bez odznaki + 60 nowych + najdawniej oglądane). Duplikaty widoczne na ekranie: triathlon w Fudżajrze (2 karty) i jarmark w Madinat Jumeirah (2 karty) → słabsze odrzucone; kampania DSF w City Walk odrzucona; tytuły: data w tytule (Reef Mall Flea Market), urwane nazwisko (Dania Al Tamimi), MOTN → pełna nazwa; surowe opisy („rated 4.6 on the page”, „best price guarantee”); miejsce sklejone (Above Eleven); kathak → culture. Miejsca: Verified Roofline (visitdubai), Ajman Dhow Yard (visit-ajman.ae), Carpet Souk (visitabudhabi.ae); Ripe Market z rozpoznawalnym miejscem.",
+ "update_event_ids": [
+  {
+   "id": "01b08040-4065-48b0-81f5-79ffac4196b1",
+   "set": {
+    "title": "Fujairah International Triathlon 2026",
+    "venue": "Al Bahar Hotel & Resort, Fujairah",
+    "price_text": "From AED 210 to AED 567",
+    "is_free": false
+   }
+  },
+  {
+   "id": "2481c631-111d-461e-892f-7a993aa50121",
+   "set": {
+    "title": "Reef Mall Flea Market"
+   }
+  },
+  {
+   "id": "d34b22df-09da-484c-ab79-b5204238549a",
+   "set": {
+    "title": "Workshop: Everything Above the Ground is a Rumour of Below by Dania Al Tamimi"
+   }
+  },
+  {
+   "id": "578c7084-4b3e-42e1-b77d-5fbb6d3c299c",
+   "set": {
+    "title": "Mother of the Nation Festival (MOTN) Abu Dhabi"
+   }
+  },
+  {
+   "id": "4c23155f-42a6-4e81-a184-f3d50273fc1a",
+   "set": {
+    "description": "A horse ride at Al Forsan International Sports Resort in Khalifa City, booked online."
+   }
+  },
+  {
+   "id": "a969e8e5-bf49-429d-bb11-dacb108a1751",
+   "set": {
+    "description": "A beginner beekeeping course at Terra, Expo City Dubai, introducing bees, hives and honey production."
+   }
+  },
+  {
+   "id": "b729d79b-c536-4451-8c4f-e6d7a36ea381",
+   "set": {
+    "venue": "Above Eleven, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "9f46b29d-34dd-4f8d-b4b0-c1739f1da204",
+   "set": {
+    "venue": "Fi'lia, SLS Dubai Hotel & Residences"
+   }
+  },
+  {
+   "id": "e6362e1f-d947-4c1e-934c-7bde4a03eb70",
+   "set": {
+    "category": "culture",
+    "title": "Srijan – The Infinite Cycle of Creation (Kathak Dance)"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "31a9a1ca-5d78-4e30-8866-2047c4318811",
+  "242ec2bc-745d-455c-b67e-89bce10693b9",
+  "1423d9d1-be67-47a2-8c16-66b135a3a33d"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "a9487299-c84c-4813-a73a-7851c47e35c3",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/dhow-yard",
+    "area": "Ajman Creek (north side, near Al Boom Marine)"
+   }
+  },
+  {
+   "id": "735dace2-0d1b-4a20-8fc0-e37526f330b1",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/plan-your-trip/what-to-buy-and-souvenirs/carpets"
+   }
+  },
+  {
+   "id": "87b6ce51-c716-4e5c-a15e-d86952cdd5c0",
+   "set": {
+    "area": "Academy Park, Al Wasl Road"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "5f2d6e2a-7c0f-43a8-993b-2f3aecc25ee6",
+  "a9487299-c84c-4813-a73a-7851c47e35c3",
+  "735dace2-0d1b-4a20-8fc0-e37526f330b1"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

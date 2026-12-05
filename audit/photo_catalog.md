@@ -639,3 +639,55 @@ xmas-72 | duża choinka nocą nad wodą, tłum (zapalanie choinki)
 xmas-74 | Mikołaj w saniach w ogrodzie z palmami, rodziny w dzień
 xmas-80 | choinka nocą między palmami, ludzie robią zdjęcia (zapalanie choinki)
 cycling-60 | kolarze na drodze przez pustynię o zachodzie, na czele kolarka
+afternoon_tea-50 | etażerka z kanapkami, sconesami i makaronikami, imbryk, filiżanka herbaty w hotelowym salonie
+afternoon_tea-60 | etażerka z afternoon tea przy oknie z widokiem na ogród, imbryk, w tle goście
+beaches-6 | plaża z zadaszeniem, mężczyzna z rodziną na piasku, w tle niskie budynki i minaret (nie dla pań)
+camel-4 | wielbłąd wśród suchych drzew na piaszczystym terenie, niebo z chmurami
+carpets-80 | wnętrze sklepu z dywanami: wiszące perskie dywany i stosy dywanów
+concert-6 | scena festiwalu nocą: ekrany LED, zielone lasery, tłum z telefonami
+concert-7 | wokalista sam na dużej scenie w fioletowych reflektorach, tłum
+creek_boulevard-60 | promenada nad zatoką o zachodzie: palmy, restauracje z ogródkami, spacerowicze
+culture-2 | wielka kolorowa rzeźba (splecione pętle) w białej galerii
+dance_ladies-61 | kobiety w hidżabach i czarnych strojach na zajęciach tańca w jasnej sali
+daytrips-81 | górzyste wybrzeże z turkusowym morzem i drogą wzdłuż brzegu
+desert_cafe-60 | kawiarnia na wydmach o zachodzie: palmy, ogniska, wiklinowe siedziska, goście
+dhowyard-1 | drewniany dhow w budowie na stoczni nad wodą, rzemieślnicy na rusztowaniu
+exhibition-50 | wysoka galeria z zawieszonymi tkaninami-instalacją, zwiedzający
+exhibition-53 | biała galeria z obrazami i rzeźbą, kilku zwiedzających
+family-50 | rodzina (rodzice, dwoje dzieci) idzie za ręce promenadą nad morzem o zachodzie
+flowerfarm-1 | alejka między kolorowymi grządkami kwiatów pod daszkiem, góry w tle, ogrodnik
+golf-50 | golfista (mężczyzna) puttuje na greenie, wydmy i palmy w tle
+hotspring-1 | skalne baseny z turkusową wodą i parą w wąwozie górskim, palmy
+karting-1 | trzy gokarty na torze z pustynią i palmami w tle
+kids_art_park-60 | wystawa dziecięcych rysunków na tablicach wzdłuż alejki parku, spacerowicze
+lightfest-1 | festiwal świateł nocą: podświetlona wieża, łuki świetlne, rodzic z dzieckiem
+lm_expo_city-31 | prawdziwe zdjęcie: zadaszenia solarne „drzewa” i ogród w Expo City, dzień
+lm_p_al_montazah-1 | diabelski młyn na placu z fontanną, wieżowce w tle (Al Montazah)
+lm_p_hindi_lane-31 | drewniane drzwi ozdobione girlandą, donice z roślinami przy uliczce
+lm_p_masfout_tower-1 | kamienna wieża strażnicza z flagą na skalistym wzgórzu
+lm_p_mleiha_national_park-3 | skalisty grzbiet góry o zachodzie, pustynia w dole
+lm_p_skydive-1 | spadochroniarz z czerwonym spadochronem ląduje nad wodą, wieżowce Marina
+lm_p_souk_al_jami-30 | wnętrze sklepu z pamiątkami: dywany, lampy, ceramika (Souk Al Jami)
+market-61 | targ w dzień pod palmami: chleb, warzywa, słoiki, mężczyzna w kanturze, klienci
+murals-80 | wielki kolorowy mural z twarzą kobiety i kwiatami, przechodzień
+museums-60 | sala muzeum z gablotami, kobieta w abai i mężczyzna w kanturze oglądają
+nationalday-80 | fajerwerki nocą nad tłumem z flagami ZEA, mężczyźni w strojach emirackich
+nye-50 | gala sylwestrowa w sali balowej: stoły, goście w strojach wieczorowych, złote konfetti
+nye-52 | fajerwerki nad morzem, goście na plaży ze zimnymi ogniami
+parks-61 | promenada w parku z bugenwillą i palmami o zachodzie, meczet w tle, spacerowicze
+petting-80 | kozy i owce przy ogrodzeniu karmione z ręki, palmy
+plant_nursery-60 | ogród szkółki: palmy, staw z karpiami koi, paw na ścieżce
+rally-2 | buggy terenowy z flagą na wydmie
+restarea-1 | parking i altany z ławkami przy górskiej drodze, góry
+rollerskate-1 | wrotkarnia pod dachem z kolorowymi światłami, ludzie jeżdżą na wrotkach
+rooftop_cafe-60 | stolik z kawą na tarasie na dachu, wieżowce w tle, drzewka oliwne
+rooftop_dining-60 | taras na dachu z basenem infinity nad morzem o zachodzie, goście na sofach
+running-40 | biegacze z numerami startowymi na promenadzie nad morzem o wschodzie, palmy
+safari-1 | otwarty samochód safari z turystami, żyrafy i zebry na sawannie
+snow-80 | kryty stok z choinkami, ludzie zjeżdżają na sankach (Ski Dubai)
+souk-80 | zadaszona alejka souku z przyprawami i tkaninami, ludzie w strojach emirackich
+souk-81 | alejka starego souku pod drewnianym dachem, kosze z daktylami, mężczyźni w kanturach
+sport-1 | stadion piłkarski nocą, mecz, pełne trybuny (tylko piłka nożna)
+swimming-2 | pływacy w piankach na otwartym morzu o zachodzie
+xmas-61 | bufet świąteczny w sali balowej: indyk, babeczki, choinka, goście (tylko posiłki)
+xmas-73 | gala świąteczna w sali balowej: okrągłe stoły z czerwonymi obrusami, goście w strojach wieczorowych (tylko posiłki)

@@ -719,6 +719,11 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
   // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
   ['sport-3', /tennis/i],
+  // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
+  // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
+  ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
+  ['horse-1', /rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes/i],
+  ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
   // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
   ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
   ['market-80', /flea|vintage|pre-?loved|second.?hand|car ?boot|antique|thrift|book/i],
@@ -990,9 +995,10 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
-  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51'].includes(n)) return false;
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73'].includes(n)) return false;
   // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
-  if ((n === 'xmas-70' || n === 'xmas-8' || n === 'xmas-9') && !meal) return false;
+  // tester A 6.12: bufet w sali balowej (xmas-61) i gala przy okrągłych stołach (xmas-73) przy zapalaniu choinki, jarmarku i sezonie w Global Village – tylko posiłki
+  if ((n === 'xmas-70' || n === 'xmas-8' || n === 'xmas-9' || n === 'xmas-61' || n === 'xmas-73') && !meal) return false;
   return true;
 }
 

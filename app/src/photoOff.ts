@@ -127,4 +127,10 @@ export const PHOTO_OFF = new Set<string>([
   'ee09a799-2887-4169-a1a4-89f0eaedc02d', // Jebel Ali Racing – Saturday Race Day – AI 2026-12-05: Shows padel, not horse racing; also night scene for an afternoon event. (było sport-50)
   '6f2ce19b-581a-417e-8b71-671199cac60d', // British Street Food Night – AI 2026-12-05: Sushi photo for a British street food night; wrong cuisine. (było dinner-10)
   'b39976a2-9b8b-42c4-b68d-6776ba6a1a49', // Level 47 Happy Hour – AI 2026-12-05: Beach backdrop for a city-centre hotel bar in Downtown Dubai, which is clearly inland (było happy_hour-2)
+  'dd7e85c9-fe1d-4024-8324-351e768557b0', // Winter Flavours by the Beach (Sharjah Ladies Club) – tester A 2026-12-06: mężczyzna i rodzina na zdjęciu przy klubie tylko dla pań (było beaches-6)
+  'a969e8e5-bf49-429d-bb11-dacb108a1751', // Terra's Novice Beekeeping Course – tester A 2026-12-06: hala targowa z ludźmi w garniturach, nie pszczelarstwo (było expo-1)
+  'c96cb8d8-780a-4364-836f-a4bbd542ae42', // Hindu Temple Dubai – tester A 2026-12-06: dwaj mężczyźni oglądają obrazy w galerii, nie świątynia (było culture-1)
+  'cc1db7cb-6147-40f1-860c-dbc197bd60b1', // Abandoned Masjid Dibba – tester A 2026-12-06: uliczka wioski z wieżą wiatrową, nie meczet (było heritage-1)
+  '7780c71c-6ab1-4222-8cbd-94059d1e36e0', // Fujairah Sea View (Dibba coast) – tester A 2026-12-06: górska droga przez wadi z terenówką, nie wybrzeże (było daytrips-1)
+  'e6362e1f-d947-4c1e-934c-7bde4a03eb70', // Srijan (Kathak) – tester A 2026-12-06: wokalista na scenie koncertowej przy spektaklu tańca kathak (było concert-7)
 ]);
