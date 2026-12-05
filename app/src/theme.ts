@@ -44,7 +44,7 @@ export const categories: Record<string, CategoryStyle> = {
   studios: { label: 'Studios', card: '#6E1F7A', title: '#FCEBFF', sub: '#EBC0F5', accent: '#E2A8F0' },
   daytrips: { label: 'Day Trips', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
   // Stare klucze: zostają, żeby apka działała także przed uruchomieniem 05_categories.sql.
-  family: { label: 'Family', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
+  family: { label: 'Family & Kids', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
   festival: { label: 'Festivals', card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
   market: { label: 'Markets', card: '#0B5F68', title: '#E3FAFC', sub: '#A5E6EC', accent: '#8FDEE6' },
   business: { label: 'Business', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },

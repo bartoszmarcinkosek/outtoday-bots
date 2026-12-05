@@ -159,7 +159,7 @@ def get(table: str, cols: str, extra: str = "") -> list:
         off += 1000
 
 
-ev = get("events", "id,title,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,description,official_url,url",
+ev = get("events", "id,title,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,description,official_url,url",
          f"&or=(end_date.gte.{today},and(end_date.is.null,start_date.gte.{today}))")
 pl = get("places", "id,name,category,area,city,hours_text,price_text,is_free,description,official_url")
 dl = get("deals", "id,title,deal_type,venue,area,city,price_text,details,start_time,end_time,official_url,days_of_week")
@@ -211,7 +211,7 @@ CAT_JS = """<script>
   function apply(c) {
     document.querySelectorAll('.cats button').forEach(function (x) { x.classList.toggle('on', x.dataset.k === c); });
     var sec = vis(); if (!sec) return;
-    sec.querySelectorAll('.ev').forEach(function (a) { a.hidden = c !== 'all' && a.dataset.k !== c; });
+    sec.querySelectorAll('.ev').forEach(function (a) { a.hidden = c !== 'all' && a.dataset.k !== c && !(c === 'family' && a.dataset.kid);  /* Family = też wszystko dla dzieci */ });
     sec.querySelectorAll('h3').forEach(function (h) {
       var n = h.nextElementSibling, any = false;
       while (n && n.tagName !== 'H3') { if (n.classList.contains('ev') && !n.hidden) any = true; n = n.nextElementSibling; }
@@ -377,7 +377,7 @@ def card(x: dict) -> str:
     pic = f'<img src="img/{img}" alt="" loading="lazy">' if img else f'<span class="noimg">{emo}</span>'
     cat = x.get("category") or ""
     pills = f'<span class="pill">{e(theme(cat)["label"])}</span>' + ('<span class="pill free">FREE</span>' if x.get("is_free") else "")
-    return (f'<a class="ev" data-k="{e(cat)}" {style_vars(cat)} href="e/event-{x["id"]}.html">{pic}<span><span class="pills">{pills}</span>'
+    return (f'<a class="ev" data-k="{e(cat)}"{" data-kid=1" if x.get("kid_friendly") else ""} {style_vars(cat)} href="e/event-{x["id"]}.html">{pic}<span><span class="pills">{pills}</span>'
             f'<b>{e(x["title"])}</b><small>{e(when)}</small><small>{e(sub)}</small></span></a>')
 
 

@@ -88,6 +88,10 @@ function Collapse(props: { show: boolean; children: React.ReactNode }) {
   );
 }
 
+// 5.12 Bartosz: kafelek Family obejmuje też wszystko oznaczone jako dobre dla dzieci (Family + Kids połączone)
+const inCats = (i: Item, list: string[]) =>
+  (i.catKey != null && list.includes(i.catKey)) || (!!i.kid && (list.includes('family') || list.includes('kids')));
+
 // Mapa: iPhone – Apple Maps; Android – Google Maps (klucz w EAS env, jest we wszystkich buildach Androida od 18.11; włączone 5.12.2026).
 const MAP_OK = Platform.OS === 'ios' || Platform.OS === 'android';
 // Listopad–marzec: sezon na wyjścia, więc "Outdoor" idzie pierwsze. Latem pierwsze jest "Indoor (AC)".
@@ -536,7 +540,7 @@ function Main({ fresh }: { fresh: boolean }) {
       const base = wholeCity || (t === 'places' && topOnly && hasTop10(city)) ? all.filter((i) => i.city === city) : local;
       const filtered = base
         .filter((i) => i.kind === KIND_OF[t])
-        .filter((i) => cats[t].length === 0 || (i.catKey != null && cats[t].includes(i.catKey)))
+        .filter((i) => cats[t].length === 0 || inCats(i, cats[t]))
         .filter((i) => !free || i.free)
         .filter((i) => !kid || i.kid)
         .filter((i) => !pet || i.pet)
@@ -581,7 +585,7 @@ function Main({ fresh }: { fresh: boolean }) {
     const now = new Date();
     const range = rangeFor(day);
     return local.filter((i) => i.kind === KIND_OF[tab])
-      .filter((i) => cats[tab].length === 0 || (i.catKey != null && cats[tab].includes(i.catKey)))
+      .filter((i) => cats[tab].length === 0 || inCats(i, cats[tab]))
       .filter((i) => (!free || i.free) && (!kid || i.kid) && (!pet || i.pet) && (!ladies || i.ladies))
       .filter((i) => (tab === 'events' ? inRange(i.event!, range) : dealOnDay(i.deal!, now.getDay())))
       .filter((i) => endedToday(i, now)).length;
