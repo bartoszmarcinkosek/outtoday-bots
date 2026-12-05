@@ -1,0 +1,53 @@
+{
+ "note": "Bartosz 5.12: Jebel Jais (oficjalne FAQ visitjebeljais.com): od 8.12.2026 otwarte tylko Jais Viewing Deck Park i Red Rock BBQ, wyłącznie z rezerwacją. Zipliny, Sledder, Via Ferrata, 1484 – bez daty otwarcia, ukryte do czasu ogłoszenia (PRZYWRÓCIĆ gdy organizator poda datę).",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "393cd622-5465-482a-851f-5d347cba5bc2",
+   "set": {
+    "hours_text": "Partly reopens Tue 8 Dec 2026 – advance booking only",
+    "description": "The UAE's highest mountain. From 8 December 2026 only Jais Viewing Deck Park and Red Rock BBQ reopen, and access is by advance booking only: book on visitjebeljais.com and show the confirmation at the mountain checkpoint. Ziplines, the Sledder, Via Ferrata and 1484 by Puro have no reopening date yet.",
+    "official_url": "https://visitjebeljais.com/faqs"
+   }
+  },
+  {
+   "table": "places",
+   "id": "801b5a23-8788-4f99-83ae-857c77f11243",
+   "set": {
+    "hours_text": "From 8 Dec 2026, advance booking only; until 5pm to 13 Dec, then daily until 7pm",
+    "price_text": "AED 20 per person (book online)",
+    "is_free": false,
+    "description": "Seven viewing decks with binoculars over the mountain roads, valleys and villages. Reopens 8 December 2026; entry must be booked ahead on the official site and shown at the mountain checkpoint – no booking, no entry.",
+    "official_url": "https://visitjebeljais.com/jais-viewing-deck-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a65b1742-99ec-45d5-aa94-7a92ee32a165",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a21cf10e-769c-47d1-ae6a-d65d773e00b7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "18355ae1-9afc-4aa7-9a19-ebb382fc88ce",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1beb58a8-eee9-45d0-ba98-d2e27bd85308",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
