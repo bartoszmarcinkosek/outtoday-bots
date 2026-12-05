@@ -1,25 +1,40 @@
-0565de41-a83d-4569-9be0-5c193a44e867 Aquaventure Waterpark
-09078754-a3b7-45d4-a962-8061acc41901 Twiggy by La Cantine
-1deb9a6f-5119-4edf-bc18-3699a545cea6 Bla Bla Dubai
-3382dfbd-8f8f-44ee-8ebd-09b1131d7bad Bookends Preloved Bookshop
-38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc Al Montazah Parks
-46a345ab-300e-4dc0-8c8b-687baf2ce0b0 Souk Al Jami
-5c569953-230f-439e-8067-da075b712612 DEWA Sustainability and Innovation Centre
-5f2d6e2a-7c0f-43a8-993b-2f3aecc25ee6 Roofline by DIFC
-6b48008c-f0a7-43ac-896f-fe5136ee0d45 Al Masar Garden
-6e702850-4de0-4f5a-ab81-1969c2772b20 Riverland Dubai
-6e9f2d5e-ca23-4335-8d2d-561558b8130d ZETA Seventy Seven
-778d6fd6-0fb8-4ade-aac2-909a369241d4 Central Souk (Blue Souk)
-78299e3b-ef73-4b65-8b02-9f191a0acd30 Sheikh Mohammed Centre for Cultural Understanding
-806bae58-0da8-45c8-b6bc-68e1ab847d91 Kayaking at Louvre Abu Dhabi
-87b6ce51-c716-4e5c-a15e-d86952cdd5c0 Ripe Market
-b3dfb4d3-b321-490d-8397-b3cbdae1b1cc Skydive Dubai
-b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 The Courtyard Playhouse
-b8ef7e38-85e6-466a-ac19-0bb4e01591e8 Children's Farm (Sharjah Desert Park)
-ca5e557b-876b-4dae-bd9c-f2033dc534e6 Kayaking the Eastern Mangroves
-cc900674-70b0-471f-a795-16487ce64709 Sharjah Safari
-cfc63a0e-28a8-46f9-b61c-373349c7fa2c Real Madrid World
-df83436b-c3ca-4952-a105-75f2ca95579d Souk Al Bahar
-edd558ef-711a-4c49-a8d1-bfb234930711 The Lost World Aquarium
-f1978601-3881-4d3d-8beb-1e6d17985209 Sharjah Mosque
-f462f73d-ce0d-4134-9951-e1ac85987bf4 Fun City
+b9d069f3-0908-4208-b7d5-25ce2e575039 Turkish Night at Bebek Restaurant and Lounge
+5c573906-c874-45f3-a723-e01dc4b87b76 Formula 1 Etihad Airways Abu Dhabi Grand Prix
+795fab6d-a63d-43a5-9e5c-f302b98b995a Nature Tots at Terra Garden
+68e5d25d-624c-4756-8a82-0828afdf739a Winter Village at Abu Dhabi Mall
+8593bacb-1e88-43bd-91db-3822a900ac8b Riverland Dubai Free Entry
+2c4b020c-88e1-4c41-a92e-304d10f5fdc2 Elf The Musical
+f57ebfb8-fe79-4df1-a270-66d4350da8c1 Arabian Days Festival
+d0e3596f-ba3f-46ee-a4ac-0a2d7057ab9d Christmas Day Brunch at Views, Le Méridien Al Aqah
+1423d9d1-be67-47a2-8c16-66b135a3a33d The Season Comes Alive
+89f3be4a-22ba-4cf9-8b8b-d8f0ac766f1e Orthodox Christmas Celebration at Views
+e4abe0db-0dbd-471b-9fce-0a5f800544a2 Christmas Tree Lighting at Three Cuts
+4c23155f-42a6-4e81-a184-f3d50273fc1a Equestrian Horse Ride at Al Forsan
+dd7e85c9-fe1d-4024-8324-351e768557b0 Winter Flavours by the Beach (Lafeef flavours)
+86966878-614a-4944-a1ca-4724d34c3aaf Cato Anaya Ladies' Night
+f98b17ea-1f27-449c-a2fe-305396d03322 Heels & Chair (Ladies Only)
+dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae CamelPhat + Shimza + Darque at WHITE Abu Dhabi
+b6f4c8a2-06c7-4769-8279-a0387aeb563a Firdaus Orchestra: Holiday Classics Around The World ft. NAS Giocoso Singers
+bf83a129-a051-4b25-951b-9c9db8d24091 From Oyster to Crown
+65c2d1eb-d874-4c37-a70b-6af55c41f675 Signature Afternoon Tea
+801b5a23-8788-4f99-83ae-857c77f11243 Jais Viewing Deck Park
+aa2f7b82-38ce-43fc-b0ff-7c530a24589d Gulf Giants vs Desert Vipers
+df811299-5689-4534-9c4c-f945f0074272 The Ripe Market – Academy Park
+613e93a4-1edd-4d17-ba74-bd8213d53463 New Year's Eve Gala on Palm West Beach
+cc97ad19-4c9e-44df-a4af-6d274deeeeb9 New Year's Eve Yas Island Dinner Dhow Cruise
+8b1c4b20-b9c6-43c3-8e12-d3541a2b18aa Festive Afternoon Tea
+84bc3038-f017-411c-9b70-893eeed9d6ee Christmas Tree Lighting Ceremony
+85894e79-84fa-480f-bc2a-324afa27b46a Christmas Tree Lighting Ceremony
+d4a203fb-e9b9-42d5-b331-24f9928ab29f Christmas Tree Lighting Ceremony
+6a62ce09-7649-415a-9c58-898f65840962 Eid Al Etihad Celebration Day 1 at Lulu Mall Fujairah
+ff138332-318c-44d6-8ac5-4007401e5610 Eid Al Etihad Celebration Day 2 at Lulu Mall Fujairah
+89d693a4-bfb8-4cdb-b8f6-8b849005f8a3 Fujairah Triathlon Championship
+536eac48-d3b5-450d-8ffa-be7d1fb01417 Christmas Tree Lighting
+7bf067ce-c82d-4358-9276-d46627b1a2df Christmas Tree Lighting at Sofitel Dubai Downtown
+9a32b579-f94f-48e8-bd9e-91df955461de Christmas Festive Lunch at The Els Club
+9f2a3adf-eb6b-4343-9893-157cb02e0073 Christmas Day Lunch at QE2 Dubai
+b6aad154-7904-4f44-8b20-e44fd8cda8d0 Christmas Day festive buffet lunch at PRONTO
+e7c803e0-5d70-478b-b1db-bad10ee5ed43 Christmas Lunch with Santa at Ibn AlBahr
+2b11a568-c7a0-49b9-b48a-5f2eb1daa670 Christmas at Garden by Kitchen6
+a84abb36-855c-4c44-82f3-b479742db7d6 Dubai Frame
+dd164f53-99a8-4110-a02d-b8223dd5b9f5 Funworks
