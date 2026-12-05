@@ -1684,6 +1684,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ede06b5c-531a-4f73-b8cb-7884e2ee8568', ['kids_run-60']],  // Fujairah Kids Fun Run 2026 (5.12 GPT)
   ['f0befb82-ba8a-47a1-95a9-2bb053807816', ['south_asian_buffet-60']],  // South Asian Night (5.12 GPT)
   ['1f4c18ca-f89a-4069-8139-ad184f3f7b93', ['dressage-1', 'horseshow-1']],  // Furusiyya, pokaz w ADREA (5.12)
+  ['75f6cffa-b317-4697-9d20-4a1665a27757', ['family-50', 'nationalday-50']],  // National Day Family Festival, Lagoon Walk Mina Al Arab (5.12)
   ['a2f1a2a1-c338-4e51-8b8c-cb30ae4b19ea', ['kids_art_park-60']],  // 4.12: naturalne zdjęcie wystawy w parku  // 2.12 Bartosz: Children's Biennale jest NA ZEWNĄTRZ w Umm Al Emarat Park – nie sala galerii
   ['a21dd3ee-7219-4279-be99-6eb1ada1b07f', ['lm_burj_khalifa-19', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31']],  // 2.12 Aga: Dubai Fountain – potrzebny pokaz fontann (prawdziwe zdjęcia z pokazem nocą)
   // 2.12 uwagi Julki
