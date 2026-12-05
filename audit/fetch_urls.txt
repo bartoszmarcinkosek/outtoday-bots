@@ -1,6 +1,6 @@
-# 5.12 kontrola tresci 03:07 (2)
-jazz3 | https://jazzbar.ae/events/
-dist3 | https://distillerydubai.com/event/
-dist4 | https://distillerydubai.com/events-2/
-carl2 | https://www.carltondowntown.com/level-47
-carl3 | https://www.carltondowntown.com/offers
+# 5.12 kontrola tresci 11:07 (godziny)
+rec1 | https://www.abudhabifestival.ae/events/emirati-recital-series-fatima-al-hashmi
+rec2 | https://abu-dhabi.platinumlist.net/event-tickets/107219/recital-series-fatima-al-hashimi-and-ina-chareli-at-abu-dhabi-festival-2026
+yas1 | https://www.yasmarinacircuit.com/en/web/yas-marina-circuit-new/formula1/yasalam-after-race-concerts
+foc1 | https://www.sharjahart.org/en/press/details/focal-point-returns-this-december
+mag1 | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/magic-phil
