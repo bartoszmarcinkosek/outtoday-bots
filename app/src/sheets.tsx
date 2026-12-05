@@ -9,7 +9,7 @@ import { mapLinks, reminderWindow, shareContent } from './actions';
 import { PHOTO_FULL, PHOTO_CREDIT, PHOTO_RATIO, PHOTO_URL } from './photos.gen';
 import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
-import { colors } from './theme';
+import { colors, fonts } from './theme';
 import { Pill, Sheet, badgesFor } from './ui';
 import { CITIES, ZONES, ZONE_CENTER, distanceKm } from './zones';
 
@@ -407,7 +407,7 @@ const styles = StyleSheet.create({
   bigQuiet: { backgroundColor: colors.chip, borderWidth: 1, borderColor: colors.border },
   bigText: { color: colors.bg, fontSize: 16, fontWeight: '700' },
   calHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 10 },
-  calTitle: { color: colors.text, fontSize: 17, fontWeight: '700' },
+  calTitle: { color: colors.text, fontSize: 18, fontFamily: fonts.head },
   calRow: { flexDirection: 'row' },
   calCell: { flex: 1, height: 44, alignItems: 'center', justifyContent: 'center', textAlign: 'center' },
   calDow: { color: colors.muted, fontSize: 12, height: 26, textAlignVertical: 'center' },

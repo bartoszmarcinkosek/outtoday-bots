@@ -1,5 +1,8 @@
 // Ciemny motyw: granatowe tło, karty w przygaszonych kolorach kategorii.
 // 4.12 Bartosz: w każdej zakładce kategorie mają wyraźnie różne kolory (odstęp odcienia ≥ ~25°)
+// 5.12 Bartosz: Gelasio w tytułach – apka, strona i kampania (jedna czcionka marki)
+export const fonts = { head: 'Gelasio-SemiBold', headRegular: 'Gelasio-Regular' };
+
 export const colors = {
   bg: '#0D1B33',
   surface: '#132544',

@@ -10,7 +10,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { Item, todayIso } from './logic';
 import { photoFor, photoSource } from './photos';
 import { PHOTO_FILES } from './photos.gen';
-import { colors } from './theme';
+import { colors, fonts } from './theme';
 import { fmtTime } from './dates';
 
 export type CityStats = { events: number; deals: number; places: number };
@@ -388,7 +388,7 @@ const st = StyleSheet.create({
   muted: { color: colors.muted, fontSize: 14 },
   shade: { backgroundColor: 'rgba(13,27,51,0.35)', borderBottomWidth: 0 },
   brand: { flexDirection: 'row', alignItems: 'center', gap: 8, paddingHorizontal: 20, paddingTop: 8 },
-  brandTxt: { color: colors.text, fontSize: 20, fontWeight: '800', textShadowColor: 'rgba(0,0,0,0.5)', textShadowRadius: 8 },
+  brandTxt: { color: colors.text, fontSize: 21, fontFamily: fonts.head, textShadowColor: 'rgba(0,0,0,0.5)', textShadowRadius: 8 },
   cty: { paddingVertical: 8, paddingHorizontal: 13, borderRadius: 999, backgroundColor: 'rgba(19,37,68,0.82)', borderWidth: 1, borderColor: '#2b4470' },
   ctyOn: { backgroundColor: colors.primary, borderColor: colors.primary },
   ctyTxt: { color: colors.text, fontWeight: '600', fontSize: 13 },

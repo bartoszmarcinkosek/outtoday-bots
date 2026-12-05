@@ -1,4 +1,5 @@
 import * as Updates from 'expo-updates';
+import { useFonts } from 'expo-font';
 import { Ionicons } from '@expo/vector-icons';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { noteItemOpened } from './src/review';
@@ -28,7 +29,7 @@ import { deepLinkId, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
-import { cat, colors, dealStyle } from './src/theme';
+import { cat, colors, dealStyle, fonts } from './src/theme';
 import { iconFor, type IconName } from './src/logic';
 import { BIG_W, BigCard, CatTile, Chip, Empty, ItemCard, PriceSlider, ROW_W, RowCard, Sheet, TILE_W } from './src/ui';
 import { hasTop10 } from './src/top10';
@@ -171,6 +172,11 @@ export default function App() {
   }, []);
   const fresh = useFreshOnFirstLaunch();
   useAutoUpdate();
+  const [fontsOk, fontErr] = useFonts({
+    'Gelasio-SemiBold': require('./assets/fonts/Gelasio-SemiBold.ttf'),
+    'Gelasio-Regular': require('./assets/fonts/Gelasio-Regular.ttf'),
+  });
+  if (!fontsOk && !fontErr) return null;
   return (
     <SafeAreaProvider>
       <Main fresh={fresh} />
@@ -1473,7 +1479,7 @@ function SearchScreen(props: {
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
   header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10 },
-  brand: { color: colors.text, fontSize: 26, fontWeight: '800' },
+  brand: { color: colors.text, fontSize: 27, fontFamily: fonts.head },
   // 2.12 (Bartosz): lokalizacja większa i bardziej widoczna – przycisk w ramce
   where: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%', marginTop: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 20, backgroundColor: colors.chip, borderWidth: 1.5, borderColor: colors.primary },
   whereText: { color: colors.text, fontSize: 18, fontWeight: '800', marginHorizontal: 6, flexShrink: 1 },
@@ -1519,7 +1525,7 @@ const styles = StyleSheet.create({
   todayDate: { color: colors.muted, fontSize: 14, marginBottom: 10 },
   chipSep: { width: 1, alignSelf: 'stretch', backgroundColor: colors.border, marginHorizontal: 6, marginVertical: 6 },
   secHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 8 },
-  secTitle: { color: colors.text, fontSize: 20, fontWeight: '800' },
+  secTitle: { color: colors.text, fontSize: 21, fontFamily: fonts.head },
   seeAll: { color: colors.primary, fontSize: 14, fontWeight: '600' },
   endedLine: { color: colors.muted, fontSize: 14 },
   endedTag: { color: colors.muted, fontSize: 12, fontWeight: '700', marginBottom: 4, marginLeft: 4, textTransform: 'uppercase' },

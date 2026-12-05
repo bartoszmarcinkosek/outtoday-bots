@@ -825,6 +825,23 @@ for name in sorted(keep):
         h = h.replace('<div class="getapp">', I18N.switcher(lang, name, entry=True) + '<div class="getapp">', 1)
         open(fp if lang == "en" else os.path.join(OUT, lang, "e", name), "w", encoding="utf-8").write(h)
 
+# ---- 5.12.2026 (Bartosz): Gelasio w tytułach na całej stronie – ta sama czcionka co w apce i kampanii
+os.makedirs(os.path.join(OUT, "fonts"), exist_ok=True)
+shutil.copyfile(os.path.join(ROOT, "bot/fonts/Gelasio-SemiBold.woff2"), os.path.join(OUT, "fonts/Gelasio-SemiBold.woff2"))
+FONT_CSS = ('<link rel="preload" href="/fonts/Gelasio-SemiBold.woff2" as="font" type="font/woff2" crossorigin>'
+            '<style>@font-face{font-family:Gelasio;src:url(/fonts/Gelasio-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}'
+            'h1,h2,h3,.big b,.rw b,.ev b,.tile b,.brand span,a.brand,.getapp b,.card h1,.sh h3{font-family:Gelasio,Georgia,serif;font-weight:600;letter-spacing:0}</style>')
+for sub in ("", "e", "ar", os.path.join("ar", "e")):
+    dd = os.path.join(OUT, sub)
+    if not os.path.isdir(dd):
+        continue
+    for fn in os.listdir(dd):
+        if fn.endswith(".html"):
+            fp = os.path.join(dd, fn)
+            h = open(fp, encoding="utf-8").read()
+            if "Gelasio-SemiBold.woff2" not in h:
+                open(fp, "w", encoding="utf-8").write(h.replace("</head>", FONT_CSS + "\n</head>", 1))
+
 urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}".replace("/index.html", "/") for l in I18N.LANGS for n in sorted(ml_names)] + [f"{l}/e/{n}" for l in I18N.LANGS for n in sorted(keep)] + [f"e/{n}" for n in sorted(keep)]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

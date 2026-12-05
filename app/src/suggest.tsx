@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 import { ActivityIndicator, KeyboardAvoidingView, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { sendSuggestion } from './api';
 import { count } from './stats';
-import { colors } from './theme';
+import { colors, fonts } from './theme';
 import { Chip, Sheet } from './ui';
 import { CITIES } from './zones';
 
@@ -107,5 +107,5 @@ const styles = StyleSheet.create({
   err: { color: colors.errorText, marginTop: 10 },
   small: { color: colors.muted, fontSize: 12, marginTop: 10 },
   done: { alignItems: 'center', paddingVertical: 20 },
-  doneTitle: { color: colors.text, fontSize: 20, fontWeight: '700', marginVertical: 8 },
+  doneTitle: { color: colors.text, fontSize: 21, fontFamily: fonts.head, marginVertical: 8 },
 });

@@ -2,7 +2,7 @@ import { Ionicons } from '@expo/vector-icons';
 import React, { useEffect, useRef, useState } from 'react';
 import { Image, Modal, PanResponder, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { IconName, Item, badgesFor } from './logic';
-import { colors } from './theme';
+import { colors, fonts } from './theme';
 import { photoSource } from './photos';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -254,7 +254,7 @@ const styles = StyleSheet.create({
   iconBox: { width: 42, minHeight: 42, alignSelf: 'stretch', borderRadius: 12, alignItems: 'center', justifyContent: 'center', marginRight: 12 },
   // zdjęcie kategorii: 63x94 (2:3); ujemny lewy margines + mniejszy prawy, żeby tekst został na tym samym miejscu (14-6+63+8 = 79)
   photoBox: { width: 63, height: 94, alignSelf: 'center', borderRadius: 12, marginLeft: -6, marginRight: 8, overflow: 'hidden', backgroundColor: 'rgba(0,0,0,0.22)' },
-  cardTitle: { fontSize: 17, fontWeight: '700', marginBottom: 3 },
+  cardTitle: { fontSize: 18, fontFamily: fonts.head, marginBottom: 3 },
   cardSub: { fontSize: 13, marginTop: 1 },
   cardPrice: { fontSize: 13, fontWeight: '600', marginTop: 5 },
   heart: { position: 'absolute', top: 12, right: 12 },
@@ -264,13 +264,13 @@ const styles = StyleSheet.create({
   bigTag: { position: 'absolute', top: 10, left: 10, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 8, maxWidth: BIG_W - 70 },
   bigTagText: { color: '#0B1020', fontSize: 12, fontWeight: '800' },
   bigHeart: { position: 'absolute', top: 10, right: 10, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(8,12,28,0.45)', alignItems: 'center', justifyContent: 'center' },
-  bigTitle: { color: '#FFFFFF', fontSize: 18, fontWeight: '800', marginTop: 10, marginHorizontal: 12 },
+  bigTitle: { color: '#FFFFFF', fontSize: 19, fontFamily: fonts.head, marginTop: 10, marginHorizontal: 12 },
   bigPrice: { color: 'rgba(255,255,255,0.85)', fontSize: 14, marginTop: 3, marginHorizontal: 12 },
   bigSub: { color: 'rgba(255,255,255,0.78)', fontSize: 14, marginTop: 2, marginHorizontal: 12 },
   bigAcc: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', marginTop: 3, marginHorizontal: 12 },
   row: { width: ROW_W, height: 112, flexDirection: 'row', alignItems: 'center', marginBottom: 12, padding: 8, borderRadius: 16 },
   rowImg: { width: 96, height: 96, borderRadius: 12, marginRight: 12 },
-  rowTitle: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
+  rowTitle: { color: '#FFFFFF', fontSize: 17, fontFamily: fonts.head },
   rowPrice: { color: 'rgba(255,255,255,0.85)', fontSize: 14, marginTop: 2 },
   rowSub: { color: 'rgba(255,255,255,0.78)', fontSize: 13, marginTop: 2 },
   rowAcc: { color: '#FFFFFF', fontSize: 13, fontWeight: '700', marginTop: 2 },
@@ -284,6 +284,6 @@ const styles = StyleSheet.create({
     paddingHorizontal: 18, paddingTop: 14, paddingBottom: 26, maxHeight: '88%',
   },
   sheetHead: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 },
-  sheetTitle: { color: colors.text, fontSize: 19, fontWeight: '700', flex: 1, paddingRight: 12 },
+  sheetTitle: { color: colors.text, fontSize: 20, fontFamily: fonts.head, flex: 1, paddingRight: 12 },
   empty: { color: colors.muted, textAlign: 'center', marginTop: 36, fontSize: 15, paddingHorizontal: 24 },
 });
