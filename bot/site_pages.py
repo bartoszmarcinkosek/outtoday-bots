@@ -186,9 +186,9 @@ APP_CSS = """
   .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
   .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
   .cats::-webkit-scrollbar { display:none; }
-  .cats button { flex:none; width:84px; background:none; border:0; color:#EAF1FF; font:13px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
-  .cats i { display:flex; align-items:center; justify-content:center; width:62px; height:62px; margin:0 auto 5px; border-radius:18px;
-            font-style:normal; font-size:30px; border:2px solid transparent; }
+  .cats button { flex:none; width:102px; background:none; border:0; color:#EAF1FF; font:14px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
+  .cats i { display:flex; align-items:center; justify-content:center; width:78px; height:78px; margin:0 auto 6px; border-radius:22px;
+            font-style:normal; font-size:38px; border:2px solid transparent; }
   .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
   .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#1C3A7A); }
   .ev img, .ev .noimg { width:63px; height:94px; border-radius:12px; }
