@@ -1582,6 +1582,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c32141ca-273a-41d5-986b-894f9da02e18', ['day_pass-2', 'day_pass-1']],  // Drift Beach Dubai – 5.12 Aga: klub z basenem infinity, nie zatłoczona plaża (zdjęcie ogólne, nie udaje miejsca)
   // tester 5.12 (po sprawdzeniu photo-audit): karty, które po regułach wciąż miały złe zdjęcie
   ['cded4c15-8ff4-4163-8c60-5a5b4473114f', ['night_out-5']],  // Sunday All Star Night (Lucky Voice – karaoke) – nie plażowy lounge
   ['230683ef-f60c-45c4-b6e7-9d7e76e6d21c', ['theatre-50']],  // Knot / Just One Tile – taniec w Black Box NYUAD, nie kampus
