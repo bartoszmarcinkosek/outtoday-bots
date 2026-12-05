@@ -774,8 +774,8 @@ if GSC_CODE:
     fp = os.path.join(OUT, "index.html")
     h = open(fp, encoding="utf-8").read()
     open(fp, "w", encoding="utf-8").write(h.replace("</head>", f'<meta name="google-site-verification" content="{e(GSC_CODE)}">\n</head>', 1))
-# linki do tych stron (Google znajduje je po linkach; ludzie też): na stronie głównej i na stronach miast
-for fn in ["index.html"] + city_pages:
+# linki do tych stron (Google znajduje je po linkach). 6.12.2026 (Bartosz): tylko na stronie głównej, zwinięte (<details>)
+for fn in ["index.html"]:
     fp = os.path.join(OUT, fn)
     h = open(fp, encoding="utf-8").read()
     only = None if fn == "index.html" else next((cc for cc in CITIES if fn == f"things-to-do-{cc.lower().replace(' ', '-')}.html"), None)
@@ -785,9 +785,10 @@ for fn in ["index.html"] + city_pages:
     grp = {}
     for cc, t, nm in links:
         grp.setdefault(cc, []).append(f'<a href="{nm}">{t}</a>')
-    block = ('<nav class="seo" aria-label="Popular searches"><h3>Popular searches</h3>'
-             + "".join(f"<p>{' · '.join(v)}</p>" for v in grp.values()) + "</nav>"
-             + "<style>.seo{margin:30px 0 10px;color:#AFC2E2;font-size:14px}.seo h3{font-size:18px;color:#EAF1FF}.seo a{color:#B7CEFF}.seo p{margin:6px 0;line-height:1.7}</style>")
+    block = ('<nav class="seo" aria-label="Popular searches"><details><summary>Popular searches</summary>'
+             + "".join(f"<p>{' · '.join(v)}</p>" for v in grp.values()) + "</details></nav>"
+             + "<style>.seo{margin:24px 0 10px;color:#8FA3C6;font-size:13px}.seo summary{cursor:pointer;font-size:14px;color:#AFC2E2}"
+               ".seo a{color:#9FB6E0}.seo p{margin:6px 0;line-height:1.7}</style>")
     open(fp, "w", encoding="utf-8").write(h.replace("</main>", block + "\n</main>", 1))
 
 # ---- 5.12.2026: wersje językowe (arabski, rosyjski) stron miast i tematów – bot/site_i18n.py
