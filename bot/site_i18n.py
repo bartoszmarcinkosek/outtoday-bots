@@ -3,7 +3,7 @@ Tłumaczone są tylko teksty strony (nagłówki, opisy, przyciski, kategorie, da
 w oryginale (tak podają organizatorzy). Słownik przetłumaczony ręcznie – bez płatnego AI."""
 import re
 
-LANGS = ("ar", "ru")
+LANGS = ("ar",)  # 5.12 Bartosz: bez wersji rosyjskiej
 LANG_NAME = {"en": "EN", "ar": "العربية", "ru": "RU"}
 
 CITY = {

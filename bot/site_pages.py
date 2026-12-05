@@ -792,6 +792,7 @@ for fn in ["index.html"] + city_pages:
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_i18n as I18N
 ml_names = set(city_pages) | {nm for _, _, nm in topic_pages}
+shutil.rmtree(os.path.join(OUT, "ru"), ignore_errors=True)  # 5.12: wersja rosyjska wycofana
 for lang in I18N.LANGS:
     os.makedirs(os.path.join(OUT, lang), exist_ok=True)
     for f in os.listdir(os.path.join(OUT, lang)):  # usuń strony, których już nie ma po angielsku
