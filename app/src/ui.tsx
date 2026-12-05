@@ -4,6 +4,7 @@ import { Image, Modal, PanResponder, Pressable, ScrollView, StyleSheet, Text, Vi
 import { IconName, Item, badgesFor } from './logic';
 import { colors } from './theme';
 import { photoSource } from './photos';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 // 4.12 (Bartosz): cena w filtrach jako suwak. value = null oznacza „Any price” (suwak na końcu).
 export function PriceSlider(props: { value: number | null; onChange: (v: number | null) => void; max?: number; step?: number }) {
@@ -208,12 +209,15 @@ export function CatTile(props: { label: string; photo?: number | null; accent: s
 }
 
 // Wysuwany od dołu panel na filtry, wybór miasta, kalendarz i szczegóły.
+const SHEET_PAD = 26;
 export function Sheet(props: { visible: boolean; onClose: () => void; title?: string; children: React.ReactNode; footer?: React.ReactNode }) {
+  // 5.12 (Android): dolny pasek systemu zasłaniał przycisk „Done” – odsuwamy treść o wysokość paska
+  const bottom = useSafeAreaInsets().bottom;
   return (
-    <Modal visible={props.visible} transparent animationType="slide" onRequestClose={props.onClose}>
+    <Modal visible={props.visible} transparent animationType="slide" onRequestClose={props.onClose} navigationBarTranslucent statusBarTranslucent>
       <View style={styles.backdrop}>
         <Pressable style={{ flex: 1 }} onPress={props.onClose} />
-        <View style={styles.sheet}>
+        <View style={[styles.sheet, { paddingBottom: Math.max(SHEET_PAD, bottom + 12) }]}>
           <View style={styles.sheetHead}>
             <Text style={styles.sheetTitle}>{props.title ?? ''}</Text>
             <Pressable onPress={props.onClose} hitSlop={12}>
