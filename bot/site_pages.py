@@ -469,9 +469,9 @@ def short_price(t):
 
 def row_card(x, kind="event"):
     global prev_img
-    cat = (x.get("category") if kind == "event" else x.get("deal_type")) or ""
-    title = x.get("title") or ""
-    img = photo_for(kind, f"{kind}:{x['id']}", title, f"{title} {x.get('venue') or ''}", cat, x.get("city") or "", prev_img)
+    cat = (x.get("deal_type") if kind == "deal" else x.get("category")) or ""
+    title = x.get("title") or x.get("name") or ""
+    img = photo_for(kind, f"{kind}:{x['id']}", title, f"{title} {x.get('venue') or x.get('area') or ''}", cat, x.get("city") or "", prev_img)
     prev_img = img
     if img:
         used.add(img)
@@ -479,10 +479,22 @@ def row_card(x, kind="event"):
     if kind == "event":
         sub = when_of(x)
         acc = '<span class="acc" style="color:#7CF0C0">Free</span>' if x.get("is_free") else (f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")))}</span>' if x.get("price_text") else "")
+    elif kind == "place":  # 5.12: darmowe miejsca dopełniają „Free today” (parki, plaże, muzea)
+        sub = " · ".join(v for v in (theme(cat)["label"], x.get("area")) if v)
+        acc = '<span class="acc" style="color:#7CF0C0">Free</span>'
     else:
         sub = x.get("venue") or ""  # 5.12 Bartosz: za dużo tekstu – tylko miejsce i krótka cena
         acc = f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")) or t["label"])}</span>'
-    return f'<a class="rw" {style_vars(cat)} href="e/{kind}-{x["id"]}.html">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
+    href = f"e/{kind}-{x['id']}.html" if kind != "place" or f"place-{x['id']}.html" in keep else (x.get("official_url") or "#")
+    return f'<a class="rw" {style_vars(cat)} href="{e(href)}">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
+
+
+def rows_sec_mixed(title, pairs, more=""):
+    if not pairs:
+        return ""
+    pairs = pairs[:15]
+    cols = "".join('<div class="col">' + "".join(row_card(x, k) for x, k in pairs[i:i + 3]) + "</div>" for i in range(0, len(pairs), 3))
+    return f'<div class="sec">{head_of(title, more)}<div class="rail">{cols}</div></div>'
 
 
 def head_of(title, more=""):
@@ -540,7 +552,11 @@ for city in CITIES:
         body += f'<div class="sec">{head_of("Categories")}<div class="rail">{tiles}</div></div>'
     if w_list:
         body += f'<div class="sec">{head_of("This weekend", "<a href=weekend.html>See all →</a>")}<div class="rail">' + "".join(big_card(x) for x in w_list[:12]) + "</div></div>"
-    body += rows_sec("Free today", [x for x in t_list if x.get("is_free")])
+    free_ev = [x for x in t_list if x.get("is_free")]
+    if len(free_ev) < 15:  # 5.12 Bartosz: „co tak mało?” – dopełniamy darmowymi miejscami z tego miasta
+        free_pl = sorted((x for x in pl if (x.get("city") or "") == city and x.get("is_free") and x.get("category") in ("parks", "beaches", "museums", "markets", "attractions")),
+                         key=lambda x: (["beaches", "parks", "museums", "attractions", "markets"].index(x["category"]), x["name"]))
+    body += rows_sec_mixed("Free today", [(x, "event") for x in free_ev] + ([(x, "place") for x in free_pl] if len(free_ev) < 15 else []))
     deals_today = sorted((x for x in dl if (x.get("city") or "") == city and DOW in (x.get("days_of_week") or [])), key=lambda x: (x.get("start_time") or "99", x["title"]))
     body += rows_sec("Deals today", deals_today, "deal")
     ending = sorted((x for x in mine if x.get("end_date") and x["end_date"] != x["start_date"] and td.isoformat() <= x["end_date"] <= (td + dt.timedelta(days=3)).isoformat()), key=lambda x: x["end_date"])
@@ -772,7 +788,26 @@ for fn in ["index.html"] + city_pages:
              + "<style>.seo{margin:30px 0 10px;color:#9FB3D6;font-size:14px}.seo h3{font-size:18px;color:#EAF1FF}.seo a{color:#B7CEFF}.seo p{margin:6px 0;line-height:1.7}</style>")
     open(fp, "w", encoding="utf-8").write(h.replace("</main>", block + "\n</main>", 1))
 
-urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"e/{n}" for n in sorted(keep)]
+# ---- 5.12.2026: wersje językowe (arabski, rosyjski) stron miast i tematów – bot/site_i18n.py
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import site_i18n as I18N
+ml_names = set(city_pages) | {nm for _, _, nm in topic_pages}
+for lang in I18N.LANGS:
+    os.makedirs(os.path.join(OUT, lang), exist_ok=True)
+    for f in os.listdir(os.path.join(OUT, lang)):  # usuń strony, których już nie ma po angielsku
+        if f.endswith(".html") and f not in ml_names:
+            os.remove(os.path.join(OUT, lang, f))
+for name in sorted(ml_names):
+    fp = os.path.join(OUT, name)
+    base = open(fp, encoding="utf-8").read()
+    for lang in ("en",) + I18N.LANGS:
+        h = base if lang == "en" else I18N.translate(base, lang, name, ml_names, SITE, CITIES, td.year)
+        h = h.replace("</head>", I18N.hreflang(name, SITE) + "\n</head>", 1)
+        h = re.sub(r"(<h1>)", I18N.switcher(lang, name) + r"\1", h, count=1)
+        out = fp if lang == "en" else os.path.join(OUT, lang, name)
+        open(out, "w", encoding="utf-8").write(h)
+
+urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}" for l in I18N.LANGS for n in sorted(ml_names)] + [f"e/{n}" for n in sorted(keep)]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
              + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")

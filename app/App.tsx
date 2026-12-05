@@ -1199,7 +1199,12 @@ function TodayScreen(props: {
     { now, favs: props.favs, interests: props.interests, max: 6, catLabel: (k, i) => (i.kind === 'deal' ? dealStyle(k) : cat(k)).label },
     // eslint-disable-next-line react-hooks/exhaustive-deps
   )), [props.local, props.profile, props.favs, props.interests, today, now.getHours()]);
-  const freeToday = onToday.filter((i) => i.free);
+  // 5.12 Bartosz („co tak mało?”): gdy darmowych wydarzeń jest mało, dopełniamy darmowymi miejscami (plaże, parki, muzea…)
+  const FREE_PL = ['beaches', 'parks', 'museums', 'attractions', 'markets'];
+  const freeEv = onToday.filter((i) => i.free);
+  const freeToday = freeEv.length >= 15 ? freeEv : [...freeEv, ...props.local
+    .filter((i) => i.kind === 'place' && i.free && FREE_PL.includes(i.catKey))
+    .sort((a, b) => FREE_PL.indexOf(a.catKey) - FREE_PL.indexOf(b.catKey) || a.title.localeCompare(b.title))].slice(0, 15);
   const deals = props.local.filter((i) => i.deal && dealOnDay(i.deal, now.getDay()) && !dealEndedToday(i.deal, now));
   const rank = (i: Item) => (dealOnNow(i.deal!, now) ? 0 : dealEndedToday(i.deal!, now) ? 2 : 1);
   const dealsSorted = sortItems(deals, 'default').sort((a, b) => rank(a) - rank(b));
