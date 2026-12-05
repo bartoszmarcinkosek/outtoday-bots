@@ -805,7 +805,7 @@ for name in sorted(ml_names):
         h = base if lang == "en" else I18N.translate(base, lang, name, ml_names, SITE, CITIES, td.year)
         h = h.replace("</head>", I18N.hreflang(name, SITE) + "\n</head>", 1)
         sw = I18N.switcher(lang, name)
-        h = h.replace('<div class="top">', sw + '<div class="top">', 1) if '<div class="top">' in h else re.sub(r"(<h1>)", lambda m: sw + m.group(1), h, count=1)
+        h = h.replace('<div class="getapp">', sw + '<div class="getapp">', 1)  # nad belką z logo, po prawej
         out = fp if lang == "en" else os.path.join(OUT, lang, name)
         open(out, "w", encoding="utf-8").write(h)
 

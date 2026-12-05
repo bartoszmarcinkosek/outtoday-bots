@@ -198,5 +198,8 @@ def switcher(lang: str, name: str) -> str:
             continue
         href = (f"{l}/{name}" if l != "en" else name) if lang == "en" else (f"../{name}" if l == "en" else f"../{l}/{name}")
         links.append(f'<a href="{href}" hreflang="{l}">{LANG_NAME[l]}</a>')
-    return ('<nav class="langs" aria-label="Language">' + " · ".join(links) + "</nav>"
-            "<style>.langs{margin:-6px 0 14px;font-size:14px;color:#9FB3D6}.langs a{color:#B7CEFF}.langs b{color:#EAF1FF}</style>")
+    # 5.12 Bartosz: przełącznik wyraźny, jako przyciski nad nagłówkiem
+    return ('<nav class="langs" aria-label="Language">' + "".join(links) + "</nav>"
+            "<style>.langs{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}"
+            ".langs a,.langs b{display:inline-block;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid #3A5A9A}"
+            ".langs a{color:#B7CEFF;background:#14284D}.langs b{color:#0D1B33;background:#8FB4FF;border-color:#8FB4FF}</style>")
