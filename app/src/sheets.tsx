@@ -181,7 +181,7 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
               <Pressable key={i} style={styles.calCell} disabled={!iso || past}
                 onPress={() => { if (iso) tap(iso); }}>
                 {!!iso && (
-                  <View style={[styles.calDay, mid && { backgroundColor: 'rgba(143,179,255,0.25)' }, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
+                  <View style={[styles.calDay, mid && { backgroundColor: 'rgba(255,190,130,0.25)' }, sel && { backgroundColor: colors.primary }, iso === today && !sel && styles.calToday]}>
                     <Text style={{ color: sel ? colors.bg : past ? colors.border : colors.text, fontWeight: sel ? '700' : '400' }}>
                       {Number(iso.slice(8))}
                     </Text>

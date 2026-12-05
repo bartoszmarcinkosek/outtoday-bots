@@ -891,7 +891,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 const all = k === '__all';
                 const isFree = k === '__free';  // 5.12 Bartosz: kafelek Free zaraz po All (to samo co Free w Filtrach)
                 const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' }
-                  : isFree ? { label: 'Free', accent: colors.free, card: '#1E6B4C', title: '#FFFFFF' } : labelFor(tab, k);
+                  : isFree ? { label: 'Free', accent: colors.free, card: '#258650', title: '#FFFFFF' } : labelFor(tab, k);
                 const on = all ? cats[tab].length === 0 && !free : isFree ? free : cats[tab].includes(k);  // 4.12 Bartosz: kilka kategorii naraz
                 return (
                   <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label} accessibilityRole="button" accessibilityState={{ selected: on }}

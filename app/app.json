@@ -20,7 +20,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#0D1B33",
+        "backgroundColor": "#16284E",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -36,7 +36,7 @@
     "web": {
       "favicon": "./assets/favicon.png"
     },
-    "backgroundColor": "#0D1B33",
+    "backgroundColor": "#16284E",
     "owner": "outtoday",
     "extra": {
       "eas": {
@@ -50,7 +50,7 @@
           "image": "./assets/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#0D1B33"
+          "backgroundColor": "#16284E"
         }
       ],
       "./plugins/portrait-optional",
@@ -58,7 +58,7 @@
         "expo-notifications",
         {
           "icon": "./assets/notification-icon.png",
-          "color": "#8FB4FF",
+          "color": "#FFBE82",
           "enableRemoteNotifications": false
         }
       ]
