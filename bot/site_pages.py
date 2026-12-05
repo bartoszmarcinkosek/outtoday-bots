@@ -298,7 +298,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
         rows_html = "".join(f'<p class="row"><b>{k}</b> {e(v)}</p>' for k, v in (("When", when), ("Where", where), ("Price", price)) if v)
         page = (TPL.replace("{{TITLE}}", e(title)).replace("{{OG_DESC}}", e((summary + (" — " + desc if desc else ""))[:280]))
                 .replace("{{OG_IMAGE}}", f"{SITE}/img/og-{img}" if img else f"{SITE}/img/og-default.jpg")
-                .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(LABEL.get(cat, "OutToday")))
+                .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(theme(cat)["label"] if cat else "OutToday"))  # 5.12: te same nazwy kategorii co w apce
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
                 .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
                 .replace("{{OFFICIAL}}", f'<a class="btn ghost" href="{e(off)}" target="_blank" rel="noopener">Official page &amp; tickets</a>' if off.startswith("http") else ""))
@@ -791,7 +791,7 @@ for fn in ["index.html"] + city_pages:
 # ---- 5.12.2026: wersje językowe (arabski, rosyjski) stron miast i tematów – bot/site_i18n.py
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_i18n as I18N
-ml_names = set(city_pages) | {nm for _, _, nm in topic_pages} | {"index.html"}  # 5.12: także strona główna
+ml_names = set(city_pages) | {nm for _, _, nm in topic_pages} | {"index.html", "weekend.html"}  # 5.12: także strona główna i weekend
 shutil.rmtree(os.path.join(OUT, "ru"), ignore_errors=True)  # 5.12: wersja rosyjska wycofana
 for lang in I18N.LANGS:
     os.makedirs(os.path.join(OUT, lang), exist_ok=True)
@@ -808,8 +808,22 @@ for name in sorted(ml_names):
         h = h.replace('<div class="getapp">', sw + '<div class="getapp">', 1)  # nad belką z logo, po prawej
         out = fp if lang == "en" else os.path.join(OUT, lang, name)
         open(out, "w", encoding="utf-8").write(h)
+# strony pojedynczych wpisów: napisy w języku strony, nazwy i opisy bez zmian (decyzja Bartosza 5.12)
+for lang in I18N.LANGS:
+    os.makedirs(os.path.join(OUT, lang, "e"), exist_ok=True)
+    for f in os.listdir(os.path.join(OUT, lang, "e")):
+        if f.endswith(".html") and f not in keep:
+            os.remove(os.path.join(OUT, lang, "e", f))
+for name in sorted(keep):
+    fp = os.path.join(OUT, "e", name)
+    base = open(fp, encoding="utf-8").read()
+    for lang in ("en",) + I18N.LANGS:
+        h = base if lang == "en" else I18N.translate_entry(base, lang, name, SITE, CITIES, td.year)
+        h = h.replace("</head>", I18N.hreflang("e/" + name, SITE) + "\n</head>", 1)
+        h = h.replace('<div class="getapp">', I18N.switcher(lang, name, entry=True) + '<div class="getapp">', 1)
+        open(fp if lang == "en" else os.path.join(OUT, lang, "e", name), "w", encoding="utf-8").write(h)
 
-urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}".replace("/index.html", "/") for l in I18N.LANGS for n in sorted(ml_names)] + [f"e/{n}" for n in sorted(keep)]
+urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}".replace("/index.html", "/") for l in I18N.LANGS for n in sorted(ml_names)] + [f"{l}/e/{n}" for l in I18N.LANGS for n in sorted(keep)] + [f"e/{n}" for n in sorted(keep)]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
              + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")

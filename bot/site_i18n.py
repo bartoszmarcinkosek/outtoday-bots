@@ -56,6 +56,11 @@ FIXED = {
         "New Year's Eve": "ليلة رأس السنة", "Popular searches": "عمليات بحث شائعة", "updated every day": "يُحدَّث يومياً",
         "What's on in the UAE today": "ماذا يحدث في الإمارات اليوم", "Things to do in:": "أنشطة في:", "Weekend guide →": "دليل عطلة نهاية الأسبوع ←",
         "the top picks for today and this weekend": "أفضل الاختيارات لليوم وعطلة نهاية الأسبوع",
+        "This weekend in the UAE": "عطلة نهاية الأسبوع في الإمارات", "Top picks": "أبرز الاختيارات", "Free this weekend": "مجاناً في عطلة نهاية الأسبوع",
+        "Weekend brunches": "برانش عطلة نهاية الأسبوع", "top picks, free things to do, family days out and brunches": "أبرز الفعاليات والأنشطة المجانية والعائلية والبرانش",
+        "Official page &amp; tickets": "الصفحة الرسمية والتذاكر",
+        "OutToday shows what's on across the UAE today: events, places and deals.": "يعرض OutToday ما يحدث في الإمارات اليوم: فعاليات وأماكن وعروض.",
+        "Coming soon to Google Play and the App Store.": "قريباً على Google Play وApp Store.", "Support": "الدعم", "Privacy": "الخصوصية",
         "options": "خيار", "updated": "آخر تحديث", "Until": "حتى", "FREE": "مجاني", "Free": "مجاني",
     },
     "ru": {
@@ -70,6 +75,11 @@ FIXED = {
         "New Year's Eve": "Новый год", "Popular searches": "Популярные запросы", "updated every day": "обновляется каждый день",
         "What's on in the UAE today": "Что происходит в ОАЭ сегодня", "Things to do in:": "Чем заняться:", "Weekend guide →": "Гид на выходные →",
         "the top picks for today and this weekend": "лучшее на сегодня и выходные",
+        "This weekend in the UAE": "Выходные в ОАЭ", "Top picks": "Лучшее", "Free this weekend": "Бесплатно на выходных",
+        "Weekend brunches": "Бранчи выходного дня", "top picks, free things to do, family days out and brunches": "лучшие события, бесплатное, для детей и бранчи",
+        "Official page &amp; tickets": "Официальная страница и билеты",
+        "OutToday shows what's on across the UAE today: events, places and deals.": "OutToday показывает, что происходит в ОАЭ сегодня: события, места и акции.",
+        "Coming soon to Google Play and the App Store.": "Скоро в Google Play и App Store.", "Support": "Поддержка", "Privacy": "Конфиденциальность",
         "options": "вариантов", "updated": "обновлено", "Until": "До", "FREE": "БЕСПЛАТНО", "Free": "Бесплатно",
     },
 }
@@ -81,7 +91,7 @@ def titles(lang: str, city: str, yr: int) -> dict:
     if lang == "ar":
         return {
             f"Things to do in {city} today &amp; this weekend": f"ماذا تفعل في {c} اليوم وفي عطلة نهاية الأسبوع",
-            f"Today in {city}": f"اليوم في {c}", f"This weekend in {city}": f"هذا الأسبوع في {c}",
+            f"Today in {city}": f"اليوم في {c}", f"This weekend in {city}": f"عطلة نهاية الأسبوع في {c}",
             f"Free things to do in {city}": f"أنشطة مجانية في {c}", f"Kids activities in {city}": f"أنشطة للأطفال في {c}",
             f"Brunch in {city}": f"برانش في {c}", f"Ladies night in {city}": f"ليلة السيدات في {c}",
             f"Happy hour in {city}": f"ساعة سعيدة في {c}", f"Pool &amp; beach day passes in {city}": f"تذاكر يومية للمسابح والشواطئ في {c}",
@@ -145,7 +155,7 @@ def translate(h: str, lang: str, name: str, ml_names: set, site: str, cities, yr
     F = FIXED[lang]
     h = h.replace('<html lang="en">', f'<html lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "") + ">", 1)
     # ścieżki: obrazki, wpisy i strony bez tłumaczenia są piętro wyżej
-    h = re.sub(r'(src|href)="(img/|e/|favicon|apple-touch-icon)', r'\1="../\2', h)
+    h = re.sub(r'(src|href)="(img/|favicon|apple-touch-icon)', r'\1="../\2', h)  # e/… zostaje: wpisy też są w tym języku (<lang>/e/)
     h = re.sub(r'href="([a-z0-9-]+\.html)', lambda m: f'href="{m.group(1)}' if m.group(1) in ml_names else f'href="../{m.group(1)}', h)
     h = re.sub(r'href=([a-z0-9-]+\.html)(?=[ >])', lambda m: f'href="{m.group(1)}"' if m.group(1) in ml_names else f'href="../{m.group(1)}"', h)
     # strona główna: nagłówki sekcji, „See all”, miasta w wyborze, znaczki kart i kafelki
@@ -179,8 +189,38 @@ def translate(h: str, lang: str, name: str, ml_names: set, site: str, cities, yr
     h = re.sub(r'(</i>)([^<]+)(</button>)', lambda m: m.group(1) + CAT[lang].get(m.group(2), m.group(2)) + m.group(3), h)
     h = h.replace('<span class="pill free">FREE</span>', f'<span class="pill free">{F["FREE"]}</span>')
     h = re.sub(r"(?<=· )Free(?=<)", F["Free"], h)
+    ROW = {"ar": {"When": "متى", "Where": "أين", "Price": "السعر"}, "ru": {"When": "Когда", "Where": "Где", "Price": "Цена"}}[lang]
+    h = re.sub(r'(<p class="row"><b>)(When|Where|Price)(</b>)', lambda m: m.group(1) + ROW[m.group(2)] + m.group(3), h)
+    h = re.sub(r'(<p class="row"><b>[^<]*</b> )Free(</p>)', lambda m: m.group(1) + F["Free"] + m.group(2), h)
+    h = re.sub(r'(<button data-c="[^"]*"[^>]*>)([^<]+)(</button>)', lambda m: m.group(1) + CITY[lang].get(m.group(2), m.group(2)) + m.group(3), h)
+    h = re.sub(r'The best things to do this weekend \(([^)]*)\) in Dubai, Abu Dhabi, Sharjah and across the UAE: top events, free things to do, family days out and brunches\.',
+               lambda m: (f"أفضل ما يمكن فعله في عطلة نهاية الأسبوع ({m.group(1)}) في دبي وأبوظبي والشارقة وكل الإمارات." if lang == "ar"
+                          else f"Чем заняться на выходных ({m.group(1)}) в Дубае, Абу-Даби, Шардже и по всем ОАЭ."), h)
+    h = re.sub(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) – (Mon|Tue|Wed|Thu|Fri|Sat|Sun) (\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b",
+               lambda m: f"{DOW[lang][m.group(1)]} {m.group(2)} – {DOW[lang][m.group(3)]} {m.group(4)} {MON[lang][m.group(5)]}", h)
     h = _dates(h, lang)
     return h
+
+
+def translate_entry(h: str, lang: str, name: str, site: str, cities, yr: int) -> str:
+    """Strona pojedynczego wpisu (e/…): napisy po arabsku, nazwa i opis bez zmian. Plik leży w <lang>/e/."""
+    h = h.replace('<html lang="en">', f'<html lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "") + ">", 1)
+    h = re.sub(r'(src|href)="\.\./(img/|favicon|apple-touch-icon)', r'\1="../../\2', h)  # ../index.html zostaje → strona główna w tym języku
+    h = h.replace(f"{site}/e/{name}", f"{site}/{lang}/e/{name}")
+    return translate_fixed(h, lang)
+
+
+def translate_fixed(h: str, lang: str) -> str:
+    F = FIXED[lang]
+    for k in sorted(F, key=len, reverse=True):
+        if k in ("Until", "Free", "FREE", "options", "updated"):
+            continue
+        h = h.replace(k, F[k])
+    h = re.sub(r'(<span class="pill">)([^<]+)(</span>)', lambda m: m.group(1) + CAT[lang].get(m.group(2), m.group(2)) + m.group(3), h)
+    ROW = {"ar": {"When": "متى", "Where": "أين", "Price": "السعر"}, "ru": {"When": "Когда", "Where": "Где", "Price": "Цена"}}[lang]
+    h = re.sub(r'(<p class="row"><b>)(When|Where|Price)(</b>)', lambda m: m.group(1) + ROW[m.group(2)] + m.group(3), h)
+    h = re.sub(r'(<p class="row"><b>[^<]*</b> )Free(</p>)', lambda m: m.group(1) + F["Free"] + m.group(2), h)
+    return _dates(h, lang)
 
 
 def hreflang(name: str, site: str) -> str:
@@ -189,14 +229,17 @@ def hreflang(name: str, site: str) -> str:
     return "\n".join(out)
 
 
-def switcher(lang: str, name: str) -> str:
-    """Przełącznik języka pod nagłówkiem: ta sama strona w innym języku."""
+def switcher(lang: str, name: str, entry: bool = False) -> str:
+    """Przełącznik języka pod nagłówkiem: ta sama strona w innym języku (entry=True: strona wpisu w e/)."""
     links = []
     for l in ("en",) + LANGS:
         if l == lang:
             links.append(f"<b>{LANG_NAME[l]}</b>")
             continue
-        href = (f"{l}/{name}" if l != "en" else name) if lang == "en" else (f"../{name}" if l == "en" else f"../{l}/{name}")
+        if entry:
+            href = f"../{l}/e/{name}" if lang == "en" else (f"../../e/{name}" if l == "en" else f"../../{l}/e/{name}")
+        else:
+            href = (f"{l}/{name}" if l != "en" else name) if lang == "en" else (f"../{name}" if l == "en" else f"../{l}/{name}")
         links.append(f'<a href="{href}" hreflang="{l}">{LANG_NAME[l]}</a>')
     # 5.12 Bartosz: przełącznik wyraźny, jako przyciski nad nagłówkiem
     return ('<nav class="langs" aria-label="Language">' + "".join(links) + "</nav>"
