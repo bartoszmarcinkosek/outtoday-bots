@@ -6,7 +6,7 @@ import * as Location from 'expo-location';
 import { StatusBar } from 'expo-status-bar';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Alert, Animated, Easing, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Alert, Animated, AppState, Easing, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
@@ -130,12 +130,47 @@ function useFreshOnFirstLaunch(): boolean {
   return done;
 }
 
+// 5.12 (pytanie Agi): nowa wersja bez zamykania apki dwa razy. Przy starcie i przy powrocie do apki (po >10 min)
+// sprawdzamy aktualizację w tle; jeśli zdąży się pobrać w ciągu ~6 s od otwarcia – przeładowanie od razu (widać logo),
+// a jeśli później – przy następnym powrocie do apki, żeby nie przerywać przeglądania.
+function useAutoUpdate() {
+  useEffect(() => {
+    if (__DEV__ || !Updates.isEnabled) return;
+    let opened = Date.now();
+    let lastCheck = 0;
+    let pending = false;
+    let busy = false;
+    const check = async () => {
+      if (busy) return;
+      busy = true;
+      lastCheck = Date.now();
+      try {
+        const r = await Updates.checkForUpdateAsync();
+        if (r.isAvailable) {
+          await Updates.fetchUpdateAsync();
+          if (Date.now() - opened < 6000) { await Updates.reloadAsync(); return; }
+          pending = true;
+        }
+      } catch { /* brak sieci – spróbujemy później */ }
+      busy = false;
+    };
+    check();
+    const sub = AppState.addEventListener('change', (st) => {
+      if (st !== 'active') return;
+      if (pending) { Updates.reloadAsync().catch(() => {}); return; }
+      if (Date.now() - lastCheck > 10 * 60 * 1000) { opened = Date.now(); check(); }
+    });
+    return () => sub.remove();
+  }, []);
+}
+
 export default function App() {
   useEffect(() => {
     const t = setTimeout(() => { SplashScreen.hideAsync().catch(() => {}); }, Math.max(0, 900 - (Date.now() - BOOT)));
     return () => clearTimeout(t);
   }, []);
   const fresh = useFreshOnFirstLaunch();
+  useAutoUpdate();
   return (
     <SafeAreaProvider>
       <Main fresh={fresh} />
