@@ -1,0 +1,5 @@
+{
+ "note": "Bartosz 5.12: jarmark w Al Jazeera Al Hamra był dwa razy (11-13.12). Zostaje Holiday Market (strona organizatora, Al Qasimi Foundation) z dopisanym programem z IG wioski.",
+ "fix_ids": [{"table": "events", "id": "1c16a829-31ea-4f74-ab5e-f2cf3fe72dd6", "set": {"status": "rejected"}}],
+ "update_event_ids": [{"id": "968dff4d-c03b-4a09-92d0-b1d535cc3ed3", "set": {"description": "Three-evening holiday market organised by the Al Qasimi Foundation among the restored houses of the old pearling village: stalls from local makers, seasonal food and gifts, live performances, workshops and family activities."}}]
+}
