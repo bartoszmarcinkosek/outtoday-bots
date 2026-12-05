@@ -596,3 +596,4 @@
 2026-12-05 | event | bf83a129-a051-4b25-951b-9c9db8d24091 | From Oyster to Crown | city | Bait Al Naboodah is generally a Dubai heritage venue, not in Sharjah; city may be wrong. | open
 2026-12-05 | deal | 65c2d1eb-d874-4c37-a70b-6af55c41f675 | Signature Afternoon Tea | deal_type | Signature Afternoon Tea is filed as "lunch"; an afternoon tea at 15:30 does not match that deal type. | open
 2026-12-05 | place | 801b5a23-8788-4f99-83ae-857c77f11243 | Jais Viewing Deck Park | price_text | Contains placeholder-style text "(book online)" instead of a clean price description. | open
+2026-12-06 | event | aa2f7b82-38ce-43fc-b0ff-7c530a24589d | Gulf Giants vs Desert Vipers | src:date | Card lists 17 Dec 2026, but the page shows the match on Sunday 13 Dec. [strona: „Sun 13 Dec Doors: 15:30 Start: 18:30”] | open

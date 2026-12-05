@@ -1,58 +1,47 @@
-# Raport jakości 2026-12-05 00:54 (Dubaj) – nadpisywany co noc
-LA|items with link 2247 | unique urls to fetch 1537
-LK|BLOCKED_OR_ERROR|events|01c8f000-ff34-4a82-95f3-63b6137f6935|Dubai|Cocktails & Comedy - Mad Cat Comedy Show|https://dubai.platinumlist.net/event-tickets/cocktails-comedy-show|waiting room
+# Raport jakości 2026-12-06 00:43 (Dubaj) – nadpisywany co noc
+LA|items with link 2240 | unique urls to fetch 1535
 LK|BLOCKED_OR_ERROR|events|049b65cf-92a8-4ff8-848d-63adfee590c2|Abu Dhabi|Art in Scents Experience|https://www.louvreabudhabi.ae/en/whats-on/olfactory-experience-art-in-scents|403
 LK|BLOCKED_OR_ERROR|events|04cd2ca5-5021-45a8-b5a9-859bde8debde|Abu Dhabi|Sounds of Memory: A Musical Journey Across the Indian Ocean|https://www.louvreabudhabi.ae/en/whats-on/sounds-of-memory-a-musical-journey-across-the-indian-ocean|403
-LK|BLOCKED_OR_ERROR|events|0bdde117-c5f6-4d36-a0d6-5af299821761|Dubai|Carnival Day: Brunch, Splash & Party All Day in Dubai|https://dubai.platinumlist.net/event-tickets/carnival-day-brunch-splash-party-all-day|waiting room
 LK|EMPTY_PAGE|events|0fe5641c-65fb-4753-904c-2bccec839fd8|Dubai|Christmas Day Brunch at McGettigan's Ibn Battuta Gate|https://www.sevenrooms.com/experiences/mcgettigansibnbattuta|25
 LK|BLOCKED_OR_ERROR|events|10f8fd9f-55d3-477b-b136-97ebd4bb95f0|Umm Al Quwain|Welcome 2027 at Vida Umm Al Quwain|https://www.vidahotels.com/en/resorts/vida-beach-resort-umm-al-quwain/|403
 LK|BLOCKED_OR_ERROR|events|1245fa5c-0cad-4e84-9d12-34e3efebc915|Dubai|Christmas at Tamoka|https://www.tamokadubai.com/private-dining-restaurants-dubai|403
 LK|BLOCKED_OR_ERROR|events|12cb698a-adde-45d5-98f0-4c1f821710e4|Abu Dhabi|The Pyxis of Prince Al-Mughira at Louvre Abu Dhabi|https://www.louvreabudhabi.ae/en/uae|403
 LK|BLOCKED_OR_ERROR|events|157d0696-d7f3-45ed-9630-b627cca7e152|Abu Dhabi|Living Legacies. Protecting Heritage. Building Hope|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|403
-LK|BLOCKED_OR_ERROR|events|15af1713-8904-4254-bcb3-bc9e12b29a5d|Dubai|Eden Presents Kususa Live at Cavo|https://dubai.platinumlist.net/event-tickets/eden-presents-kususa-live-in-dubai|waiting room
-LK|BLOCKED_OR_ERROR|events|17dafc54-c287-45c3-b531-c2df832cc5c5|Dubai|The Fridge Presents: The Big Christmas Sing Vol. II|https://dubai.platinumlist.net/event-tickets/110169/the-fridge-presents-the-big-christmas-sing-vol-ii-in-dubai|waiting room
 LK|BLOCKED_OR_ERROR|events|1d25b967-3837-42d9-a4ea-06103516a933|Fujairah|A Grand New Year's Eve at Ewaan, Palace Beach Resort Fujairah|https://www.addresshotels.com/en/offers/a-grand-new-years-eve-at-ewaan/|403
-LK|BLOCKED_OR_ERROR|events|1d78e8f3-d5ed-4c48-b39f-9eab27043951|Dubai|20 Years In Paris Ft. Abdelkader Secteur Live in Dubai|https://dubai.platinumlist.net/event-tickets/110119/20-years-in-paris-ft-abdelkader-secteur-live-in-dubai-a-stand-up-comedy-show|waiting room
-LK|BLOCKED_OR_ERROR|events|2163e35b-a470-412f-af52-b67302c545f6|Dubai|Charles Dickens's A Christmas Carol|https://dubai.platinumlist.net/event-tickets/106840/charles-dickenss-a-christmas-carol-at-theatre-by-qe2|waiting room
 LK|BLOCKED_OR_ERROR|events|22802e31-0e3c-43cd-a441-518b5b504dec|Abu Dhabi|Art Here 2026: Confluences|https://www.louvreabudhabi.ae|403
-LK|BLOCKED_OR_ERROR|events|2333eb83-fb29-4889-8493-7da80bb33ed2|Sharjah|Sharjah Warriorz vs AD Knight Riders|https://sharjah.platinumlist.net/event-tickets/109099/sharjah-warriorz-vs-ad-knight-riders|waiting room
-LK|BLOCKED_OR_ERROR|events|236de18d-2811-4df5-acf6-6b0563cfefa0|Dubai|Gautham Govindan Live - A Stand Up Comedy Show|https://dubai.platinumlist.net/event-tickets/109613/gautham-govindan-live-a-stand-up-comedy-show|waiting room
 LK|NO_RESPONSE|events|291aec2c-6c0c-495a-aa03-32faed3929d4|Dubai|Christmas Day Brunch at Rotisserie at One&Only Royal Mirage|https://www.oneandonlyresorts.com/royal-mirage/festive|ReadTimeout
-LK|NO_RESPONSE|events|29ff5db8-8163-4a82-b820-516ce2e38427|Abu Dhabi|ADNOC Abu Dhabi Marathon 2026|https://www.adnocabudhabimarathon.com/marathon/|ConnectTimeout
-LK|EMPTY_PAGE|events|2e760bdb-6e43-4f0e-984e-96b75b15d159|Al Ain|Emirates Villages Run Series: Al Shuwaib (final)|https://www.wam.ae/en/article/c3347ew-emirates-villages-run-series-attracts-4000|20
+LK|BLOCKED_OR_ERROR|events|29f02bdc-4510-49a8-893b-55547f694536|Abu Dhabi|Kayan Wellness Festival 2027|https://abu-dhabi.platinumlist.net/event-tickets/109378/kayan-wellness-festival-2027-in-abu-dhabi|waiting room
 LK|BLOCKED_OR_ERROR|events|330409ce-58c1-49d8-ad55-eac1a7dc354b|Fujairah|Christmas Day Brunch at Address Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-the-season-at-address-fujairah/|403
 LK|BLOCKED_OR_ERROR|events|35eb6532-27ab-47ad-abe4-edd5957234bd|Abu Dhabi|Storytelling Tours|https://www.louvreabudhabi.ae/en/visit-us/individual-express-tours|403
 LK|NO_RESPONSE|events|3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb|Abu Dhabi|Meet Santa at Snow Abu Dhabi|https://www.skidxb.com/en-ae/snow-abu-dhabi/meet-santa|ReadTimeout
 LK|EMPTY_PAGE|events|3b62f351-dae2-4226-87c1-40e886fa0a3b|Dubai|Max Amini: United Nations of Comedy|https://coca-cola-arena.com/comedy/2240/max-amini|193
-LK|BLOCKED_OR_ERROR|events|3bc1f80e-8386-458b-930f-e65801fe3bfe|Dubai|Sunset Horse Riding at Al Marmoom Oasis with a 6-Course Bedouin Dinner|https://dubai.platinumlist.net/event-tickets/sunset-horse-riding-at-al-marmoom-oasis-with-a-6-course-bedouin-dinner|waiting room
 LK|BLOCKED_OR_ERROR|events|3eea7803-b7bf-4b4b-aac6-a31c24c09f62|Abu Dhabi|VR Experience: Quantum Dome Project|https://www.louvreabudhabi.ae/en/whats-on/vr-experience|403
 LK|EMPTY_PAGE|events|444dc0b4-f6bf-405b-a2d6-28fba6e2bd8b|Dubai|Sitar for Mental Health by Rishab Rikhiram Sharma 2027 in Dubai|https://coca-cola-arena.com/music/2158/sitar-for-mental-health-rishab-rikhiram-sharma|193
 LK|BLOCKED_OR_ERROR|events|4982aa3d-dbf3-4a21-b964-abd212a7c119|Sharjah|Alaipayuthey Season 1 – Malayalam Music, Dance & Comedy Night|https://sharjah.platinumlist.net/event-tickets/109084/alaypayuthey-season-1|waiting room
 LK|BLOCKED_OR_ERROR|events|4d1590dc-fa4b-4cd3-96bf-652763fc8d97|Abu Dhabi|If This Artwork Were a Book|https://bfaf.ae/event/if-this-artwork-were-a-book/|403
 LK|NO_RESPONSE|events|4fcd48b9-a639-432f-9666-469de8d4e181|Dubai|Meet Santa & Snow Park at Ski Dubai|https://www.skidxb.com/en-ae/ski-dubai/meet-santa-and-snow-park|ReadTimeout
-LK|BLOCKED_OR_ERROR|events|5430c46d-786b-4640-831b-99d6be625050|Dubai|Jazz to Havana with Live Duo|https://dubai.platinumlist.net/event-tickets/jazz-to-havana-with-live-duo|waiting room
 LK|BLOCKED_OR_ERROR|events|555c9d9a-5a98-415f-b494-b486c9b7cb92|Abu Dhabi|Spices and Wonders: Sailing the Indian Ocean|https://www.louvreabudhabi.ae/en/exhibitions/spices-and-wonders-exhibition|403
 LK|NO_RESPONSE|events|5563fc78-2a8a-4f8b-bfec-e0e9d24b4dbf|Ras Al Khaimah|Christmas Dinner at Saffar Kitchen Collective, InterContinental Ras Al|https://icrasalkhaimah.com/en/festive-season-2026/|ConnectionError
 LK|EMPTY_PAGE|events|5cfd7cac-bd9a-4520-9254-3d4b35bc1a62|Sharjah|Geminids Meteor Shower Stargazing at Mleiha National Park|https://discovershurooq.ae/t/Geminids%20Meteor%20Shower%202026|120
+LK|BLOCKED_OR_ERROR|events|5fec492b-b4f9-42bb-90ef-a893e9a1c22f|Abu Dhabi|Sounds of Memory: A Musical Journey Across the Indian Ocean|https://www.ticketmaster.ae/artist/sounds-of-memory-tickets/1005686|403
 LK|EMPTY_PAGE|events|65218c05-781f-4ab2-ba26-94ec7ea196da|Dubai|World Series of Darts - Dubai Darts Masters|https://coca-cola-arena.com/sports/2249/world-series-of-darts-dubai-darts-masters|193
 LK|BLOCKED_OR_ERROR|events|70dadc04-6fcb-49c0-b562-254898f9b88d|Dubai|Christmas Day at Pepe Cucina|https://www.addresshotels.com/en/offers/come-tpg/|403
 LK|EMPTY_PAGE|events|715fbe2c-d0aa-4da6-a9d8-b3edc0996d69|Sharjah|Photographic Encounters along the Gulf Coasts|https://www.sharjahevents.ae/en/event/photographic-encounters-along-the-gulf-coasts|42
 LK|EMPTY_PAGE|events|7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0|Sharjah|Sharjah Desert Theatre Festival|https://www.sharjahevents.ae/en/event/sharjah-desert-theatre-festival|42
-LK|BLOCKED_OR_ERROR|events|77e818b6-09b6-4956-8ae5-881666c38677|Dubai|Dukan Al Alab - The Play|https://dubai.platinumlist.net/event-tickets/107897/dukan-al-alab-the-play|waiting room
 LK|BLOCKED_OR_ERROR|events|78a1213a-3f5f-4d10-b6e6-786f60b1d3ec|Dubai|Dubai Shopping Festival|https://www.mydsf.ae|403
 LK|EMPTY_PAGE|events|78ea2ef1-b073-430f-b928-535369a92e7e|Abu Dhabi|On Track: Season Finale Abu Dhabi 2026|https://ontrack.vip/|378
 LK|BLOCKED_OR_ERROR|events|7e0f686b-aadd-4a76-8638-ac32a2cd2c80|Dubai|Christmas Day Brunch at Jones the Grocer|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|403
 LK|BLOCKED_OR_ERROR|events|817798ba-9f85-46e9-b248-c6fb4455e568|Abu Dhabi|Guggenheim Abu Dhabi opening|https://guggenheimabudhabi.ae/en|403
-LK|BLOCKED_OR_ERROR|events|81a01d16-d0a6-44d0-97fd-1fde19d8b653|Sharjah|Sharjah FC vs Khorfakkan FC|https://sharjah.platinumlist.net/event-tickets/110262/sharjah-fc-vs-khorfakkan-fc|waiting room
 LK|NO_RESPONSE|events|872b221d-b6b7-4663-936d-3517aaea0925|Dubai|Culinara Festive Market at The Link, One Za'abeel|https://www.culinaradubai.com|ReadTimeout
+LK|BLOCKED_OR_ERROR|events|877d7b78-b10e-4bd4-9f43-201b1639b8bd|Dubai|Unicorn Yogalates|https://dubai.platinumlist.net/event-tickets/unicorn-yogalates|waiting room
 LK|BLOCKED_OR_ERROR|events|8a61e91c-2954-4340-a58c-c5e813acc205|Dubai|Snow White and the Seven Dwarfs at the Meyana Theatre, JBH|https://dubai.platinumlist.net/event-tickets/snow-white-and-the-seven-dwarfs-dubai|waiting room
 LK|EMPTY_PAGE|events|8a843814-4ed3-4687-a1e7-796a4257c821|Dubai|Christmas Day Brunch at Casita by Casa Amor|https://www.sevenrooms.com/experiences/casitamodub?tracking=mo-com|28
 LK|EMPTY_PAGE|events|8b7f5b56-0b8e-4e17-b435-bea525e9dd9d|Abu Dhabi|Al Dhafra Festival|https://www.wam.ae/en/article/c132qw2-under-patronage-uae-president-20th-dhafra-festival|20
 LK|EMPTY_PAGE|events|8bc441c9-8475-4f43-a3ad-d0549eee2b3d|Sharjah|Shams Creative Fest|https://www.sharjahevents.ae/en/event/shams-creative-fest-2|42
+LK|EMPTY_PAGE|events|8c127cfa-b061-459f-915d-d1fcbf60a1a9|Ras Al Khaimah|Marjan Island National Day Celebration|https://heartofrak.com/en/calendar|219
 LK|EMPTY_PAGE|events|8e23052b-42ee-4d0c-9c17-26038f08b803|Sharjah|Khorfakkan Marine Festival|https://www.sharjahevents.ae/en/event/khorfakkan-marine-festival|42
 LK|BLOCKED_OR_ERROR|events|91bf68aa-e0b5-4746-8442-08d02ec46606|Abu Dhabi|Drawing at Louvre Abu Dhabi|https://www.louvreabudhabi.ae/en/whats-on/drawing-at-the-museum|403
 LK|BLOCKED_OR_ERROR|events|91d91833-dd20-4695-9116-be8985890187|Abu Dhabi|A Board Game Adventure Winter Camp|https://www.louvreabudhabi.ae/en/whats-on/a-board-game-adventure-winter-camp|403
-LK|BLOCKED_OR_ERROR|events|9204893d-2057-49b9-b90b-646fe960a0ab|Dubai|Vika Skladchikova: Solo Stand-Up Comedy Show in Dubai|https://dubai.platinumlist.net/event-tickets/vika-skladchikova|waiting room
 LK|BLOCKED_OR_ERROR|events|92b11cd2-65fe-48f8-8205-142e299d8552|Abu Dhabi|Living Legacies Exhibition|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|403
 LK|EMPTY_PAGE|events|990eb7c3-1265-4382-85bf-414c69e5f8bf|Dubai|Rahat Fateh Ali Khan & Shah Zaman Ali Khan – Once Upon a Time World To|https://coca-cola-arena.com/music/2137/rahat-fateh-ali-khan-and-shah-zaman-ali-khan-once-upon-a-time-world-tour|193
 LK|EMPTY_PAGE|events|9919c939-6d41-4834-b858-f5c8f996e1a9|Dubai|Coca-Cola Arena Winter Market|https://coca-cola-arena.com/family/2213/coca-cola-arena-winter-market|193
@@ -60,44 +49,31 @@ LK|EMPTY_PAGE|events|a0fd6936-904d-4163-ab9a-eee3a970545c|Dubai|Kino Band|https:
 LK|NO_RESPONSE|events|a1d26526-6bef-4c20-9162-68fb069f06cc|Dubai|Christmas Day Brunch at Saffron|https://www.atlantis.com/dubai/atlantis-the-palm/dining/saffron|ReadTimeout
 LK|EMPTY_PAGE|events|a1fe7596-04ee-4e4a-9007-e3d113ed9913|Sharjah|Sharjah Old Cars Festival|https://www.sharjahevents.ae/en/event/sharjah-old-cars-festival-2|42
 LK|EMPTY_PAGE|events|a45ed924-2cae-4177-8f98-7048acf84921|Dubai|Dubai Basketball vs Perspektiva Ilirija|https://coca-cola-arena.com/sports/2235/dubai-basketball-vs-perspektiva-ilirija|193
-LK|BLOCKED_OR_ERROR|events|a57918c2-5ffb-4d66-a598-93101c7a528e|Dubai|Kvartetnik at Rashid Hall, Dubai World Trade Centre|https://dubai.platinumlist.net/event-tickets/108638/kvartetnik-at-rashid-hall-dubai-world-trade-centre|waiting room
-LK|BLOCKED_OR_ERROR|events|a836b261-cb19-4783-95ea-1dde24cd30bd|Sharjah|DP World ILT20 Qualifier 2|https://sharjah.platinumlist.net/event-tickets/109102/qualifier-2-loser-of-q1-vs-winner-of-eliminator|waiting room
-LK|BLOCKED_OR_ERROR|events|af190a93-1540-4dd7-87f2-5f2f9cf28ccb|Dubai|Eden Presents Danni Gato at Cavo in Dubai|https://dubai.platinumlist.net/event-tickets/danni-gato-live-at-cavo-in-dubai|waiting room
-LK|BLOCKED_OR_ERROR|events|b08a6ca7-d1e5-487d-b59d-61476f6539e6|Sharjah|Sharjah Warriorz vs MI Emirates|https://sharjah.platinumlist.net/event-tickets/109101/sharjah-warriorz-vs-mi-emirates|waiting room
 LK|EMPTY_PAGE|events|b3b61c6a-f149-4ce5-bc0a-0b1e42014e36|Dubai|Dubai Basketball vs Bosna BH Telecom|https://coca-cola-arena.com/sports/2236/dubai-basketball-vs-bosna-bh-telecom|193
-LK|BLOCKED_OR_ERROR|events|b4bc229f-33e1-4913-a890-e4e09ab9554a|Dubai|Italian Christmas Eve Dinner at Cinque|https://dubai.platinumlist.net/event-tickets/italian-christmas-eve-dinner-at-cinque|waiting room
 LK|BLOCKED_OR_ERROR|events|b649040e-d8cd-43a2-9408-2eedbb9d5368|Dubai|World Triathlon Women's Cup Dubai 2026|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/world-triathlon-womens-cup-dubai|403
 LK|EMPTY_PAGE|events|b72d2db7-b28b-41ac-a2ff-1c41d48bcfda|Dubai|Dubai Basketball vs Panathinaikos Aktor Athens|https://coca-cola-arena.com/sports/2238/dubai-basketball-vs-panathinaikos-aktor-athens|193
 LK|NO_RESPONSE|events|b8248f0f-db56-4129-803e-91ffc69f0135|Dubai|Arabic book discussion: Rihla Aabr Kitab (Dhat Al Nisfain) with author|https://www.meetup.com/al-raweyat-reading-group-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A%D8%A7%D8%AA/events/317577256/?recId=7c6d5f48|TooManyRedirects
-LK|NOT_FOUND|events|ba80fc79-c4e0-4a76-8923-948fcb37900a|Sharjah|Sharjah Golf & Shooting Club Ladies Open|https://egfgolf.ae/tournaments/sharjah-golf-shooting-club-ladies-open--ambu5v|404
 LK|BLOCKED_OR_ERROR|events|bab6e402-b970-4e3b-a035-dd601b26e762|Abu Dhabi|A Board Game Adventure|https://www.louvreabudhabi.ae/en/explore/a-board-game-adventure|403
 LK|BLOCKED_OR_ERROR|events|bce4d136-986f-463b-8d8d-f869cb892d0f|Fujairah|Christmas Eve Buffet at Ewaan, Palace Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-christmas-at-palace-fujairah/|403
 LK|BLOCKED_OR_ERROR|events|bd0b91d8-cb4b-4239-8f5b-a7d21d68e7d0|Abu Dhabi|Quantum Dome Project: A Collective VR Experience|https://www.louvreabudhabi.ae/en/whats-on/vr-experience|403
 LK|EMPTY_PAGE|events|c0c525d7-2a48-454e-ad2c-211cbce98cc5|Dubai|Christmas Day Brunch at Bounty Beets|https://www.sevenrooms.com/experiences/bountybeets|21
 LK|EMPTY_PAGE|events|c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad|Dubai|Christmas Day Brunch at McGettigan's JLT|https://www.sevenrooms.com/experiences/mcgettigansjlt|29
-LK|BLOCKED_OR_ERROR|events|c52596a3-bc13-4bef-ace1-05be0995a73a|Dubai|Mashina Vremeni Concert in Dubai|https://dubai.platinumlist.net/event-tickets/109178/mashina-vremeni-concert|waiting room
 LK|EMPTY_PAGE|events|c56fcbae-d3e6-411a-9ff6-e1167a96b7a7|Dubai|Jake Paul vs. Cédric Doumbé|https://coca-cola-arena.com/sports/2226/jake-paul-vs-cedric-doumbe|193
-LK|BLOCKED_OR_ERROR|events|c719799e-acf5-4c9e-832c-034f22b80a07|Abu Dhabi|Christmas tree lighting at The WB Abu Dhabi|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/festive-season/|403
-LK|BLOCKED_OR_ERROR|events|c8ab97a4-ba4f-4a3c-933e-0c565ec66443|Dubai|Brunchtopia Family Brunch in Marriott Marquis Dubai Creek|https://dubai.platinumlist.net/event-tickets/brunchtopia-family-brunch|waiting room
+LK|NO_RESPONSE|events|c719799e-acf5-4c9e-832c-034f22b80a07|Abu Dhabi|Christmas tree lighting at The WB Abu Dhabi|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/festive-season/|ReadTimeout
 LK|BLOCKED_OR_ERROR|events|c8d7582a-43ac-4ff7-bbd7-84d209dd2ae7|Fujairah|New Year's Eve Gala Dinner at The Lawn, Address Beach Resort Fujairah|https://addresshotels.com/en/offers/new-years-eve-gala-dinner-at-the-lawn|403
 LK|BLOCKED_OR_ERROR|events|ca1bd774-a10b-4dd9-aac9-6388120a8873|Abu Dhabi|Book an Easel|https://www.louvreabudhabi.ae/en/whats-on/book-an-easel|403
 LK|EMPTY_PAGE|events|cab8c08c-03fe-4513-9ace-536f0efdae54|Fujairah|XCAT World Championship: Fujairah Grand Prix|https://www.wam.ae/en/article/c2ycqqy-uae-host-new-season-xcat-world-championship|20
 LK|BLOCKED_OR_ERROR|events|d8cb5886-3f90-4965-8dad-bcf9d362fc7e|Dubai|Christmas Eve at Mowsem|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|403
-LK|BLOCKED_OR_ERROR|events|d8d22006-29a4-4d78-8623-eb6d5da9a984|Dubai|Ya Habibi La Taqul Li Wala 'Aqul Lak Alwaed Bialsikah|https://dubai.platinumlist.net/event-tickets/110316/ya-habibi-la-taqul-li-wala-aqul-lak-alwaed-bialsikah|waiting room
 LK|BLOCKED_OR_ERROR|events|dad28eb6-55e5-412e-b448-8c8a15173b0b|Dubai|Eid Al Etihad at The World of Riverland – free entry|https://www.dubaiparksandresorts.com/en/riverland/special-events/uae-national-day|403
 LK|EMPTY_PAGE|events|dc92c33b-22f7-4792-9ac4-7662d09eece6|Fujairah|Fujairah International Arabian Horse Championship|https://www.wam.ae/en/article/c1qanen-emirates-arabian-horse-society-approves-2026-2027|20
 LK|EMPTY_PAGE|events|e0ed8f9f-1026-4f6e-856a-2ac843376aec|Dubai|Christmas Day Brunch at SUSHISAMBA|https://www.sevenrooms.com/experiences/sushisambadubai/christmas-brunch-5968503957848064|35
 LK|NO_RESPONSE|events|e47308c5-9634-43be-8433-6efecc5bf4ca|Dubai|Feliz Navidad Brunch at Above Eleven|https://aboveeleven.com/dubai-festive-dining/|ConnectionError
 LK|EMPTY_PAGE|events|e9a9591b-a9d2-492d-9d59-eba186cdfbda|Dubai|Dubai Basketball vs Besiktas Istanbul|https://coca-cola-arena.com/sports/2237/dubai-basketball-vs-besiktas-istanbul|193
 LK|BLOCKED_OR_ERROR|events|ee83a333-c7b5-46fc-8ecf-56b88637da1e|Dubai|Boxing Day Christmas Brunch at CLAW BBQ|https://hilton-dubai-palm-jumeirah.shopin1.com/collections/festive|429
-LK|BLOCKED_OR_ERROR|events|ef8b9eb6-692e-4774-90e2-aeab741c59fa|Dubai|Eden Presents Ukay at Cavo|https://dubai.platinumlist.net/event-tickets/eden-presents-ukay-live-in-dubai|waiting room
-LK|BLOCKED_OR_ERROR|events|f0b88061-ce3e-4fd2-9ee8-add35fbddd3a|Sharjah|Horse Back Riding Desert Hack|https://sharjah.platinumlist.net/event-tickets/horse-back-riding-desert-hack|waiting room
 LK|EMPTY_PAGE|events|f136877c-80f2-4450-b7cc-b4c476392e7d|Dubai|Chicago the Musical|https://coca-cola-arena.com/theater/1894/chicago-the-musical|193
 LK|BLOCKED_OR_ERROR|events|f1640aee-9cb9-4e12-80b8-401a06c3efd2|Abu Dhabi|Book of the Month: The Housekeeper and the Professor by Yoko Ogawa|https://bfaf.ae/event/book-of-the-month-the-housekeeper-and-the-professor-by-yoko-ogawa/|403
 LK|BLOCKED_OR_ERROR|events|f5e08bd4-afeb-493e-b669-3a8eb01f410c|Sharjah|Aladdin at Al Qasba Theatre|https://sharjah.platinumlist.net/event-tickets/109616/aladdin-in-december-at-al-qasba-sharjah|waiting room
-LK|BLOCKED_OR_ERROR|events|f79dace6-f3bc-44ad-8fb4-7b0f8b733de5|Dubai|Christmas Day Brunch at NUMA in Dubai|https://dubai.platinumlist.net/event-tickets/christmas-day-brunch-at-numa|waiting room
 LK|BLOCKED_OR_ERROR|events|f8a22bf7-fb7f-4e90-8cdc-968839bf5d7a|Fujairah|Christmas Eve Buffet at Address Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-the-season-at-address-fujairah/|403
-LK|BLOCKED_OR_ERROR|events|fb1fbc54-78c3-47b9-bde6-13df1521e2ac|Dubai|Ladies Day at Wet Cherry by FIVE LUXE JBR|https://dubai.platinumlist.net/event-tickets/wet-cherry|waiting room
 LK|NO_RESPONSE|events|fd5383da-1d61-4cb5-ae50-a30e95fd48e7|Dubai|Morning Book Programme: 'Stars Shine' by Nadia Hashemi (in Arabic)|https://www.meetup.com/al-raweyat-reading-group-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A%D8%A7%D8%AA/events/316524630/?recId=84f09a65|TooManyRedirects
 LK|NO_RESPONSE|deals|03256b0d-bc75-4f87-bd62-15546cc7f4bf|Ras Al Khaimah|Sunset Margaritas|https://icrasalkhaimah.com/en/offers/dining/|ConnectionError
 LK|BLOCKED_OR_ERROR|deals|0787600a-db89-4e69-90d2-63250206070d|Dubai|The Art of Dim Sum – dim sum making class|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
@@ -106,19 +82,15 @@ LK|BLOCKED_OR_ERROR|deals|0c554097-449d-447d-bdac-08c7824134dd|Fujairah|Day Pass
 LK|NO_RESPONSE|deals|0dbaf302-570c-42a1-be1b-9b0f3a7098b8|Abu Dhabi|Brunch: Garage|https://www.garageabudhabi.com/big|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|0ebbaa76-b0bc-4bce-ab18-ed726bc76c1a|Dubai|Once Upon a Brunch|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|403
 LK|BLOCKED_OR_ERROR|deals|0fdf9af8-fbbe-4f32-b526-b3675dce4703|Abu Dhabi|Brunch: Crust|https://www.fourseasons.com/abudhabi/dining/restaurants/crust/|403
-LK|NOT_FOUND|deals|0feaff62-2346-4396-8f6b-49c5be57ad50|Dubai|Saturday Night Brunch|https://distillerydubai.com/event/saturday-night-brunch/|404
 LK|BLOCKED_OR_ERROR|deals|120171e5-a0ab-4d9e-8813-c5a949860bf3|Dubai|Dim Sum Brunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
-LK|EMPTY_PAGE|deals|14291540-8df5-4984-8c7b-347592b4b620|Abu Dhabi|Ladies' Night at Pacifico Tiki|https://www.pacificotiki.com/currentpromotions/hola-cuba---ladies-night|243
-LK|NOT_FOUND|deals|161710e7-194c-414a-b232-9034434c1d19|Dubai|Fi'lia Business Lunch|https://slshotels.com/dubai/restaurants-and-bars/filia-dubai/|404
+LK|EMPTY_PAGE|deals|14291540-8df5-4984-8c7b-347592b4b620|Abu Dhabi|Ladies' Night at Pacifico Tiki|https://www.pacificotiki.com/currentpromotions/hola-cuba---ladies-night|253
 LK|BLOCKED_OR_ERROR|deals|16458e2c-c634-474c-91bf-415775a72e94|Abu Dhabi|International buffet: Sofra bld|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/theme-nights-at-sofra/|403
 LK|BLOCKED_OR_ERROR|deals|170724c0-4f2f-475c-acba-10ab8bd0a707|Abu Dhabi|Ladies' Day at The Lean|https://www.hyatt.com/andaz/abdcc-andaz-capital-gate-abu-dhabi|403
 LK|BLOCKED_OR_ERROR|deals|177b3e93-287c-4f24-872c-8f45c83179f5|Fujairah|Day Pass at Palace Beach Resort Fujairah|https://www.addresshotels.com/en/offers/day-pass-at-palace-beach-resort-fujairah-2/|403
 LK|BLOCKED_OR_ERROR|deals|17b630e5-e956-4dca-8236-86dfe13cee71|Dubai|Daily Happy Hours|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/ikandy-ultralounge-experiences/|403
 LK|NO_RESPONSE|deals|1c930a1d-3d3a-4914-b714-be108fc3b14b|Abu Dhabi|Ladies' Night at W Lounge|https://www.marriott.com/en-us/hotels/auhwh-w-abu-dhabi-yas-island/dining/dining-at-w-abu-dhabi/promotions-w-abu-dhabi/|ConnectionError
-LK|NO_RESPONSE|deals|1d097091-a947-4520-9265-0c2e4a5279c0|Abu Dhabi|Paella Tuesday|https://cafedelmarabudhabi.com/restaurant/|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|1d6b1174-2ffe-4436-bbd3-c4400089cce2|Abu Dhabi|Irish Sunday Roast|https://mabuckleys.com/|403
 LK|BLOCKED_OR_ERROR|deals|22d1bb2a-f295-49aa-a407-1664cfb276d1|Dubai|Brunch & Stay|https://www.radissonhotels.com/en-us/hotel-deals/staycation-uae|403
-LK|NO_RESPONSE|deals|241514ce-c6fb-4167-82fc-93b30a275a24|Abu Dhabi|Entry & Day Pass (Fri, Sat & Sun)|https://cafedelmarabudhabi.com/beachclub/|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|2a192a5e-92f5-4752-bb27-d0e4f6e38d12|Dubai|Friday Brunch in Mina Brasserie|https://www.fourseasons.com/dubaijb/dining/brunch/|403
 LK|NO_RESPONSE|deals|2a8855bd-892e-4d46-888f-59118bcbcc60|Al Ain|Happy Hours at Boat House|https://tradervicsalain.com/offers-promotions/|ConnectionError
 LK|BLOCKED_OR_ERROR|deals|2ac0a44f-8685-42a7-856d-f5f3f80afc34|Abu Dhabi|Brunch: Fado|https://fadoirishpub.com/abu-dhabi/|403
@@ -135,7 +107,7 @@ LK|BLOCKED_OR_ERROR|deals|47b68fdb-2737-407a-a91c-cde445e41e23|Dubai|Overtime �
 LK|BLOCKED_OR_ERROR|deals|485e17ea-9b1d-418c-a9a1-48fd93bcd13a|Abu Dhabi|Happy hour: Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|403
 LK|BLOCKED_OR_ERROR|deals|4b5eec81-1cba-4479-9c09-ba24f20e6945|Sharjah|Pool & Beach Day Pass|https://marriott.com/hotels/hotel-deals/shjsi-sheraton-sharjah-beach-resort-and-spa/|403
 LK|NO_RESPONSE|deals|4c29a291-6dd6-4b21-bc8c-c65f1df94c67|Ajman|Seafood Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
-LK|BLOCKED_OR_ERROR|deals|4cf546cd-3a17-4442-910c-bc1ac0db0007|Dubai|City Brunch|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|NO_RESPONSE|deals|4cf546cd-3a17-4442-910c-bc1ac0db0007|Dubai|City Brunch|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
 LK|BLOCKED_OR_ERROR|deals|4ed0dec3-0799-41b0-8a3a-5c0a19bac27c|Abu Dhabi|Breakfast on Abra|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/abra-dining-experiences/|403
 LK|BLOCKED_OR_ERROR|deals|5529d565-3fd7-4c96-9f78-9d659d9a11ad|Dubai|Deep South Social Brunch|https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-waterfront/whats-on|403
 LK|NO_RESPONSE|deals|552db673-a830-4109-8b22-4da8615224ab|Ras Al Khaimah|Brunch & Nar|https://icrasalkhaimah.com/en/offers/dining/|ConnectionError
@@ -143,8 +115,8 @@ LK|BLOCKED_OR_ERROR|deals|55f0d0cf-3597-4a9f-84d2-f447e610fed2|Dubai|Drunch at M
 LK|NO_RESPONSE|deals|58ffabbc-a8fa-4c06-b99c-e962d969c848|Ajman|Saturday Brunch at Cafe Naseem|https://www.hotelajman.com/offers/brunch-in-the-gardens-of-cafe-naseem|ConnectionError
 LK|BLOCKED_OR_ERROR|deals|63764150-5349-42cb-90bb-e33b86beeb5a|Dubai|Ladies Night|https://amoo.ae/en/offers/ladies-night|403
 LK|BLOCKED_OR_ERROR|deals|643cb4a2-611f-4bcc-8ccc-a18caf77c8fb|Abu Dhabi|Business Lunch|https://www.fourseasons.com/abudhabi/dining/restaurants/cafe_milano/|403
-LK|BLOCKED_OR_ERROR|deals|648ef520-b7d2-4b94-a662-b8a25e4be06a|Dubai|Themed Nights - Pan Asian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
-LK|BLOCKED_OR_ERROR|deals|66b82941-e9c1-480c-adab-a243b3956a18|Abu Dhabi|The Overlook Wine & Charcuterie Soirée|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/dining/|403
+LK|NO_RESPONSE|deals|648ef520-b7d2-4b94-a662-b8a25e4be06a|Dubai|Themed Nights - Pan Asian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
+LK|NO_RESPONSE|deals|66b82941-e9c1-480c-adab-a243b3956a18|Abu Dhabi|The Overlook Wine & Charcuterie Soirée|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/dining/|ReadTimeout
 LK|BLOCKED_OR_ERROR|deals|68d761d3-9826-4a7d-b340-db664476bd22|Dubai|SHIO Sunday Lunch at Sea Fu|https://www.fourseasons.com/dubaijb/dining/restaurants/sea_fu/|403
 LK|BLOCKED_OR_ERROR|deals|725afc00-4b40-4971-970b-05fcebb4651d|Dubai|Business Lunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
 LK|BLOCKED_OR_ERROR|deals|73f8a2ea-8c25-41d4-8258-8931780ad278|Al Ain|Flavours Sea and Meat Night|https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-al-ain/dining/flavours|403
@@ -158,12 +130,13 @@ LK|EMPTY_PAGE|deals|80899fc7-fb3c-4d67-b255-36346a654402|Abu Dhabi|Ladies' Night
 LK|BLOCKED_OR_ERROR|deals|837c7b02-4c95-44b0-bfd4-97e993443685|Abu Dhabi|Brunch: Hakkasan|https://hakkasan.com/stories/abu-dhabi-night-brunch/|522
 LK|BLOCKED_OR_ERROR|deals|866e2926-f22f-4b9a-9877-3cbd2e30aafe|Dubai|Ladies' Night at McGettigan's Factory|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/dining/mcgettigansfactory-thepalm/|403
 LK|BLOCKED_OR_ERROR|deals|87f78776-fa49-4b1e-88b4-3b486c4d16a1|Dubai|Redeemable Pool & Beach Day Pass – Taj Exotica The Palm|https://giftvouchers.tajexoticapalmdubai.com/products/60849/redeemable-pool-beach-day-pass|429
-LK|BLOCKED_OR_ERROR|deals|88321a49-0d85-4862-b6ee-27821dcad8a2|Dubai|Themed Nights - BBQ Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|NO_RESPONSE|deals|88321a49-0d85-4862-b6ee-27821dcad8a2|Dubai|Themed Nights - BBQ Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
 LK|BLOCKED_OR_ERROR|deals|88332e8f-1ed6-45ba-b7b2-8d0330af732c|Ras Al Khaimah|Tipsy Tempura Night Brunch|https://www.hilton.com/en/hotels/rktmidi-doubletree-resort-and-spa-marjan-island/|403
 LK|BLOCKED_OR_ERROR|deals|89e7cc49-ef71-467b-a427-bde159bee99f|Dubai|Steak and Grape|https://www.radissonhotels.com/en-us/hotels/radisson-dubai-damac-hills/dining/issei-skybar-restaurant|403
 LK|NO_RESPONSE|deals|8d0dc0a1-e975-42c2-991b-2959a468c0f0|Al Ain|Adventure Pass|https://alainadventure.com/|ConnectionError
 LK|NO_RESPONSE|deals|8e484e19-6937-4084-94a2-7e6777894d10|Al Ain|Eco Lodge Private Camp Staycation|https://alainadventure.com/eco-lodges/|ConnectionError
 LK|EMPTY_PAGE|deals|9117a1eb-a823-468e-a2d5-20c10129cd7a|Abu Dhabi|Early Bird Offer|https://www.kaibeachsaadiyat.com/?lang=en|9
+LK|BLOCKED_OR_ERROR|deals|9153d44e-cb8a-452c-9e1c-f0dadb885c8b|Abu Dhabi|Saturday Ladies' Night|https://www.atlon.ae/|406
 LK|NO_RESPONSE|deals|92156f19-f8dc-42fa-b670-f022228e479f|Ajman|Arabic Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
 LK|EMPTY_PAGE|deals|9247677c-9da8-4f7b-b6bb-0f998d914565|Abu Dhabi|Daycation Fridays|https://www.kaibeachsaadiyat.com/kai-offers?lang=en|9
 LK|BLOCKED_OR_ERROR|deals|a012a140-87d1-4905-8aa3-ada770b178b6|Abu Dhabi|Day pass: Grand Hyatt Abu Dhabi|https://www.hyatt.com/grand-hyatt/en-US/auhgh-grand-hyatt-abu-dhabi-hotel-and-residences|403
@@ -173,37 +146,34 @@ LK|NO_RESPONSE|deals|a2b6f881-9b5b-47c0-af17-5ecc3b05e9e4|Dubai|The Saffron Brun
 LK|BLOCKED_OR_ERROR|deals|a7e8bc1a-f8f8-4e8c-b4ed-23071cc6bf50|Abu Dhabi|L'Italia In Tavola|https://www.fourseasons.com/abudhabi/dining/restaurants/cafe_milano/|403
 LK|EMPTY_PAGE|deals|a83dd95a-2a71-48f9-80a8-4521fd54ade9|Dubai|Ladies Night at Del Mar|https://www.delmardubai.com/whats-on/|0
 LK|BLOCKED_OR_ERROR|deals|b24caa82-7edf-41a8-94d4-471afbaba25d|Dubai|Serpenti Beach Club day pass – weekends|https://www.bulgarihotels.com/en_US/dubai/the-resort/serpenti-beach-club|403
-LK|NO_MATCH|deals|b39976a2-9b8b-42c4-b68d-6776ba6a1a49|Dubai|Level 47 Happy Hour|https://www.carltondowntown.com/|title words ['level'] venue words ['level'] not on page
 LK|BLOCKED_OR_ERROR|deals|b5657f6c-27cc-4331-87af-64ae222ca095|Abu Dhabi|Day pass: Conrad Abu Dhabi Etihad Towers|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|403
 LK|NO_RESPONSE|deals|b61d0ff7-5e1e-45c7-b4eb-20eb59c4976b|Ajman|Asian Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
 LK|EMPTY_PAGE|deals|b7b64cd6-4042-47dc-a7de-e0bc79b6aef8|Abu Dhabi|Family Day Pass Offer|https://www.kaibeachsaadiyat.com/?lang=en|9
 LK|BLOCKED_OR_ERROR|deals|bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5|Ras Al Khaimah|Business Lunch at Socials|https://www.socialsrak.com/|403
 LK|EMPTY_PAGE|deals|bcbc7baf-92e9-4670-aead-246564fb5dc2|Abu Dhabi|Ladies' Night at Fahid Beach Club|https://www.fahidbeachclub.ae/|22
-LK|BLOCKED_OR_ERROR|deals|be01a9df-5244-4a2a-891c-df724bb716cc|Dubai|Themed Nights - Seafood Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|NO_RESPONSE|deals|be01a9df-5244-4a2a-891c-df724bb716cc|Dubai|Themed Nights - Seafood Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
 LK|BLOCKED_OR_ERROR|deals|c76399d7-4dcd-42ea-8438-6d26bd426296|Dubai|Sky Pool Access|https://www.ihg.com/vignettecollection/hotels/us/en/dubai/dxbma/hoteldetail/dining/dining-nuage|403
 LK|BLOCKED_OR_ERROR|deals|ced6d5fd-7a57-46b0-bd6a-4eb2cddb25b8|Dubai|Brunch on you, stay on us (Friday Brunch + room)|https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-waterfront/whats-on|403
-LK|NO_RESPONSE|deals|d1168066-3c63-42a2-b96d-545a44d67d6a|Abu Dhabi|Weekday Day Pass: Cafe del Mar|https://cafedelmarabudhabi.com/beachclub/|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|dac9b0b0-6127-4e49-9715-f68aba90195a|Dubai|Evening Brunch at Luna Sky Bar|https://www.fourseasons.com/dubaijb/dining/brunch/|403
 LK|EMPTY_PAGE|deals|dacc3390-1591-4dc4-883b-add6e18bff02|Abu Dhabi|Day pass: Al Raha Beach Resort & Spa|https://www.danathotels.com/abudhabi/alrahabeach/offers/89|0
 LK|BLOCKED_OR_ERROR|deals|de9ad05a-be0e-4fb4-bec8-9aacbd33e41c|Dubai|Unlimited Pizza and Beer|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/ikandy-ultralounge-experiences/|403
 LK|NO_RESPONSE|deals|df5fc1d0-50de-487e-9a23-f855c73e83ec|Dubai|Hola Chicas|https://canaryclub.com/vibes/|ConnectionError
 LK|BLOCKED_OR_ERROR|deals|e0829801-e509-4876-8d22-46f30a4ed571|Dubai|Themed Nights at Mezzerie|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|403
-LK|BLOCKED_OR_ERROR|deals|e7abbb6f-5ca5-4d99-9c83-7202ac0cdbbf|Dubai|Themed Nights - Arabian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|EMPTY_PAGE|deals|e3100c42-d78f-408b-973c-ad760aca68bd|Dubai|New Ladies Night|https://www.theblacksheepdubai.com/post/the-black-sheep-british-gastropub-presents-new-ladies-night-in-jlt|270
+LK|NO_RESPONSE|deals|e7abbb6f-5ca5-4d99-9c83-7202ac0cdbbf|Dubai|Themed Nights - Arabian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
 LK|BLOCKED_OR_ERROR|deals|e86b76c8-30bd-4853-91a5-39c9c778f58f|Dubai|Journey To The Orient|https://www.ihg.com/vignettecollection/hotels/us/en/dubai/dxbma/hoteldetail/dining/dining-nuage|403
 LK|BLOCKED_OR_ERROR|deals|eab26a9b-56b6-453a-bdb9-22f35f514573|Ras Al Khaimah|Sunday Roast|https://www.radissonhotels.com/en-us/hotels/radisson-resort-marjan-island/whats-on|403
-LK|BLOCKED_OR_ERROR|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|403
+LK|NO_RESPONSE|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|ReadTimeout
 LK|EMPTY_PAGE|deals|ed41f36a-ece8-4497-bd57-e9450cf1d9a3|Abu Dhabi|Ladies' Day at Fahid Beach Club|https://www.fahidbeachclub.ae/|22
 LK|BLOCKED_OR_ERROR|deals|ee6b18cb-246c-40da-b536-bc322396f657|Dubai|Weekend Lazy Breakfast & Pool Access|https://www.radissonhotels.com/en-us/hotels/park-inn-dubai-motor-city/dining/live-inn-room|403
-LK|BLOCKED_OR_ERROR|deals|f0ffdefa-be6e-4c55-b1c7-bbb9f527dc04|Abu Dhabi|Ladies' Night at Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|403
+LK|NO_RESPONSE|deals|f0ffdefa-be6e-4c55-b1c7-bbb9f527dc04|Abu Dhabi|Ladies' Night at Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|ReadTimeout
 LK|NO_RESPONSE|deals|f2655389-0f40-43b2-bc14-9af02525ce45|Dubai|Cheeky Doubles|https://canaryclub.com/vibes/|ConnectionError
 LK|EMPTY_PAGE|deals|f3305766-4d13-4d83-a8b8-4732ec56389c|Abu Dhabi|Day pass: Kai Beach|https://www.kaibeachsaadiyat.com/offers|9
-LK|NO_RESPONSE|deals|f476a5b0-4ade-4ba5-9170-2c65d29e60c0|Abu Dhabi|Ladies' Night at Murphy's Sports Bar|https://alghazalgolfclub.ae/leisure/murphys-sports-bar/|ReadTimeout
-LK|NOT_FOUND|deals|f680130f-0b92-4d65-933c-91a7e6ad786d|Abu Dhabi|Ladies' Night at Jazz Bar|https://jazzbar.ae/fridays-with-david-and-the-band/|404
 LK|BLOCKED_OR_ERROR|deals|f9b6c5ce-33ba-4c93-ab9b-5f9f92bfe26b|Ras Al Khaimah|Karma Session – Live Grill & Live Sushi|https://www.hilton.com/en/hotels/rktmahx-hampton-marjan-island/dining/|403
 LK|BLOCKED_OR_ERROR|deals|fc21a8a0-ad09-4ceb-9389-31bd5f4e99ee|Abu Dhabi|Surf and Turf Night: Sofra bld|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/theme-nights-at-sofra/|403
 LK|BLOCKED_OR_ERROR|deals|fe8e3153-3d6c-47bc-81a9-a7a2ca1150d6|Dubai|Night Brunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
-LK|BLOCKED_OR_ERROR|deals|feb53f4e-2096-4bd8-a648-35b020c8aa0f|Dubai|Pool & Beach Day Pass – Hilton Dubai Jumeirah|https://www.hilton.com/en/hotels/dxbjbhi-hilton-dubai-jumeirah/dining/wavebreaker|403
-LK|BLOCKED_OR_ERROR|deals|ff8865df-379f-4c26-b6b6-db41135ae045|Abu Dhabi|Day pass: Hilton Abu Dhabi Yas Island|https://www.hilton.com/en/hotels/auhyihi-hilton-abu-dhabi-yas-island/things-to-do/|403
+LK|NO_RESPONSE|deals|feb53f4e-2096-4bd8-a648-35b020c8aa0f|Dubai|Pool & Beach Day Pass – Hilton Dubai Jumeirah|https://www.hilton.com/en/hotels/dxbjbhi-hilton-dubai-jumeirah/dining/wavebreaker|ReadTimeout
+LK|NO_RESPONSE|deals|ff8865df-379f-4c26-b6b6-db41135ae045|Abu Dhabi|Day pass: Hilton Abu Dhabi Yas Island|https://www.hilton.com/en/hotels/auhyihi-hilton-abu-dhabi-yas-island/things-to-do/|ReadTimeout
 LK|NO_RESPONSE|places|00094ba9-3913-4671-8c6e-f189b9680b83|Fujairah|Al Bidya Mosque|https://tourism.fujairah.ae/destinations/al-bidya-mosque|ConnectionError
 LK|BLOCKED_OR_ERROR|places|025ebe0a-f446-4c70-9b48-b6cda9281ee0|Dubai|Dubai Ice Rink|https://www.dubaiicerink.com/|403
 LK|NO_RESPONSE|places|0565de41-a83d-4569-9be0-5c193a44e867|Dubai|Aquaventure Waterpark|https://www.atlantis.com/dubai/aquaventure|ReadTimeout
@@ -231,7 +201,7 @@ LK|NO_RESPONSE|places|423f893a-426f-45fa-9589-bbc5f3c8be21|Umm Al Quwain|Umm Al 
 LK|BLOCKED_OR_ERROR|places|440018e3-39f3-4a10-833b-b163332cd093|Abu Dhabi|Pixoul Gaming|https://pixoulgaming.com/|503
 LK|BLOCKED_OR_ERROR|places|46b5f442-c366-4bc2-9bfd-fa431301859e|Dubai|Safa Park|https://www.visitdubai.com/en/places-to-visit/safa-park|403
 LK|BLOCKED_OR_ERROR|places|490a6521-082a-4914-a07e-50bece34890f|Dubai|Hatta Dam|https://www.visitdubai.com/en/hatta|403
-LK|BLOCKED_OR_ERROR|places|4e72a832-7977-4ac5-bf22-c2d352033660|Abu Dhabi|Etihad Towers Observation Deck|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/observation-deck-at-300/|403
+LK|NO_RESPONSE|places|4e72a832-7977-4ac5-bf22-c2d352033660|Abu Dhabi|Etihad Towers Observation Deck|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/observation-deck-at-300/|ReadTimeout
 LK|NO_RESPONSE|places|55dd86da-2fb2-48b7-9141-b63e35145d8f|Dubai|Ski Dubai|https://www.skidxb.com/|ReadTimeout
 LK|BLOCKED_OR_ERROR|places|583aa87f-98d3-447b-b5f2-cb738796bbe6|Dubai|Sunset Beach|https://www.visitdubai.com/en/places-to-visit/sunset-beach|403
 LK|BLOCKED_OR_ERROR|places|58999e62-eda0-41cb-9903-216f41cdec90|Abu Dhabi|Louvre Abu Dhabi|https://www.louvreabudhabi.ae|403
@@ -259,7 +229,6 @@ LK|BLOCKED_OR_ERROR|places|8a46d8f0-4864-49e1-a706-a21dc9c87b11|Dubai|The Dubai 
 LK|EMPTY_PAGE|places|8dd0249b-1766-4a51-8bc1-2aeb7d747541|Abu Dhabi|Abrahamic Family House|https://www.abrahamicfamilyhouse.ae/|0
 LK|NO_RESPONSE|places|8f9d6d1c-82fb-434e-8665-291eefc4bec3|Al Ain|Al Ain Adventure|https://alainadventure.com/|ConnectionError
 LK|BLOCKED_OR_ERROR|places|960a8f9a-ee13-47c3-adea-eefc99baab78|Abu Dhabi|Zayed National Museum|https://zayednationalmuseum.ae|403
-LK|NO_RESPONSE|places|a24b0d17-ddc8-47fb-804b-17d12700c576|Dubai|Al Marmoom Camel Racetrack|https://www.dubaicrc.ae|ConnectTimeout
 LK|EMPTY_PAGE|places|a2e16499-76f5-4588-b3a9-fe6871204a24|Dubai|Splash 'n' Party|https://www.splashnparty.ae/|202
 LK|NO_RESPONSE|places|a3762159-c158-4d2b-a17c-490bff079547|Fujairah|Sheikh Zayed Mosque Fujairah|https://tourism.fujairah.ae/destinations/sheikh-zayed-mosque|ConnectionError
 LK|BLOCKED_OR_ERROR|places|a537fdbd-89b6-48e3-9911-0bc83c41fc5b|Dubai|Zabeel Park|https://www.visitdubai.com/en/places-to-visit/zabeel-park|403
@@ -269,7 +238,6 @@ LK|BLOCKED_OR_ERROR|places|aa4b050c-3877-4f8c-abdc-84095aac8b78|Dubai|Burj Khali
 LK|BLOCKED_OR_ERROR|places|ac1856e5-7475-4c1f-9493-732e4358ce07|Dubai|La Mer|https://meraas.com/destinations/la-mer|403
 LK|BLOCKED_OR_ERROR|places|af6a20cd-bb08-432f-ae0e-9ade4bc49454|Dubai|Abra Creek Crossing|https://www.visitdubai.com/en/places-to-visit/abra-creek-crossing|403
 LK|BLOCKED_OR_ERROR|places|b237a4b4-a601-4275-a66b-17e24414211d|Dubai|Love Lake|https://www.visitdubai.com/en/places-to-visit/love-lake-dubai|403
-LK|BLOCKED_OR_ERROR|places|b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f|Fujairah|Fujairah Adventure Park|https://fujairah.platinumlist.net/event-tickets/fujairah-adventure-park|waiting room
 LK|NO_RESPONSE|places|b3023289-6f64-4bac-9369-524d77c55a27|Fujairah|Al Aqah Beach|https://tourism.fujairah.ae/destinations/al-aqah-beach|ConnectionError
 LK|BLOCKED_OR_ERROR|places|b3a6f04a-1267-4187-8401-00002a662170|Dubai|Al Fahidi Historical Neighbourhood|https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood|403
 LK|NO_RESPONSE|places|b44d2556-f995-4188-8b41-d6475f56ac85|Fujairah|Fujairah Heritage Village|https://tourism.fujairah.ae/destinations/heritage-village-museum|ConnectionError
@@ -284,7 +252,7 @@ LK|BLOCKED_OR_ERROR|places|cc900674-70b0-471f-a795-16487ce64709|Sharjah|Sharjah 
 LK|NO_RESPONSE|places|cd8d82ab-2a05-432b-9ad9-8ceb32d0e21f|Abu Dhabi|The Founder's Memorial|https://www.thefoundersmemorial.ae/en/visitors-guide|ConnectTimeout
 LK|BLOCKED_OR_ERROR|places|cdc7e56e-357d-4969-9a77-cc9466ffc1a2|Dubai|Al Barsha Pond Park|https://www.visitdubai.com/en/places-to-visit/al-barsha-pond-park|403
 LK|BLOCKED_OR_ERROR|places|cf59e64c-f665-4f90-9885-2dfc466159a5|Dubai|MOTIONGATE Dubai|https://www.dubaiparksandresorts.com/en/motiongatetm-dubai|403
-LK|NO_RESPONSE|places|cfc63a0e-28a8-46f9-b61c-373349c7fa2c|Dubai|Real Madrid World|https://www.realmadridworld.ae/|SSLError
+LK|NO_RESPONSE|places|cfc63a0e-28a8-46f9-b61c-373349c7fa2c|Dubai|Real Madrid World|https://www.realmadridworld.ae/|ConnectionError
 LK|NO_RESPONSE|places|d1014fc1-12fc-4f5b-96bb-6820697ce23d|Dubai|Kefi Books, Board Games & Coffee|https://www.kefi.ae|ConnectionError
 LK|BLOCKED_OR_ERROR|places|d1192884-64d2-485c-bfe0-3dda198924b6|Dubai|Ras Al Khor Wildlife Sanctuary|https://www.visitdubai.com/en/places-to-visit/ras-al-khor-wildlife-sanctuary|403
 LK|EMPTY_PAGE|places|d857f915-42e2-46c3-b375-58dad45954a4|Abu Dhabi|Adventure Zone|https://adventurezone.ae/booking/product-category/the-dalma-mall/|198
@@ -294,6 +262,7 @@ LK|NO_MATCH|places|dd164f53-99a8-4110-a02d-b8223dd5b9f5|Abu Dhabi|Funworks|https
 LK|BLOCKED_OR_ERROR|places|de1043d3-3289-427a-ba82-320a33ca7749|Abu Dhabi|Natural History Museum Abu Dhabi|https://www.nhmad.ae/en/visit-us|403
 LK|NO_RESPONSE|places|df83436b-c3ca-4952-a105-75f2ca95579d|Dubai|Souk Al Bahar|https://www.soukalbahar.ae/|ConnectTimeout
 LK|EMPTY_PAGE|places|e120652b-48f9-450f-852e-6402f538c80e|Dubai|Kyma Beach|https://kymabeach.com/|153
+LK|NO_MATCH|places|e3557f26-9555-4308-8e86-d268b1b0f68f|Umm Al Quwain|Stray Dogs Center UAQ|https://www.straydogscenteruae.com/|title words ['stray', 'dogs', 'center', 'uaq'] venue words [] not on page
 LK|BLOCKED_OR_ERROR|places|e4c3816a-f278-4aad-915c-a5bb0ff762b7|Abu Dhabi|Orange Wheels|https://orangewheels.com/en/contact|403
 LK|BLOCKED_OR_ERROR|places|e7830f2b-65d3-482f-b7cc-062f90da3c4f|Dubai|Dubai Aquarium & Underwater Zoo|https://www.thedubaiaquarium.com/|403
 LK|NO_RESPONSE|places|e8554278-d060-48ef-bad8-49d5188f02b9|Dubai|Mohammed Bin Rashid Library|https://www.mbrl.ae/|ConnectTimeout
@@ -302,12 +271,13 @@ LK|NO_RESPONSE|places|edd558ef-711a-4c49-a8d1-bfb234930711|Dubai|The Lost World 
 LK|BLOCKED_OR_ERROR|places|ee6fe91c-9cf0-4062-96b4-5bc9df5cfc70|Dubai|Ain Dubai|https://www.aindubai.com/en|403
 LK|NO_RESPONSE|places|f2f8661e-e422-40ba-954c-ee6696014361|Dubai|Al Shindagha Museum|https://alshindagha.dubaiculture.gov.ae/|SSLError
 LK|NO_RESPONSE|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|https://www.funcity.ae/|TooManyRedirects
-LA|BLOCKED_OR_ERROR=179 EMPTY_PAGE=56 NOT_FOUND=4 NO_MATCH=3 NO_RESPONSE=60
-LT|SUMMARY|linków 1992|poprawionych 0
+LA|BLOCKED_OR_ERROR=145 EMPTY_PAGE=57 NO_MATCH=3 NO_RESPONSE=66
+LT|SUMMARY|linków 1984|poprawionych 0
 DUP|ERR|ValueError
-DUP|D1|Dubai|2026-12-12..2026-12-12  Vagabond featuring Josh Baker @Surf Club Dubai #4200bb1d-f3fa-412e-b620-9dcf3011a720 <> 2026-12-12..2026-12-12 18:00:00 Josh Baker at Surf Club Dubai @Surf Club Dubai #b03aab80-1033-4d9b-80f4-3986193517c4
-DUP|ERR|JSONDecodeError
-DUP|SUMMARY|candidates 739|new judged 87|duplicates 13
+DUP|D1|Dubai|2026-12-12..2026-12-12 19:30:00 The Hope Run 2026 @Creek Park (Gate 4), Duba #5c34b3d1-93da-44fa-841c-6ae604d46883 <> 2026-12-12..2026-12-12 19:30:00 The Hope Run (2nd Edition) @Creek Park, RaceME #e30a5038-e4a0-43b7-b59b-8ff1aa804c51
+DUP|D1|Dubai|2026-12-19..2026-12-20 23:30:00 Vini Vici at Troy @Troy, Ramee Dream Hotel,  #0d08f18b-da68-460c-9425-3293df93e2c0 <> 2026-12-19..2026-12-19 23:30:00 Vini Vici at Troy @Troy #e3a4b217-457a-4708-b4fc-fcc2b6ee9fca
+DUP|D2|Ras Al Khaimah|staycation|Hotel Stay with Waterpark Access - Room with Break [None] #038a2c0b-6cd1-4246-acd2-1156badb0f6a <> Hotel Stay with Waterpark Access - Room with Break [None] #6d667bf4-1bcd-48f3-bf08-288ebe389f70 @Ras Al Khaimah Hotel
+DUP|SUMMARY|candidates 754|new judged 55|duplicates 16
 QF|LONG|events|ec2c45a7-effa-467c-83bc-039a107795f7|Dubai|Playscape: I Dreamt of a City Everyone Calls Home|2023-11-25 .. 2027-05-31
 QF|DONE
-POP|211 wpisów
+POP|281 wpisów
