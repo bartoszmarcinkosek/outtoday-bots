@@ -829,7 +829,8 @@ function Main({ fresh }: { fresh: boolean }) {
             </ScrollView>
           </View>
           {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
-          {bars && <View style={styles.toolbar}>
+          {/* 5.12: przewijany w bok – na Androidzie (szersza czcionka, doszedł przycisk Map) Kids wypadał poza ekran */}
+          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={styles.toolbar}>
             <Pressable onPress={openFilters} accessibilityRole="button" style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
@@ -855,9 +856,8 @@ function Main({ fresh }: { fresh: boolean }) {
               <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={16} color={colors.text} />
               <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>
             </Pressable>}
-            <View style={{ flex: 1 }} />
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
-          </View>}
+          </ScrollView>}
           {cats[tab].length > 0 && (
             <Text style={styles.activeCat}>Showing: {cats[tab].map((k) => labelFor(tab, k).label).join(', ')}</Text>
           )}
@@ -1426,7 +1426,7 @@ const styles = StyleSheet.create({
   toolbar: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 6 },
   tool: {
     flexDirection: 'row', alignItems: 'center', backgroundColor: colors.chip, borderColor: colors.border, borderWidth: 1,
-    borderRadius: 16, paddingHorizontal: 11, paddingVertical: 6, marginRight: 8,
+    borderRadius: 16, paddingHorizontal: 10, paddingVertical: 6, marginRight: 7,
   },
   toolOn: { backgroundColor: colors.primary, borderColor: colors.primary },
   toolText: { color: colors.text, fontSize: 13, marginLeft: 5 },
