@@ -1925,7 +1925,8 @@ const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
 // 3.12 (Bartosz): kafelki kategorii na ekranie głównym – stałe, wybrane ręcznie zdjęcia (nie zdjęcie przypadkowego wydarzenia)
 const TILE_PHOTO: Record<string, string> = {
   sport: 'running-3', festivals: 'festivals-1', music: 'concert-6', culture: 'culture-2', food: 'food-1', nightlife: 'nightlife-3',
-  family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki) classes: 'workshop-80', community: 'community-3', markets: 'market-2',
+  family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki)
+  classes: 'workshop-80', community: 'community-3', markets: 'market-2', market: 'market-2',  // 5.12: wcześniej były w komentarzu (nie działały)
 };
 export function tilePhoto(catKey: string, taken: Set<number>): number | null {
   const nm = TILE_PHOTO[catKey];

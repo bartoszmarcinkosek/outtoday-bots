@@ -33,6 +33,8 @@ today = dt.datetime.now(dt.timezone(dt.timedelta(hours=4))).date().isoformat()
 # ---- reguły zdjęć z app/src/photos.ts (jedno źródło prawdy z apką)
 ts = open(os.path.join(ROOT, "app/src/photos.ts"), encoding="utf-8").read()
 lm_block = ts[ts.index("const LANDMARKS"):ts.index("const RULES")]
+_tb = ts[ts.index("const TILE_PHOTO"):ts.index("export function tilePhoto")]
+TILE = dict(re.findall(r"(\w+): '([\w-]+)'", re.sub(r"//[^\n]*", "", _tb)))
 rules_block = ts[ts.index("const RULES"):ts.index("const CAT")]
 cat_block = ts[ts.index("const CAT"):ts.index("const CITY_SUFFIX")]
 pat = re.compile(r"\[/(.+?)/i, '(\w+)'\]")
@@ -414,14 +416,15 @@ HOME_CSS = """
   .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .rw b { -webkit-line-clamp:1 !important; }
   .col { flex:none; width:300px; scroll-snap-align:start; }
-  .rw { display:flex; align-items:center; gap:12px; margin:0 0 12px; color:#EAF1FF; text-decoration:none; }
-  .rw img, .rw .noimg { flex:none; width:96px; height:96px; border-radius:14px; object-fit:cover; background:#1B2D4F; }
+  .rw { display:flex; align-items:center; gap:12px; margin:0 0 12px; padding:8px; height:112px; box-sizing:border-box; border-radius:16px; background:var(--c,#1B2D4F); color:#FFFFFF; text-decoration:none; }
+  .rw b { color:#FFFFFF; } .rw small { color:var(--s,#C9D6EE) !important; } .rw .acc { color:#FFFFFF !important; }
+  .rw img, .rw .noimg { flex:none; width:96px; height:96px; border-radius:12px; object-fit:cover; background:#1B2D4F; }
   .rw .noimg { font-size:34px; }
   .rw span { min-width:0; } .rw b { display:block; font-size:16px; font-weight:700; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-  .tile { flex:none; width:clamp(104px, calc((100vw - 32px - 42px) / 3.5), 150px); box-sizing:border-box; background:#1B2D4F; border-radius:16px; padding:8px; text-align:center; color:#EAF1FF; text-decoration:none; scroll-snap-align:start; }
-  .tile img, .tile .noimg { width:100%; height:auto; aspect-ratio:1; border-radius:12px; object-fit:cover; display:block; }
+  .tile { flex:none; width:max(104px, calc((100cqw - 32px - 42px) / 3.5)); box-sizing:border-box; background:var(--c,#1B2D4F); border-radius:16px; padding:8px; text-align:center; color:#EAF1FF; text-decoration:none; scroll-snap-align:start; }
+  .tile img, .tile .noimg { width:100%; height:auto; aspect-ratio:4 / 3; border-radius:12px; object-fit:cover; display:block; }
   .tile .noimg { font-size:40px; }
-  .tile b { display:block; font-size:14px; margin-top:8px; }
+  .tile b { display:block; font-size:15px; margin-top:8px; color:#FFFFFF; }
   .noimg { display:flex; align-items:center; justify-content:center; }
   .bar { position:sticky; bottom:12px; margin:28px auto 0; max-width:520px; display:flex; justify-content:space-around; background:rgba(30,40,70,.86);
          backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:28px; padding:8px 6px; }
@@ -477,7 +480,7 @@ def row_card(x, kind="event"):
     else:
         sub = x.get("venue") or ""  # 5.12 Bartosz: za dużo tekstu – tylko miejsce i krótka cena
         acc = f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")) or t["label"])}</span>'
-    return f'<a class="rw" href="e/{kind}-{x["id"]}.html">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
+    return f'<a class="rw" {style_vars(cat)} href="e/{kind}-{x["id"]}.html">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
 
 
 def head_of(title, more=""):
@@ -517,13 +520,21 @@ for city in CITIES:
     keys = sorted((k for k in by if k and len(by[k]) >= 2), key=lambda k: -len(by[k]))[:10]
     if len(keys) >= 3:
         tiles = ""
+        tile_used = set()
         for k in keys:
-            x0 = by[k][0]
-            img = photo_for("event", f"tile:{city}:{k}", x0["title"], f"{x0['title']} {x0.get('venue') or ''}", k, city, prev_img)
+            # 5.12: najpierw ogólne zdjęcie kategorii (jak w apce), potem z wydarzeń; bez powtórek i bez emotek
+            lab = theme(k)["label"]
+            img = TILE.get(k, "") + ".jpg" if TILE.get(k) and TILE[k] + ".jpg" in files and TILE[k] + ".jpg" not in tile_used else None  # jak w apce (TILE_PHOTO)
+            for j, (ttl, txt) in ([] if img else enumerate ([(lab, lab)] + [(x0["title"], f"{x0['title']} {x0.get('venue') or ''}") for x0 in sorted(by[k], key=rank)[:12]])):
+                img = photo_for("event", f"tile:{city}:{k}:{j}", ttl, txt, k, city, prev_img)
+                if img and img not in tile_used:
+                    break
+                img = None
+            tile_used.add(img)
             prev_img = img
             if img:
                 used.add(img)
-            tiles += f'<a class="tile" href="things-to-do-{slug}.html?c={e(k)}">{pic_of(img, EMO.get(k, "✨"))}<b>{e(theme(k)["label"])}</b></a>'
+            tiles += f'<a class="tile" {style_vars(k)} href="things-to-do-{slug}.html?c={e(k)}">{pic_of(img, EMO.get(k, "✨"))}<b>{e(theme(k)["label"])}</b></a>'
         body += f'<div class="sec">{head_of("Categories")}<div class="rail">{tiles}</div></div>'
     if w_list:
         body += f'<div class="sec">{head_of("This weekend", "<a href=weekend.html>See all →</a>")}<div class="rail">' + "".join(big_card(x) for x in w_list[:12]) + "</div></div>"
