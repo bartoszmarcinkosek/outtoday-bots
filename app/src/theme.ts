@@ -7,7 +7,7 @@ export const colors = {
   bg: '#16284E',
   surface: '#1E3560',
   chip: '#24406E',
-  primary: '#FFBE82',
+  primary: '#8FB4FF',  // 5.12 Bartosz: bez pomarańczowych akcentów (See all, For you, ramki)
   outline: '#8FB4FF',  // 5.12 Bartosz: obramówki nie pomarańczowe – jasnoniebieskie jak fale w logo
   text: '#EAF1FF',
   muted: '#AFC2E2',

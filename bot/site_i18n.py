@@ -245,4 +245,4 @@ def switcher(lang: str, name: str, entry: bool = False) -> str:
     return ('<nav class="langs" aria-label="Language">' + "".join(links) + "</nav>"
             "<style>.langs{display:flex;justify-content:flex-end;gap:8px;margin:0 0 10px}"
             ".langs a,.langs b{display:inline-block;padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid #4A6AA6}"
-            ".langs a{color:#B7CEFF;background:#1E3560}.langs b{color:#16284E;background:#FFBE82;border-color:#FFBE82}</style>")
+            ".langs a{color:#B7CEFF;background:#1E3560}.langs b{color:#16284E;background:#8FB4FF;border-color:#8FB4FF}</style>")

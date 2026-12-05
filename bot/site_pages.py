@@ -403,7 +403,7 @@ HOME_CSS = """
   .sec { display:block; width:100%; margin:0 0 26px; }
   .sh { display:flex; align-items:center; margin:0 0 12px; }
   .sh h3 { flex:1; margin:0; font-size:26px; font-weight:800; letter-spacing:-0.5px; color:#EAF1FF; }
-  .sh a { color:#FFBE82; text-decoration:none; font-weight:700; font-size:15px; }
+  .sh a { color:#8FB4FF; text-decoration:none; font-weight:700; font-size:15px; }
   .rail { container-type:inline-size; box-sizing:border-box; width:calc(100% + 32px); display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
   .rail::-webkit-scrollbar { display:none; }
   .big { flex:none; display:flex; flex-direction:column; width:max(240px, calc((100cqw - 32px - 42px) / 3.5)); padding-bottom:12px; background:var(--c,#24406E); border-radius:18px; overflow:hidden; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
@@ -434,7 +434,7 @@ HOME_CSS = """
          backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:28px; padding:8px 6px; }
   .bar a { flex:1; text-align:center; color:#EAF1FF; text-decoration:none; font-size:12px; font-weight:600; padding:4px 0; border-radius:20px; }
   .bar a i { display:block; font-style:normal; font-size:22px; }
-  .bar a.on { background:rgba(255,190,130,.18); color:#FFBE82; }
+  .bar a.on { background:rgba(143,179,255,.18); color:#8FB4FF; }
 """
 DOW = (td.weekday() + 1) % 7  # 0 = niedziela, jak days_of_week w bazie
 
