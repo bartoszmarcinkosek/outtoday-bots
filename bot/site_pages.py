@@ -405,7 +405,8 @@ HOME_CSS = """
   .big small { margin:2px 12px 0 !important; color:var(--s,#C9D6EE) !important; }
   .big .acc { margin:3px 12px 0; color:#FFFFFF !important; }
   .big small, .rw small { display:block; color:#9FB3D6; font-size:14px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; }
+  .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .rw b { -webkit-line-clamp:1 !important; }
   .col { flex:none; width:300px; scroll-snap-align:start; }
   .rw { display:flex; align-items:center; gap:12px; margin:0 0 12px; color:#EAF1FF; text-decoration:none; }
   .rw img, .rw .noimg { flex:none; width:96px; height:96px; border-radius:14px; object-fit:cover; background:#1B2D4F; }
@@ -450,6 +451,11 @@ def big_card(x):
             f'<b>{e(x["title"])}</b>' + (f'<span class="pr">{e(price)}</span>' if price else "") + f'<small>{e(when_of(x))}</small>{acc}</a>')
 
 
+def short_price(t):
+    t = re.split(r"\s*(?:;|\(|\s–\s|\s-\s|,\s(?=[A-Z]))", t or "")[0].strip(" ·")
+    return t if len(t) <= 34 else t[:32].rsplit(" ", 1)[0] + "…"
+
+
 def row_card(x, kind="event"):
     global prev_img
     cat = (x.get("category") if kind == "event" else x.get("deal_type")) or ""
@@ -461,10 +467,10 @@ def row_card(x, kind="event"):
     t = theme(cat)
     if kind == "event":
         sub = when_of(x)
-        acc = '<span class="acc" style="color:#7CF0C0">Free</span>' if x.get("is_free") else (f'<span class="acc" style="color:{t["accent"]}">{e(x.get("price_text") or "")}</span>' if x.get("price_text") else "")
+        acc = '<span class="acc" style="color:#7CF0C0">Free</span>' if x.get("is_free") else (f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")))}</span>' if x.get("price_text") else "")
     else:
-        sub = " · ".join(v for v in (x.get("venue"), f"{hm(x.get('start_time'))}–{hm(x.get('end_time'))}" if x.get("start_time") else "") if v)
-        acc = f'<span class="acc" style="color:{t["accent"]}">{e(x.get("price_text") or t["label"])}</span>'
+        sub = x.get("venue") or ""  # 5.12 Bartosz: za dużo tekstu – tylko miejsce i krótka cena
+        acc = f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")) or t["label"])}</span>'
     return f'<a class="rw" href="e/{kind}-{x["id"]}.html">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
 
 
