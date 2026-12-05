@@ -830,7 +830,7 @@ function Main({ fresh }: { fresh: boolean }) {
           </View>
           {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
           {/* 5.12: przewijany w bok – na Androidzie (szersza czcionka, doszedł przycisk Map) Kids wypadał poza ekran */}
-          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={[styles.toolbar, { flexGrow: 1 }]}>
+          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, flexShrink: 0, height: 40, marginBottom: 6 }} contentContainerStyle={[styles.toolbar, { flexGrow: 1, marginBottom: 0 }]}>
             <Pressable onPress={openFilters} accessibilityRole="button" style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
