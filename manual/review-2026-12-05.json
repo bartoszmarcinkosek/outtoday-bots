@@ -1,0 +1,31 @@
+{
+  "note": "Poranny przegląd 5.12.2026: odrzucone menu/produkty bez wydarzenia, wyjazd do Omanu, prezentacja akademicka, codzienny bufet i pakiety spa; 7 osobnych gonitw Jebel Ali scalone w jeden dzień wyścigów; Christmas Day at The Coterie poprawione na 25.12 (Platinumlist); drobne poprawki ceny, kategorii i miejsca.",
+  "reject_event_ids": [
+    "0fb17711-5445-439b-b1c9-72f803d3552c",
+    "8138cc7c-2b82-41ef-84d5-401e45d3a427",
+    "afac2867-0bbf-487a-9bce-aec3262f13e3",
+    "47849981-01de-4078-9836-15dbd5b38cf9",
+    "6e14f449-5bc5-4361-b8d5-ab3825b3b45a",
+    "fac1637b-0e6d-4fbd-8601-a0eec258736f",
+    "5fd6cc4e-bd81-4d67-9bff-7ecdc25aaf23",
+    "e7494b25-b0d4-4932-8ae9-f75f6aff2e16",
+    "552ed050-b0f3-44c3-83ff-72b1b43c4527",
+    "dbc95cd9-d4b7-4e21-a90a-d4fb6a832879",
+    "1843d3d0-371e-4f71-8f88-65d91ac8769d",
+    "8a37fe87-f56d-4fd0-8c50-c3a9a20bebdd",
+    "e9219ea0-1137-4ea1-8320-76d5d9a2c05c"
+  ],
+  "reject_deal_ids": [
+    "f85bcbe9-666f-4968-8994-0054c707a495",
+    "299e23b4-3f71-4442-81db-516b157410c7",
+    "ef8bdfb3-b4fd-488a-9f5c-6875e9020d29"
+  ],
+  "update_event_ids": [
+    {"id": "ee09a799-2887-4169-a1a4-89f0eaedc02d", "set": {"title": "Jebel Ali Racing – Saturday Race Day", "venue": "Jebel Ali Racecourse", "start_time": "14:00", "end_time": "17:30", "description": "An afternoon of seven thoroughbred races on the dirt track at Jebel Ali Racecourse, with the first race at 2pm and the last at 5pm. The card includes a 2-year-old stakes, a sprint series race and the Glorious Saturday Cup."}},
+    {"id": "375dd602-bd51-4d5c-b792-f135118771c2", "set": {"start_date": "2026-12-25", "end_date": "2026-12-25", "start_time": "12:00", "venue": "The Coterie, Ibn Battuta Mall", "price_text": "Adults AED 345, kids AED 125 (3-course set menu)", "price_min_aed": 125, "description": "A Christmas Day lunch at The Coterie in Ibn Battuta Mall with a three-course festive set menu, optional drinks packages and a live singer and pianist from 2pm. Santa's Grotto opens for children from noon.", "kid_friendly": true}},
+    {"id": "2d6b7b2c-6cb9-4012-8826-592d8d2f7789", "set": {"venue": "Al Wathba Park", "price_text": "Free", "is_free": true}},
+    {"id": "451a3815-cbc8-404a-8754-5a01a4ea06a6", "set": {"price_text": "AED 150", "price_min_aed": 150}},
+    {"id": "18979c80-85d5-43aa-a80d-34ddd0306cb9", "set": {"category": "music"}},
+    {"id": "e4838733-2f35-48e9-8ea1-b10f33b0bfab", "set": {"venue": "Heritage District, Ajman"}}
+  ]
+}

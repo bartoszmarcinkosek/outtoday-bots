@@ -120,3 +120,8 @@ PRICE_SAYS_FREE 602c63bc-4a49-4ebb-b6ed-3580c1787ddb  # 4.12: Meetup standard te
 PRICE_SAYS_FREE a1ccff1b-55d8-4f92-a267-e6695aa5d20f  # 4.12: Meetup standard text, venue/activity costs may apply – not free
 TIME_MISMATCH 2a62a55e-c8cc-4695-a4d0-3ad243add952  # 4.12: 15:00 parade was 2.12 only; daily celebrations from 16:00
 DATE_MISMATCH a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3  # 4.12: card for 8 Dec; 15 and 22 Dec have their own cards
+DATE_MISMATCH 266bb84f-eab3-4ab1-9658-4e29db9e7e89  # 5.12: card is the 5.12 date only; 12 and 19.12 mentioned in text on purpose
+GEO_OTHER_EMIRATE 5e2c568a-8599-461a-a81b-e5605fc7674b  # 5.12: Hatta exclave belongs to Dubai
+PRICE_SAYS_FREE 1d5ee012-a367-4a80-81fe-94972d65cfbd  # 5.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE bb75595d-fddc-4b3b-87ac-de74de98762b  # 5.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE f98b17ea-1f27-449c-a2fe-305396d03322  # 5.12: Meetup standard text, venue/activity costs may apply – not free
