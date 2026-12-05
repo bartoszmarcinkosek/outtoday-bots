@@ -378,6 +378,8 @@ def card(x: dict) -> str:
 # 5.12.2026 (Bartosz: „strona ma być jak ekran główny apki”): te same sekcje co w apce – Today (duże karty w bok),
 # Categories (kafelki ze zdjęciami), This weekend, Free today / Deals today / Last chance (kolumny po 3 wiersze), wybór miasta jak w apce.
 HOME_CSS = """
+  html, body { overflow-x:clip; }
+  section:has(> .sec) { display:block; }
   .brand { display:flex; align-items:center; gap:12px; margin:0 0 12px; }
   .brand img { width:46px; height:46px; border-radius:12px; }
   .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
@@ -388,14 +390,14 @@ HOME_CSS = """
   .city::after { content:"\\2304"; position:absolute; right:14px; top:2px; font-size:22px; color:#8FB4FF; pointer-events:none; }
   .city select { appearance:none; -webkit-appearance:none; background:none; border:0; color:#EAF1FF; font:800 22px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; }
   .city select option { color:#0D1B33; }
-  .sec { margin:0 0 26px; }
+  .sec { display:block; width:100%; margin:0 0 26px; }
   .sh { display:flex; align-items:center; margin:0 0 12px; }
   .sh h3 { flex:1; margin:0; font-size:26px; font-weight:800; letter-spacing:-0.5px; color:#EAF1FF; }
   .sh a { color:#8FB4FF; text-decoration:none; font-weight:700; font-size:15px; }
-  .rail { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
+  .rail { container-type:inline-size; box-sizing:border-box; width:calc(100% + 32px); display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
   .rail::-webkit-scrollbar { display:none; }
-  .big { flex:none; display:flex; flex-direction:column; width:240px; height:300px; background:var(--c,#1B2D4F); border-radius:18px; overflow:hidden; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
-  .big .ph { position:relative; display:block; flex:none; width:240px; height:160px; border-radius:18px 18px 0 0; overflow:hidden; background:#1B2D4F; }
+  .big { flex:none; display:flex; flex-direction:column; width:max(240px, calc((100cqw - 32px - 42px) / 3.5)); padding-bottom:12px; background:var(--c,#1B2D4F); border-radius:18px; overflow:hidden; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
+  .big .ph { position:relative; display:block; flex:none; width:100%; aspect-ratio:3 / 2; border-radius:18px 18px 0 0; overflow:hidden; background:#1B2D4F; }
   .big .ph img { width:100%; height:100%; object-fit:cover; display:block; }
   .big .ph .noimg { width:100%; height:100%; font-size:48px; background:var(--c,#1B2D4F); }
   .tag { position:absolute; top:10px; left:10px; max-width:190px; padding:4px 9px; border-radius:8px; color:#0B1020; font-size:12px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
