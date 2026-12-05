@@ -1,0 +1,228 @@
+{
+ "note": "Kontrola tresci 6.12 03:07",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "aa2f7b82-38ce-43fc-b0ff-7c530a24589d",
+   "set": {
+    "start_date": "2026-12-13"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b9d069f3-0908-4208-b7d5-25ce2e575039",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "795fab6d-a63d-43a5-9e5c-f302b98b995a",
+   "set": {
+    "description": "A relaxed Tuesday-morning session for little ones at Terra Garden, with storytelling, sensory play, creative activities and outdoor exploration, and something new each week. The ticket covers one adult and one child.",
+    "price_text": "AED 95 (one adult and one child)",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "68e5d25d-624c-4756-8a82-0828afdf739a",
+   "set": {
+    "description": "A festive winter village at Abu Dhabi Mall with Santa, a festive market and live entertainment."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8593bacb-1e88-43bd-91db-3822a900ac8b",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c4b020c-88e1-4c41-a92e-304d10f5fdc2",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "d0e3596f-ba3f-46ee-a4ac-0a2d7057ab9d",
+   "set": {
+    "price_text": "From AED 250 per person including soft beverages; AED 125 for children aged 6–12",
+    "description": "Christmas Day brunch in the gardens of Views at Le Méridien Al Aqah, with live cooking stations, fresh seafood and desserts. Children have their own buffet, a play area and a visit from Santa."
+   }
+  },
+  {
+   "table": "events",
+   "id": "89f3be4a-22ba-4cf9-8b8b-d8f0ac766f1e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1423d9d1-be67-47a2-8c16-66b135a3a33d",
+   "set": {
+    "title": "Joseph Attieh Live at City Walk",
+    "description": "Lebanese pop singer Joseph Attieh performs live at City Walk on 12 December at 8 PM. The show is part of The Season Comes Alive, a programme of live music and entertainment at City Walk every weekend until 17 January 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd7e85c9-fe1d-4024-8324-351e768557b0",
+   "set": {
+    "title": "Winter Flavours by the Beach"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f98b17ea-1f27-449c-a2fe-305396d03322",
+   "set": {
+    "price_text": "First session free",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbbb3bbf-419b-4e5f-bf90-26bdbeef04ae",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6f4c8a2-06c7-4769-8279-a0387aeb563a",
+   "set": {
+    "description": "Holiday classics from around the world performed by Firdaus Orchestra with the NAS Giocoso Singers. Doors open at 19:30 and the show starts at 20:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf83a129-a051-4b25-951b-9c9db8d24091",
+   "set": {
+    "start_date": "2025-11-26",
+    "description": "A family exhibition at Bait Al Naboodah in the Heart of Sharjah about the pearl trade, from the diver and the oyster to the pearl merchant. Children can play the part of a junior pearl merchant and try on jewellery. It marks 30 years since the museum opened and runs until the end of December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "89d693a4-bfb8-4cdb-b8f6-8b849005f8a3",
+   "set": {
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "venue": "Fujairah Beach, Al Bahar Hotel & Resort",
+    "description": "Triathlon championship on Fujairah Beach with Olympic, sprint, super sprint and junior distances. It is part of a race weekend on 12–13 December that also includes the Fujairah Tri Relay Challenge."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b11a568-c7a0-49b9-b48a-5f2eb1daa670",
+   "set": {
+    "description": "A festive Christmas Day buffet lunch at Garden by Kitchen6 for family and friends. The same buffet is also served on Christmas Eve and on Christmas Day evening, both from 6:30 PM to 11 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e3a4b217-457a-4708-b4fc-fcc2b6ee9fca",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e30a5038-e4a0-43b7-b59b-8ff1aa804c51",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d08f18b-da68-460c-9425-3293df93e2c0",
+   "set": {
+    "description": "The Israeli psytrance duo Vini Vici play a late-night set at Troy club in Business Bay. Doors open at 22:00 and the set starts at 23:30."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c34b3d1-93da-44fa-841c-6ae604d46883",
+   "set": {
+    "description": "Glow-in-the-dark charity night run by Al Jalila Foundation in support of cancer patients, with 5 km, 2.5 km and 1 km distances. The race village opens at 6 PM and the run starts at 7:30 PM. Every participant gets a medal and a glow pack."
+   }
+  },
+  {
+   "table": "events",
+   "id": "291bd64c-1b9f-4ed0-a589-56f29920ce62",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "31ca643c-c010-460a-ac0d-63d2c7be6903",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cd2c5d72-2502-4cf5-bbbc-3518a8812aea",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "10fbc772-0bb4-4c0c-83ad-1cbc795d5727",
+   "set": {
+    "start_time": "11:00",
+    "end_time": "15:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fd01ef91-4dda-4a38-aa13-6378833719df",
+   "set": {
+    "start_time": "19:00"
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "aa2f7b82-38ce-43fc-b0ff-7c530a24589d",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "795fab6d-a63d-43a5-9e5c-f302b98b995a",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "d0e3596f-ba3f-46ee-a4ac-0a2d7057ab9d",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "b6f4c8a2-06c7-4769-8279-a0387aeb563a",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "5c34b3d1-93da-44fa-841c-6ae604d46883",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "0d08f18b-da68-460c-9425-3293df93e2c0",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "9f2a3adf-eb6b-4343-9893-157cb02e0073",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "7bf067ce-c82d-4358-9276-d46627b1a2df",
+   "date": "2026-12-06"
+  },
+  {
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "date": "2026-12-06"
+  }
+ ]
+}
