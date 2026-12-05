@@ -1,0 +1,4 @@
+{
+ "note": "Bartosz 5.12: Furusiyya (ADREA) była dwa razy – kategoria family ze zdjęciem latawca. Zostaje wersja culture.",
+ "fix_ids": [{"table": "events", "id": "369687bf-e998-4302-aac6-b2702fda70f4", "set": {"status": "rejected"}}]
+}
