@@ -166,6 +166,91 @@ LABEL = {"music": "Music & Shows", "culture": "Culture & Art", "sport": "Sport &
          "lunch": "Business lunch", "dinner": "Dinner deal", "quiz": "Quiz night", "breakfast": "Breakfast", "staycation": "Staycation"}
 
 
+# 5.12.2026 (Bartosz: „strona za sucha, bliżej apki”): kolory kart kategorii z app/src/theme.ts – jedno źródło z apką
+_th = open(os.path.join(ROOT, "app/src/theme.ts"), encoding="utf-8").read()
+THEME = {}
+for _k, *_v in re.findall(r"(\w+): \{ label: '([^']*)', card: '(#[0-9A-Fa-f]{6})', title: '(#[0-9A-Fa-f]{6})', sub: '(#[0-9A-Fa-f]{6})', accent: '(#[0-9A-Fa-f]{6})' \}", _th):
+    THEME.setdefault(_k, dict(zip(("label", "card", "title", "sub", "accent"), _v)))
+TH_FALLBACK = {"label": "Other", "card": "#33425A", "title": "#EDF2F9", "sub": "#C2CEDF", "accent": "#B3C1D6"}
+EMO = {"music": "🎵", "nightlife": "🌙", "sport": "🏅", "family": "👨‍👩‍👧", "culture": "🎨", "food": "🍽️", "festivals": "🎉",
+       "community": "🤝", "classes": "🎓", "market": "🛍️", "markets": "🛍️", "nature": "🌿", "wellness": "🧘", "brunch": "🥂",
+       "happy_hour": "🍹", "ladies_night": "💃", "day_pass": "🏖️", "night_out": "🌃", "breakfast": "🥐", "lunch": "🍱", "dinner": "🍝",
+       "quiz": "❓", "staycation": "🏨"}
+APP_CSS = """
+  .brand { display:flex; align-items:center; gap:12px; margin:0 0 14px; }
+  .brand img { width:46px; height:46px; border-radius:12px; }
+  .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
+  h1 { font-size:24px; } h3 { color:#EAF1FF; font-size:18px; }
+  .tabs button { border:1.5px solid #24385C; background:#1B2D4F; padding:8px 15px; }
+  .tabs button::before { content:"\\1F4CD  "; }
+  .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
+  .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
+  .cats::-webkit-scrollbar { display:none; }
+  .cats button { flex:none; width:70px; background:none; border:0; color:#EAF1FF; font:12px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
+  .cats i { display:flex; align-items:center; justify-content:center; width:46px; height:46px; margin:0 auto 4px; border-radius:13px;
+            font-style:normal; font-size:22px; border:2px solid transparent; }
+  .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
+  .ev { align-items:center; gap:14px; padding:12px; border-radius:18px; margin:10px 0; background:var(--c,#1C3A7A); }
+  .ev img, .ev .noimg { width:63px; height:94px; border-radius:12px; }
+  .ev b { color:var(--t,#EAF1FF); font-size:17px; line-height:1.25; margin:3px 0 3px; }
+  .ev small { color:var(--s,#B7CEFF); font-size:13.5px; }
+  .pills { display:flex !important; flex-direction:row !important; flex-wrap:wrap; gap:6px; align-self:flex-start; }
+  .pill { flex:none; }
+  .pill { font-size:11px; font-weight:700; border-radius:9px; padding:1px 8px; border:1.5px solid var(--a,#A9C6FF); color:var(--a,#A9C6FF); }
+  .pill.free { background:#7CF0C0; border-color:#7CF0C0; color:#0D1B33; }
+"""
+CAT_JS = """<script>
+(function () {
+  function vis() { return Array.prototype.find.call(document.querySelectorAll('main section'), function (s) { return !s.hidden; }); }
+  function apply(c) {
+    document.querySelectorAll('.cats button').forEach(function (x) { x.classList.toggle('on', x.dataset.k === c); });
+    var sec = vis(); if (!sec) return;
+    sec.querySelectorAll('.ev').forEach(function (a) { a.hidden = c !== 'all' && a.dataset.k !== c; });
+    sec.querySelectorAll('h3').forEach(function (h) {
+      var n = h.nextElementSibling, any = false;
+      while (n && n.tagName !== 'H3') { if (n.classList.contains('ev') && !n.hidden) any = true; n = n.nextElementSibling; }
+      h.hidden = !any;
+    });
+  }
+  document.querySelectorAll('.cats button').forEach(function (b) { b.onclick = function () { apply(b.dataset.k); }; });
+  document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { apply('all'); }); });
+})();
+</script>"""
+
+
+def theme(cat: str) -> dict:
+    return THEME.get(cat) or TH_FALLBACK
+
+
+def style_vars(cat: str) -> str:
+    t = theme(cat)
+    return f'style="--c:{t["card"]};--t:{t["title"]};--s:{t["sub"]};--a:{t["accent"]}"'
+
+
+def cat_tiles(keys) -> str:
+    seen = []
+    for k in keys:
+        if k and k not in seen:
+            seen.append(k)
+    out = ['<button class="on" data-k="all"><i style="background:#1B2D4F;border-color:#EAF1FF">✨</i>All</button>']
+    for k in seen:
+        t = theme(k)
+        out.append(f'<button data-k="{html.escape(k)}"><i style="background:{t["card"]}">{EMO.get(k, "✨")}</i>{html.escape(t["label"])}</button>')
+    return "".join(out)
+
+
+def app_look(page: str, cats: str = "") -> str:
+    """Wygląd jak w apce: logo + nazwa, kafelki kategorii pod miastami, kolorowe karty."""
+    page = page.replace("</style>", APP_CSS + "</style>", 1)
+    page = page.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>', 1)
+    if cats:
+        page = re.sub(r'(<nav class="tabs">.*?</nav>)', lambda m: m.group(1) + f'\n  <nav class="cats">{cats}</nav>', page, count=1, flags=re.S)
+        if '<nav class="cats">' not in page:  # strony miast: bez zakładek miast
+            page = page.replace("{{CATSLOT}}", f'<nav class="cats">{cats}</nav>')
+        page = page.replace("</body>", CAT_JS + "\n</body>", 1)
+    return page
+
+
 def fmt(d: str | None) -> str:
     return dt.date.fromisoformat(d).strftime("%a %d %b %Y").replace(" 0", " ") if d else ""
 
@@ -261,7 +346,11 @@ def rank(x: dict) -> tuple:
     return (not big, not single, x.get("start_time") or "99", x["title"])
 
 
+PAGE_CATS: list = []
+
+
 def card(x: dict) -> str:
+    PAGE_CATS.append(x.get("category") or "")
     key = f"event:{x['id']}"
     global prev_img
     img = photo_for("event", key, x["title"], f"{x['title']} {x.get('venue') or ''} {x.get('area') or ''}", x.get("category") or "", x.get("city") or "", prev_img)
@@ -276,8 +365,10 @@ def card(x: dict) -> str:
     emo = {"music": "🎵", "nightlife": "🌙", "sport": "🏅", "family": "👨‍👩‍👧", "culture": "🎭", "food": "🍽️", "festivals": "🎉",
            "community": "🤝", "classes": "🎨", "market": "🛍️", "nature": "🌿", "wellness": "🧘"}.get(x.get("category") or "", "✨")
     pic = f'<img src="img/{img}" alt="" loading="lazy">' if img else f'<span class="noimg">{emo}</span>'
-    return (f'<a class="ev" href="e/event-{x["id"]}.html">{pic}<span><b>{e(x["title"])}</b>'
-            f'<small>{e(when)}</small><small>{e(sub)}</small></span></a>')
+    cat = x.get("category") or ""
+    pills = f'<span class="pill">{e(theme(cat)["label"])}</span>' + ('<span class="pill free">FREE</span>' if x.get("is_free") else "")
+    return (f'<a class="ev" data-k="{e(cat)}" {style_vars(cat)} href="e/event-{x["id"]}.html">{pic}<span><span class="pills">{pills}</span>'
+            f'<b>{e(x["title"])}</b><small>{e(when)}</small><small>{e(sub)}</small></span></a>')
 
 
 tabs, panels = [], []
@@ -297,7 +388,8 @@ for i, city in enumerate(CITIES):
     if w_list:
         body += f"<h3>This weekend in {e(city)}</h3>" + "".join(card(x) for x in w_list)
     panels.append(f'<section id="{slug}"{"" if len(panels) == 0 else " hidden"}><h2>What\'s on in {e(city)}</h2>{body}</section>')
-home = (open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read()
+home = app_look(open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read(), cat_tiles(PAGE_CATS))
+home = (home
         .replace("{{GETAPP}}", GETAPP).replace("{{DATE}}", td.strftime("%A %d %B %Y").replace(" 0", " ")).replace("{{TABS}}", "".join(tabs)).replace("{{PANELS}}", "".join(panels)))
 with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
     fh.write(home)
@@ -316,10 +408,13 @@ def deal_card(x: dict) -> str:
     when = days + (f" · {hm(x['start_time'])}" if x.get("start_time") else "")
     sub = " · ".join(v for v in (x.get("venue"), x.get("price_text")) if v)
     pic = f'<img src="img/{img}" alt="" loading="lazy">' if img else '<span class="noimg">🥂</span>'
-    return f'<a class="ev" href="e/deal-{x["id"]}.html">{pic}<span><b>{e(x["title"])}</b><small>{e(when)}</small><small>{e(sub)}</small></span></a>'
+    dt_ = x.get("deal_type") or "brunch"
+    return (f'<a class="ev" data-k="{e(dt_)}" {style_vars(dt_)} href="e/deal-{x["id"]}.html">{pic}<span><span class="pills"><span class="pill">{e(theme(dt_)["label"])}</span></span>'
+            f'<b>{e(x["title"])}</b><small>{e(when)}</small><small>{e(sub)}</small></span></a>')
 
 
 w_tabs, w_panels, wa_lines, top_img = [], [], [], None
+PAGE_CATS.clear()
 for city in CITIES:
     mine = [x for x in ev if (x.get("city") or "") == city and any(on(x, d) for d in wk)]
     top = sorted(mine, key=rank)[:8]
@@ -348,7 +443,8 @@ for city in CITIES:
             if top_img:
                 used.add(top_img)
 wa = quote(f"This weekend in the UAE ({rng_txt}):\n" + "\n".join(wa_lines) + f"\nMore: {SITE}/weekend.html")
-weekend = (open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read()
+weekend = app_look(open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read(), cat_tiles(PAGE_CATS + ["brunch"]))
+weekend = (weekend
            .replace("{{GETAPP}}", GETAPP).replace("{{RANGE}}", e(rng_txt)).replace("{{TABS}}", "".join(w_tabs)).replace("{{PANELS}}", "".join(w_panels))
            .replace("{{WA}}", f"https://wa.me/?text={wa}").replace("{{OGDESC}}", e(" · ".join(wa_lines)[:280] or "Things to do this weekend across the UAE."))
            .replace("{{OGIMG}}", f"{SITE}/img/og-{top_img}" if top_img else f"{SITE}/img/og-default.jpg"))
@@ -371,13 +467,15 @@ for city in CITIES:
         continue
     slug = city.lower().replace(" ", "-")
     prev_img = None
+    PAGE_CATS.clear()
     body = ""
     for head, lst in ((f"Today in {city}", t_list), (f"This weekend in {city}", w_list), ("Free in the next two weeks", free), ("With the kids", fam)):
         if lst:
             body += f"<h3>{e(head)}</h3>" + "".join(card(x) for x in lst)
     n_today = len([x for x in mine if on(x, td)])
     title = f"Things to do in {city} today &amp; this weekend"
-    pg = (WTPL.replace("{{GETAPP}}", GETAPP).replace("{{TABS}}", "").replace("{{PANELS}}", f"<section>{body}</section>")
+    pg = (app_look(WTPL.replace('<nav class="tabs">{{TABS}}</nav>', '{{CATSLOT}}'), cat_tiles(PAGE_CATS))
+          .replace("{{GETAPP}}", GETAPP).replace("{{PANELS}}", f"<section>{body}</section>")
           .replace("{{WA}}", f"https://wa.me/?text={quote(f'Things to do in {city}: {SITE}/things-to-do-{slug}.html')}")
           .replace("{{OGDESC}}", e(f"{n_today} events on today in {city}, plus this weekend, free things to do and family days out. Updated daily."))
           .replace("{{OGIMG}}", f"{SITE}/img/og-default.jpg"))
