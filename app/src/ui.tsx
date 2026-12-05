@@ -47,6 +47,8 @@ export function Chip(props: { label: string; active: boolean; onPress: () => voi
   return (
     <Pressable
       onPress={props.onPress}
+      accessibilityRole="button"
+      accessibilityState={{ selected: props.active }}
       style={[styles.chip, sm && { paddingHorizontal: 11, paddingVertical: 6, borderRadius: 16 }, props.active && { backgroundColor: tint, borderColor: tint }]}
     >
       {props.icon && (
@@ -77,7 +79,7 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
   useEffect(() => setFailed(false), [props.photo]);
   const meta = [item.where, item.km != null && item.km <= 400 ? `~${Math.max(1, Math.round(item.km))} km` : null  /* 3.12: z Polski ~4173 km nic nie mówi */].filter(Boolean).join(' · ');
   return (
-    <Pressable onPress={props.onPress} style={[styles.card, { backgroundColor: c.card }]}>
+    <Pressable onPress={props.onPress} accessibilityRole="button" accessibilityHint="Opens details" style={[styles.card, { backgroundColor: c.card }]}>
       {props.photo && !failed ? (
         <View style={styles.photoBox}>
           <Image source={photoSource(props.photo, false)} onError={() => setFailed(true)} style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }} resizeMode="cover" />
@@ -120,7 +122,7 @@ export function ItemCard(props: { item: Item; photo?: number | null; fav: boolea
           </Text>
         )}
       </View>
-      <Pressable onPress={props.onFav} hitSlop={12} style={styles.heart}>
+      <Pressable onPress={props.onFav} hitSlop={12} style={styles.heart} accessibilityRole="button" accessibilityLabel={props.fav ? 'Remove from favourites' : 'Save to favourites'} accessibilityState={{ selected: !!props.fav }}>
         <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={26} color={props.fav ? '#FF8FA3' : c.sub} />
       </Pressable>
     </Pressable>
@@ -216,11 +218,11 @@ export function Sheet(props: { visible: boolean; onClose: () => void; title?: st
   return (
     <Modal visible={props.visible} transparent animationType="slide" onRequestClose={props.onClose} navigationBarTranslucent statusBarTranslucent>
       <View style={styles.backdrop}>
-        <Pressable style={{ flex: 1 }} onPress={props.onClose} />
+        <Pressable style={{ flex: 1 }} onPress={props.onClose} accessible={false} importantForAccessibility="no" />
         <View style={[styles.sheet, { paddingBottom: Math.max(SHEET_PAD, bottom + 12) }]}>
           <View style={styles.sheetHead}>
             <Text style={styles.sheetTitle}>{props.title ?? ''}</Text>
-            <Pressable onPress={props.onClose} hitSlop={12}>
+            <Pressable onPress={props.onClose} hitSlop={12} accessibilityRole="button" accessibilityLabel="Close">
               <Ionicons name="close" size={24} color={colors.muted} />
             </Pressable>
           </View>

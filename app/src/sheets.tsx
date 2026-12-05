@@ -161,11 +161,11 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
         {from ? 'Now tap the last day, or show just this day.' : 'Tap one day, or a first and last day.'}
       </Text>
       <View style={styles.calHead}>
-        <Pressable onPress={() => setOffset(Math.max(0, offset - 1))} hitSlop={12} disabled={offset === 0}>
+        <Pressable onPress={() => setOffset(Math.max(0, offset - 1))} hitSlop={12} disabled={offset === 0} accessibilityRole="button" accessibilityLabel="Previous month">
           <Ionicons name="chevron-back" size={24} color={offset === 0 ? colors.border : colors.text} />
         </Pressable>
         <Text style={styles.calTitle}>{MONTH_NAMES[first.getMonth()]} {first.getFullYear()}</Text>
-        <Pressable onPress={() => setOffset(Math.min(11, offset + 1))} hitSlop={12}>
+        <Pressable onPress={() => setOffset(Math.min(11, offset + 1))} hitSlop={12} accessibilityRole="button" accessibilityLabel="Next month">
           <Ionicons name="chevron-forward" size={24} color={colors.text} />
         </Pressable>
       </View>

@@ -728,7 +728,7 @@ function Main({ fresh }: { fresh: boolean }) {
           <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
             <Ionicons name="add-circle-outline" size={28} color={colors.text} />
           </Pressable>
-          <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn}>
+          <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn} accessibilityRole="button" accessibilityLabel="Search">
             <Ionicons name="search" size={27} color={colors.text} />
           </Pressable>
         </View>
@@ -816,7 +816,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' } : labelFor(tab, k);
                 const on = all ? cats[tab].length === 0 : cats[tab].includes(k);  // 4.12 Bartosz: kilka kategorii naraz
                 return (
-                  <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label}
+                  <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label} accessibilityRole="button" accessibilityState={{ selected: on }}
                     onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all ? [] : on ? cats[tab].filter((x) => x !== k) : [...cats[tab], k] }); count('filter', `cat:${tab}:${k}`, city); }}>
                     <View style={[styles.catIcon, { backgroundColor: c.card }, on && { borderColor: '#FFFFFF', borderWidth: 2 }]}>
                       {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
@@ -830,7 +830,7 @@ function Main({ fresh }: { fresh: boolean }) {
           </View>
           {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
           {bars && <View style={styles.toolbar}>
-            <Pressable onPress={openFilters} style={[styles.tool, activeCount > 0 && styles.toolOn]}>
+            <Pressable onPress={openFilters} accessibilityRole="button" style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
                 Filters{activeCount > 0 ? ` (${activeCount})` : ''}
@@ -844,7 +844,7 @@ function Main({ fresh }: { fresh: boolean }) {
             {(['free', 'kids'] as const).map((k) => {  // 5.12 Bartosz: Free i Kids w każdej zakładce
               const on = k === 'free' ? free : kid;
               return (
-                <Pressable key={k} style={[styles.tool, on && styles.toolOn]}
+                <Pressable key={k} accessibilityRole="button" accessibilityState={{ selected: on }} style={[styles.tool, on && styles.toolOn]}
                   onPress={() => { if (k === 'free') setFree(!free); else setKid(!kid); count('filter', `quick:${k}`, city); }}>
                   <Ionicons name={k === 'free' ? 'pricetag-outline' : 'happy-outline'} size={15} color={on ? colors.bg : colors.text} />
                   <Text style={[styles.toolText, on && { color: colors.bg, fontWeight: '700' }]}>{k === 'free' ? 'Free' : 'Kids'}</Text>
@@ -927,7 +927,7 @@ function Main({ fresh }: { fresh: boolean }) {
           }
           const t = TABS.find((x) => x.key === k)!;
           return (
-            <Pressable key={t.key} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
+            <Pressable key={t.key} accessibilityRole="tab" accessibilityState={{ selected: tab === t.key }} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
               // 4.12 Bartosz: ponowne stuknięcie w aktywną zakładkę – płynnie na górę i belki filtrów wracają
               if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); return; }
               setTab(t.key); setView('list'); count('tab', t.key, city); }}>
@@ -1053,7 +1053,7 @@ function Main({ fresh }: { fresh: boolean }) {
                   <Text style={styles.toolText}>Share plan</Text>
                 </Pressable>
               )}
-              <Pressable onPress={() => setShowFavs(false)} hitSlop={10}>
+              <Pressable onPress={() => setShowFavs(false)} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close">
                 <Ionicons name="close" size={26} color={colors.text} />
               </Pressable>
             </View>
@@ -1084,7 +1084,7 @@ function Main({ fresh }: { fresh: boolean }) {
           <SafeAreaView style={styles.screen}>
             <View style={styles.header}>
               <Text style={[styles.brand, { flex: 1 }]}>New for you</Text>
-              <Pressable onPress={closeNew} hitSlop={10}>
+              <Pressable onPress={closeNew} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close">
                 <Ionicons name="close" size={26} color={colors.text} />
               </Pressable>
             </View>
@@ -1371,7 +1371,7 @@ function SearchScreen(props: {
               placeholderTextColor={colors.muted} style={styles.searchInput} returnKeyType="search" autoCorrect={false}
               onSubmitEditing={() => { if (shortcuts.length > 0) go(shortcuts[0]); }}
             />
-            <Pressable onPress={props.onClose} hitSlop={10}>
+            <Pressable onPress={props.onClose} hitSlop={10} accessibilityRole="button" accessibilityLabel="Close">
               <Text style={styles.seeAll}>Cancel</Text>
             </Pressable>
           </View>
