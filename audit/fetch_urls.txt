@@ -1,6 +1,3 @@
-# 5.12 kontrola tresci 11:07 (godziny)
-rec1 | https://www.abudhabifestival.ae/events/emirati-recital-series-fatima-al-hashmi
-rec2 | https://abu-dhabi.platinumlist.net/event-tickets/107219/recital-series-fatima-al-hashimi-and-ina-chareli-at-abu-dhabi-festival-2026
-yas1 | https://www.yasmarinacircuit.com/en/web/yas-marina-circuit-new/formula1/yasalam-after-race-concerts
-foc1 | https://www.sharjahart.org/en/press/details/focal-point-returns-this-december
-mag1 | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/magic-phil
+# 6.12 kontrola tresci 03:07
+tri | https://www.instagram.com/reel/Dgh1-jEyWtM/
+k6 | https://www.instagram.com/p/Dgfw8wTjTSt/
