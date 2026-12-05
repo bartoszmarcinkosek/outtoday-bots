@@ -31,7 +31,7 @@ jobs:
       - name: Sprawdzenie (bez wartości)
         if: inputs.check_only == 'true'
         run: |
-          for E in production preview; do echo "== $E"; eas env:list --environment "$E" --non-interactive 2>&1 | grep -i -E "GOOGLE_MAPS|No variables" || echo "BRAK GOOGLE_MAPS_API_KEY"; done
+          for E in production preview; do echo "== $E"; eas env:list --environment "$E" --non-interactive 2>&1 | sed -E "s/(Value[^a-z]*).*/\1***/" | head -20; done
       - name: Zapis klucza w Expo (sensitive)
         if: inputs.check_only != 'true'
         env:
