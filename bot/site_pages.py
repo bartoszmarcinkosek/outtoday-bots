@@ -523,8 +523,8 @@ home = open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read()
 home = home.replace("</style>", HOME_CSS + "</style>", 1)
 home = home.replace('<nav class="tabs">{{TABS}}</nav>', '<div class="top"><label class="city"><select id="city" aria-label="City">{{OPTIONS}}</select></label></div>')
 home = home.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>', 1)
-_m = re.search(r'(\s*<div class="getapp">.*?</div>\s*<h1>.*?</h1>\s*<p class="date">.*?</p>\s*<p class="date">.*?</p>)', home, flags=re.S)
-if _m:  # jak w apce: od razu miasto i sekcje; nagłówek strony, linki do miast i ramka apki niżej
+_m = re.search(r'(\s*<h1>.*?</h1>\s*<p class="date">.*?</p>\s*<p class="date">.*?</p>)', home, flags=re.S)
+if _m:  # jak w apce: od razu miasto i sekcje; nagłówek strony i linki do miast niżej; ramka z apką zostaje na górze (5.12.2026)
     home = home.replace(_m.group(1), "", 1).replace("{{PANELS}}", "{{PANELS}}" + _m.group(1), 1)
 home = home.replace("</main>", '  <nav class="bar" aria-label="Sections"><a class="on" href="index.html"><i>🌴</i>Today</a><a href="weekend.html"><i>📅</i>Weekend</a><a href="things-to-do-dubai.html"><i>📍</i>Dubai</a><a href="things-to-do-abu-dhabi.html"><i>📍</i>Abu Dhabi</a></nav>\n</main>', 1)
 home = re.sub(r"<script>\s*document\.querySelectorAll\('\.tabs button'\).*?</script>", """<script>
