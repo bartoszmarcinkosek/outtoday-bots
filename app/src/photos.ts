@@ -443,7 +443,8 @@ const RULES: [RegExp, string][] = [
   // 1.12: turniej golfowy w klubie jeździecko-golfowym (Al Ain Equestrian, Shooting & Golf Club … Open) dostawał konia
   // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
   [/^(?![\s\S]*\bmen'?s\b)(?=[\s\S]*\b(ladies|women'?s?)\b)(?=[\s\S]*(golf|\blinks\b|els club|\bladies (amateur )?open\b))/i, 'golf_ladies'],
-  [/\bjunior (amateur )?open\b|\bajga\b/i, 'golf_kids'],
+  // tester B 6.12: Junior Dubai Desert Classic dostawał dorosłego golfistę (golf-50)
+  [/\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)

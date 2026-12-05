@@ -133,4 +133,8 @@ export const PHOTO_OFF = new Set<string>([
   'cc1db7cb-6147-40f1-860c-dbc197bd60b1', // Abandoned Masjid Dibba – tester A 2026-12-06: uliczka wioski z wieżą wiatrową, nie meczet (było heritage-1)
   '7780c71c-6ab1-4222-8cbd-94059d1e36e0', // Fujairah Sea View (Dibba coast) – tester A 2026-12-06: górska droga przez wadi z terenówką, nie wybrzeże (było daytrips-1)
   'e6362e1f-d947-4c1e-934c-7bde4a03eb70', // Srijan (Kathak) – tester A 2026-12-06: wokalista na scenie koncertowej przy spektaklu tańca kathak (było concert-7)
+  '615a9348-5b73-4700-bfe5-fb4a0e6fe9fb', // FP Runway Show at Palazzo Versace – tester B 2026-12-06: nocny festiwal z fajerwerkami przy pokazie mody (było festivals-1)
+  '97342bac-78ba-433a-a5b5-0405189b0c1c', // UAE National Orchestra – Winter Concert (NYUAD) – tester B 2026-12-06: dziedziniec kampusu bez występu (było lm_nyuad-3)
+  '2b00c7b3-d20e-4574-9361-9076394139a9', // Tamaas Festival (NYUAD Red Theater) – tester B 2026-12-06: dziedziniec kampusu bez występu (było lm_nyuad-3)
+  '53d08a90-0ea6-49c2-9187-5d9816598609', // TREES – Sam Green x UAE National Orchestra (NYUAD) – tester B 2026-12-06: aleja kampusu bez występu (było lm_nyuad-2)
 ]);
