@@ -54,6 +54,8 @@ FIXED = {
         "Free events in the next two weeks": "فعاليات مجانية خلال الأسبوعين القادمين", "Free places to visit": "أماكن مجانية للزيارة",
         "Family &amp; kids events": "فعاليات للعائلة والأطفال", "Places for kids": "أماكن للأطفال", "Christmas events": "فعاليات عيد الميلاد",
         "New Year's Eve": "ليلة رأس السنة", "Popular searches": "عمليات بحث شائعة", "updated every day": "يُحدَّث يومياً",
+        "What's on in the UAE today": "ماذا يحدث في الإمارات اليوم", "Things to do in:": "أنشطة في:", "Weekend guide →": "دليل عطلة نهاية الأسبوع ←",
+        "the top picks for today and this weekend": "أفضل الاختيارات لليوم وعطلة نهاية الأسبوع",
         "options": "خيار", "updated": "آخر تحديث", "Until": "حتى", "FREE": "مجاني", "Free": "مجاني",
     },
     "ru": {
@@ -66,6 +68,8 @@ FIXED = {
         "Free events in the next two weeks": "Бесплатные события в ближайшие две недели", "Free places to visit": "Бесплатные места",
         "Family &amp; kids events": "События для семьи и детей", "Places for kids": "Места для детей", "Christmas events": "Рождественские события",
         "New Year's Eve": "Новый год", "Popular searches": "Популярные запросы", "updated every day": "обновляется каждый день",
+        "What's on in the UAE today": "Что происходит в ОАЭ сегодня", "Things to do in:": "Чем заняться:", "Weekend guide →": "Гид на выходные →",
+        "the top picks for today and this weekend": "лучшее на сегодня и выходные",
         "options": "вариантов", "updated": "обновлено", "Until": "До", "FREE": "БЕСПЛАТНО", "Free": "Бесплатно",
     },
 }
@@ -131,12 +135,27 @@ def _dates(s: str, lang: str) -> str:
     return s
 
 
+HEADS = {"ar": {"Today": "اليوم", "Categories": "الفئات", "This weekend": "عطلة نهاية الأسبوع", "Free today": "مجاناً اليوم",
+                "Deals today": "عروض اليوم", "Last chance": "الفرصة الأخيرة", "See all →": "عرض الكل ←"},
+         "ru": {"Today": "Сегодня", "Categories": "Категории", "This weekend": "На выходных", "Free today": "Бесплатно сегодня",
+                "Deals today": "Акции сегодня", "Last chance": "Последний шанс", "See all →": "Все →"}}
+
+
 def translate(h: str, lang: str, name: str, ml_names: set, site: str, cities, yr: int) -> str:
     F = FIXED[lang]
     h = h.replace('<html lang="en">', f'<html lang="{lang}"' + (' dir="rtl"' if lang == "ar" else "") + ">", 1)
     # ścieżki: obrazki, wpisy i strony bez tłumaczenia są piętro wyżej
     h = re.sub(r'(src|href)="(img/|e/|favicon|apple-touch-icon)', r'\1="../\2', h)
     h = re.sub(r'href="([a-z0-9-]+\.html)', lambda m: f'href="{m.group(1)}' if m.group(1) in ml_names else f'href="../{m.group(1)}', h)
+    h = re.sub(r'href=([a-z0-9-]+\.html)(?=[ >])', lambda m: f'href="{m.group(1)}"' if m.group(1) in ml_names else f'href="../{m.group(1)}"', h)
+    # strona główna: nagłówki sekcji, „See all”, miasta w wyborze, znaczki kart i kafelki
+    for k, v in HEADS[lang].items():
+        h = h.replace(f"<h3>{k}</h3>", f"<h3>{v}</h3>").replace(f">{k}</a>", f">{v}</a>")
+    h = re.sub(r'(<option value="[^"]*"[^>]*>)([^<]+)(</option>)', lambda m: m.group(1) + CITY[lang].get(m.group(2), m.group(2)) + m.group(3), h)
+    h = re.sub(r'(<span class="tag"[^>]*>)([^<]+)(</span>)', lambda m: m.group(1) + CAT[lang].get(m.group(2), m.group(2)) + m.group(3), h)
+    h = re.sub(r'(<a class="tile"[^>]*>(?:<img[^>]*>|<span[^>]*>[^<]*</span>)<b>)([^<]+)(</b>)', lambda m: m.group(1) + CAT[lang].get(m.group(2), m.group(2)) + m.group(3), h)
+    h = re.sub(r'(<span class="acc"[^>]*>)Free(</span>)', lambda m: m.group(1) + FIXED[lang]["Free"] + m.group(2), h)
+    h = re.sub(r'(?<=>)(Dubai|Abu Dhabi|Sharjah|Al Ain|Ras Al Khaimah|Ajman|Fujairah|Umm Al Quwain)(?=</a>)', lambda m: CITY[lang][m.group(1)], h)
     h = h.replace(f"{site}/{name}", f"{site}/{lang}/{name}")
     # frazy: najpierw długie (tytuły i opisy miast), potem krótkie
     pairs = {}

@@ -791,7 +791,7 @@ for fn in ["index.html"] + city_pages:
 # ---- 5.12.2026: wersje językowe (arabski, rosyjski) stron miast i tematów – bot/site_i18n.py
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import site_i18n as I18N
-ml_names = set(city_pages) | {nm for _, _, nm in topic_pages}
+ml_names = set(city_pages) | {nm for _, _, nm in topic_pages} | {"index.html"}  # 5.12: także strona główna
 shutil.rmtree(os.path.join(OUT, "ru"), ignore_errors=True)  # 5.12: wersja rosyjska wycofana
 for lang in I18N.LANGS:
     os.makedirs(os.path.join(OUT, lang), exist_ok=True)
@@ -804,11 +804,12 @@ for name in sorted(ml_names):
     for lang in ("en",) + I18N.LANGS:
         h = base if lang == "en" else I18N.translate(base, lang, name, ml_names, SITE, CITIES, td.year)
         h = h.replace("</head>", I18N.hreflang(name, SITE) + "\n</head>", 1)
-        h = re.sub(r"(<h1>)", I18N.switcher(lang, name) + r"\1", h, count=1)
+        sw = I18N.switcher(lang, name)
+        h = h.replace('<div class="top">', sw + '<div class="top">', 1) if '<div class="top">' in h else re.sub(r"(<h1>)", lambda m: sw + m.group(1), h, count=1)
         out = fp if lang == "en" else os.path.join(OUT, lang, name)
         open(out, "w", encoding="utf-8").write(h)
 
-urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}" for l in I18N.LANGS for n in sorted(ml_names)] + [f"e/{n}" for n in sorted(keep)]
+urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}".replace("/index.html", "/") for l in I18N.LANGS for n in sorted(ml_names)] + [f"e/{n}" for n in sorted(keep)]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
              + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
