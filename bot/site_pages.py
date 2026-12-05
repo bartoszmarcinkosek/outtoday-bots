@@ -186,7 +186,7 @@ APP_CSS = """
   .tabs button.on { background:#1B2D4F; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
   .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
   .cats::-webkit-scrollbar { display:none; }
-  .cats button { flex:none; width:102px; background:none; border:0; color:#EAF1FF; font:14px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
+  .cats button { flex:none; width:clamp(96px, calc((100vw - 24px) / 3.5), 132px); background:none; border:0; color:#EAF1FF; font:14px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
   .cats i { display:flex; align-items:center; justify-content:center; width:78px; height:78px; margin:0 auto 6px; border-radius:22px;
             font-style:normal; font-size:38px; border:2px solid transparent; }
   .cats button.on i { border-color:#EAF1FF; } .cats button.on { font-weight:700; }
@@ -394,14 +394,16 @@ HOME_CSS = """
   .sh a { color:#8FB4FF; text-decoration:none; font-weight:700; font-size:15px; }
   .rail { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
   .rail::-webkit-scrollbar { display:none; }
-  .big { flex:none; display:block; width:240px; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
-  .big .ph { position:relative; display:block; width:240px; height:160px; border-radius:18px; overflow:hidden; background:#1B2D4F; }
+  .big { flex:none; display:flex; flex-direction:column; width:240px; height:300px; background:var(--c,#1B2D4F); border-radius:18px; overflow:hidden; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
+  .big .ph { position:relative; display:block; flex:none; width:240px; height:160px; border-radius:18px 18px 0 0; overflow:hidden; background:#1B2D4F; }
   .big .ph img { width:100%; height:100%; object-fit:cover; display:block; }
   .big .ph .noimg { width:100%; height:100%; font-size:48px; background:var(--c,#1B2D4F); }
   .tag { position:absolute; top:10px; left:10px; max-width:190px; padding:4px 9px; border-radius:8px; color:#0B1020; font-size:12px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .heart { position:absolute; top:10px; right:10px; width:40px; height:40px; border-radius:20px; background:rgba(8,12,28,.45); display:flex; align-items:center; justify-content:center; font-size:20px; color:#fff; }
-  .big b { display:block; font-size:17px; font-weight:800; line-height:1.2; margin-top:10px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-  .big .pr { display:block; font-size:14px; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .big b { display:block; color:#FFFFFF; margin:10px 12px 0 !important; font-size:17px; font-weight:800; line-height:1.2; margin-top:10px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .big .pr { display:block; color:var(--s,#DCE6FA); margin:3px 12px 0; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .big small { margin:2px 12px 0 !important; color:var(--s,#C9D6EE) !important; }
+  .big .acc { margin:3px 12px 0; color:#FFFFFF !important; }
   .big small, .rw small { display:block; color:#9FB3D6; font-size:14px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; }
   .col { flex:none; width:300px; scroll-snap-align:start; }
@@ -409,8 +411,8 @@ HOME_CSS = """
   .rw img, .rw .noimg { flex:none; width:96px; height:96px; border-radius:14px; object-fit:cover; background:#1B2D4F; }
   .rw .noimg { font-size:34px; }
   .rw span { min-width:0; } .rw b { display:block; font-size:16px; font-weight:700; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-  .tile { flex:none; width:118px; background:#1B2D4F; border-radius:16px; padding:8px; text-align:center; color:#EAF1FF; text-decoration:none; scroll-snap-align:start; }
-  .tile img, .tile .noimg { width:102px; height:102px; border-radius:12px; object-fit:cover; display:block; }
+  .tile { flex:none; width:clamp(104px, calc((100vw - 32px - 42px) / 3.5), 150px); box-sizing:border-box; background:#1B2D4F; border-radius:16px; padding:8px; text-align:center; color:#EAF1FF; text-decoration:none; scroll-snap-align:start; }
+  .tile img, .tile .noimg { width:100%; height:auto; aspect-ratio:1; border-radius:12px; object-fit:cover; display:block; }
   .tile .noimg { font-size:40px; }
   .tile b { display:block; font-size:14px; margin-top:8px; }
   .noimg { display:flex; align-items:center; justify-content:center; }
@@ -526,7 +528,7 @@ home = home.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touc
 _m = re.search(r'(\s*<h1>.*?</h1>\s*<p class="date">.*?</p>\s*<p class="date">.*?</p>)', home, flags=re.S)
 if _m:  # jak w apce: od razu miasto i sekcje; nagłówek strony i linki do miast niżej; ramka z apką zostaje na górze (5.12.2026)
     home = home.replace(_m.group(1), "", 1).replace("{{PANELS}}", "{{PANELS}}" + _m.group(1), 1)
-home = home.replace("</main>", '  <nav class="bar" aria-label="Sections"><a class="on" href="index.html"><i>🌴</i>Today</a><a href="weekend.html"><i>📅</i>Weekend</a><a href="things-to-do-dubai.html"><i>📍</i>Dubai</a><a href="things-to-do-abu-dhabi.html"><i>📍</i>Abu Dhabi</a></nav>\n</main>', 1)
+# 5.12 Bartosz: bez stałego paska na dole (miasta są w wyborze miasta u góry)
 home = re.sub(r"<script>\s*document\.querySelectorAll\('\.tabs button'\).*?</script>", """<script>
 (function () {
   var sel = document.getElementById('city');
