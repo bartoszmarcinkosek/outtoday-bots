@@ -305,7 +305,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
         # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
         url_ = f"{SITE}/e/{kind}-{x['id']}.html"
         img_url = f"{SITE}/img/{img}" if img else f"{SITE}/img/og-default.jpg"
-        addr = {"@type": "PostalAddress", "addressLocality": x.get("city") or "", "addressCountry": "AE"}
+        addr = {"@type": "PostalAddress", "streetAddress": x.get("area") or x.get("venue") or x.get("city") or "", "addressLocality": x.get("city") or "", "addressRegion": x.get("city") or "", "addressCountry": "AE"}  # 5.12: pełniejszy adres (zalecenie Google)
         if kind == "event":
             def stamp(d, t):
                 return f"{d}T{hm(t)}:00+04:00" if t else d
@@ -664,7 +664,108 @@ for city in CITIES:
     city_pages.append(name)
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
         fh.write(pg)
-urls = ["", "weekend.html"] + city_pages + [f"e/{n}" for n in sorted(keep)]
+# ---- 5.12.2026: strony pod konkretne wyszukiwania („free things to do in Dubai”, „brunch Dubai”…), odświeżane codziennie
+wdays = set(range(7))  # w kartach ofert pokazuj wszystkie dni (nie tylko weekend)
+XMAS = re.compile(r"christmas|xmas|festive|santa|carol|nutcracker|winter wonderland|tree lighting", re.I)
+NYE = re.compile(r"new year|\bnye\b|countdown|fireworks", re.I)
+until14 = (td + dt.timedelta(days=14)).isoformat()
+
+
+def place_card(x: dict) -> str:
+    cat = x.get("category") or ""
+    img = photo_for("place", f"place:{x['id']}", x["name"], f"{x['name']} {x.get('area') or ''}", cat, x.get("city") or "")
+    if img:
+        used.add(img)
+    pic = f'<img src="img/{img}" alt="" loading="lazy">' if img else f'<span class="noimg">{EMO.get(cat, "📍")}</span>'
+    sub = " · ".join(v for v in (x.get("area"), x.get("price_text") or ("Free" if x.get("is_free") else "")) if v)
+    href = f"e/place-{x['id']}.html" if f"place-{x['id']}.html" in keep else (x.get("official_url") or "#")
+    return (f'<a class="ev" data-k="{e(cat)}" {style_vars(cat)} href="{e(href)}">{pic}<span><span class="pills"><span class="pill">{e(theme(cat)["label"])}</span></span>'
+            f'<b>{e(x["name"])}</b><small>{e(sub)}</small></span></a>')
+
+
+def topic_items(topic: str, city: str):
+    """Sekcje (nagłówek, html) dla strony tematu w mieście."""
+    E = [x for x in ev if (x.get("city") or "") == city and (x.get("end_date") or x["start_date"]) >= today]
+    D = [x for x in dl if (x.get("city") or "") == city]
+    P = [x for x in pl if (x.get("city") or "") == city]
+    soon = lambda x: x["start_date"] <= until14
+    txt = lambda x: f"{x.get('title') or ''} {x.get('description') or ''}"
+    if topic == "free":
+        return [("Free events in the next two weeks", [card(x) for x in sorted((x for x in E if x.get("is_free") and soon(x)), key=rank)[:24]]),
+                ("Free places to visit", [place_card(x) for x in P if x.get("is_free")][:12])]
+    if topic == "kids":
+        return [("Family &amp; kids events", [card(x) for x in sorted((x for x in E if soon(x) and (x.get("category") == "family" or x.get("kid_friendly"))), key=rank)[:24]]),
+                ("Places for kids", [place_card(x) for x in P if x.get("category") == "kids"][:16])]
+    if topic in ("brunch", "ladies_night", "happy_hour", "day_pass"):
+        lst = sorted((x for x in D if x.get("deal_type") == topic), key=lambda x: x["title"])
+        return [("", [deal_card(x) for x in lst[:90]])]
+    if topic == "christmas":
+        return [("Christmas events", [card(x) for x in sorted((x for x in E if XMAS.search(txt(x)) and x["start_date"] <= f"{td.year}-12-31"), key=lambda x: (x["start_date"], rank(x)))[:40]])]
+    if topic == "nye":
+        return [("New Year's Eve", [card(x) for x in sorted((x for x in E if NYE.search(txt(x)) and (x.get("end_date") or x["start_date"]) >= f"{td.year}-12-31" and x["start_date"] <= f"{td.year + 1}-01-01"), key=rank)[:40]] +
+                 [deal_card(x) for x in D if NYE.search(f"{x['title']} {x.get('details') or ''}")][:20])]
+    return []
+
+
+yr = td.year
+TOPICS = [  # slug, tytuł (H1/title), opis
+    ("free-things-to-do-{c}", "Free things to do in {C}", "Free events, festivals, markets and places to visit in {C}, updated every day."),
+    ("kids-activities-{c}", "Kids activities in {C}", "Things to do with kids in {C}: family events, workshops, play areas and days out. Updated daily."),
+    ("brunch-{c}", "Brunch in {C}", "Friday and weekend brunches in {C} with prices, days and times, checked with each venue."),
+    ("ladies-night-{c}", "Ladies night in {C}", "Ladies nights in {C} by day of the week, with times, drinks and prices."),
+    ("happy-hour-{c}", "Happy hour in {C}", "Happy hour deals in {C}: bars, times and prices for every day of the week."),
+    ("pool-day-pass-{c}", "Pool &amp; beach day passes in {C}", "Pool and beach day passes in {C} with prices, what is included and opening times."),
+    ("christmas-events-{c}-" + str(yr), "Christmas events in {C} " + str(yr), "Christmas markets, tree lightings, festive brunches, Santa visits and carols in {C} this December."),
+    ("new-years-eve-{c}-" + str(yr), "New Year's Eve in {C} " + str(yr), "Where to celebrate New Year's Eve in {C}: fireworks, parties, gala dinners and countdowns."),
+]
+KEY = {"free-things": "free", "kids-activities": "kids", "brunch": "brunch", "ladies-night": "ladies_night", "happy-hour": "happy_hour",
+       "pool-day-pass": "day_pass", "christmas-events": "christmas", "new-years-eve": "nye"}
+topic_pages = []
+for city in CITIES:
+    c = city.lower().replace(" ", "-")
+    for slug_t, title_t, desc_t in TOPICS:
+        topic = next(v for k, v in KEY.items() if slug_t.startswith(k))
+        prev_img = None
+        PAGE_CATS.clear()
+        secs = [(h, items) for h, items in topic_items(topic, city) if items]
+        n = sum(len(i) for _, i in secs)
+        if n < 4:  # za mało – lepiej brak strony niż pusta (Google nie lubi „cienkich” stron)
+            continue
+        title = title_t.format(C=city)
+        body = "".join((f"<h3>{h}</h3>" if h else "") + "".join(items) for h, items in secs)
+        name = slug_t.format(c=c) + ".html"
+        desc = desc_t.format(C=city)
+        pg = (app_look(WTPL.replace('<nav class="tabs">{{TABS}}</nav>', ''), "")
+              .replace("{{GETAPP}}", GETAPP).replace("{{PANELS}}", f"<section>{body}</section>")
+              .replace("{{WA}}", f"https://wa.me/?text={quote(f'📍 *{html.unescape(title)}*\n👉 {SITE}/{name}?d={today}')}")
+              .replace("{{OGDESC}}", e(desc)).replace("{{OGIMG}}", f"{SITE}/img/og-default.jpg"))
+        pg = re.sub(r"<title>.*?</title>", f"<title>{title} ({td.strftime('%b %Y')}) | OutToday</title>", pg, count=1, flags=re.S)
+        pg = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{e(f"{n} options. {desc}")}">', pg, count=1)
+        pg = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{title}">', pg, count=1)
+        pg = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITE}/{name}">', pg, count=1)
+        pg = re.sub(r"<h1>.*?</h1>", f"<h1>{title}</h1>", pg, count=1, flags=re.S)
+        pg = re.sub(r"\{\{RANGE\}\}[^<]*", e(f"{n} options · updated {td.strftime('%A %d %B').replace(' 0', ' ')}"), pg, count=1)
+        pg = pg.replace("{{RANGE}}", e(td.strftime("%d %B").lstrip("0"))).replace("</head>", f'<link rel="canonical" href="{SITE}/{name}">\n</head>', 1)
+        topic_pages.append((city, title, name))
+        with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
+            fh.write(pg)
+# linki do tych stron (Google znajduje je po linkach; ludzie też): na stronie głównej i na stronach miast
+for fn in ["index.html"] + city_pages:
+    fp = os.path.join(OUT, fn)
+    h = open(fp, encoding="utf-8").read()
+    only = None if fn == "index.html" else next((cc for cc in CITIES if fn == f"things-to-do-{cc.lower().replace(' ', '-')}.html"), None)
+    links = [(cc, t, nm) for cc, t, nm in topic_pages if only in (None, cc)]
+    if not links:
+        continue
+    grp = {}
+    for cc, t, nm in links:
+        grp.setdefault(cc, []).append(f'<a href="{nm}">{t}</a>')
+    block = ('<nav class="seo" aria-label="Popular searches"><h3>Popular searches</h3>'
+             + "".join(f"<p>{' · '.join(v)}</p>" for v in grp.values()) + "</nav>"
+             + "<style>.seo{margin:30px 0 10px;color:#9FB3D6;font-size:14px}.seo h3{font-size:18px;color:#EAF1FF}.seo a{color:#B7CEFF}.seo p{margin:6px 0;line-height:1.7}</style>")
+    open(fp, "w", encoding="utf-8").write(h.replace("</main>", block + "\n</main>", 1))
+
+urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"e/{n}" for n in sorted(keep)]
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
     fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
              + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
