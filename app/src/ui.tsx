@@ -161,7 +161,8 @@ export function BigCard(props: { item: Item; photo?: number | null; fav: boolean
   const tag = item.top != null ? `TOP 10 · #${item.top}` : item.look.label;
   const acc = accentLine(item, props.why);
   return (
-    <Pressable onPress={props.onPress} style={{ width: BIG_W, marginRight: 14 }} accessibilityLabel={item.title}>
+    // 5.12 Bartosz: karta w kolorze kategorii, biały tekst, równa wysokość, zaokrąglona (jak na stronie)
+    <Pressable onPress={props.onPress} style={[styles.big, { backgroundColor: item.look.card }]} accessibilityLabel={item.title}>
       <View>
         <Photo item={item} photo={props.photo} style={styles.bigImg} icon={64} />
         <View style={[styles.bigTag, { backgroundColor: item.top != null ? '#FFD166' : item.look.accent }]}>
@@ -174,7 +175,7 @@ export function BigCard(props: { item: Item; photo?: number | null; fav: boolean
       <Text style={styles.bigTitle} numberOfLines={2}>{item.title}</Text>
       {!!item.priceText && !item.free && <Text style={styles.bigPrice} numberOfLines={1}>{item.priceText}</Text>}
       {!!item.when && <Text style={styles.bigSub} numberOfLines={1}>{item.when}</Text>}
-      {!!acc && <Text style={[styles.bigAcc, { color: acc.color }]} numberOfLines={1}>{acc.text}</Text>}
+      {!!acc && <Text style={styles.bigAcc} numberOfLines={1}>{acc.text}</Text>}
     </Pressable>
   );
 }
@@ -182,24 +183,24 @@ export function RowCard(props: { item: Item; photo?: number | null; fav: boolean
   const { item } = props;
   const acc = accentLine(item, props.why);
   return (
-    <Pressable onPress={props.onPress} style={styles.row} accessibilityLabel={item.title}>
+    <Pressable onPress={props.onPress} style={[styles.row, { backgroundColor: item.look.card }]} accessibilityLabel={item.title}>
       <Photo item={item} photo={props.photo} style={styles.rowImg} icon={34} />
       <View style={{ flex: 1, paddingRight: 30 }}>
         <Text style={styles.rowTitle} numberOfLines={2}>{item.title}</Text>
         {!!item.priceText && !item.free && <Text style={styles.rowPrice} numberOfLines={1}>{item.priceText}</Text>}
         {!!item.when && <Text style={styles.rowSub} numberOfLines={1}>{item.when}</Text>}
-        {!!acc && <Text style={[styles.rowAcc, { color: acc.color }]} numberOfLines={1}>{acc.text}</Text>}
+        {!!acc && <Text style={styles.rowAcc} numberOfLines={1}>{acc.text}</Text>}
       </View>
-      <Pressable onPress={props.onFav} hitSlop={12} style={{ position: 'absolute', top: 2, right: 0 }} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
-        <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={24} color={props.fav ? '#FF8FA3' : colors.muted} />
+      <Pressable onPress={props.onFav} hitSlop={12} style={{ position: 'absolute', top: 8, right: 8 }} accessibilityLabel={props.fav ? 'Remove from favourites' : 'Add to favourites'}>
+        <Ionicons name={props.fav ? 'heart' : 'heart-outline'} size={22} color={props.fav ? '#FF8FA3' : '#FFFFFF'} />
       </Pressable>
     </Pressable>
   );
 }
-export function CatTile(props: { label: string; photo?: number | null; accent: string; icon: any; count?: number; onPress: () => void }) {
+export function CatTile(props: { label: string; photo?: number | null; accent: string; card?: string; icon: any; count?: number; onPress: () => void }) {
   const [failed, fail] = useImgFail(props.photo);
   return (
-    <Pressable onPress={props.onPress} style={styles.tile} accessibilityLabel={props.label}>
+    <Pressable onPress={props.onPress} style={[styles.tile, props.card ? { backgroundColor: props.card } : null]} accessibilityLabel={props.label}>
       <View style={styles.tileImg}>
         {props.photo && !failed
           ? <Image source={photoSource(props.photo, true)} onError={fail} style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%' }} resizeMode="cover" />
@@ -258,23 +259,24 @@ const styles = StyleSheet.create({
   cardPrice: { fontSize: 13, fontWeight: '600', marginTop: 5 },
   heart: { position: 'absolute', top: 12, right: 12 },
   // 2.12 (Bartosz): zdjęcie w proporcji 4:5 (prawie całe, środek kadru) zamiast kwadratu, który obcinał górę i dół
-  bigImg: { width: BIG_W, height: Math.round(BIG_W * 1.25), borderRadius: 18 },
+  big: { width: BIG_W, height: Math.round(BIG_W * 0.66) + 128, marginRight: 14, borderRadius: 18, overflow: 'hidden' },
+  bigImg: { width: BIG_W, height: Math.round(BIG_W * 0.66), borderTopLeftRadius: 18, borderTopRightRadius: 18 },
   bigTag: { position: 'absolute', top: 10, left: 10, paddingHorizontal: 9, paddingVertical: 4, borderRadius: 8, maxWidth: BIG_W - 70 },
   bigTagText: { color: '#0B1020', fontSize: 12, fontWeight: '800' },
   bigHeart: { position: 'absolute', top: 10, right: 10, width: 40, height: 40, borderRadius: 20, backgroundColor: 'rgba(8,12,28,0.45)', alignItems: 'center', justifyContent: 'center' },
-  bigTitle: { color: colors.text, fontSize: 20, fontWeight: '800', marginTop: 10 },
-  bigPrice: { color: colors.text, fontSize: 16, marginTop: 3 },
-  bigSub: { color: colors.muted, fontSize: 14, marginTop: 2 },
-  bigAcc: { fontSize: 14, fontWeight: '700', marginTop: 3 },
-  row: { width: ROW_W, flexDirection: 'row', alignItems: 'center', marginBottom: 12 },
-  rowImg: { width: 96, height: 96, borderRadius: 14, marginRight: 12 },
-  rowTitle: { color: colors.text, fontSize: 16, fontWeight: '700' },
-  rowPrice: { color: colors.text, fontSize: 14, marginTop: 2 },
-  rowSub: { color: colors.muted, fontSize: 13, marginTop: 2 },
-  rowAcc: { fontSize: 13, fontWeight: '700', marginTop: 2 },
+  bigTitle: { color: '#FFFFFF', fontSize: 18, fontWeight: '800', marginTop: 10, marginHorizontal: 12 },
+  bigPrice: { color: 'rgba(255,255,255,0.85)', fontSize: 14, marginTop: 3, marginHorizontal: 12 },
+  bigSub: { color: 'rgba(255,255,255,0.78)', fontSize: 14, marginTop: 2, marginHorizontal: 12 },
+  bigAcc: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', marginTop: 3, marginHorizontal: 12 },
+  row: { width: ROW_W, height: 112, flexDirection: 'row', alignItems: 'center', marginBottom: 12, padding: 8, borderRadius: 16 },
+  rowImg: { width: 96, height: 96, borderRadius: 12, marginRight: 12 },
+  rowTitle: { color: '#FFFFFF', fontSize: 16, fontWeight: '700' },
+  rowPrice: { color: 'rgba(255,255,255,0.85)', fontSize: 14, marginTop: 2 },
+  rowSub: { color: 'rgba(255,255,255,0.78)', fontSize: 13, marginTop: 2 },
+  rowAcc: { color: '#FFFFFF', fontSize: 13, fontWeight: '700', marginTop: 2 },
   tile: { width: TILE_W, marginRight: 12, backgroundColor: colors.chip, borderRadius: 16, padding: 8, alignItems: 'center' },
   tileImg: { width: TILE_W - 16, height: TILE_W - 16, borderRadius: 12, overflow: 'hidden', backgroundColor: 'rgba(0,0,0,0.22)' },
-  tileLabel: { color: colors.text, fontSize: 14, fontWeight: '700', textAlign: 'center', marginTop: 8 },
+  tileLabel: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textAlign: 'center', marginTop: 8 },
   tileCount: { color: colors.muted, fontSize: 12, marginTop: 2 },
   backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.55)' },
   sheet: {

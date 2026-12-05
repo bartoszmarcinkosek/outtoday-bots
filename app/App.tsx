@@ -1269,7 +1269,7 @@ function TodayScreen(props: {
         {carousel('Categories', keys.map((k) => {
           const its = by.get(k)!;
           const withPhoto = its.find((i) => photoFor(i) !== null) ?? its[0];
-          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} icon={withPhoto.icon} photo={props.tilePhoto(k) ?? props.uniquePhoto({ ...withPhoto, key: `tile:${k}` })}
+          return <CatTile key={k} label={cat(k).label} accent={cat(k).accent} card={cat(k).card} icon={withPhoto.icon} photo={props.tilePhoto(k) ?? props.uniquePhoto({ ...withPhoto, key: `tile:${k}` })}
             onPress={() => props.jump({ tab: 'events', key: k, day: 'all' })} />;
         }), TILE_W + 12)}
       </View>
