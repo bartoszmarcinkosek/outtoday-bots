@@ -386,6 +386,7 @@ def card(x: dict) -> str:
 HOME_CSS = """
   html, body { overflow-x:clip; }
   section:has(> .sec) { display:block; }
+  @media (min-width:700px) { .rail:has(> .tile) { overflow:visible; } .rail > .tile { flex:1 1 0; width:auto; min-width:0; } .rail > .tile b { font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } }  /* 5.12: na komputerze wszystkie kategorie w jednym rzędzie */
   .brand { display:flex; align-items:center; gap:12px; margin:0 0 12px; }
   .brand img { width:46px; height:46px; border-radius:12px; }
   .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
