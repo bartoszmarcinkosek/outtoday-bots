@@ -17,3 +17,18 @@
 2026-11-28 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-11-28 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
 2026-12-01 | Etihad Arena (etihad_arena) | lista /en/events pokazuje Hekayat Soutain 26.12, a bot go nie dodał – sprawdzić odczyt pozycji bez opisu
+2026-12-05 | Abu Dhabi Culture (DCT) events | robots.txt ZABRANIA
+2026-12-05 | Al Qasba events | robots.txt nie odpowiada, dziś pomijam
+2026-12-05 | Cultural Foundation | robots.txt ZABRANIA
+2026-12-05 | Dubai Creek Striders Half Marathon (official) | robots.txt nie odpowiada, dziś pomijam
+2026-12-05 | Dubai Sports Council | HTTP 403, 683 znaków (pusta lub błąd)
+2026-12-05 | Global Village – Eid Al Etihad | błąd pobierania: TimeoutError
+2026-12-05 | Global Village | błąd pobierania: TimeoutError
+2026-12-05 | Louvre Abu Dhabi | HTTP 403, 267 znaków (pusta lub błąd)
+2026-12-05 | Madinat Theatre | robots.txt nie odpowiada, dziś pomijam
+2026-12-05 | Mall of the Emirates events | robots.txt nie odpowiada, dziś pomijam
+2026-12-05 | Mleiha National Park | HTTP 404, 637 znaków (pusta lub błąd)
+2026-12-05 | Super Sports Run Series | HTTP 403, 100 znaków (pusta lub błąd)
+2026-12-05 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
+2026-12-05 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
+2026-12-05 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
