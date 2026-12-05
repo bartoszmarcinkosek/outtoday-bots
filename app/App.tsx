@@ -599,7 +599,7 @@ function Main({ fresh }: { fresh: boolean }) {
   }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeCount =
-    (tab === 'events' ? 0 : Number(free) + Number(kid)) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
+    Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
     (tab === 'places' && inOut !== 'all' ? 1 : 0) + (tab === 'places' && topOnly ? 1 : 0) + (tab === 'places' && openOnly ? 1 : 0) +
     ((tab === 'deals' || tab === 'events') && cap !== null ? 1 : 0);
 
@@ -830,7 +830,7 @@ function Main({ fresh }: { fresh: boolean }) {
           </View>
           {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
           {/* 5.12: przewijany w bok – na Androidzie (szersza czcionka, doszedł przycisk Map) Kids wypadał poza ekran */}
-          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={styles.toolbar}>
+          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={[styles.toolbar, { flexGrow: 1 }]}>
             <Pressable onPress={openFilters} accessibilityRole="button" style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
@@ -852,6 +852,8 @@ function Main({ fresh }: { fresh: boolean }) {
                 </Pressable>
               );
             })}
+            <View style={{ flex: 1 }} />
+            {/* 5.12 Bartosz: Map po prawej, w linii z Free i Kids */}
             {MAP_OK && <Pressable onPress={() => setView(view === 'list' ? 'map' : 'list')} style={styles.tool} accessibilityLabel={view === 'list' ? 'Map' : 'List'}>
               <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={16} color={colors.text} />
               <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>
@@ -994,11 +996,10 @@ function Main({ fresh }: { fresh: boolean }) {
               </View>
             </>
           )}
+          {/* 5.12 Bartosz: Free i Kids tylko na pasku pod kategoriami – w Filtrach się nie dublują */}
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
-              { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free, icon: 'pricetag-outline' },
-              { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid, icon: 'happy-outline' },
               { key: 'ladies', label: 'Ladies only', on: ladies, set: setLadies, icon: 'woman-outline' },
               { key: 'pet', label: 'Pet-friendly', on: pet, set: setPet, icon: 'paw-outline' },
             ] as { key: string; label: string; on: boolean; set: (v: boolean) => void; color?: string; icon: IconName }[])
