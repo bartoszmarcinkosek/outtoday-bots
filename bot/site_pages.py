@@ -749,6 +749,12 @@ for city in CITIES:
         topic_pages.append((city, title, name))
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as fh:
             fh.write(pg)
+# Google Search Console: kod z metatagu „google-site-verification” (nie jest tajny – Google każe go pokazać publicznie).
+GSC_CODE = ""  # wpisać, gdy Bartosz poda kod z Search Console
+if GSC_CODE:
+    fp = os.path.join(OUT, "index.html")
+    h = open(fp, encoding="utf-8").read()
+    open(fp, "w", encoding="utf-8").write(h.replace("</head>", f'<meta name="google-site-verification" content="{e(GSC_CODE)}">\n</head>', 1))
 # linki do tych stron (Google znajduje je po linkach; ludzie też): na stronie głównej i na stronach miast
 for fn in ["index.html"] + city_pages:
     fp = os.path.join(OUT, fn)
