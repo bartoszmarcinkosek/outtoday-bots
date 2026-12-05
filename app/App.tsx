@@ -74,8 +74,8 @@ const FAV_SNAP_KEY = 'outtoday.favsnap.v1';
 const normTitle = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
-// Mapa na Androidzie wymaga klucza Google Maps w buildzie (app.json) – do tego czasu tylko iPhone (Apple Maps).
-const MAP_OK = Platform.OS === 'ios';
+// Mapa: iPhone – Apple Maps; Android – Google Maps (klucz w EAS env, jest we wszystkich buildach Androida od 18.11; włączone 5.12.2026).
+const MAP_OK = Platform.OS === 'ios' || Platform.OS === 'android';
 // Listopad–marzec: sezon na wyjścia, więc "Outdoor" idzie pierwsze. Latem pierwsze jest "Indoor (AC)".
 const OUTDOOR_SEASON = [10, 11, 0, 1, 2].includes(new Date().getMonth());
 const INTERESTS_KEY = 'outtoday.interests.v1';

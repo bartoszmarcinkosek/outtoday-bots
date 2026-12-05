@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { FlatList, StyleSheet, Text, View } from 'react-native';
+import { FlatList, Platform, StyleSheet, Text, View } from 'react-native';
 import MapView, { Marker } from 'react-native-maps';
 import { Item } from './logic';
 import { colors } from './theme';
@@ -45,12 +45,18 @@ export function ZoneMap(props: { items: Item[]; city: string; card: (i: Item) =>
       <MapView key={props.city} style={styles.map} initialRegion={region} showsUserLocation userInterfaceStyle="dark"
         showsPointsOfInterests={false} showsBuildings={false} toolbarEnabled={false} customMapStyle={ANDROID_STYLE}
         onPress={() => { setPicked(null); setPickedItem(null); }}>
-        {exact.map((i) => (
-          <Marker key={i.key} coordinate={{ latitude: i.geo![0], longitude: i.geo![1] }} tracksViewChanges={false}
-            onPress={(e) => { e.stopPropagation(); setPicked(null); setPickedItem(i.key); }}>
-            <View style={[styles.dot, pickedItem === i.key && styles.dotOn]} />
-          </Marker>
-        ))}
+        {exact.map((i) => {
+          const press = (e: any) => { e.stopPropagation(); setPicked(null); setPickedItem(i.key); };
+          const at = { latitude: i.geo![0], longitude: i.geo![1] };
+          // Android: zwykła pinezka w kolorze apki (własny widok z tracksViewChanges=false bywa tam niewidoczny)
+          return Platform.OS === 'android'
+            ? <Marker key={i.key} coordinate={at} pinColor={pickedItem === i.key ? 'white' : colors.primary} onPress={press} />
+            : (
+              <Marker key={i.key} coordinate={at} tracksViewChanges={false} onPress={press}>
+                <View style={[styles.dot, pickedItem === i.key && styles.dotOn]} />
+              </Marker>
+            );
+        })}
         {/* Bez dokładnej lokalizacji – bez pinezki (decyzja 23.11: lepiej brak niż pinezka na środku miasta) */}
       </MapView>
       {picked || pickedItem ? (
