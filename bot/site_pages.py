@@ -214,6 +214,8 @@ CAT_JS = """<script>
   }
   document.querySelectorAll('.cats button').forEach(function (b) { b.onclick = function () { apply(b.dataset.k); }; });
   document.querySelectorAll('.tabs button').forEach(function (b) { b.addEventListener('click', function () { apply('all'); }); });
+  var q = (location.search.match(/[?&]c=([A-Za-z0-9_-]+)/) || [])[1];
+  if (q && document.querySelector('.cats button[data-k="' + q + '"]')) apply(q);
 })();
 </script>"""
 
@@ -371,26 +373,169 @@ def card(x: dict) -> str:
             f'<b>{e(x["title"])}</b><small>{e(when)}</small><small>{e(sub)}</small></span></a>')
 
 
-tabs, panels = [], []
+# 5.12.2026 (Bartosz: „strona ma być jak ekran główny apki”): te same sekcje co w apce – Today (duże karty w bok),
+# Categories (kafelki ze zdjęciami), This weekend, Free today / Deals today / Last chance (kolumny po 3 wiersze), wybór miasta jak w apce.
+HOME_CSS = """
+  .brand { display:flex; align-items:center; gap:12px; margin:0 0 12px; }
+  .brand img { width:46px; height:46px; border-radius:12px; }
+  .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
+  h1 { font-size:20px; margin-top:24px; }
+  .top { display:flex; align-items:center; gap:10px; margin:4px 0 14px; }
+  .city { position:relative; display:inline-flex; align-items:center; border:2px solid #8FB4FF; background:#1B2D4F; border-radius:22px; padding:8px 40px 8px 16px; }
+  .city::before { content:"\\1F4CD"; margin-right:8px; }
+  .city::after { content:"\\2304"; position:absolute; right:14px; top:2px; font-size:22px; color:#8FB4FF; pointer-events:none; }
+  .city select { appearance:none; -webkit-appearance:none; background:none; border:0; color:#EAF1FF; font:800 22px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; }
+  .city select option { color:#0D1B33; }
+  .sec { margin:0 0 26px; }
+  .sh { display:flex; align-items:center; margin:0 0 12px; }
+  .sh h3 { flex:1; margin:0; font-size:26px; font-weight:800; letter-spacing:-0.5px; color:#EAF1FF; }
+  .sh a { color:#8FB4FF; text-decoration:none; font-weight:700; font-size:15px; }
+  .rail { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
+  .rail::-webkit-scrollbar { display:none; }
+  .big { flex:none; width:260px; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
+  .big .ph { position:relative; width:260px; height:325px; border-radius:18px; overflow:hidden; background:#1B2D4F; }
+  .big .ph img { width:100%; height:100%; object-fit:cover; display:block; }
+  .big .ph .noimg { width:100%; height:100%; font-size:64px; background:var(--c,#1B2D4F); }
+  .tag { position:absolute; top:10px; left:10px; max-width:190px; padding:4px 9px; border-radius:8px; color:#0B1020; font-size:12px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .heart { position:absolute; top:10px; right:10px; width:40px; height:40px; border-radius:20px; background:rgba(8,12,28,.45); display:flex; align-items:center; justify-content:center; font-size:20px; color:#fff; }
+  .big b { display:block; font-size:20px; font-weight:800; line-height:1.2; margin-top:10px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .big .pr { display:block; font-size:16px; margin-top:3px; }
+  .big small, .rw small { display:block; color:#9FB3D6; font-size:14px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; }
+  .col { flex:none; width:300px; scroll-snap-align:start; }
+  .rw { display:flex; align-items:center; gap:12px; margin:0 0 12px; color:#EAF1FF; text-decoration:none; }
+  .rw img, .rw .noimg { flex:none; width:96px; height:96px; border-radius:14px; object-fit:cover; background:#1B2D4F; }
+  .rw .noimg { font-size:34px; }
+  .rw span { min-width:0; } .rw b { display:block; font-size:16px; font-weight:700; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .tile { flex:none; width:118px; background:#1B2D4F; border-radius:16px; padding:8px; text-align:center; color:#EAF1FF; text-decoration:none; scroll-snap-align:start; }
+  .tile img, .tile .noimg { width:102px; height:102px; border-radius:12px; object-fit:cover; display:block; }
+  .tile .noimg { font-size:40px; }
+  .tile b { display:block; font-size:14px; margin-top:8px; }
+  .noimg { display:flex; align-items:center; justify-content:center; }
+  .bar { position:sticky; bottom:12px; margin:28px auto 0; max-width:520px; display:flex; justify-content:space-around; background:rgba(30,40,70,.86);
+         backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px); border-radius:28px; padding:8px 6px; }
+  .bar a { flex:1; text-align:center; color:#EAF1FF; text-decoration:none; font-size:12px; font-weight:600; padding:4px 0; border-radius:20px; }
+  .bar a i { display:block; font-style:normal; font-size:22px; }
+  .bar a.on { background:rgba(143,180,255,.18); color:#8FB4FF; }
+"""
+DOW = (td.weekday() + 1) % 7  # 0 = niedziela, jak days_of_week w bazie
+
+
+def pic_of(img, emo, big=False):
+    return f'<img src="img/{img}" alt="" loading="lazy">' if img else f'<span class="noimg">{emo}</span>'
+
+
+def when_of(x):
+    w = fmt(x["start_date"]) if not x.get("end_date") or x["end_date"] == x["start_date"] else f"Until {fmt(x['end_date'])}"
+    w = w.replace(f" {td.year}", "")
+    return w + (f" · {hm(x['start_time'])}" if x.get("start_time") else "")
+
+
+def big_card(x):
+    global prev_img
+    cat = x.get("category") or ""
+    img = photo_for("event", f"event:{x['id']}", x["title"], f"{x['title']} {x.get('venue') or ''} {x.get('area') or ''}", cat, x.get("city") or "", prev_img)
+    prev_img = img
+    if img:
+        used.add(img)
+    t = theme(cat)
+    price = "" if x.get("is_free") else (x.get("price_text") or "")
+    acc = '<span class="acc" style="color:#7CF0C0">Free</span>' if x.get("is_free") else (f'<span class="acc" style="color:{t["accent"]}">{e(x.get("venue") or "")}</span>' if x.get("venue") else "")
+    return (f'<a class="big" {style_vars(cat)} href="e/event-{x["id"]}.html"><span class="ph">{pic_of(img, EMO.get(cat, "✨"))}'
+            f'<span class="tag" style="background:{t["accent"]}">{e(t["label"])}</span><span class="heart">♡</span></span>'
+            f'<b>{e(x["title"])}</b>' + (f'<span class="pr">{e(price)}</span>' if price else "") + f'<small>{e(when_of(x))}</small>{acc}</a>')
+
+
+def row_card(x, kind="event"):
+    global prev_img
+    cat = (x.get("category") if kind == "event" else x.get("deal_type")) or ""
+    title = x.get("title") or ""
+    img = photo_for(kind, f"{kind}:{x['id']}", title, f"{title} {x.get('venue') or ''}", cat, x.get("city") or "", prev_img)
+    prev_img = img
+    if img:
+        used.add(img)
+    t = theme(cat)
+    if kind == "event":
+        sub = when_of(x)
+        acc = '<span class="acc" style="color:#7CF0C0">Free</span>' if x.get("is_free") else (f'<span class="acc" style="color:{t["accent"]}">{e(x.get("price_text") or "")}</span>' if x.get("price_text") else "")
+    else:
+        sub = " · ".join(v for v in (x.get("venue"), f"{hm(x.get('start_time'))}–{hm(x.get('end_time'))}" if x.get("start_time") else "") if v)
+        acc = f'<span class="acc" style="color:{t["accent"]}">{e(x.get("price_text") or t["label"])}</span>'
+    return f'<a class="rw" href="e/{kind}-{x["id"]}.html">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
+
+
+def head_of(title, more=""):
+    return f'<div class="sh"><h3>{e(title)}</h3>{more}</div>'
+
+
+def rows_sec(title, items, kind="event", more=""):
+    if not items:
+        return ""
+    items = items[:15]
+    cols = "".join('<div class="col">' + "".join(row_card(x, kind) for x in items[k:k + 3]) + "</div>" for k in range(0, len(items), 3))
+    return f'<div class="sec">{head_of(title, more)}<div class="rail">{cols}</div></div>'
+
+
+options, panels = [], []
 prev_img = None
-for i, city in enumerate(CITIES):
+for city in CITIES:
     mine = [x for x in ev if (x.get("city") or "") == city]
-    t_list = sorted((x for x in mine if on(x, td)), key=rank)[:10]
+    t_list = sorted((x for x in mine if on(x, td)), key=rank)
     t_ids = {x["id"] for x in t_list}
-    w_list = sorted((x for x in mine if x["id"] not in t_ids and any(on(x, d) for d in wk if d > td)), key=rank)[:10]
+    w_list = sorted((x for x in mine if x["id"] not in t_ids and any(on(x, d) for d in wk if d > td)), key=rank)
     if not t_list and not w_list:
         continue
     slug = city.lower().replace(" ", "-")
-    tabs.append(f'<button data-c="{slug}"{" class=on" if not tabs else ""}>{e(city)}</button>')
+    options.append(f'<option value="{slug}">{e(city)}</option>')
+    more_city = f'<a href="things-to-do-{slug}.html">See all →</a>'
     body = ""
+    prev_img = None
     if t_list:
-        body += f"<h3>Today in {e(city)}</h3>" + "".join(card(x) for x in t_list)
+        body += f'<div class="sec">{head_of("Today", more_city)}<div class="rail">' + "".join(big_card(x) for x in t_list[:12]) + "</div></div>"
+    # kategorie z najbliższego tygodnia – najliczniejsze najpierw, kafelek ze zdjęciem
+    week_end = (td + dt.timedelta(days=7)).isoformat()
+    pool = [x for x in mine if x["start_date"] <= week_end]
+    by = {}
+    for x in pool:
+        by.setdefault(x.get("category") or "", []).append(x)
+    keys = sorted((k for k in by if k and len(by[k]) >= 2), key=lambda k: -len(by[k]))[:10]
+    if len(keys) >= 3:
+        tiles = ""
+        for k in keys:
+            x0 = by[k][0]
+            img = photo_for("event", f"tile:{city}:{k}", x0["title"], f"{x0['title']} {x0.get('venue') or ''}", k, city, prev_img)
+            prev_img = img
+            if img:
+                used.add(img)
+            tiles += f'<a class="tile" href="things-to-do-{slug}.html?c={e(k)}">{pic_of(img, EMO.get(k, "✨"))}<b>{e(theme(k)["label"])}</b></a>'
+        body += f'<div class="sec">{head_of("Categories")}<div class="rail">{tiles}</div></div>'
     if w_list:
-        body += f"<h3>This weekend in {e(city)}</h3>" + "".join(card(x) for x in w_list)
-    panels.append(f'<section id="{slug}"{"" if len(panels) == 0 else " hidden"}><h2>What\'s on in {e(city)}</h2>{body}</section>')
-home = app_look(open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read(), cat_tiles(PAGE_CATS))
-home = (home
-        .replace("{{GETAPP}}", GETAPP).replace("{{DATE}}", td.strftime("%A %d %B %Y").replace(" 0", " ")).replace("{{TABS}}", "".join(tabs)).replace("{{PANELS}}", "".join(panels)))
+        body += f'<div class="sec">{head_of("This weekend", "<a href=weekend.html>See all →</a>")}<div class="rail">' + "".join(big_card(x) for x in w_list[:12]) + "</div></div>"
+    body += rows_sec("Free today", [x for x in t_list if x.get("is_free")])
+    deals_today = sorted((x for x in dl if (x.get("city") or "") == city and DOW in (x.get("days_of_week") or [])), key=lambda x: (x.get("start_time") or "99", x["title"]))
+    body += rows_sec("Deals today", deals_today, "deal")
+    ending = sorted((x for x in mine if x.get("end_date") and x["end_date"] != x["start_date"] and td.isoformat() <= x["end_date"] <= (td + dt.timedelta(days=3)).isoformat()), key=lambda x: x["end_date"])
+    body += rows_sec("Last chance", ending)
+    panels.append(f'<section id="{slug}"{"" if not panels else " hidden"}>{body}</section>')
+home = open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read()
+home = home.replace("</style>", HOME_CSS + "</style>", 1)
+home = home.replace('<nav class="tabs">{{TABS}}</nav>', '<div class="top"><label class="city"><select id="city" aria-label="City">{{OPTIONS}}</select></label></div>')
+home = home.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>', 1)
+_m = re.search(r'(\s*<div class="getapp">.*?</div>\s*<h1>.*?</h1>\s*<p class="date">.*?</p>\s*<p class="date">.*?</p>)', home, flags=re.S)
+if _m:  # jak w apce: od razu miasto i sekcje; nagłówek strony, linki do miast i ramka apki niżej
+    home = home.replace(_m.group(1), "", 1).replace("{{PANELS}}", "{{PANELS}}" + _m.group(1), 1)
+home = home.replace("</main>", '  <nav class="bar" aria-label="Sections"><a class="on" href="index.html"><i>🌴</i>Today</a><a href="weekend.html"><i>📅</i>Weekend</a><a href="things-to-do-dubai.html"><i>📍</i>Dubai</a><a href="things-to-do-abu-dhabi.html"><i>📍</i>Abu Dhabi</a></nav>\n</main>', 1)
+home = re.sub(r"<script>\s*document\.querySelectorAll\('\.tabs button'\).*?</script>", """<script>
+(function () {
+  var sel = document.getElementById('city');
+  function show(v) { document.querySelectorAll('main section').forEach(function (s) { s.hidden = s.id !== v; }); try { localStorage.setItem('ot_city', v); } catch (e) {} }
+  try { var v = localStorage.getItem('ot_city'); if (v && document.getElementById(v)) sel.value = v; } catch (e) {}
+  sel.onchange = function () { show(sel.value); };
+  show(sel.value);
+})();
+</script>""", home, count=1, flags=re.S)
+home = (home.replace("{{GETAPP}}", GETAPP).replace("{{DATE}}", td.strftime("%A %d %B %Y").replace(" 0", " "))
+        .replace("{{OPTIONS}}", "".join(options)).replace("{{PANELS}}", "".join(panels)))
 with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
     fh.write(home)
 
