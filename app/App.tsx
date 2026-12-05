@@ -822,16 +822,22 @@ function Main({ fresh }: { fresh: boolean }) {
           {/* 4.12 (Bartosz, wzór Platinumlist): kategorie jako kafelki z ikonką i podpisem – jedno stuknięcie */}
           <View style={styles.catRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: 12 }}>
-              {['__all', ...catKeys].map((k) => {
+              {['__all', '__free', ...catKeys].map((k) => {
                 const all = k === '__all';
-                const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' } : labelFor(tab, k);
-                const on = all ? cats[tab].length === 0 : cats[tab].includes(k);  // 4.12 Bartosz: kilka kategorii naraz
+                const isFree = k === '__free';  // 5.12 Bartosz: kafelek Free zaraz po All (to samo co Free w Filtrach)
+                const c = all ? { label: 'All', accent: colors.primary, card: colors.chip, title: '#FFFFFF' }
+                  : isFree ? { label: 'Free', accent: colors.free, card: '#1E6B4C', title: '#FFFFFF' } : labelFor(tab, k);
+                const on = all ? cats[tab].length === 0 && !free : isFree ? free : cats[tab].includes(k);  // 4.12 Bartosz: kilka kategorii naraz
                 return (
                   <Pressable key={k} style={styles.catTile} accessibilityLabel={c.label} accessibilityRole="button" accessibilityState={{ selected: on }}
-                    onPress={() => { if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all ? [] : on ? cats[tab].filter((x) => x !== k) : [...cats[tab], k] }); count('filter', `cat:${tab}:${k}`, city); }}>
+                    onPress={() => {
+                      if (isFree) { setFree(!free); count('filter', `quick:free`, city); return; }
+                      if (all) setFree(false);
+                      if (!all && !on) bump(`${tab}:${k}`); setCats({ ...cats, [tab]: all ? [] : on ? cats[tab].filter((x) => x !== k) : [...cats[tab], k] }); count('filter', `cat:${tab}:${k}`, city);
+                    }}>
                     <View style={[styles.catIcon, { backgroundColor: c.card }, on && { borderColor: '#FFFFFF', borderWidth: 2 }]}>
                       {/* 4.12 (Bartosz): kolor kafelka = kolor kart tej kategorii, biała ikonka – łatwiej odnaleźć */}
-                      <Ionicons name={all ? 'apps' : iconFor(k)} size={22} color="#FFFFFF" />
+                      <Ionicons name={all ? 'apps' : isFree ? 'pricetag' : iconFor(k)} size={22} color="#FFFFFF" />
                     </View>
                     <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.8} style={[styles.catLabel, on && { color: '#FFFFFF', fontWeight: '800' }]}>{c.label}</Text>
                   </Pressable>
