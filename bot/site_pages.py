@@ -335,7 +335,9 @@ BIG = re.compile(r"etihad arena|etihad park|coca[- ]cola arena|louvre|dubai oper
 CITIES = ["Dubai", "Abu Dhabi", "Sharjah", "Al Ain", "Ras Al Khaimah", "Ajman", "Fujairah", "Umm Al Quwain"]
 td = dt.date.fromisoformat(today)
 fri = td + dt.timedelta(days=(4 - td.weekday()) % 7)  # piątek tego tygodnia (albo dziś)
-wk = [fri + dt.timedelta(days=i) for i in range(3)]
+if td.weekday() in (5, 6):  # sobota/niedziela: to jest TEN weekend, nie następny (błąd 5.12.2026)
+    fri = td
+wk = [d for d in (fri + dt.timedelta(days=i) for i in range(3)) if d.weekday() in (4, 5, 6)]
 
 
 def on(x: dict, day: dt.date) -> bool:
@@ -542,7 +544,8 @@ with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
 # ---- "This weekend in the UAE" (weekend.html): tygodniowe podsumowanie piątek–niedziela, bez AI (pomysł właściciela 26.11.2026)
 from urllib.parse import quote
 wdays = {(d.weekday() + 1) % 7 for d in wk}  # 0 = niedziela, jak days_of_week w bazie
-rng_txt = f"{wk[0].strftime('%a %d %b').replace(' 0', ' ')} – {wk[-1].strftime('%a %d %b').replace(' 0', ' ')}"
+rng_txt = (f"{wk[0].strftime('%a %d').replace(' 0', ' ')} – {wk[-1].strftime('%a %d %b').replace(' 0', ' ')}"
+           if len(wk) > 1 else wk[0].strftime('%a %d %b').replace(' 0', ' '))
 
 
 def deal_card(x: dict) -> str:
@@ -582,16 +585,17 @@ for city in CITIES:
         body += "<h3>Weekend brunches</h3>" + "".join(deal_card(x) for x in br)
     w_panels.append(f'<section id="{slug}"{"" if not w_panels else " hidden"}><h2>This weekend in {e(city)}</h2>{body}</section>')
     if top and city in ("Dubai", "Abu Dhabi", "Sharjah"):
-        wa_lines.append(f"{city}: " + "; ".join(x["title"] for x in top[:3]))
+        wa_lines.append(f"📍 *{city}*\n" + "\n".join(f"• {x['title'][:60]}" for x in top[:3]))
         if top_img is None:
             top_img = photo_for("event", f"event:{top[0]['id']}", top[0]["title"], f"{top[0]['title']} {top[0].get('venue') or ''}", top[0].get("category") or "", city)
             if top_img:
                 used.add(top_img)
-wa = quote(f"This weekend in the UAE ({rng_txt}):\n" + "\n".join(wa_lines) + f"\nMore: {SITE}/weekend.html")
+# ?d=data: WhatsApp trzyma stary podgląd linku; nowy adres co dzień = świeży podgląd ze zdjęciem
+wa = quote(f"🌴 *This weekend in the UAE* · {rng_txt}\n\n" + "\n\n".join(wa_lines) + f"\n\n👉 All picks: {SITE}/weekend.html?d={today}")
 weekend = app_look(open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read(), cat_tiles(PAGE_CATS + ["brunch"]))
 weekend = (weekend
            .replace("{{GETAPP}}", GETAPP).replace("{{RANGE}}", e(rng_txt)).replace("{{TABS}}", "".join(w_tabs)).replace("{{PANELS}}", "".join(w_panels))
-           .replace("{{WA}}", f"https://wa.me/?text={wa}").replace("{{OGDESC}}", e(" · ".join(wa_lines)[:280] or "Things to do this weekend across the UAE."))
+           .replace("{{WA}}", f"https://wa.me/?text={wa}").replace("{{OGDESC}}", e(" · ".join(re.sub(r"\s*\n•\s*", ", ", re.sub(r"[📍*]", "", l)).replace(",", ":", 1).strip() for l in wa_lines)[:280] or "Things to do this weekend across the UAE."))
            .replace("{{OGIMG}}", f"{SITE}/img/og-{top_img}" if top_img else f"{SITE}/img/og-default.jpg"))
 with open(os.path.join(OUT, "weekend.html"), "w", encoding="utf-8") as fh:
     fh.write(weekend)
@@ -621,7 +625,7 @@ for city in CITIES:
     title = f"Things to do in {city} today &amp; this weekend"
     pg = (app_look(WTPL.replace('<nav class="tabs">{{TABS}}</nav>', '{{CATSLOT}}'), cat_tiles(PAGE_CATS))
           .replace("{{GETAPP}}", GETAPP).replace("{{PANELS}}", f"<section>{body}</section>")
-          .replace("{{WA}}", f"https://wa.me/?text={quote(f'Things to do in {city}: {SITE}/things-to-do-{slug}.html')}")
+          .replace("{{WA}}", f"https://wa.me/?text={quote(f'📍 *Things to do in {city}* today & this weekend\n👉 {SITE}/things-to-do-{slug}.html?d={today}')}")
           .replace("{{OGDESC}}", e(f"{n_today} events on today in {city}, plus this weekend, free things to do and family days out. Updated daily."))
           .replace("{{OGIMG}}", f"{SITE}/img/og-default.jpg"))
     pg = re.sub(r"<title>.*?</title>", f"<title>{title} ({td.strftime('%b %Y')}) | OutToday</title>", pg, count=1, flags=re.S)
