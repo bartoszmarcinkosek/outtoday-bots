@@ -412,7 +412,7 @@ const styles = StyleSheet.create({
   calCell: { flex: 1, height: 44, alignItems: 'center', justifyContent: 'center', textAlign: 'center' },
   calDow: { color: colors.muted, fontSize: 12, height: 26, textAlignVertical: 'center' },
   calDay: { width: 38, height: 38, borderRadius: 19, alignItems: 'center', justifyContent: 'center' },
-  calToday: { borderWidth: 1, borderColor: colors.primary },
+  calToday: { borderWidth: 1, borderColor: colors.outline },
   desc: { color: colors.text, fontSize: 15, lineHeight: 21, marginBottom: 10 },
   fact: { flexDirection: 'row', paddingVertical: 7, borderTopWidth: 1, borderTopColor: colors.border },
   factKey: { color: colors.muted, width: 104, fontSize: 14 },

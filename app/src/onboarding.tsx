@@ -251,14 +251,14 @@ function Tile(p: { on: boolean; title: string; desc: string; photo: string; onPr
   useEffect(() => { Animated.spring(a, { toValue: p.on ? 1 : 0, friction: 5, tension: 120, useNativeDriver: true }).start(); }, [p.on]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <Pressable onPress={p.onPress} accessibilityLabel={p.title} accessibilityState={{ selected: p.on }}>
-      <Animated.View style={[st.tile, p.on && { borderColor: colors.primary }, { transform: [{ scale: a.interpolate({ inputRange: [0, 1], outputRange: [1, 0.95] }) }] }]}>
+      <Animated.View style={[st.tile, p.on && { borderColor: colors.outline }, { transform: [{ scale: a.interpolate({ inputRange: [0, 1], outputRange: [1, 0.95] }) }] }]}>
         <ImageBackground source={img(p.photo) as any} style={{ flex: 1 }} resizeMode="cover">
           <View style={st.tileShade} />
           <View style={{ position: 'absolute', left: 10, bottom: 8, right: 30 }}>
             <Text style={st.tileT}>{p.title}</Text>
             <Text style={st.tileD} numberOfLines={1}>{p.desc}</Text>
           </View>
-          <Animated.View style={[st.check, { backgroundColor: p.on ? colors.primary : 'transparent', transform: [{ scale: a.interpolate({ inputRange: [0, 0.6, 1], outputRange: [1, 1.25, 1] }) }] }]}>
+          <Animated.View style={[st.check, { backgroundColor: p.on ? colors.outline : 'transparent', transform: [{ scale: a.interpolate({ inputRange: [0, 0.6, 1], outputRange: [1, 1.25, 1] }) }] }]}>
             {p.on && <Ionicons name="checkmark" size={15} color={colors.bg} />}
           </Animated.View>
         </ImageBackground>
@@ -383,7 +383,7 @@ function Done(p: { saved: string[]; cards: Item[]; onEnd: () => void }) {
 
 const st = StyleSheet.create({
   center: { alignItems: 'center', justifyContent: 'center' },
-  ring: { position: 'absolute', width: 120, height: 120, borderRadius: 60, borderWidth: 2, borderColor: colors.primary },
+  ring: { position: 'absolute', width: 120, height: 120, borderRadius: 60, borderWidth: 2, borderColor: colors.outline },
   logo: { fontSize: 42, fontWeight: '800', color: colors.text, letterSpacing: -1 },
   muted: { color: colors.muted, fontSize: 14 },
   shade: { backgroundColor: 'rgba(13,27,51,0.35)', borderBottomWidth: 0 },
@@ -403,7 +403,7 @@ const st = StyleSheet.create({
   tileShade: { ...(StyleSheet.absoluteFill as object), backgroundColor: 'rgba(13,27,51,0.42)' },
   tileT: { color: colors.text, fontWeight: '700', fontSize: 14 },
   tileD: { color: '#c8d6ef', fontSize: 11 },
-  check: { position: 'absolute', top: 8, right: 8, width: 26, height: 26, borderRadius: 13, borderWidth: 2, borderColor: colors.primary, alignItems: 'center', justifyContent: 'center' },
+  check: { position: 'absolute', top: 8, right: 8, width: 26, height: 26, borderRadius: 13, borderWidth: 2, borderColor: colors.outline, alignItems: 'center', justifyContent: 'center' },
   card: { flex: 1, borderRadius: 24, overflow: 'hidden', backgroundColor: colors.surface },
   cardT: { color: colors.text, fontSize: 24, fontWeight: '800', lineHeight: 28, marginTop: 8 },
   cardD: { color: '#c8d6ef', fontSize: 14, marginTop: 6 },

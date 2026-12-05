@@ -8,6 +8,7 @@ export const colors = {
   surface: '#1E3560',
   chip: '#24406E',
   primary: '#FFBE82',
+  outline: '#8FB4FF',  // 5.12 Bartosz: obramówki nie pomarańczowe – jasnoniebieskie jak fale w logo
   text: '#EAF1FF',
   muted: '#AFC2E2',
   border: '#33507F',

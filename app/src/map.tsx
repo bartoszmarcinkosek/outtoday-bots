@@ -81,7 +81,7 @@ const styles = StyleSheet.create({
   dotOn: { width: 20, height: 20, borderRadius: 10, backgroundColor: colors.text },
   map: { height: '48%', width: '100%' },
   pin: {
-    backgroundColor: colors.surface, borderColor: colors.primary, borderWidth: 2, borderRadius: 14,
+    backgroundColor: colors.surface, borderColor: colors.outline, borderWidth: 2, borderRadius: 14,
     paddingHorizontal: 8, paddingVertical: 4, alignItems: 'center', maxWidth: 130,
   },
   pinOn: { backgroundColor: colors.primary },

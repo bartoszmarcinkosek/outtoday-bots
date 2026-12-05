@@ -189,7 +189,7 @@ APP_CSS = """
   h1 { font-size:24px; } h3 { color:#EAF1FF; font-size:18px; }
   .tabs button { border:1.5px solid #33507F; background:#24406E; padding:8px 15px; }
   .tabs button::before { content:"\\1F4CD  "; }
-  .tabs button.on { background:#24406E; color:#EAF1FF; border-color:#FFBE82; box-shadow:0 0 0 1px #FFBE82 inset; }
+  .tabs button.on { background:#24406E; color:#EAF1FF; border-color:#8FB4FF; box-shadow:0 0 0 1px #8FB4FF inset; }
   .cats { display:flex; gap:4px; overflow-x:auto; padding:12px 0 4px; scrollbar-width:none; }
   .cats::-webkit-scrollbar { display:none; }
   .cats button { flex:none; width:clamp(96px, calc((100vw - 24px) / 3.5), 132px); background:none; border:0; color:#EAF1FF; font:14px/1.2 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; padding:0; }
@@ -395,9 +395,9 @@ HOME_CSS = """
   .brand span { font-size:34px; font-weight:900; letter-spacing:-0.5px; color:#EAF1FF; }
   h1 { font-size:20px; margin-top:24px; }
   .top { display:flex; align-items:center; gap:10px; margin:4px 0 14px; }
-  .city { position:relative; display:inline-flex; align-items:center; border:2px solid #FFBE82; background:#24406E; border-radius:22px; padding:8px 40px 8px 16px; }
+  .city { position:relative; display:inline-flex; align-items:center; border:2px solid #8FB4FF; background:#24406E; border-radius:22px; padding:8px 40px 8px 16px; }
   .city::before { content:"\\1F4CD"; margin-right:8px; }
-  .city::after { content:"\\2304"; position:absolute; right:14px; top:2px; font-size:22px; color:#FFBE82; pointer-events:none; }
+  .city::after { content:"\\2304"; position:absolute; right:14px; top:2px; font-size:22px; color:#8FB4FF; pointer-events:none; }
   .city select { appearance:none; -webkit-appearance:none; background:none; border:0; color:#EAF1FF; font:800 22px -apple-system, "Segoe UI", Roboto, Arial, sans-serif; cursor:pointer; }
   .city select option { color:#16284E; }
   .sec { display:block; width:100%; margin:0 0 26px; }

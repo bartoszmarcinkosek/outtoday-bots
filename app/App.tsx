@@ -1481,7 +1481,7 @@ const styles = StyleSheet.create({
   header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10 },
   brand: { color: colors.text, fontSize: 27, fontFamily: fonts.head },
   // 2.12 (Bartosz): lokalizacja większa i bardziej widoczna – przycisk w ramce
-  where: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%', marginTop: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 20, backgroundColor: colors.chip, borderWidth: 1.5, borderColor: colors.primary },
+  where: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%', marginTop: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 20, backgroundColor: colors.chip, borderWidth: 1.5, borderColor: colors.outline },
   whereText: { color: colors.text, fontSize: 18, fontWeight: '800', marginHorizontal: 6, flexShrink: 1 },
   headBtn: { marginLeft: 18, padding: 4 },
   errorBox: { backgroundColor: colors.errorBg, marginHorizontal: 16, marginBottom: 8, padding: 10, borderRadius: 10 },
@@ -1516,7 +1516,7 @@ const styles = StyleSheet.create({
   tabPill: { alignItems: 'center', justifyContent: 'center', height: 28 },
   tabText: { color: colors.text, fontSize: 11, marginTop: 3, fontWeight: '600' },
   homeBtn: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 2, borderColor: 'rgba(255,255,255,0.15)' },
-  homeBtnOn: { borderColor: colors.primary, borderWidth: 2.5 },
+  homeBtnOn: { borderColor: colors.outline, borderWidth: 2.5 },
   favBadge: { position: 'absolute', top: -2, right: 2, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
   favBadgeText: { color: colors.bg, fontSize: 11, fontWeight: '800' },
   section: { color: colors.muted, fontSize: 13, fontWeight: '700', marginTop: 10, marginBottom: 8, textTransform: 'uppercase' },
@@ -1540,7 +1540,7 @@ const styles = StyleSheet.create({
   searchInput: { flex: 1, color: colors.text, fontSize: 16, paddingVertical: 12, marginHorizontal: 8 },
   shortcut: {
     flexDirection: 'row', alignItems: 'center', backgroundColor: colors.chip, borderRadius: 14, padding: 14,
-    marginBottom: 10, borderWidth: 1, borderColor: colors.primary,
+    marginBottom: 10, borderWidth: 1, borderColor: colors.outline,
   },
   shortcutText: { color: colors.text, fontSize: 16, fontWeight: '700', marginLeft: 10 },
 });
