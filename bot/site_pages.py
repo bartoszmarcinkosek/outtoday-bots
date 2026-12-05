@@ -22,6 +22,10 @@ H = {"apikey": KEY, "Authorization": f"Bearer {KEY}"}
 # Linki do sklepów: wpisz, gdy apka będzie publicznie dostępna (wtedy na stronach pojawi się przycisk "Get the app").
 PLAY_URL = ""      # np. https://play.google.com/store/apps/details?id=ae.outtoday.app
 APPSTORE_URL = ""  # np. https://apps.apple.com/app/id...
+# 5.12 Bartosz: jedna duża belka (logo + OutToday + opis + Coming soon) zamiast dwóch podobnych linii
+HEAD_STYLE = ('<main>\n  <style>.getapp{padding:14px 16px;gap:16px;margin-bottom:20px}.getapp img{width:64px;height:64px;border-radius:14px}'
+              '.getapp div{font-size:15px}.getapp b{font-size:32px;font-weight:900;letter-spacing:-0.5px;line-height:1.1;margin-bottom:2px}'
+              '.getapp .soon{font-size:14px}@media(max-width:480px){.getapp{gap:12px;padding:12px}.getapp img{width:52px;height:52px}.getapp b{font-size:26px}.getapp div{font-size:13px}.getapp .soon{font-size:12px;max-width:56px;text-align:center}}</style>')
 GETAPP = (" ".join(f'<a href="{u}">{n}</a>' for n, u in (("Google Play", PLAY_URL), ("App Store", APPSTORE_URL)) if u)
           or '<span class="soon">Coming soon</span>')
 today = dt.datetime.now(dt.timezone(dt.timedelta(hours=4))).date().isoformat()
@@ -244,7 +248,7 @@ def cat_tiles(keys) -> str:
 def app_look(page: str, cats: str = "") -> str:
     """Wygląd jak w apce: logo + nazwa, kafelki kategorii pod miastami, kolorowe karty."""
     page = page.replace("</style>", APP_CSS + "</style>", 1)
-    page = page.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>', 1)
+    page = page.replace("<main>", HEAD_STYLE, 1).replace("<b>OutToday app</b>", "<b>OutToday</b>")
     if cats:
         page = re.sub(r'(<nav class="tabs">.*?</nav>)', lambda m: m.group(1) + f'\n  <nav class="cats">{cats}</nav>', page, count=1, flags=re.S)
         if '<nav class="cats">' not in page:  # strony miast: bez zakładek miast
@@ -532,7 +536,7 @@ for city in CITIES:
 home = open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read()
 home = home.replace("</style>", HOME_CSS + "</style>", 1)
 home = home.replace('<nav class="tabs">{{TABS}}</nav>', '<div class="top"><label class="city"><select id="city" aria-label="City">{{OPTIONS}}</select></label></div>')
-home = home.replace("<main>", '<main>\n  <div class="brand"><img src="apple-touch-icon.png" alt=""><span>OutToday</span></div>', 1)
+home = home.replace("<main>", HEAD_STYLE, 1).replace("<b>OutToday app</b>", "<b>OutToday</b>")
 _m = re.search(r'(\s*<h1>.*?</h1>\s*<p class="date">.*?</p>\s*<p class="date">.*?</p>)', home, flags=re.S)
 if _m:  # jak w apce: od razu miasto i sekcje; nagłówek strony i linki do miast niżej; ramka z apką zostaje na górze (5.12.2026)
     home = home.replace(_m.group(1), "", 1).replace("{{PANELS}}", "{{PANELS}}" + _m.group(1), 1)
