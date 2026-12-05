@@ -599,7 +599,7 @@ function Main({ fresh }: { fresh: boolean }) {
   }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeCount =
-    Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
+    Number(free) + Number(kid) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
     (tab === 'places' && inOut !== 'all' ? 1 : 0) + (tab === 'places' && topOnly ? 1 : 0) + (tab === 'places' && openOnly ? 1 : 0) +
     ((tab === 'deals' || tab === 'events') && cap !== null ? 1 : 0);
 
@@ -732,11 +732,22 @@ function Main({ fresh }: { fresh: boolean }) {
             <Ionicons name="search" size={27} color={colors.text} />
           </Pressable>
         </View>
-        <Pressable onPress={() => setShowWhere(true)} style={styles.where} hitSlop={8}>
-          <Ionicons name="location" size={20} color={colors.primary} />
-          <Text style={styles.whereText} numberOfLines={1}>{whereLabel}</Text>
-          <Ionicons name="chevron-down" size={18} color={colors.primary} />
-        </Pressable>
+        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
+          <Pressable onPress={() => setShowWhere(true)} style={[styles.where, { flexShrink: 1 }]} hitSlop={8}>
+            <Ionicons name="location" size={20} color={colors.primary} />
+            <Text style={styles.whereText} numberOfLines={1}>{whereLabel}</Text>
+            <Ionicons name="chevron-down" size={18} color={colors.primary} />
+          </Pressable>
+          <View style={{ flex: 1 }} />
+          {/* 5.12 Bartosz: Map w linii z miastem, po prawej */}
+          {MAP_OK && (tab === 'events' || tab === 'places' || tab === 'deals') && (
+            <Pressable onPress={() => setView(view === 'list' ? 'map' : 'list')} style={[styles.tool, { marginRight: 0, marginLeft: 10, marginTop: 8 }, view === 'map' && styles.toolOn]}
+              hitSlop={8} accessibilityRole="button" accessibilityLabel={view === 'list' ? 'Map' : 'List'}>
+              <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={16} color={view === 'map' ? colors.bg : colors.text} />
+              <Text style={[styles.toolText, view === 'map' && { color: colors.bg, fontWeight: '700' }]}>{view === 'list' ? 'Map' : 'List'}</Text>
+            </Pressable>
+          )}
+        </View>
       </View>
 
       {error && (
@@ -842,22 +853,6 @@ function Main({ fresh }: { fresh: boolean }) {
                 <Text style={styles.toolText}>Clear</Text>
               </Pressable>
             )}
-            {(['free', 'kids'] as const).map((k) => {  // 5.12 Bartosz: Free i Kids w każdej zakładce
-              const on = k === 'free' ? free : kid;
-              return (
-                <Pressable key={k} accessibilityRole="button" accessibilityState={{ selected: on }} style={[styles.tool, on && styles.toolOn]}
-                  onPress={() => { if (k === 'free') setFree(!free); else setKid(!kid); count('filter', `quick:${k}`, city); }}>
-                  <Ionicons name={k === 'free' ? 'pricetag-outline' : 'happy-outline'} size={15} color={on ? colors.bg : colors.text} />
-                  <Text style={[styles.toolText, on && { color: colors.bg, fontWeight: '700' }]}>{k === 'free' ? 'Free' : 'Kids'}</Text>
-                </Pressable>
-              );
-            })}
-            <View style={{ flex: 1 }} />
-            {/* 5.12 Bartosz: Map po prawej, w linii z Free i Kids */}
-            {MAP_OK && <Pressable onPress={() => setView(view === 'list' ? 'map' : 'list')} style={styles.tool} accessibilityLabel={view === 'list' ? 'Map' : 'List'}>
-              <Ionicons name={view === 'list' ? 'map-outline' : 'list-outline'} size={16} color={colors.text} />
-              <Text style={styles.toolText}>{view === 'list' ? 'Map' : 'List'}</Text>
-            </Pressable>}
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
           </ScrollView>}
           {cats[tab].length > 0 && (
@@ -996,10 +991,12 @@ function Main({ fresh }: { fresh: boolean }) {
               </View>
             </>
           )}
-          {/* 5.12 Bartosz: Free i Kids tylko na pasku pod kategoriami – w Filtrach się nie dublują */}
+          {/* 5.12 Bartosz: Free i Kids w Filtrach (pasek pod kategoriami ma tylko Filters); Map obok miasta */}
           <Text style={styles.section}>Show only</Text>
           <View style={styles.wrap}>
             {([
+              { key: 'free', label: 'Free', on: free, set: setFree, color: colors.free, icon: 'pricetag-outline' },
+              { key: 'kid', label: 'Kid-friendly', on: kid, set: setKid, icon: 'happy-outline' },
               { key: 'ladies', label: 'Ladies only', on: ladies, set: setLadies, icon: 'woman-outline' },
               { key: 'pet', label: 'Pet-friendly', on: pet, set: setPet, icon: 'paw-outline' },
             ] as { key: string; label: string; on: boolean; set: (v: boolean) => void; color?: string; icon: IconName }[])
