@@ -91,3 +91,11 @@
 2026-12-04 | deal | aa59dc36-c63d-4429-8663-d47cb59a6cc6 | Double Shift Happy Hour | got happy_hour-8 | AI: Shows an evening wine-and-cheese setting, not a daytime sports bar happy hour starting at 15:00.
 2026-12-04 | deal | cded4c15-8ff4-4163-8c60-5a5b4473114f | Sunday All Star Night | got night_out-8 | AI: Shows a beachfront venue, but the deal is at an indoor karaoke bar in a city hotel
 2026-12-04 | deal | f0befb82-ba8a-47a1-95a9-2bb053807816 | South Asian Night | got dinner-11 | AI: Shows East and Southeast Asian dishes, not South Asian buffet food.
+2026-12-05 | event | 2d6b7b2c-6cb9-4012-8826-592d8d2f7789 | Fun Run at Al Wathba Park | got running-1 | AI: Al Wathba Park is inland, but the photo shows a seafront promenade with sea.
+2026-12-05 | event | 65bad5e5-28f7-4a9a-af27-b600c7a42e57 | New Year's Eve Italian Gala Dinner at Cinque Trattoria | got nye-40 | AI: Shows an outdoor harbour skyline (looks like Hong Kong), not a Dubai trattoria gala dinner
+2026-12-05 | event | a565fb7e-b3ce-4d19-a9eb-e511481a50fa | Christmas Festive Afternoon at XPark Jr | got xmas-73 | AI: Shows an adult formal party, not a children's festive afternoon with crafts and Santa.
+2026-12-05 | event | d4a203fb-e9b9-42d5-b331-24f9928ab29f | Christmas Tree Lighting Ceremony | got xmas-72 | AI: Skyline across the water looks like another city's waterfront, not a Fujairah hotel lobby.
+2026-12-05 | event | d5177548-c7b1-4d7b-940e-03655b79cbc3 | Fury vs Joshua Live Screening | got sportscreen-80 | AI: Card is a boxing fight screening; the photo shows a football pitch and match.
+2026-12-05 | event | ee09a799-2887-4169-a1a4-89f0eaedc02d | Jebel Ali Racing – Saturday Race Day | got sport-50 | AI: Shows padel, not horse racing; also night scene for an afternoon event.
+2026-12-05 | deal | 6f2ce19b-581a-417e-8b71-671199cac60d | British Street Food Night | got dinner-10 | AI: Sushi photo for a British street food night; wrong cuisine.
+2026-12-05 | deal | b39976a2-9b8b-42c4-b68d-6776ba6a1a49 | Level 47 Happy Hour | got happy_hour-2 | AI: Beach backdrop for a city-centre hotel bar in Downtown Dubai, which is clearly inland
