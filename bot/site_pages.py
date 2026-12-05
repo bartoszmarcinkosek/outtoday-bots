@@ -392,16 +392,16 @@ HOME_CSS = """
   .sh { display:flex; align-items:center; margin:0 0 12px; }
   .sh h3 { flex:1; margin:0; font-size:26px; font-weight:800; letter-spacing:-0.5px; color:#EAF1FF; }
   .sh a { color:#8FB4FF; text-decoration:none; font-weight:700; font-size:15px; }
-  .rail { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
+  .rail { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 16px; margin:0 -16px; padding:0 16px 6px; scrollbar-width:none; }
   .rail::-webkit-scrollbar { display:none; }
-  .big { flex:none; width:260px; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
-  .big .ph { position:relative; width:260px; height:325px; border-radius:18px; overflow:hidden; background:#1B2D4F; }
+  .big { flex:none; display:block; width:240px; scroll-snap-align:start; color:#EAF1FF; text-decoration:none; }
+  .big .ph { position:relative; display:block; width:240px; height:160px; border-radius:18px; overflow:hidden; background:#1B2D4F; }
   .big .ph img { width:100%; height:100%; object-fit:cover; display:block; }
-  .big .ph .noimg { width:100%; height:100%; font-size:64px; background:var(--c,#1B2D4F); }
+  .big .ph .noimg { width:100%; height:100%; font-size:48px; background:var(--c,#1B2D4F); }
   .tag { position:absolute; top:10px; left:10px; max-width:190px; padding:4px 9px; border-radius:8px; color:#0B1020; font-size:12px; font-weight:800; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .heart { position:absolute; top:10px; right:10px; width:40px; height:40px; border-radius:20px; background:rgba(8,12,28,.45); display:flex; align-items:center; justify-content:center; font-size:20px; color:#fff; }
-  .big b { display:block; font-size:20px; font-weight:800; line-height:1.2; margin-top:10px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
-  .big .pr { display:block; font-size:16px; margin-top:3px; }
+  .big b { display:block; font-size:17px; font-weight:800; line-height:1.2; margin-top:10px; overflow:hidden; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .big .pr { display:block; font-size:14px; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .big small, .rw small { display:block; color:#9FB3D6; font-size:14px; margin-top:2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .acc { display:block; font-size:14px; font-weight:700; margin-top:3px; }
   .col { flex:none; width:300px; scroll-snap-align:start; }
