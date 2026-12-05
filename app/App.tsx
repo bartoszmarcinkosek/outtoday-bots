@@ -6,7 +6,7 @@ import * as Location from 'expo-location';
 import { StatusBar } from 'expo-status-bar';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Alert, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
+  ActivityIndicator, Alert, Animated, Easing, FlatList, Image, LayoutAnimation, Linking, Modal, Platform, Pressable, RefreshControl, ScrollView, Share, StyleSheet, Text, TextInput, View,
 } from 'react-native';
 import { SafeAreaProvider, SafeAreaView, useSafeAreaInsets } from 'react-native-safe-area-context';
 import { AppData, fetchAll, loadCached } from './src/api';
@@ -74,6 +74,20 @@ const FAV_SNAP_KEY = 'outtoday.favsnap.v1';
 const normTitle = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
+// 5.12: chowanie górnych pasków z animacją wysokości (LayoutAnimation na Androidzie nie animowało – paski znikały skokiem)
+function Collapse(props: { show: boolean; children: React.ReactNode }) {
+  const [h, setH] = useState(0);
+  const [a] = useState(() => new Animated.Value(props.show ? 1 : 0));
+  useEffect(() => {
+    Animated.timing(a, { toValue: props.show ? 1 : 0, duration: 220, easing: Easing.inOut(Easing.ease), useNativeDriver: false }).start();
+  }, [props.show, a]);
+  return (
+    <Animated.View style={{ overflow: 'hidden', opacity: a, height: h ? a.interpolate({ inputRange: [0, 1], outputRange: [0, h] }) : props.show ? undefined : 0 }}>
+      <View onLayout={(e) => { const v = e.nativeEvent.layout.height; if (v && Math.abs(v - h) > 0.5) setH(v); }}>{props.children}</View>
+    </Animated.View>
+  );
+}
+
 // Mapa: iPhone – Apple Maps; Android – Google Maps (klucz w EAS env, jest we wszystkich buildach Androida od 18.11; włączone 5.12.2026).
 const MAP_OK = Platform.OS === 'ios' || Platform.OS === 'android';
 // Listopad–marzec: sezon na wyjścia, więc "Outdoor" idzie pierwsze. Latem pierwsze jest "Indoor (AC)".
@@ -204,10 +218,10 @@ function Main({ fresh }: { fresh: boolean }) {
   const onListScroll = (e: { nativeEvent: { contentOffset: { y: number } } }) => {
     const y = e.nativeEvent.contentOffset.y; const dy = y - lastY.current; lastY.current = y;
     if (restoreTo.current == null) offsets.current[tab] = y;
-    if (y < 20) { if (!bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); } return; }
+    if (y < 20) { if (!bars) setBars(true); return; }
     // krótka lista: nie chowamy belek, bo ekran by przeskakiwał (4.12)
     if (listH.current.content - listH.current.view < 250) return;
-    if (dy > 12 && bars) { LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(false); }
+    if (dy > 12 && bars) setBars(false);
   };
   // Ile razy użyto każdego filtra. Najczęstsze trafiają na górę panelu filtrów.
   const [usage, setUsage] = useState<Record<string, number>>({});
@@ -773,7 +787,8 @@ function Main({ fresh }: { fresh: boolean }) {
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
       ) : (
         <>
-          {bars && tab === 'events' && (
+          {tab === 'events' && (
+            <Collapse show={bars}>
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               {/* 25.11.2026: bez Tomorrow; Pick a date zaraz po Today */}
@@ -790,8 +805,10 @@ function Main({ fresh }: { fresh: boolean }) {
               <Chip small label="Last chance" icon="hourglass-outline" active={lastChance} onPress={() => { setLastChance(!lastChance); count('filter', 'quick:last', city); }} />
             </ScrollView>
             </View>
+            </Collapse>
           )}
-          {bars && tab === 'places' && (
+          {tab === 'places' && (
+            <Collapse show={bars}>
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               <Chip small label="All places" icon="apps-outline" active={!topOnly && !openOnly} onPress={() => { setTopOnly(false); setOpenOnly(false); }} />
@@ -805,8 +822,10 @@ function Main({ fresh }: { fresh: boolean }) {
               )}
             </ScrollView>
             </View>
+            </Collapse>
           )}
-          {bars && tab === 'deals' && (
+          {tab === 'deals' && (
+            <Collapse show={bars}>
             <View style={styles.chipRow}>
             <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chipRowIn}>
               <Chip small label="Any day" icon="infinite-outline" active={dealDay === null} onPress={() => setDealDay(null)} />
@@ -817,6 +836,7 @@ function Main({ fresh }: { fresh: boolean }) {
               ))}
             </ScrollView>
             </View>
+            </Collapse>
           )}
 
           {/* 4.12 (Bartosz, wzór Platinumlist): kategorie jako kafelki z ikonką i podpisem – jedno stuknięcie */}
@@ -847,7 +867,7 @@ function Main({ fresh }: { fresh: boolean }) {
           </View>
           {/* 4.12 Bartosz: sortowanie tylko w Filtrach – na ekranie za dużo opcji naraz */}
           {/* 5.12: przewijany w bok – na Androidzie (szersza czcionka, doszedł przycisk Map) Kids wypadał poza ekran */}
-          {bars && <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, flexShrink: 0, height: 40, marginBottom: 6 }} contentContainerStyle={[styles.toolbar, { flexGrow: 1, marginBottom: 0 }]}>
+          <Collapse key={`tb-${tab}`} show={bars}><ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ flexGrow: 0, flexShrink: 0, height: 40, marginBottom: 6 }} contentContainerStyle={[styles.toolbar, { flexGrow: 1, marginBottom: 0 }]}>
             <Pressable onPress={openFilters} accessibilityRole="button" style={[styles.tool, activeCount > 0 && styles.toolOn]}>
               <Ionicons name="options-outline" size={16} color={activeCount > 0 ? colors.bg : colors.text} />
               <Text style={[styles.toolText, activeCount > 0 && { color: colors.bg, fontWeight: '700' }]}>
@@ -860,7 +880,7 @@ function Main({ fresh }: { fresh: boolean }) {
               </Pressable>
             )}
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
-          </ScrollView>}
+          </ScrollView></Collapse>
           {cats[tab].length > 0 && (
             <Text style={styles.activeCat}>Showing: {cats[tab].map((k) => labelFor(tab, k).label).join(', ')}</Text>
           )}
@@ -932,7 +952,7 @@ function Main({ fresh }: { fresh: boolean }) {
           return (
             <Pressable key={t.key} accessibilityRole="tab" accessibilityState={{ selected: tab === t.key }} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
               // 4.12 Bartosz: ponowne stuknięcie w aktywną zakładkę – płynnie na górę i belki filtrów wracają
-              if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut); setBars(true); return; }
+              if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); setBars(true); return; }
               setTab(t.key); setView('list'); count('tab', t.key, city); }}>
               {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
               <View style={styles.tabPill}>

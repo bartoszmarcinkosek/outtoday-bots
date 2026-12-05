@@ -452,7 +452,7 @@ def big_card(x):
 
 
 def short_price(t):
-    t = re.split(r"\s*(?:;|\(|\s–\s|\s-\s|,\s(?=[A-Z]))", t or "")[0].strip(" ·")
+    t = re.split(r"\s*(?:;|\(|\s·\s|\s–\s|\s-\s|,\s(?=[A-Z]))", t or "")[0].strip(" ·")
     return t if len(t) <= 34 else t[:32].rsplit(" ", 1)[0] + "…"
 
 
