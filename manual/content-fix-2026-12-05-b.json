@@ -1,0 +1,71 @@
+{
+ "note": "11:07 run: start times from organiser / ticket-seller pages and official Instagram posts; one recital marked cancelled by the ticket seller removed",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "848e4303-777f-4a6d-9c36-c97e96fab781",
+   "set": {
+    "start_time": "06:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e6362e1f-d947-4c1e-934c-7bde4a03eb70",
+   "set": {
+    "start_time": "18:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d34b22df-09da-484c-ab79-b5204238549a",
+   "set": {
+    "start_time": "11:00",
+    "end_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "435b2a06-8cb3-43a6-b7dd-3d75fef549ee",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b5ee4aa-f44c-45ec-a834-f3c13a5e3218",
+   "set": {
+    "start_time": "11:00",
+    "end_time": "14:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c16a829-31ea-4f74-ab5e-f2cf3fe72dd6",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9233787c-b442-4634-a17a-2dcf486c6236",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "51aca5b5-f832-4ba4-9ee0-0a1b73cc89df",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
