@@ -4,14 +4,14 @@
 export const fonts = { head: 'Gelasio-SemiBold', headRegular: 'Gelasio-Regular' };
 
 export const colors = {
-  bg: '#16284E',
-  surface: '#1E3560',
-  chip: '#24406E',
+  bg: '#112141',
+  surface: '#192E53',
+  chip: '#1F3961',
   primary: '#8FB4FF',  // 5.12 Bartosz: bez pomarańczowych akcentów (See all, For you, ramki)
   outline: '#8FB4FF',  // 5.12 Bartosz: obramówki nie pomarańczowe – jasnoniebieskie jak fale w logo
   text: '#EAF1FF',
   muted: '#AFC2E2',
-  border: '#33507F',
+  border: '#2E4972',
   free: '#7CF0C0',
   errorBg: '#5A1A1D',
   errorText: '#FFD0D2',

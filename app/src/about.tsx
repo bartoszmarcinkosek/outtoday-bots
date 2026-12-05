@@ -98,6 +98,6 @@ const styles = StyleSheet.create({
   input: { color: colors.text, fontSize: 15, borderWidth: 1, borderColor: colors.border, borderRadius: 10, padding: 10, marginBottom: 8, textAlignVertical: 'top' },
   err: { color: '#FF8A8A', fontSize: 13, marginBottom: 8 },
   btn: { backgroundColor: colors.primary, borderRadius: 10, paddingVertical: 11, alignItems: 'center' },
-  btnText: { color: '#16284E', fontSize: 16, fontWeight: '700' },
+  btnText: { color: '#112141', fontSize: 16, fontWeight: '700' },
   note: { color: colors.muted, fontSize: 12, marginTop: 12, lineHeight: 17 },
 });

@@ -13,12 +13,12 @@ export class ErrorBoundary extends React.Component<{ children: React.ReactNode }
   render() {
     if (!this.state.failed) return this.props.children;
     return (
-      <View style={{ flex: 1, backgroundColor: '#16284E', alignItems: 'center', justifyContent: 'center', padding: 32 }}>
+      <View style={{ flex: 1, backgroundColor: '#112141', alignItems: 'center', justifyContent: 'center', padding: 32 }}>
         <Text style={{ color: '#EAF1FF', fontSize: 20, fontWeight: '700', marginBottom: 10, textAlign: 'center' }}>Something went wrong</Text>
         <Text style={{ color: '#9FB3D9', fontSize: 15, marginBottom: 24, textAlign: 'center' }}>We have been notified and will fix it. Please reopen the app.</Text>
         <Pressable onPress={() => { Updates.reloadAsync().catch(() => this.setState({ failed: false })); }}
           style={{ backgroundColor: '#8FB4FF', paddingVertical: 12, paddingHorizontal: 28, borderRadius: 12 }}>
-          <Text style={{ color: '#16284E', fontWeight: '700', fontSize: 16 }}>Reload</Text>
+          <Text style={{ color: '#112141', fontWeight: '700', fontSize: 16 }}>Reload</Text>
         </Pressable>
       </View>
     );
