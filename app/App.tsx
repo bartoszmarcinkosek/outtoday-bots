@@ -841,7 +841,7 @@ function Main({ fresh }: { fresh: boolean }) {
                 <Text style={styles.toolText}>Clear</Text>
               </Pressable>
             )}
-            {tab === 'events' && (['free', 'kids'] as const).map((k) => {
+            {(['free', 'kids'] as const).map((k) => {  // 5.12 Bartosz: Free i Kids w każdej zakładce
               const on = k === 'free' ? free : kid;
               return (
                 <Pressable key={k} style={[styles.tool, on && styles.toolOn]}
