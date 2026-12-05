@@ -428,7 +428,7 @@ const SHORTCUTS: [string[], Shortcut][] = [
   [['beach', 'beaches', 'pool'], { tab: 'places', key: 'beaches', label: 'Beaches & Pools' }],
   [['park', 'parks'], { tab: 'places', key: 'parks', label: 'Parks & Nature' }],
   [['museum', 'museums', 'gallery'], { tab: 'places', key: 'museums', label: 'Museums & Culture' }],
-  [['kids', 'play area', 'playground'], { tab: 'places', key: 'kids', label: 'Kids & Play' }],
+  [['kids', 'play area', 'playground'], { tab: 'places', key: 'kids', label: 'Family & Kids' }],
   [['mall', 'malls', 'souk', 'souks', 'market'], { tab: 'places', key: 'markets', label: 'Markets & Malls' }],
   [['day trip', 'day trips'], { tab: 'places', key: 'daytrips', label: 'Day Trips' }],
   [['farm', 'farms', 'oasis', 'oases', 'desert'], { tab: 'places', key: 'daytrips', label: 'Day Trips (farms, oases, desert)' }],

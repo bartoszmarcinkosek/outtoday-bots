@@ -39,7 +39,7 @@ export const categories: Record<string, CategoryStyle> = {
   museums: { label: 'Museums', card: '#1C3A7A', title: '#EAF1FF', sub: '#B7CEFF', accent: '#A9C6FF' },
   attractions: { label: 'Attractions', card: '#7A1F5C', title: '#FFEAF6', sub: '#FFBFE3', accent: '#FFADDB' },
   active: { label: 'Active', card: '#0F5A44', title: '#E6FBF3', sub: '#A8E8D0', accent: '#8FE3C3' },
-  kids: { label: 'Kids', card: '#6B5A00', title: '#FFF8DC', sub: '#F0E2A0', accent: '#E8D47A' },
+  kids: { label: 'Family & Kids', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },  // 5.12 Bartosz: jednolicie – Family & Kids wszędzie
   markets: { label: 'Shopping', card: '#7A3A0C', title: '#FFF0E5', sub: '#FFCFAD', accent: '#FFBE94' },
   studios: { label: 'Studios', card: '#6E1F7A', title: '#FCEBFF', sub: '#EBC0F5', accent: '#E2A8F0' },
   daytrips: { label: 'Day Trips', card: '#33425A', title: '#EDF2F9', sub: '#C2CEDF', accent: '#B3C1D6' },
