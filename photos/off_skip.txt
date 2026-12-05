@@ -1,2 +1,8 @@
 # Karty z photoOff.ts, których NIE generować ponownie w cotygodniowej kolejce GPT (zdjęcie odrzucone przy przeglądzie).
 # Jedna linia: <id albo 8 pierwszych znaków> powód
+2b00c7b3 odkryte ramiona na pierwszym planie (zasada skromnego ubioru)
+c96cb8d8 AI portret konkretnego miejsca (Hindu Temple Dubai) – zakaz
+cc1db7cb AI portret konkretnego miejsca (Abandoned Masjid Dibba) – zakaz
+d5177548 na ekranie prawdziwi bokserzy (wizerunek osób)
+dd7e85c9 mężczyzna w tle przy klubie tylko dla pań
+e42eae0e widoczne twarze dzieci

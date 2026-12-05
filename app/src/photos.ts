@@ -698,7 +698,7 @@ const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'footba
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
 const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
-  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
+  'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
   'mangrove-30': 'Umm Al Quwain', 'mangrove-31': 'Umm Al Quwain' };  // panoramy z wieżą jak Burj Khalifa (porządna kontrola 29.11)
@@ -1591,6 +1591,20 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   ['0727d0e8-5f58-4dcf-9628-5568a43ff424', ['nationalday-50']],  // Eid Al Etihad (final day), Umm Al Emarat Park – 5.12: była ikonka zamiast zdjęcia
   ['8f143759-5067-46a8-ad4a-18733d8c85da', ['nationalday-51', 'nationalday-50']],  // Eid Al Etihad, Umm Al Emarat Park – inne zdjęcie niż karta obok
+  ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['musical_road-60']],  // Musical Road (6.12 GPT)
+  ['2d6b7b2c-6cb9-4012-8826-592d8d2f7789', ['fun_run_park-60']],  // Fun Run at Al Wathba Park (6.12 GPT)
+  ['53d08a90-0ea6-49c2-9187-5d9816598609', ['orchestra_outdoor-60']],  // TREES - Sam Green x UAE National Orchestra (6.12 GPT)
+  ['615a9348-5b73-4700-bfe5-fb4a0e6fe9fb', ['runway-60']],  // FP Runway Show at Palazzo Versace Dubai (6.12 GPT)
+  ['65bad5e5-28f7-4a9a-af27-b600c7a42e57', ['nye_italian-60']],  // New Year's Eve Italian Gala Dinner at Cinque Trattoria (6.12 GPT)
+  ['6f2ce19b-581a-417e-8b71-671199cac60d', ['street_food_british-60']],  // British Street Food Night (6.12 GPT)
+  ['7780c71c-6ab1-4222-8cbd-94059d1e36e0', ['dibba_coast-60']],  // Fujairah Sea View (Dibba coast) (6.12 GPT)
+  ['97342bac-78ba-433a-a5b5-0405189b0c1c', ['orchestra_xmas-60']],  // UAE National Orchestra – Winter Concert: A Festive Evening with the Orchestra (6.12 GPT)
+  ['a565fb7e-b3ce-4d19-a9eb-e511481a50fa', ['xmas_kids_party-60']],  // Christmas Festive Afternoon at XPark Jr (6.12 GPT)
+  ['a969e8e5-bf49-429d-bb11-dacb108a1751', ['beekeeping-60']],  // Terra's Novice Beekeeping Course at Expo City Dubai (6.12 GPT)
+  ['b39976a2-9b8b-42c4-b68d-6776ba6a1a49', ['rooftop_happy_hour-60']],  // Level 47 Happy Hour (6.12 GPT)
+  ['d4a203fb-e9b9-42d5-b331-24f9928ab29f', ['xmas_lobby_sea-60']],  // Christmas Tree Lighting Ceremony (6.12 GPT)
+  ['e6362e1f-d947-4c1e-934c-7bde4a03eb70', ['kathak-60']],  // Srijan – The Infinite Cycle of Creation (Kathak Dance) (6.12 GPT)
+  ['ee09a799-2887-4169-a1a4-89f0eaedc02d', ['horse_racing-60']],  // Jebel Ali Racing – Saturday Race Day (6.12 GPT)
   ['c32141ca-273a-41d5-986b-894f9da02e18', ['day_pass-2', 'day_pass-1']],  // Drift Beach Dubai – 5.12 Aga: klub z basenem infinity, nie zatłoczona plaża (zdjęcie ogólne, nie udaje miejsca)
   // tester 5.12 (po sprawdzeniu photo-audit): karty, które po regułach wciąż miały złe zdjęcie
   ['cded4c15-8ff4-4163-8c60-5a5b4473114f', ['night_out-5']],  // Sunday All Star Night (Lucky Voice – karaoke) – nie plażowy lounge
