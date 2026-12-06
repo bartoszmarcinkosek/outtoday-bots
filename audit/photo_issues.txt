@@ -101,3 +101,11 @@
 2026-12-05 | deal | b39976a2-9b8b-42c4-b68d-6776ba6a1a49 | Level 47 Happy Hour | got happy_hour-2 | AI: Beach backdrop for a city-centre hotel bar in Downtown Dubai, which is clearly inland
 2026-12-06 | event | 795fab6d-a63d-43a5-9e5c-f302b98b995a | Nature Tots at Terra Garden | got theatre-2 | AI: Indoor theatre performance at night; card is a morning outdoor garden session for toddlers.
 2026-12-06 | event | e6f2419b-2a3f-4bed-895e-7e9901145ab8 | Dubai Racing Carnival: Fashion Friday | got sport-51 | AI: Football match photo for a horse racing fashion day at Meydan
+2026-12-06 | event | 6dc0f4f6-5cf5-4c2e-922e-27d1576c9134 | Yusuf – Line As Witness | got lm_p_alserkal_avenue-3 | AI WEAK: Right place, but the subject is a parked tram, not the gallery or art
+2026-12-06 | event | f755dc52-9e71-4131-9d62-5746f4a13656 | The Worlds We Carry | got lm_p_alserkal_avenue-3 | AI WEAK: Shows a parked tourist tram in a lot, not the art venue or an art-related scene; sign is cropped.
+2026-12-06 | place | 1eaf3cf4-0c02-4938-aebe-531f1b9b26c0 | Mohammed Bin Salem Mosque | got lm_p_mohammed_bin_salem_mosque-1 | AI WEAK: Traditional heritage architecture, but a derelict ruin rather than the restored mosque described; no mosque features visible.
+2026-12-06 | place | 3255e4c8-0042-424d-aa27-69c0a1edc839 | Cactus Farm Asimah | got cropfarm-1 | AI WEAK: Shows vegetable crops, not the cactus collection; generic farm rather than this place.
+2026-12-06 | place | 8aa7b28a-869c-4bf4-b6cf-55292c39e289 | Abu Dhabi Heritage Village | got lm_heritage_village_ad-6 | AI WEAK: Fits the Corniche location, but shows the waterfront rather than the heritage village itself.
+2026-12-06 | place | f89c0c60-0d82-4889-9f66-fc043c0c2d4e | Al Majaz Waterfront | got lm_al_majaz-1 | AI WEAK: Shows towers at night rather than the waterfront park itself; the subject is small and the view is mostly skyline.
+2026-12-06 | deal | 74cbf1d9-1a3f-425b-9bb3-43b5aec65e09 | Gingerbread Cottage Decorating | got xmas-34 | AI WEAK: Festive theme fits, but it shows an outdoor beach at night for an indoor gingerbread activity
+2026-12-06 | deal | 954fd533-7bdf-4da7-bea8-432637062f02 | Pool & Beach Day Pass – Sheraton Jumeirah Beach Resort | got lm_marina-31 | AI WEAK: Right city, but it shows the marina promenade rather than the beach or pool day pass.
