@@ -19,5 +19,3 @@
 # 2.12 wieczór – Julka: Mina Zayed markets, ryba na wadze do zmiany
 # 3.12 – zamienniki po przeglądzie wyglądu (obejrzane arkusze)
 # 6.12 – Al Fahidi Fort Museum (nowe miejsce, prawdziwe zdjęcia fortu)
-lm_p_al_fahidi_fort-1 | https://upload.wikimedia.org/wikipedia/commons/d/db/Al_Fahidi_Fort%2C_housing_the_Dubai_Museum_%285374104988%29.jpg | McKay Savage, CC BY 2.0, Wikimedia Commons | center
-lm_p_al_fahidi_fort-2 | https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Al_Fahidi_Fort_%28Dubai_Museum%29.jpg/1920px-Al_Fahidi_Fort_%28Dubai_Museum%29.jpg | Jasonbalaba, CC BY-SA 4.0, Wikimedia Commons | center
