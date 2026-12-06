@@ -1,25 +1,11 @@
-0565de41-a83d-4569-9be0-5c193a44e867 Aquaventure Waterpark
-09078754-a3b7-45d4-a962-8061acc41901 Twiggy by La Cantine
-1deb9a6f-5119-4edf-bc18-3699a545cea6 Bla Bla Dubai
-3382dfbd-8f8f-44ee-8ebd-09b1131d7bad Bookends Preloved Bookshop
-38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc Al Montazah Parks
-46a345ab-300e-4dc0-8c8b-687baf2ce0b0 Souk Al Jami
-5c569953-230f-439e-8067-da075b712612 DEWA Sustainability and Innovation Centre
-6b48008c-f0a7-43ac-896f-fe5136ee0d45 Al Masar Garden
-6e702850-4de0-4f5a-ab81-1969c2772b20 Riverland Dubai
-6e9f2d5e-ca23-4335-8d2d-561558b8130d ZETA Seventy Seven
-778d6fd6-0fb8-4ade-aac2-909a369241d4 Central Souk (Blue Souk)
-78299e3b-ef73-4b65-8b02-9f191a0acd30 Sheikh Mohammed Centre for Cultural Understanding
-7a440c9c-e137-4d48-ba07-d7fdbecda613 Al Fahidi Fort Museum
-806bae58-0da8-45c8-b6bc-68e1ab847d91 Kayaking at Louvre Abu Dhabi
-87b6ce51-c716-4e5c-a15e-d86952cdd5c0 Ripe Market
-b3dfb4d3-b321-490d-8397-b3cbdae1b1cc Skydive Dubai
-b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 The Courtyard Playhouse
-b8ef7e38-85e6-466a-ac19-0bb4e01591e8 Children's Farm (Sharjah Desert Park)
-ca5e557b-876b-4dae-bd9c-f2033dc534e6 Kayaking the Eastern Mangroves
-cc900674-70b0-471f-a795-16487ce64709 Sharjah Safari
-cfc63a0e-28a8-46f9-b61c-373349c7fa2c Real Madrid World
-df83436b-c3ca-4952-a105-75f2ca95579d Souk Al Bahar
-edd558ef-711a-4c49-a8d1-bfb234930711 The Lost World Aquarium
-f1978601-3881-4d3d-8beb-1e6d17985209 Sharjah Mosque
-f462f73d-ce0d-4134-9951-e1ac85987bf4 Fun City
+72ed3f56-cd27-418f-97ab-08605de93ac6 Middle East Cosmetics Show
+848e4303-777f-4a6d-9c36-c97e96fab781 UAQ Half Marathon 2027
+913e3d94-9c46-47b0-8b10-2af2307e9fac Masfout Trail Run 2027
+882914bb-7361-4b5d-be7a-fd9576b0441d NYE Sky Views
+b58401cb-872b-419e-85ae-c60840f918b6 Al Ain AI
+cf072bcd-5256-48ad-9c3d-79c8e55a7fda Al Ain Retro Event
+864bd08c-59be-40bf-ae91-e9e47e21e2a7 A Musical Christmas Eve
+9636df89-5ef5-448f-acb9-10641c925cfe Comic Con 2027
+6a9d7e54-cde7-42e0-8063-8222042edb40 Mama Zonia NYE
+1a7e59ef-6816-4434-9e2b-732fb3a3e833 Rhythms of Tradition
+b3800fe1-7f32-40f4-81a9-21bd6874a729 Anime World
