@@ -99,3 +99,5 @@
 2026-12-05 | event | ee09a799-2887-4169-a1a4-89f0eaedc02d | Jebel Ali Racing – Saturday Race Day | got sport-50 | AI: Shows padel, not horse racing; also night scene for an afternoon event.
 2026-12-05 | deal | 6f2ce19b-581a-417e-8b71-671199cac60d | British Street Food Night | got dinner-10 | AI: Sushi photo for a British street food night; wrong cuisine.
 2026-12-05 | deal | b39976a2-9b8b-42c4-b68d-6776ba6a1a49 | Level 47 Happy Hour | got happy_hour-2 | AI: Beach backdrop for a city-centre hotel bar in Downtown Dubai, which is clearly inland
+2026-12-06 | event | 795fab6d-a63d-43a5-9e5c-f302b98b995a | Nature Tots at Terra Garden | got theatre-2 | AI: Indoor theatre performance at night; card is a morning outdoor garden session for toddlers.
+2026-12-06 | event | e6f2419b-2a3f-4bed-895e-7e9901145ab8 | Dubai Racing Carnival: Fashion Friday | got sport-51 | AI: Football match photo for a horse racing fashion day at Meydan

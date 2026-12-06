@@ -137,4 +137,6 @@ export const PHOTO_OFF = new Set<string>([
   '97342bac-78ba-433a-a5b5-0405189b0c1c', // UAE National Orchestra – Winter Concert (NYUAD) – tester B 2026-12-06: dziedziniec kampusu bez występu (było lm_nyuad-3)
   '2b00c7b3-d20e-4574-9361-9076394139a9', // Tamaas Festival (NYUAD Red Theater) – tester B 2026-12-06: dziedziniec kampusu bez występu (było lm_nyuad-3)
   '53d08a90-0ea6-49c2-9187-5d9816598609', // TREES – Sam Green x UAE National Orchestra (NYUAD) – tester B 2026-12-06: aleja kampusu bez występu (było lm_nyuad-2)
+  '795fab6d-a63d-43a5-9e5c-f302b98b995a', // Nature Tots at Terra Garden – AI 2026-12-06: Indoor theatre performance at night; card is a morning outdoor garden session for toddlers. (było theatre-2)
+  'e6f2419b-2a3f-4bed-895e-7e9901145ab8', // Dubai Racing Carnival: Fashion Friday – AI 2026-12-06: Football match photo for a horse racing fashion day at Meydan (było sport-51)
 ]);
