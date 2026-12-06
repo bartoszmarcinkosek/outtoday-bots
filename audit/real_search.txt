@@ -1,20 +1,3 @@
-# 3.12 – zamienniki po przeglądzie wyglądu
-lm_p_ajman_fish_market | Ajman fish market
-lm_p_al_khan_beach | Al Khan beach Sharjah
-lm_p_al_qassimi_palace | Al Qassimi palace Ras Al Khaimah
-lm_p_al_qurm_kalba | Kalba mangroves Sharjah
-lm_p_al_wathba_wetland_reserve | Al Wathba wetland flamingos
-lm_p_bida_bint_saud | Bidaa Bint Saud Al Ain
-lm_p_dalma | Dalma island Abu Dhabi
-lm_p_fili_fort | Fili fort Sharjah
-lm_p_hili_archaeological_park | Hili archaeological park Al Ain tomb
-lm_p_hindu_temple_dubai | Hindu temple Jebel Ali Dubai
-lm_p_manarat | Manarat Al Saadiyat
-lm_p_masafi_market | Masafi Friday market
-lm_p_quranic_park | Quranic park Dubai
-lm_p_safa_park | Safa park Dubai
-lm_p_saqr_park | Saqr park Ras Al Khaimah
-lm_p_solar_park | Mohammed bin Rashid solar park
-lm_p_tel_moreeb | Moreeb dune Liwa
-lm_p_umm_al_quwain_fort | Umm Al Quwain fort museum
-lm_p_world_islands | The World islands Dubai
+# 6.12 – Al Fahidi Fort Museum
+lm_p_al_fahidi_fort | Al Fahidi Fort Dubai
+lm_p_al_fahidi_fort | Dubai Museum Al Fahidi Fort
