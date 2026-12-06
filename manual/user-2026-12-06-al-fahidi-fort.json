@@ -1,0 +1,21 @@
+{
+  "note": "6.12.2026 Bartosz: dodać Al Fahidi Fort (ponownie otwarty 26.11.2026). Ceny z uchwały Dubai Culture nr 41/2026 (dlp.dubai.gov.ae), współrzędne z visitdubai.com. Godzin nie podano oficjalnie – pole puste.",
+  "places": [
+    {
+      "name": "Al Fahidi Fort Museum",
+      "category": "museums",
+      "area": "Al Fahidi, Bur Dubai",
+      "city": "Dubai",
+      "is_indoor": true,
+      "kid_friendly": true,
+      "is_free": false,
+      "price_text": "AED 25; students 5–24 AED 10; under 5 free",
+      "lat": 25.2635313,
+      "lng": 55.297188,
+      "status": "approved",
+      "description": "Dubai's oldest building, a coral-stone fort from 1787, reopened in November 2026 after a five-year restoration. Six galleries and a new underground wing tell the city's story through more than 700 artefacts, archive photos and interactive displays, with guided tours in Arabic and English.",
+      "source_name": "visitdubai.com",
+      "official_url": "https://www.visitdubai.com/en/places-to-visit/al-fahidi-fort"
+    }
+  ]
+}
