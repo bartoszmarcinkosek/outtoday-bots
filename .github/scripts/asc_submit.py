@@ -22,7 +22,7 @@ def api(method, path, **kw):
     url = path if path.startswith("http") else "https://api.appstoreconnect.apple.com/v1/" + path
     r = requests.request(method, url, headers={"Authorization": f"Bearer {tok()}", "Content-Type": "application/json"}, timeout=120, **kw)
     if r.status_code >= 400:
-        raise RuntimeError(f"{method} {path}: {r.status_code} {r.text[:1500]}")
+        raise RuntimeError(f"{method} {path}: {r.status_code} {r.text[:6000]}")
     return r.json() if r.text else {}
 
 
@@ -71,6 +71,12 @@ api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions
 v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
 assert v2["releaseType"] == "MANUAL", v2
 print("OK: build", build["attributes"]["version"], "podpięty, releaseType=MANUAL")
+
+app = api("GET", f"apps/{APP_ID}")["data"]["attributes"]
+if not app.get("contentRightsDeclaration"):
+    api("PATCH", f"apps/{APP_ID}", json={"data": {"type": "apps", "id": APP_ID,
+        "attributes": {"contentRightsDeclaration": "USES_THIRD_PARTY_CONTENT"}}})
+    print("contentRightsDeclaration -> USES_THIRD_PARTY_CONTENT")
 
 # zgłoszenie do przeglądu (użyj otwartego, jeśli jest)
 subs = api("GET", "reviewSubmissions", params={"filter[app]": APP_ID, "filter[platform]": "IOS"})["data"]
