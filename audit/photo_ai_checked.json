@@ -369,6 +369,11 @@
 "photo": "ruins-1",
 "verdict": "OK"
 },
+"0652d75c-6d59-4400-aa55-309f32f72771": {
+"date": "2026-12-06",
+"photo": "community-1",
+"verdict": "OK"
+},
 "065e3409-84a3-4dae-b60e-f122ea30ddd8": {
 "date": "2026-12-06",
 "photo": "concert-1",
@@ -1116,7 +1121,7 @@
 },
 "15e4be75-33aa-4a9f-98dd-a1488d058e8d": {
 "date": "2026-12-06",
-"photo": "farm-1",
+"photo": "concert-50",
 "verdict": "OK"
 },
 "161710e7-194c-414a-b232-9034434c1d19": {
@@ -1493,6 +1498,11 @@
 "date": "2026-12-02",
 "photo": "lm_v_hampton_marjan-30",
 "verdict": "OK"
+},
+"1cf44007-333e-4588-90e0-41bdd8ff1ff0": {
+"date": "2026-12-06",
+"photo": "cooking-1",
+"verdict": "BAD"
 },
 "1cfc21aa-d7e4-4028-b2c7-8391c654229a": {
 "date": "2026-12-06",
@@ -3157,6 +3167,11 @@
 "3d0a114c-18ed-4208-add2-ecc4db5fa445": {
 "date": "2026-12-06",
 "photo": "market-61",
+"verdict": "OK"
+},
+"3d0f9e4e-d72c-45be-ac71-9756f18092fe": {
+"date": "2026-12-06",
+"photo": "nye-4",
 "verdict": "OK"
 },
 "3d32ed1c-46ac-4970-b151-b8d5b8766f6d": {
@@ -6204,6 +6219,11 @@
 "photo": "lm_grand_mosque-18",
 "verdict": "OK"
 },
+"7a440c9c-e137-4d48-ba07-d7fdbecda613": {
+"date": "2026-12-06",
+"photo": "lm_p_al_fahidi_fort-2",
+"verdict": "OK"
+},
 "7a4594a7-b85c-4f74-9bec-a6f94e14e7f4": {
 "date": "2026-12-06",
 "photo": "museums-1",
@@ -8899,6 +8919,11 @@
 "photo": "rally-1",
 "verdict": "OK"
 },
+"b3800fe1-7f32-40f4-81a9-21bd6874a729": {
+"date": "2026-12-06",
+"photo": "lm_p_green_mubazzarah-1",
+"verdict": "OK"
+},
 "b39976a2-9b8b-42c4-b68d-6776ba6a1a49": {
 "date": "2026-12-05",
 "photo": "happy_hour-2",
@@ -9012,6 +9037,11 @@
 "b56bb89d-37bc-4710-ae48-8b502007bfef": {
 "date": "2026-12-06",
 "photo": "xmas-73",
+"verdict": "OK"
+},
+"b58401cb-872b-419e-85ae-c60840f918b6": {
+"date": "2026-12-06",
+"photo": "culture-2",
 "verdict": "OK"
 },
 "b59c9239-b060-466b-8b2f-81b900705875": {
@@ -10357,6 +10387,11 @@
 "cef27ea0-4bed-4741-aff0-7eab48bbfac5": {
 "date": "2026-12-06",
 "photo": "dj-1",
+"verdict": "OK"
+},
+"cf072bcd-5256-48ad-9c3d-79c8e55a7fda": {
+"date": "2026-12-06",
+"photo": "culture-2",
 "verdict": "OK"
 },
 "cf16e3a0-2176-4799-86c8-a1e771d384a2": {

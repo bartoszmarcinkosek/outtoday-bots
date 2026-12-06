@@ -109,3 +109,4 @@
 2026-12-06 | place | f89c0c60-0d82-4889-9f66-fc043c0c2d4e | Al Majaz Waterfront | got lm_al_majaz-1 | AI WEAK: Shows towers at night rather than the waterfront park itself; the subject is small and the view is mostly skyline.
 2026-12-06 | deal | 74cbf1d9-1a3f-425b-9bb3-43b5aec65e09 | Gingerbread Cottage Decorating | got xmas-34 | AI WEAK: Festive theme fits, but it shows an outdoor beach at night for an indoor gingerbread activity
 2026-12-06 | deal | 954fd533-7bdf-4da7-bea8-432637062f02 | Pool & Beach Day Pass – Sheraton Jumeirah Beach Resort | got lm_marina-31 | AI WEAK: Right city, but it shows the marina promenade rather than the beach or pool day pass.
+2026-12-06 | event | 1cf44007-333e-4588-90e0-41bdd8ff1ff0 | Coffee and Chocolate Event | got cooking-1 | AI: Shows pasta-making, not a coffee and chocolate event.
