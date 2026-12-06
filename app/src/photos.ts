@@ -387,6 +387,7 @@ const LANDMARKS: [RegExp, string][] = [
   [/twiggy/i, 'day_pass'],
   [/xline|zip ?line/i, 'zipline'],
   [/madame tussauds|wax museum/i, 'waxmuseum'],
+  [/al fahidi fort|dubai museum\b/i, 'lm_p_al_fahidi_fort'],  // 6.12: fort otwarty ponownie 26.11.2026 – prawdziwe zdjęcia fortu
   [/^al fahidi historical (neighbourhood|district)\b/i, 'lm_al_fahidi_wt'],
   [/coffee museum/i, 'lm_p_coffee_museum'],
   [/sheikh mohammed centre for cultural|\bsmccu\b/i, 'lm_p_smccu'],  // jak wyżej: budynek centrum, nie okolica  // własne zdjęcie muzeum albo ikonka – nie wieża wiatrowa z okolicy (Bartosz 29.11)
