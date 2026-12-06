@@ -125,3 +125,8 @@ GEO_OTHER_EMIRATE 5e2c568a-8599-461a-a81b-e5605fc7674b  # 5.12: Hatta exclave be
 PRICE_SAYS_FREE 1d5ee012-a367-4a80-81fe-94972d65cfbd  # 5.12: Meetup standard text, venue/activity costs may apply – not free
 PRICE_SAYS_FREE bb75595d-fddc-4b3b-87ac-de74de98762b  # 5.12: Meetup standard text, venue/activity costs may apply – not free
 PRICE_SAYS_FREE f98b17ea-1f27-449c-a2fe-305396d03322  # 5.12: Meetup standard text, venue/activity costs may apply – not free
+CAME_BACK 01b08040-4065-48b0-81f5-79ffac4196b1  # 6.12: tester rejected the weaker duplicate 31a9a1ca, this one kept
+CAME_BACK 41b82ba5-4826-4295-b3fa-b7f14ae37753  # 6.12: tester rejected the weaker duplicate 1423d9d1, this one kept
+TIME_MISMATCH 2b11a568-c7a0-49b9-b48a-5f2eb1daa670  # 6.12: text mentions the separate evening servings; lunch 13:00-16:00 correct
+PRICE_SAYS_FREE 11f3263e-1d02-40dc-bd33-e719d99d3c80  # 6.12: Meetup standard text, court costs apply
+PRICE_SAYS_FREE 5797dc48-3596-4d0c-a678-061523d17bd7  # 6.12: Meetup standard text, class costs apply

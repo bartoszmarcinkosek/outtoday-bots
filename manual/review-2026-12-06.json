@@ -1,0 +1,71 @@
+{
+ "note": "Poranny przegląd 6.12.2026: autozatwierdzone – odrzucone: ogólne spotkanie Meetup bez programu, wyjazd do Omanu, zniżka na codzienny pokaz w delfinarium, zwykła przejażdżka konna (produkt), juniorskie zawody golfowe z zapisami, pakiet rodzinny AYA (zwykły bilet); poprawione nazwy miejsc i link jarmarku Madinat Jumeirah. Sanity: fałszywe alarmy do ok_flags. Read-back: 266bb84f celowo zmieniony później przez content-fix 5.12 – bez zmian.",
+ "reject_event_ids": [
+  "1103239f-050b-4086-945e-1948e4717d94",
+  "54d3dd0b-4405-40e9-8019-7a8d89c4f30f",
+  "036a83ad-b4a7-48eb-a48a-0a00f781a5e6",
+  "4c23155f-42a6-4e81-a184-f3d50273fc1a",
+  "6a4a6657-fe69-4217-bcef-6bcec6794dba"
+ ],
+ "reject_deal_ids": [
+  "81c91270-5170-4d4b-85e1-4f4ea4c14f6c"
+ ],
+ "update_event_ids": [
+  {
+   "id": "7115bbef-0f1d-4a31-b42f-91586dcd47ca",
+   "set": {
+    "official_url": "https://www.jumeirah.com/en/stay/dubai/madinat-jumeirah/experiences/madinat-jumeirah-festive-market"
+   }
+  },
+  {
+   "id": "15e4be75-33aa-4a9f-98dd-a1488d058e8d",
+   "set": {
+    "venue": "Al Ain Oasis"
+   }
+  },
+  {
+   "id": "1a7e59ef-6816-4434-9e2b-732fb3a3e833",
+   "set": {
+    "venue": "Al Maqta Museum"
+   }
+  },
+  {
+   "id": "c53ae12f-45db-4449-a6db-677cf489e870",
+   "set": {
+    "venue": "Ajman Heritage District"
+   }
+  },
+  {
+   "id": "6bc6721e-7ec6-4f41-94a0-cf14826e82ca",
+   "set": {
+    "venue": "Ajman Heritage District"
+   }
+  },
+  {
+   "id": "e4838733-2f35-48e9-8ea1-b10f33b0bfab",
+   "set": {
+    "venue": "Ajman Heritage District"
+   }
+  },
+  {
+   "id": "864bd08c-59be-40bf-ae91-e9e47e21e2a7",
+   "set": {
+    "venue": "JazzBar"
+   }
+  },
+  {
+   "id": "642c4292-5eb7-4202-ada8-3ef80b0bf205",
+   "set": {
+    "venue": "Cargo, Pier 7, Dubai Marina"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "a333ac86-a8cd-4d2e-bbe7-73f7f645fc12",
+   "set": {
+    "venue": "Rooftop Pool, Sheraton Mall of the Emirates Hotel"
+   }
+  }
+ ]
+}
