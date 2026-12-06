@@ -1,3 +1,11 @@
-# 6.12 kontrola tresci 03:07
-tri | https://www.instagram.com/reel/Dgh1-jEyWtM/
-k6 | https://www.instagram.com/p/Dgfw8wTjTSt/
+# 7.12 tester A – oficjalne strony miejsc bez odznaki
+sm | https://www.visitsharjah.com/activities/culture/sharjah-mosque/
+bs | https://www.visitsharjah.com/en/activities/shopping/central-souk-blue-souk/
+mz | https://www.visitsharjah.com/en/activities/theme-and-water-parks/al-montazah-parks/
+cf | https://www.visitsharjah.com/activities/family/children-s-farm/
+ss | https://www.visitsharjah.com/activities/nature-and-wildlife/sharjah-safari/
+smccu | https://www.visitdubai.com/en/places-to-visit/sheikh-mohammed-centre-for-cultural-understanding-smccu
+sky | https://www.visitdubai.com/en/places-to-visit/skydive-dubai
+aqv | https://www.visitdubai.com/en/places-to-visit/aquaventure
+kay | https://visitabudhabi.ae/en/things-to-do/water-activities/kayaking
+lk | https://www.louvreabudhabi.ae/en/learn/adults-activities
