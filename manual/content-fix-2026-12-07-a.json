@@ -1,0 +1,196 @@
+{
+ "note": "Kontrola tresci 7.12 03:07",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "915125ff-52a0-4c7c-9ade-883584aeb60e",
+   "set": {
+    "start_date": "2026-12-26",
+    "start_time": "17:00",
+    "description": "A stand-up comedy evening at Emirates Theatre with Nishant Suri, Aaditya Kulshreshth (Kullu) and Kaustubh Agarwal, performed in Hindi and English. Doors open at 4 PM and the show starts at 5 PM. Ages 16 and above."
+   }
+  },
+  {
+   "table": "events",
+   "id": "453a2b26-435b-47ba-adf8-40d7f4aec9aa",
+   "set": {
+    "start_date": "2026-12-12",
+    "description": "ILT20 cricket match between Desert Vipers and Abu Dhabi Knight Riders at Dubai International Stadium. Gates open at 3:30 PM and play starts at 6:30 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b11a568-c7a0-49b9-b48a-5f2eb1daa670",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf83a129-a051-4b25-951b-9c9db8d24091",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "7115bbef-0f1d-4a31-b42f-91586dcd47ca",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c6b74eb-e5ac-4154-8479-396bc4dde1a2",
+   "set": {
+    "title": "New Year's Eve Concert – Hani El Omary, Layal Abboud & Hala Kassir"
+   }
+  },
+  {
+   "table": "events",
+   "id": "03e9fe08-a0bc-4556-be3e-7333895525e0",
+   "set": {
+    "price_text": "Free entry",
+    "is_free": true,
+    "description": "A second-hand flea market at Al Twar Park 1, next to Dubai Airport Freezone Metro station, on Sunday 20 December. Stalls are open from 4 PM to 10 PM, and entry and parking are free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "386f4e3c-509c-49e2-86e4-4b7e8f860f6b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "price_text": "Free entry; concerts ticketed separately",
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "01b08040-4065-48b0-81f5-79ffac4196b1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7cfd4c58-fea8-4476-8704-898e0c8959ff",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fc6c4d0e-01e7-44e5-887a-90ac45e0fe7c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b3800fe1-7f32-40f4-81a9-21bd6874a729",
+   "set": {
+    "end_date": "2026-12-27",
+    "start_time": "17:00",
+    "end_time": "22:00",
+    "kid_friendly": true,
+    "description": "A five-day anime and manga event at Green Mubazzarah organised by Al Ain City Municipality, with art displays, cosplay shows, drawing workshops, interactive games and stalls for fans. Suitable for families and young people; open 5 PM to 10 PM each day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cf072bcd-5256-48ad-9c3d-79c8e55a7fda",
+   "set": {
+    "end_date": "2026-12-22",
+    "start_time": "17:00",
+    "end_time": "22:00",
+    "description": "A five-day nostalgia event at Nahel Park organised by Al Ain City Municipality, looking back at the culture of the 1960s to the 1990s through music, films, fashion and technology of the era. Open 5 PM to 10 PM each day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1cf44007-333e-4588-90e0-41bdd8ff1ff0",
+   "set": {
+    "end_date": "2027-01-19",
+    "start_time": "17:00",
+    "end_time": "22:00",
+    "kid_friendly": true,
+    "description": "A five-day event for coffee and chocolate lovers at Falaj Hazza Park, organised by Al Ain City Municipality. Expect local roasters and craft chocolate makers, tasting corners, live preparation demos, simple workshops and light family activities. Open 5 PM to 10 PM each day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b58401cb-872b-419e-85ae-c60840f918b6",
+   "set": {
+    "end_date": "2027-01-12",
+    "start_time": "17:00",
+    "end_time": "22:00",
+    "description": "A five-day interactive event at Municipality Square organised by Al Ain City Municipality, showing how artificial intelligence could shape the future of Al Ain through an immersive digital experience. It explains AI in a simple, fun way for all ages. Open 5 PM to 10 PM each day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0652d75c-6d59-4400-aa55-309f32f72771",
+   "set": {
+    "end_date": "2026-12-15",
+    "kid_friendly": true,
+    "description": "A five-day heritage event at Al Reef Park organised by Al Ain City Municipality, reviving traditional Emirati games such as kairuk and carrom in an interactive format. Games are adapted for different ages, including children, older visitors and people of determination."
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "915125ff-52a0-4c7c-9ade-883584aeb60e",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "453a2b26-435b-47ba-adf8-40d7f4aec9aa",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "1c6b74eb-e5ac-4154-8479-396bc4dde1a2",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "03e9fe08-a0bc-4556-be3e-7333895525e0",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "d2287925-151c-4dee-a975-244e80edd881",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "7115bbef-0f1d-4a31-b42f-91586dcd47ca",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "338df020-12be-441d-a923-387b59b39b13",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b3800fe1-7f32-40f4-81a9-21bd6874a729",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "cf072bcd-5256-48ad-9c3d-79c8e55a7fda",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "1cf44007-333e-4588-90e0-41bdd8ff1ff0",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b58401cb-872b-419e-85ae-c60840f918b6",
+   "date": "2026-12-07"
+  }
+ ]
+}

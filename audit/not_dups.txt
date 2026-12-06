@@ -76,3 +76,4 @@ a19a36ee-4190-4e4c-a007-99afa539d2ea 3a399b27-3dc6-4a9e-864a-4f7b3c663190  # 30.
 feb53f4e-2096-4bd8-a648-35b020c8aa0f 3a399b27-3dc6-4a9e-864a-4f7b3c663190  # 30.11: Hilton Dubai Jumeirah vs Jumeirah Beach Hotel day pass
 ed063a34-e26f-4991-bb88-e524aaf3bfb3 e3517d5c-8215-4490-9fc7-73d9984dc83d  # 30.11: horse-riding stable inside Hatta Wadi Hub vs the adventure hub itself
 9c36f3bb-8d0c-4aeb-aa51-56a1f04a21f9 eab671dc-9b60-486a-a0b3-f0164bf2bc1a  # Khalifa Park vs King Hamad Bin Isa Al Khalifa Park (Al Mushrif) – two different parks (2.12.2026)
+038a2c0b-6cd1-4246-acd2-1156badb0f6a 6d667bf4-1bcd-48f3-bf08-288ebe389f70  # 7.12: Ras Al Khaimah Hotel – two different packages (AED 399 breakfast / AED 499 with lunch or dinner)
