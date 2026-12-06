@@ -68,10 +68,66 @@ except Exception:
     PMAP = {}
 
 
+# 6.12.2026 (Bartosz: „taka sytuacja nie może się powtarzać”): na stronie NIGDY ikonka zamiast zdjęcia.
+# 1) zdjęcia, które apka bierze z Unsplash (photos_remote.gen.ts), pobieramy przy budowie strony;
+# 2) karta spoza mapy albo bez pasującego zdjęcia dostaje zdjęcie swojej kategorii.
+REMOTE_RAW = dict(re.findall(r'"name": "([\w-]+)", "raw": "([^"]+)"', open(os.path.join(ROOT, "app/src/photos_remote.gen.ts"), encoding="utf-8").read()))
+_fetched: set[str] = set()
+
+
+def _remote(name: str) -> str | None:
+    f = name + ".jpg"
+    dst = os.path.join(photo_dir, "full", f)
+    if os.path.exists(dst):
+        return f
+    if name not in REMOTE_RAW or name in _fetched:
+        return None
+    _fetched.add(name)
+    try:
+        import io, urllib.request
+        from PIL import Image
+        url = REMOTE_RAW[name] + "&w=400&h=600&fit=crop&crop=entropy&fm=jpg&q=80"
+        data = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "outtoday"}), timeout=20).read()
+        Image.open(io.BytesIO(data)).convert("RGB").save(dst, quality=85)
+        files.append(f)
+        return f
+    except Exception as e:
+        print("REMOTE_FAIL", name, e)
+        return None
+
+
+KIND_DEFAULT = {"event": ["festivals", "concert", "culture"], "deal": ["dinner", "brunch", "day_pass"], "place": ["parks", "attractions", "beaches"]}
+
+
+def _fallback(kind: str, key: str, cat: str, city: str, avoid: str | None) -> str | None:
+    suf = CITY_SUFFIX.get(city)
+    for keys in (CAT.get(cat, []), KIND_DEFAULT.get(kind, [])):
+        pool = []
+        for k in keys:
+            pool += FILES.get(k, [])
+            if suf:
+                pool += FILES.get(f"{k}_{suf}", [])
+        if pool:
+            i = fnv(key) % len(pool)
+            if len(pool) > 1 and pool[i] == avoid:
+                i = (i + 1) % len(pool)
+            return pool[i]
+    return None
+
+
 def photo_for(kind: str, key: str, title: str, place_text: str, cat: str, city: str, avoid: str | None = None) -> str | None:
-    if key in PMAP:
+    f = _photo_rules(kind, key, title, place_text, cat, city, avoid)
+    if f is None:
+        f = _fallback(kind, key, cat, city, avoid)
+        if f is None:
+            print("NO_PHOTO", key, title[:60])
+    return f
+
+
+def _photo_rules(kind: str, key: str, title: str, place_text: str, cat: str, city: str, avoid: str | None = None) -> str | None:
+    if key in PMAP and PMAP[key] not in ("", "-"):
         f = PMAP[key] + ".jpg"
-        return f if f in files else None
+        return f if f in files else _remote(PMAP[key])
     lm = next((k for r, k in LANDMARKS if r.search(place_text)), None)
     if lm and lm in FILES:
         pool = FILES[lm]
