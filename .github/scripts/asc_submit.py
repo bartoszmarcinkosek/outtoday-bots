@@ -62,6 +62,10 @@ if DRY:
 # szyfrowanie (ITSAppUsesNonExemptEncryption=false zwykle ustawia to automatycznie)
 if build["attributes"].get("usesNonExemptEncryption") is None:
     api("PATCH", f"builds/{build['id']}", json={"data": {"type": "builds", "id": build["id"], "attributes": {"usesNonExemptEncryption": False}}})
+want = os.environ.get("APP_VERSION", "1.0.0")
+if ver["attributes"]["versionString"] != want:
+    api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"versionString": want}}})
+    print("numer wersji ->", want)
 api("PATCH", f"appStoreVersions/{VID}/relationships/build", json={"data": {"type": "builds", "id": build["id"]}})
 api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"releaseType": "MANUAL"}}})
 v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
