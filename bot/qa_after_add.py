@@ -270,8 +270,8 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
     # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,
-    # Watch & Jewellery Middle East Show) – sprzedaż, nie powód do wyjścia (zasada 2.12, tester A 5.12.2026)
-    if re.search(r"\bsajaya\b|perfumes? (and|&) oud|\bjewel(le)?ry (middle east )?(show|exhibition)|\bjewels of emirates\b|\bwatch (and|&) jewel|\bluxury event\b|\b(fashion|abaya|modest fashion) (exhibition|showcase|show)\b", e["title"] + " " + (e.get("description") or ""), re.I):
+    # Watch & Jewellery Middle East Show, Middle East Cosmetics Show – tester A 7.12) – sprzedaż, nie powód do wyjścia (zasada 2.12, tester A 5.12.2026)
+    if re.search(r"\bsajaya\b|perfumes? (and|&) oud|\bjewel(le)?ry (middle east )?(show|exhibition)|\bjewels of emirates\b|\bwatch (and|&) jewel|\bluxury event\b|\b(fashion|abaya|modest fashion) (exhibition|showcase|show)\b|\b(cosmetics?|beauty) (show|expo|exhibition)\b", e["title"] + " " + (e.get("description") or ""), re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "zakupowe targi (moda, abaje, perfumy, biżuteria) – sprzedaż, nie wydarzenie; odrzuć")
     # część większego wydarzenia jako osobna karta: sesje i turnieje „GITEX Global” (miejsce = targi), Pit Lane Walk tylko dla posiadaczy biletów GP (tester B 29.11.2026)
     _bigev = re.search(r",\s*(gitex global|abu dhabi grand prix|world art dubai|art dubai)\b", e.get("venue") or "", re.I)
@@ -289,8 +289,9 @@ for e in {x["id"]: x for x in events}.values():
     # miejsce jako zastępczy tekst („Dubai (venue on the ticket page)”, TBA) – karta nie mówi, dokąd iść (tester A 1.12.2026)
     if re.search(r"venue on the ticket|see (the )?(ticket|website)|\btb[ac]\b|to be (announced|confirmed)", e.get("venue") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"brak prawdziwego miejsca: '{e.get('venue')}' – wpisz lokal ze strony biletów")
-    # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026)
-    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blink in (the )?bio\b", e.get("description") or "", re.I):
+    # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026;
+    # „An event at Nahel Park listed on the Al Ain City Municipality events page” – tester A 7.12.2026)
+    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")
     # brak opisu = nie wiadomo, o co chodzi (Ghostly Kisses, zgłoszenie 27.11.2026). Nowe pozycje: FAIL (ukryte do uzupełnienia), stare: WARN
     if len((e.get("description") or "").strip()) < 40:

@@ -549,7 +549,7 @@ const RULES: [RegExp, string][] = [
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
   [/(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)\b.*(cinema|film|screening|movie)|(cinema|film|screening|movie).*\b(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)/i, 'cinema'],
-  [/comic ?con\b/i, 'expo'],  // Film & Comic Con to targi, nie kino
+  [/comic ?con\b/i, 'comiccon'],  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
   [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
@@ -694,7 +694,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
+const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -1327,7 +1327,9 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['f45115f5-0a58-4ec3-a77f-9bc6f096139e', ['fort']],  // Fili Fort
   ['265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab', ['talk']],  // Free Arabic Classes – Zayed House for Islamic Culture
   ['c9c61846-029b-40d4-90b4-b67a79ff9046', ['museums-2']],  // Guggenheim Abu Dhabi
-  ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['culture']],  // Hindu Temple Dubai
+  // Hindu Temple Dubai: fallback 'culture' zdjęty (tester A 7.12) – cała pula culture dawała z powrotem culture-1 (mężczyźni w galerii), wyłączone w photoOff
+  ['e6f2419b-2a3f-4bed-895e-7e9901145ab8', ['horse-1']],  // Dubai Racing Carnival: Fashion Friday – dzień wyścigów w Meydan (tester A 7.12; był stadion piłkarski)
+  ['1cf44007-333e-4588-90e0-41bdd8ff1ff0', ['coffee-1']],  // Coffee and Chocolate Event – dzbanki do kawy arabskiej (tester A 7.12; był kebab z meze)
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['skydive']],  // iFLY Dubai
   ['d1014fc1-12fc-4f5b-96bb-6820697ce23d', ['coffee']],  // Kefi Books, Board Games & Coffee
   ['44b70416-be5f-4650-a37e-72f52a400568', ['attractions']],  // Madar
@@ -1382,6 +1384,9 @@ export function photoPoolFor(item: Item): number[] {
   const fbTxt = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
   const viaFb = viaFb0.filter((f) => allowed(f, item, fbTxt, fb!.some((nm) => /-\d+$/.test(nm))));
   if (viaFb.length) return viaFb;
+  // tester A 7.12: karta wyłączona w photoOff.ts (złe zdjęcie → ikonka) nie wraca przez ostatnią siatkę – dostawała dokładnie wyłączone zdjęcie
+  // (Dubai Racing Carnival → sport-51, Fury vs Joshua → sport-1). Zdjęcie dla niej tylko z ręcznego wyboru (PHOTO_PICK / PHOTO_FALLBACK).
+  if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
   // ostatnia siatka (3.12 Bartosz: bez ikonek): nowa karta bez dopasowania dostaje ogólne zdjęcie swojej kategorii
   const ck = String((item as any).catKey ?? '');
   const LAST: Record<string, string> = { classes: 'workshop', studios: 'workshop', family: 'family', kids: 'kids_indoor', museums: 'museums', culture: 'culture', festivals: 'festivals', food: 'food', dinner: 'dinner', lunch: 'lunch', brunch: 'brunch', breakfast: 'breakfast', night_out: 'night_out', nightlife: 'nightlife', happy_hour: 'happy_hour', ladies_night: 'ladies_night', music: 'music', sport: 'sport', active: 'active', attractions: 'attractions', markets: 'market', daytrips: 'daytrips', beaches: 'beaches', parks: 'parks', community: 'community', day_pass: 'day_pass', staycation: 'staycation' };
@@ -1590,6 +1595,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['7ee5b391-31e7-45a1-a5d4-7918f6a75e71', ['lm_p_smccu-2']],  // Emirati Hospitality Experience (Dinner) w SMCCU – budynek centrum zamiast shawarmy z frytkami (tester A 7.12)
   ['0727d0e8-5f58-4dcf-9628-5568a43ff424', ['nationalday-50']],  // Eid Al Etihad (final day), Umm Al Emarat Park – 5.12: była ikonka zamiast zdjęcia
   ['8f143759-5067-46a8-ad4a-18733d8c85da', ['nationalday-51', 'nationalday-50']],  // Eid Al Etihad, Umm Al Emarat Park – inne zdjęcie niż karta obok
   ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['musical_road-60']],  // Musical Road (6.12 GPT)

@@ -1,0 +1,88 @@
+{
+ "note": "Tester A 7.12.2026: 140 kart (56 miejsc bez odznaki + 26 nigdy nieoglądanych + najdawniej oglądane z 27.11). Verified (strony urzędów turystyki visitsharjah.com / visitdubai.com potwierdzają miejsce): Sharjah Mosque, Central Souk, Al Montazah Parks, Children's Farm, Sharjah Safari, SMCCU, Skydive Dubai, Aquaventure, Al Fahidi Fort Museum; linki Sharjah z ogólnej strony regionu na stronę miejsca. Checked by OutToday: Musical Road (Fudżajra; Khaleej Times / Gulf News 2025, Sheikh Khalifa Street). Tytuł z rokiem następnego roku w sylwestrze (Mama Zonia). Odrzucone: Middle East Cosmetics Show (zakupowe targi kosmetyków, jak perfumy/biżuteria 5.12).",
+ "update_event_ids": [
+  {
+   "id": "6a9d7e54-cde7-42e0-8063-8222042edb40",
+   "set": {
+    "title": "Mama Zonia New Year's Eve: Born Wild"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "72ed3f56-cd27-418f-97ab-08605de93ac6"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "f1978601-3881-4d3d-8beb-1e6d17985209",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/culture/sharjah-mosque/"
+   }
+  },
+  {
+   "id": "778d6fd6-0fb8-4ade-aac2-909a369241d4",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/shopping/central-souk-blue-souk/"
+   }
+  },
+  {
+   "id": "38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/en/activities/theme-and-water-parks/al-montazah-parks/"
+   }
+  },
+  {
+   "id": "b8ef7e38-85e6-466a-ac19-0bb4e01591e8",
+   "set": {
+    "official_url": "https://www.visitsharjah.com/activities/family/children-s-farm/"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  {
+   "id": "f1978601-3881-4d3d-8beb-1e6d17985209",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "778d6fd6-0fb8-4ade-aac2-909a369241d4",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b8ef7e38-85e6-466a-ac19-0bb4e01591e8",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "cc900674-70b0-471f-a795-16487ce64709",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "78299e3b-ef73-4b65-8b02-9f191a0acd30",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "b3dfb4d3-b321-490d-8397-b3cbdae1b1cc",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "0565de41-a83d-4569-9be0-5c193a44e867",
+   "date": "2026-12-07"
+  },
+  {
+   "id": "7a440c9c-e137-4d48-ba07-d7fdbecda613",
+   "date": "2026-12-07"
+  }
+ ],
+ "checked_place_ids": [
+  {
+   "id": "2d58a344-44f7-421f-b594-ac8f8081cdff",
+   "date": "2026-12-07"
+  }
+ ],
+ "fix_ids": []
+}

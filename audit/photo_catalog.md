@@ -691,3 +691,53 @@ sport-1 | stadion piłkarski nocą, mecz, pełne trybuny (tylko piłka nożna)
 swimming-2 | pływacy w piankach na otwartym morzu o zachodzie
 xmas-61 | bufet świąteczny w sali balowej: indyk, babeczki, choinka, goście (tylko posiłki)
 xmas-73 | gala świąteczna w sali balowej: okrągłe stoły z czerwonymi obrusami, goście w strojach wieczorowych (tylko posiłki)
+lm_museum_future-2 | zdjęcie zdalne (brak pliku w repo) – nieobejrzane (tester A 7.12)
+lm_louvre-6 | zdjęcie zdalne (brak pliku w repo) – nieobejrzane (tester A 7.12)
+lm_p_green_mubazzarah-1 | ośrodek u stóp Jebel Hafeet: niskie budynki, zielone zbocza, skały, latarnie (Green Mubazzarah)
+brunch-40 | bufet z owocami morza: ostrygi, krewetki, kucharze w białych czapkach, goście z talerzami
+musical_road-60 | prosta dwupasmowa droga z pasami poprzecznymi, palmy, góra w tle, samochód (droga muzyczna Fudżajra)
+daytrips-61 | biała terenówka na wydmach o zachodzie słońca, kurz (safari na pustyni)
+lm_p_hamdan_sports-1 | kryty basen olimpijski Hamdan Sports Complex: tory, trybuny, sędziowie
+family-4 | rodzina na pikniku na trawie nad morzem, dzieci puszczają latawiec
+lm_p_qattara-1 | dziedziniec fortu z blankami o zmierzchu, ludzie w kandurach, stoliki (Al Qattara)
+books-61 | spotkanie autorskie w bibliotece: kobieta przy pulpicie, słuchacze (także w kandurze i abai), regały
+tennis_dd-30 | kort Dubai Duty Free Tennis Stadium z tablicą wyników i pełnymi trybunami
+lm_saadiyat-30 | drewniana kładka na plażę Saadiyat, piasek, morze, chmury
+lm_p_masdar_park-1 | widok z góry na Masdar City: nowoczesne budynki, zieleń, okrągły plac
+sport-51 | mecz piłki nożnej 5-osobowej nocą na sztucznej murawie, mężczyźni w znacznikach
+lm_p_sharjah_museum_of_islamic_ci-1 | sala muzeum z gablotami (ceramika, tkaniny), ciemnoniebieskie ściany
+painting-50 | warsztat malarski: kobiety malują krajobrazy przy sztalugach w jasnej pracowni
+lm_p_al_fahidi_fort-2 | wieża i mur fortu Al Fahidi z piaskowca, błękitne niebo
+lm_v_bar_du_port_rak-32 | biały leżak z poduszkami na plaży, morze (Bar du Port RAK)
+roast-50 | kucharz kroi pieczeń wołową, pieczone ziemniaki i Yorkshire puddingi (niedzielny roast)
+brunch-62 | restauracja wieczorem: muzyk z gitarą, goście tańczą i biesiadują przy stołach ze świecami
+dibba_coast-60 | skaliste wybrzeże z górami i morzem, para siedzi na kamieniach (Dibba)
+lm_p_jebel_hafit-2 | kamienny grobowiec ula (Hafit) na tle skalistej góry, chmury
+beaches-60 | plaża z parasolem, wieżą ratownika, kąpiący się w turkusowej wodzie
+market-60 | stragan z daktylami i owocami (mango, granaty, cytrusy), sprzedawca w kandurze
+nye-51 | fajerwerki nad morzem nocą, goście w strojach wieczorowych robią zdjęcia z tarasu
+lm_p_al_bidya_mosque-1 | stary meczet Al Bidya z gliny z kopułkami, skały, wieża w tle
+lm_p_etihad_towers-20 | wieżowce Etihad Towers, fontanny w posadzce na pierwszym planie
+food-2 | arabska uczta z góry: szaszłyki kofta, tabbouleh, hummus, oliwki, chleb
+fishmarket-60 | targ rybny: mężczyzna w fartuchu przy rybach i krewetkach na lodzie
+chocolate-80 | czekoladnik rozprowadza czekoladę na marmurze, tabliczki i pralinki
+running-60 | biegacze z numerami startowymi na promenadzie nad morzem o wschodzie, palmy
+badminton-1 | hala badmintona: dwóch graczy na zielonym korcie, światło LED
+coffee-1 | półki z mosiężnymi dzbankami dallah, kawa w ziarnach, gliniane dzbany (muzeum kawy)
+beach_lake-60 | jezioro z łabędziami i kaczkami o zachodzie, palmy, ludzie na brzegu
+lm_p_kite_beach_dubai-3 | zachód słońca nad morzem, latawiec kitesurfingu, fale (Kite Beach)
+maritime_museum-1 | sala muzeum morskiego: model dhow w gablocie, zwiedzający
+gaming-1 | salon gier: gracze przy komputerach w neonowym niebiesko-fioletowym świetle
+lm_p_falaj_al_mualla_fort-2 | okrągła wieża fortu z gliny, ogrodzenie z drutu, różowe niebo
+mangrove-60 | drewniana kładka wśród namorzynów nad turkusową wodą, zachód słońca, spacerowicze
+calisthenics-1 | mężczyzna podciąga się na drążku na tle gór, widzowie (kalistenika)
+dolphin-80 | dwa delfiny wyskakują z basenu w delfinarium, widzowie od tyłu
+afternoon_tea-51 | etażerka z ciastkami i kanapkami, porcelana na białym obrusie w ogrodzie (brytyjski afternoon tea)
+saluki-1 | dwa charty saluki biegną po piasku, widzowie przy barierce, wydmy (wyścig saluki)
+lm_p_la_perle-31 | wnętrze areny La Perle: akrobaci w powietrzu, niebieskie światło, scena z wodą
+cricket-80 | mecz krykieta nocą: pałkarz w niebieskim stroju odbija, kibice na trybunach
+lm_p_warner_bros_world_abu_dhabi-1 | wnętrze Warner Bros. World: kolorowy świetlik, sklep z pamiątkami
+lm_p_gold_souk-30 | witryna sklepu złotniczego ze złotymi naszyjnikami (Gold Souk)
+day_pass-52 | basen hotelowy z leżakami i kabanami, goście się opalają
+desert_reserve-60 | oryks i gazele w rezerwacie pustynnym pod drzewem ghaf, wydmy
+coastal_park-60 | promenada nadmorska z trawnikiem i palmami, biegacze, rodzina na trawie
