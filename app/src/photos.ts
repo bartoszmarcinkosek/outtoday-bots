@@ -698,7 +698,7 @@ const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_ki
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
@@ -926,7 +926,7 @@ const ONLY_IF = new Map<string, RegExp>([
 // Zdjęcia z wieżowcami w ogólnej puli: tylko w miastach z wieżowcami (Ain Al Madhab Gardens w Fudżajrze dostawał park z wieżowcami – tester 27.11)
 const TOWERS = new Set(['Dubai', 'Abu Dhabi', 'Sharjah']);
 // Zdjęcia z górami w tle: tylko emiraty z górami albo miejsca na wschodnim wybrzeżu / w Hajar (Drift Beach Dubai i Ajman Corniche dostawały plażę z górami – tester B 30.11)
-const MOUNTAIN_FILES = new Set(['running-51', 'beaches-7']);
+const MOUNTAIN_FILES = new Set(['running-51', 'beaches-7', 'daytrips-81']);  // daytrips-81: górzyste wybrzeże – nie dla Mirfa Public Beach (płaska Al Dhafra, tester A 7.12)
 const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
@@ -965,7 +965,7 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // day pass / basen to zawsze dzień: nocne zdjęcie Palmy z lotu ptaka przy Weekend Day Pass w Anantara (tester B 28.11)
   if (NIGHT.has(n) && item.kind === 'deal' && item.catKey === 'day_pass') return false;
   // pchli targ / targ rolniczy to dzień: bez godziny wieczornej nie dostaje nocnego targu z lampionami (Dubai Flea Market – tester B 29.11)
-  if (NIGHT.has(n) && /\bflea\b|car ?boot|farmers'? market/i.test(text) && !/(1[6-9]|2\d):\d{2}/.test(item.whenFull ?? item.when ?? '')) return false;
+  if (NIGHT.has(n) && /\bflea\b|car ?boot|farmers'? market|masafi|friday market/i.test(text) && !/(1[6-9]|2\d):\d{2}/.test(item.whenFull ?? item.when ?? '')) return false;
   // kontrola 29.11: posiłek w dzień (Christmas Day Brunch, New Year's Day Lunch) bez godziny dostawał nocną choinkę / kolację przy księżycu
   if (NIGHT.has(n) && /\b(brunch|lunch|breakfast|christmas day|new year'?s day)\b/i.test(item.rawTitle ?? item.title) && !/night|evening|\beve\b|after|party|late|sundown|sunset/i.test(item.rawTitle ?? item.title)) return false;
   if (NIGHT.has(n)) {
@@ -975,6 +975,9 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // panorama jednego miasta też na ścieżce rodzaju z tytułu (Saturday Run – Khorfakkan Beach dostawał Burj Khalifę – tester A 27.11)
   const only = CITY_ONLY.get(f);
   if (only && only !== item.city) return false;
+  // tester A 7.12: to samo po NAZWIE pliku – CITY_ONLY zna tylko pliki z PHOTO_FILES, a ścieżka rodzaju miejsca (PLACE_TYPE/typeFiles) bierze też pliki z paczki
+  // (Bungee at Yas Bay w Abu Zabi dostawał skok nad Dubai Marina)
+  if (CITY_BY_NAME[n] && CITY_BY_NAME[n] !== item.city) return false;
   // AUTOMATYCZNA KONTROLA (29.11): zdjęcie konkretnego miejsca ma przypisane miasto – nigdy przy karcie z innego miasta.
   if (wrongCity(n, item.city)) return false;
   if (item.city === 'Sharjah' && ALCOHOL_FILES.has(n)) return false;  // Szardża: emirat bez alkoholu – bez szampana i wina na zdjęciu
@@ -1595,7 +1598,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
-  ['7ee5b391-31e7-45a1-a5d4-7918f6a75e71', ['lm_p_smccu-2']],  // Emirati Hospitality Experience (Dinner) w SMCCU – budynek centrum zamiast shawarmy z frytkami (tester A 7.12)
+  ['7ee5b391-31e7-45a1-a5d4-7918f6a75e71', ['lm_p_smccu-2']],
+  ['b815c3f4-f217-4655-a164-3e3c9658a7e0', ['immersive-1', 'immersive-2']],  // Echoes of Japan w TODA (cyfrowa sztuka immersyjna) – zamiast sceny festiwalowej z laserami (tester B 7.12)  // Emirati Hospitality Experience (Dinner) w SMCCU – budynek centrum zamiast shawarmy z frytkami (tester A 7.12)
   ['0727d0e8-5f58-4dcf-9628-5568a43ff424', ['nationalday-50']],  // Eid Al Etihad (final day), Umm Al Emarat Park – 5.12: była ikonka zamiast zdjęcia
   ['8f143759-5067-46a8-ad4a-18733d8c85da', ['nationalday-51', 'nationalday-50']],  // Eid Al Etihad, Umm Al Emarat Park – inne zdjęcie niż karta obok
   ['2d58a344-44f7-421f-b594-ac8f8081cdff', ['musical_road-60']],  // Musical Road (6.12 GPT)

@@ -1,0 +1,26 @@
+{
+ "note": "Tester B 7.12.2026: 140 kart (najdawniej oglądane z 27–28.11: wydarzenia kultury, sport, święta, miejsca w Abu Zabi/Dubaju, oferty). Nitro Circus: miejsce ze strony organizatora (Moreeb Dune, Liwa Festival). Sunset desert safari bez miejsca → odbiór z hotelu w Abu Zabi (strona operatora). Zdjęcia (reguły w photos.ts): Bungee at Yas Bay ze skokiem nad Dubai Marina, Mirfa Public Beach z górzystym wybrzeżem, Masafi Friday Market z nocnym targiem z lampionami, Echoes of Japan w TODA ze sceną festiwalową.",
+ "update_event_ids": [
+  {
+   "id": "b34c51a5-7a13-430e-9742-1655ff835ebb",
+   "set": {
+    "venue": "Moreeb Dune, Liwa Festival, Al Dhafra"
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "3567cc60-6fb0-43f0-b247-74b0abb6f9e1",
+   "set": {
+    "area": "Hotel pick-up in Abu Dhabi (4x4 to the desert)"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
