@@ -134,18 +134,6 @@
    "trusted": true
   },
   {
-   "id": "visit_rak",
-   "name": "Visit Ras Al Khaimah",
-   "city": "Ras Al Khaimah",
-   "single_venue": false,
-   "gov_tourism": true,
-   "urls": [
-    "https://visitrasalkhaimah.com/events/"
-   ],
-   "default_venue": null,
-   "trusted": false
-  },
-  {
    "id": "rak_art",
    "name": "Ras Al Khaimah Art",
    "city": "Ras Al Khaimah",
@@ -689,8 +677,9 @@
    "default_venue": "Mleiha National Park",
    "trusted": true,
    "urls": [
-    "https://www.discovermleiha.ae/en"
-   ]
+    "https://mleihanationalpark.com/"
+   ],
+   "note": "6.12.2026: stara domena discovermleiha.ae zwraca 404 – nowa strona parku."
   },
   {
    "id": "platinumlist_shj",
@@ -968,17 +957,6 @@
    ],
    "trusted": true,
    "note": "Oficjalny kalendarz Dubaju; strona może blokować roboty."
-  },
-  {
-   "id": "dubai_sports_council",
-   "name": "Dubai Sports Council",
-   "city": "Dubai",
-   "single_venue": false,
-   "urls": [
-    "https://www.dubaisc.ae/en/events"
-   ],
-   "trusted": true,
-   "note": "Dodane 25.11.2026 przy poszerzaniu listy źródeł."
   },
   {
    "id": "courtyard_playhouse",
@@ -1344,6 +1322,29 @@
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 3) – strona sezonowa; daty bez roku = bieżący sezon"
+  },
+  {
+   "id": "raktda_news",
+   "name": "Ras Al Khaimah Tourism Development Authority – news",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "trusted": true,
+   "urls": [
+    "https://raktda.com/news/"
+   ],
+   "note": "6.12.2026: oficjalne komunikaty RAKTDA (festiwale, sezon świąteczny, wydarzenia w hotelach); zastępuje visitrasalkhaimah.com/events (przekierowanie na 2023)."
+  },
+  {
+   "id": "raknye",
+   "name": "Ras Al Khaimah New Year's Eve Festival",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "default_venue": "Jais Festival Ground",
+   "trusted": true,
+   "urls": [
+    "https://www.raknye.com/"
+   ],
+   "note": "6.12.2026: oficjalna strona sylwestra w RAK (rejestracja, program)."
   }
  ]
 }

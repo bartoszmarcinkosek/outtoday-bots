@@ -593,6 +593,17 @@
    ],
    "trusted": true,
    "note": "dodane 30.11.2026 (przebieg 2) – zawody w całym kraju (Al Ain, Fujairah, Sharjah, Abu Dhabi, Dubaj); miasto wg miejsca"
+  },
+  {
+   "id": "aam_events",
+   "name": "Al Ain City Municipality – events",
+   "city": "Al Ain",
+   "single_venue": false,
+   "trusted": true,
+   "urls": [
+    "https://www.dmt.gov.ae/en/aam/Media-Centre/Events"
+   ],
+   "note": "6.12.2026: oficjalne wydarzenia gminy Al Ain (Winter Festival, balony w Green Mubazzarah, Flower Festival, Eid Al Etihad)."
   }
  ]
 }
