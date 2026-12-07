@@ -1963,6 +1963,18 @@ const TILE_PHOTO: Record<string, string> = {
   family: 'family-1', kids: 'family-1',  // 4.12 Bartosz: family-3 i festivals-2 wyglądały jak Europa (dęby, kurtki)
   classes: 'workshop-80', community: 'community-3', markets: 'market-2', market: 'market-2',  // 5.12: wcześniej były w komentarzu (nie działały)
 };
+// 7.12 Bartosz: kafelki kategorii w Places – prawdziwe zdjęcia miejsc z danego miasta (przejrzane ręcznie).
+const CITY_TILE: Record<string, Record<string, string>> = {
+  Dubai: { top: 'lm_burj_khalifa-14', attractions: 'lm_dubai_frame-30', beaches: 'lm_p_kite_beach_dubai-2', museums: 'lm_museum_future-1',
+    parks: 'lm_miracle_garden-2', kids: 'lm_p_dubai_safari-2', active: 'lm_p_skydive-3', markets: 'lm_p_gold_souk-30', daytrips: 'lm_p_hatta-1' },
+  'Abu Dhabi': { top: 'lm_grand_mosque-14', attractions: 'lm_p_ferrari_world_abu_dhabi-1', beaches: 'lm_corniche-30', museums: 'lm_louvre-8',
+    parks: 'lm_p_khalifa_park-2', kids: 'lm_p_seaworld_yas_island-2', markets: 'lm_p_mina_market-2', daytrips: 'lm_p_al_wathba_fossil_dunes-1' },
+};
+export function cityTilePhoto(city: string, key: string): number | null {
+  const nm = CITY_TILE[city]?.[key];
+  return nm ? typeFiles(nm)[0] ?? null : null;
+}
+
 export function tilePhoto(catKey: string, taken: Set<number>): number | null {
   const nm = TILE_PHOTO[catKey];
   const f = nm ? typeFiles(nm)[0] : undefined;
