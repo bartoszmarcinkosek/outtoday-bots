@@ -1,0 +1,46 @@
+{
+ "note": "Relacje i plakaty organizatorów z WhatsApp (7.12.2026). Zasada Bartosza: materiał od organizatora = potwierdzenie.",
+ "events": [
+  {
+   "title": "Something's Off – Karen Madi's Solo Show",
+   "category": "culture",
+   "start_date": "2026-12-09",
+   "end_date": "2027-01-09",
+   "start_time": "13:00",
+   "end_time": "21:00",
+   "venue": "MamarLab, MiZa (Mina Zayed)",
+   "city": "Abu Dhabi",
+   "description": "Solo exhibition of paintings by Karen Madi at MamarLab in the MiZa creative district at Mina Zayed. Opening reception on Wednesday 9 December from 6 pm to 9 pm; the show then runs until 9 January 2027, Tuesday to Sunday from 1 pm to 9 pm.",
+   "official_url": "https://www.instagram.com/thaer.select/",
+   "status": "approved",
+   "source_name": "Thaer Select / MamarLab (relacja organizatora)"
+  },
+  {
+   "title": "One Hundred Views: Katsushika Hokusai – Returning to Mount Fuji",
+   "category": "culture",
+   "start_date": "2026-12-10",
+   "start_time": "11:30",
+   "venue": "Bassam Freiha Art Foundation, Saadiyat Island",
+   "city": "Abu Dhabi",
+   "price_text": "RSVP required",
+   "registration_required": true,
+   "description": "A session at the Bassam Freiha Art Foundation on Hokusai's One Hundred Views of Mount Fuji: how the mountain became the artist's lifelong subject and how his work inspired artists across Europe. RSVP through the foundation.",
+   "official_url": "https://www.instagram.com/bassamfreihaartfoundation/",
+   "status": "approved",
+   "source_name": "Bassam Freiha Art Foundation (relacja organizatora)"
+  },
+  {
+   "title": "Soraya Sikander – Solo Exhibition Opening",
+   "category": "culture",
+   "start_date": "2026-12-10",
+   "start_time": "18:00",
+   "end_time": "21:00",
+   "venue": "Etihad Modern Art Gallery, Al Bateen",
+   "city": "Abu Dhabi",
+   "description": "Opening night of a new solo exhibition by UAE-based Pakistani artist Soraya Sikander, known for her landscapes and organic forms, at Etihad Modern Art Gallery.",
+   "official_url": "https://www.instagram.com/etihadmodernart/",
+   "status": "approved",
+   "source_name": "Etihad Modern Art Gallery / Soraya Sikander (relacja organizatora)"
+  }
+ ]
+}
