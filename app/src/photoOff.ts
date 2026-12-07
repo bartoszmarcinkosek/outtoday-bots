@@ -140,4 +140,6 @@ export const PHOTO_OFF = new Set<string>([
   '795fab6d-a63d-43a5-9e5c-f302b98b995a', // Nature Tots at Terra Garden – AI 2026-12-06: Indoor theatre performance at night; card is a morning outdoor garden session for toddlers. (było theatre-2)
   'e6f2419b-2a3f-4bed-895e-7e9901145ab8', // Dubai Racing Carnival: Fashion Friday – AI 2026-12-06: Football match photo for a horse racing fashion day at Meydan (było sport-51)
   '1cf44007-333e-4588-90e0-41bdd8ff1ff0', // Coffee and Chocolate Event – AI 2026-12-06: Shows pasta-making, not a coffee and chocolate event. (było cooking-1)
+  '798b0580-90a9-41d7-86d3-4be29401cd24', // Winter Wonderland by Al Barari – AI 2026-12-07: Clearly night picture for an event starting at 15:00 (afternoon). (było festivals-1)
+  '8af288df-a1ca-4cf2-b02f-7a5913ad63b6', // Latin Jazz – AI 2026-12-07: Ladies-only dance class shows men performing; it is a concert, not a class. (było jazz-1)
 ]);

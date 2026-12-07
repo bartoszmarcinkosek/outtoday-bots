@@ -199,6 +199,11 @@
 "photo": "ladies_night-6",
 "verdict": "OK"
 },
+"03aa914e-e515-43fc-b2ab-05cb52ecee04": {
+"date": "2026-12-07",
+"photo": "concert-2",
+"verdict": "OK"
+},
 "03b1c0a5-7e1f-4c40-8d0c-e244eb81e554": {
 "date": "2026-12-06",
 "photo": "day_pass-60",
@@ -1864,6 +1869,11 @@
 "photo": "nightlife-1",
 "verdict": "OK"
 },
+"2366cb9f-d79f-49c5-8e43-d48b43b75e69": {
+"date": "2026-12-07",
+"photo": "xmas-52",
+"verdict": "OK"
+},
 "236d0e8a-654a-4207-b80d-ecb9bce126b1": {
 "date": "2026-12-06",
 "photo": "kids-4",
@@ -3232,6 +3242,11 @@
 "3e309bca-b28d-4cd2-afd7-f32676a7a7a7": {
 "date": "2026-11-30",
 "photo": "lm_madinat-31",
+"verdict": "OK"
+},
+"3e72aa3b-b3da-4cbe-b5d0-ed0851acd9d9": {
+"date": "2026-12-07",
+"photo": "concert-7",
 "verdict": "OK"
 },
 "3e892452-b38b-448a-a7eb-a73ad9625387": {
@@ -4627,6 +4642,11 @@
 "5b59390b-92dc-4526-8114-6c8491640ae9": {
 "date": "2026-12-06",
 "photo": "theatre-40",
+"verdict": "OK"
+},
+"5b5aaf19-c764-41c8-b4b2-cebf914b23f2": {
+"date": "2026-12-07",
+"photo": "cricket-3",
 "verdict": "OK"
 },
 "5b605ef9-6e0e-4671-bd71-c4ea4ebd0c46": {
@@ -6194,6 +6214,11 @@
 "photo": "fitness-1",
 "verdict": "OK"
 },
+"798b0580-90a9-41d7-86d3-4be29401cd24": {
+"date": "2026-12-07",
+"photo": "festivals-1",
+"verdict": "BAD"
+},
 "799e8577-5e2c-4ad6-bc4a-7cc6519efbd4": {
 "date": "2026-12-06",
 "photo": "lm_p_view_palm-2",
@@ -7023,6 +7048,11 @@
 "date": "2026-12-06",
 "photo": "mangrove-61",
 "verdict": "OK"
+},
+"8af288df-a1ca-4cf2-b02f-7a5913ad63b6": {
+"date": "2026-12-07",
+"photo": "jazz-1",
+"verdict": "BAD"
 },
 "8b0b13fc-1a77-4a31-8829-c0a088872054": {
 "date": "2026-11-30",
@@ -7999,6 +8029,11 @@
 "photo": "brunch-1",
 "verdict": "OK"
 },
+"a05407a5-d073-4309-916f-d2533b9caaea": {
+"date": "2026-12-07",
+"photo": "concert-51",
+"verdict": "OK"
+},
 "a054b132-f28d-48ac-a5a0-61bcf009cd0f": {
 "date": "2026-11-30",
 "photo": "running-1",
@@ -8722,6 +8757,11 @@
 "ae2d12fb-82ba-4dff-9a87-2ae55f0400b7": {
 "date": "2026-12-06",
 "photo": "lm_p_ajman_museum-1",
+"verdict": "OK"
+},
+"ae47f92a-7b96-4066-b831-0eb0a99bd0b9": {
+"date": "2026-12-07",
+"photo": "lm_expo_city-31",
 "verdict": "OK"
 },
 "ae7da70e-4ca1-4127-8d56-04e947de7e38": {
@@ -12742,6 +12782,11 @@
 "fd01ef91-4dda-4a38-aa13-6378833719df": {
 "date": "2026-12-06",
 "photo": "candlelight-5",
+"verdict": "OK"
+},
+"fd165cb1-1507-497f-9fbb-566d4cebf8f1": {
+"date": "2026-12-07",
+"photo": "concert-51",
 "verdict": "OK"
 },
 "fd418970-2798-46d7-81a8-6126763a87eb": {
