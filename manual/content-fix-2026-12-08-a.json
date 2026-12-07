@@ -1,0 +1,209 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ac5e25b0-3b17-4d75-bad0-73530746289c",
+   "set": {
+    "description": "Global house DJ Sonny Fodera headlines a beachfront New Year's Eve party at Bohemia Beach Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "642c4292-5eb7-4202-ada8-3ef80b0bf205",
+   "set": {
+    "description": "New Year's Eve night at Cargo with live DJ sets and four package options, overlooking Dubai Marina."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8af288df-a1ca-4cf2-b02f-7a5913ad63b6",
+   "set": {
+    "end_time": "19:00",
+    "description": "A weekly Latin dance class for ladies only, exploring samba, salsa, rumba, cha-cha and bachata styling. The first class is free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "724b2623-fedb-4a3c-806f-7dcc5ad5393e",
+   "set": {
+    "price_text": "270.00 AED"
+   }
+  },
+  {
+   "table": "events",
+   "id": "de4fac33-ae83-493e-9338-b01bd310557b",
+   "set": {
+    "price_text": "from 350 AED"
+   }
+  },
+  {
+   "table": "events",
+   "id": "11b9febd-8fe2-4146-a17a-7990bde45830",
+   "set": {
+    "price_text": "195.00 AED"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9b18e923-9827-4878-9058-66826431da2c",
+   "set": {
+    "price_text": "From AED 200.00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c52596a3-bc13-4bef-ace1-05be0995a73a",
+   "set": {
+    "price_text": "800.00 AED"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6547eb3-af24-4690-8f14-f510e183700b",
+   "set": {
+    "start_date": "2026-12-12",
+    "end_time": "21:30",
+    "price_text": "From AED 150",
+    "description": "Pianist Minsoo Sohn plays Book One of Bach's Well-Tempered Clavier in a recital at Abu Dhabi Festival 2026, at Emirates Palace Mandarin Oriental. Doors open at 19:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1",
+   "set": {
+    "end_date": "2027-01-25",
+    "description": "Seminar programme on urbanism and history in Dubai, running 7 to 25 January 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b338ba3-2992-4091-8bf2-59984a0a77d7",
+   "set": {
+    "start_date": "2026-10-30",
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5d7b1b88-204f-444b-a80f-a70f4dbb93e0",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da0f07b0-3505-4579-a487-3fcb4b398eb9",
+   "set": {
+    "title": "DSF Light Show at Bluewaters and The Beach, JBR",
+    "venue": "Bluewaters and The Beach, JBR",
+    "start_date": "2026-12-04",
+    "end_date": "2027-01-17",
+    "official_url": "https://www.visitdubai.com/en/dubai-shopping-festival-2027",
+    "description": "The Dubai Shopping Festival light show returns to the waterfront at Bluewaters and The Beach, JBR, with illuminated drones, lasers and projections lighting up the night sky. Two shows every evening throughout the festival."
+   }
+  },
+  {
+   "table": "events",
+   "id": "da544776-c8ef-453b-b0ce-b33a771e93d7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c236157-f85c-48a4-abad-15ccf86999df",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "76693f08-3eef-4731-9207-9577dbcbb7ec",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "658a7575-5d81-478d-ae9f-c533110be049",
+   "set": {
+    "title": "Sotto La Neve Christmas Eve Dinner at Rixos The Palm Dubai",
+    "start_time": "18:30",
+    "end_time": "23:00",
+    "price_text": "Adults from AED 440 · children 3–11 from AED 220",
+    "description": "Christmas Eve dinner at L'Olivo Ristorante, Rixos The Palm Dubai, with a live cello and violin performance, carols and a visit from Santa."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3e8af7e7-8899-4b28-91aa-1f4e54409a00",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "038a2c0b-6cd1-4246-acd2-1156badb0f6a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6d667bf4-1bcd-48f3-bf08-288ebe389f70",
+   "set": {
+    "title": "Hotel Stay with Waterpark Access",
+    "price_text": "AED 399 for two with breakfast and Dreamland tickets · AED 499 with lunch or dinner · AED 599 with spa",
+    "details": "Hotel room for two with breakfast and Dreamland waterpark tickets. Packages adding lunch or dinner, or a spa session, are also available."
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "c5469b1e-d86b-418e-a69e-747d1c28450d",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "3b3b2703-038d-49dd-9e19-97e59dd020a8",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "724b2623-fedb-4a3c-806f-7dcc5ad5393e",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "de4fac33-ae83-493e-9338-b01bd310557b",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "11b9febd-8fe2-4146-a17a-7990bde45830",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "c52596a3-bc13-4bef-ace1-05be0995a73a",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "a6547eb3-af24-4690-8f14-f510e183700b",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "6b338ba3-2992-4091-8bf2-59984a0a77d7",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "9b18e923-9827-4878-9058-66826431da2c",
+   "date": "2026-12-08"
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "40c7ad9b-a945-4307-ac85-87883be3d0a4",
+   "date": "2026-12-08"
+  }
+ ]
+}
