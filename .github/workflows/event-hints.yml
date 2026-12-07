@@ -2,7 +2,7 @@ name: Event hints (press -> organiser pages)
 
 on:
   schedule:
-    - cron: "37 23 * * *"   # codziennie 03:37 Dubaj (decyzja Bartosza 7.12: prasa jako podpowiedzi)
+    - cron: "37 23 * * 0,3"   # niedziela i środa 03:37 Dubaj (decyzja Bartosza 7.12: prasa jako podpowiedzi; ok. 0,5–1 USD za przebieg)
   workflow_dispatch:
     inputs:
       dry_run:

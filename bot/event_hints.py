@@ -63,13 +63,9 @@ def queries(today: dt.date) -> list[tuple[str, list[str]]]:
         (f"New Year's Eve {y} UAE concerts galas parties", NEWS),
         (f"things to do Dubai this week {m1} {y}", NEWS),
         (f"things to do Abu Dhabi this week {m1} {y}", NEWS),
-        (f"concerts UAE {m1} {y}", NEWS),
-        (f"concerts UAE {m2} {y if today.month < 12 else y + 1}", NEWS),
-        (f"festivals Abu Dhabi Al Ain {m1} {y}", NEWS),
-        (f"events Sharjah Ras Al Khaimah Fujairah {m1} {y}", NEWS),
-        (f"workshops Dubai {m1} {y} heritage craft", NEWS),
-        (f"family events UAE {m1} {y} Christmas", NEWS),
-        (f"major sports events UAE {m1} {y}", NEWS),
+        (f"concerts UAE {m1} {m2} {y}", NEWS),
+        (f"festivals and events Abu Dhabi Al Ain Sharjah Ras Al Khaimah {m1} {y}", NEWS),
+        (f"family events and workshops UAE {m1} {y}", NEWS),
     ]
     return out
 
@@ -80,7 +76,7 @@ def hints_from_search(client, query: str, today: dt.date, usage: dict, domains: 
     try:
         resp = client.messages.create(
             model=R.MODEL, max_tokens=4000,
-            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 2, "allowed_domains": domains}, HINT_TOOL],
+            tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 1, "allowed_domains": domains}, HINT_TOOL],
             messages=[{"role": "user", "content": prompt}],
         )
     except Exception as e:
@@ -92,6 +88,23 @@ def hints_from_search(client, query: str, today: dt.date, usage: dict, domains: 
     usage["searches"] += int(getattr(getattr(resp.usage, "server_tool_use", None), "web_search_requests", 0) or 0)
     for b in resp.content:
         if getattr(b, "type", "") == "tool_use" and b.name == "report_events":
+            return [h for h in (b.input.get("events") or []) if isinstance(h, dict) and h.get("title") and h.get("start_date")]
+    # model często kończy zwykłym tekstem po wyszukiwaniu – drugie, tanie wywołanie wymusza listę z tego tekstu
+    text = "".join(getattr(b, "text", "") or "" for b in resp.content if getattr(b, "type", "") == "text")
+    if len(text) < 40:
+        return []
+    try:
+        r2 = client.messages.create(model=R.MODEL, max_tokens=3000, system=RULES, tools=[HINT_TOOL],
+                                    tool_choice={"type": "tool", "name": "report_events"},
+                                    messages=[{"role": "user", "content": f"Today is {today.isoformat()}. Events found:\n{text[:20000]}"}])
+    except Exception as e:
+        print(f"   [AI2] {type(e).__name__}")
+        return []
+    usage["input"] += r2.usage.input_tokens
+    usage["output"] += r2.usage.output_tokens
+    usage["calls"] += 1
+    for b in r2.content:
+        if getattr(b, "type", "") == "tool_use":
             return [h for h in (b.input.get("events") or []) if isinstance(h, dict) and h.get("title") and h.get("start_date")]
     return []
 
