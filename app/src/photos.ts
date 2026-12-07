@@ -1605,6 +1605,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 7.12 Bartosz: Kai Beach (Saadiyat) nie ma basenu – prawdziwe zdjęcia plaży Saadiyat (Julka) zamiast basenu z day passa
+  ['f3305766-4d13-4d83-a8b8-4732ec56389c', ['lm_saadiyat-31']],
+  ['b7b64cd6-4042-47dc-a7de-e0bc79b6aef8', ['lm_saadiyat-30']],
+  ['9117a1eb-a823-468e-a2d5-20c10129cd7a', ['lm_saadiyat-31']],
+  ['9247677c-9da8-4f7b-b6bb-0f998d914565', ['lm_saadiyat-30']],
+  ['744dc045-75e0-4d0f-adb1-b72ad6331706', ['lm_saadiyat-31']],
   ['7ee5b391-31e7-45a1-a5d4-7918f6a75e71', ['lm_p_smccu-2']],
   ['b815c3f4-f217-4655-a164-3e3c9658a7e0', ['immersive-1', 'immersive-2']],  // Echoes of Japan w TODA (cyfrowa sztuka immersyjna) – zamiast sceny festiwalowej z laserami (tester B 7.12)  // Emirati Hospitality Experience (Dinner) w SMCCU – budynek centrum zamiast shawarmy z frytkami (tester A 7.12)
   ['0727d0e8-5f58-4dcf-9628-5568a43ff424', ['nationalday-50']],  // Eid Al Etihad (final day), Umm Al Emarat Park – 5.12: była ikonka zamiast zdjęcia
