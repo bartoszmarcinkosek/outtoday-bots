@@ -1534,9 +1534,7 @@ function GridHome(props: { mode: 'places' | 'deals' | 'events'; local: Item[]; c
   const openN = isDeals || isEv ? 0 : places.filter((i) => placeOpen(i.place)?.open === true).length;
   const today = isDeals ? places.filter((i) => dealOnDay(i.deal!, now.getDay()) && !dealEndedToday(i.deal!, now)) : [];
   const onNowN = isDeals ? places.filter((i) => dealOnNow(i.deal!, now)).length : 0;
-  // 7.12: w jednej siatce dwa kafelki nie mogą mieć tego samego koloru (Food i Markets/Shopping to oba terakota)
-  const CLASH: Record<string, string> = isEv ? { markets: '#427E72', market: '#427E72' } : isDeals ? {} : { food: '#AE6025' };
-  const style = (k: string) => { const st = isDeals ? dealStyle(k) : cat(k); return CLASH[k] ? { ...st, card: CLASH[k] } : st; };
+  const style = (k: string) => (isDeals ? dealStyle(k) : cat(k));
   // „Other deal” bez kafelka – te pozycje są w „All deals”
   const tiles = props.catKeys.filter((k) => !isDeals || DEAL_SUB[k]).filter((k) => !isEv || cat(k).label !== k).map((k) => ({ k, xs: places.filter((i) => i.catKey === k) })).filter((t) => t.xs.length);
   const W = (Dimensions.get('window').width - 12 * 2 - 10) / 2;
