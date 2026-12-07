@@ -1,0 +1,22 @@
+{
+ "note": "Poranny przegląd 7.12.2026: autozatwierdzone – odrzucone koncerty w Kuwejcie (Ghostly Kisses, Saint Levant), pokaz mody tylko na zaproszenie, pop-up sklepu marki odzieżowej, zapisy na sezon warsztatów, koncert Evanescence z niepotwierdzoną datą 2027, pakiet urodzinowy dla dzieci (produkt); Tom Jones na Saadiyat Nights: data 23.01.2027 wg Gulf News, bez godziny 00:59 z Live Nation; Brekkie Brunch jako śniadanie. Sanity: ujednolicone nazwy JazzBar i Cargo (Pier 7, Dubai Marina). Read-back: 1c6b74eb celowo zmieniony później przez content-fix 7.12 – bez zmian.",
+ "reject_event_ids": [
+  "a05407a5-d073-4309-916f-d2533b9caaea",
+  "03aa914e-e515-43fc-b2ab-05cb52ecee04",
+  "b1159283-8f7f-45dc-a87a-318f492a3f39",
+  "448c1b89-94f9-47fb-aca3-446f0496aca0",
+  "2064cb9c-0546-4ef1-baa9-c5263d19b80c",
+  "baadc8e3-a451-43d6-ac72-02063cceea0f"
+ ],
+ "reject_deal_ids": [
+  "8b6a5ace-7ade-4ed6-ba65-1dfddf1625d5"
+ ],
+ "update_event_ids": [
+  {"id": "fd165cb1-1507-497f-9fbb-566d4cebf8f1", "set": {"start_date": "2027-01-23", "start_time": null}},
+  {"id": "642c4292-5eb7-4202-ada8-3ef80b0bf205", "set": {"venue": "Cargo (Pier 7, Dubai Marina)"}}
+ ],
+ "update_deal_ids": [
+  {"id": "7fbd572c-1a24-425c-ae49-02e819c61eca", "set": {"deal_type": "breakfast"}},
+  {"id": "f680130f-0b92-4d65-933c-91a7e6ad786d", "set": {"venue": "JazzBar"}}
+ ]
+}
