@@ -35,7 +35,10 @@ Answer BAD only when a person looking at the card would say "this is not that":
 - text, logos or obviously distorted picture.
 Answer WEAK when the picture fits the card but is a poor picture a user would not want to see (decision of the owner 30.11.2026):
 too dark or muddy to see the subject, mostly empty (sky, water, bare ground, reeds), hazy/washed out, badly cropped, the subject tiny or cut off,
-or a real photo that shows the wrong part of the place (towers at night for a park, a pier for a beach, a parking lot for a venue).
+or a real photo that shows the wrong part of the place (towers at night for a park, a pier for a beach, a parking lot for a venue),
+or a detail instead of the place itself (one door, a wall, a shop window or display case instead of the lane, souk, park or venue),
+the photographer's shadow, finger or reflection in the frame, glare or reflections on glass hiding the subject, a blurry or tilted shot
+(owner's rule 7.12.2026 for ALL photos: the photo must clearly show what the card is about and look good).
 A plain but clear and pleasant picture is OK, not WEAK. When unsure, answer OK (an icon is used only for clearly wrong photos).
 Reply with JSON only: {"verdict": "OK", "BAD" or "WEAK", "shows": "<what the photo shows, max 12 words>", "reason": "<max 15 words, empty when OK>"}"""
 
