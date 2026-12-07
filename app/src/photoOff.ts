@@ -142,4 +142,7 @@ export const PHOTO_OFF = new Set<string>([
   '1cf44007-333e-4588-90e0-41bdd8ff1ff0', // Coffee and Chocolate Event – AI 2026-12-06: Shows pasta-making, not a coffee and chocolate event. (było cooking-1)
   '798b0580-90a9-41d7-86d3-4be29401cd24', // Winter Wonderland by Al Barari – AI 2026-12-07: Clearly night picture for an event starting at 15:00 (afternoon). (było festivals-1)
   '8af288df-a1ca-4cf2-b02f-7a5913ad63b6', // Latin Jazz – AI 2026-12-07: Ladies-only dance class shows men performing; it is a concert, not a class. (było jazz-1)
+  '0c71dd8e-fe23-4cf5-900b-6271a65b3440', // Sole DXB Food Festival – AI 2026-12-07: A music concert crowd does not match a food festival with street food vendors. (było festivals-3)
+  '3c0a7119-7cf1-4d63-9637-43f81b254ba6', // Emirates Villages Festivals: Qidfa – AI 2026-12-07: Night rave-style concert, but the card is a daytime family village festival with folk arts. (było festivals-3)
+  '46f389a7-1ca9-4df4-9045-f3229723e998', // Sky Adventures – AI 2026-12-07: Indoor climbing wall doesn't match a sky flight adventure in Sharjah. (było active-80)
 ]);
