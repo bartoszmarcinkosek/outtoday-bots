@@ -740,6 +740,12 @@ const ONLY_IF = new Map<string, RegExp>([
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
   // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
   ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
+  // tester A 8.12: mężczyźni na zdjęciu przy ofercie tylko dla pań (Ladies' Brunch w Majdolin dostawał brunch-61 z dwoma mężczyznami)
+  ['brunch-61', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['brunch-64', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['night_out-40', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['night_out-52', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['day_pass-50', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
   ['market-80', /flea|vintage|pre-?loved|second.?hand|car ?boot|antique|thrift|book/i],
   ['books-80', /book ?fair|book festival|literature festival|reading festival|bookends|house of wisdom|book market|book sale/i],
   ['xmas-60', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
@@ -1369,7 +1375,7 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['cropfarm']],  // UAE Flower Farm
   ['b906d314-29d1-4c92-9fb9-207ed16d003b', ['fort']],  // Umm Al Quwain Fort and Museum
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['skydive']],  // Yas SkyDive Arena
-  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays
+  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner-3']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays – owoce morza; pula 'dinner' dawała dinner-6 (Florencja, wyłączone) – tester A 8.12
   ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['food']],  // c.taste · Filipino Night
   ['ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3', ['dinner']],  // The Blacksmith Bar & Eatery Business Bay · Got the Schnitz
   ['25040f74-214b-4087-9f4f-e9441d7709a6', ['night_out']],  // Bâoli Dubai · House of Baoli Sunday

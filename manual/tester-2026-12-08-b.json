@@ -1,0 +1,21 @@
+{
+ "note": "Tester B 8.12.2026: 140 kart (najdawniej oglądane z 28.11: oferty – happy hour, brunche, ladies night, day passy). Odrzucone: Unlimited Coffee or Tea (Grayton Hotel) – zwykła pozycja z menu, nie powód do wyjścia (jak Workcation/Dine & Deliver). Al Dhafra Fort: abudhabiculture.ae blokuje roboty (robots.txt) – link na stronę visitabudhabi.ae, Verified po odczycie. Zdjęcia (photos.ts): mężczyźni na zdjęciu przy ofertach tylko dla pań (Ladies' Brunch w Majdolin) – ONLY_IF dla brunch-61/64, night_out-40/52, day_pass-50; Ceviche Thursdays dostawał włoską kolację we Florencji → owoce morza.",
+ "update_event_ids": [],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [
+  "165f386d-90e1-4c81-8781-313e901c7660"
+ ],
+ "update_place_ids": [
+  {
+   "id": "eff8e443-d6e5-4502-8890-31ed829a6248",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
