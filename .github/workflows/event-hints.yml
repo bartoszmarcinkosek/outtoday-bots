@@ -40,6 +40,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          ALLOW_SEARCH: "1"   # zgoda Bartosza 7.12 (ok. 0,10–0,30 USD dziennie)
           IN_DRY: ${{ inputs.dry_run }}
           IN_LIMIT: ${{ inputs.limit || '25' }}
         run: |
