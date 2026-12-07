@@ -963,6 +963,8 @@ function wrongCity(name: string, city?: string | null): boolean {
   const c = PHOTO_CITY[name.replace(/-\d+$/, '')];
   return !!c && !!city && c !== city;
 }
+const POOL_ONLY = new Set(['day_pass-1', 'day_pass-2', 'day_pass-4', 'day_pass-40', 'day_pass-5', 'day_pass-52', 'day_pass-6', 'day_pass-60', 'day_pass-7', 'day_pass-8',
+  'day_pass_abudhabi-1', 'day_pass_abudhabi-2', 'day_pass_dubai-1', 'day_pass_dubai-3', 'day_pass_rak-1', 'day_pass_rak-2']);
 function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   const n = PHOTO_NAMES.get(f);
   if (!n) return true;
@@ -988,6 +990,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   if (wrongCity(n, item.city)) return false;
   if (item.city === 'Sharjah' && ALCOHOL_FILES.has(n)) return false;  // Szardża: emirat bez alkoholu – bez szampana i wina na zdjęciu
   if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;
+  // 7.12 Bartosz: klub plażowy bez basenu (Kai Beach, Mamsha/Soul Beach) dostawał basen – zdjęcie basenu tylko gdy karta nie jest „samą plażą”
+  if (POOL_ONLY.has(n) && /beach|sand|\bsea\b|sunbed|lounger/i.test(text) && !/pool|swim|resort|hotel|water ?park/i.test(text)) return false;
   // AI 30.11 (cała baza): stół/bar/choinka NAD MORZEM przy lokalach w głębi miasta (pola golfowe, Barsha, Motor City, Al Ain) – tylko gdy karta wspomina wybrzeże
   if (!chosen && SEA_STRICT.has(n) && !COAST.test(text)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
@@ -1605,6 +1609,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['dd7e85c9-fe1d-4024-8324-351e768557b0', ['dinner-50']],  // 7.12 Winter Flavours by the Beach (Sharjah Ladies Club): stół na plaży, bez ludzi i alkoholu
   // 7.12 Bartosz: Kai Beach (Saadiyat) nie ma basenu – prawdziwe zdjęcia plaży Saadiyat (Julka) zamiast basenu z day passa
   ['f3305766-4d13-4d83-a8b8-4732ec56389c', ['lm_saadiyat-31']],
   ['b7b64cd6-4042-47dc-a7de-e0bc79b6aef8', ['lm_saadiyat-30']],
