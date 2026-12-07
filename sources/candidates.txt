@@ -96,7 +96,7 @@ mydubai_communities | Dubai | MyDubai Communities (Dubai government) | https://m
 fcma_fujairah | Fujairah | Fujairah Culture and Media Authority | https://www.fcma.gov.ae/our-events
 fujairah_mall | Fujairah | Fujairah Mall | https://www.fujairahmall.ae/events
 fujairah_tourism_events | Fujairah | Fujairah Tourism & Antiquities | https://tourism.fujairah.ae/events
-fmac_fujairah | Fujairah | Fujairah Martial Arts Club | https://fmac.fujairah.ae/en/Pages/local-events.aspx
+fmac_fujairah | Fujairah | Fujairah Martial Arts Club | https://fmac.fujairah.ae/en/pages/local-events.aspx
 dreamland_uaq | Umm Al Quwain | Dreamland Aqua Park | https://dreamlanduae.com/offers/
 ajman_university | Ajman | Ajman University events | https://www.ajman.ac.ae/en/events
 heart_of_rak | Ras Al Khaimah | Heart of RAK | https://heartofrak.com/en/calendar
@@ -145,3 +145,19 @@ waldorf_rak_festive | Ras Al Khaimah | Waldorf Astoria Ras Al Khaimah – festiv
 rixos_al_mairid_festive | Ras Al Khaimah | Rixos Al Mairid Ras Al Khaimah – festive season | https://www.rixos.com/festive-season-rixos-al-mairid-ras-al-khaimah
 aau_events | Al Ain | Al Ain University events | https://aau.ac.ae/en/events
 address_fujairah_offers | Fujairah | Address Beach Resort Fujairah offers | https://www.addresshotels.com/en/resorts/address-beach-resort-fujairah/offers/
+# 7.12.2026 – nowi kandydaci (cotygodniowy przegląd)
+fairmont_ajman_festive | Ajman | Fairmont Ajman – festive season | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/activities/festive-season.html
+ritz_alwadi_holidays | Ras Al Khaimah | The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert – holiday events | https://www.ritzcarlton.com/en/hotels/rktrw-the-ritz-carlton-ras-al-khaimah-al-wadi-desert/experiences/holidays/
+ritz_alhamra_holidays | Ras Al Khaimah | The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach – holiday events | https://www.ritzcarlton.com/en/hotels/rktrz-the-ritz-carlton-ras-al-khaimah-al-hamra-beach/experiences/holidays
+anantara_mina_festive | Ras Al Khaimah | Anantara Mina Al Arab Ras Al Khaimah – festive celebrations | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/festive-celebrations
+visit_rak_festivals | Ras Al Khaimah | Visit Ras Al Khaimah – festivals calendar | https://visitrasalkhaimah.com/blog/ras-al-khaimah-festivals-calendar/
+rak_gov_events | Ras Al Khaimah | Ras Al Khaimah Government portal – media center events | https://rak.ae/wps/portal/rak/media-center/events
+rixos_bab_al_bahr_festive | Ras Al Khaimah | Rixos Bab Al Bahr – festive season | https://www.rixos.com/festive-season-rixos-bab-al-bahr
+uaq_chamber_news | Umm Al Quwain | Umm Al Quwain Chamber – news and events | https://uaqchamber.ae/news-and-events-new/
+vida_festive | Umm Al Quwain | Vida Hotels – festive season (incl. Vida Beach Resort Umm Al Quwain) | https://www.vidahotels.com/en/festive-season-celebrations-at-vida/
+fujairah_media_office | Fujairah | Fujairah Government Media Office – media center | https://media.fujairah.ae/en/media
+emirates_villages_adm | Fujairah | Emirates Villages (Emirates Council for Balanced Development) – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/emirates-villages-projects/
+al_ain_equestrian_festival | Al Ain | Al Ain Equestrian Festival – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/al-ain-equestrian-festival/
+al_ain_rotana_offers | Al Ain | Al Ain Rotana offers | https://rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/offers
+danat_al_ain_offers | Al Ain | Danat Al Ain Resort offers | https://www.danathotels.com/alain/danatalainresort
+fever_alwadi | Ras Al Khaimah | Fever – Candlelight at Al Wadi Desert | https://feverup.com/m/501661

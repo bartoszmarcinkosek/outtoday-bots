@@ -9,3 +9,4 @@ sky | https://www.visitdubai.com/en/places-to-visit/skydive-dubai
 aqv | https://www.visitdubai.com/en/places-to-visit/aquaventure
 kay | https://visitabudhabi.ae/en/things-to-do/water-activities/kayaking
 lk | https://www.louvreabudhabi.ae/en/learn/adults-activities
+https://culturalfoundation.ae/en/event/emirati-film-month

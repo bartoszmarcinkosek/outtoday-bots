@@ -1,0 +1,5 @@
+{"fix_ids": [
+ {"table": "events", "id": "dc0e7508-bc0d-4190-9d97-f5a2047a33d1", "set": {"start_time": "17:00", "end_time": "21:00"}},
+ {"table": "events", "id": "4cb67db9-7034-4358-90ab-e298546de6a8", "set": {"start_time": "15:00", "end_time": "18:00"}},
+ {"table": "events", "id": "ecb30e55-8e3d-4219-a195-afdeaa64768d", "set": {"start_time": "18:00", "end_time": "20:00"}}
+]}
