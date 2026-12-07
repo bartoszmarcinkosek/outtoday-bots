@@ -1511,7 +1511,7 @@ const DEAL_SUB: Record<string, string> = {
 };
 const evTilePhoto = (k: string) => tilePhoto(k, new Set<number>());
 const EVENT_SUB: Record<string, string> = {
-  music: 'Concerts and gigs', culture: 'Exhibitions', festivals: 'Festivals and fairs', food: 'Food events', sport: 'Games and races',
+  music: 'Concerts, comedy, shows', culture: 'Exhibitions', festivals: 'Festivals and fairs', food: 'Food events', sport: 'Games and races',
   nightlife: 'Parties and DJs', kids: 'Fun for all ages', family: 'Fun for all ages', classes: 'Workshops', nature: 'Outdoor fun', community: 'Meet people', markets: 'Pop-up markets', market: 'Pop-up markets',
 };
 function GridHome(props: { mode: 'places' | 'deals' | 'events'; local: Item[]; city: string; catKeys: string[]; refreshControl: React.ReactElement<any>;

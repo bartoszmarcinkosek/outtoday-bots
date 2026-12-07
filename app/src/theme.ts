@@ -32,7 +32,7 @@ export type CategoryStyle = {
 // Każda kategoria ma własny kolor. Żeby go zmienić, popraw wartości w jednej linii.
 export const categories: Record<string, CategoryStyle> = {
   // Events
-  music: { label: 'Music', card: '#8466B3', title: '#F7F5FA', sub: '#D9CFE7', accent: '#C8BBDD' },
+  music: { label: 'Music & Shows', card: '#8466B3', title: '#F7F5FA', sub: '#D9CFE7', accent: '#C8BBDD' },
   culture: { label: 'Art', card: '#9A4E9C', title: '#FAF5FA', sub: '#E7CFE7', accent: '#DCBBDD' },
   sport: { label: 'Sport', card: '#347F7D', title: '#F4FBFA', sub: '#CCEAE9', accent: '#B7E1E0' },
   food: { label: 'Food', card: '#B9583D', title: '#FBF5F3', sub: '#EDD1C9', accent: '#E6BDB2' },
