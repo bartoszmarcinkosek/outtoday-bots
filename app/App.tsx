@@ -1315,7 +1315,7 @@ function TodayScreen(props: {
     if (keys.length < 3) return null;
     return (
       <View key="Categories" style={{ marginBottom: 26 }}>
-        {head('Categories', 0)}
+        {head('This week by category', 0)}
         {carousel('Categories', keys.map((k) => {
           const its = by.get(k)!;
           const withPhoto = its.find((i) => photoFor(i) !== null) ?? its[0];
