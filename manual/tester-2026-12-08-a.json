@@ -1,0 +1,50 @@
+{
+ "note": "Tester A 8.12.2026: 135 kart (47 miejsc bez odznaki + 88 nigdy nieoglądanych: Emirati Film Month, oferty The Bay RAK, wydarzenia z IG z 7.12). Verified: Sky Adventures (visitsharjah.com potwierdza). Checked by OutToday: Dolphin Park (Al Mushrif; Abu Dhabi City Municipality / WAM o zajęciach w parku). Al Dhafra Fort: link → abudhabiculture.ae (strona DCT; Verified po odczycie w połowie B). Stand-up Laughter Factory: tytuł i opis ze strony biletów. Young Clean Ambassador: tylko Khalidiyah Mall (post DMT). TWERK LADIES → Twerk Ladies.",
+ "update_event_ids": [
+  {
+   "id": "2366cb9f-d79f-49c5-8e43-d48b43b75e69",
+   "set": {
+    "title": "The Laughter Factory: The Ultimate Festive Tradition",
+    "description": "Festive stand-up comedy night from The Laughter Factory, the UAE's longest-running comedy club, in the Jumeirah Golf Estates ballroom.",
+    "category": "music"
+   }
+  },
+  {
+   "id": "dc0e7508-bc0d-4190-9d97-f5a2047a33d1",
+   "set": {
+    "venue": "Khalidiyah Mall"
+   }
+  },
+  {
+   "id": "f868fae4-42ee-44ed-a39b-f4587c48ba1f",
+   "set": {
+    "title": "Twerk Ladies"
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "eff8e443-d6e5-4502-8890-31ed829a6248",
+   "set": {
+    "official_url": "https://abudhabiculture.ae/en/cultural-sites/museums/al-dhafra-fort"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  {
+   "id": "46f389a7-1ca9-4df4-9045-f3229723e998",
+   "date": "2026-12-08"
+  }
+ ],
+ "checked_place_ids": [
+  {
+   "id": "c1f87478-2500-47a7-9cd6-a2a1ea26f1ef",
+   "date": "2026-12-08"
+  }
+ ],
+ "fix_ids": []
+}

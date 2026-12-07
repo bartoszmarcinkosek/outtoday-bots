@@ -741,3 +741,9 @@ lm_p_gold_souk-30 | witryna sklepu złotniczego ze złotymi naszyjnikami (Gold S
 day_pass-52 | basen hotelowy z leżakami i kabanami, goście się opalają
 desert_reserve-60 | oryks i gazele w rezerwacie pustynnym pod drzewem ghaf, wydmy
 coastal_park-60 | promenada nadmorska z trawnikiem i palmami, biegacze, rodzina na trawie
+ragas-60 | taniec klasyczny indyjski (bharatanatyam) na scenie z muzykami, tło ze złotymi lotosami, publiczność siedzi na podłodze
+dance_ladies-60 | zajęcia tańca w sali z lustrami, same kobiety w czarnych strojach, część w hidżabach
+family-1 | rodzina (rodzice, dwoje dzieci) puszcza latawiec na trawie w parku z palmami
+lm_p_hindi_lane-30 | kryty pasaż suku z belami tkanin i dywanów, skuter, bez ludzi z przodu
+lm_p_manar_mall_promenade-31 | promenada przed centrum handlowym z palmami i białymi huśtawkami, dzień, bez ludzi
+parks-63 | park z palmami i trawnikiem o zachodzie słońca, ławka, ścieżka, ludzie na pikniku w tle
