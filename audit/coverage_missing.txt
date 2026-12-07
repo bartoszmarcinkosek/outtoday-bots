@@ -1,151 +1,18 @@
-# 2026-11-30 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
+# 2026-12-07 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
 # rodzaj | miasto | nazwa | url
 place | Ajman | Masfout Hiking Routes Safety | https://visit-ajman.ae/en/destinations/masfout/masfout-hiking-routes-safety/
+place | Abu Dhabi | Desert safaris and camping Al Ain 2548 | https://visitabudhabi.ae/en/things-to-do/adventure/desert/desert-safari
 place | Abu Dhabi | Go dune bashing on a desert safari | https://visitabudhabi.ae/en/things-to-do/adventure/desert/dune-bashing
 place | Abu Dhabi | Ride record-breaking rollercoasters | https://visitabudhabi.ae/en/things-to-do/adventure/theme-parks/ferrari-world-abudhabi
-place | Abu Dhabi | Saadiyat Cultural District | https://visitabudhabi.ae/en/things-to-do/culture/landmarks-and-architecture/saadiyat-cultural-district
-place | Abu Dhabi | Kayak through the mangroves at golden hour | https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/wildlife/mangrove-national-park
-place | Abu Dhabi | Yas Kartzone | https://visitabudhabi.ae/en/things-to-do/sports-and-recreation/motorsports/yas-kartzone
+place | Abu Dhabi | Step inside the forts of Al Dhafra | https://visitabudhabi.ae/en/things-to-do/culture/heritage/al-dhafra-fort
 place | Ras Al Khaimah | Fly Zone | https://visitrasalkhaimah.com/discover/activities/fly-zone/
-place | Dubai | Dm Museum | https://www.dm.gov.ae/historic_item/dm-museum/
-place | Dubai | Historical Documents Centre | https://www.dm.gov.ae/historic_item/historical-documents-centre/
-place | Dubai | Souq Al Kabeer | https://www.dm.gov.ae/historic_item/souq-al-kabeer/
 place | Sharjah | Sky Adventures | https://www.visitsharjah.com/activities/adventure/sky-adventures/
 place | Sharjah | Zerzura | https://www.visitsharjah.com/activities/adventure/zerzura/
 place | Sharjah | Emirates Fine Arts Society | https://www.visitsharjah.com/activities/arts/emirates-fine-arts-society/
 place | Sharjah | Cultural Square | https://www.visitsharjah.com/activities/culture/cultural-square/
-place | Sharjah | Al Layah Canal | https://www.visitsharjah.com/activities/family/al-layah-canal/
 place | Sharjah | Sahara Centre | https://www.visitsharjah.com/activities/family/sahara-centre/
 place | Sharjah | Al Mudharsa Tower | https://www.visitsharjah.com/activities/heritage/al-mudharsa-tower/
 place | Sharjah | Bait Khalid Bin Ibrahim | https://www.visitsharjah.com/activities/heritage/bait-khalid-bin-ibrahim/
 place | Sharjah | Majlis Al Midfa | https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/
 place | Sharjah | Al Rafisah Hiking Trail | https://www.visitsharjah.com/activities/hiking-trails/al-rafisah-hiking-trail/
-place | Sharjah | Big Red | https://www.visitsharjah.com/activities/sports/big-red/
-event | Dubai | THE FINAL SLOPE | New Year's Eve at Time Out Market Dubai | https://dubai.platinumlist.net/event-tickets/nye-the-final-slope
-event | Dubai | Skryptonite Live At The Agenda | https://dubai.platinumlist.net/event-tickets/110163/skryptonite-live-at-the-agenda
-event | Dubai | New Year Miracles – Children's Musical in Dubai | https://dubai.platinumlist.net/event-tickets/110186/cudesa-pod-novyi-god
-event | Dubai | Aya A Trip To A Beautiful Universe | https://dubai.platinumlist.net/event-tickets/aya-a-trip-to-a-beautiful-universe
-event | Dubai | Dolphin & Seal Show - Dubai Dolphinarium | https://dubai.platinumlist.net/event-tickets/dolphin-seal-show-dubai-dolphinarium
-event | Dubai | The Green Planet Dubai | https://dubai.platinumlist.net/event-tickets/the-green-planet-dubai
-event | Dubai | Miracle Garden + Free Butterfly Garden - Combo | https://dubai.platinumlist.net/event-tickets/combo-miracle-garden-butterfly-garden
-event | Dubai | Al Barari Playground | https://dubai.platinumlist.net/event-tickets/al-barari-dubai
-event | Dubai | IMG + Free Global Village | https://dubai.platinumlist.net/event-tickets/img-worlds-of-adventure
-event | Dubai | Dubai Miracle Garden + Free GV | https://dubai.platinumlist.net/event-tickets/dubai-miracle-garden
-event | Dubai | Dubai Parks &Resorts + Free GV | https://dubai.platinumlist.net/event-tickets/dubai-parks-and-resorts
-event | Dubai | The View At The Palm | https://dubai.platinumlist.net/event-tickets/the-view-at-the-palm
-event | Dubai | Dubai Garden Glow - Dinosaur Park + Fantasy Park | https://dubai.platinumlist.net/event-tickets/dubai-garden-glow
-event | Dubai | House of Hype Dubai + Free GV | https://dubai.platinumlist.net/event-tickets/house-of-hype-dubai-mall
-event | Dubai | Oktopus Park By We Play | https://dubai.platinumlist.net/event-tickets/oktopus-park-by-we-play
-event | Dubai | Agatha Christie - The Best by Gleb Samoylov & The Matrixx in Dubai | https://dubai.platinumlist.net/event-tickets/110089/agatha-christie-the-best-by-gleb-samoylov-matrixx
-event | Dubai | 5'nizza Live in Dubai | https://dubai.platinumlist.net/event-tickets/110088/5nizza-live-in-dubai
-event | Dubai | Kasta Live at TODA in Dubai | https://dubai.platinumlist.net/event-tickets/110198/kasta-live-at-toda-in-dubai
-event | Dubai | Engelbert Humperdinck, International Music Legend, Comes to Dubai on His Worldwi | https://dubai.platinumlist.net/event-tickets/110194/engelbert-humperdinck-international-music-legend-comes-to-dubai-on-his-worldwide-farewell-tour
-event | Dubai | La Morenita Presents BRESH 2nd Edition at Be Beach Dubai | https://dubai.platinumlist.net/event-tickets/110180/bresh-2nd-edition-at-be-beach-dubai
-event | Dubai | Right On Time - Stephen Speaks Live in Dubai | https://dubai.platinumlist.net/event-tickets/109354/right-on-time-stephen-speaks
-event | Dubai | The Language of Love | A Vendamour Production in Dubai | https://dubai.platinumlist.net/event-tickets/110310/the-language-of-love-a-vendamour-production
-event | Dubai | Strings & Dreams: Easter Concert - Bach and Vivaldi's the Four Seasons in Dubai | https://dubai.platinumlist.net/event-tickets/108732/strings-dreams-easter-concert-bach-and-vivaldis-the-four-seasons
-event | Dubai | Ya Habibi La Taqul Li Wala 'Aqul Lak Alwaed Bialsikah in Dubai | https://dubai.platinumlist.net/event-tickets/110316/ya-habibi-la-taqul-li-wala-aqul-lak-alwaed-bialsikah
-event | Dubai | Hakim Jemili Spectacle in Dubai | https://dubai.platinumlist.net/event-tickets/110183/hakim-jemili-spectacle
-event | Dubai | Guram Amaryan Brings His New Stand-Up Show "BAZAR" to Dubai! | https://dubai.platinumlist.net/event-tickets/110301/guram-amarian-show-in-dubai
-event | Dubai | Dolphin & Seal Show - Dubai Dolphinarium + The Green Planet Dubai - Combo | https://dubai.platinumlist.net/event-tickets/combo-dolphin-seal-show-dubai-dolphinarium-the-green-planet-dubai
-event | Dubai | 20 Years In Paris Ft. Abdelkader Secteur Live in Dubai- A Stand Up Comedy Show | https://dubai.platinumlist.net/event-tickets/110119/20-years-in-paris-ft-abdelkader-secteur-live-in-dubai-a-stand-up-comedy-show
-event | Dubai | Joe Labero: An Evening of Magic and Illusion | https://dubai.platinumlist.net/event-tickets/joe-labero-an-evening-of-magic-and-illusion
-event | Dubai | Love, Improvised at The Junction in Dubai | https://dubai.platinumlist.net/event-tickets/110201/love-improvised-at-the-junction-in-dubai
-event | Dubai | Ppito’s Spotlight at Flashback Speakeasy | https://dubai.platinumlist.net/event-tickets/ppitos-spotlight-at-flashback-speakeasy
-event | Dubai | Cinematic Dinner Buffet | https://dubai.platinumlist.net/event-tickets/cinematic-dinner-buffet
-event | Dubai | Senhamza Chkoun Presents His Stand-Up Chkoun NTA in Dubai | https://dubai.platinumlist.net/event-tickets/110177/senhamza-chkoun-presents-his-stand-up-chkoun-nta-in-dubai
-event | Dubai | Short+Sweet Comedy Live at Rove City Walk | https://dubai.platinumlist.net/event-tickets/short-sweet-dubai-comedy-festival
-event | Dubai | Bella's Big Emotion Playdate at The Junction in Dubai | https://dubai.platinumlist.net/event-tickets/110300/bellas-big-emotion-playdate-at-the-junction-in-dubai
-event | Dubai | Gala Showtime Presents: Wary Nichen in Dubai | https://dubai.platinumlist.net/event-tickets/110359/gala-showtime-presents-wary-nichen-in-dubai
-event | Dubai | New Year's Eve with Bedouin at Be Beach Dubai | https://dubai.platinumlist.net/event-tickets/108492/new-years-eve-with-bedouin-at-be-beach-dubai
-event | Dubai | Celebrate New Year’s Eve 2027 at Dubai Festival City Mall | https://dubai.platinumlist.net/event-tickets/109937/celebrate-new-years-eve-2027-at-dubai-festival-city-mall
-event | Dubai | New Year’s Eve Gala at Soul St. | https://dubai.platinumlist.net/event-tickets/new-years-eve-gala-at-soul-st
-event | Dubai | New Year's Eve at Troy in Dubai | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-troy
-event | Dubai | New Year’s Eve at M Studio – A Creek-Side Countdown | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-m-studio-a-creek-side-countdown
-event | Dubai | New Year's Eve Gala Dinner at Jumeirah Beach Hotel | https://dubai.platinumlist.net/event-tickets/108444/new-years-eve-gala-dinner-at-jumeirah-beach-hotel
-event | Dubai | New Year’s Eve 2027 at DOORS Dubai Mall | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-doors-dubai-mall
-event | Dubai | New Year's Eve Gala Dinner at Beach By FIVE | https://dubai.platinumlist.net/event-tickets/new-years-eve-gala-dinner-at-beach-by-five
-event | Dubai | Redroof New Year's party – Welcome 2027 | https://dubai.platinumlist.net/event-tickets/redroof-new-years-party
-event | Dubai | New Year's Eve at Vice in Dubai | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-vice
-event | Dubai | New Year’s Eve at African Queen Dubai | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-african-queen-dubai
-event | Dubai | NYE Gala at Nuska in Dubai | https://dubai.platinumlist.net/event-tickets/nye-gala
-event | Dubai | The Hour of The Frost | Rixos The Palm Dubai | https://dubai.platinumlist.net/event-tickets/the-hour-of-the-frost-rixos-the-palm-dubai
-event | Dubai | Schalk Bezuidenhout, Star Of South in Dubai & Abu Dhabi | https://platinumlist.net/event-tickets/110343/schalk-bezuidenhout-star-of-south
-event | Dubai | Friday Skyline Brunch at The Penthouse by FIVE | https://dubai.platinumlist.net/event-tickets/friday-skyline-brunch-at-the-penthouse
-event | Dubai | The Sunday Experience at The Theater Dubai | https://dubai.platinumlist.net/event-tickets/the-sunday-experience-at-the-theater-dubai
-event | Dubai | Call of the Jungle - Saturday Brunch at African Queen | https://dubai.platinumlist.net/event-tickets/call-of-the-jungle
-event | Dubai | Body Sculpt & Breakfast at African Queen | https://dubai.platinumlist.net/event-tickets/body-sculpt-breakfast-at-african-queen
-event | Dubai | Christmas By The Pool at MiMi’s Pool Club | https://dubai.platinumlist.net/event-tickets/christmas-by-the-pool-at-mimis-pool-club
-event | Dubai | Dinner in the sky Dubai | https://dubai.platinumlist.net/event-tickets/dinner-in-the-sky
-event | Dubai | Asia Asia - Pier 7 Sunset Menu | https://dubai.platinumlist.net/event-tickets/asia-asia-pier-7-sunset-menu
-event | Dubai | Traditional Emirati Cooking Class & Bedouin Dinner | https://dubai.platinumlist.net/event-tickets/traditional-emirati-cooking-class-bedouin-dinner
-event | Dubai | International Breakfast Buffet at Reef & Beef Steakhouse & Seafood Dubai | https://dubai.platinumlist.net/event-tickets/international-breakfast-buffet-at-reef-beef-steakhouse-seafood-dubai
-event | Dubai | Steak Saturdays at Bull & Bear, Waldorf Astoria DIFC | https://dubai.platinumlist.net/event-tickets/steak-saturdays-at-bull-bear-waldorf-astoria-difc
-event | Dubai | Business Lunch at Reef & Beef Steakhouse & Seafood Dubai | https://dubai.platinumlist.net/event-tickets/business-lunch-at-reef-beef-steakhouse-seafood-dubai
-event | Dubai | TERO | Unconventional Omakase | https://dubai.platinumlist.net/event-tickets/tero-unconventional-omakase
-event | Dubai | A Romantic Dinner for Two at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge
-event | Dubai | High Tea at Mosaico | https://dubai.platinumlist.net/event-tickets/high-tea-at-mosaico
-event | Dubai | Vanitas - 3 Course Set Menu | https://dubai.platinumlist.net/event-tickets/vanitas-3-course-set-menu
-event | Dubai | Enigma - 3 Course Sharing Style Set Menu | https://dubai.platinumlist.net/event-tickets/enigma-3-course-sharing-style-set-menu
-event | Dubai | Dinner at East & Seaboard Restaurant - Aloft Palm Jumeirah | https://dubai.platinumlist.net/event-tickets/dinner-at-east-seaboard-restaurant-aloft-palm-jumeirah
-event | Dubai | Wellington Wednesdays at Bull & Bear, Waldorf Astoria DIFC | https://dubai.platinumlist.net/event-tickets/wellington-wednesdays-at-bull-bear-waldorf-astoria-difc
-event | Dubai | All-Inclusive Daycation | Rixos The Palm Dubai | https://dubai.platinumlist.net/event-tickets/all-inclusive-daycation-rixos-the-palm-dubai
-event | Dubai | All-Inclusive Apres-Sun | Rixos The Palm Dubai | https://dubai.platinumlist.net/event-tickets/all-inclusive-apres-sun-rixos-the-palm-dubai
-event | Dubai | La Vita en Rose at African Queen | https://dubai.platinumlist.net/event-tickets/la-vita-en-rose-at-african-queen
-event | Dubai | Giardino Breakfast Buffet | https://dubai.platinumlist.net/event-tickets/giardino-breakfast-buffet
-event | Dubai | Dining experience at Doors Dubai Mall | https://dubai.platinumlist.net/event-tickets/doors-dubai-mall
-event | Dubai | Pranzo d’Affari at Paparazzi Tuscan Restaruant | https://dubai.platinumlist.net/event-tickets/pranzo-daffari-at-paparazzi-tuscan-restaruant
-event | Dubai | Sana Sunday Brunch in Dubai | https://dubai.platinumlist.net/event-tickets/sana-sunday-brunch
-event | Dubai | Fluid & Fabulous – Ladies' Day at Fluid | https://dubai.platinumlist.net/event-tickets/fluid-pool-beach-club
-event | Dubai | Paris Paradis Dubai – Dinner Show & Live Cabaret Experience | https://dubai.platinumlist.net/event-tickets/paris-paradis-cabaret-show-with-dinner
-event | Dubai | Ariana's Persian Kitchen - Iftar 3 course Set Menu | https://dubai.platinumlist.net/event-tickets/arianas-persian-kitchen-iftar-3-course-set-menu
-event | Dubai | Charlotte de Witte at HIVE, Soho Garden in Dubai | https://dubai.platinumlist.net/event-tickets/104693/charlotte-de-witte-at-hive-soho-garden-in-dubai
-event | Dubai | Indira Paganotto at Hive, Soho Garden Meydan - Dubai | https://dubai.platinumlist.net/event-tickets/103026/indira-paganotto-at-hive-soho-garden-meydan-dubai
-event | Dubai | Bongo's Bingo Dubai - 90s Special | https://dubai.platinumlist.net/event-tickets/bongos-bingo-dubai
-event | Dubai | Joris Voorn Live At Amaru Dubai | https://dubai.platinumlist.net/event-tickets/109967/joris-voorn-live-at-amaru-dubai
-event | Dubai | Josh Baker At Surf Club Dubai | https://dubai.platinumlist.net/event-tickets/110160/josh-baker-at-surf-club-dubai
-event | Dubai | Luke Dean B2B Max Dean At Pacha Icons In Dubai | https://dubai.platinumlist.net/event-tickets/108591/luke-dean-b2b-max-dean-at-pacha-icons-in-dubai
-event | Dubai | Vini Vici at Troy in Dubai | https://dubai.platinumlist.net/event-tickets/110197/vini-vici-at-troy-in-dubai
-event | Dubai | Cavo's Global Groove Presents DJ Tola in Dubai | https://dubai.platinumlist.net/event-tickets/109807/cavos-global-groove-presents-dj-tola-in-dubai
-event | Dubai | Soul of Cavo featuring Chamos live in Dubai | https://dubai.platinumlist.net/event-tickets/109790/soul-of-cavo-featuring-chamos-live-in-dubai
-event | Dubai | Eden Presents Ukay at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/eden-presents-ukay-live-in-dubai
-event | Dubai | Nightly: Matt Merheb & Ryan Alam at Be Beach Dubai | https://dubai.platinumlist.net/event-tickets/110116/nightly-matt-merheb-ryan-alam-at-be-beach-dubai
-event | Dubai | Eden presents Kususa live at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/eden-presents-kususa-live-in-dubai
-event | Dubai | Cavo's Global Groove Presents DJ 359 in Dubai | https://dubai.platinumlist.net/event-tickets/109802/cavos-global-groove-presents-dj-359-in-dubai
-event | Dubai | Cavo's Global Groove Presents DJ Poly & Pami in Dubai | https://dubai.platinumlist.net/event-tickets/109801/cavos-global-groove-presents-dj-poly-pami-in-dubai
-event | Dubai | Soul of Cavo featuring Sergo Fefe & Benjaminn Blues live in Dubai | https://dubai.platinumlist.net/event-tickets/109789/soul-of-cavo-featuring-sergo-fefe-benjaminn-blues-live-in-dubai
-event | Dubai | Cavo's Global Groove Presents DJ Lisa de Brown in Dubai | https://dubai.platinumlist.net/event-tickets/109804/cavos-global-groove-presents-dj-lisa-de-brown-in-dubai
-event | Dubai | Cavo's Global Groove Presents DJ Nems in Dubai | https://dubai.platinumlist.net/event-tickets/109798/cavos-global-groove-presents-dj-nems-in-dubai
-event | Dubai | Soul of Cavo featuring Airsand & Turaniqa live in Dubai | https://dubai.platinumlist.net/event-tickets/soul-of-cavo-featuring-airsand-turaniqa-live-in-dubai
-event | Dubai | Soul of Cavo featuring Moska live in Dubai | https://dubai.platinumlist.net/event-tickets/soul-of-cavo-featuring-moska-live-in-dubai
-event | Dubai | Eden Presents Lith K ft Mo Farag Live at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/109784/eden-presents-lith-k-ft-mo-farag-live-at-cavo-in-dubai
-event | Dubai | Butch | House Rules At The Penthouse in Dubai | https://dubai.platinumlist.net/event-tickets/110192/butch-house-rules-at-the-penthouse-in-dubai
-event | Dubai | Horse Riding with Open Buffet Dinner & Shows | https://dubai.platinumlist.net/event-tickets/horse-riding-with-open-buffet-dinner-shows
-event | Dubai | 3D Blacklight Minigolf Tickets | https://dubai.platinumlist.net/event-tickets/3d-blacklight-minigolf-tickets
-event | Dubai | 60 Min Group Sound Healing Session at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/60-min-group-sound-healing-session
-event | Dubai | Al Wasl Sports Club Season Cards (Season 2026/2027) | https://dubai.platinumlist.net/event-tickets/107363/al-wasl-sports-club-season-cards-season-20262027
-event | Dubai | Al Nasr Season Cards 2026/2027 | https://dubai.platinumlist.net/event-tickets/107525/al-nasr-season-cards-20262027
-event | Dubai | World Realty Congress - Dubai's Biggest Gathering of Real Estate Stakeholders | https://dubai.platinumlist.net/event-tickets/108412/world-realty-congress-dubais-biggest-gathering-of-real-estate-stakeholders
-event | Abu Dhabi | Argy Presents Neworld - New Year's Eve at Ushuaïa Dubai Harbour Experience | https://dubai.platinumlist.net/event-tickets/108451/argy-presents-neworld-new-years-eve-at-ushuaia-dubai-harbour-experience
-event | Abu Dhabi | Tony Ann At Dubai Opera | https://dubai.platinumlist.net/event-tickets/107287/tony-ann-at-dubai-opera
-event | Abu Dhabi | Yas Island Multi-Park Tickets – Ferrari World Abu Dhabi, Yas Waterworld, Warner  | https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world
-event | Abu Dhabi | Bungee At Yas Bay | https://abu-dhabi.platinumlist.net/event-tickets/bungee-at-yas-bay
-event | Abu Dhabi | Teamlab Phenomena Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-abu-dhabi
-event | Abu Dhabi | SeaWorld® Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/sea-world-abu-dhabi
-event | Abu Dhabi | Ferrari World Tickets, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi
-event | Abu Dhabi | TeamLab Phenomena + Louvre Abu Dhabi - Combo | https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-louvre-abu-dhabi-combo
-event | Abu Dhabi | Qasr Al Watan | https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan
-event | Abu Dhabi | Warner Bros. World™, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/warner-bros-abu-dhabi
-event | Abu Dhabi | TeamLab Phenomena Abu Dhabi with Free Global Village | https://abu-dhabi.platinumlist.net/event-tickets/global-village-teamlab-phenomena-abu-dhabi-combo
-event | Abu Dhabi | TeamLab Phenomena + Qasr Al Watan - Combo | https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-qasr-al-watan-combo
-event | Abu Dhabi | Yas Waterworld Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi
-event | Abu Dhabi | Equestrian Horse Ride at Al Forsan | https://abu-dhabi.platinumlist.net/event-tickets/equestrian-horse-ride-at-al-forsan
-event | Abu Dhabi | Al Wahda Season Card 2026/2027 | https://abu-dhabi.platinumlist.net/event-tickets/107812/al-wahda-season-card-20262027-in-abu-dhabi
-event | Abu Dhabi | Etihad Tower Observation Deck with Afternoon Tea | https://abu-dhabi.platinumlist.net/event-tickets/etihad-tower-observation-deck-afternoon-tea
-event | Sharjah | Mleiha Overnight Camping - Panoramic Lounge | https://sharjah.platinumlist.net/event-tickets/mleiha-overnight-camping
-event | Sharjah | Prison Island Sharjah - 2 and 3 Hours Experience | https://sharjah.platinumlist.net/event-tickets/prison-island-sharjah
-event | Sharjah | Mleiha Sandsurfer Sandboarding & SUV | https://sharjah.platinumlist.net/event-tickets/sandsurfer-2-hours-sandboarding-suv
-event | Sharjah | Horse Riding At Mleiha Arena | https://sharjah.platinumlist.net/event-tickets/horse-riding-at-mleiha
-event | Sharjah | Ground Zero - Laser Tag Arena Sharjah | https://sharjah.platinumlist.net/event-tickets/ground-zero-laser-tag-arena-sharjah
-event | Sharjah | Mleiha Panorama Lounge (Non Exclusive) | https://sharjah.platinumlist.net/event-tickets/mleiha-panorama-lounge
-event | Sharjah | Al Montazah Amusement Park - Island of Legends | https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends
+place | Dubai | Ain Dubai | ref:dubai:ain-dubai
