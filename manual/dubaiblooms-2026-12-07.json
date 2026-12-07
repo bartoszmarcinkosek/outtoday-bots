@@ -1,0 +1,17 @@
+{
+ "note": "7.12: z karuzeli dubai.blooms (tylko wskazówka) – dodane po potwierdzeniu u organizatora/w prasie. Pominięte: Amr Diab NYE w Nammos (brak potwierdzenia), Flovia (brak potwierdzenia), Abu Dhabi Finance Week (konferencja biznesowa).",
+ "events": [
+  {"title": "Katy Perry – New Year's Eve Gala Dinner at Atlantis, The Palm", "category": "music", "start_date": "2026-12-31", "start_time": "19:00",
+   "venue": "Atlantis, The Palm", "city": "Dubai", "price_text": "From AED 6,500",
+   "description": "Black-tie New Year's Eve gala dinner at Atlantis, The Palm with an open-air performance by Katy Perry, followed by midnight fireworks from Atlantis, The Palm to Atlantis The Royal.",
+   "official_url": "https://www.atlantis.com/dubai", "status": "approved", "source_name": "Atlantis, The Palm (announcement via Gulf News / The National)"},
+  {"title": "Wreath & Sip Workshop", "category": "classes", "start_date": "2026-12-13", "start_time": "18:00",
+   "venue": "Orange Feels, Hotel Indigo Dubai Downtown", "city": "Dubai", "price_text": "AED 300",
+   "description": "Festive wreath-making workshop with drinks, hosted by Seasonal Sparkle Arts & Crafts at Orange Feels, Hotel Indigo Dubai Downtown. No experience needed. Booking via WhatsApp +971 56 422 7120.",
+   "official_url": "https://www.instagram.com/hotelindigodubai/", "status": "approved", "source_name": "Hotel Indigo Dubai Downtown"},
+  {"title": "Emirati Bukhoor Making Workshop", "category": "classes", "start_date": "2026-12-13", "start_time": "16:00", "end_time": "18:30",
+   "venue": "Kutubna Cultural Center, Nadd Al Hamar", "city": "Dubai", "price_text": "AED 260", "registration_required": true,
+   "description": "Emirati heritage workshop where participants learn to make traditional bukhoor (incense). Advance registration required.",
+   "official_url": "https://www.instagram.com/kutubnadubai/", "status": "approved", "source_name": "Kutubna Cultural Center"}
+ ]
+}
