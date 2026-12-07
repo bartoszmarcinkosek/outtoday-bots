@@ -1345,6 +1345,133 @@
     "https://www.raknye.com/"
    ],
    "note": "6.12.2026: oficjalna strona sylwestra w RAK (rejestracja, program)."
+  },
+  {
+   "id": "fairmont_ajman_offers",
+   "name": "Fairmont Ajman offers and events",
+   "city": "Ajman",
+   "single_venue": true,
+   "urls": [
+    "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "Fairmont Ajman"
+  },
+  {
+   "id": "anantara_mina_festive",
+   "name": "Anantara Mina Al Arab Ras Al Khaimah – festive celebrations",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/festive-celebrations"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "Anantara Mina Ras Al Khaimah Resort"
+  },
+  {
+   "id": "visit_rak_festivals",
+   "name": "Visit Ras Al Khaimah – festivals calendar",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://visitrasalkhaimah.com/blog/ras-al-khaimah-festivals-calendar/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
+  },
+  {
+   "id": "rixos_bab_al_bahr_festive",
+   "name": "Rixos Bab Al Bahr – festive season",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.rixos.com/festive-season-rixos-bab-al-bahr"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "Rixos Bab Al Bahr"
+  },
+  {
+   "id": "ritz_alwadi_holidays",
+   "name": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert – holiday events",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.ritzcarlton.com/en/hotels/rktrw-the-ritz-carlton-ras-al-khaimah-al-wadi-desert/experiences/holidays/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert"
+  },
+  {
+   "id": "ritz_alhamra_holidays",
+   "name": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach – holiday events",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.ritzcarlton.com/en/hotels/rktrz-the-ritz-carlton-ras-al-khaimah-al-hamra-beach/experiences/holidays"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach"
+  },
+  {
+   "id": "fever_alwadi",
+   "name": "Fever – Candlelight at Al Wadi Desert",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://feverup.com/m/501661"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert"
+  },
+  {
+   "id": "emirates_villages_adm",
+   "name": "Emirates Villages (Emirates Council for Balanced Development) – Abu Dhabi Media Office",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://www.mediaoffice.abudhabi/en/topic/emirates-villages-projects/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd); wsie w kilku emiratach – miasto z treści wydarzenia"
+  },
+  {
+   "id": "sharjah_art_whatson",
+   "name": "Sharjah Art Foundation what's on",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.sharjahart.org/en/whats-on"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
+  },
+  {
+   "id": "emso_calendar",
+   "name": "EMSO UAE motorsports calendar",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.emso.ae/events-calendar/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
+  },
+  {
+   "id": "meydan",
+   "name": "Dubai Racing Club race calendar (Meydan)",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://dubairacingclub.com/race-calendar/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
   }
  ]
 }

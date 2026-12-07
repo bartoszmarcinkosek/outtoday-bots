@@ -604,6 +604,41 @@
     "https://www.dmt.gov.ae/en/aam/Media-Centre/Events"
    ],
    "note": "6.12.2026: oficjalne wydarzenia gminy Al Ain (Winter Festival, balony w Green Mubazzarah, Flower Festival, Eid Al Etihad)."
+  },
+  {
+   "id": "al_ain_mall",
+   "name": "Al Ain Mall",
+   "city": "Al Ain",
+   "single_venue": true,
+   "urls": [
+    "https://alainmall.net/events/"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "Al Ain Mall"
+  },
+  {
+   "id": "aau_events",
+   "name": "Al Ain University events",
+   "city": "Al Ain",
+   "single_venue": false,
+   "urls": [
+    "https://aau.ac.ae/en/events"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
+  },
+  {
+   "id": "danat_al_ain",
+   "name": "Danat Al Ain Resort",
+   "city": "Al Ain",
+   "single_venue": true,
+   "urls": [
+    "https://www.danathotels.com/alain/danatalainresort"
+   ],
+   "trusted": true,
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "default_venue": "Danat Al Ain Resort"
   }
  ]
 }
