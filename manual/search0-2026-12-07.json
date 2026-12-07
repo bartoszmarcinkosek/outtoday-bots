@@ -1,0 +1,21 @@
+{
+ "note": "7.12.2026 – wyszukiwania bez wyników (diag_search0): 'al wadi desert' (1×, ponownie), 'mdlbkf' (bełkot), 'wrocław' (poza ZEA). Koncert Candlelight w resorcie potwierdzony na feverup.com (oficjalny sprzedawca biletów, sesja 9.01.2027). Program świąteczny resortu na ritzcarlton.com nadal nieopublikowany (strona pokazuje ofertę ramadanową).",
+ "events": [
+  {
+   "title": "Candlelight: Coldplay & Imagine Dragons at Al Wadi Desert",
+   "category": "music",
+   "start_date": "2027-01-09",
+   "start_time": "20:30",
+   "end_time": "21:30",
+   "venue": "The Ritz-Carlton Ras Al Khaimah, Al Wadi Desert",
+   "city": "Ras Al Khaimah",
+   "description": "A 60-minute Candlelight tribute concert of Coldplay and Imagine Dragons songs, played live by a string ensemble by candlelight at the Al Wadi Desert resort. Doors open 45 minutes before the start.",
+   "price_text": "From AED 230 (Zone C 230 · Zone B 290 · Zone A 345)",
+   "price_min_aed": 230,
+   "is_free": false,
+   "status": "approved",
+   "source_name": "feverup.com",
+   "official_url": "https://feverup.com/m/501661"
+  }
+ ]
+}
