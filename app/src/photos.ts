@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  // 7.12 Aga: food trucki z ludźmi w czapkach i kurtkach – nie klimat ZEA
+  'food-6',
   // 7.12 Bartosz: reguła jakości – temat ledwo widać (piasek/niebo/woda), mgła, pod światło, powtórzone ujęcie
   'camel-30', 'camel-31', 'camel-4', 'desert-4', 'kitesurf-2', 'lm_downtown-31', 'lm_jebel_jais-30', 'lm_p_1484-30', 'lm_p_abra_creek-30', 'lm_p_emirates_bio_farm-30', 'lm_v_anantara_mina-30', 'lm_v_hampton_marjan-30', 'lm_v_tulum-30', 'mangrove-31', 'rally-4',
   // 7.12 Julka: do wymiany – drzwi z cieniem fotografującej zamiast uliczki; ciemna gablota zamiast przypraw
@@ -1399,7 +1401,7 @@ export function photoPoolFor(item: Item): number[] {
   if (viaFb.length) return viaFb;
   // tester A 7.12: karta wyłączona w photoOff.ts (złe zdjęcie → ikonka) nie wraca przez ostatnią siatkę – dostawała dokładnie wyłączone zdjęcie
   // (Dubai Racing Carnival → sport-51, Fury vs Joshua → sport-1). Zdjęcie dla niej tylko z ręcznego wyboru (PHOTO_PICK / PHOTO_FALLBACK).
-  if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
+  if (row?.id && PHOTO_OFF.has(String(row.id))) return offFallback(item);
   // ostatnia siatka (3.12 Bartosz: bez ikonek): nowa karta bez dopasowania dostaje ogólne zdjęcie swojej kategorii
   const ck = String((item as any).catKey ?? '');
   const LAST: Record<string, string> = { classes: 'workshop', studios: 'workshop', family: 'family', kids: 'kids_indoor', museums: 'museums', culture: 'culture', festivals: 'festivals', food: 'food', dinner: 'dinner', lunch: 'lunch', brunch: 'brunch', breakfast: 'breakfast', night_out: 'night_out', nightlife: 'nightlife', happy_hour: 'happy_hour', ladies_night: 'ladies_night', music: 'music', sport: 'sport', active: 'active', attractions: 'attractions', markets: 'market', daytrips: 'daytrips', beaches: 'beaches', parks: 'parks', community: 'community', day_pass: 'day_pass', staycation: 'staycation' };
@@ -1413,12 +1415,24 @@ export function photoPoolFor(item: Item): number[] {
   return ok.length ? ok : pool;
 }
 
+// 7.12 Bartosz („ikonka bez zdjęcia – to się nie może powtarzać”): karta z photoOff (złe zdjęcie wykryte przez kontrolę)
+// nie dostaje ikonki, tylko inne ogólne zdjęcie swojej kategorii – bez zdjęć, które wybrałyby dla niej zwykłe reguły (te były złe).
+function offFallback(item: Item): number[] {
+  const bad = new Set(photoPoolStrict(item));
+  const ck = String((item as any).catKey ?? '');
+  const LASTK: Record<string, string> = { classes: 'workshop', studios: 'workshop', kids: 'kids_indoor', markets: 'market' };
+  const pool = [...(PHOTO_FILES[LASTK[ck] ?? ck] ?? [])].filter((f) => !bad.has(f) && !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));
+  const txt = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
+  return pool.filter((f) => allowed(f, item, txt));
+}
+
 function photoPoolFor0(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  if (pick0) return pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; });
-  if (row?.id && PHOTO_OFF.has(String(row.id))) return [];
+  const pickR = pick0 ? pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; }) : [];
+  if (pickR.length) return pickR;  // 7.12: wybór wskazujący wyłączone zdjęcie nie kończy się ikonką
+  if (row?.id && PHOTO_OFF.has(String(row.id))) return offFallback(item);
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
   if (item.kind === 'place') {
@@ -1950,6 +1964,22 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['2b136d6b-ca50-4fb5-aea3-e9bd258356db', ['day_pass-4']],
   ['765d0318-e5ad-4d08-bfed-678dc5ceff8f', ['day_pass-4']],            // Vida Emirates Hills – pole golfowe, nie morze
   ['7295628e-c7ae-4407-a3f4-ec9ec16b94ad', ['day_pass-4']],            // Palazzo Versace – nad Creekiem, bez plaży           // Pool Day Access (hotel w mieście) – basen bez plaży
+  // 7.12 Bartosz: żadnej karty z ikonką zamiast zdjęcia
+  ['795fab6d-a63d-43a5-9e5c-f302b98b995a', ['naturekids-1']],  // Nature Tots at Terra Garden
+  ['0c71dd8e-fe23-4cf5-900b-6271a65b3440', ['food-50']],  // Sole DXB Food Festival
+  ['798b0580-90a9-41d7-86d3-4be29401cd24', ['xmas-2']],  // Winter Wonderland by Al Barari
+  ['8af288df-a1ca-4cf2-b02f-7a5913ad63b6', ['jazz-1']],  // Latin Jazz
+  ['d5177548-c7b1-4d7b-940e-03655b79cbc3', ['sportscreen-80']],  // Fury vs Joshua Live Screening
+  ['3c0a7119-7cf1-4d63-9637-43f81b254ba6', ['folklore-1']],  // Emirates Villages Festivals: Qidfa
+  ['2b00c7b3-d20e-4574-9361-9076394139a9', ['concert-50']],  // Tamaas Festival
+  ['3fb592c6-6302-4b8f-bfb2-5c9a81b40c02', ['lightfest-1']],  // Chinese New Year
+  ['cc1db7cb-6147-40f1-860c-dbc197bd60b1', ['dibba_coast-60']],  // Abandoned Masjid Dibba – wybrzeże Dibby, do czasu prawdziwego zdjęcia meczetu
+  ['e74526fc-ae5c-4906-9166-486ce528d0eb', ['lm_yas-3']],  // Central Yas Bay
+  ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-63']],  // Dolphin Park
+  ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['ragas-60']],  // Hindu Temple Dubai – do czasu prawdziwego zdjęcia świątyni
+  ['46f389a7-1ca9-4df4-9045-f3229723e998', ['ropes-1']],  // Sky Adventures
+  ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-30']],  // Souk Madinat Jumeirah (Julka)
+  ['0c0480c5-ae1e-47d0-bd34-415ebf271778', ['lm_p_manar_mall_promenade-31']],  // Restaurant Village – prawdziwa promenada Manar Mall (Julka)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
