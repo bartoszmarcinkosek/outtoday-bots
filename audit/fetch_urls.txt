@@ -1,12 +1,8 @@
-# 7.12 tester A – oficjalne strony miejsc bez odznaki
-sm | https://www.visitsharjah.com/activities/culture/sharjah-mosque/
-bs | https://www.visitsharjah.com/en/activities/shopping/central-souk-blue-souk/
-mz | https://www.visitsharjah.com/en/activities/theme-and-water-parks/al-montazah-parks/
-cf | https://www.visitsharjah.com/activities/family/children-s-farm/
-ss | https://www.visitsharjah.com/activities/nature-and-wildlife/sharjah-safari/
-smccu | https://www.visitdubai.com/en/places-to-visit/sheikh-mohammed-centre-for-cultural-understanding-smccu
-sky | https://www.visitdubai.com/en/places-to-visit/skydive-dubai
-aqv | https://www.visitdubai.com/en/places-to-visit/aquaventure
-kay | https://visitabudhabi.ae/en/things-to-do/water-activities/kayaking
-lk | https://www.louvreabudhabi.ae/en/learn/adults-activities
-https://culturalfoundation.ae/en/event/emirati-film-month
+# 8.12 kontrola treści – kandydaci na nowe linki
+adf1 | https://www.abudhabifestival.ae/
+adf2 | https://www.abudhabifestival.ae/programme
+adf3 | https://www.abudhabifestival.ae/events
+an1 | https://www.anantara.com/en/palm-dubai/offers
+an2 | https://www.anantara.com/en/palm-dubai/day-pass
+bw | https://www.bluewatersdubai.ae/en/whats-on
+dsf | https://www.visitdubai.com/en/whats-on/dsf
