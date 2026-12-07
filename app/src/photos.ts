@@ -1970,6 +1970,12 @@ const CITY_TILE: Record<string, Record<string, string>> = {
   'Abu Dhabi': { top: 'lm_grand_mosque-14', attractions: 'lm_p_ferrari_world_abu_dhabi-1', beaches: 'lm_corniche-30', museums: 'lm_louvre-8',
     parks: 'lm_p_khalifa_park-2', kids: 'lm_p_seaworld_yas_island-2', markets: 'lm_p_mina_market-2', daytrips: 'lm_p_al_wathba_fossil_dunes-1' },
 };
+// 7.12: kafelki w Deals – zdjęcia bez ludzi i bez panoramy konkretnego miasta (pasują do każdego emiratu)
+const DEAL_TILE: Record<string, string> = { ladies_night: 'ladies_night-2', happy_hour: 'happy_hour-2' };
+export function dealTilePhoto(key: string): number | null {
+  const nm = DEAL_TILE[key];
+  return nm ? typeFiles(nm)[0] ?? null : null;
+}
 export function cityTilePhoto(city: string, key: string): number | null {
   const nm = CITY_TILE[city]?.[key];
   return nm ? typeFiles(nm)[0] ?? null : null;
