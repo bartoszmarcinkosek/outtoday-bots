@@ -213,6 +213,7 @@ function Main({ fresh }: { fresh: boolean }) {
   const [openOnly, setOpenOnly] = useState(false);
   const [placesBrowse, setPlacesBrowse] = useState(false); // 7.12 Bartosz: Places zaczyna się od siatki kafelków kategorii
   const [dealsBrowse, setDealsBrowse] = useState(false); // 7.12 Bartosz: Deals tak samo jak Places
+  const [eventsBrowse, setEventsBrowse] = useState(false); // 7.12 Bartosz: Events też od kafelków kategorii
   const [cats, setCats] = useState<Record<ListTab, string[]>>({ events: [], places: [], deals: [] }); // kilka kategorii naraz
   const [sorts, setSorts] = useState<Record<ListTab, SortKey>>({ events: 'default', places: 'default', deals: 'default' });
   const [free, setFree] = useState(false);
@@ -682,6 +683,7 @@ function Main({ fresh }: { fresh: boolean }) {
     offsets.current[s.tab] = 0; setBarsBy((b) => ({ ...b, [s.tab]: true }));
     if (s.tab === 'places') setPlacesBrowse(true);
     if (s.tab === 'deals') setDealsBrowse(true);
+    if (s.tab === 'events') setEventsBrowse(true);
     setTab(s.tab);
   };
 
@@ -834,20 +836,22 @@ function Main({ fresh }: { fresh: boolean }) {
       ) : tab === 'today' ? (
         <TodayScreen local={local} card={bigCard} rowCard={rowCard} recCard={bigRec} uniquePhoto={(i: Item) => photoForUnique(i, homeUsed, homeTaken)} resetPhotos={() => { homeUsed.clear(); homeTaken.clear(); }} tilePhoto={(k: string) => tilePhoto(k, homeTaken)} profile={profile} favs={favs} jump={jump} refreshControl={refreshControl} interests={interests ?? []} onInterests={() => setShowInterests(true)}
           strip={strip} onPick={pickInterest} onCloseStrip={closeStrip} />
-      ) : ((tab === 'places' && !placesBrowse) || (tab === 'deals' && !dealsBrowse)) && view === 'list' ? (
+      ) : ((tab === 'places' && !placesBrowse) || (tab === 'deals' && !dealsBrowse) || (tab === 'events' && !eventsBrowse)) && view === 'list' ? (
         <GridHome mode={tab} local={local} city={city} catKeys={catKeys} refreshControl={refreshControl}
           open={(o) => { clearFilters(); if (o.key) setCats({ events: [], places: [], deals: [], [tab]: [o.key] } as Record<ListTab, string[]>);
             if (o.top) setTopOnly(true); if (o.open) setOpenOnly(true); if (tab === 'deals') setDealDay(o.today ? new Date().getDay() : null);
-            offsets.current[tab] = 0; if (tab === 'places') setPlacesBrowse(true); else setDealsBrowse(true);
-            count('filter', `grid:${tab}:${o.key ?? (o.top ? 'top' : o.open ? 'open' : o.today ? 'today' : 'all')}`, city); }} />
+            if (tab === 'events') { setDay(o.day ?? 'all'); if (!o.day) setSorts((x) => ({ ...x, events: 'soon' })); }
+            offsets.current[tab] = 0; if (tab === 'places') setPlacesBrowse(true); else if (tab === 'deals') setDealsBrowse(true); else setEventsBrowse(true);
+            count('filter', `grid:${tab}:${o.key ?? (o.top ? 'top' : o.open ? 'open' : o.today ? 'today' : o.day ?? 'all')}`, city); }} />
       ) : (
         <>
-          {(tab === 'places' || tab === 'deals') && (
-            <Pressable onPress={() => { clearFilters(); if (tab === 'places') setPlacesBrowse(false); else { setDealDay(null); setDealsBrowse(false); } }} style={styles.backRow} hitSlop={8} accessibilityRole="button" accessibilityLabel="All categories">
+          {(tab === 'places' || tab === 'deals' || tab === 'events') && (
+            <Pressable onPress={() => { clearFilters(); if (tab === 'places') setPlacesBrowse(false); else if (tab === 'deals') { setDealDay(null); setDealsBrowse(false); } else { setDay('today'); setSorts((x) => ({ ...x, events: 'default' })); setEventsBrowse(false); } }} style={styles.backRow} hitSlop={8} accessibilityRole="button" accessibilityLabel="All categories">
               <Ionicons name="chevron-back" size={20} color={colors.primary} />
               <Text style={styles.backTxt}>{tab === 'places'
                 ? (cats.places.length ? cats.places.map((k) => cat(k).label).join(', ') : topOnly ? `Top 10 in ${city}` : openOnly ? 'Open now' : 'All places')
-                : (cats.deals.length ? cats.deals.map((k) => dealStyle(k).label).join(', ') : 'All deals')}</Text>
+                : tab === 'deals' ? (cats.deals.length ? cats.deals.map((k) => dealStyle(k).label).join(', ') : 'All deals')
+                : (cats.events.length ? cats.events.map((k) => cat(k).label).join(', ') : day === 'today' ? 'Today' : day === 'weekend' ? 'This weekend' : 'All upcoming')}</Text>
             </Pressable>
           )}
           {tab === 'events' && (
@@ -944,9 +948,7 @@ function Main({ fresh }: { fresh: boolean }) {
             )}
             {/* 4.12 Bartosz: liczba wyników zbędna – jest na przycisku w filtrach */}
           </ScrollView></Collapse>
-          {cats[tab].length > 0 && tab === 'events' && (
-            <Text style={styles.activeCat}>Showing: {cats[tab].map((k) => labelFor(tab, k).label).join(', ')}</Text>
-          )}
+          {/* 7.12: „Showing: …” zastąpione nagłówkiem ze strzałką powrotu do kafelków */}
 
           {MAP_OK && view === 'map' ? (
             <ZoneMap items={list} city={city} card={card} />
@@ -1016,6 +1018,7 @@ function Main({ fresh }: { fresh: boolean }) {
             <Pressable key={t.key} accessibilityRole="tab" accessibilityState={{ selected: tab === t.key }} style={[styles.tabBtn, tab === t.key && styles.tabBtnOn]} onPress={() => {
               // 4.12 Bartosz: ponowne stuknięcie w aktywną zakładkę – płynnie na górę i belki filtrów wracają
               if (t.key === 'places' && (tab !== 'places' || placesBrowse)) { clearFilters(); setPlacesBrowse(false); setView('list'); setTab('places'); count('tab', 'places', city); return; }
+              if (t.key === 'events' && (tab !== 'events' || eventsBrowse)) { clearFilters(); setDay('today'); setSorts((x) => ({ ...x, events: 'default' })); setEventsBrowse(false); setView('list'); setTab('events'); count('tab', 'events', city); return; }
               if (t.key === 'deals' && (tab !== 'deals' || dealsBrowse)) { clearFilters(); setDealDay(null); setDealsBrowse(false); setView('list'); setTab('deals'); count('tab', 'deals', city); return; }
               if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); setBars(true); return; }
               setTab(t.key); setView('list'); count('tab', t.key, city); }}>
@@ -1506,11 +1509,19 @@ const DEAL_SUB: Record<string, string> = {
   day_pass: 'Pools & beaches', brunch: 'Weekend feasts', ladies_night: 'Deals for ladies', happy_hour: 'After-work drinks',
   night_out: 'Evenings out', quiz: 'Trivia nights', breakfast: 'Start the day', lunch: 'Midday offers', dinner: 'Evening offers', staycation: 'Stay and relax',
 };
-function GridHome(props: { mode: 'places' | 'deals'; local: Item[]; city: string; catKeys: string[]; refreshControl: React.ReactElement<any>;
-  open: (o: { key?: string; top?: boolean; open?: boolean; today?: boolean }) => void }) {
+const evTilePhoto = (k: string) => tilePhoto(k, new Set<number>());
+const EVENT_SUB: Record<string, string> = {
+  music: 'Concerts and gigs', culture: 'Exhibitions', festivals: 'Festivals and fairs', food: 'Food events', sport: 'Games and races',
+  nightlife: 'Parties and DJs', kids: 'Fun for all ages', family: 'Fun for all ages', classes: 'Workshops', nature: 'Outdoor fun', community: 'Meet people', markets: 'Pop-up markets', market: 'Pop-up markets',
+};
+function GridHome(props: { mode: 'places' | 'deals' | 'events'; local: Item[]; city: string; catKeys: string[]; refreshControl: React.ReactElement<any>;
+  open: (o: { key?: string; top?: boolean; open?: boolean; today?: boolean; day?: string }) => void }) {
   const isDeals = props.mode === 'deals';
+  const isEv = props.mode === 'events';
   const now = new Date();
-  const places = props.local.filter((i) => i.kind === (isDeals ? 'deal' : 'place'));
+  const places = props.local.filter((i) => i.kind === (isDeals ? 'deal' : isEv ? 'event' : 'place') && (!isEv || inRange(i.event!, rangeFor('all', now))));
+  const evToday = isEv ? places.filter((i) => inRange(i.event!, rangeFor('today', now))) : [];
+  const evWeekend = isEv ? places.filter((i) => inRange(i.event!, rangeFor('weekend', now))) : [];
   const used = new Map<string, number>(); const taken = new Set<number>();
   // najpierw zdjęcie z paczki apki (pokazuje się od razu, także bez internetu), potem zdalne
   const best = (xs: Item[]) => {
@@ -1519,13 +1530,15 @@ function GridHome(props: { mode: 'places' | 'deals'; local: Item[]; city: string
     if (pick != null) taken.add(pick);
     return pick;
   };
-  const top = isDeals ? [] : places.filter((i) => i.top != null);
-  const openN = isDeals ? 0 : places.filter((i) => placeOpen(i.place)?.open === true).length;
+  const top = isDeals || isEv ? [] : places.filter((i) => i.top != null);
+  const openN = isDeals || isEv ? 0 : places.filter((i) => placeOpen(i.place)?.open === true).length;
   const today = isDeals ? places.filter((i) => dealOnDay(i.deal!, now.getDay()) && !dealEndedToday(i.deal!, now)) : [];
   const onNowN = isDeals ? places.filter((i) => dealOnNow(i.deal!, now)).length : 0;
-  const style = (k: string) => (isDeals ? dealStyle(k) : cat(k));
+  // 7.12: w jednej siatce dwa kafelki nie mogą mieć tego samego koloru (Food i Markets/Shopping to oba terakota)
+  const CLASH: Record<string, string> = isEv ? { markets: '#427E72', market: '#427E72' } : isDeals ? {} : { food: '#AE6025' };
+  const style = (k: string) => { const st = isDeals ? dealStyle(k) : cat(k); return CLASH[k] ? { ...st, card: CLASH[k] } : st; };
   // „Other deal” bez kafelka – te pozycje są w „All deals”
-  const tiles = props.catKeys.filter((k) => !isDeals || DEAL_SUB[k]).map((k) => ({ k, xs: places.filter((i) => i.catKey === k) })).filter((t) => t.xs.length);
+  const tiles = props.catKeys.filter((k) => !isDeals || DEAL_SUB[k]).filter((k) => !isEv || cat(k).label !== k).map((k) => ({ k, xs: places.filter((i) => i.catKey === k) })).filter((t) => t.xs.length);
   const W = (Dimensions.get('window').width - 12 * 2 - 10) / 2;
   const Tile = (t: { label: string; sub: string; photo: number | null; color: string; icon: IconName; wide?: boolean; onPress: () => void }) => (
     <Pressable onPress={t.onPress} accessibilityRole="button" accessibilityLabel={t.label}
@@ -1543,8 +1556,11 @@ function GridHome(props: { mode: 'places' | 'deals'; local: Item[]; city: string
   );
   return (
     <ScrollView contentContainerStyle={{ paddingHorizontal: 12, paddingBottom: Platform.OS === 'android' ? 150 : 130, paddingTop: 4 }} refreshControl={props.refreshControl}>
-      <Text style={styles.gHead}>{isDeals ? `Deals in ${props.city}` : `Explore ${props.city}`}</Text>
+      <Text style={styles.gHead}>{isDeals ? `Deals in ${props.city}` : isEv ? `What's on in ${props.city}` : `Explore ${props.city}`}</Text>
       <View style={styles.gGrid}>
+        {isEv && evToday.length > 0 && (
+          <Tile wide label="Today" sub={`${evToday.length} ${evToday.length === 1 ? 'event' : 'events'} today`} photo={best(evToday)} color={colors.chip} icon="today" onPress={() => props.open({ day: 'today' })} />
+        )}
         {isDeals && today.length > 0 && (
           <Tile wide label="Today's deals" sub={onNowN ? `${onNowN} on right now` : `${today.length} today`} photo={best(today)} color={colors.chip} icon="today" onPress={() => props.open({ today: true })} />
         )}
@@ -1552,8 +1568,8 @@ function GridHome(props: { mode: 'places' | 'deals'; local: Item[]; city: string
           <Tile wide label={`Top 10 in ${props.city}`} sub="The must-see list" photo={cityTilePhoto(props.city, 'top') ?? best(top)} color={colors.chip} icon="trophy" onPress={() => props.open({ top: true })} />
         )}
         {tiles.map((t) => (
-          <Tile key={t.k} label={style(t.k).label} sub={(isDeals ? DEAL_SUB : PLACE_SUB)[t.k] ?? `${t.xs.length} ${isDeals ? (t.xs.length === 1 ? 'deal' : 'deals') : (t.xs.length === 1 ? 'place' : 'places')}`}
-            photo={(isDeals ? dealTilePhoto(t.k) : cityTilePhoto(props.city, t.k)) ?? best(t.xs)} color={style(t.k).card} icon={iconFor(t.k)}
+          <Tile key={t.k} label={style(t.k).label} sub={(isDeals ? DEAL_SUB : isEv ? EVENT_SUB : PLACE_SUB)[t.k] ?? `${t.xs.length} ${isDeals ? (t.xs.length === 1 ? 'deal' : 'deals') : isEv ? (t.xs.length === 1 ? 'event' : 'events') : (t.xs.length === 1 ? 'place' : 'places')}`}
+            photo={(isDeals ? dealTilePhoto(t.k) : isEv ? evTilePhoto(t.k) : cityTilePhoto(props.city, t.k)) ?? best(t.xs)} color={style(t.k).card} icon={iconFor(t.k)}
             onPress={() => props.open({ key: t.k })} />
         ))}
         {openN > 0 && (
@@ -1561,8 +1577,13 @@ function GridHome(props: { mode: 'places' | 'deals'; local: Item[]; city: string
             <Ionicons name="time-outline" size={18} color={colors.text} /><Text style={styles.gPillTxt}>Open now · {openN}</Text>
           </Pressable>
         )}
+        {isEv && evWeekend.length > 0 && (
+          <Pressable onPress={() => props.open({ day: 'weekend' })} style={[styles.gPill, { width: W }]} accessibilityRole="button">
+            <Ionicons name="calendar-outline" size={18} color={colors.text} /><Text style={styles.gPillTxt}>Weekend · {evWeekend.length}</Text>
+          </Pressable>
+        )}
         <Pressable onPress={() => props.open({})} style={[styles.gPill, { width: isDeals ? W * 2 + 10 : W }]} accessibilityRole="button">
-          <Ionicons name="apps-outline" size={18} color={colors.text} /><Text style={styles.gPillTxt}>{isDeals ? 'All deals' : 'All places'} · {places.length}</Text>
+          <Ionicons name="apps-outline" size={18} color={colors.text} /><Text style={styles.gPillTxt}>{isDeals ? 'All deals' : isEv ? 'All upcoming' : 'All places'} · {places.length}</Text>
         </Pressable>
       </View>
     </ScrollView>
