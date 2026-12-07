@@ -41,10 +41,19 @@ HONEST INFORMATION
 We collect details from official venue, organiser and ticketing pages and check them every day. If something looks wrong, tap "Report a problem" and we will fix it.
 
 OutToday is independent and is not affiliated with the venues or organisers listed. Always check the official page before you go."""
-NOTES = ("OutToday is a free guide to events, places and deals in the UAE. There is no login and no purchases. "
-         "Content comes from official venue, organiser and ticketing pages and links back to them. Location is optional "
-         "and used on-device only to show distance. Users can optionally suggest an event through a short form "
-         "(email optional); suggestions are reviewed by us before anything is published.")
+NOTES = """1. Purpose and audience: OutToday is a free guide to what's on in the United Arab Emirates. It is for adults living in or visiting the UAE (residents, expats, tourists). It solves the problem that events, places and weekly deals are spread across hundreds of venue, organiser and ticketing websites: the app gathers them in one place with date, time, venue, price and a link to the official page.
+
+2. How to use: no login, no account, no sample files needed. Open the app, choose your interests and city (or skip), then use the four tabs: Today (what's on today and this weekend), Events (all upcoming events with date chips, filters and map), Places (beaches, parks, museums, attractions with "Open now" and "Top 10"), Deals (brunches, happy hours, ladies' nights). Tap any card for details, then Save, Share, Add to calendar, Google Maps/Waze or Open official page. The + button opens "Suggest an event"; each detail screen has "Report a problem". Location permission is optional (used on-device only to show distance).
+
+3. External services: Supabase (database and hosting of the listings the app reads); Apple Maps via react-native-maps (map view); Expo / EAS Update (app builds and over-the-air content/code updates); GitHub Actions (our scripts that collect listings from official venue, organiser and ticketing pages); Anthropic Claude API (used only on our server to extract dates, times and prices from those pages; no AI runs in the app and no user data is sent to AI); photos from Unsplash and Wikimedia Commons (under their licences) plus our own illustrative category images. No authentication, payment or analytics services.
+
+4. Regions: content covers only the UAE (Dubai, Abu Dhabi, Al Ain, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain). The app works the same in every region; there are no region-specific features. Language: English.
+
+5. Regulated industry / third-party material: not a regulated industry. Listings are factual information (name, date, venue, price) with links back to the official source; we do not sell tickets and are not affiliated with venues. Some deals involve venues that serve alcohol, so the age rating is 18+.
+
+6. User-generated content: users can send an optional suggestion (event name, link, optional email). Suggestions are never shown to other users automatically; we review each one before anything is published. There is no user-to-user content, chat or profiles. "Report a problem" lets users flag wrong information.
+
+7. In-App Purchase: none. The app is completely free, with no purchases, subscriptions or ads."""
 SITE = "https://outtodayapp.github.io"
 
 results = []
