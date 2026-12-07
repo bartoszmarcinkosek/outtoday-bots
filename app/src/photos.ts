@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  // 7.12 Bartosz: reguła jakości – temat ledwo widać (piasek/niebo/woda), mgła, pod światło, powtórzone ujęcie
+  'camel-30', 'camel-31', 'camel-4', 'desert-4', 'kitesurf-2', 'lm_downtown-31', 'lm_jebel_jais-30', 'lm_p_1484-30', 'lm_p_abra_creek-30', 'lm_p_emirates_bio_farm-30', 'lm_v_anantara_mina-30', 'lm_v_hampton_marjan-30', 'lm_v_tulum-30', 'mangrove-31', 'rally-4',
   // 7.12 Julka: do wymiany – drzwi z cieniem fotografującej zamiast uliczki; ciemna gablota zamiast przypraw
   'lm_p_hindi_lane-31', 'lm_p_spice_souk-31',
   // 7.12 Bartosz: zasada skromnego ubioru – odkryte ramiona/plecy, sukienki na ramiączkach
@@ -1576,8 +1578,9 @@ function photoPoolStrict(item: Item): number[] {
   // Hotel z ofertą (day pass, happy hour…): prawdziwe zdjęcie tego hotelu, także dla ofert (zgłoszenie właściciela 28.11).
   const vtext = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.deal?.venue ?? ''} ${item.event?.venue ?? ''}`;
   for (const [re, key] of VENUE_PHOTO) {
-    const vp = PHOTO_FILES[key];
-    if (re.test(vtext) && vp?.length && !wrongCity(key, item.city)) return vp;
+    // 7.12: wyłączone zdjęcia hotelu nie wracają tą drogą (luka: Anantara/Hampton/Tulum pokazywały wyłączone zdjęcia)
+    const vp = (PHOTO_FILES[key] ?? []).filter((f) => !DISABLED.has(PHOTO_NAMES.get(f) ?? ''));
+    if (re.test(vtext) && vp.length && !wrongCity(key, item.city)) return vp;
   }
   // + miejsce oferty: day pass w Telal Resort (Al Ain, puste „where”) tracił zdjęcie pustyni (tester B 28.11)
   const text = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
