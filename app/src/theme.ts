@@ -1,6 +1,6 @@
 // Ciemny motyw: granatowe tło, karty w przygaszonych kolorach kategorii.
 // 7.12 Bartosz: nowa stonowana paleta (ocean, teal, złoto, terakota, lawenda, szałwia, róż, bursztyn, indygo, mięta),
-//   złoto i mięta przyciemnione; każdy kolor karty ma kontrast ≥4.6 z białym tytułem. Bez fal/wzorów na kartach.
+//   + 11. kolor śliwkowy #9A4E9C (Classes w Events – Events ma 11 kategorii); złoto i mięta przyciemnione; każdy kolor karty ma kontrast ≥4.6 z białym tytułem. Bez fal/wzorów na kartach.
 // 4.12 Bartosz: w każdej zakładce kategorie mają wyraźnie różne kolory (odstęp odcienia ≥ ~25°)
 // 5.12 Bartosz: Gelasio w tytułach – apka, strona i kampania (jedna czcionka marki)
 export const fonts = { head: 'Gelasio-SemiBold', headRegular: 'Gelasio-Regular' };
@@ -36,7 +36,7 @@ export const categories: Record<string, CategoryStyle> = {
   food: { label: 'Food', card: '#B9583D', title: '#FBF5F3', sub: '#EDD1C9', accent: '#E6BDB2' },
   festivals: { label: 'Festivals', card: '#BE4D7B', title: '#FBF4F7', sub: '#ECCBD8', accent: '#E4B4C8' },
   nightlife: { label: 'Nightlife', card: '#5967B8', title: '#F4F5FA', sub: '#CDD1EA', accent: '#B8BEE0' },
-  classes: { label: 'Classes', card: '#8B7131', title: '#FBF9F4', sub: '#ECE3CA', accent: '#E4D6B4' },
+  classes: { label: 'Classes', card: '#9A4E9C', title: '#FAF5FA', sub: '#E7CFE7', accent: '#DCBBDD' },
   nature: { label: 'Outdoors', card: '#4E7F68', title: '#F6F9F7', sub: '#D3E4DC', accent: '#C0D8CD' },
   community: { label: 'Community', card: '#AE6025', title: '#FCF7F2', sub: '#F2D8C4', accent: '#EDC7AB' },
   // Places
