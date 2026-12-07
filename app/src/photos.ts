@@ -14,6 +14,8 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  // 7.12 Julka: do wymiany – drzwi z cieniem fotografującej zamiast uliczki; ciemna gablota zamiast przypraw
+  'lm_p_hindi_lane-31', 'lm_p_spice_souk-31',
   // 7.12 Bartosz: zasada skromnego ubioru – odkryte ramiona/plecy, sukienki na ramiączkach
   'ladies_night-3', 'ladies_night-6', 'ladies_night-7', 'ladies_night-9', 'ladies_night-40', 'ladies_night-50', 'ladies_night-51', 'ladies_night-52',
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
