@@ -1,0 +1,31 @@
+{
+ "note": "7.12: biuletyn „Ras Al Khaimah w tygodniu” nr 113 (ENN, 4.12) + nowy plakat organizatora New Year Mix-Up (tylko 26.12 i 9.01 – termin 19.12 ze starego plakatu ukryty).",
+ "events": [
+  {
+   "title": "Restaurant Village Festival at Manar Mall",
+   "category": "food",
+   "start_date": "2026-12-04",
+   "end_date": "2026-12-31",
+   "venue": "Manar Mall waterfront",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "description": "The 8th season of Restaurant Village, a family food festival on the Manar Mall waterfront with local and Emirati food concepts, shopping and entertainment. Runs until 31 December.",
+   "status": "approved",
+   "source_name": "RAK Chamber / ENN weekly bulletin no. 113"
+  },
+  {
+   "title": "Shara Al Diwan Camel Races at Al Sawan",
+   "category": "sport",
+   "start_date": "2026-12-09",
+   "end_date": "2026-12-13",
+   "venue": "Al Sawan Camel Racetrack",
+   "city": "Ras Al Khaimah",
+   "description": "Five days of traditional camel racing at the Al Sawan track, with a different age category each day and 14 to 24 heats per day.",
+   "status": "approved",
+   "source_name": "ENN weekly bulletin no. 113"
+  }
+ ],
+ "reject_event_ids": [
+  "2cb07fc5-483e-4744-a145-647d833d8b9d"
+ ]
+}
