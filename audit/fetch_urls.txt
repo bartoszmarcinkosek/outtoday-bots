@@ -1,8 +1,5 @@
-# 8.12 kontrola treści – kandydaci na nowe linki
-adf1 | https://www.abudhabifestival.ae/
-adf2 | https://www.abudhabifestival.ae/programme
-adf3 | https://www.abudhabifestival.ae/events
-an1 | https://www.anantara.com/en/palm-dubai/offers
-an2 | https://www.anantara.com/en/palm-dubai/day-pass
-bw | https://www.bluewatersdubai.ae/en/whats-on
-dsf | https://www.visitdubai.com/en/whats-on/dsf
+# 8.12 kontrola treści – kandydaci na nowe linki (runda 2)
+pl | https://abu-dhabi.platinumlist.net/event-tickets/103415/lisa-batiashvili-and-giorgi-gigashvili-at-abu-dhabi-festival-2026
+an3 | https://www.anantara.com/en/palm-dubai/offers?category=day-usage
+an4 | https://www.anantara.com/en/palm-dubai/offers/credit-goes-to-you
+an5 | https://www.anantara.com/en/palm-dubai/leisure
