@@ -1,0 +1,6 @@
+{
+ "note": "7.12: QA wziął „Opening” za otwarcie lokalu – to wernisaż wystawy (relacja Etihad Modern Art Gallery).",
+ "approve_event_ids": [{"id": "6467642e-5ddd-4ae7-94ee-3a485ef347c1", "set": {"title": "Soraya Sikander: New Solo Exhibition – Opening Night"}}],
+ "restore_event_ids": ["6467642e-5ddd-4ae7-94ee-3a485ef347c1"],
+ "update_event_ids": [{"id": "6467642e-5ddd-4ae7-94ee-3a485ef347c1", "set": {"title": "Soraya Sikander: New Solo Exhibition – Opening Night"}}]
+}
