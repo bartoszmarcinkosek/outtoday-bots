@@ -115,3 +115,14 @@
 2026-12-07 | event | 0c71dd8e-fe23-4cf5-900b-6271a65b3440 | Sole DXB Food Festival | got festivals-3 | AI: A music concert crowd does not match a food festival with street food vendors.
 2026-12-07 | event | 3c0a7119-7cf1-4d63-9637-43f81b254ba6 | Emirates Villages Festivals: Qidfa | got festivals-3 | AI: Night rave-style concert, but the card is a daytime family village festival with folk arts.
 2026-12-07 | place | 46f389a7-1ca9-4df4-9045-f3229723e998 | Sky Adventures | got active-80 | AI: Indoor climbing wall doesn't match a sky flight adventure in Sharjah.
+2026-12-08 | event | 119f033a-8a91-4b2e-815c-2c12ae2256c0 | New Year's Eve Dinner at Pearl Garden | got nye-4 | AI WEAK: Fits the New Year's theme but shows fireworks and a beach, not the dinner or restaurant.
+2026-12-08 | event | 1b41df58-a360-4f90-becf-89c630b51276 | Kuwaiti Samra Night with Nabil Shuail, Abdel Aziz Alduwaihi and Ali Ab | got lm_khorfakkan_amph-31 | AI: Shows a waterfall, not an amphitheatre or concert venue for a music night
+2026-12-08 | event | 254fd672-0d7b-4e7f-92d6-63d7d3a82e3f | Boxing Day Chef's Brunch | got brunch-62 | AI: Evening party mood with dark windows and candles, but the card is a 12:30 daytime brunch
+2026-12-08 | event | 6d9ced08-ef6c-4241-9fff-ab47c4c389a1 | New Year's Day Poolside Brunch | got dinner-3 | AI: Sunset and candlelit dinner setting don't match a 12:00 New Year's Day poolside brunch.
+2026-12-08 | event | 7c7eab93-e0ad-4084-bf5b-6672ecd323d2 | Baniyas FC vs Shabab Al Ahli FC | got football-1 | AI: Clearly night picture for a 16:45 daytime kickoff.
+2026-12-08 | event | 865dca14-64d2-4db2-8768-dd364247caa2 | Moon light show at Sheikh Zayed Grand Mosque | got culture-4 | AI: Shows an art gallery interior, not the mosque's outdoor moon light show.
+2026-12-08 | event | ae3c7f6d-2b87-4650-9b1c-910c19d971f9 | A Celebration to Share at Mekong | got food-1 | AI: Card promises Asian flavours from Mekong; the photo shows Middle Eastern food.
+2026-12-08 | event | b20942f1-31a8-4bb1-9be8-55f956003ebd | Rhythms of Tradition (in Arabic: إيقاعات من التراث) | got lm_p_qasr_al_hosn_fort_museum-2 | AI: Looks like a generic mosque-style building with city towers, not the Qasr Al Hosn fort or Al Maqta Museum.
+2026-12-08 | event | d8c223c7-68d8-4d91-8feb-d4386b4b82f1 | Spoons of the Season | got workshop-80 | AI: A design studio meeting, not a cooking class or kitchen setting.
+2026-12-08 | event | e27c0562-9040-4afc-89ff-c745d775f2a2 | Champions League Matchday Screenings | got cinema_indoor-1 | AI: Shows a cinema, not a British pub with football matchday atmosphere.
+2026-12-08 | event | ed81afd1-f7be-4107-9acd-15a824ed5b43 | Al Ain FC vs Hatta FC | got football-1 | AI: Night picture for a 16:45 afternoon match.
