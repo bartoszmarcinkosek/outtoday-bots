@@ -1,3 +1,11 @@
-# 6.12 – Al Fahidi Fort Museum
-lm_p_al_fahidi_fort | Al Fahidi Fort Dubai
-lm_p_al_fahidi_fort | Dubai Museum Al Fahidi Fort
+# 8.12 – słabe/zastępcze zdjęcia (Bartosz: „obejrzyj porządnie”)
+lm_p_cactus_farm_asimah | cactus farm Ras Al Khaimah
+lm_p_cactus_farm_asimah | cactus greenhouse succulents collection
+lm_p_kalba_corniche | Kalba Corniche
+lm_p_kalba_corniche | Kalba beach promenade Sharjah
+lm_al_majaz | Al Majaz Waterfront Sharjah
+lm_al_majaz | Khalid Lagoon Al Majaz park
+lm_p_hindu_temple_dubai | Hindu Temple Jebel Ali Dubai
+lm_p_hindu_temple_dubai | Hindu temple Dubai 2024
+lm_p_abandoned_masjid_dibba | Al Badiyah Mosque Fujairah
+lm_p_abandoned_masjid_dibba | old mosque Dibba ruins
