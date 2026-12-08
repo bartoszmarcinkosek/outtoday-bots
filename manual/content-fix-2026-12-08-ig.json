@@ -1,0 +1,52 @@
+{
+ "note": "Start times taken from the organisers' own Instagram posts (owner decision 4.12.2026)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "b20942f1-31a8-4bb1-9be8-55f956003ebd",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b41df58-a360-4f90-becf-89c630b51276",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5554cfd2-47e1-4878-ba6d-8e27463924bb",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "18:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cce6d420-9ee7-4e88-83b8-596576bfed91",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8ea586c-962c-4c32-9dea-699e1d47dc9e",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f5500e7c-6ea4-408e-80c3-a466bc77befd",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "23:00"
+   }
+  }
+ ]
+}
