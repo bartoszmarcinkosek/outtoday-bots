@@ -1,26 +1,38 @@
 # 2026-12-08 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
 # rodzaj | miasto | nazwa | url
-event | Abu Dhabi | Argy Presents Neworld - New Year's Eve at Ushuaïa Dubai Harbour Experience | https://dubai.platinumlist.net/event-tickets/108451/argy-presents-neworld-new-years-eve-at-ushuaia-dubai-harbour-experience
-event | Abu Dhabi | The Nutcracker – Children's Musical in Dubai | https://dubai.platinumlist.net/event-tickets/110191/shhelkuncik
-event | Abu Dhabi | Tony Ann At Dubai Opera | https://dubai.platinumlist.net/event-tickets/107287/tony-ann-at-dubai-opera
-event | Abu Dhabi | Yas Island Multi-Park Tickets – Ferrari World Abu Dhabi, Yas Waterworld, Warner  | https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world
-event | Abu Dhabi | Teamlab Phenomena Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-abu-dhabi
-event | Abu Dhabi | Bungee At Yas Bay | https://abu-dhabi.platinumlist.net/event-tickets/bungee-at-yas-bay
-event | Abu Dhabi | Qasr Al Watan | https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan
-event | Abu Dhabi | Emirates Park Zoo Tickets | https://abu-dhabi.platinumlist.net/event-tickets/emirates-park-zoo-tickets
-event | Abu Dhabi | Ferrari World Tickets, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi
-event | Abu Dhabi | SeaWorld® Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/sea-world-abu-dhabi
-event | Abu Dhabi | Warner Bros. World™, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/warner-bros-abu-dhabi
-event | Abu Dhabi | Yas Waterworld Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi
-event | Abu Dhabi | Etihad Tower Observation Deck with Afternoon Tea | https://abu-dhabi.platinumlist.net/event-tickets/etihad-tower-observation-deck-afternoon-tea
-event | Abu Dhabi | Lucky 8 Arcade & Billiards | https://abu-dhabi.platinumlist.net/event-tickets/lucky-8-arcade-billiards
-event | Dubai | EXCLUSIVE MADHURAM – 30 YEARS OF MUSICAL GLORY Sheikh Rashid Auditorium Oud Meht | https://events.q-tickets.com/uae/eventdetails/6560656082/madhuram-30-years-of-musical-glory
-event | Dubai | EXCLUSIVE ELIAS J TV BAND OUHAHAYY MEETS VIVA HOTBABES BULAKLAK THE REWIND CONCE | https://events.q-tickets.com/uae/eventdetails/6553042242/elias-j-tv-band-ouhahayy-meets-viva-hotbabes-bulaklak-the-rewind-concert
+event | Dubai | The Nutcracker – Children's Musical in Dubai | https://dubai.platinumlist.net/event-tickets/110191/shhelkuncik
+event | Dubai | Dubai Ice Rink | https://dubai.platinumlist.net/event-tickets/dubai-ice-rink
+event | Dubai | Arabian Tale (English) at TODA in Dubai | https://dubai.platinumlist.net/event-tickets/arabian-tale-at-toda-in-dubai
+event | Dubai | Bare Minimum By Vivek Samtani in Dubai | https://dubai.platinumlist.net/event-tickets/110243/bare-minimum-by-vivek-samtani-in-dubai
+event | Dubai | Proposal- A Stand Up Comedy Show by Abdulla Sbieh in Dubai | https://dubai.platinumlist.net/event-tickets/110463/proposal-a-stand-up-comedy-show-by-abdulla-sbieh-in-dubai
+event | Dubai | Beyond The Stars : The New Chapter | https://dubai.platinumlist.net/event-tickets/110348/beyond-the-stars-the-new-chapter
+event | Dubai | Far and Away - New Year's Eve 2027 at GITANO DUBAI | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-gitano-dubai
+event | Dubai | Christmas & New Year Festive Dinner at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/christmas-new-year-festive-dinner-at-bebek-restaurant-lounge
+event | Dubai | New Year’s Eve at Logs & Embers Smokehouse by the Beach | https://dubai.platinumlist.net/event-tickets/110302/new-years-eve
+event | Dubai | Nye At Sky Views Observatory | https://dubai.platinumlist.net/event-tickets/nye-at-sky-views-observatory
+event | Dubai | Firdaus Orchestra Presents ‘Holiday Classics Around The World’ Featuring NAS Gio | https://dubai.platinumlist.net/event-tickets/firdaus-orchestra
+event | Dubai | Mike Massy - Long Time No See in Dubai | https://dubai.platinumlist.net/event-tickets/110602/mike-massy-long-time-no-see
+event | Dubai | Воровайки в Harat's Republic в Дубае | https://dubai.platinumlist.net/event-tickets/110422/vorovaiki-v-harats-republic-v-dubae
+event | Dubai | Christmas Symphony by Joseph Terterian & Le Petit Orchestre at TODA in Dubai | https://dubai.platinumlist.net/event-tickets/110124/christmas-symphony-by-joseph-terterian-le-petit-orchestre-at-toda-in-dubai
+event | Dubai | The Nutcracker in KRASOTA Restaurant | https://dubai.platinumlist.net/event-tickets/imaginary-nutcracker-in-krasota-restaurant
+event | Dubai | The Sunday Experience at The Theater Dubai | https://dubai.platinumlist.net/event-tickets/the-sunday-experience-at-the-theater-dubai
+event | Dubai | Mi Amie Dinner & Show Experience | https://dubai.platinumlist.net/event-tickets/mi-amie-dinner-show-experience
+event | Dubai | Dinner in the sky Dubai | https://dubai.platinumlist.net/event-tickets/dinner-in-the-sky
+event | Dubai | Traditional Emirati Cooking Class & Bedouin Dinner | https://dubai.platinumlist.net/event-tickets/traditional-emirati-cooking-class-bedouin-dinner
+event | Dubai | A Romantic Dinner for Two at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge
+event | Dubai | Steak Saturdays at Bull & Bear, Waldorf Astoria DIFC | https://dubai.platinumlist.net/event-tickets/steak-saturdays-at-bull-bear-waldorf-astoria-difc
+event | Dubai | Dinner at East & Seaboard Restaurant - Aloft Palm Jumeirah | https://dubai.platinumlist.net/event-tickets/dinner-at-east-seaboard-restaurant-aloft-palm-jumeirah
+event | Dubai | Pranzo d’Affari at Paparazzi Tuscan Restaruant | https://dubai.platinumlist.net/event-tickets/pranzo-daffari-at-paparazzi-tuscan-restaruant
+event | Dubai | Paris Paradis Dubai – Dinner Show & Live Cabaret Experience | https://dubai.platinumlist.net/event-tickets/paris-paradis-cabaret-show-with-dinner
+event | Dubai | Bongo's Bingo Dubai - 90s Special | https://dubai.platinumlist.net/event-tickets/bongos-bingo-dubai
+event | Dubai | Soul of Cavo featuring Moska live in Dubai | https://dubai.platinumlist.net/event-tickets/soul-of-cavo-featuring-moska-live-in-dubai
+event | Dubai | HUSHH Latino Nights, Every Saturday | https://dubai.platinumlist.net/event-tickets/hushh-latino-nights-every-saturday
+event | Dubai | Please Leave by 10: The Xmas Party @ Studio A | https://dubai.platinumlist.net/event-tickets/110583/please-leave-by-10-the-xmas-party-at-studio-a
+event | Dubai | Christmas Party At Gogo Village | https://dubai.platinumlist.net/event-tickets/christmas-party-at-gogo-village
+event | Dubai | United FC vs Al Jazira FC | https://dubai.platinumlist.net/event-tickets/110503/united-fc-vs-al-jazira-fc
+event | Dubai | 60 Min Group Yoga Session at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/60-min-group-yoga-session
 event | Dubai | Exclusive THE SECRET LETTER BY ANANDHU 20-12-2026 SHEIKH RASHID AUDITORIUM,DUBAI | https://events.q-tickets.com/uae/eventdetails/6552090512/the-secret-letter-by-anandhu
-event | Dubai | EXCLUSIVE THE WORLDS MOST BEAUTIFUL VOICES THE MADRIGAL SINGERS LIVE IN CONCERT  | https://events.q-tickets.com/uae/eventdetails/6547712554/the-worlds-most-beautiful-voices-the-madrigal-singers-live-in-concert-2026
-event | Dubai | EXCLUSIVE THE WORLDS MOST BEAUTIFUL VOICES THE MADRIGAL SINGERS LIVE IN CONCERT  | https://events.q-tickets.com/uae/eventdetails/6545999440/the-worlds-most-beautiful-voices-the-madrigal-singers-live-in-concert-2026
 event | Dubai | ALAIPAYUTHEY SEASON 1 12-12-2026 SHARJAH EXPO CENTER BOOK NOW | https://events.q-tickets.com/uae/eventdetails/6538766292/alaipayuthey-season-1
 event | Dubai | Exclusive HEARTS OF VEERAMANI 28-03-2027 DUBAI FOLKLORE THEATRE, DUBAI, UAE BOOK | https://events.q-tickets.com/uae/eventdetails/6510595084/hearts-of-veeramani
-event | Dubai | INDIA FEST – SEASON 15 DIAMOND JUBILEE EDITION 11-12-2026 TO 13-12-2026 INDIA SO | https://events.q-tickets.com/uae/eventdetails/6570744420/india-fest-season-15-diamond-jubilee-edition
 event | Dubai | ABRA BOATS 19-03-2026 TO 01-01-2027 DUBAI HARBOUR MARINA & PALM JUMERIAH BOOK NO | https://events.q-tickets.com/uae/eventdetails/6436740836/abra-boats
 event | Dubai | TREE NATURE RESORT 29-05-2026 TO 01-03-2027 TREE NATURE RESORT BOOK NOW | https://events.q-tickets.com/uae/eventdetails/6461295470/tree-nature-resort
