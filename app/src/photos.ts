@@ -559,7 +559,7 @@ const RULES: [RegExp, string][] = [
   [/\b(and|in) conversation\b|\bconversation with\b/i, 'talk'],  // 2.12: rozmowa z artystką (Italian Cultural Institute) dostawała scenę opery
   [/comedy based on|based on the play/i, 'theatre'],
   [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
-  [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
+  [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
@@ -568,7 +568,7 @@ const RULES: [RegExp, string][] = [
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
   [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
-  [/arabic music|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
+  [/arabic music|samra\b|kuwaiti (music|songs?|night)|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
   [/hunting (&|and) equestrian|hunting exhibition|adihex|aaihex/i, 'expo'],  // targi łowieckie, nie wyścigi konne
@@ -595,7 +595,7 @@ const RULES: [RegExp, string][] = [
   [/yoga|pilates|meditat(e|ion\b|ing)|breathwork|sound bath|sound healing/i, 'yoga'],
   [/bootcamp|hiit|workout|fitness|crossfit|strength training|circuit training|\bdeka\b|hyrox/i, 'fitness'],  // tester 5.12: DEKA STRONG dostawał kort tenisowy
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
-  [/football|soccer|super cup|\bfc\b|pro league|manchester city/i, 'football'],
+  [/football|soccer|super cup|\bfc\b|pro league|manchester city|arsenal/i, 'football'],  // tester A 9.12: Arsenal Fan Zone dostawał ring bokserski
   [/golf/i, 'golf'],
   [/badminton/i, 'badminton'],  // 1.12: ikonka do zdjęcia 458
   [/runway show|fashion show|catwalk/i, 'fashionshow'],  // 1.12: ikonka do zdjęcia 459
@@ -635,13 +635,13 @@ const RULES: [RegExp, string][] = [
   [/jury experience|murder mystery|immersive (theat|show)/i, 'theatre'],
   // chór (One Day Choir 'Unwritten') – nie zespół rockowy (tester A 27.11)
   [/\bcarols?\b|\b(choir|choral)\b[\s\S]*\b(xmas|christmas|festive)\b|christmas (concert|sing|choir)|festive (concert|choir)|season of wonder/i, 'carols'],
-  [/\bchoir\b|choral/i, 'choir'],  // chór bez świąt: własne zdjęcie albo ikonka
+  [/\bchoir\b|choral|madrigal/i, 'choir'],  // tester A 9.12: Madrigal Singers (chór) dostawał gitarzystę  // chór bez świąt: własne zdjęcie albo ikonka
   // Chinese New Year w parku to festiwal z lampionami, nie sylwester z fajerwerkami nad wieżowcami; obiad 1 stycznia to obiad (kontrola 28.11)
   [/chinese new year|lunar new year/i, 'festivals'],
   [/new year'?s day\b/i, 'dinner'],
   [/new year|\bnye\b|hogmanay/i, 'nye'],
   // świąteczny koncert / pokaz magii / warsztaty: rodzaj, nie choinka (przegląd 27.11)
-  [/\bmagic(ian)? show|magic phil|magic (and|&) illusion|illusionist/i, 'theatre'],  // Joe Labero (iluzjonista) dostawał wokalistę – tester A 2.12
+  [/\bmagic(ian)? show|magic phil|magic (and|&) illusion|illusionist|mentalist|mind[- ]?read/i, 'theatre'],  // tester A 9.12: mentalista (The Secret Letter) dostawał mężczyzn w galerii  // Joe Labero (iluzjonista) dostawał wokalistę – tester A 2.12
   [/\bmakers\b/i, 'workshop'],  // Little Christmas Makers (prace plastyczne) dostawał koło garncarskie (28.11)
   [/(christmas|xmas|festive)\b.*\bconcert\b/i, 'concert'],
   [/santa|christmas|xmas|\bnatale\b|\bno[eë]l\b/i, 'xmas'],  // brunch z Mikołajem → zdjęcie świąteczne (zgłoszenie 26.11)
@@ -926,7 +926,9 @@ const ONLY_IF = new Map<string, RegExp>([
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
-  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar))/i] as [string, RegExp]),
+  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
+  // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
+  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -1638,6 +1640,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0ec96c16-cb75-490b-b232-c591f8919c10', ['yoga-1']],  // Stillness Under the Stars (Anantara Mina, plaża) – joga i medytacja, a dostawała wydmy z samotną postacią (tester A 9.12)
   ['dd7e85c9-fe1d-4024-8324-351e768557b0', ['dinner-50']],  // 7.12 Winter Flavours by the Beach (Sharjah Ladies Club): stół na plaży, bez ludzi i alkoholu
   // 7.12 Bartosz: Kai Beach (Saadiyat) nie ma basenu – prawdziwe zdjęcia plaży Saadiyat (Julka) zamiast basenu z day passa
   ['f3305766-4d13-4d83-a8b8-4732ec56389c', ['lm_saadiyat-31']],

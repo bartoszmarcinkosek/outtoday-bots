@@ -758,3 +758,14 @@ brunch-50 | brunch przy basenie: prosecco, croissanty, wędliny, owoce, kobiety 
 brunch-64 | hotelowy bufet z owocami morza (ostrygi, kraby), kucharz, goście z kieliszkami, sala z żyrandolami
 dinner-32 | falafel z warzywami i sosem tahini na talerzu (kuchnia arabska)
 happy_hour-50 | pub sportowy: przyjaciele z piwem i skrzydełkami cieszą się przed ekranami z meczem
+workshop-80 | warsztat przy długim stole w jasnej pracowni: kobiety w abajach i mężczyzna w kandurze przeglądają rysunki i zdjęcia, laptopy
+theatre-82 | rosyjska bajka na scenie: Śnieżynka w białym stroju, Dziadek Mróz, zimowa dekoracja z choinkami i chatką, widownia od tyłu
+music_camp-80 | lekcja muzyki w sali: młodzież z gitarą akustyczną i keyboardem, pulpity na nuty (od tyłu)
+santa-61 | Mikołaj na tronie w grocie świątecznej w centrum handlowym, rodziny z dziećmi w kolejce, renifery
+watersports-2 | z lotu ptaka: trzy osoby na deskach SUP w turkusowej wodzie przy plaży, skuter wodny
+kitesurf-1 | kitesurferzy nad morzem o zachodzie, plaża, w tle panorama Dubaju z Burj Al Arab
+music-4 | rockowy wokalista z mikrofonem na wielkiej scenie z reflektorami i pirotechniką, tłum
+xmas-7 | nocny jarmark świąteczny z palmami w lampkach: drewniane stragany, lampiony, choinka, przechodnie
+lm_grand_mosque-14 | Meczet Szejka Zayeda w dzień: biała kolumnada, kopuły i minaret, odbicie w basenie
+dj-50 | DJ przy konsoli na dachu o zachodzie, goście z drinkami, panorama Dubaju z Burj Al Arab
+sportscreen-80 | mecz piłki nożnej na dużym ekranie w pubie, kibice przy stolikach od tyłu

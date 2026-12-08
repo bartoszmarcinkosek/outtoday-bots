@@ -297,6 +297,9 @@ for e in {x["id"]: x for x in events}.values():
     # „An event at Nahel Park listed on the Al Ain City Municipality events page” – tester A 7.12.2026)
     if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")
+    # tester A 9.12: atrakcje hotelu tylko dla gości hotelu (Rixos Bab Al Bahr: Wigilia, Boże Narodzenie, sylwester dla dzieci) – nie powód do wyjścia dla ogółu
+    if re.search(r"\b(exclusively|only) for (in-?house|hotel|resort) guests\b|\b(in-?house|hotel|resort) guests only\b|\bfor in-?house guests\b", f"{e.get('title') or ''} {e.get('description') or ''}", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko dla gości hotelu – nie powód do wyjścia dla ogółu (odrzuć)")
     # brak opisu = nie wiadomo, o co chodzi (Ghostly Kisses, zgłoszenie 27.11.2026). Nowe pozycje: FAIL (ukryte do uzupełnienia), stare: WARN
     if len((e.get("description") or "").strip()) < 40:
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak opisu albo za krótki (<40 znaków) – dopisz 1–2 zdania ze strony organizatora")
