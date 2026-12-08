@@ -271,7 +271,11 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
     # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,
     # Watch & Jewellery Middle East Show, Middle East Cosmetics Show – tester A 7.12) – sprzedaż, nie powód do wyjścia (zasada 2.12, tester A 5.12.2026)
-    if re.search(r"\bsajaya\b|perfumes? (and|&) oud|\bjewel(le)?ry (middle east )?(show|exhibition)|\bjewels of emirates\b|\bwatch (and|&) jewel|\bluxury event\b|\b(fashion|abaya|modest fashion) (exhibition|showcase|show)\b|\b(cosmetics?|beauty) (show|expo|exhibition)\b", e["title"] + " " + (e.get("description") or ""), re.I):
+    _SHOP_RE = r"\bsajaya\b|perfumes? (and|&) oud|\bjewel(le)?ry (middle east )?(show|exhibition)|\bjewels of emirates\b|\bwatch (and|&) jewel|\bluxury event\b|\b(fashion|abaya|modest fashion) (exhibition|showcase|show)\b|\b(cosmetics?|beauty) (show|expo|exhibition)\b"
+    # 8.12.2026: trafienie tylko w opisie przy zawodach / festiwalu jedzenia to fałszywy alarm
+    # (Fujairah International Arabian Horse Championship, Salon du Chocolat et de la Pâtisserie)
+    if re.search(_SHOP_RE, e["title"], re.I) or (re.search(_SHOP_RE, e.get("description") or "", re.I)
+            and not re.search(r"championship|\bcup\b|show jumping|\brace\b|chocolat|p[aâ]tisserie|food|festival", e["title"], re.I)):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "zakupowe targi (moda, abaje, perfumy, biżuteria) – sprzedaż, nie wydarzenie; odrzuć")
     # część większego wydarzenia jako osobna karta: sesje i turnieje „GITEX Global” (miejsce = targi), Pit Lane Walk tylko dla posiadaczy biletów GP (tester B 29.11.2026)
     _bigev = re.search(r",\s*(gitex global|abu dhabi grand prix|world art dubai|art dubai)\b", e.get("venue") or "", re.I)
