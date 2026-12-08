@@ -37,6 +37,9 @@ TOOL = {"name": "event", "description": "Card for an event in an app about going
     "required": ["keep", "title", "category", "start_date", "venue", "city", "description", "kid_friendly"]}}
 
 
+SELLER = {"platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster"}
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=100)
@@ -102,7 +105,7 @@ def main() -> int:
                    "end_time": R.parse_time(d.get("end_time")), "venue": (d.get("venue") or "").strip()[:150], "city": city,
                    "price_text": f"From AED {price:g}" if price else None, "price_min_aed": price, "is_free": False,
                    "kid_friendly": bool(d.get("kid_friendly")), "url": t["url"], "official_url": t["url"],
-                   "source_name": "Platinumlist (coverage bot)", "source_url": t["url"], "status": "approved",
+                   "source_name": SELLER.get(next((k for k in SELLER if k in t["url"]), ""), "Platinumlist") + " (coverage bot)", "source_url": t["url"], "status": "approved",
                    "verified_at": now_iso, "bot_key": "plcov:" + hashlib.sha1(t["url"].encode()).hexdigest()[:16],
                    "evidence": {"page": t["url"], "structured": ld[:300] or None}, "gaps": gaps, "last_seen_at": now_iso}
             row = {k: v for k, v in row.items() if v is not None}

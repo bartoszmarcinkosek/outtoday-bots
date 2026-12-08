@@ -6,4 +6,4 @@ thaer.select
 etihadmodernart
 kutubnadubai
 hotelindigodubai
-dubai.blooms
+# dubai.blooms – blog/zestawienia: tylko podpowiedź (nie źródło), sprawdzamy u organizatora

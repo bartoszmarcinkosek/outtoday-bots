@@ -47,6 +47,13 @@ PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
             ("Abu Dhabi", "https://abu-dhabi.platinumlist.net/event/list?page={}"),
             ("Sharjah", "https://sharjah.platinumlist.net/event/list?page={}"),
             ("Ras Al Khaimah", "https://ras-al-khaimah.platinumlist.net/event/list?page={}")]
+# 8.12 (Bartosz „tak”): inni sprzedawcy biletów – tylko podpowiedź, karta powstaje ze strony wydarzenia u sprzedawcy
+# (city = domyślne; board_events bierze miasto ze strony). Listy bez stronicowania – czytamy stronę główną/listę.
+TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),
+                ("Dubai", "https://www.district.ae/", r"district\.ae/events/[a-z0-9-]+-buy-tickets/?$"),
+                ("Dubai", "https://www.district.ae/events", r"district\.ae/events/[a-z0-9-]+-buy-tickets/?$"),
+                ("Dubai", "https://www.ticketmaster.ae/", r"ticketmaster\.ae/[a-z0-9-]+-tickets-[a-z0-9-]+/event/[A-Za-z0-9]+/?$"),
+                ("Dubai", "https://www.ticketmaster.ae/discover/concerts", r"ticketmaster\.ae/[a-z0-9-]+-tickets-[a-z0-9-]+/event/[A-Za-z0-9]+/?$")]
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
@@ -158,7 +165,7 @@ def main() -> int:
             per = collections.defaultdict(lambda: [0, 0])
             for city, tpl in PL_LISTS:
                 ref = {}
-                for page in range(1, 6):
+                for page in range(1, 26):  # 8.12: 25 stron (było 5 – Sylwester i dalsze daty nie docierały)
                     got = collect(br, tpl.format(page), PL_ITEM.pattern)
                     if not got:
                         break
@@ -172,6 +179,18 @@ def main() -> int:
                     per[city][1] += have
                     if not have:
                         missing.append(("event", city, nm, href))
+            for city, url, pat in TICKET_LISTS:
+                got = collect(br, url, pat)
+                n = h = 0
+                for href, nm in got.items():
+                    if PL_NOT_EVENT.search(nm):
+                        continue
+                    have = href.split("?")[0].rstrip("/").lower() in known or any(similar(nm, e["title"]) for e in evs)
+                    n += 1
+                    h += have
+                    if not have:
+                        missing.append(("event", city, nm, href))
+                lines.append(f"events ({urlparse(url).netloc}) | {url} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
             for city, (n, h) in sorted(per.items()):
                 lines.append(f"events (Platinumlist) | {city} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
     for l in lines:
