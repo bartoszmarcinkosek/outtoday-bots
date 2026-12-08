@@ -1,0 +1,30 @@
+{
+  "note": "Poranny przegląd 8.12.2026: oczekująca oferta – odrzucona wycieczka do Liwy biura podróży (produkt, nie oferta lokalu). Autozatwierdzone – odrzucone: rabat na pobyt w Fairmont Ajman i pakiet noworoczny Le Méridien Al Aqah (promocje pobytów), dzień badań doktorantów Al Ain University (wewnętrzne), zabieg spa Festive Glow (produkt), business lunch Reef & Beef jako wydarzenie (zwykły lunch), stoisko Izby Ajmanu na GITEX, dwa stoiska z deserami na MOTN i pojedyncza praca na Almurabbaa Arts Festival (części większych wydarzeń), wyprzedaż książek po 1 AED (sprzedaż w sklepie), strona usług fotograficznych Luwru opisana jako wycieczka z datą 2027. Poprawki: tytuł ILT20 Eliminator (wg Platinumlist), La Vita en Rose – niedziele 13:00–17:00, Khorfakkan Amphitheatre, Market Kitchen i Atlantis, The Palm (jedna pisownia, pinezka Cirque de Cuisine), Date Menu w The Bay jako lunch.",
+  "reject_deal_ids": ["68121425-8aff-4d0c-8586-232caff5f569"],
+  "reject_event_ids": [
+    "e94d3cc2-e514-456e-a4cc-d3b65b9e7f19",
+    "857a8cd9-bcff-45ba-9a98-04b97376b258",
+    "1fd5e933-4af8-4e84-b950-a46955a7e5f2",
+    "570cc5f7-69ee-4185-bc38-2ffc9dfcb51d",
+    "5d8fda45-0167-4e5e-8bf2-5cf6b1e05537",
+    "22e3eb42-08b9-4046-99f1-056dc429618b",
+    "13646cea-5545-48a0-b607-61e217c6220c",
+    "1ca48e47-3128-41d4-b9ae-56cf31868615",
+    "a68587e4-ab71-47c7-bef3-a834f2469e91",
+    "c898fc03-1116-429c-a651-59c9a2681a70",
+    "7c61fb37-ccff-4196-be9a-4f82b11ef1f5"
+  ],
+  "update_event_ids": [
+    {"id": "5b5aaf19-c764-41c8-b4b2-cebf914b23f2", "set": {"title": "DP World ILT20 Eliminator: Seed 3 vs Seed 4", "description": "The third- and fourth-placed teams of the DP World ILT20 meet in a knockout eliminator at Dubai International Stadium; the loser's season ends. Doors open at 16:30."}},
+    {"id": "49973b24-093a-4b25-b077-28a0b704f07c", "set": {"start_time": "13:00", "end_time": "17:00", "price_text": "From AED 290", "description": "A Riviera-style Sunday afternoon brunch at African Queen on J1 Beach with live music and four hours of free-flowing rosé. Every Sunday from 1pm to 5pm; 21+ only, booking required."}},
+    {"id": "1b41df58-a360-4f90-becf-89c630b51276", "set": {"venue": "Khorfakkan Amphitheatre"}},
+    {"id": "01e0176f-00e6-4417-a3a8-3554973d8fc5", "set": {"title": "Brunch with Santa Claus at Market Kitchen", "venue": "Market Kitchen"}},
+    {"id": "8722d3fd-bd3b-4bee-bea3-94495f8bcd82", "set": {"venue": "Atlantis, The Palm"}}
+  ],
+  "update_deal_ids": [
+    {"id": "50943c9e-99a2-430c-877e-137986dc4abe", "set": {"deal_type": "lunch"}}
+  ],
+  "fix_ids": [
+    {"table": "events", "id": "8722d3fd-bd3b-4bee-bea3-94495f8bcd82", "set": {"lat": 25.1304, "lng": 55.1171}}
+  ]
+}
