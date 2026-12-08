@@ -1,0 +1,133 @@
+{
+ "note": "Tester B 9.12.2026: 140 kart (40 wydarzeń na najbliższy tydzień + 3 nigdy nieoglądane + najdawniej oglądane z 28.11: oferty, sylwester, święta, Penthouse). Odrzucone: Winter Camp 2026 (Al Ain Adventure) – link prowadził do obozu Sharjah Museums, edycji 2026 nie potwierdza żadne źródło (jest tylko Winter Camp 2025 na visitabudhabi.ae); December Drop-In Sessions 22.12 – druga karta z tego samego posta (połączona z 15.12). Oferty bez miejsca uzupełnione (Vida UAQ, Revelry, Sheraton Sharjah, Bussola – Jumeirah Golf Estates wg dubaigolf.com). Steki → dinner. Tytuły: rok następnego roku w sylwestrze (Nour Arjaan), ucięte (Laughter Factory ×2, Abdel Halim Hafez). Opisy bez „link in bio” (House Rules ×2, Hassan Bin Rashid, Argy, Nikki Beach). Zdjęcia: zdublowane klucze w ONLY_IF (horse-1, dinner-35) – drugi wpis kasował pierwszy warunek.",
+ "update_event_ids": [
+  {
+   "id": "9d6f6280-65d8-4a54-9eeb-3b3695a1a7bb",
+   "set": {
+    "category": "nightlife"
+   }
+  },
+  {
+   "id": "c2b86a08-c501-41c9-9883-6580a148bfd1",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas at Jumeirah Golf Estates"
+   }
+  },
+  {
+   "id": "d090370f-7ba6-4714-aaae-ad4f0fb4adbf",
+   "set": {
+    "title": "The Laughter Factory: Mark Maier & Saaniya Abbas at Dukes The Palm"
+   }
+  },
+  {
+   "id": "6d9ced08-ef6c-4241-9fff-ab47c4c389a1",
+   "set": {
+    "category": "food",
+    "description": "A poolside brunch at Nikki Beach Dubai on New Year's Day, from noon to 4pm. Reservations required."
+   }
+  },
+  {
+   "id": "00dbe8e1-e67d-4557-8ede-bf05342e8324",
+   "set": {
+    "description": "Weekly HOUSE RULES night at The Penthouse with guest DJ Skream playing old school garage, disco and deep techno high above the Dubai skyline. Reservations suggested."
+   }
+  },
+  {
+   "id": "0c8d373a-87bd-4641-9cb7-32949c2d2918",
+   "set": {
+    "description": "A Saturday night house music event at The Penthouse with DJ cometobutch, who plays deep house, disco, funk and trance. Reservations subject to availability."
+   }
+  },
+  {
+   "id": "54841160-4f38-4720-9136-21f1b1c76e3e",
+   "set": {
+    "description": "Live rock performance by Hassan Bin Rashid, presented by amp.artists in the outdoor space of 25hours Hotel Dubai One Central. Tickets required."
+   }
+  },
+  {
+   "id": "9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1",
+   "set": {
+    "description": "A New Year's Eve night with DJ Argy, with beats and visuals at Ushuaïa Dubai Harbour Experience. Tickets required."
+   }
+  },
+  {
+   "id": "49e8888a-894d-4436-8f79-041dff76680b",
+   "set": {
+    "end_date": "2026-12-22",
+    "description": "Drop-in improv-style workshops at The Courtyard Playhouse focused on confidence, creativity, communication and storytelling through interactive exercises, on 15 and 22 December. Registration is required in advance."
+   }
+  },
+  {
+   "id": "9770ab09-82e2-4f6c-aab5-aac748ed54eb",
+   "set": {
+    "title": "50 Years of Abdel Halim Hafez: Celebrating a Timeless Legacy"
+   }
+  },
+  {
+   "id": "b5675f62-acb6-4df3-be1a-e6c95e847a75",
+   "set": {
+    "title": "New Year's Eve Countdown Buffet"
+   }
+  },
+  {
+   "id": "96e65fb1-6ec8-406e-870a-0d68bd842f72",
+   "set": {
+    "description": "New Year's Eve gala at Ajman Saray with a live band, DJ and dancers. AED 1,200 per person including premium beverages."
+   }
+  },
+  {
+   "id": "b1fbfa71-34fc-4ef0-bff8-71db5644859f",
+   "set": {
+    "description": "Arabian Travel Market, the region's largest travel and tourism trade show, returns to Dubai World Trade Centre from 3 to 6 May 2027."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "a02e6a7f-a3ac-4e82-9f2e-3d61c5a890ff",
+  "64f22575-b561-4559-a239-493dfdc74577"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "40924603-4d98-42c3-8a2a-af8b15c11c1b",
+   "set": {
+    "venue": "Vida Beach Resort Umm Al Quwain"
+   }
+  },
+  {
+   "id": "430761ee-b047-4ad3-a06c-6fbc928731ab",
+   "set": {
+    "venue": "Revelry, Dubai Hills Estate"
+   }
+  },
+  {
+   "id": "4b5eec81-1cba-4479-9c09-ba24f20e6945",
+   "set": {
+    "venue": "Sheraton Sharjah Beach Resort & Spa"
+   }
+  },
+  {
+   "id": "4d55a517-b4e7-489d-bcbc-f71ac001bf49",
+   "set": {
+    "venue": "Bussola, Jumeirah Golf Estates"
+   }
+  },
+  {
+   "id": "4370e0e7-8ea2-48a3-be8d-99fb0c1f4932",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "id": "4441d4d9-fd5c-4d23-b429-d523814cd2c0",
+   "set": {
+    "deal_type": "dinner"
+   }
+  }
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

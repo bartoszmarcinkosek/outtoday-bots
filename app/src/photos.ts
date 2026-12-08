@@ -739,7 +739,8 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
   ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
-  ['horse-1', /rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes/i],
+  // tester A 9.12: drugi wpis 'horse-1' niżej (nie polo) nadpisywał ten w Mapie – warunki połączone
+  ['horse-1', /^(?![\s\S]*\bpolo\b)[\s\S]*(rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes)/i],
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
   // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
   ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
@@ -769,6 +770,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester 4.12: dinner-40 (stek, nocna panorama) dawało Filipino/Polynesian/Asian buffet, Wine and Cheese i grill w Fudżajrze; dinner-35 (Burj Al Arab w tle) przy Arabic Night w Al Barsha;
   // culture-6 (tancerze ludowi) przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey)
   ['dinner-40', /steak|tomahawk|wagyu|entrec|wellington|welly|ribeye|sirloin|\bgrill\b|grill house|chophouse|\bmeat/i],
+  // tester A 9.12: drugi wpis 'dinner-35' (kuchnia arabska) nadpisywał ten (okolice Burj Al Arab) – usunięty
   ['dinner-35', /burj al arab|madinat|umm suqeim|jumeirah beach hotel|jumeirah al naseem|al qasr|mina a.salam|marsa al arab|al sufouh/i],
   ['culture-6', /folk|folklore|heritage|traditional|harbiya|ayala|ayyala|dabke|eid al etihad|national day|cultural festival|emirati/i],
   ['dj-60', /beach|pool|day ?party|daytime|sunday|be beach|club \w* beach|cove|sunset/i],
@@ -833,13 +835,12 @@ const ONLY_IF = new Map<string, RegExp>([
   ['dinner-30', /seafood|calamari|fish|squid|fritto/i], ['dinner-31', /arab|leban|turkish|levant|manakish|manousheh|pide|mezze/i],
   ['desert-33', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-34', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-35', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['dinner-32', /arab|leban|levant|falafel|mezze|syrian|middle east/i],
   ['happy_hour-30', /pool|beach|aperol|spritz|aperitivo|sunset|sundown/i],
-  ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-35', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
+  ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
   // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
   ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(sultan|diwan|taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
   ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
   // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
-  ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
   ['horse-80', /^(?![\s\S]*(race|racing|racecourse|derby|stakes|polo))/i],  // amazonka na pustyni nie dla dnia wyścigów (Al Ain Racecourse, tester A 1.12)
   ['nationalday-1', /^(?![\s\S]*(kids|children|family|morning|workshop|activities))/i],  // nocna flaga nie dla dziennych zajęć dla dzieci (mycaboodle, tester A 1.12)
   ['nye-2', /gala|dinner|degustation|brunch|party|feast|buffet|lounge|restaurant|hotel|resort/i],  // stół sylwestrowy nie dla publicznych fajerwerków (Manar Mall, tester A 1.12)
@@ -1640,6 +1641,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['498f2532-67e0-4fba-9414-69d186e9c315', ['golf-50']],  // Abu Dhabi Championship 2027 (Yas Links) – turniej, a dostawał Topgolf nocą (tester B 9.12)
   ['0ec96c16-cb75-490b-b232-c591f8919c10', ['yoga-1']],  // Stillness Under the Stars (Anantara Mina, plaża) – joga i medytacja, a dostawała wydmy z samotną postacią (tester A 9.12)
   ['dd7e85c9-fe1d-4024-8324-351e768557b0', ['dinner-50']],  // 7.12 Winter Flavours by the Beach (Sharjah Ladies Club): stół na plaży, bez ludzi i alkoholu
   // 7.12 Bartosz: Kai Beach (Saadiyat) nie ma basenu – prawdziwe zdjęcia plaży Saadiyat (Julka) zamiast basenu z day passa

@@ -769,3 +769,11 @@ xmas-7 | nocny jarmark świąteczny z palmami w lampkach: drewniane stragany, la
 lm_grand_mosque-14 | Meczet Szejka Zayeda w dzień: biała kolumnada, kopuły i minaret, odbicie w basenie
 dj-50 | DJ przy konsoli na dachu o zachodzie, goście z drinkami, panorama Dubaju z Burj Al Arab
 sportscreen-80 | mecz piłki nożnej na dużym ekranie w pubie, kibice przy stolikach od tyłu
+lunch-50 | elegancki lunch przy oknie: ryba z warzywami, sałatka z burratą, deser, kieliszek białego wina, biały obrus
+desert-50 | obóz beduiński nocą na pustyni: ognisko, dywany i poduszki, namioty z lampkami, ludzie w kefijach
+parade-1 | parada emiracka w dzień: mężczyźni w kandurach z bębnami i flagami ZEA, dzieci w strojach, aleja palm
+golf-41 | Topgolf nocą: gracze na stanowiskach driving range, oświetlone tarcze na murawie
+weaving-2 | kobieta w abai tka tradycyjny dywan Al Sadu na krośnie pod daszkiem z palm, dziedziniec heritage
+winter_camp-60 | dzieci z plecakami na zajęciach w ogrodzie Expo City (kopuła Al Wasl w tle), stół z lupą i roślinami
+kids_run-60 | dzieci biegną promenadą nad morzem, góry w tle (Fudżajra / Khor Fakkan)
+lm_v_bar_du_port_rak-33 | plaża z białymi kabanami i parasolami, turkusowe morze (Bar du Port Beach, RAK)
