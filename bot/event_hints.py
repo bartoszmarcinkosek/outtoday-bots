@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import json
 import os
 import re
 import sys
@@ -155,6 +156,13 @@ def main() -> int:
         hs = hints_from_search(client, q, today, usage, doms)
         print(f"[prasa] {q}: {len(hs)}")
         hints += hs
+    # pamięć odrzuconych (cache GitHub Actions): nie płacimy drugi raz za to samo; ponowna próba po 14 dniach
+    memf = os.environ.get("HINTS_MEMORY", "hints_memory.json")
+    try:
+        memory = json.load(open(memf))
+    except Exception:
+        memory = {}
+    memory = {k: v for k, v in memory.items() if (today - dt.date.fromisoformat(v)).days < 14}
     seen, todo = set(), []
     horizon = today + dt.timedelta(days=75)
     for h in hints:
@@ -163,9 +171,10 @@ def main() -> int:
         if not d or (e and e < today) or d > horizon:
             continue
         k = f"{h['city']}|{' '.join(sorted(R._tokens(h['title'])))[:60]}|{d}"
-        if k in seen or known(h, events):
+        if k in seen or k in memory or known(h, events):
             continue
         seen.add(k)
+        h["_key"] = k
         todo.append(h)
     print(f"Nowe podpowiedzi: {len(todo)}; sprawdzam {min(len(todo), args.limit)}")
 
@@ -177,10 +186,12 @@ def main() -> int:
             url, why = V.find_official_url(client, "events", row, usage)
             if not url:
                 report.append((h, "brak strony organizatora", why))
+                memory[h["_key"]] = today.isoformat()
                 continue
             ok, _ = R.robots_allows(url)
             if not ok:
                 report.append((h, "robots.txt", url))
+                memory[h["_key"]] = today.isoformat()
                 continue
             try:
                 page = br.fetch(url)
@@ -192,9 +203,11 @@ def main() -> int:
             facts = V.check_facts(raw, page_norm, "events", row)
             if not facts.get("found"):
                 report.append((h, "strona organizatora nie potwierdza", url))
+                memory[h["_key"]] = today.isoformat()
                 continue
             if not date_on_page(d, page_norm):
                 report.append((h, "brak daty na stronie organizatora", url))
+                memory[h["_key"]] = today.isoformat()
                 continue
             out = {
                 "title": h["title"], "category": h["category"], "start_date": h["start_date"],
@@ -212,6 +225,8 @@ def main() -> int:
             report.append((h, f"dodane: {facts.get('price_text') or 'bez ceny'}", url))
             time.sleep(R.PAUSE_SECONDS)
 
+    if not args.dry_run:
+        json.dump(memory, open(memf, "w"))
     print("\n| Miasto | Data | Wydarzenie | Wynik | Strona |\n|---|---|---|---|---|")
     for h, res, u in report:
         print(f"| {h['city']} | {h['start_date']} | {h['title']} | {res} | {u} |")
