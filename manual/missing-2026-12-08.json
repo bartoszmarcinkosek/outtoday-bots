@@ -1,0 +1,37 @@
+{
+ "note": "8.12.2026 (wtorek, czego brakuje): 2 wydarzenia z listy pokrycia Platinumlist potwierdzone na stronie biletów (data, miejsce, godzina Start, cena).",
+ "events": [
+  {
+   "title": "Soul of Cavo featuring Moska",
+   "category": "nightlife",
+   "start_date": "2026-12-26",
+   "end_date": "2026-12-26",
+   "start_time": "22:00",
+   "venue": "Cavo",
+   "city": "Dubai",
+   "description": "Moska headlines a Saturday club night at Cavo with house, deep and Afro techno sets. Taina, Hellfox and Qtee Rue play support, and one house drink is included with entry.",
+   "price_text": "From AED 150",
+   "is_free": false,
+   "kid_friendly": false,
+   "official_url": "https://dubai.platinumlist.net/event-tickets/soul-of-cavo-featuring-moska-live-in-dubai",
+   "status": "approved",
+   "source_name": "Platinumlist"
+  },
+  {
+   "title": "The Nutcracker – Russian Children's Musical",
+   "category": "family",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-12",
+   "start_time": "12:00",
+   "venue": "Dubai Performing Arts Academy, Jumeirah Park",
+   "city": "Dubai",
+   "description": "A one-hour Russian-language fairy-tale musical based on The Nutcracker, performed by professional actors together with young performers from a children's theatre studio. Suitable for ages 2 and up.",
+   "price_text": "From AED 160",
+   "is_free": false,
+   "kid_friendly": true,
+   "official_url": "https://dubai.platinumlist.net/event-tickets/110191/shhelkuncik",
+   "status": "approved",
+   "source_name": "Platinumlist"
+  }
+ ]
+}

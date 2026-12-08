@@ -32,3 +32,4 @@
 2026-12-05 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
 2026-12-05 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-12-05 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
+2026-12-08 | platinumlist_dxb | pozycje z coverage_missing (Moska 26.12, Nutcracker 12.12) nie trafiły z listy – sprawdzić zakres stron i odczyt pozycji | wtorek (czego brakuje)
