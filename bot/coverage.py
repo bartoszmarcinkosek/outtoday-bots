@@ -50,11 +50,8 @@ PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
 # 8.12: ras-al-khaimah.platinumlist.net przekierowuje na america.platinumlist.net (0 wydarzeń) – usunięte.
 # 8.12 (Bartosz „tak”): inni sprzedawcy biletów – tylko podpowiedź, karta powstaje ze strony wydarzenia u sprzedawcy
 # (city = domyślne; board_events bierze miasto ze strony). Listy bez stronicowania – czytamy stronę główną/listę.
-TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),
-                ("Dubai", "https://www.district.ae/", r"district\.ae/events/[a-z0-9-]+-buy-tickets/?$"),
-                ("Dubai", "https://www.district.ae/events", r"district\.ae/events/[a-z0-9-]+-buy-tickets/?$"),
-                ("Dubai", "https://www.ticketmaster.ae/", r"ticketmaster\.ae/[a-z0-9-]+-tickets-[a-z0-9-]+/event/[A-Za-z0-9]+/?$"),
-                ("Dubai", "https://www.ticketmaster.ae/discover/concerts", r"ticketmaster\.ae/[a-z0-9-]+-tickets-[a-z0-9-]+/event/[A-Za-z0-9]+/?$")]
+TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),]
+# 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
@@ -167,13 +164,15 @@ def main() -> int:
                                     "or": f"(end_date.gte.{since},and(end_date.is.null,start_date.gte.{since}))", "limit": "20000"})
             known = {(e.get("official_url") or "").split("?")[0].rstrip("/").lower() for e in evs}
             per = collections.defaultdict(lambda: [0, 0])
-            for city, tpl in PL_LISTS:
+            for i, (city, tpl) in enumerate(PL_LISTS):
+                if i:
+                    time.sleep(90)  # przerwa między miastami (kolejka ochronna Platinumlist)
                 ref = {}
                 for page in range(1, 26):  # 8.12: do końca listy (Dubaj ok. 6–9 stron); strona za końcem wraca do 1. – stop, gdy nic nowego
                     got = collect(br, tpl.format(page), PL_ITEM.pattern)
                     if not got or not (set(got) - set(ref)):
                         break
-                    time.sleep(4)  # wolno: przy szybkich zapytaniach Platinumlist włącza kolejkę ochronną (queue.platinumlist.net) – nie obchodzimy jej
+                    time.sleep(15)  # wolno: przy szybkich zapytaniach Platinumlist włącza kolejkę ochronną (queue.platinumlist.net) – nie obchodzimy jej
                     ref.update({k: v for k, v in got.items() if k not in ref})
                 for href, nm in ref.items():
                     if PL_NOT_EVENT.search(nm):  # 30.11: nie po adresie – każdy adres ma „event-tickets”
