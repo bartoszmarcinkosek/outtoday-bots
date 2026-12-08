@@ -24,6 +24,7 @@ const DISABLED = new Set([
   'ladies_night-3', 'ladies_night-6', 'ladies_night-7', 'ladies_night-9', 'ladies_night-40', 'ladies_night-50', 'ladies_night-51', 'ladies_night-52',
   // 8.12 przegląd słabych zdjęć (Bartosz: „obejrzyj porządnie”): tramwaj zamiast galerii, ucięty kadłub łodzi, plaża zamiast wioski
   'lm_p_alserkal_avenue-3', 'lm_p_zayed_national_museum-2', 'lm_heritage_village_ad-3', 'lm_heritage_village_ad-6',
+  'lm_p_al_bateen_beach-2', 'lm_p_al_qasba-2', 'lm_p_masdar_park-1', 'lm_p_abra_creek-5', 'talk-50',  // prześwietlony zachód; krzywy kadr z krzesłami; puste niebo
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
@@ -712,7 +713,7 @@ const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_ki
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
@@ -1016,6 +1017,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
     if (item.place?.is_indoor === false && INDOOR_KEYS.has(k)) return false;
   }
   const re = chosen ? undefined : ONLY_IF.get(n);  // chosen: plik wybrany ręcznie dla tego rodzaju miejsca (PLACE_TYPE)
+  // 8.12 przegląd: wystawy w galeriach Alserkal dostawały ulicę z markizami albo kawiarnię z lampkami – wystawa ma pokazywać galerię
+  if (n.startsWith('lm_p_alserkal_avenue') && item.kind === 'event' && !/market|food|cafe|café|restaurant|dinner|brunch|lunch|coffee|cinema|film|screening|music|concert|night/i.test(text)) return false;
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
   if (MOUNTAIN_FILES.has(n) && !MOUNTAIN_CITIES.has(item.city) && !/khor ?fakkan|kalba|dibba|hatta|masfout|manama|hajar/i.test(text)) return false;
@@ -1518,7 +1521,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/pearls kingdom/i, ['waterpark-1']],
   // 1.12: obrazy w kolejce Canvy (pojawią się same po wygenerowaniu; do tego czasu ikonka)
   [/chaos karts/i, ['karting_indoor-1']],
-  [/aqua bounce/i, ['aquapark_sea-1']],
+  [/aqua bounce/i, ['watersports-2']],  // 8.12: aquapark_sea-1 ma w tle Dubai Marina, a Aqua Bounce jest w Adżmanie
   [/ajman stud/i, ['horse_stable-1']],
   [/funtastico|quest for adventure/i, ['kids_indoor-1']],
   [/al waraa lake|al hefaiyah lake/i, ['mountain_lake-1']],
@@ -1774,7 +1777,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['7edfb67b-cfda-4ca4-9589-51317356ee6c', ['football_skills-1']],  // Manchester City Challenge
   ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['flowerfarm-1']],  // UAE Flower Farm (RAK)
   ['cc900674-70b0-471f-a795-16487ce64709', ['safari-1']],  // Sharjah Safari – bez panoramy miasta (zoo-1 ma wieżowce)
-  ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['bungee-1']],  // Bungee at Yas Bay – skok nad mariną
+  ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['lm_yas-3']],  // Bungee at Yas Bay – 8.12: bungee-1 to Dubai Marina z wieżami (nie Abu Zabi); do czasu prawdziwego zdjęcia widok Yas
   ['bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf', ['flying-1']],  // ActionFlight RAK – lot mikrolotem nad wydmami i górami
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
@@ -1899,7 +1902,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['affd0f8e-28a0-4a78-b5e9-ee097d9aafbd', ['happy_hour-2']],  // Sundown Splash Al Maya – drinki na plaży (30.11 – karty z ikonką)
   ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['happy_hour-5']],  // Moules Frites Belgian Beer Cafe – pub z piwem (30.11 – karty z ikonką)
   ['f6fbf9a8-a938-4e70-b6f4-0442193358ef', ['happy_hour-4']],  // Spritz & Sips Laguna Beach – spritz nad morzem (30.11 – karty z ikonką)
-  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-50']],  // tester 5.12: talk-2 niedostępne → dostawał robienie świec (workshop-51)
+  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-1']],  // 8.12: talk-50 wyłączone (Alpy na ekranie)  // tester 5.12: talk-2 niedostępne → dostawał robienie świec (workshop-51)
   // było: ['talk-2']  // Masterclass Mivan Makia – wykład (30.11 – karty z ikonką)
   ['813cb08f-c2d3-4b6c-ac29-5ebbf0ff4094', ['painting-1']],  // Paper Collage Workshop – pracownia plastyczna (30.11 – karty z ikonką)
   ['d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1', ['talk-2']],  // Night School Jameel – wykład (30.11 – karty z ikonką)
@@ -2001,6 +2004,31 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['954fd533-7bdf-4da7-bea8-432637062f02', ['day_pass_dubai-3']],  // Sheraton JBR day pass: basen z wieżami JBR/Marina
   ['119f033a-8a91-4b2e-815c-2c12ae2256c0', ['dinner-50']],  // NYE Pearl Garden, Fairmont Ajman: kolacja przy plaży (bez panoramy miasta)
   ['74cbf1d9-1a3f-425b-9bb3-43b5aec65e09', ['xmas-70']],  // Gingerbread Cottage (Sofitel The Palm): piernikowy domek w lobby
+  ['ab0b7d47-151e-4bda-8ee5-bb47b51ce47f', ['lm_p_alserkal_avenue-1']],  // miejsce Alserkal Avenue: ulica z galeriami zamiast kawiarni
+  ['d1014fc1-12fc-4f5b-96bb-6820697ce23d', ['books-2']],  // Kefi Books, Board Games & Coffee: książki i kawa zamiast kolejki górskiej
+  ['2b89e75e-e98a-4fbb-b97d-f9b99230d650', ['beaches-4']],  // Mirfa Public Beach: płaska plaża zamiast górskiej drogi (wadi)
+  ['1b69373d-beb0-41c2-bd1f-8c74cd5a877b', ['market-60']],  // Masafi Friday Market: stragan z owocami zamiast nocnej ulicy z jedzeniem
+  ['930ea6bb-af37-4547-80db-3aad6e87b305', ['immersive-1']],  // Christmas at Arte Museum: sala z projekcjami zamiast białej galerii z rzeźbą
+  ['da0f07b0-3505-4579-a487-3fcb4b398eb9', ['droneshow-1']],  // DSF Light Show JBR: drony nad plażą zamiast plaży w dzień
+  ['b72273cf-59fa-4a9f-8a18-95e8f6a8e40c', ['xmas-70']],  // Gingerbread Decorating for Kids: piernikowy domek zamiast jarmarku
+  ['865dca14-64d2-4db2-8768-dd364247caa2', ['lm_grand_mosque-14']],  // Moon light show w Wielkim Meczecie: sam meczet z basenem (nie mamy nocnego zdjęcia) zamiast białej galerii
+  ['ee161460-39ce-45e5-93e7-37153be385d1', ['xmas-70']],  // Gingerbread House Christmas Fun (Al Ain): piernikowy domek
+  ['aa1a26b0-f5a1-4c72-bd7e-e7bf84f751b3', ['diving-80']],  // Deep Dive Dubai: nurkowanie zamiast ścianki wspinaczkowej
+  ['d3b712b6-1cdd-46f2-af20-8b12e1d18959', ['beaches-5']],  // Al Bateen Beach: plaża z panoramą Abu Zabi zamiast prześwietlonego zachodu
+  ['124e0e93-622f-4591-8d14-7061174c6fc8', ['parks-64']],  // Masdar Park: park z żaglami cienia zamiast pustego nieba z małym budynkiem
+  ['b7f07333-9556-4c05-8fc6-47acf13ef1bb', ['beaches-5']],  // Al Bateen Ladies Beach: jw. (prześwietlony zachód wyłączony)
+  ['bd4b1ae8-7916-4e1c-9164-5332e8cc60ee', ['lm_p_al_qasba-1']],  // Al Qasba: kanał z diabelskim młynem zamiast krzywego kadru z krzesłami
+  ['833210a7-de38-4f17-95fd-8ecdee747585', ['creek_boulevard-60']],  // Marsa Ajman: promenada nad wodą z restauracjami zamiast pustego chodnika
+  ['e7830f2b-65d3-482f-b7cc-062f90da3c4f', ['lm_p_dubai_aquarium_underwater_zo-2']],  // Dubai Aquarium: ostre zdjęcie akwarium zamiast rozmazanego
+  ['7f4ff6b3-df04-441e-9b41-7517bf797f5e', ['lm_p_emirates_park_zoo-2']],  // Emirates Park Zoo (Abu Zabi): prawdziwe zdjęcie zamiast safari z panoramą Dubaju
+  ['669abeb1-02b9-4e8a-bd14-31374f125189', ['mosque-1']],  // Bin Sultan Mosque (Masfout): mały tradycyjny meczet zamiast sali muzeum
+  ['af6a20cd-bb08-432f-ae0e-9ade4bc49454', ['lm_p_abra_creek-31']],  // Abra Creek Crossing: abra z flagą zamiast samego nieba
+  ['238dbcb9-2fe8-4ce9-b3b7-f6b91fc83f63', ['oasis-1']],  // Al Qattara Oasis: gaj palmowy z falajem zamiast ciemnego dziedzińca centrum sztuki
+  ['e3517d5c-8215-4490-9fc7-73d9984dc83d', ['lm_p_hatta-2']],  // Hatta Wadi Hub: góry Hatta zamiast wybrzeża (w Hatta nie ma morza)
+  ['7d51caef-5faf-4bfe-8954-b1e8cd72a1ce', ['mosque-1']],  // Aamnah Bint Ahmad Al Ghurair Mosque: meczet zamiast kolejki górskiej
+  ['a5261d9b-0b12-48cf-9085-15dea6660e89', ['lm_p_mleiha_national_park-3']],  // Fossil Rock (park Mleiha): skalny grzbiet zamiast górskiej drogi
+  ['f45115f5-0a58-4ec3-a77f-9bc6f096139e', ['fort-3']],  // Fili Fort: fort zamiast sali muzeum
+  ['265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab', ['classes-2']],  // Free Arabic Classes: grupa przy stole zamiast wykładu z Alpami na ekranie
   ['46f389a7-1ca9-4df4-9045-f3229723e998', ['ropes-1']],  // Sky Adventures
   ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-30']],  // Souk Madinat Jumeirah (Julka)
   ['0c0480c5-ae1e-47d0-bd34-415ebf271778', ['lm_p_manar_mall_promenade-31']],  // Restaurant Village – prawdziwa promenada Manar Mall (Julka)
