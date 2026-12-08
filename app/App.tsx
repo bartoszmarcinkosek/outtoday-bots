@@ -45,6 +45,7 @@ type Tab = 'today' | 'events' | 'places' | 'deals';
 type ListTab = Exclude<Tab, 'today'>;
 type InOut = 'all' | 'in' | 'out';
 
+const TAB_IDLE = '#B8C2D9'; // 8.12 wariant B: nieaktywne ikonki i podpisy paska
 const TABS: { key: Tab; label: string; icon: React.ComponentProps<typeof Ionicons>['name'] }[] = [
   { key: 'today', label: 'Discover', icon: 'compass-outline' },
   { key: 'events', label: 'Events', icon: 'calendar-outline' },
@@ -1007,7 +1008,7 @@ function Main({ fresh }: { fresh: boolean }) {
             return (
               <Pressable key={k} style={styles.tabBtn} onPress={() => { setShowFavs(true); count('tab', 'favs', city); }} accessibilityLabel="Favourites">
                 <View style={styles.tabPill}>
-                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={24} color={favs.length ? '#FF8FA3' : colors.text} />
+                  <Ionicons name={favs.length ? 'heart' : 'heart-outline'} size={22} color={favs.length ? '#FF8FA3' : TAB_IDLE} />
                 </View>
                 <Text style={styles.tabText}>Favourites</Text>
               </Pressable>
@@ -1023,10 +1024,11 @@ function Main({ fresh }: { fresh: boolean }) {
               if (tab === t.key) { offsets.current[tab] = 0; listRef.current?.scrollToOffset({ offset: 0, animated: true }); setBars(true); return; }
               setTab(t.key); setView('list'); count('tab', t.key, city); }}>
               {/* aktywna zakładka wyraźnie: pełna ikonka na kolorowym tle + kreska u góry (sugestia testerki Karoliny 27.11, słabszy wzrok) */}
-              <View style={styles.tabPill}>
-                <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={24} color={tab === t.key ? colors.primary : colors.text} />
+              {/* 8.12 (Bartosz, wariant B): aktywna = wypełniona ikonka na jasnoniebieskiej pigułce (Material 3 / Apple HIG), nieaktywne stonowane */}
+              <View style={[styles.tabPill, tab === t.key && styles.tabPillOn]}>
+                <Ionicons name={(tab === t.key ? t.icon.replace(/-outline$/, '') : t.icon) as typeof t.icon} size={22} color={tab === t.key ? colors.bg : TAB_IDLE} />
               </View>
-              <Text style={[styles.tabText, tab === t.key && { color: colors.primary, fontWeight: '800' }]}>{t.label}</Text>
+              <Text style={[styles.tabText, tab === t.key && styles.tabTextOn]}>{t.label}</Text>
             </Pressable>
           );
         })}
@@ -1636,9 +1638,11 @@ const styles = StyleSheet.create({
   tabBar: { flexDirection: 'row', alignItems: 'center', backgroundColor: 'rgba(30,40,70,0.72)', borderRadius: 34, borderWidth: 1, borderColor: 'rgba(255,255,255,0.10)', paddingHorizontal: 6, paddingVertical: 6,
     shadowColor: '#000', shadowOpacity: 0.35, shadowRadius: 16, shadowOffset: { width: 0, height: 6 }, elevation: 12 },
   tabBtn: { flex: 1, alignItems: 'center', justifyContent: 'center', paddingVertical: 6, borderRadius: 26 },
-  tabBtnOn: { backgroundColor: 'rgba(255,255,255,0.10)' },
-  tabPill: { alignItems: 'center', justifyContent: 'center', height: 28 },
-  tabText: { color: colors.text, fontSize: 11, marginTop: 3, fontWeight: '600' },
+  tabBtnOn: {},
+  tabPill: { alignItems: 'center', justifyContent: 'center', height: 28, minWidth: 52, borderRadius: 14 },
+  tabPillOn: { backgroundColor: colors.outline },
+  tabText: { color: TAB_IDLE, fontSize: 11, marginTop: 3, fontWeight: '600' },
+  tabTextOn: { color: '#FFFFFF', fontWeight: '800' },
   homeBtn: { width: 50, height: 50, borderRadius: 25, alignItems: 'center', justifyContent: 'center', backgroundColor: colors.bg, borderWidth: 2, borderColor: 'rgba(255,255,255,0.15)' },
   homeBtnOn: { borderColor: colors.outline, borderWidth: 2.5 },
   favBadge: { position: 'absolute', top: -2, right: 2, minWidth: 18, height: 18, borderRadius: 9, paddingHorizontal: 4, backgroundColor: '#FF8FA3', alignItems: 'center', justifyContent: 'center' },
