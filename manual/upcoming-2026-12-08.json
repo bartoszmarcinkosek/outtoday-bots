@@ -1,0 +1,16 @@
+{
+ "note": "8.12.2026 (wtorek): pełna kontrola (CHECK) + kontrola 30 dni (80 wydarzeń, strony biletów/organizatorów). Duplikaty: Minsoo Sohn 12.12 (4 karty → zostaje Recital Series z abudhabifestival.ae), ADNOC Abu Dhabi Marathon 12.12 (karta z IG), Hekayat Soutain 26.12 (karta z Platinumlist; zostaje Etihad Arena, start 21:00 wg Platinumlist, drzwi 20:00 wg Etihad Arena), RUBY 31.12 (karta z IG bez godziny; zostaje karta z ceną i godziną). Tamaas Festival: strona biletów podaje 29.01.2027 (karta miała 22.05.2027). Hour of the Frost (Rixos The Palm) wyprzedane.",
+ "reject_event_ids": [
+  "a32a99b3-d1dd-4f1a-8629-604e213526c2",
+  "cc0b94c5-a0bf-4448-a262-898c6b35c81d",
+  "a6547eb3-af24-4690-8f14-f510e183700b",
+  "b9b3757b-f350-4c28-9352-89a9ec376cdc",
+  "439c07c5-da73-4041-a415-1029b594238f",
+  "020bb9f9-e904-4570-bcb1-f624c3f3e2cf"
+ ],
+ "update_event_ids": [
+  {"id": "e635c2e9-f1e5-4da0-a740-e1faf1cc509e", "set": {"start_time": "21:00"}},
+  {"id": "f1dc1093-1a99-41be-8453-e055cb542028", "set": {"start_date": "2027-01-29", "end_date": "2027-01-29"}},
+  {"id": "eb61c118-42a8-42e3-90ef-5619d068a6bc", "set": {"price_text": "Sold out – from AED 1,500"}}
+ ]
+}
