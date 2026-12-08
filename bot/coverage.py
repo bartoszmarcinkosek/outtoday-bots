@@ -13,6 +13,7 @@ Zasada: lista braków to TYLKO podpowiedź – miejsce/wydarzenie dodajemy dopie
 from __future__ import annotations
 import argparse, collections, datetime as dt, difflib, os, re, sys
 from urllib.parse import urlparse
+import time
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R  # noqa: E402
 
@@ -45,8 +46,12 @@ NOT_PLACE = re.compile(r"hotel|resort|restaurant|cafe|spa\b|-spa|spa-|mall|cinem
 
 PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
             ("Abu Dhabi", "https://abu-dhabi.platinumlist.net/event/list?page={}"),
-            ("Sharjah", "https://sharjah.platinumlist.net/event/list?page={}"),
-            ("Ras Al Khaimah", "https://ras-al-khaimah.platinumlist.net/event/list?page={}")]
+            ("Sharjah", "https://sharjah.platinumlist.net/event/list?page={}")]
+# 8.12: ras-al-khaimah.platinumlist.net przekierowuje na america.platinumlist.net (0 wydarzeń) – usunięte.
+# 8.12 (Bartosz „tak”): inni sprzedawcy biletów – tylko podpowiedź, karta powstaje ze strony wydarzenia u sprzedawcy
+# (city = domyślne; board_events bierze miasto ze strony). Listy bez stronicowania – czytamy stronę główną/listę.
+TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),]
+# 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
@@ -89,6 +94,9 @@ def collect(br, url: str, pat: str) -> dict[str, str]:
         p = br.fetch(url)
     except Exception as e:  # noqa: BLE001
         print(f"CX|{url}|{type(e).__name__}")
+        return out
+    if "queue." in (p.get("final_url") or ""):
+        print(f"CX|{url}|kolejka ochronna sprzedawcy – pomijam (bez obchodzenia)")
         return out
     for text, href in p.get("links") or []:
         href = (href or "").split("#")[0].split("?")[0]
@@ -156,12 +164,15 @@ def main() -> int:
                                     "or": f"(end_date.gte.{since},and(end_date.is.null,start_date.gte.{since}))", "limit": "20000"})
             known = {(e.get("official_url") or "").split("?")[0].rstrip("/").lower() for e in evs}
             per = collections.defaultdict(lambda: [0, 0])
-            for city, tpl in PL_LISTS:
+            for i, (city, tpl) in enumerate(PL_LISTS):
+                if i:
+                    time.sleep(90)  # przerwa między miastami (kolejka ochronna Platinumlist)
                 ref = {}
-                for page in range(1, 6):
+                for page in range(1, 26):  # 8.12: do końca listy (Dubaj ok. 6–9 stron); strona za końcem wraca do 1. – stop, gdy nic nowego
                     got = collect(br, tpl.format(page), PL_ITEM.pattern)
-                    if not got:
+                    if not got or not (set(got) - set(ref)):
                         break
+                    time.sleep(15)  # wolno: przy szybkich zapytaniach Platinumlist włącza kolejkę ochronną (queue.platinumlist.net) – nie obchodzimy jej
                     ref.update({k: v for k, v in got.items() if k not in ref})
                 for href, nm in ref.items():
                     if PL_NOT_EVENT.search(nm):  # 30.11: nie po adresie – każdy adres ma „event-tickets”
@@ -172,6 +183,18 @@ def main() -> int:
                     per[city][1] += have
                     if not have:
                         missing.append(("event", city, nm, href))
+            for city, url, pat in TICKET_LISTS:
+                got = collect(br, url, pat)
+                n = h = 0
+                for href, nm in got.items():
+                    if PL_NOT_EVENT.search(nm):
+                        continue
+                    have = href.split("?")[0].rstrip("/").lower() in known or any(similar(nm, e["title"]) for e in evs)
+                    n += 1
+                    h += have
+                    if not have:
+                        missing.append(("event", city, nm, href))
+                lines.append(f"events ({urlparse(url).netloc}) | {url} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
             for city, (n, h) in sorted(per.items()):
                 lines.append(f"events (Platinumlist) | {city} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
     for l in lines:

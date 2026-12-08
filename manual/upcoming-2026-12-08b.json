@@ -1,0 +1,4 @@
+{
+ "note": "8.12.2026: z pełnej bramki jakości (diag_qa_all) – jedyny prawdziwy FAIL na zatwierdzonej przyszłej pozycji: zakupowe targi biżuterii (Jewels of Emirates – Abu Dhabi, ADNEC, 11.2027; zasada 5.12). Pozostałe FAIL (duplikaty, „|” w tytule, promocje, wydarzenia za granicą) dotyczą pozycji już wstrzymanych (pending) przez bramkę.",
+ "reject_event_ids": ["dd20472b-c1c1-4f34-be92-d3b95c8349d7"]
+}

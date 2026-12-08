@@ -1,0 +1,63 @@
+name: Event hints (press -> organiser pages)
+
+on:
+  schedule:
+    - cron: "37 23 * * 0,3"   # niedziela i środa 03:37 Dubaj (zgoda Bartosza 8.12: ok. 1,3 USD za przebieg, ~10 USD/mies.)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Próba: nic nie zapisuje"
+        type: boolean
+        default: false
+      limit:
+        description: "Ile nowych podpowiedzi sprawdzić u organizatora"
+        type: string
+        default: "25"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Instalacja
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Pamięć odrzuconych podpowiedzi
+        uses: actions/cache@v4
+        with:
+          path: hints_memory.json
+          key: event-hints-memory-${{ github.run_id }}
+          restore-keys: event-hints-memory-
+      - name: Podpowiedzi
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          ALLOW_SEARCH: "1"   # zgoda Bartosza 7–8.12: 2x w tygodniu, ok. 1,3 USD za przebieg; przegląd opłacalności koniec stycznia
+          IN_DRY: ${{ inputs.dry_run }}
+          IN_LIMIT: ${{ inputs.limit || '25' }}
+        run: |
+          ARGS=(--limit "$IN_LIMIT")
+          if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python bot/event_hints.py "${ARGS[@]}"
+      - name: Bramka jakości – lista nowych pozycji do sprawdzenia (QA after bots)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-gate-${{ github.job }}-${{ strategy.job-index }}
+          path: qa_gate.jsonl
+          if-no-files-found: ignore
+          retention-days: 3

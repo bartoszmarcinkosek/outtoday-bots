@@ -741,3 +741,20 @@ lm_p_gold_souk-30 | witryna sklepu złotniczego ze złotymi naszyjnikami (Gold S
 day_pass-52 | basen hotelowy z leżakami i kabanami, goście się opalają
 desert_reserve-60 | oryks i gazele w rezerwacie pustynnym pod drzewem ghaf, wydmy
 coastal_park-60 | promenada nadmorska z trawnikiem i palmami, biegacze, rodzina na trawie
+ragas-60 | taniec klasyczny indyjski (bharatanatyam) na scenie z muzykami, tło ze złotymi lotosami, publiczność siedzi na podłodze
+dance_ladies-60 | zajęcia tańca w sali z lustrami, same kobiety w czarnych strojach, część w hidżabach
+family-1 | rodzina (rodzice, dwoje dzieci) puszcza latawiec na trawie w parku z palmami
+lm_p_hindi_lane-30 | kryty pasaż suku z belami tkanin i dywanów, skuter, bez ludzi z przodu
+lm_p_manar_mall_promenade-31 | promenada przed centrum handlowym z palmami i białymi huśtawkami, dzień, bez ludzi
+parks-63 | park z palmami i trawnikiem o zachodzie słońca, ławka, ścieżka, ludzie na pikniku w tle
+brunch-61 | brunch przy basenie wśród palm w dzień: stół z daniami i sokami, kobieta i dwaj mężczyźni (nie dla pań)
+day_pass-50 | plaża z białymi parasolami i leżakami nad turkusowym morzem, kilka osób (kobieta, mężczyzna w kapeluszu)
+night_out-52 | taras lounge nocą z paleniskiem i sofami, para, panorama wieżowców (tylko miasta z wieżowcami)
+night_out-40 | taras na dachu nocą z girlandą żarówek, grupa przyjaciół (kobiety i mężczyźni) z koktajlami, panorama wieżowców
+dinner-50 | romantyczny stolik na piasku przy morzu o zachodzie, latarenki ze świecami, bez ludzi
+roast-51 | niedzielny roast na drewnianym stole: pieczeń, pieczone ziemniaki, warzywa, sos, piwo, ręce gości
+breakfast-33 | dwie kawy latte (w tym matcha) na stoliku na promenadzie nad morzem, palmy, okulary
+brunch-50 | brunch przy basenie: prosecco, croissanty, wędliny, owoce, kobiety i mężczyzna
+brunch-64 | hotelowy bufet z owocami morza (ostrygi, kraby), kucharz, goście z kieliszkami, sala z żyrandolami
+dinner-32 | falafel z warzywami i sosem tahini na talerzu (kuchnia arabska)
+happy_hour-50 | pub sportowy: przyjaciele z piwem i skrzydełkami cieszą się przed ekranami z meczem

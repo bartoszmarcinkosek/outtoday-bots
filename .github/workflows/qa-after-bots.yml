@@ -8,6 +8,7 @@ on:
   workflow_run:
     workflows:
       - "Events bot"
+      - "Event hints (press -> organiser pages)"
       - "Hotel offers (all UAE)"
       - "Instagram (official accounts -> pending events)"
       - "Newsletters (Gmail -> deals)"

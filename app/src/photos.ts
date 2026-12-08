@@ -467,6 +467,10 @@ const RULES: [RegExp, string][] = [
   [/(christmas|xmas|festive) tree lighting|tree lighting (ceremony|celebration)/i, 'xmas'],  // zapalanie choinki w klubie golfowym → golfista (tester A 1.12)
   // tradycyjne występy emirackie (harbiya, ayyala, dabke, yowla, tanoura) to nie para salsy ani scena z laserami (tester A 29.11) – ikonka do czasu zdjęcia
   [/harbiya|ayy?ala|dabke|tanoura|tannoura|yowla|razfa|folklor|folk (dance|troupe|performance)|traditional (dance|performance|band)|heritage (dance|performance)/i, 'folklore'],
+  // festiwale wiosek emirackich (Emirates Villages Festivals: Al Rams, Al Shuwaib) dostawały scenę EDM z laserami i fajerwerkami (tester A 8.12)
+  [/emirates villages? festival/i, 'folklore'],
+  // warsztat wieńców świątecznych (Wreath & Sip) dostawał rysowanie w galerii (tester A 8.12)
+  [/\bwreaths?\b/i, 'wreath'],
   // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
   [/dressage/i, 'dressage'],  // ujeżdżenie ≠ skoki przez przeszkody (Fujairah International Dressage – tester A 30.11; ikonka do zdjęcia 411)
   [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|\bcsi(y|yh|j|u\d*|ch|am|p)\d?\*?(?=[\s*-]|$)|\bcsi[a-z0-9]*-a\b/i, 'showjumping'],  // 1.12: też CSIYH1*, CSIJ-A, CSIU25-A, CSICh-A (Al Forsan, ADEC)
@@ -736,6 +740,12 @@ const ONLY_IF = new Map<string, RegExp>([
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
   // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
   ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
+  // tester A 8.12: mężczyźni na zdjęciu przy ofercie tylko dla pań (Ladies' Brunch w Majdolin dostawał brunch-61 z dwoma mężczyznami)
+  ['brunch-61', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['brunch-64', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['night_out-40', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['night_out-52', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
+  ['day_pass-50', /^(?![\s\S]*\b(ladies|women'?s?|girls)\b)/i],
   ['market-80', /flea|vintage|pre-?loved|second.?hand|car ?boot|antique|thrift|book/i],
   ['books-80', /book ?fair|book festival|literature festival|reading festival|bookends|house of wisdom|book market|book sale/i],
   ['xmas-60', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
@@ -1365,7 +1375,7 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['cropfarm']],  // UAE Flower Farm
   ['b906d314-29d1-4c92-9fb9-207ed16d003b', ['fort']],  // Umm Al Quwain Fort and Museum
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['skydive']],  // Yas SkyDive Arena
-  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays
+  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner-3']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays – owoce morza; pula 'dinner' dawała dinner-6 (Florencja, wyłączone) – tester A 8.12
   ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['food']],  // c.taste · Filipino Night
   ['ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3', ['dinner']],  // The Blacksmith Bar & Eatery Business Bay · Got the Schnitz
   ['25040f74-214b-4087-9f4f-e9441d7709a6', ['night_out']],  // Bâoli Dubai · House of Baoli Sunday
@@ -1968,7 +1978,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['795fab6d-a63d-43a5-9e5c-f302b98b995a', ['naturekids-1']],  // Nature Tots at Terra Garden
   ['0c71dd8e-fe23-4cf5-900b-6271a65b3440', ['food-50']],  // Sole DXB Food Festival
   ['798b0580-90a9-41d7-86d3-4be29401cd24', ['xmas-2']],  // Winter Wonderland by Al Barari
-  ['8af288df-a1ca-4cf2-b02f-7a5913ad63b6', ['jazz-1']],  // Latin Jazz
+  ['8af288df-a1ca-4cf2-b02f-7a5913ad63b6', ['dance_ladies-60']],  // Latin Jazz – zajęcia tańca latynoskiego tylko dla pań, nie saksofonista w klubie (tester A 8.12; było jazz-1, regres z 2.12)
   ['d5177548-c7b1-4d7b-940e-03655b79cbc3', ['sportscreen-80']],  // Fury vs Joshua Live Screening
   ['3c0a7119-7cf1-4d63-9637-43f81b254ba6', ['folklore-1']],  // Emirates Villages Festivals: Qidfa
   ['2b00c7b3-d20e-4574-9361-9076394139a9', ['concert-50']],  // Tamaas Festival

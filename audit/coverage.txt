@@ -1,5 +1,21 @@
 # Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze
 
+## 2026-12-08
+events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 13 | mamy 8 | 62%
+events (www.district.ae) | https://www.district.ae/ | wzorzec 0 | mamy 0 | 0%
+events (www.district.ae) | https://www.district.ae/events | wzorzec 0 | mamy 0 | 0%
+events (www.ticketmaster.ae) | https://www.ticketmaster.ae/ | wzorzec 0 | mamy 0 | 0%
+events (www.ticketmaster.ae) | https://www.ticketmaster.ae/discover/concerts | wzorzec 0 | mamy 0 | 0%
+events (Platinumlist) | Dubai | wzorzec 264 | mamy 233 | 88%
+
+## 2026-12-08
+events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 13 | mamy 3 | 23%
+events (www.district.ae) | https://www.district.ae/ | wzorzec 0 | mamy 0 | 0%
+events (www.district.ae) | https://www.district.ae/events | wzorzec 0 | mamy 0 | 0%
+events (www.ticketmaster.ae) | https://www.ticketmaster.ae/ | wzorzec 0 | mamy 0 | 0%
+events (www.ticketmaster.ae) | https://www.ticketmaster.ae/discover/concerts | wzorzec 0 | mamy 0 | 0%
+events (Platinumlist) | Abu Dhabi | wzorzec 81 | mamy 67 | 83%
+
 ## 2026-12-07
 places | Abu Dhabi | wzorzec 25 | mamy 21 | 84%
 places | Ajman | wzorzec 23 | mamy 22 | 96%
