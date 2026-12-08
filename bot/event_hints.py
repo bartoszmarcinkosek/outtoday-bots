@@ -22,11 +22,16 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(__file__))
+from urllib.parse import urlparse  # noqa: E402
 import run as R  # noqa: E402
 import verify as V  # noqa: E402
 
 NEWS = ["thenationalnews.com", "gulfnews.com", "khaleejtimes.com", "whatson.ae", "timeoutdubai.com",
         "timeoutabudhabi.com", "visitdubai.com", "visitabudhabi.ae", "lovin.co", "timeoutsharjah.com"]
+# 8.12 (Bartosz): gdy organizator jeszcze nie opublikował strony, wpis z rzetelnej prasy wchodzi od razu,
+# bez linku (prasa nigdy nie jest linkiem), a bot przy każdym przebiegu dopytuje organizatora i uzupełnia dane.
+PRESS_TRUSTED = ("thenationalnews.com", "gulfnews.com", "khaleejtimes.com", "wam.ae", "sharjah24.ae", "visitdubai.com", "visitabudhabi.ae")
+PRESS_MARK = "UAE press – organiser page not yet published"
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 
@@ -43,6 +48,9 @@ HINT_TOOL = {
             "city": {"type": "string", "enum": R.CITIES},
             "category": {"type": "string", "enum": R.EVENT_CATEGORIES},
             "organiser": {"type": "string", "description": "Venue, hotel or organiser that runs it, if stated"},
+            "source_url": {"type": "string", "description": "URL of the news article that states the date"},
+            "price_text": {"type": "string", "description": "Price as the article states it, e.g. 'Free entry' or 'From AED 95'; empty if not stated"},
+            "summary": {"type": "string", "description": "1-2 neutral sentences in your own words: what it is and what visitors can do. No hype, no source mentions."},
         }, "required": ["title", "start_date", "venue", "city", "category"]}}},
         "required": ["events"],
     },
@@ -52,7 +60,7 @@ RULES = (
     "festivals, family shows, big sports events and races, markets, exhibitions, workshops and classes. "
     "Skip: business conferences and trade shows, deals that run every week, restaurant openings, things outside the UAE, "
     "and anything that has already happened. Use the exact date from the article; skip items without a clear date. "
-    "Never invent. At most 40 events."
+    "Give the article URL in source_url, and the price only if the article states it. Never invent. At most 40 events."
 )
 
 
@@ -136,6 +144,42 @@ def date_on_page(d: dt.date, page_norm: str) -> bool:
     return any(p in page_norm for p in pats)
 
 
+def press_add(h, d, br, db, events, report, dry) -> bool:
+    """Wpis z rzetelnej prasy, gdy organizator jeszcze milczy: artykuł z PRESS_TRUSTED, data i nazwa na stronie artykułu,
+    konkretne miejsce. Bez linku, z dopiskiem w opisie; bot uzupełnia dane, gdy organizator opublikuje (część A)."""
+    src = (h.get("source_url") or "").strip()
+    host = urlparse(src).netloc.lower()
+    if not src or not any(host.endswith(t) for t in PRESS_TRUSTED):
+        return False
+    if not (h.get("venue") or "").strip() or re.search(r"various|multiple|across|several|tbc|tba", h["venue"], re.I):
+        return False
+    if not R.robots_allows(src)[0]:
+        return False
+    try:
+        page = br.fetch(src)
+    except Exception:
+        return False
+    pn = R.norm(page.get("text") or "")
+    toks = [t for t in R._tokens(h["title"]) if len(t) > 3]
+    if not date_on_page(d, pn) or (toks and sum(t in pn for t in toks) < max(1, len(toks) // 2)):
+        report.append((h, "prasa – artykuł nie potwierdza daty/nazwy", src))
+        return False
+    desc = (h.get("summary") or "").strip()
+    desc = (desc + " " if desc else "") + "Details are from press reports; check with the organiser before you go."
+    out = {"title": h["title"], "category": h["category"], "start_date": h["start_date"], "end_date": h.get("end_date") or None,
+           "venue": h["venue"], "city": h["city"], "price_text": (h.get("price_text") or "").strip() or None,
+           "description": desc, "status": "approved",
+           "source_name": f"{PRESS_MARK} ({host.replace('www.', '')})"}
+    if re.search(r"\bfree\b", out.get("price_text") or "", re.I):
+        out["is_free"] = True
+    out = {k: v for k, v in out.items() if v not in (None, [], "")}
+    if not dry:
+        db.insert("events", out)
+        events.append(out)
+    report.append((h, "dodane z prasy (bez linku; bot uzupełni u organizatora)", src))
+    return True
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=25, help="ile nowych podpowiedzi sprawdzić u organizatora")
@@ -179,12 +223,43 @@ def main() -> int:
     print(f"Nowe podpowiedzi: {len(todo)}; sprawdzam {min(len(todo), args.limit)}")
 
     with R.Browser() as br:
+        # A) wpisy dodane wcześniej z prasy: czy organizator już opublikował szczegóły? (najwyżej 10 na przebieg)
+        pend = db.get("events", {"select": "id,title,venue,city,start_date,end_date,start_time,price_text",
+                                 "status": "eq.approved", "source_name": f"like.*{PRESS_MARK}*",
+                                 "start_date": f"gte.{today.isoformat()}", "order": "start_date", "limit": "10"})
+        for ev in pend:
+            row = {k: ev.get(k) for k in ("title", "venue", "city", "start_date", "end_date")}
+            url, why = V.find_official_url(client, "events", row, usage)
+            if not url or not R.robots_allows(url)[0]:
+                report.append((ev, "z prasy – organizator nadal bez strony", why or url))
+                continue
+            try:
+                page = br.fetch(url)
+            except Exception as e:
+                report.append((ev, f"z prasy – błąd strony {type(e).__name__}", url))
+                continue
+            pn = R.norm(page["text"])
+            facts = V.check_facts(V.ask_facts(client, "events", row, page["text"], url, usage), pn, "events", row)
+            if not facts.get("found") or not date_on_page(parse_date(ev["start_date"]), pn):
+                report.append((ev, "z prasy – strona organizatora jeszcze nie potwierdza", url))
+                continue
+            upd = {"official_url": page.get("final_url") or url, "source_name": "OutToday (organiser page; first reported by UAE press)"}
+            for f in ("start_time", "price_text"):
+                if facts.get(f) and not ev.get(f):
+                    upd[f] = facts[f]
+            if not args.dry_run:
+                db.update("events", {"id": ev["id"]}, upd)
+            report.append((ev, "z prasy – UZUPEŁNIONE u organizatora: " + ", ".join(k for k in upd if k != "source_name"), url))
+
         for h in todo[: args.limit]:
             d = parse_date(h["start_date"])
             row = {"title": h["title"], "venue": h["venue"], "city": h["city"], "start_date": h["start_date"],
                    "end_date": h.get("end_date") or None}
             url, why = V.find_official_url(client, "events", row, usage)
             if not url:
+                if press_add(h, d, br, db, events, report, args.dry_run):
+                    added += 1
+                    continue
                 report.append((h, "brak strony organizatora", why))
                 memory[h["_key"]] = today.isoformat()
                 continue
@@ -201,6 +276,9 @@ def main() -> int:
             page_norm = R.norm(page["text"])
             raw = V.ask_facts(client, "events", row, page["text"], url, usage)
             facts = V.check_facts(raw, page_norm, "events", row)
+            if (not facts.get("found") or not date_on_page(d, page_norm)) and press_add(h, d, br, db, events, report, args.dry_run):
+                added += 1
+                continue
             if not facts.get("found"):
                 report.append((h, "strona organizatora nie potwierdza", url))
                 memory[h["_key"]] = today.isoformat()

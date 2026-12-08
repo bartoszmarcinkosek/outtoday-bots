@@ -1,0 +1,13 @@
+{
+ "note": "8.12 (Bartosz: wpisywać z prasy, gdy organizator jeszcze nie opublikował; bot event_hints uzupełnia u organizatora). Bez linku – prasa nigdy nie jest linkiem.",
+ "events": [
+  {"title": "E88 Market", "category": "market", "start_date": "2026-12-17", "end_date": "2026-12-31", "start_time": "17:00",
+   "venue": "Almas Hall parking, Al Jawaher Reception & Convention Centre", "city": "Sharjah", "price_text": "Free entry", "is_free": true, "kid_friendly": true,
+   "description": "Outdoor winter market with local businesses, food trucks, workshops and family entertainment. Open 5pm–11pm Monday to Wednesday and 5pm–midnight Thursday to Sunday. Details are from press reports; check with the organiser before you go.",
+   "status": "approved", "source_name": "UAE press – organiser page not yet published (khaleejtimes.com, sharjah24.ae)"},
+  {"title": "Winter District", "category": "market", "start_date": "2026-12-12", "end_date": "2026-12-27",
+   "venue": "Jumeirah Emirates Towers (next to the Museum of the Future)", "city": "Dubai", "price_text": "Free entry", "is_free": true, "kid_friendly": true,
+   "description": "Festive Christmas market with a giant tree, twinkling lights and stalls of locally made gifts and seasonal treats. Details are from press reports; check with the organiser before you go.",
+   "status": "approved", "source_name": "UAE press – organiser page not yet published (khaleejtimes.com)"}
+ ]
+}
