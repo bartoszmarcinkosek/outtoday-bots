@@ -126,3 +126,5 @@
 2026-12-08 | event | d8c223c7-68d8-4d91-8feb-d4386b4b82f1 | Spoons of the Season | got workshop-80 | AI: A design studio meeting, not a cooking class or kitchen setting.
 2026-12-08 | event | e27c0562-9040-4afc-89ff-c745d775f2a2 | Champions League Matchday Screenings | got cinema_indoor-1 | AI: Shows a cinema, not a British pub with football matchday atmosphere.
 2026-12-08 | event | ed81afd1-f7be-4107-9acd-15a824ed5b43 | Al Ain FC vs Hatta FC | got football-1 | AI: Night picture for a 16:45 afternoon match.
+2026-12-08 | event | 3e0d21ad-7f8a-462b-b044-b6893093f5bb | Christmas Party at Gogo Village | got xmas-60 | AI: Night market with adults drinking; card is a morning children's party with workshops and a Santa meet.
+2026-12-08 | event | c9ee70d9-cef2-4abe-9003-965b39c19437 | The World's Most Beautiful Voices: The Madrigal Singers Live in Concer | got concert-6 | AI: A standing electronic rave crowd does not match a seated choral madrigal concert in an auditorium.

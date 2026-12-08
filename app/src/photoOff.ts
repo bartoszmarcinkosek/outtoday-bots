@@ -155,4 +155,6 @@ export const PHOTO_OFF = new Set<string>([
   'd8c223c7-68d8-4d91-8feb-d4386b4b82f1', // Spoons of the Season – AI 2026-12-08: A design studio meeting, not a cooking class or kitchen setting. (było workshop-80)
   'e27c0562-9040-4afc-89ff-c745d775f2a2', // Champions League Matchday Screenings – AI 2026-12-08: Shows a cinema, not a British pub with football matchday atmosphere. (było cinema_indoor-1)
   'ed81afd1-f7be-4107-9acd-15a824ed5b43', // Al Ain FC vs Hatta FC – AI 2026-12-08: Night picture for a 16:45 afternoon match. (było football-1)
+  '3e0d21ad-7f8a-462b-b044-b6893093f5bb', // Christmas Party at Gogo Village – AI 2026-12-08: Night market with adults drinking; card is a morning children's party with workshops and a Santa meet. (było xmas-60)
+  'c9ee70d9-cef2-4abe-9003-965b39c19437', // The World's Most Beautiful Voices: The Madrigal Singers Live in Concer – AI 2026-12-08: A standing electronic rave crowd does not match a seated choral madrigal concert in an auditorium. (było concert-6)
 ]);
