@@ -22,6 +22,8 @@ const DISABLED = new Set([
   'lm_p_hindi_lane-31', 'lm_p_spice_souk-31',
   // 7.12 Bartosz: zasada skromnego ubioru – odkryte ramiona/plecy, sukienki na ramiączkach
   'ladies_night-3', 'ladies_night-6', 'ladies_night-7', 'ladies_night-9', 'ladies_night-40', 'ladies_night-50', 'ladies_night-51', 'ladies_night-52',
+  // 8.12 przegląd słabych zdjęć (Bartosz: „obejrzyj porządnie”): tramwaj zamiast galerii, ucięty kadłub łodzi, plaża zamiast wioski
+  'lm_p_alserkal_avenue-3', 'lm_p_zayed_national_museum-2', 'lm_heritage_village_ad-3', 'lm_heritage_village_ad-6',
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
@@ -1987,6 +1989,18 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e74526fc-ae5c-4906-9166-486ce528d0eb', ['lm_yas-3']],  // Central Yas Bay
   ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-63']],  // Dolphin Park
   ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['ragas-60']],  // Hindu Temple Dubai – do czasu prawdziwego zdjęcia świątyni
+  // 8.12 słabe zdjęcia z kontroli AI – zamienniki obejrzane w powiększeniu
+  ['6dc0f4f6-5cf5-4c2e-922e-27d1576c9134', ['exhibition-53']],  // Yusuf – Line As Witness (1x1 Art Gallery): biała galeria zamiast tramwaju
+  ['f755dc52-9e71-4131-9d62-5746f4a13656', ['exhibition-40']],  // The Worlds We Carry (Firetti Contemporary): galeria z obrazami
+  ['8aa7b28a-869c-4bf4-b6cf-55292c39e289', ['lm_heritage_village_ad-2']],  // Abu Dhabi Heritage Village: budynek wioski (Aga)
+  ['f89c0c60-0d82-4889-9f66-fc043c0c2d4e', ['parks-51']],  // Al Majaz Waterfront: park nad laguną z fontanną (brak dobrego prawdziwego zdjęcia)
+  ['3255e4c8-0042-424d-aa27-69c0a1edc839', ['cactus-1']],  // Cactus Farm Asimah: szklarnia z kaktusami (obraz rodzaju miejsca, Unsplash)
+  ['167cf99d-32e9-4fa1-bc9e-b913061697ad', ['lm_p_al_hamra_golf-1']],  // RAK Seniors Open: prawdziwe pole Al Hamra zamiast wydm
+  ['ebc51592-6ade-4f33-a706-5f2233836883', ['lm_p_zayed_national_museum-1']],  // Tracks Through Time (ZNM): cała łódź w muzeum
+  ['ee6c2f55-bda1-4164-b3e8-c62f34587789', ['lm_p_zayed_national_museum-1']],
+  ['954fd533-7bdf-4da7-bea8-432637062f02', ['day_pass_dubai-3']],  // Sheraton JBR day pass: basen z wieżami JBR/Marina
+  ['119f033a-8a91-4b2e-815c-2c12ae2256c0', ['dinner-50']],  // NYE Pearl Garden, Fairmont Ajman: kolacja przy plaży (bez panoramy miasta)
+  ['74cbf1d9-1a3f-425b-9bb3-43b5aec65e09', ['xmas-70']],  // Gingerbread Cottage (Sofitel The Palm): piernikowy domek w lobby
   ['46f389a7-1ca9-4df4-9045-f3229723e998', ['ropes-1']],  // Sky Adventures
   ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-30']],  // Souk Madinat Jumeirah (Julka)
   ['0c0480c5-ae1e-47d0-bd34-415ebf271778', ['lm_p_manar_mall_promenade-31']],  // Restaurant Village – prawdziwa promenada Manar Mall (Julka)
