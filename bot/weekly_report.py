@@ -79,7 +79,7 @@ def gh_runs():
 def main():
     data = {}
     for name, n in (("diag_gaps", 6000), ("diag_source_found", 5000), ("diag_stats", 5000), ("diag_search0", 2500),
-                    ("sanity", 3000), ("diag_costs", 2500), ("diag_retention", 2000), ("diag_balance", 2500)):
+                    ("sanity", 3000), ("diag_costs", 2500), ("diag_retention", 2000), ("diag_balance", 2500), ("diag_today", 800)):
         data[name] = run(f"python3 bot/{name}.py", n)
     data["manual_7d"] = week_counts()
     data["audit"] = audit_counts()

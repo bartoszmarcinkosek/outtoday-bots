@@ -1472,6 +1472,176 @@
    ],
    "trusted": true,
    "note": "dodane 7.12.2026 (cotygodniowy przegląd)"
+  },
+  {
+   "id": "meetup_dubai_social",
+   "name": "Meetup Dubai – social activities",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/social-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_hobbies",
+   "name": "Meetup Dubai – sports and hobbies",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/sports-and-hobbies/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_outdoor",
+   "name": "Meetup Dubai – outdoor activities",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/outdoor-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_fitness",
+   "name": "Meetup Dubai – health and wellbeing",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/health-and-wellbeing/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_arts",
+   "name": "Meetup Dubai – art and culture",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/art-and-culture/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_dance",
+   "name": "Meetup Dubai – dancing",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/dancing/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_games",
+   "name": "Meetup Dubai – games",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/games/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_music",
+   "name": "Meetup Dubai – music",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/music/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_dubai_community",
+   "name": "Meetup Dubai – community and environment",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--dubai/community-and-environment/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_sharjah_social",
+   "name": "Meetup Sharjah – social activities",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--sharjah/social-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_sharjah_hobbies",
+   "name": "Meetup Sharjah – sports and hobbies",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--sharjah/sports-and-hobbies/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_sharjah_outdoor",
+   "name": "Meetup Sharjah – outdoor activities",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--sharjah/outdoor-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_sharjah_fitness",
+   "name": "Meetup Sharjah – health and wellbeing",
+   "city": "Sharjah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--sharjah/health-and-wellbeing/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_rasalkhaimah_social",
+   "name": "Meetup Ras Al Khaimah – social activities",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--ras-al-khaimah/social-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_rasalkhaimah_hobbies",
+   "name": "Meetup Ras Al Khaimah – sports and hobbies",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--ras-al-khaimah/sports-and-hobbies/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_rasalkhaimah_outdoor",
+   "name": "Meetup Ras Al Khaimah – outdoor activities",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--ras-al-khaimah/outdoor-activities/"
+   ],
+   "trusted": false
+  },
+  {
+   "id": "meetup_rasalkhaimah_fitness",
+   "name": "Meetup Ras Al Khaimah – health and wellbeing",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/"
+   ],
+   "trusted": false
   }
  ]
 }
