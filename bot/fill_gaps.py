@@ -14,7 +14,7 @@ DRY = bool(os.environ.get("DRY"))
 ev = db.get("events", {"select": "id,title,venue,city,start_date,end_date,start_time,price_text,is_free,official_url,url,gaps",
                        "status": "eq.approved", "and": f"(start_date.gte.{FROM},start_date.lte.{TO})", "limit": "5000"})
 need = lambda e: (not e.get("start_time")) or (not e.get("price_text") and not e.get("is_free"))
-todo = [e for e in ev if need(e) and (e.get("official_url") or e.get("url"))]
+todo = [e for e in ev if need(e) and (e.get("official_url") or e.get("url")) and "instagram.com" not in (e.get("official_url") or e.get("url") or "")]  # 8.12: Instagram wymaga logowania – pomijamy
 print(f"L|eventy {FROM}..{TO}: {len(ev)}, z brakami: {len([e for e in ev if need(e)])}, z linkiem: {len(todo)}")
 if DRY:
     for e in todo:
