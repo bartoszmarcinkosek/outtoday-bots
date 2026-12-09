@@ -69,7 +69,7 @@ jobs:
       - if: always()
         run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/popular.json audit/cards_today.txt audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
+          git add data/popular.json audit/cards_today.txt audit/quality_trend.txt audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
           F=$(grep -oE "SV\|FILE\|.*" /tmp/sv.log 2>/dev/null | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
