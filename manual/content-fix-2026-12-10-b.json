@@ -1,0 +1,40 @@
+{
+ "note": "10.12 03:07 (część F2): opisy z faktów ze stron organizatorów; zdjęty duplikat Laughter Factory 11.12 (ta sama data i skład co karta z Platinumlist).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "84f4817b-c2ae-46b8-ba57-7fdbd76bde96",
+   "set": {
+    "description": "A workshop with Dazed MENA's deputy editor Sarra Alayyan and art director Daoud Tabibzada on how a magazine takes shape, from pitching ideas and commissioning images to layout and print. For ages 16 and over, in English; materials are provided."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bff73b73-f38f-4c5b-bad4-080c5ad6f309",
+   "set": {
+    "description": "Stand-up comedian Gaurav Gupta, a dentist by profession, returns to Dubai with new jokes and crowd work at Sheikh Rashid Auditorium. The show is in Hindi and for ages 14 and over."
+   }
+  },
+  {
+   "table": "events",
+   "id": "420aed48-f84d-445d-b5de-0a5f914844bd",
+   "set": {
+    "description": "Indoor flea market on the first floor of Festival Plaza, near the food court above LuLu. Stalls sell only second-hand items and handcrafts."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c64f2bb8-af44-45db-8553-5b1b89b574a8",
+   "set": {
+    "description": "ILT20 cricket at Zayed Cricket Stadium: MI Emirates face Dubai Capitals, two sides whose earlier meetings include a final."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c2b86a08-c501-41c9-9883-6580a148bfd1",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
