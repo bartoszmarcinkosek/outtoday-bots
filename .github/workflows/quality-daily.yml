@@ -84,6 +84,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: '[ "$(TZ=Asia/Dubai date +%w)" = "6" ] && gh workflow run deal-check.yml --ref main || true'
+      - name: Skrót skrzynki OutToday (Bartosz 9.12)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run inbox-digest.yml --ref main || true
       - name: Zapas dla spóźnionych cronów (event-hints, coverage – nd i śr)
         if: always()
         env:
