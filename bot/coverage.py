@@ -50,7 +50,11 @@ PL_LISTS = [("Dubai", "https://dubai.platinumlist.net/event/list?page={}"),
 # 8.12: ras-al-khaimah.platinumlist.net przekierowuje na america.platinumlist.net (0 wydarzeń) – usunięte.
 # 8.12 (Bartosz „tak”): inni sprzedawcy biletów – tylko podpowiedź, karta powstaje ze strony wydarzenia u sprzedawcy
 # (city = domyślne; board_events bierze miasto ze strony). Listy bez stronicowania – czytamy stronę główną/listę.
-TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),]
+TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets\.com/uae/eventdetails/\d+/[a-z0-9-]+/?$"),
+                # 9.12.2026 (Bartosz: „więcej sprzedawców biletów”): Fever (Dubaj, Abu Zabi) i Platinumlist RAK – test diag_ticketlists: 124 / 81 / 7 linków
+                ("Dubai", "https://feverup.com/en/dubai", r"feverup\.com/m/\d+/?$"),
+                ("Abu Dhabi", "https://feverup.com/en/abu-dhabi", r"feverup\.com/m/\d+/?$"),
+                ("Ras Al Khaimah", "https://rak.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$")]
 # 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).

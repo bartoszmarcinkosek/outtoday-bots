@@ -639,6 +639,114 @@
    "trusted": true,
    "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
    "default_venue": "Danat Al Ain Resort"
+  },
+  {
+   "id": "wo_the_palm_greens_bar_restaurant_aesgc_al_ain",
+   "name": "The Palm Greens Bar & Restaurant (AESGC)",
+   "city": "Al Ain",
+   "single_venue": true,
+   "urls": [
+    "https://www.aesgc.com/dining-events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "The Palm Greens Bar & Restaurant (AESGC)"
+  },
+  {
+   "id": "wo_al_bateen_ladies_club_by_matcha_abu_dhabi",
+   "name": "Al Bateen Ladies Club by Matcha",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.matcha-albateen.ae/classes/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Al Bateen Ladies Club by Matcha"
+  },
+  {
+   "id": "wo_barbossa_abu_dhabi",
+   "name": "Barbossa",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://barbossa.ae/events-promotions/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Barbossa"
+  },
+  {
+   "id": "wo_caf_del_mar_beach_club_abu_dhabi_abu_dhabi",
+   "name": "Café del Mar Beach Club Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://cafedelmarabudhabi.com/weekly-offers/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Café del Mar Beach Club Abu Dhabi"
+  },
+  {
+   "id": "wo_nuri_grill_bar_abu_dhabi",
+   "name": "Nuri Grill & Bar",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://nurigrillbar.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Nuri Grill & Bar"
+  },
+  {
+   "id": "wo_yas_acres_golf_country_club_abu_dhabi",
+   "name": "Yas Acres Golf & Country Club",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.viyagolf.com/yasacres/promotions/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Yas Acres Golf & Country Club"
+  },
+  {
+   "id": "wo_bab_al_nojoum_hudayriyat_villas_abu_dhabi",
+   "name": "Bab Al Nojoum Hudayriyat Villas",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.babalnojoum.com/en/dining/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bab Al Nojoum Hudayriyat Villas"
+  },
+  {
+   "id": "wo_erth_abu_dhabi_hotel_abu_dhabi",
+   "name": "ERTH Abu Dhabi Hotel",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://erth.ae/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "ERTH Abu Dhabi Hotel"
+  },
+  {
+   "id": "wo_jumeirah_saadiyat_island_abu_dhabi",
+   "name": "Jumeirah Saadiyat Island",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/abu-dhabi/jumeirah-saadiyat-island/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Saadiyat Island"
   }
  ]
 }

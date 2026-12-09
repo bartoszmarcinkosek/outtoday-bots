@@ -1642,6 +1642,654 @@
     "https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/"
    ],
    "trusted": false
+  },
+  {
+   "id": "wo_mcgettigan_s_ajman_ajman",
+   "name": "McGettigan's Ajman",
+   "city": "Ajman",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/ajman/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McGettigan's Ajman"
+  },
+  {
+   "id": "wo_dusit_ajman_resort_villas_ajman",
+   "name": "Dusit Ajman Resort & Villas",
+   "city": "Ajman",
+   "single_venue": true,
+   "urls": [
+    "https://www.dusit.com/dusithotel-ajman/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Dusit Ajman Resort & Villas"
+  },
+  {
+   "id": "wo_fujairah_adventure_park_fujairah",
+   "name": "Fujairah Adventure Park",
+   "city": "Fujairah",
+   "single_venue": true,
+   "urls": [
+    "https://fujairahadventurepark.ae/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Fujairah Adventure Park"
+  },
+  {
+   "id": "wo_mcgettigan_s_fujairah_fujairah",
+   "name": "McGettigan's Fujairah",
+   "city": "Fujairah",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/fujairah/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McGettigan's Fujairah"
+  },
+  {
+   "id": "wo_mirage_bab_al_bahr_beach_resort_hotel_fujairah",
+   "name": "Mirage Bab Al Bahr Beach Resort & Hotel",
+   "city": "Fujairah",
+   "single_venue": true,
+   "urls": [
+    "https://www.miragebabalbahr.com/entertainment"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Mirage Bab Al Bahr Beach Resort & Hotel"
+  },
+  {
+   "id": "wo_bar_du_port_beach_ras_al_khaimah",
+   "name": "Bar du Port Beach",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://bdpbeachrak.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bar du Port Beach"
+  },
+  {
+   "id": "wo_tower_links_golf_club_ras_al_khaimah",
+   "name": "Tower Links Golf Club",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://towerlinks.ae/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Tower Links Golf Club"
+  },
+  {
+   "id": "wo_paper_fig_sharjah",
+   "name": "Paper Fig",
+   "city": "Sharjah",
+   "single_venue": true,
+   "urls": [
+    "https://www.paperfig.ae/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Paper Fig"
+  },
+  {
+   "id": "wo_sharjah_wanderers_sports_club_sharjah",
+   "name": "Sharjah Wanderers Sports Club",
+   "city": "Sharjah",
+   "single_venue": true,
+   "urls": [
+    "https://www.sharjahwandererssc.com/upcoming-events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Sharjah Wanderers Sports Club"
+  },
+  {
+   "id": "wo_taier_al_monal_sharjah",
+   "name": "Taier Al Monal",
+   "city": "Sharjah",
+   "single_venue": true,
+   "urls": [
+    "https://www.monalrestaurantuae.com/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Taier Al Monal"
+  },
+  {
+   "id": "wo_nejoum_al_emarate_hotel_sharjah",
+   "name": "Nejoum Al Emarate Hotel",
+   "city": "Sharjah",
+   "single_venue": true,
+   "urls": [
+    "https://nejoumalemarate.ae/dinning-events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Nejoum Al Emarate Hotel"
+  },
+  {
+   "id": "wo_261_bar_restaurant_the_els_club_dubai",
+   "name": "261 Bar & Restaurant (The Els Club)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.elsclubdubai.com/events_promotions/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "261 Bar & Restaurant (The Els Club)"
+  },
+  {
+   "id": "wo_atelier_m_pier_7_dubai_marina_dubai",
+   "name": "Atelier M (Pier 7, Dubai Marina)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.atelierm.ae/events.php"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Atelier M (Pier 7, Dubai Marina)"
+  },
+  {
+   "id": "wo_boca_dubai",
+   "name": "BOCA",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://boca.ae/promotions/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "BOCA"
+  },
+  {
+   "id": "wo_bar_du_port_dubai",
+   "name": "Bar Du Port",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://barduportdubai.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bar Du Port"
+  },
+  {
+   "id": "wo_be_beach_dubai_dubai",
+   "name": "Be Beach Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.bebeachdxb.com/dubai-dj-club-happenings"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Be Beach Dubai"
+  },
+  {
+   "id": "wo_bedrock_pier_7_dubai_marina_dubai",
+   "name": "Bedrock (Pier 7, Dubai Marina)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://bedrockdxb.ae/live-music/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bedrock (Pier 7, Dubai Marina)"
+  },
+  {
+   "id": "wo_bohemia_beach_club_dubai",
+   "name": "Bohemia Beach Club",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.bohemiadubai.com/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bohemia Beach Club"
+  },
+  {
+   "id": "wo_b_oli_dubai_dubai",
+   "name": "Bâoli Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://baoli-restaurant.com/calendar-events-baoli-restautant-dubai.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Bâoli Dubai"
+  },
+  {
+   "id": "wo_clap_dubai",
+   "name": "CLAP",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://claprestaurant.com/dubai/whats-on/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "CLAP"
+  },
+  {
+   "id": "wo_cargo_pier_7_dubai_marina_dubai",
+   "name": "Cargo (Pier 7, Dubai Marina)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://cargo-dubai.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Cargo (Pier 7, Dubai Marina)"
+  },
+  {
+   "id": "wo_cove_beach_dubai",
+   "name": "Cove Beach",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.covebeach.com/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Cove Beach"
+  },
+  {
+   "id": "wo_dubai_creek_golf_yacht_club_dubai",
+   "name": "Dubai Creek Golf & Yacht Club",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://dubaicreekresort.com/about/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Dubai Creek Golf & Yacht Club"
+  },
+  {
+   "id": "wo_gitano_dubai",
+   "name": "Gitano",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.gitano.com/happenings"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Gitano"
+  },
+  {
+   "id": "wo_hutong_dubai_dubai",
+   "name": "Hutong Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.hutong-dubai.com/happenings/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Hutong Dubai"
+  },
+  {
+   "id": "wo_iris_dubai_dubai",
+   "name": "Iris Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://irisharbour.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Iris Dubai"
+  },
+  {
+   "id": "wo_mcg_s_by_mcgettigan_s_al_barsha_dubai",
+   "name": "McG's by McGettigan's Al Barsha",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/mcgs-barsha/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McG's by McGettigan's Al Barsha"
+  },
+  {
+   "id": "wo_mcg_s_by_mcgettigan_s_deira_dubai",
+   "name": "McG's by McGettigan's Deira",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/deira-dubai/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McG's by McGettigan's Deira"
+  },
+  {
+   "id": "wo_mcgettigan_s_irish_pub_souk_madinat_jumeirah_dubai",
+   "name": "McGettigan's Irish Pub - Souk Madinat Jumeirah",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/souk-madinat-jumeirah-dubai/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McGettigan's Irish Pub - Souk Madinat Jumeirah"
+  },
+  {
+   "id": "wo_mcgettigan_s_irish_pub_dubai_production_city_dubai",
+   "name": "McGettigan's Irish Pub Dubai Production City",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.mcgettigans.com/jlt-dubai/whats-on.html"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "McGettigan's Irish Pub Dubai Production City"
+  },
+  {
+   "id": "wo_mezzanine_bar_kitchen_souk_madinat_jumeirah_dubai",
+   "name": "Mezzanine Bar & Kitchen (Souk Madinat Jumeirah)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.soukmadinatjumeirah.ae/en/whats-on"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Mezzanine Bar & Kitchen (Souk Madinat Jumeirah)"
+  },
+  {
+   "id": "wo_nikki_beach_dubai_dubai",
+   "name": "Nikki Beach Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://nikkibeach.com/dubai/happenings/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Nikki Beach Dubai"
+  },
+  {
+   "id": "wo_roka_business_bay_dubai",
+   "name": "ROKA Business Bay",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.rokarestaurant.com/en/roka-business-bay-dubai/whats-on"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "ROKA Business Bay"
+  },
+  {
+   "id": "wo_revelry_dxb_dubai_hills_estate_dubai",
+   "name": "Revelry DXB - Dubai Hills Estate",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://revelrydxb.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Revelry DXB - Dubai Hills Estate"
+  },
+  {
+   "id": "wo_sole_mio_beach_club_dubai",
+   "name": "Sole Mio Beach Club",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://solemio.ae/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Sole Mio Beach Club"
+  },
+  {
+   "id": "wo_super_22_indian_restaurant_and_sports_bar_dubai",
+   "name": "Super 22 Indian Restaurant and Sports Bar",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://bcceventsdxb.com/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Super 22 Indian Restaurant and Sports Bar"
+  },
+  {
+   "id": "wo_surf_club_dubai_dubai",
+   "name": "Surf Club Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.surfclubdubai.com/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Surf Club Dubai"
+  },
+  {
+   "id": "wo_the_black_sheep_british_gastropub_dubai",
+   "name": "The Black Sheep British Gastropub",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.theblacksheepdubai.com/whats-on"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "The Black Sheep British Gastropub"
+  },
+  {
+   "id": "wo_the_guild_dubai",
+   "name": "The Guild",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.theguilddubai.com/whatson"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "The Guild"
+  },
+  {
+   "id": "wo_asiana_hotel_dubai",
+   "name": "Asiana Hotel",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://asianahospitality.com/hotels/asiana-hotel/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Asiana Hotel"
+  },
+  {
+   "id": "wo_dubai_marine_beach_resort_spa_dubai",
+   "name": "Dubai Marine Beach Resort & Spa",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.dxbmarine.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Dubai Marine Beach Resort & Spa"
+  },
+  {
+   "id": "wo_elite_byblos_hotel_dubai",
+   "name": "Elite Byblos Hotel",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://elitebybloshotel.com/offers-events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Elite Byblos Hotel"
+  },
+  {
+   "id": "wo_jumeirah_al_naseem_dubai",
+   "name": "Jumeirah Al Naseem",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-naseem/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Al Naseem"
+  },
+  {
+   "id": "wo_jumeirah_al_qasr_dubai",
+   "name": "Jumeirah Al Qasr",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-qasr/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Al Qasr"
+  },
+  {
+   "id": "wo_jumeirah_beach_hotel_dubai",
+   "name": "Jumeirah Beach Hotel",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-beach-hotel/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Beach Hotel"
+  },
+  {
+   "id": "wo_jumeirah_burj_al_arab_dubai",
+   "name": "Jumeirah Burj Al Arab",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-burj-al-arab/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Burj Al Arab"
+  },
+  {
+   "id": "wo_jumeirah_dar_al_masyaf_dubai",
+   "name": "Jumeirah Dar Al Masyaf",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-dar-al-masyaf/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Dar Al Masyaf"
+  },
+  {
+   "id": "wo_jumeirah_emirates_towers_dubai",
+   "name": "Jumeirah Emirates Towers",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-emirates-towers/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Emirates Towers"
+  },
+  {
+   "id": "wo_jumeirah_mina_al_salam_dubai",
+   "name": "Jumeirah Mina Al Salam",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-mina-al-salam/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Mina Al Salam"
+  },
+  {
+   "id": "wo_jumeirah_zabeel_saray_dubai",
+   "name": "Jumeirah Zabeel Saray",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.jumeirah.com/en/stay/dubai/jumeirah-zabeel-saray/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Jumeirah Zabeel Saray"
+  },
+  {
+   "id": "wo_mama_shelter_dubai_dubai",
+   "name": "Mama Shelter Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://mamashelter.com/dubai/calendar/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Mama Shelter Dubai"
+  },
+  {
+   "id": "wo_palazzo_versace_dubai_dubai",
+   "name": "Palazzo Versace Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.palazzoversace.ae/calendar"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Palazzo Versace Dubai"
+  },
+  {
+   "id": "wo_th8_palm_dubai_beach_resort_vignette_collection_by",
+   "name": "Th8 Palm Dubai Beach Resort, Vignette Collection by IHG",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://th8palmdubai.com/en/hotel/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "Th8 Palm Dubai Beach Resort, Vignette Collection by IHG"
+  },
+  {
+   "id": "wo_xva_art_hotel_dubai",
+   "name": "XVA Art Hotel",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.xvahotel.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
+   "default_venue": "XVA Art Hotel"
   }
  ]
 }
