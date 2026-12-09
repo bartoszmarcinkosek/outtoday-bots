@@ -67,3 +67,19 @@ jobs:
           git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
           F=$(grep -oE "SV\|FILE\|.*" /tmp/sv.log 2>/dev/null | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
+      - name: Zapas dla spóźnionych cronów (event-hints, coverage – nd i śr)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 9.12: cron GitHuba nie odpalił event-hints w nocy; Cloudflare uruchamia quality-daily punktualnie, więc stąd
+          # startujemy boty nd/śr (czas Dubaju), jeśli nie ruszyły w ostatnich 20 h.
+          DOW=$(TZ=Asia/Dubai date +%w)
+          if [ "$DOW" = "0" ] || [ "$DOW" = "3" ]; then
+            for W in event-hints.yml coverage.yml; do
+              LAST=$(gh run list -w $W -L1 --json createdAt -q '.[0].createdAt' 2>/dev/null || true)
+              if [ -z "$LAST" ] || [ $(( $(date +%s) - $(date -d "$LAST" +%s) )) -gt 72000 ]; then
+                echo "start $W"; gh workflow run $W || true
+              fi
+            done
+          fi
