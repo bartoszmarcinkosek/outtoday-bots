@@ -1,13 +1,16 @@
+import { ZONE_ANCHORS } from './zone_anchors.gen';
+
 // Rejony miasta. Rejon rozpoznajemy po słowach w nazwie miejsca i w polu "area".
 // Kolejność ma znaczenie: pierwsze dopasowanie wygrywa.
 export type Zone = { city: string; key: string; label: string; match: string[] };
 
 // Rejony każdego miasta. Rejon rozpoznajemy po słowach w nazwie miejsca i w polu "area",
 // ale tylko wśród rejonów miasta danej pozycji (np. "Corniche" jest i w Abu Dhabi, i w Ajmanie).
-// Kolejność ma znaczenie: pierwsze dopasowanie wygrywa.
+// Kolejność ma znaczenie: pierwsze dopasowanie wygrywa. „Jumeirah” jest w Dubaju na końcu, bo to słowo
+// występuje też w nazwach z innych dzielnic (Jumeirah Village, Jumeirah Golf Estates, hotele przy JBR).
 export const ZONES: Zone[] = [
-  { city: 'Al Ain', key: 'alain', label: 'Al Ain', match: ['al ain', 'jebel haf', 'mubazzarah', 'qattara', 'al jimi'] },
-  { city: 'Abu Dhabi', key: 'dhafra', label: 'Al Dhafra', match: ['dhafra', 'liwa', 'mirfa', 'marfa', 'dalma island', 'madinat zayed city'] },
+  { city: 'Al Ain', key: 'alain', label: 'Al Ain', match: ['al ain', 'jebel haf', 'mubazzarah', 'qattara', 'al jimi', 'hazza bin zayed'] },
+  { city: 'Abu Dhabi', key: 'dhafra', label: 'Al Dhafra', match: ['dhafra', 'liwa', 'mirfa', 'marfa', 'dalma island', 'madinat zayed city', 'sir bani yas', 'desert islands'] },
   { city: 'Abu Dhabi', key: 'saadiyat', label: 'Saadiyat Island', match: ['saadiyat', 'louvre', 'mamsha', 'guggenheim', 'nyu abu dhabi', 'zayed national museum', 'natural history museum'] },
   { city: 'Abu Dhabi', key: 'yas', label: 'Yas Island', match: ['yas ', 'yas,', 'etihad arena', 'etihad park', 'etihad live', 'ferrari world', 'warner bros', 'the wb', 'seaworld'] },
   { city: 'Abu Dhabi', key: 'hudayriyat', label: 'Hudayriyat', match: ['hudayriyat', 'hudayriat', 'bab al nojoum'] },
@@ -15,35 +18,42 @@ export const ZONES: Zone[] = [
   { city: 'Abu Dhabi', key: 'reem', label: 'Reem Island', match: ['reem'] },
   { city: 'Abu Dhabi', key: 'mina', label: 'Mina Zayed', match: ['mina', 'miza', 'zayed port', '421'] },
   { city: 'Abu Dhabi', key: 'maqta', label: 'Khor Al Maqta', match: ['wahat al karama', 'park rotana', 'maqta', 'qaryat al beri', 'atlon', 'bab al bahr', 'rabdan', 'al qana', 'grand canal', 'grand mosque', 'erth'] },
+  { city: 'Abu Dhabi', key: 'bateen', label: 'Al Bateen', match: ['bateen', 'al gurm'] },
   { city: 'Abu Dhabi', key: 'corniche', label: 'Corniche', match: ['grand hyatt', 'sheraton abu dhabi', 'corniche', 'etihad towers', 'emirates palace', 'ras al akhdar', 'marina mall', 'al marina', 'nation towers', 'khubairah'] },
-  { city: 'Abu Dhabi', key: 'bateen', label: 'Al Bateen', match: ['bateen'] },
   { city: 'Abu Dhabi', key: 'downtown', label: 'Downtown', match: ['le meridien', 'cristal hotel', 'dusit thani', 'mohammed bin zayed stadium', 'al hosn', 'cultural foundation', 'al danah', 'markaziya', 'zahiyah', 'khalidiya', 'khalidiyah', 'trade cent', 'wtc', 'hamdan', 'al manhal', 'al wahda', 'mushrif', 'umm al emarat', 'al nahyan', 'rawdah', 'al zahiyah'] },
   { city: 'Abu Dhabi', key: 'adnec', label: 'ADNEC & Capital', match: ['adnec', 'capital gate', 'capital centre', 'zayed sports city'] },
-  { city: 'Abu Dhabi', key: 'mainland', label: 'Mainland & Suburbs', match: ['zayed cricket stadium', 'al ghazal', 'mussafah', 'musaffah', 'masdar', 'khalifa city', 'al raha', 'al forsan', 'wathba', 'jubail', 'baniyas', 'al bahia', 'mangrove', 'khalifa park'] },
+  { city: 'Abu Dhabi', key: 'mainland', label: 'Mainland & Suburbs', match: ['zayed cricket stadium', 'al ghazal', 'mussafah', 'musaffah', 'masdar', 'khalifa city', 'al raha', 'al forsan', 'wathba', 'jubail', 'baniyas', 'al bahia', 'mangrove', 'khalifa park', 'al falah', 'ghantoot'] },
   // Dubai
-  { city: 'Dubai', key: 'dxb_palm', label: 'Palm Jumeirah', match: ['palm jumeirah', 'atlantis', 'the pointe', 'nakheel mall'] },
-  { city: 'Dubai', key: 'dxb_marina', label: 'Dubai Marina & JBR', match: ['dubai marina', 'marina walk', 'jbr', 'the beach', 'bluewaters', 'ain dubai', 'skydive dubai', 'dubai harbour', 'al sufouh', 'media city', 'media one', 'dubai college', 'bla bla'] },
-  { city: 'Dubai', key: 'dxb_downtown', label: 'Downtown & Business Bay', match: ['downtown', 'burj khalifa', 'dubai mall', 'dubai opera', 'souk al bahar', 'business bay', 'difc', 'dubai water canal', 'museum of the future', 'world trade centre', 'sheikh zayed road', 'time out market'] },
-  { city: 'Dubai', key: 'dxb_oldtown', label: 'Deira & Bur Dubai', match: ['deira', 'bur dubai', 'al fahidi', 'al seef', 'gold souk', 'spice souk', 'karama', 'dubai frame', 'zabeel', 'creek park', 'oud metha', 'oud mehta', 'ihs', 'garhoud', 'irish village', 'le meridien dubai hotel', 'theatre by qe2', 'queen elizabeth 2', 'mina rashid', 'port rashid'] },
+  { city: 'Dubai', key: 'dxb_palm', label: 'Palm Jumeirah', match: ['palm jumeirah', 'atlantis', 'the pointe', 'nakheel mall', 'the palm', 'th8 palm'] },
+  { city: 'Dubai', key: 'dxb_marina', label: 'Dubai Marina & JBR', match: ['dubai marina', 'marina walk', 'jbr', 'the beach', 'bluewaters', 'ain dubai', 'skydive dubai', 'dubai harbour', 'al sufouh', 'media city', 'media one', 'dubai college', 'bla bla', 'jumeirah beach residence', 'jumeirah lake', 'sheraton jumeirah beach', 'amwaj rotana', 'sofitel dubai jumeirah beach', 'jumeirah park', 'jumeirah islands', 'bar du port', 'drift beach', 'mina seyahi', 'emirates golf club', 'rixos premium', 'jlt'] },
+  { city: 'Dubai', key: 'dxb_downtown', label: 'Downtown & Business Bay', match: ['downtown', 'burj khalifa', 'dubai mall', 'dubai opera', 'souk al bahar', 'business bay', 'difc', 'dubai water canal', 'museum of the future', 'world trade centre', 'time out market', 'emirates towers', '25hours', 'sls dubai', 'paramount hotel', 'mama shelter', 'fairmont dubai', 'dubai waterfront', 'design district', 'sole dxb'] },
+  { city: 'Dubai', key: 'dxb_oldtown', label: 'Deira & Bur Dubai', match: ['deira', 'bur dubai', 'al fahidi', 'al seef', 'gold souk', 'spice souk', 'karama', 'dubai frame', 'zabeel', 'creek park', 'oud metha', 'oud mehta', 'ihs', 'garhoud', 'irish village', 'le meridien dubai hotel', 'theatre by qe2', 'queen elizabeth 2', 'mina rashid', 'port rashid', 'mamzar', 'mamzer', 'shindagha', 'wafi', 'qe2', 'raffles dubai', 'creek golf', 'al bandar rotana', 'reef mall'] },
   { city: 'Dubai', key: 'dxb_creek', label: 'Creek Harbour & Festival City', match: ['creek harbour', 'festival city', 'ras al khor', 'jaddaf', 'jameel arts', 'culture village', 'festival bay'] },
   { city: 'Dubai', key: 'dxb_quoz', label: 'Al Quoz & Al Barsha', match: ['al quoz', 'alserkal', 'al barsha', 'mall of the emirates', 'ski dubai', 'courtyard playhouse', 'the junction', 'dubai heights academy'] },
-  { city: 'Dubai', key: 'dxb_jumeirah', label: 'Jumeirah & City Walk', match: ['jumeirah', 'la mer', 'kite beach', 'city walk', 'burj al arab', 'madinat jumeirah', 'umm suqeim', 'al wasl road', 'coca-cola arena', 'sunset beach', 'jumeira ', 'jumeira,', 'theatre of digital art', 'toda'] },
-  { city: 'Dubai', key: 'dxb_hills', label: 'Dubai Hills & Al Khail', match: ['dubai hills', 'meydan', 'al khail', 'motor city', 'sports city', 'global village', 'arabian ranches', 'al habtoor polo', 'damac hills'] },
-  { city: 'Dubai', key: 'dxb_south', label: 'Expo City & Dubai South', match: ['expo city', 'al wasl plaza', 'jubilee park', 'terra, ', 'surreal', 'dubai south', 'jebel ali', 'dubai parks', 'legoland', 'motiongate', 'jafza', 'riverland'] },
-  { city: 'Dubai', key: 'dxb_east', label: 'Mirdif & Silicon Oasis', match: ['silicon oasis', 'mirdif', 'mirdiff', 'al warqa', 'international city', 'academic city', 'dragon mart', 'al rashidiya', 'al khawaneej', 'muhaisnah', 'al qusais', 'al nahda'] },
+  { city: 'Dubai', key: 'dxb_hills', label: 'Dubai Hills & Al Khail', match: ['dubai hills', 'meydan', 'al khail', 'motor city', 'sports city', 'global village', 'arabian ranches', 'al habtoor polo', 'damac hills', 'dubai international stadium', 'dubai international cricket', 'dubai autodrome', 'jumeirah village', 'jumeirah golf estates', 'production city', 'studio city', 'nad al sheba', 'town square', 'sustainable city', 'al barari'] },
+  { city: 'Dubai', key: 'dxb_south', label: 'Expo City & Dubai South', match: ['expo city', 'al wasl plaza', 'jubilee park', 'terra, ', 'surreal', 'dubai south', 'jebel ali', 'dubai parks', 'legoland', 'motiongate', 'jafza', 'riverland', 'investments park', 'investment park', 'discovery gardens', 'festival plaza', 'ibn battuta'] },
+  { city: 'Dubai', key: 'dxb_east', label: 'Mirdif & Silicon Oasis', match: ['silicon oasis', 'mirdif', 'mirdiff', 'al warqa', 'international city', 'academic city', 'dragon mart', 'al rashidiya', 'al khawaneej', 'muhaisnah', 'al qusais', 'al nahda', 'safari park', 'mushrif park', 'crocodile park', 'rashid stadium', 'nadd al hamar', 'nad al hamar', 'nad al hammar', 'warsan'] },
+  { city: 'Dubai', key: 'dxb_jumeirah', label: 'Jumeirah & City Walk', match: ['jumeirah', 'la mer', 'kite beach', 'city walk', 'burj al arab', 'madinat jumeirah', 'umm suqeim', 'al wasl road', 'coca-cola arena', 'sunset beach', 'jumeira ', 'jumeira,', 'theatre of digital art', ' toda ', ' toda,', '(toda)', 'j1 beach', 'african queen', 'nikki beach', 'bvlgari', 'dubai marine beach', 'al safa', 'police academy', 'bâoli', 'baoli'] },
   { city: 'Dubai', key: 'dxb_hatta', label: 'Hatta', match: ['hatta'] },
   // Sharjah
-  { city: 'Sharjah', key: 'shj_center', label: 'Al Majaz & Al Qasba', match: ['majaz', 'qasba', 'khalid lagoon', 'al noor island', 'buhaira'] },
+  { city: 'Sharjah', key: 'shj_center', label: 'Al Majaz & Al Qasba', match: ['majaz', 'qasba', 'khalid lagoon', 'al noor island', 'buhaira', 'al khan'] },
   { city: 'Sharjah', key: 'shj_heritage', label: 'Heart of Sharjah', match: ['heart of sharjah', 'heritage area', 'arts area', 'mureijah', 'bait obaid', 'sharjah art foundation', 'al shuwaihean', 'museum of islamic civilization', 'souq al arsah'] },
   { city: 'Sharjah', key: 'shj_aljada', label: 'Aljada & University City', match: ['aljada', 'university city', 'al rahmaniya'] },
-  { city: 'Sharjah', key: 'shj_mleiha', label: 'Mleiha', match: ['mleiha'] },
-  { city: 'Sharjah', key: 'shj_east', label: 'Khor Fakkan & Kalba', match: ['khor fakkan', 'kalba', 'dibba al hisn'] },
+  { city: 'Sharjah', key: 'shj_mleiha', label: 'Mleiha & Central Region', match: ['mleiha', 'dhaid', 'central region', 'al madam', 'almadam', 'batayeh', 'bataeh', 'buhais', 'fili fort', ' fili ', ' fili,', 'badayer', 'maliha'] },
+  { city: 'Sharjah', key: 'shj_east', label: 'Khor Fakkan & Kalba', match: ['khor fakkan', 'khorfakkan', 'kalba', 'dibba al hisn', 'shees'] },
+  // 9.12 (Bartosz): „Other areas” – pozycje, których nie da się przypisać do dzielnicy ani po adresie, ani po pinezce.
+  // Dzięki temu żadna karta nie znika, gdy ktoś filtruje po dzielnicach. Puste 'match': nic nie trafia tu po słowach.
+  { city: 'Abu Dhabi', key: 'auh_other', label: 'Other areas', match: [] },
+  { city: 'Dubai', key: 'dxb_other', label: 'Other areas', match: [] },
+  { city: 'Sharjah', key: 'shj_other', label: 'Other areas', match: [] },
   // Pozostałe emiraty na razie jako jeden rejon każdy
   { city: 'Ajman', key: 'ajm', label: 'Ajman', match: ['ajman'] },
   { city: 'Umm Al Quwain', key: 'uaq', label: 'Umm Al Quwain', match: ['umm al quwain', 'umm al qaiwain'] },
   { city: 'Ras Al Khaimah', key: 'rak', label: 'Ras Al Khaimah', match: ['ras al khaimah', 'jebel jais', 'al marjan', 'al hamra', 'rak'] },
   { city: 'Fujairah', key: 'fuj', label: 'Fujairah', match: ['fujairah', 'dibba', 'al aqah', 'snoopy island', 'masafi'] },
 ];
+
+export const ZONE_CITY: Record<string, string> = Object.fromEntries(ZONES.map((z) => [z.key, z.city]));
 
 export const CITIES = ['Abu Dhabi', 'Al Ain', 'Dubai', 'Sharjah', 'Ajman', 'Umm Al Quwain', 'Ras Al Khaimah', 'Fujairah'];
 
@@ -73,21 +83,76 @@ function normalizeCity(raw: string | null | undefined): string {
 
 // Miasto i rejon pozycji. Al Ain leży w emiracie Abu Dhabi, więc pozycje zapisane jako
 // "Abu Dhabi", ale z adresem w Al Ain, trafiają do Al Ain.
-export function placeOf(cityRaw: string | null | undefined, ...parts: (string | null | undefined)[]): { city: string; zone: string | null } {
+/** Dopasowanie po słowach; zwraca też słowo, które zadziałało (potrzebne narzędziom kontroli). */
+export function placeMatch(cityRaw: string | null | undefined, parts: (string | null | undefined)[], noAlAin = false): { city: string; zone: string | null; kw: string } {
   const city = normalizeCity(cityRaw);
   const text = ` ${parts.filter(Boolean).join(' , ').toLowerCase()} `;
-  const pool = ZONES.filter((z) => z.city === city || (city === 'Abu Dhabi' && z.city === 'Al Ain'));
+  const pool = ZONES.filter((z) => z.city === city || (!noAlAin && city === 'Abu Dhabi' && z.city === 'Al Ain'));
   pool.sort((a, b) => Number(b.city === 'Al Ain') - Number(a.city === 'Al Ain'));
   for (const z of pool) {
-    if (z.match.some((m) => text.includes(m))) return { city: z.city, zone: z.key };
+    const kw = z.match.find((m) => text.includes(m));
+    if (kw) return { city: z.city, zone: z.key, kw };
   }
   // Emiraty z jednym rejonem: każda pozycja z tego miasta należy do niego.
   const single = ZONES.filter((z) => z.city === city);
-  return { city, zone: single.length === 1 ? single[0].key : null };
+  return { city, zone: single.length === 1 ? single[0].key : null, kw: '' };
 }
 
-// Przybliżony środek każdego rejonu. Służy do liczenia odległości "około X km",
-// dopóki w bazie nie ma dokładnych współrzędnych miejsc.
+export function placeOf(cityRaw: string | null | undefined, ...parts: (string | null | undefined)[]): { city: string; zone: string | null } {
+  const m = placeMatch(cityRaw, parts);
+  return { city: m.city, zone: m.zone };
+}
+
+export const OTHER_ZONE: Record<string, string> = { 'Abu Dhabi': 'auh_other', Dubai: 'dxb_other', Sharjah: 'shj_other' };
+/** „Other areas” to nie jest jedno miejsce – nie wolno po nim liczyć „w pobliżu”. */
+export const isOtherZone = (zone: string | null | undefined) => !!zone && zone.endsWith('_other');
+
+/** Dzielnica z pinezki: najbliższy znany punkt dzielnicy w tym mieście, ale tylko gdy jest blisko (promień punktu). */
+export function zoneFromPin(city: string, geo: [number, number]): string | null {
+  // dalekie części emiratów rozpoznajemy po długości geograficznej
+  if (city === 'Dubai' && geo[1] > 55.9) return 'dxb_hatta';
+  if (city === 'Sharjah' && geo[1] > 56.15) return 'shj_east';
+  if (city === 'Sharjah' && geo[1] > 55.68) return 'shj_mleiha';
+  if (city === 'Abu Dhabi' && geo[1] < 54.0) return 'dhafra';
+  // 1) punkty z danych (promień do 2,5 km): wygrywa najbliższy
+  let best: string | null = null;
+  let score = Infinity;
+  for (const [zone, lat, lng, r] of ZONE_ANCHORS) {
+    if (r > 2.5 || ZONE_CITY[zone] !== city) continue;
+    const d = distanceKm(geo, [lat, lng]);
+    if (d <= r && d < score) { best = zone; score = d; }
+  }
+  if (best) return best;
+  // 2) szerokie punkty rozległych dzielnic: wygrywa ten, w którym pinezka leży najgłębiej
+  for (const [zone, lat, lng, r] of ZONE_ANCHORS) {
+    if (r <= 2.5 || ZONE_CITY[zone] !== city) continue;
+    const d = distanceKm(geo, [lat, lng]);
+    if (d <= r && d / r < score) { best = zone; score = d / r; }
+  }
+  return best;
+}
+
+/**
+ * Miasto i rejon karty (9.12, Bartosz: filtr dzielnic gubił karty).
+ * Kolejność: 1) słowa w miejscu i adresie, 2) pinezka, 3) słowa zapasowe (nazwa źródła), 4) „Other areas”.
+ * Pinezka rozstrzyga też Abu Zabi / Al Ain (np. „Al Ain Palace Hotel” stoi w Abu Zabi).
+ */
+export function placeFor(cityRaw: string | null | undefined, geo: [number, number] | null, parts: (string | null | undefined)[], spare: (string | null | undefined)[] = []): { city: string; zone: string | null } {
+  let m = placeMatch(cityRaw, parts);
+  if (geo && (m.city === 'Al Ain' || m.city === 'Abu Dhabi')) {
+    const pinAlAin = geo[1] > 55.25 && geo[0] < 24.75; // region Al Ain; pinezka w Dubaju (błędna) niczego nie zmienia
+    if (m.city === 'Al Ain' && !pinAlAin && normalizeCity(cityRaw) === 'Abu Dhabi') m = placeMatch(cityRaw, parts, true);
+    else if (m.city === 'Abu Dhabi' && pinAlAin) m = { city: 'Al Ain', zone: 'alain', kw: '' };
+  }
+  let zone = m.zone;
+  if (!zone && geo) zone = zoneFromPin(m.city, geo);
+  if (!zone && spare.length) {
+    const s = placeMatch(cityRaw, spare, true);
+    if (s.city === m.city) zone = s.zone;
+  }
+  return { city: m.city, zone: zone ?? OTHER_ZONE[m.city] ?? null };
+}
+
 export const ZONE_CENTER: Record<string, [number, number]> = {
   alain: [24.2075, 55.7447],
   dhafra: [23.6539, 53.7042],

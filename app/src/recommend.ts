@@ -44,7 +44,7 @@ export function itemTerms(i: Item): Record<string, number> {
   if (i.ladies) add('is:ladies', 2);
   if (i.indoor === true) add('is:indoor', 1);
   if (i.indoor === false) add('is:outdoor', 1);
-  if (i.zone) add(`zone:${i.zone}`, 1.5);
+  if (i.zone && !i.zone.endsWith('_other')) add(`zone:${i.zone}`, 1.5); // „Other areas” to nie jest jedno miejsce
   for (const w of words(i.rawTitle ?? i.title)) add(w, 2);
   for (const w of words(i.description).slice(0, 60)) add(w, 1);
   for (const w of words(i.event?.venue ?? i.deal?.venue ?? '')) add(w, 1);

@@ -4,7 +4,7 @@ import type { AppData, DealRow, EventRow, PlaceRow } from './api';
 import { NEW_BASELINE } from './config';
 import { fmtCardWhen, fmtDate, fmtDays, fmtTime, fmtWhen, isLongRunning } from './dates';
 import { CategoryStyle, cat, dealStyle } from './theme';
-import { ZONE_CENTER, distanceKm, placeOf } from './zones';
+import { ZONE_CENTER, distanceKm, isOtherZone, placeFor } from './zones';
 import { topRank } from './top10';
 
 export type IconName = ComponentProps<typeof Ionicons>['name'];
@@ -178,9 +178,8 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
   const out: Item[] = [];
 
   for (const e of data.events) {
-    const first = placeOf(e.city, e.venue, e.area);
-    // Gdy z miejsca nie da się ustalić dzielnicy (np. "WH 3"), próbujemy po nazwie źródła ("Alserkal Avenue").
-    const { city: itemCity, zone } = first.zone ? first : placeOf(e.city, e.source_name);
+    // Dzielnica: adres → pinezka → nazwa źródła (np. "WH 3" u źródła "Alserkal Avenue") → „Other areas”.
+    const { city: itemCity, zone } = placeFor(e.city, geoOf(e), [e.venue, e.area], [e.source_name]);
     const price = e.is_free ? 0 : e.price_min_aed ?? parsePrice(e.price_text);
     const end = e.end_date ?? e.start_date;
     // już minione (dane z pamięci podręcznej z poprzednich dni) – nie w wyszukiwarce, Zapisanych ani w „Share plan”
@@ -199,7 +198,7 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
   }
 
   for (const p of data.places) {
-    const { city: itemCity, zone } = placeOf(p.city, p.name, p.area);
+    const { city: itemCity, zone } = placeFor(p.city, geoOf(p), [p.name, p.area]);
     const price = p.is_free ? 0 : parsePrice(p.price_text);
     out.push({
       key: `place:${p.id}`, kind: 'place', title: p.name, catKey: p.category, look: cat(p.category),
@@ -215,7 +214,7 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
   }
 
   for (const d of data.deals) {
-    const { city: itemCity, zone } = placeOf(d.city, d.venue, d.area);
+    const { city: itemCity, zone } = placeFor(d.city, geoOf(d), [d.venue, d.area]);
     const price = parsePrice(d.price_text);
     const times = dealTimes(d);
     const daysTxt = d.deal_type === 'staycation' && !(d.days_of_week ?? []).length
@@ -505,7 +504,7 @@ export function nearbyDeals(ev: Item, all: Item[], max = 3): Item[] {
   const dow = new Date(y, m - 1, d).getDay();
   const near = (x: Item) => {
     if (ev.geo && x.geo) return distanceKm(ev.geo, x.geo) <= 3;
-    return !!ev.zone && x.zone === ev.zone;
+    return !!ev.zone && !isOtherZone(ev.zone) && x.zone === ev.zone;
   };
   return all
     .filter((x) => x.kind === 'deal' && x.city === ev.city && NEARBY_TYPES.has(x.catKey) && !!x.deal && dealOnDay(x.deal, dow) && near(x))

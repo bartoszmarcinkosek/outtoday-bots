@@ -1202,7 +1202,7 @@ function pool(item: Item): number[] {
         : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
         : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
         : /\byoga\b/i.test(tt) ? 'yoga'
-        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
+        : /fight|boxing(?! day)|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
@@ -2037,6 +2037,43 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['46f389a7-1ca9-4df4-9045-f3229723e998', ['ropes-1']],  // Sky Adventures
   ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-30']],  // Souk Madinat Jumeirah (Julka)
   ['0c0480c5-ae1e-47d0-bd34-415ebf271778', ['lm_p_manar_mall_promenade-31']],  // Restaurant Village – prawdziwa promenada Manar Mall (Julka)
+  // 9.12: nowe karty z nocy bez zdjęcia (zasada: żadna karta z ikonką)
+  ['2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc', ['powerboat-1']],  // UIM XCAT World Championship – Round Two: katamaran wyścigowy
+  ['254fd672-0d7b-4e7f-92d6-63d7d3a82e3f', ['xmas-61']],  // Boxing Day Chef's Brunch: świąteczny bufet (słowo „Boxing” dawało ring bokserski)
+  ['a529ca8a-f6d9-4217-ba8a-e34e717207fd', ['lm_burj_khalifa-30']],  // Evening Quest Walk, Dubai Boulevard: prawdziwe Downtown wieczorem
+  // 9.12: dzielnica z pinezki zmieniła pulę zdjęć (widok miasta tylko w dzielnicach, gdzie jest prawdziwy) – 36 ofert obejrzanych;
+  // tam, gdzie nowe zdjęcie nie pasowało do lokalu (plaża przy pubie, Burj Khalifa przy Palmie), zostaje zdjęcie sprzed zmiany.
+  ['dfb9e5c0-01c8-478c-bdd0-60100741b3d0', ['happy_hour-30']],  // ENVY · Back For More? (Two-for-one beverages) – jak przed zmianą
+  ['4ef9d434-13e9-454c-a639-356c15b7b6ea', ['happy_hour-52']],  // Bar du Port Dubai · BDP Sunsets – jak przed zmianą
+  ['9a138062-f763-4611-beb7-2503b33da4f8', ['day_pass-3']],  // Bohemia Beach Club · Beach Day Pass (Fri-Sun, sofa setting) – jak przed zmianą
+  ['a84a5832-f608-4dd3-8589-25124f55e235', ['day_pass-50']],  // Bohemia Beach Club · Beach Day Pass (Mon-Thu, sofa setting) – jak przed zmianą
+  ['424dccfa-eb5a-44c7-9c84-faccf420dd6c', ['day_pass-50']],  // Drift Beach · Chic Wednesdays – jak przed zmianą
+  ['22a6f658-104b-413b-bfea-49b846483dd6', ['happy_hour-80']],  // Cocktails by the Pool – jak przed zmianą
+  ['7681d2e0-b883-4548-a80d-210a8c412c04', ['happy_hour-1']],  // Crafty Hour – jak przed zmianą
+  ['17b630e5-e956-4dca-8236-86dfe13cee71', ['happy_hour-1']],  // ikandy ultralounge – jak przed zmianą
+  ['2c6c7095-f62a-47d9-9248-75a0ae067f18', ['day_pass-40']],  // Daily Pool Pass with Viya Fit – jak przed zmianą
+  ['9dc7045d-cf1a-4186-a29e-366105f41ccb', ['day_pass-40']],  // PJ O'Reilly's · Dip & Dine – jak przed zmianą
+  ['f3db5956-457f-46b7-b795-5dc6fd2c7574', ['happy_hour-80']],  // Lucky Voice · Double Fun Happy Hour Thursday and Sunday – dobrane ręcznie
+  ['0cac2513-a630-4bdb-8577-1659f0e4d7fa', ['happy_hour-1']],  // Lucky Voice · Double Fun Happy Hour Tuesday, Wednesday, Frid – jak przed zmianą
+  ['03fcb784-5b69-4b73-98e2-a9ad38ba38b3', ['happy_hour-1']],  // Armada Bar & Urban Eatery · Extended Happy Hour – jak przed zmianą
+  ['cf34e1de-a2d1-4bf8-a76a-8c37d048e41e', ['happy_hour-8']],  // The Black Sheep British Gastropub · Extended Happy Hour – jak przed zmianą
+  ['5e1e5d5c-f8e5-46fb-87a6-9fafc9d995ef', ['happy_hour-1']],  // Mama Zonia – jak przed zmianą
+  ['d6b164b6-48aa-42a5-98a9-aebc5edcadc0', ['happy_hour-80']],  // The Rose & Crown Dubai · Happy Hour – jak przed zmianą
+  ['40a3ba08-f7e3-484f-90ac-e6ce230867f4', ['happy_hour-9']],  // Revo Cafe – jak przed zmianą
+  ['0fd7a51b-7692-4a87-849f-2617db2eda3a', ['happy_hour-7']],  // The Tap House - Club Vista Mare · Happy Hours – jak przed zmianą
+  ['ad49e5a2-c675-4e32-83e1-801daa2e3271', ['happy_hour-80']],  // Mosaico · L'ora d'Oro Golden Hour Special - Solo Aperitivo – jak przed zmianą
+  ['d491a4ce-9f2b-4f12-998a-20302ba8037f', ['day_pass_dubai-3']],  // Mama's Pool Pass – dobrane ręcznie
+  ['05ad1646-d54a-4445-ab7e-ebe6e819b6b0', ['day_pass-60']],  // Kempinski Central Avenue Dubai – jak przed zmianą
+  ['15b3bcb9-5b2c-4d02-891b-6513f05ecda7', ['day_pass-60']],  // Khalidia Palace Hotel Dubai · Pool Daycation Access – dobrane ręcznie
+  ['834c2929-9a95-48dd-acea-429577f3646e', ['day_pass-40']],  // Poolside Staycation – jak przed zmianą
+  ['ba08398e-ccbc-4951-8038-4de0c8ae9b8f', ['day_pass-50']],  // Gigi Rigolatto · Private Beach Sunbed – jak przed zmianą
+  ['e3ace58c-26d7-49bb-95c9-f83eb965fa2a', ['happy_hour-1']],  // Melrose Bar & Lounge · Producer's Sundays – jak przed zmianą
+  ['32ab0874-e09a-4a34-971a-0fac30ed60b3', ['day_pass-50']],  // Serpenti Beach Club day pass – weekdays (fully redeemable) – jak przed zmianą
+  ['b24caa82-7edf-41a8-94d4-471afbaba25d', ['day_pass-5']],  // Serpenti Beach Club – jak przed zmianą
+  ['e184a65d-d32b-4405-ba5b-c0825a328d8b', ['happy_hour-80']],  // Fi'lia · Spritz O'Clock – jak przed zmianą
+  ['37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4', ['happy_hour-50']],  // Distillery Gastropub Souk Al Manzil · Sunday Afterhours Happ – jak przed zmianą
+  ['4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff', ['day_pass-4']],  // Resort Beach & Pool · Weekday Beach & Pool Pass – jak przed zmianą
+  ['6386e8e7-814c-428b-9809-1712fb9a5d89', ['day_pass-40']],  // Resort Beach & Pool · Weekend Beach & Pool Pass – jak przed zmianą
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
