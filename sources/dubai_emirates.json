@@ -2290,6 +2290,30 @@
    "trusted": true,
    "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
    "default_venue": "XVA Art Hotel"
+  },
+  {
+   "id": "wo_the_tap_house_dubai_hills_dubai",
+   "name": "The Tap House - Dubai Hills",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://thetaphouse.ae/dubai-hills/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: drugi przebieg What's on przeglądarką (diag_whatson2)",
+   "default_venue": "The Tap House, Dubai Hills"
+  },
+  {
+   "id": "wo_ajman_water_park_ajman",
+   "name": "Ajman Water Park",
+   "city": "Ajman",
+   "single_venue": true,
+   "urls": [
+    "https://ajmanwaterpark.com/index.php"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: drugi przebieg What's on przeglądarką (diag_whatson2)",
+   "default_venue": "Ajman Water Park"
   }
  ]
 }

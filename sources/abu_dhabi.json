@@ -747,6 +747,17 @@
    "trusted": true,
    "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson)",
    "default_venue": "Jumeirah Saadiyat Island"
+  },
+  {
+   "id": "wo_saadiyat_island_things_to_do_abu_dhabi",
+   "name": "Saadiyat Island – things to do",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://www.saadiyatisland.ae/things-to-do-saadiyat/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: drugi przebieg What's on przeglądarką (diag_whatson2)"
   }
  ]
 }
