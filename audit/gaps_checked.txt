@@ -1,0 +1,6 @@
+# Braki (część F kontroli treści): RRRR-MM-DD | id | pin set / pin none / pin removed / desc set / desc none
+2026-12-10 | b20942f1-31a8-4bb1-9be8-55f956003ebd | pin removed
+2026-12-10 | b7903237-859f-4f33-a17b-806bfaa1d8a8 | pin none
+2026-12-10 | f680130f-0b92-4d65-933c-91a7e6ad786d | pin none
+2026-12-10 | 674feaa1-a560-4b3d-ad1f-75d15845500f | pin none
+2026-12-10 | ce066a32-f5ef-42b7-bcdd-cd1dfb480f4d | pin none

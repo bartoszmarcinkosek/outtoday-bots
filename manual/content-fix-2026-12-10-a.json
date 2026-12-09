@@ -1,0 +1,214 @@
+{
+ "note": "10.12 03:07 kontrola treści: zgłoszenia botów sprawdzone na stronach organizatorów (A), duplikaty (B), godziny (D), 2 pinezki/dzielnice (F1).",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "7a70e0b4-fe19-4665-ae9c-fda516166851",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724db54b-3537-4f81-8a5e-8a6c7746a08b",
+   "set": {
+    "start_time": "14:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "58c0ff22-2013-45c6-b6db-7625a0960ca0",
+   "set": {
+    "price_text": "Adults from AED 275; children (5–12) from AED 135"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86966878-614a-4944-a1ca-4724d34c3aaf",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6d9ced08-ef6c-4241-9fff-ab47c4c389a1",
+   "set": {
+    "title": "New Year's Day Brunch at ROKA",
+    "venue": "ROKA Business Bay",
+    "area": "Business Bay",
+    "end_date": "2027-01-02",
+    "start_time": "13:00",
+    "end_time": null,
+    "description": "ROKA extends its signature brunch over the first two days of the year, with robatayaki dishes from the robata grill, freshly prepared sushi and sashimi, and drinks.",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "7a2899f2-d60c-450e-81fd-2aa038fe5517",
+   "set": {
+    "area": "Madinat Zayed, Al Dhafra Region"
+   }
+  },
+  {
+   "table": "places",
+   "id": "db85aa52-461a-4c13-bead-d5175c57979a",
+   "set": {
+    "hours_text": "Mon 10:00–19:00, Tue–Wed 14:00–18:00, Thu 9:00–18:00, Fri 9:00–19:00, Sat 9:00–20:00, Sun 10:00–19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc5eb539-b0b1-49b2-937b-8e24f6d4b809",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "81a8dc0c-0a00-42a9-9452-d960a1c0f185",
+   "set": {
+    "price_text": "From AED 85 (limited-time promotion; regular price AED 210)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3339794c-db3e-47f2-b468-97e4c0882334",
+   "set": {
+    "price_text": "Adult AED 199; child AED 99"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0c554097-449d-447d-bdac-08c7824134dd",
+   "set": {
+    "price_text": "AED 185 per adult; AED 100 per child (4 to 12 years old)",
+    "details": "Full pool and beach access for a day, priced per adult with a discounted child rate. Advance booking is recommended."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "22caf23c-75b3-4213-8766-9911610e3b07",
+   "set": {
+    "price_text": "AED 130 Mon–Thu (AED 50 redeemable on food and drinks); AED 200 Fri–Sun (AED 100 redeemable)",
+    "end_time": "19:00",
+    "official_url": "https://www.yasisland.com/en/things-to-do/leisure-activities/yas-beach"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7914580d-cf43-4cf0-807c-a36e52721912",
+   "set": {
+    "official_url": "https://brewery.ae/events/",
+    "details": "Ladies get unlimited cocktails, wine, beer and spirits. Gents have a minimum spend that is fully redeemable on food and drinks. DJ from 8 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f1dc1093-1a99-41be-8453-e055cb542028",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b00c7b3-d20e-4574-9361-9076394139a9",
+   "set": {
+    "description": "Tamaas Festival night at The Red Theater with Ibibio Sound Machine, Bombino and Sami Galbi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2366cb9f-d79f-49c5-8e43-d48b43b75e69",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bd34fff-aa93-480b-8e70-a9160b6009ef",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f284fd2-3710-4961-81f6-6ce5dee7952c",
+   "set": {
+    "start_time": "00:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bb8d00a0-eb37-4003-b50d-78c24df93b54",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f680130f-0b92-4d65-933c-91a7e6ad786d",
+   "set": {
+    "area": "Radisson Blu Hotel & Resort, Abu Dhabi Corniche"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b20942f1-31a8-4bb1-9be8-55f956003ebd",
+   "set": {
+    "venue": "Al Maqta Museum",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f3305766-4d13-4d83-a8b8-4732ec56389c",
+   "set": {
+    "price_text": "AED 175 Mon–Fri (AED 50 redeemable); AED 250 Sat–Sun (AED 100 redeemable); kids 6–12 AED 75 weekdays, AED 100 weekends",
+    "official_url": "https://www.kaibeachsaadiyat.com/"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "b61418b1-12a6-47bd-abd1-deed93d39844",
+  "c3a230e2-cbf5-4422-ba37-91d715b87fc6",
+  "d7a40076-1701-47b5-87af-3e95d31027a5"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "7914580d-cf43-4cf0-807c-a36e52721912",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "22caf23c-75b3-4213-8766-9911610e3b07",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "f3305766-4d13-4d83-a8b8-4732ec56389c",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "0c554097-449d-447d-bdac-08c7824134dd",
+   "date": "2026-12-10"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "6d9ced08-ef6c-4241-9fff-ab47c4c389a1",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "date": "2026-12-10"
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "db85aa52-461a-4c13-bead-d5175c57979a",
+   "date": "2026-12-10"
+  }
+ ]
+}
