@@ -382,3 +382,8 @@ sofitel | 30.11: konto sieci/zagraniczne (ig_discover --db) – nie czytać
 sushisamba | 30.11: konto sieci/zagraniczne (ig_discover --db) – nie czytać
 sushisamba.la | 30.11: konto sieci/zagraniczne (ig_discover --db) – nie czytać
 vidahotels | 30.11: konto sieci/zagraniczne (ig_discover --db) – nie czytać
+endurancess | niedostępne: Invalid user id | 2026-12-09
+expoassistnet | za mało obserwujących (140) | 2026-12-09
+fia_institute | za mało obserwujących (785) | 2026-12-09
+lifeplusworldwide | za mało obserwujących (515) | 2026-12-09
+raknyeofficial | za mało obserwujących (576) | 2026-12-09
