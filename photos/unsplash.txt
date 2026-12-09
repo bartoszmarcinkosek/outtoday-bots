@@ -154,3 +154,6 @@ souk-4 | ob3t8XVTWF4 | entropy
 shelter-3 | I5eW6eMhi5U | entropy
 petting-1 | _I_oQoSNlHU | entropy
 cactus-1 | OiTRHsoa-5Q | center
+cookie_decorating-1 | x-DlyZ-Sr4A | center
+cheese_making-1 | tRIIdiLPA0Q | center
+park_workout-1 | q2aVGeMc374 | center
