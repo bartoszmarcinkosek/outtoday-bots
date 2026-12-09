@@ -1,0 +1,13 @@
+{
+ "note": "9.12: Souk Sharq – geokoder po usunięciu wpisał z powrotem punkt w mieście Szardża; nazwa dodana do sources/pin_blocked.json, pinezka usunięta ponownie.",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "3a6d2fe7-38a3-4f56-9d2a-e746da3535ed",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}

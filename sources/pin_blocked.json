@@ -235,5 +235,9 @@
 "Moon Lake (Crescent Lake)|Dubai": "2026-12-09 niepotwierdzona: osm=brak km, google=29.4 km",
 "Revelry, Dubai Hills Estate|Dubai": "2026-12-09 niepotwierdzona: osm=brak km, google=1.5 km",
 "Gohan, Delano Dubai|Dubai": "2026-12-09 niepotwierdzona: osm=brak km, google=22.0 km",
-"Bussola, Jumeirah Golf Estates|Dubai": "2026-12-09 niepotwierdzona: osm=brak km, google=9.6 km"
+"Bussola, Jumeirah Golf Estates|Dubai": "2026-12-09 niepotwierdzona: osm=brak km, google=9.6 km",
+"Souk Sharq|Sharjah": "2026-12-09 ręcznie: geokoder wskazuje miasto Szardża, a miejsce jest w Khor Fakkan",
+"Abra Creek Crossing|Dubai": "2026-12-09 ręcznie: geokoder wskazuje Festival City, karta: Bur Dubai – Deira",
+"Cat Cafe Vibrissae|Dubai": "2026-12-09 ręcznie: 3 filie (Al Safa, Mirdif, Creek Harbour) – geokoder wskazuje inną niż karta",
+"Irish-themed pub overlooking the Lakes of Jumeira|Dubai": "2026-12-09 ręcznie: Meetup ukrywa adres, nazwa to opis, nie miejsce"
 }
