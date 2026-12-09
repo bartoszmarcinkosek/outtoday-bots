@@ -2041,6 +2041,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc', ['powerboat-1']],  // UIM XCAT World Championship – Round Two: katamaran wyścigowy
   ['254fd672-0d7b-4e7f-92d6-63d7d3a82e3f', ['xmas-61']],  // Boxing Day Chef's Brunch: świąteczny bufet (słowo „Boxing” dawało ring bokserski)
   ['a529ca8a-f6d9-4217-ba8a-e34e717207fd', ['lm_burj_khalifa-30']],  // Evening Quest Walk, Dubai Boulevard: prawdziwe Downtown wieczorem
+  ['b89135ec-3bf5-47b8-ac91-f5f26c2d400f', ['cookie_decorating-1']],  // Cookie Decorating Workshop (ICD Brookfield): lukrowanie pierników (Unsplash)
+  ['9eaf203c-99f0-49c0-bd93-7bb999a4fbb5', ['cheese_making-1']],  // Desert Nomad Feta-Style Cheese Workshop: domowy biały ser (Unsplash)
+  ['96020b28-7ab0-4f6e-94b4-0c782a1c98bd', ['park_workout-1']],  // Strength & Core, Al Twar Park: trening grupowy na trawie, bez morza (Unsplash)
   // 9.12: dzielnica z pinezki zmieniła pulę zdjęć (widok miasta tylko w dzielnicach, gdzie jest prawdziwy) – 36 ofert obejrzanych;
   // tam, gdzie nowe zdjęcie nie pasowało do lokalu (plaża przy pubie, Burj Khalifa przy Palmie), zostaje zdjęcie sprzed zmiany.
   ['dfb9e5c0-01c8-478c-bdd0-60100741b3d0', ['happy_hour-30']],  // ENVY · Back For More? (Two-for-one beverages) – jak przed zmianą
