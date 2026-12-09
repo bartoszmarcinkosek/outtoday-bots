@@ -63,4 +63,4 @@ with R.Browser() as br:
         db.update(TABLE, {"id": e["id"]}, {FIELD: desc[:400]})
         done += 1; print("L|OK", e["title"][:50], "|", desc[:120])
         time.sleep(1)
-print(f"L|opisy: {done}, pominięte: {skip}, koszt ok. ${usage['in']/1e6*1 + usage['out']/1e6*5:.2f}")
+print(f"L|opisy: {done}, pominięte: {skip}, koszt wg cennika licznika budżetu ok. ${usage['in']/1e6*0.10 + usage['out']/1e6*0.50:.3f}")
