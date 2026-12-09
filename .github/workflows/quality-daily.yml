@@ -74,6 +74,11 @@ jobs:
           git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
           F=$(grep -oE "SV\|FILE\|.*" /tmp/sv.log 2>/dev/null | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
+      - name: Godziny z grafik Instagrama (co noc, ok. 0,03 USD)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ig-time.yml --ref main -f dry_run=false || true
       - name: Zapas dla spóźnionych cronów (event-hints, coverage – nd i śr)
         if: always()
         env:
