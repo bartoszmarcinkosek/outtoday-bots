@@ -19,7 +19,8 @@ WORD = re.compile(r"what'?s[\s-]*on|whatson|events?(?!\s*(space|venue|hall|room|
 BAD = re.compile(r"meeting|wedding|corporate|conference|banquet|private|book|enquir|mice|careers|press|blog|news|privacy|terms|login|facebook|instagram|twitter|youtube|linkedin|tiktok|mailto:|tel:|\.pdf", re.I)
 known = set()
 for f in ("dubai_emirates.json", "abu_dhabi.json"):
-    for s in json.load(open(os.path.join(ROOT, "sources", f), encoding="utf-8")):
+    j = json.load(open(os.path.join(ROOT, "sources", f), encoding="utf-8"))
+    for s in (j.get("sources") if isinstance(j, dict) else j) or []:
         for u in s.get("urls") or []:
             known.add(urlparse(u).netloc.lower().replace("www.", ""))
 todo, seen = [], set()
