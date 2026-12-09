@@ -79,6 +79,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run ig-time.yml --ref main -f dry_run=false || true
+      - name: Sobota – oferty kontra strona lokalu (bez AI)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: '[ "$(TZ=Asia/Dubai date +%w)" = "6" ] && gh workflow run deal-check.yml --ref main || true'
       - name: Zapas dla spóźnionych cronów (event-hints, coverage – nd i śr)
         if: always()
         env:
