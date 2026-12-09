@@ -143,3 +143,15 @@
 2026-12-09 | event | a529ca8a-f6d9-4217-ba8a-e34e717207fd | Evening Quest Walk: Dubai Boulevard, Downtown | got sport-4 | AI: Shows a boxing ring, but the card is an evening walking quest on Dubai Boulevard.
 2026-12-09 | event | b89135ec-3bf5-47b8-ac91-f5f26c2d400f | Cookie Decorating Workshop | got workshop-80 | AI: Shows a design studio meeting, not a cookie decorating workshop.
 2026-12-09 | event | bfbc4aa5-0f19-4413-b854-56c00fddc228 | Beyond Frost & Wonder | got festivals-3 | AI: Adult concert with fireworks doesn't match a family mall festive display with crafts and Santa.
+2026-12-09 | event | 0ab3989b-0ed5-45f4-a28c-616ecc9bb7ab | Reformer Beginner (level 1) | got workshop-81 | AI: Shows an art or drawing workshop, not a Reformer Pilates studio class.
+2026-12-09 | event | 1af09639-bc97-4ff4-b392-579caada646f | Mama After Dark - Night Swim | got swimming-1 | AI: Card is a night pool party at a city rooftop pool, not open sea swimming at sunset.
+2026-12-09 | event | 20daaea4-bedb-4852-a6b0-c211fc24fea2 | The Fixies New Year Adventure | got nye-40 | AI: Night fireworks scene for a midday indoor children's theatre show; skyline looks like another city.
+2026-12-09 | event | 3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8 | Flames of Christmas | got xmas-8 | AI: Shows an indoor festive dessert and turkey buffet, not a beach asado grilled over open flame
+2026-12-09 | event | 4b0b4404-d851-4e1d-98d7-b556dde5dc04 | Bioxal at Bâoli Dubai | got concert-50 | AI: Event starts at 2pm, but the photo is clearly a night scene.
+2026-12-09 | event | 4b6fb64e-888f-4002-8c18-6d75f1381273 | New Year's Eve Bash | got nye-50 | AI: Alcohol is shown on a card for an event in Sharjah
+2026-12-09 | event | 57b91697-f12f-4ca6-885e-77536222d0d0 | Yoga Classes | got workshop-80 | AI: Shows a design meeting or studio workshop, not a yoga class at a sports club.
+2026-12-09 | event | 69498408-7b33-47e7-944b-3499ab6dc6fb | Valentine's Day at Taier Al Monal | got food-5 | AI: Shows alcohol (red wine glass) on a card in Sharjah, which is not allowed.
+2026-12-09 | event | 96357ad7-e7e2-4e87-92bf-acddcf5ea70f | Revelry Booze O’ Clock | got dj-2 | AI: Card is a noon-start daytime drinks event, but the photo is clearly a night party.
+2026-12-09 | event | a648d8e1-7225-4a4f-99cb-1d1547d2937b | Sebastien Leger at Bâoli Dubai | got dj-2 | AI: Night club scene, but the event starts at 14:00 in the afternoon.
+2026-12-09 | event | c5cc022a-2700-441c-9ecc-3b801a4e6151 | Bootcamp | got fitness-1 | AI: Shows an outdoor beach-side sunset class, but the card is an indoor studio at a ladies club, with a man present.
+2026-12-09 | event | feb76073-2007-4e67-8147-715ba57f2579 | Jason Derulo at Urban Be Beach | got beaches-60 | AI: Bright daytime beach photo for a 21:00 night concert.
