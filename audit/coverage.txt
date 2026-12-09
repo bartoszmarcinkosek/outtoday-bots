@@ -1,5 +1,11 @@
 # Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze
 
+## 2026-12-09
+events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 13 | mamy 9 | 69%
+events (Platinumlist) | Abu Dhabi | wzorzec 83 | mamy 70 | 84%
+events (Platinumlist) | Dubai | wzorzec 302 | mamy 265 | 88%
+events (Platinumlist) | Sharjah | wzorzec 20 | mamy 12 | 60%
+
 ## 2026-12-08
 events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 13 | mamy 8 | 62%
 events (www.district.ae) | https://www.district.ae/ | wzorzec 0 | mamy 0 | 0%
