@@ -1,0 +1,7 @@
+{"fix_ids": [
+ {"table": "places", "id": "c276c210-9667-4fd1-877d-b574c810816d", "set": {"status": "rejected"}},
+ {"table": "places", "id": "9cacf4f4-4dac-4f51-a8be-9f90862c389a", "set": {"status": "rejected"}},
+ {"table": "places", "id": "82b22a5e-1efa-4da9-a415-c418a5fb1508", "set": {"status": "rejected"}},
+ {"table": "places", "id": "9157c973-b7cd-4f4e-ac10-6bffca65e869", "set": {"status": "rejected"}},
+ {"table": "places", "id": "7fe471b2-5061-4dcc-99e0-67dd0c350fab", "set": {"name": "Premium Red Dunes Safari with Camel Ride & Buffet Dinner"}}
+]}

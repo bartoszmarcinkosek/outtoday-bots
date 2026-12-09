@@ -34,7 +34,7 @@ TOOL = {"name": "tour", "description": "Card for a paid tour in an app about goi
         "keep": {"type": "boolean", "description": "True only if the page sells ONE bookable tour or guided trip that takes place in the UAE and runs regularly "
                  "(daily or on set days): desert safari, dune bashing, dhow or boat cruise, yacht or speedboat tour, city sightseeing tour, "
                  "trip to another emirate, mountain/wadi/4x4 trip, guided kayak or mangrove tour, hot-air balloon, seaplane flight, camel trek. "
-                 "False for: a plain entry ticket to one place (museum, theme park, water park, zoo, aquarium, observation deck, show), a one-off event "
+                 "False for: a plain entry ticket to one place (museum, theme park, water park, zoo, aquarium, observation deck, show), combo deals that bundle a tour with an entry ticket to a zoo, show or park, New Year's Eve, Christmas or other one-date holiday specials, a one-off event "
                  "with a single date, transfers or airport pickups only, packages with hotel stays, tours outside the UAE (e.g. Oman, Doha), "
                  "pages listing many different products, or if the page says sold out / no longer available / unclear."},
         "why_not": {"type": ["string", "null"], "description": "If keep=false: a few words why."},
