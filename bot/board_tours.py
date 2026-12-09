@@ -126,7 +126,9 @@ def main() -> int:
             city = d.get("city") or t["hint_city"]
             if city not in CITIES:
                 print(f"BT|NO|{t['name']}|brak miasta w ZEA"); skipped += 1; continue
-            name = re.sub(r"\s+", " ", (d.get("name") or t["name"])).strip()[:80]
+            name = re.sub(r"\s+", " ", (d.get("name") or t["name"])).strip()
+            if len(name) > 75:  # obcięcie na granicy słowa, bez urwanych końcówek
+                name = re.sub(r"[\s,&+–-]+\S*$", "", name[:76]).strip(" ,&+–-")
             dup = [p for p in places if p.get("city") == city and similar(name, p["name"])]
             if dup:
                 print(f"BT|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue
