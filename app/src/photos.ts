@@ -2146,6 +2146,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4', ['happy_hour-50']],  // Distillery Gastropub Souk Al Manzil · Sunday Afterhours Happ – jak przed zmianą
   ['4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff', ['day_pass-4']],  // Resort Beach & Pool · Weekday Beach & Pool Pass – jak przed zmianą
   ['6386e8e7-814c-428b-9809-1712fb9a5d89', ['day_pass-40']],  // Resort Beach & Pool · Weekend Beach & Pool Pass – jak przed zmianą
+  ['1b93de52-8f41-4c54-b478-8ab1d1409424', ['brunch-1']],  // Sunlit Christmas by the Sea (Shore House, Ritz-Carlton RAK) – dzienny brunch przy plaży: stół z owocami morza i morze w tle (xmas-1 to nocna kolacja we wnętrzu)
+  ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_ain_dubai-32']],  // Dubai Marina Dinner Cruise – wieczorny rejs z widokiem na Ain Dubai: oświetlone koło nocą znad wody (lm_marina-30 było dzienne)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
