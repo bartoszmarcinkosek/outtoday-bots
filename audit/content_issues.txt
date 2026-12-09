@@ -818,3 +818,5 @@
 2026-12-10 | event | 8ea2f9dc-3305-462b-aaf9-53dfa5c398b1 | Two-Person Show: Flawed Images | venue | Venue says WH 31A, Alserkal Avenue, but the description says the show is held at Taymour Grahne Projects. | open
 2026-12-10 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | title | "Book an Easel" reads as a booking instruction, not an event name, and the description is too vague to show a reason to visit. | open
 2026-12-10 | event | 3f01a3a8-72f1-4145-91c6-94c977dd4f60 | Madinat Jumeirah Festive Market | start_time | Start time 15:00 conflicts with the description, which says the market opens at noon Friday to Sunday. | open
+2026-12-10 | event | be4625bb-5e95-4002-93d6-6ed8fc38527b | Between the Real and the Imagined | venue | Venue is TOKYOLISTENING Room, but the description places the panel at AWL Gallery. The two locations conflict. | open
+2026-12-10 | event | 1c8221f5-c101-4871-a79c-a3cef6a8515c | InterNations After-Work Drinks at McGettigan's JLT | is_free | is_free is false, but price_text says the event is free to join. | open
