@@ -161,3 +161,4 @@
 2026-12-09 | place | f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0 | Snorkeling Trip in Fujairah with Shared Transfers from Dubai | got daytrips-1 | AI WEAK: Fits Fujairah scenery but shows mountains, not the Gulf of Oman or snorkeling.
 2026-12-09 | place | 2f749fff-8a91-47e7-8ca4-4bd44a458cc5 | Dubai Morning Heritage Safari by Vintage G-Class & Al Marmoom Oasis | got daytrips-1 | AI WEAK: Shows a mountain gorge, not the Al Marmoom dunes; the oasis and vehicle loosely fit.
 2026-12-09 | place | 32f0726a-27d1-42d5-8d46-027bbc2926b6 | The Fort - Lisaili Desert Experience | got daytrips-1 | AI WEAK: Mountain wadi scene, not the dune desert camp the card describes; a generic arid landscape fits only loosely.
+2026-12-09 | place | f7c52c33-b080-40f2-a4ce-0bb56a84a1f7 | Private Sharjah City Tour | got daytrips-1 | AI WEAK: Scenic drive fits, but it looks like a mountain wadi, not Sharjah City
