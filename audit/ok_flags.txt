@@ -130,3 +130,7 @@ CAME_BACK 41b82ba5-4826-4295-b3fa-b7f14ae37753  # 6.12: tester rejected the weak
 TIME_MISMATCH 2b11a568-c7a0-49b9-b48a-5f2eb1daa670  # 6.12: text mentions the separate evening servings; lunch 13:00-16:00 correct
 PRICE_SAYS_FREE 11f3263e-1d02-40dc-bd33-e719d99d3c80  # 6.12: Meetup standard text, court costs apply
 PRICE_SAYS_FREE 5797dc48-3596-4d0c-a678-061523d17bd7  # 6.12: Meetup standard text, class costs apply
+CAME_BACK 40a9ef58-9b42-4b72-979f-867fd46b1a47  # 9.12: winter holiday camp, the rejected 'Winter Camp 1 Day' was a different/poorer item
+CAME_BACK 4bdd8920-02d1-4c05-bf03-d6ac8166a4ab  # 9.12: the rejected one was a truncated poorer copy of this show
+CAME_BACK a2d9c4ed-14b9-45a4-8dd5-7128af4edd63  # 9.12: content control rejected the older copy 1f3bf4ce today, this one kept
+TIME_MISMATCH 606237de-6da2-4400-bf3c-42ee0a31e37c  # 9.12: market 13:00-20:00; 16:00-17:00 in text is a single activity slot
