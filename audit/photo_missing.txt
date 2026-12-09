@@ -1,1 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-10 00:41 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-10 00:48 Dubaj – nadpisywane po każdym przebiegu
+PA|event|1b93de52-8f41-4c54-b478-8ab1d1409424|Ras Al Khaimah|food|-|Sunlit Christmas by the Sea|Shore House, The Ritz-Carlton Ras Al Khaimah, Al Hamra Beach
+PA|place|636d231e-2fc5-4076-b0f8-78921a34538e|Dubai|daytrips|-|Dubai Marina Dinner Cruise with Live Music & Open Bar|Dubai Marina
