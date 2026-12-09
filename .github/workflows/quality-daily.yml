@@ -48,7 +48,8 @@ jobs:
             python bot/diag_dupes2.py | python bot/dupes_ai.py | grep -E "^DUP\|" || true;
             python bot/quality_free.py | grep -E "^QF\|" || true;
             python bot/popular.py || true;
-            python bot/diag_today.py || true; } > audit/quality_report.txt
+            python bot/diag_today.py || true;
+            python bot/diag_cost_event.py | grep -E "^CE\|" || true; } > audit/quality_report.txt
           grep -cE "^LK\|" audit/quality_report.txt || true
       # 9.12.2026 (Bartosz: „jak to naprawić na zawsze?”): darmowa kontrola dzielnic tą samą logiką co apka.
       # ZQ|OTHER – karty w „Other areas”; ZQ|PIN_FAR – pinezka daleko od dzielnicy z adresu (zła pinezka albo złe słowo).
@@ -69,7 +70,7 @@ jobs:
       - if: always()
         run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/popular.json audit/cards_today.txt audit/quality_trend.txt audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
+          git add data/popular.json audit/cards_today.txt audit/cost_per_event.txt audit/quality_trend.txt audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
           F=$(grep -oE "SV\|FILE\|.*" /tmp/sv.log 2>/dev/null | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
