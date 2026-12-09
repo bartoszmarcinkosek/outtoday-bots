@@ -1,0 +1,41 @@
+name: Instagram – godziny z grafik postów
+
+# Bartosz 9.12.2026 („2. ok”): godzina startu wydarzenia z grafiki posta oficjalnego konta (ok. 0,0003 USD za post).
+# Uruchamiany co noc przez quality-daily.yml (po nim nocna kontrola treści 03:07 widzi wynik); ręcznie: workflow_dispatch.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  actions: write
+concurrency: instagram
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          A=(); [ "$IN_DRY" = "true" ] && A+=(--dry-run)
+          python bot/ig_time_image.py "${A[@]}" | tee /tmp/it.log
+      - if: ${{ inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/notime_checked.txt manual/ig-times-*.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Godziny z grafik Instagrama" && (git push -q || (git pull -q --rebase && git push -q)))
+          F=$(grep -oE "IT\|FILE\|.*" /tmp/it.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; gh workflow run manual-add.yml -f files="$F"; fi
