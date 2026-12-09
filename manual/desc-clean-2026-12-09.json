@@ -1,0 +1,495 @@
+{
+ "note": "9.12: opisy z fill_desc (93 wydarzenia) oczyszczone regułami bot/desc_clean.py – bez cen, biletów, godzin i dat (są w polach karty); gdy po oczyszczeniu zostawało za mało, wraca poprzedni opis.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "006458f2-ada1-4eca-831e-a6626ef39067",
+   "set": {
+    "description": "A Christmas Day brunch at Creek Kitchen in Dubai's Marriott Marquis Dubai Creek. Includes an international buffet, live cooking stations and live entertainment, with a children's package for ages 6–12."
+   }
+  },
+  {
+   "table": "events",
+   "id": "00f836b9-3e85-4e55-98e0-097a56932163",
+   "set": {
+    "description": "Biswa Kalyan Rath brings his new stand-up comedy show to Sheikh Rashid Auditorium, IHS in Dubai. The show is known for his Pretentious Movie Reviews and is mainly in Hindi with some English, for ages 14 and up."
+   }
+  },
+  {
+   "table": "events",
+   "id": "01c8f000-ff34-4a82-95f3-63b6137f6935",
+   "set": {
+    "description": "An intimate stand-up comedy night at Bondz Bar & Lounge in DIFC, Dubai, featuring Dubai's top and emerging comedians alongside premium cocktails."
+   }
+  },
+  {
+   "table": "events",
+   "id": "024fcaba-2079-488e-b5d9-db48d8f63f0f",
+   "set": {
+    "description": "A festive Christmas Day buffet lunch at The Irish Village in Garhoud, Dubai. The buffet features roast turkey, prime rib, ham, vegetarian and vegan mains, desserts, and live music, with kids' activities such as a bouncy castle and petting zoo."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0c4f5222-9e11-44fa-a2cf-18404a6123fd",
+   "set": {
+    "description": "The Abu Dhabi Festival is a celebration of music, art and culture, featuring world-class performances, premieres and specially commissioned works. Venues include Emirates Palace Mandarin Oriental, Etihad Arena, Louvre Abu Dhabi and Zayed National Museum."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0ca9e4cc-f238-4beb-b5f1-fbbc4182d064",
+   "set": {
+    "description": "Swan Lake on Ice is a ballet-style production presented by Dubai Opera in its Main Auditorium, where Tchaikovsky's Swan Lake is staged on ice by the Imperial Ice Stars."
+   }
+  },
+  {
+   "table": "events",
+   "id": "10583a6e-b1df-42ce-9572-3c1d05cf256d",
+   "set": {
+    "description": "A DP World ILT20 cricket match where Desert Vipers host Abu Dhabi Knight Riders at Dubai International Stadium."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a7a7ee8-88b8-41fd-8890-63d8da9d9f16",
+   "set": {
+    "description": "The Dubai Stand Up Paddling & Kayak Race is a stand up paddling event held at Jebel Ali Beach in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2163e35b-a470-412f-af52-b67302c545f6",
+   "set": {
+    "description": "A festive stage adaptation of Charles Dickens's A Christmas Carol at Theatre by QE2 in Dubai. Bob Cratchit guides a magical tour of Victorian London as Scrooge is visited by Jacob Marley's ghost and journeyed through the Past, Present and Yet to Come."
+   }
+  },
+  {
+   "table": "events",
+   "id": "255299c2-e00c-4a00-9cb2-4b0da89508aa",
+   "set": {
+    "description": "The Laughter Factory's Christmas comedy show at the Jumeirah Golf Estates Ballroom, Dubai. Headliners include UK comedian Mark Maier, international digital star Saaniya Abbas, and Dubai-based Harsh K. The event is strictly 21+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bc29bba-b757-4569-87a5-84c03b0fea96",
+   "set": {
+    "description": "ADNOC Pro League football match between Al Wasl FC and Sharjah FC at Zabeel Stadium in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2ed5ea43-23d4-4036-8242-4c4bb24a22e2",
+   "set": {
+    "description": "Big Baby Tape is performing a major solo concert in Dubai at P7 Arena, Media One Hotel."
+   }
+  },
+  {
+   "table": "events",
+   "id": "34a704e7-025e-4c27-bbcd-575a42207b2a",
+   "set": {
+    "description": "Traders Fight Night takes place at Emirates Golf Club in Dubai, combining trading, boxing, live entertainment, interactive games, and networking. Well-known trading industry figures compete in a series of boxing matchups."
+   }
+  },
+  {
+   "table": "events",
+   "id": "38fa12fe-5348-4763-854b-55e1c8ea1c6c",
+   "set": {
+    "description": "The final league-stage ILT20 cricket match, with Abu Dhabi Knight Riders hosting Dubai Capitals at Zayed Cricket Stadium in Abu Dhabi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e72aa3b-b3da-4cbe-b5d0-ed0851acd9d9",
+   "set": {
+    "description": "Saadiyat Nights returns for its fourth edition as Abu Dhabi's open-air concert series on Saadiyat Island, held at a new purpose-built venue."
+   }
+  },
+  {
+   "table": "events",
+   "id": "420aed48-f84d-445d-b5de-0a5f914844bd",
+   "set": {
+    "description": "Indoor second-hand flea market at Festival Plaza on Sunday."
+   }
+  },
+  {
+   "table": "events",
+   "id": "422b66a4-eb3d-4d22-94bc-2817afef17ea",
+   "set": {
+    "description": "An Arabic-language comedy staged in the Main Auditorium at Dubai Opera. Desperate Ismail finds an abandoned house, where he meets Abdo, a mysterious man with a locked bag, and the two get drawn into a puzzle blending dark comedy and existential debate."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48c63c4a-b49a-4c18-ad37-ac58de3931c6",
+   "set": {
+    "description": "A Saturday brunch at Belgian Beer Café in Novotel Gate Abu Dhabi. It offers live food stations, BBQ and braai grills, a mussel bar, Aperol Spritz and Espresso Martini stations, draft beers, and live music from The International Playboys Duo."
+   }
+  },
+  {
+   "table": "events",
+   "id": "579766e4-df8f-48bb-9948-cf5a51cb2651",
+   "set": {
+    "description": "A comedy stage play based on Lyudmila Ulitskaya's story, performed at The New Covent Garden Theatre in Dubai. It follows Esfir, a domineering mother who brings a bride from her hometown for her son, and the family conflicts that follow."
+   }
+  },
+  {
+   "table": "events",
+   "id": "65218c05-781f-4ab2-ba26-94ec7ea196da",
+   "set": {
+    "description": "Darts tournament held over two days at Coca-Cola Arena."
+   }
+  },
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "set": {
+    "description": "A New Year's Eve Italian gala dinner at Cinque Trattoria at FIVE Jumeirah Village in Dubai, ringing in. It includes an Italian gala dinner with interactive live culinary stations, bottomless house pours, live music and festive entertainment, and a kids' package is available."
+   }
+  },
+  {
+   "table": "events",
+   "id": "688179de-cce8-4acf-bf7c-7d7af6953974",
+   "set": {
+    "description": "A free children's workshop hosted by Art Jameel education specialist Shamma Alkhoori, inspired by Lulua Alyahya's work in Artists' Rooms. Children aged 6-13 create surreal portraits or landscapes by combining people, animals and everyday objects through drawing and collage."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66",
+   "set": {
+    "description": "It includes live music, DJs, a Kids & Family Fun Zone, and is pet-friendly."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c3119ff-9ea1-4443-b61e-fc3bb7086370",
+   "set": {
+    "description": "Turkish music icon Ebru Gündeş performs at Etihad Arena in Abu Dhabi, bringing her powerful voice and greatest hits to celebrate over 30 years of music."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e6fd234-4107-4f1b-b6be-fb302f715366",
+   "set": {
+    "description": "A festive Friday Ladies Day all-day celebration at Bohemia Beach Club on FIVE Palm Jumeirah, overlooking the Dubai Marina skyline."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7316bc0c-c8ce-46fa-9e8b-a23602fac4ef",
+   "set": {
+    "description": "DuNova is a new series of live music events in Dubai, with three genre-blending acts: London-based singer ERÓNIKA, Georgian sibling duo Asea Sool, and the Nikolai Mishchenko Trio. The evening blends jazz, indie, soul, ethnic and electronic influences, held at Theatre of Digital Art (TODA)."
+   }
+  },
+  {
+   "table": "events",
+   "id": "798b0580-90a9-41d7-86d3-4be29401cd24",
+   "set": {
+    "description": "Winter Wonderland at Al Barari's The Bay is a three-day festive family event featuring visits from Santa, a Christmas parade, and activities such as a Santa's Grotto, snowball fight area, giant slide, gingerbread house-making, face painting, and a Christmas market."
+   }
+  },
+  {
+   "table": "events",
+   "id": "79b72393-60c4-4242-a5b5-d821c01906f5",
+   "set": {
+    "description": "ZIKR presents Marham, a seven-musician band, performing their show Seven Stages of Sufi Love, blending original poetry and songs that explore Sufi stages of love. It is their first Dubai performance, held at Theatre of Digital Art (ToDA) in Sous Madinat, Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7a2899f2-d60c-450e-81fd-2aa038fe5517",
+   "set": {
+    "description": "ADNOC Pro League football match between Al Dhafra FC and Al Nasr FC at Hamdan Bin Zayed Stadium in Abu Dhabi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ba0eaff-e570-4590-82e2-1fc07e3af435",
+   "set": {
+    "description": "An exhibition of sculptures by Lebanese modernist Alfred Basbous (1924–2006), presented by Bassam Freiha Art Foundation with the Alfred Basbous Foundation. It features bronze and stone works, and coincides with a new Skira monograph on the artist published in."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7c7eab93-e0ad-4084-bf5b-6672ecd323d2",
+   "set": {
+    "description": "ADNOC Pro League football match between Baniyas FC and Shabab Al Ahli FC at Baniyas Stadium in Abu Dhabi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7e693f35-9599-4f7a-beac-71e1e3689a9c",
+   "set": {
+    "description": "Miami-based DJ and producer duo Miguelle & Tons headline a house music night at Bohemia Beach Club in Dubai, with HoneyLuv as international support and MrGoodalf opening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "82a3eb73-a758-4b99-925b-3262bc24aee9",
+   "set": {
+    "description": "Stand-up comedy show by Nurlan Saburov, performed in Russian at Dubai Opera, with an updated programme of sharp observations and subtle irony. Presented by Versta Events; 18+ only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "848c12c3-087e-4e1a-b3ef-a7b2d69b2094",
+   "set": {
+    "description": "Stand-up comedy show by Mohamed Helmy, presenting his newest special \"Plus One,\" with brand-new material about his first year of marriage and married life. It takes place at The New Covent Garden Theatre in Mall of the Emirates, Dubai, and is recommended for ages 12+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a61e91c-2954-4340-a58c-c5e813acc205",
+   "set": {
+    "description": "Snow White and the Seven Dwarfs, a brand-new festive panto production by the Dubai Panto team at Meyana Theatre in Jumeirah Beach Hotel, Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8bf54c2b-d2af-416e-a4f2-a6cb9e90d88b",
+   "set": {
+    "description": "TEDx Al Falah Youth is a day of talks by young speakers and community members under the theme \"Tomorrow, Now,\" held at Nabdh Al Falah in Abu Dhabi. Beyond the TEDx stage, it offers interactive activities, creative experiences, and chances to connect with the community."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9204893d-2057-49b9-b90b-646fe960a0ab",
+   "set": {
+    "description": "Solo stand-up comedy show by Viktoria Skladchikova (Vika Skladchikova) at Dubai College, Al Sufouh, Dubai. Honest, witty stories about family, career, marriage and self-sufficiency, for ages 18+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "93f490ed-757e-489a-8579-168e08029896",
+   "set": {
+    "description": "New Year's Eve gala dinner at Lava Beach Club, an outdoor beachfront venue at Fairmont Fujairah Beach Resort in Fujairah. Guests get a lavish international buffet with live cooking stations, premium beverages, live entertainment, and a midnight countdown to."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9cc2ca0e-b6f9-4763-84d9-0dad14aded8b",
+   "set": {
+    "description": "Fe Eid Amina is a live show by Amina Hussain at The Junction, a black box theatre on Alserkal Avenue in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9e2b16b8-adad-4256-8c47-6b42901a410b",
+   "set": {
+    "description": "A Christmas-themed Latin dance boat party on the water at Dubai Creek Harbour marina, with a Dubai skyline view. It offers two rooms playing Bachata, Salsa, Kizomba and Zouk, open bar options, and unlimited dancing."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9ffe2ea5-b991-4e01-982a-1074602fe9a2",
+   "set": {
+    "description": "A cricket match in the ILT20 tournament: Qualifier 2, where the loser of Qualifier 1 meets the winner of the Eliminator, a winner-takes-all game for a place in the final. It takes place at Sharjah Cricket Stadium."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a16e4626-72f9-4824-a599-e2fdb088b6d5",
+   "set": {
+    "description": "Khorfakkan FC vs Ajman FC is an ADNOC Pro League football match at Saqr Bin Mohammad Al Qassimi Stadium in Sharjah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a199389d-188b-4f5b-bb77-c7113df665c9",
+   "set": {
+    "description": "A weekly early-morning run and mat Pilates session held at a green open area by the beach in JBR, Dubai, starting and finishing at the same meeting point. Participants should bring a Pilates mat, water, running shoes, and light workout clothes."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6d7c8de-6f95-4687-9ca3-431a54a8706f",
+   "set": {
+    "description": "A stand-up comedy show by Danish Sait, titled \"Danish Sait Live,\" held at The New Covent Garden Theatre in Dubai. In this hour-long special, he shares personal stories about his career, love, and life in Bengaluru, with a special appearance by Mr. The show is in English and restricted to 18+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6e601b5-07f8-40ac-9f6b-b6f01f9a0220",
+   "set": {
+    "description": "A golf tournament at Sharjah Golf & Shooting Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a836b261-cb19-4783-95ea-1dde24cd30bd",
+   "set": {
+    "description": "A DP World ILT20 cricket match at Sharjah Cricket Stadium, Qualifier 2, where the loser of Qualifier 1 meets the winner of the Eliminator in a winner-takes-all knockout. The winner reaches the championship match."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae3c7f6d-2b87-4650-9b1c-910c19d971f9",
+   "set": {
+    "description": "A Christmas tasting menu at Mekong, the Asian restaurant at Anantara Mina Ras Al Khaimah Resort, with a five-course menu inspired by Asian flavours."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae47f92a-7b96-4066-b831-0eb0a99bd0b9",
+   "set": {
+    "description": "A night of DJ performances at Music Loves Company in Expo City Dubai, presented by DJaneMag UAE and Music Loves Company."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b08a6ca7-d1e5-487d-b59d-61476f6539e6",
+   "set": {
+    "description": "Part of the ILT20 Season 5 tournament, described as a competitive contest in an energetic Sharjah atmosphere."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b3c86476-2b79-42ec-bdc5-c9c8f1a4f226",
+   "set": {
+    "description": "Desi Fusion – The Great Indian Fiesta is a two-day celebration of Indian culture, music, food and entertainment at Zabeel Park Amphitheatre in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b72e87b2-7712-468f-ac36-86974311a226",
+   "set": {
+    "description": "Boxing Day lunch at Seagrill Bistro at Fairmont The Palm, Dubai, with a live singer."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b74c20e1-4eaf-46f4-a674-a57c5abc5e77",
+   "set": {
+    "description": "Björn Again, the Australian ABBA tribute act, performs ABBA's greatest hits at Bla Bla by McGettigan's in Dubai. Strictly 21 and over, no re-entry."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0adf1d9-760e-4206-b572-1e661d0454c0",
+   "set": {
+    "description": "A festive Christmas concert at The Irish Village, Tennis Stadium, Al Garhoud, Dubai. Performers Ciaran Fox, Laura Ingham and Naz Holland join a 21-piece orchestra to play Christmas classics and holiday melodies."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8ab97a4-ba4f-4a3c-933e-0c565ec66443",
+   "set": {
+    "description": "A Saturday family brunch at Creek Kitchen in Marriott Marquis Dubai Creek."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc97ad19-4c9e-44df-a4af-6d274deeeeb9",
+   "set": {
+    "description": "A New Year's Eve dinner dhow cruise at Yas Marina in Abu Dhabi, ringing in. It includes a festive 5-star catered buffet, selected drinks, live international music, and a view of the Yas Marina midnight fireworks with a complimentary glass of bubbly."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d2552b2d-491b-41ba-9352-2404fa63084c",
+   "set": {
+    "description": "A secondhand flea market at Discovery Gardens Park in Dubai, open to private sellers of pre-loved items and genuinely handcrafted products."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d34b22df-09da-484c-ab79-b5204238549a",
+   "set": {
+    "description": "A free hands-on workshop led by artist and curator Dania Al Tamimi, suitable for ages 16+ with no prior art experience needed. Participants ferment their own jar of root vegetables with mangrove honey, and draw the unseen half of a root vegetable while writing a \"rumour\" of themselves."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d389bb40-cf66-47a5-b673-96ed61b4575f",
+   "set": {
+    "description": "A special final Family Sunday of the year at Jameel Arts Centre, celebrating highlights of family activities inspired by exhibitions, with free hands-on making activities suitable for all ages. Includes a puppet theatre performance of Who Ate My Jam?"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d46a2793-4416-4fae-ae64-1c91e32a2cd7",
+   "set": {
+    "description": "ABBA Reunion's Christmas Special is a live ABBA tribute show performing hits such as Dancing Queen, Mamma Mia and Waterloo, with live vocals and costumes. It takes place at Theatre by QE2 in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d94e3425-9161-4d39-8b58-df505e0e7a2a",
+   "set": {
+    "description": "The IIFA Digital Awards is a celebration of Indian cinema, culture and entertainment, bringing together film talent, industry leaders, international media, brands and audiences for a weekend of experiences."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc886a8f-b793-42ec-b6f8-bf20b1cc8a1b",
+   "set": {
+    "description": "A New Year's Eve gala at Mandarin Oriental Jumeira in Dubai, headlined by Valery Meladze, with performances by Albina Dzhanabaeva and Nikita Presnyakov."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddb833af-b6c9-42bf-99b0-83ac0cdb0c1c",
+   "set": {
+    "description": "ADNOC Pro League football match between Kalba FC and Al Wahda FC at Kalba Stadium in Sharjah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "de4fac33-ae83-493e-9338-b01bd310557b",
+   "set": {
+    "description": "A Christmas brunch event at Maiden Shanghai in Dubai, offering gourmet Chinese cuisine, craft cocktails and live entertainment, followed by an afterparty with Dubai Marina skyline and Arabian Gulf views."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e1180e6c-5954-42c6-b9e3-e0aa21cafed9",
+   "set": {
+    "description": "A free weekend morning yoga and walk session held in the Marina Side Garden next to Horizon Tower and Yacht Club in Dubai Marina, starting GST. It recurs every Saturday, Sunday and Monday, and attendees are asked to bring water and optionally a yoga mat."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e80420bf-e531-4194-924d-113dfbdd01fa",
+   "set": {
+    "description": "A Christmas Day brunch at Cinque, held poolside at FIVE Palm Jumeirah in Dubai, curated by Chef Marco Genovese. It offers an Italian-inspired gourmet buffet with antipasti, handcrafted pasta, BBQ live stations, bottomless drinks, a live band, and festive desserts."
+   }
+  },
+  {
+   "table": "events",
+   "id": "eb685929-02f8-4514-b088-6bbf918c4e83",
+   "set": {
+    "description": "Mumiy Troll, the Vladivostok rock band formed in 1983, performs live at The Agenda in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ec02ca8f-42a8-461c-9a22-8ad3d2eedc7d",
+   "set": {
+    "description": "A Friday evening seafood brunch at Creek Kitchen in Marriott Marquis Dubai Creek. It offers a premium seafood buffet with live culinary stations, including freshly shucked oysters, lobster tails, prawns, salmon, sea bass and baby octopus, plus live entertainment and beverage packages."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ecce7b0e-3636-4269-925a-92ec1c735cd6",
+   "set": {
+    "description": "Heat 2 of the Dubai Kitesurf Competition, a kitesurfing event held at Jebel Ali Beach in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ed81afd1-f7be-4107-9acd-15a824ed5b43",
+   "set": {
+    "description": "Al Ain FC vs Hatta FC is an ADNOC Pro League football match at Hazza Bin Zayed Stadium in Al Ain."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb1fbc54-78c3-47b9-bde6-13df1521e2ac",
+   "set": {
+    "description": "A Wednesday ladies' day poolside experience at Wet Cherry by FIVE LUXE JBR in Dubai, with DJs playing Ibiza-inspired house and electro across three pools. Packages include bottomless drinks, a signature Mediterranean-Spanish lunch, pool access and a sun lounger (subject to availability)."
+   }
+  }
+ ]
+}

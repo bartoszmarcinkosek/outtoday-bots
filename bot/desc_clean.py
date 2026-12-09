@@ -17,7 +17,7 @@ STRIP = [
 ]
 BAD = re.compile(rf"\bAED\b|\bDhs?\b|\bdirhams?\b|\bUSD\b|\$\s?\d|\btickets?\b|\bpric(?:e|ed|es|ing)\b|\bnon-refundable\b|\bfree entry\b|\bentry (?:is )?free\b"
                  rf"|\b(?:{T})\b|\b\d{{1,2}}(?:st|nd|rd|th)?\s+{MONTH}\b|\b{MONTH}\s+\d{{1,2}}\b|\b20(?:26|27)\b"
-                 r"|\bvendors?\b|\bset-up\b|\bstalls?\b|\bregistration is\b|\bwhatsapp\b|\bbook(?:ing)? (?:via|through|online)\b", re.I)
+                 r"|\blisted\b|\blisting\b|\bwebsite\b|\bvendors?\b|\bset-up\b|\bstalls?\b|\bregistration is\b|\bwhatsapp\b|\bbook(?:ing)? (?:via|through|online)\b", re.I)
 
 
 LOGISTICS = re.compile(r"^(?:the\s+)?(?:gates?|doors?|match|kick-?off|pricing|tickets?|entry|admission|registration|booking)\b", re.I)
