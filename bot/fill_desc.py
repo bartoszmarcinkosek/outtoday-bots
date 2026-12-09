@@ -25,6 +25,7 @@ elif TABLE == "deals":
 else:
     ev = [dict(r, title=r["name"], venue=r["name"], start_date="") for r in db.get("places", {"select": "id,name,city,official_url,description", "status": "eq.approved", "limit": "8000"})]
 short = [e for e in ev if len((e.get("description") or "").strip()) < MINLEN]
+short.sort(key=lambda e: e.get("start_date") or "")  # najbliższe wydarzenia najpierw (LIMIT obcina resztę)
 todo = [e for e in short if (e.get("official_url") or e.get("url")) and not any(h in (e.get("official_url") or e.get("url") or "") for h in SOCIAL)][:LIMIT]
 print(f"L|{TABLE}: opis krótszy niż {MINLEN} znaków: {len(short)}, z czytelnym linkiem (do sprawdzenia): {len(todo)}, tylko social/bez linku: {len(short) - len([e for e in short if (e.get('official_url') or e.get('url')) and not any(h in (e.get('official_url') or e.get('url') or '') for h in SOCIAL)])}")
 if DRY:
