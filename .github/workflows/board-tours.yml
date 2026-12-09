@@ -14,9 +14,12 @@ on:
       dry_run:
         type: boolean
         default: false
+      offset:
+        type: string
+        default: "0"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: board-tours
@@ -42,6 +45,15 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IN_LIMIT: ${{ inputs.limit || '60' }}
           IN_DRY: ${{ inputs.dry_run }}
+          IN_OFF: ${{ inputs.offset || '0' }}
         run: |
-          ARGS=(--limit "$IN_LIMIT"); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          ARGS=(--limit "$IN_LIMIT" --offset "$IN_OFF"); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
           python bot/board_tours.py "${ARGS[@]}"
+      - name: Zapis odrzuconych (tours_seen)
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "outtoday-bot"
+          git config user.email "outtoday-bot@users.noreply.github.com"
+          git add audit/tours_seen.txt 2>/dev/null || exit 0
+          git commit -m "tours: sprawdzone wycieczki" || exit 0
+          git pull --rebase && git push

@@ -88,7 +88,11 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=60)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--offset", type=int, default=0, help="pomiń pierwszych N kandydatów z listy (już sprawdzone)")
     a = ap.parse_args()
+    seen_f = os.path.join(ROOT, "audit", "tours_seen.txt")  # sprawdzone i odrzucone – nie otwieramy drugi raz (koszt)
+    seen = {l.split(" | ")[1].strip() for l in open(seen_f, encoding="utf-8") if " | " in l} if os.path.exists(seen_f) else set()
+    new_seen = []
     import anthropic  # noqa: E402
     import cachefix  # noqa: E402,F401  (koszt i limit miesięczny)
     db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
@@ -99,7 +103,7 @@ def main() -> int:
     added = skipped = opened = 0
     out = []
     with R.Browser() as br:
-        todo = [c for c in gather(br) if c["url"].rstrip("/").lower() not in known_urls]
+        todo = [c for c in gather(br)[a.offset:] if c["url"].rstrip("/").lower() not in known_urls and c["url"] not in seen]
         print(f"BT|LIST|nowych (bez tego samego linku w bazie) {len(todo)}")
         for t in todo:
             if opened >= a.limit:
@@ -122,19 +126,20 @@ def main() -> int:
             usage["out"] += r.usage.output_tokens
             d = next((b.input for b in r.content if b.type == "tool_use"), {})
             if not d.get("keep"):
-                print(f"BT|NO|{t['name']}|{d.get('why_not') or '-'}"); skipped += 1; continue
+                new_seen.append(t["url"]); print(f"BT|NO|{t['name']}|{d.get('why_not') or '-'}"); skipped += 1; continue
             city = d.get("city") or t["hint_city"]
             if city not in CITIES:
-                print(f"BT|NO|{t['name']}|brak miasta w ZEA"); skipped += 1; continue
+                new_seen.append(t["url"]); print(f"BT|NO|{t['name']}|brak miasta w ZEA"); skipped += 1; continue
             name = re.sub(r"\s+", " ", (d.get("name") or t["name"])).strip()
             if len(name) > 75:  # obcięcie na granicy słowa, bez urwanych końcówek
                 name = re.sub(r"[\s,&+–-]+\S*$", "", name[:76]).strip(" ,&+–-")
+                name = re.sub(r"\s+(at|with|and|in|the|of|for|from|to|by)$", "", name, flags=re.I)
             dup = [p for p in places if p.get("city") == city and similar(name, p["name"])]
             if dup:
-                print(f"BT|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue
+                new_seen.append(t["url"]); print(f"BT|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue
             desc = (d.get("description") or "").strip()
             if len(desc) < 60 or re.search(r"\b(page|website|listing)\b", desc, re.I) or R.copied_text(desc, R.norm(text)):
-                print(f"BT|NO|{name}|słaby lub skopiowany opis"); skipped += 1; continue
+                new_seen.append(t["url"]); print(f"BT|NO|{name}|słaby lub skopiowany opis"); skipped += 1; continue
             op = (d.get("operator") or "").strip()
             row = {"name": name, "category": "daytrips", "area": d.get("area") or None, "city": city, "description": desc[:300],
                    "hours_text": d.get("duration") or None, "price_text": d.get("price_text") or None, "is_free": False,
@@ -148,6 +153,10 @@ def main() -> int:
             added += 1
             print(f"BT|ADD|{name}|{city}|{d.get('price_text') or '-'}|{desc[:120]}")
             time.sleep(1)
+    if new_seen and not a.dry_run:
+        with open(seen_f, "a", encoding="utf-8") as f:
+            for u in new_seen:
+                f.write(f"{time.strftime('%Y-%m-%d')} | {u}\n")
     cost = usage["in"] / 1e6 * 1 + usage["out"] / 1e6 * 5
     print(f"BT|SUMMARY|otwarte {opened}|dodane {added}|pominięte {skipped}|koszt ok. ${cost:.2f}" + (" [próba]" if a.dry_run else ""))
     if out:
