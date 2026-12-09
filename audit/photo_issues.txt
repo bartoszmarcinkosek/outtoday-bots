@@ -155,3 +155,7 @@
 2026-12-09 | event | a648d8e1-7225-4a4f-99cb-1d1547d2937b | Sebastien Leger at Bâoli Dubai | got dj-2 | AI: Night club scene, but the event starts at 14:00 in the afternoon.
 2026-12-09 | event | c5cc022a-2700-441c-9ecc-3b801a4e6151 | Bootcamp | got fitness-1 | AI: Shows an outdoor beach-side sunset class, but the card is an indoor studio at a ladies club, with a man present.
 2026-12-09 | event | feb76073-2007-4e67-8147-715ba57f2579 | Jason Derulo at Urban Be Beach | got beaches-60 | AI: Bright daytime beach photo for a 21:00 night concert.
+2026-12-09 | place | 1fc5585c-d86e-4268-ad75-2629af6c376e | Hop On Hop Off Tour Of Abu Dhabi | got daytrips-1 | AI WEAK: Shows a rural mountain wadi, not Abu Dhabi city sights or a red open-top bus tour
+2026-12-09 | place | 62569975-f936-487e-b669-bcb6bf704b8f | Archaeological Tour | got daytrips-1 | AI WEAK: Pleasant photo, but the mountain wadi scenery doesn't match Mleiha's flat desert archaeological sites.
+2026-12-09 | place | 973e6854-386c-4e95-85f3-6c515460e536 | Royal Shaheen Private Dubai Falconry Safari With Breakfast | got daytrips-1 | AI WEAK: Shows a rocky mountain wadi rather than the Dubai desert reserve's dunes; a 4x4 on a road fits loosely.
+2026-12-09 | place | f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0 | Snorkeling Trip in Fujairah with Shared Transfers from Dubai | got daytrips-1 | AI WEAK: Fits Fujairah scenery but shows mountains, not the Gulf of Oman or snorkeling.

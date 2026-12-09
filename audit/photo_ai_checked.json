@@ -879,6 +879,11 @@
 "photo": "comedy-2",
 "verdict": "OK"
 },
+"1009f999-2304-4d94-91e9-c337255990ba": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "1017aa7c-f38c-4df6-bc18-38a6fd436103": {
 "date": "2026-12-06",
 "photo": "creek_boulevard-60",
@@ -1007,6 +1012,11 @@
 "11bccd7b-96fe-4315-870c-968c57f6b8d3": {
 "date": "2026-12-06",
 "photo": "museums-80",
+"verdict": "OK"
+},
+"11c1c735-678b-4ef5-9588-6ba05796436e": {
+"date": "2026-12-09",
+"photo": "daytrips-4",
 "verdict": "OK"
 },
 "11cc5a3d-aaa0-4c43-9f92-20f9da3149b7": {
@@ -1309,6 +1319,11 @@
 "photo": "golf-50",
 "verdict": "OK"
 },
+"168adf60-ab54-4adc-8de3-6072bfe295f4": {
+"date": "2026-12-09",
+"photo": "daytrips-80",
+"verdict": "OK"
+},
 "16954434-c3ff-4186-abb6-76c08c590bcb": {
 "date": "2026-12-06",
 "photo": "books-61",
@@ -1427,6 +1442,11 @@
 "18f6bf53-c3ed-4043-9c1a-be7db8fd8e9f": {
 "date": "2026-12-06",
 "photo": "dinner-7",
+"verdict": "OK"
+},
+"18f7ec57-f3ca-46d5-9b3f-0c623849d9af": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "19128cd5-8668-4ad1-8102-60d64adfc4b7": {
@@ -1843,6 +1863,11 @@
 "date": "2026-12-08",
 "photo": "concert-1",
 "verdict": "OK"
+},
+"1fc5585c-d86e-4268-ad75-2629af6c376e": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "WEAK"
 },
 "1fd24b2e-08c8-427b-8640-5a41ed7d18eb": {
 "date": "2026-12-09",
@@ -2669,6 +2694,11 @@
 "photo": "ladies_night-2",
 "verdict": "OK"
 },
+"2c8841e2-5d75-4ba0-82f5-da9ead473fcb": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
+"verdict": "OK"
+},
 "2ca07bb6-7f16-46b3-9438-3ea1929e2020": {
 "date": "2026-12-06",
 "photo": "comedy-3",
@@ -2974,6 +3004,11 @@
 "photo": "xmas-8",
 "verdict": "OK"
 },
+"331e5c05-a483-4400-96d4-2d4dc91133dc": {
+"date": "2026-12-09",
+"photo": "daytrips-80",
+"verdict": "OK"
+},
 "3339794c-db3e-47f2-b468-97e4c0882334": {
 "date": "2026-12-06",
 "photo": "boat-1",
@@ -3164,6 +3199,11 @@
 "photo": "fort-1",
 "verdict": "OK"
 },
+"37014548-093a-4df6-98f8-767cbb7db75e": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
+"verdict": "OK"
+},
 "372bca9a-9602-422b-8afa-6f426b239195": {
 "date": "2026-11-29",
 "photo": "expo-1",
@@ -3252,6 +3292,11 @@
 "388b3c1d-c033-4731-93c6-d89965cd7887": {
 "date": "2026-12-07",
 "photo": "cinema_indoor-1",
+"verdict": "OK"
+},
+"38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "38fa12fe-5348-4763-854b-55e1c8ea1c6c": {
@@ -3659,6 +3704,11 @@
 "photo": "xmas-8",
 "verdict": "OK"
 },
+"3e2c7867-4736-409c-975a-32ab36ac6289": {
+"date": "2026-12-09",
+"photo": "daytrips-80",
+"verdict": "OK"
+},
 "3e309bca-b28d-4cd2-afd7-f32676a7a7a7": {
 "date": "2026-11-30",
 "photo": "lm_madinat-31",
@@ -3727,6 +3777,11 @@
 "3f38136d-2629-4ab1-b50c-2ff03fefa590": {
 "date": "2026-12-06",
 "photo": "lm_p_cinema_akil-1",
+"verdict": "OK"
+},
+"3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55": {
+"date": "2026-12-09",
+"photo": "daytrips-4",
 "verdict": "OK"
 },
 "3f4c7e5a-9ced-4713-8850-3cd19f9cc2cc": {
@@ -5054,6 +5109,11 @@
 "photo": "xmas-73",
 "verdict": "OK"
 },
+"58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "58e23849-ec0c-4150-a6ea-c6bf16f5dac6": {
 "date": "2026-12-06",
 "photo": "cinema_indoor-1",
@@ -5593,6 +5653,11 @@
 "date": "2026-12-06",
 "photo": "lm_p_jebel_hafit_desert_park-3",
 "verdict": "OK"
+},
+"62569975-f936-487e-b669-bcb6bf704b8f": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "WEAK"
 },
 "6263d1e7-3d91-4e3a-a0d6-864e18b18a49": {
 "date": "2026-12-07",
@@ -6989,6 +7054,11 @@
 "photo": "museums-1",
 "verdict": "OK"
 },
+"7a70e0b4-fe19-4665-ae9c-fda516166851": {
+"date": "2026-12-09",
+"photo": "speedboat-1",
+"verdict": "OK"
+},
 "7a77f99e-705c-4473-a855-369ce6aead31": {
 "date": "2026-12-06",
 "photo": "comedy-2",
@@ -7754,6 +7824,11 @@
 "photo": "lunch-4",
 "verdict": "OK"
 },
+"89920ab9-b3bd-4c40-af1b-84b1e01c5aaa": {
+"date": "2026-12-09",
+"photo": "lm_palm-32",
+"verdict": "OK"
+},
 "89bd6ee7-dbf4-4ff5-b6c9-417e0de0ba1e": {
 "date": "2026-12-06",
 "photo": "lunch-4",
@@ -8514,6 +8589,11 @@
 "photo": "orchestra-1",
 "verdict": "OK"
 },
+"973e6854-386c-4e95-85f3-6c515460e536": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "WEAK"
+},
 "97405fb3-a6ce-43e9-a6cf-6f3009293201": {
 "date": "2026-12-06",
 "photo": "golf-40",
@@ -8564,6 +8644,11 @@
 "photo": "night_out-7",
 "verdict": "OK"
 },
+"990b6527-a64a-47d5-b387-10d175500ba5": {
+"date": "2026-12-09",
+"photo": "daytrips-80",
+"verdict": "OK"
+},
 "990eb7c3-1265-4382-85bf-414c69e5f8bf": {
 "date": "2026-12-06",
 "photo": "concert-1",
@@ -8584,6 +8669,11 @@
 "photo": "staycation-5",
 "verdict": "OK"
 },
+"99972871-4bf2-4a94-b5c7-1c5a7781da7f": {
+"date": "2026-12-09",
+"photo": "boat-1",
+"verdict": "OK"
+},
 "9a138062-f763-4611-beb7-2503b33da4f8": {
 "date": "2026-12-06",
 "photo": "day_pass-40",
@@ -8597,6 +8687,11 @@
 "9a587d7d-f4bd-43da-9149-fed537114d37": {
 "date": "2026-12-06",
 "photo": "night_out-7",
+"verdict": "OK"
+},
+"9a70bb1a-b52f-4351-bb59-c1bdf2ab6be8": {
+"date": "2026-12-09",
+"photo": "lm_marina-30",
 "verdict": "OK"
 },
 "9a713394-b3f1-44aa-b6c1-1ab66e8df3fc": {
@@ -9087,6 +9182,11 @@
 "a333ac86-a8cd-4d2e-bbe7-73f7f645fc12": {
 "date": "2026-12-06",
 "photo": "day_pass-4",
+"verdict": "OK"
+},
+"a3445e35-7bb3-47d0-8533-b3aeed1bc270": {
+"date": "2026-12-09",
+"photo": "boat-2",
 "verdict": "OK"
 },
 "a3762159-c158-4d2b-a17c-490bff079547": {
@@ -9767,6 +9867,11 @@
 "ae994250-2666-4138-a805-3d43d9b50518": {
 "date": "2026-12-06",
 "photo": "nye-1",
+"verdict": "OK"
+},
+"aecc7609-a6ac-492b-bfa6-ca7ee7bc3577": {
+"date": "2026-12-09",
+"photo": "horseriding-1",
 "verdict": "OK"
 },
 "aeff2c7a-f475-4659-b16c-62b680b43e0d": {
@@ -12139,6 +12244,11 @@
 "photo": "comedy-2",
 "verdict": "OK"
 },
+"d919f773-e786-4925-9d6b-2d116f1b81d2": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "d924c7dc-736d-409d-baac-7a66f7342b32": {
 "date": "2026-12-06",
 "photo": "night_out-40",
@@ -12769,6 +12879,11 @@
 "photo": "comedy-50",
 "verdict": "OK"
 },
+"e4828e41-31e7-4af1-bbb7-7f468db4c027": {
+"date": "2026-12-09",
+"photo": "lm_burj_khalifa-34",
+"verdict": "OK"
+},
 "e4838733-2f35-48e9-8ea1-b10f33b0bfab": {
 "date": "2026-12-06",
 "photo": "exhibition-41",
@@ -12777,6 +12892,11 @@
 "e4955364-9c91-4b86-b78b-ff9b137e9798": {
 "date": "2026-12-06",
 "photo": "lm_p_ritz_al_wadi-8",
+"verdict": "OK"
+},
+"e49a0da5-3109-43ae-9218-66a41c8f7861": {
+"date": "2026-12-09",
+"photo": "daytrips-80",
 "verdict": "OK"
 },
 "e4abe0db-0dbd-471b-9fce-0a5f800544a2": {
@@ -12907,6 +13027,11 @@
 "e6d5334a-1d71-4c6a-aee0-1df6bd06069f": {
 "date": "2026-12-06",
 "photo": "happy_hour-1",
+"verdict": "OK"
+},
+"e6f0f73b-fae0-45b5-920a-c2c264fd8dba": {
+"date": "2026-12-09",
+"photo": "speedboat-1",
 "verdict": "OK"
 },
 "e6f2419b-2a3f-4bed-895e-7e9901145ab8": {
@@ -13272,6 +13397,11 @@
 "ed063a34-e26f-4991-bb88-e524aaf3bfb3": {
 "date": "2026-12-06",
 "photo": "horseriding-1",
+"verdict": "OK"
+},
+"ed09ba79-6f19-4b6d-a6d4-8219ec565f45": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
 "verdict": "OK"
 },
 "ed41f36a-ece8-4497-bd57-e9450cf1d9a3": {
@@ -13789,6 +13919,11 @@
 "photo": "night_out-60",
 "verdict": "OK"
 },
+"f606c77d-58cb-4f61-8da0-a1bc421d29f6": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "f6145b19-8f95-4578-9580-16061b41f21f": {
 "date": "2026-12-06",
 "photo": "kids_art-80",
@@ -13863,6 +13998,11 @@
 "date": "2026-12-06",
 "photo": "cricket-80",
 "verdict": "OK"
+},
+"f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0": {
+"date": "2026-12-09",
+"photo": "daytrips-1",
+"verdict": "WEAK"
 },
 "f755dc52-9e71-4131-9d62-5746f4a13656": {
 "date": "2026-12-06",
