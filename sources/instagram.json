@@ -3731,6 +3731,111 @@
   {
    "username": "thaer.select",
    "city": "Dubai"
+  },
+  {
+   "username": "brownbearmagicshop",
+   "city": "Dubai",
+   "venue": "Brown Bear Magic Cafe & Shop"
+  },
+  {
+   "username": "delanohotels",
+   "city": "Dubai",
+   "venue": "Gohan, Delano Dubai"
+  },
+  {
+   "username": "dubai_marine",
+   "city": "Dubai",
+   "venue": "Dubai Marine Beach Resort & Spa"
+  },
+  {
+   "username": "elitebybloshotel",
+   "city": "Dubai",
+   "venue": "Monarch Coffee Shop, Elite Byblos Hotel"
+  },
+  {
+   "username": "gulfnews",
+   "city": "Fujairah",
+   "venue": "Wadi Al Abadilah Trail"
+  },
+  {
+   "username": "hiveboardgamecafe",
+   "city": "Dubai",
+   "venue": "Hive Board Game Cafe"
+  },
+  {
+   "username": "househype",
+   "city": "Dubai",
+   "venue": "House of Hype"
+  },
+  {
+   "username": "infinitylumieres",
+   "city": "Dubai",
+   "venue": "Infinity des Lumières"
+  },
+  {
+   "username": "khalidia_palace_hotel_dubai",
+   "city": "Dubai",
+   "venue": "Khalidia Palace Hotel Dubai"
+  },
+  {
+   "username": "mancitychallenge",
+   "city": "Abu Dhabi",
+   "venue": "Manchester City Challenge"
+  },
+  {
+   "username": "peaksy.ae",
+   "city": "Abu Dhabi",
+   "venue": "Peaksy"
+  },
+  {
+   "username": "picassoartists",
+   "city": "Dubai",
+   "venue": "Picasso Artists"
+  },
+  {
+   "username": "potsnpaints_cafe",
+   "city": "Dubai",
+   "venue": "Pots & Paints Cafe"
+  },
+  {
+   "username": "sharjah24",
+   "city": "Sharjah",
+   "venue": "Najd Al Maqsar Heritage Village"
+  },
+  {
+   "username": "sharjaharchaeology",
+   "city": "Sharjah",
+   "venue": "Dibba Al Hisn Fort"
+  },
+  {
+   "username": "straydogscenter",
+   "city": "Umm Al Quwain",
+   "venue": "Stray Dogs Center UAQ"
+  },
+  {
+   "username": "thenationalnews.com",
+   "city": "Abu Dhabi",
+   "venue": "Al Wathba Salt Lake"
+  },
+  {
+   "username": "theworkshopdubai",
+   "city": "Dubai",
+   "venue": "The Workshop"
+  },
+  {
+   "username": "toshidubai2.0",
+   "city": "Dubai",
+   "venue": "Toshi, Grand Millennium Dubai"
+  },
+  {
+   "username": "uaemcy",
+   "city": "Umm Al Quwain",
+   "venue": "Falaj Al Mualla Fort"
+  },
+  {
+   "username": "zhic_uae",
+   "city": "Abu Dhabi",
+   "venue": "Free Arabic Classes – Zayed House for Islamic Culture"
   }
  ]
 }
