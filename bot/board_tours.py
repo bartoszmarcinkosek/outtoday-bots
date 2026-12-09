@@ -141,9 +141,6 @@ def main() -> int:
             if len(desc) < 60 or re.search(r"\b(page|website|listing)\b", desc, re.I) or R.copied_text(desc, R.norm(text)):
                 new_seen.append(t["url"]); print(f"BT|NO|{name}|słaby lub skopiowany opis"); skipped += 1; continue
             op = (d.get("operator") or "").strip()
-            if d.get("price_text") and "USD" in d["price_text"]:  # 9.12.2026 Bartosz: ceny w AED (kurs stały 3,6725)
-                d["price_text"] = re.sub(r"USD\s*([\d,]+(?:\.\d+)?)",
-                                         lambda m: f"AED {round(float(m.group(1).replace(',', '')) * 3.6725):,}", d["price_text"])
             row = {"name": name, "category": "daytrips", "area": d.get("area") or None, "city": city, "description": desc[:300],
                    "hours_text": d.get("duration") or None, "price_text": d.get("price_text") or None, "is_free": False,
                    "kid_friendly": bool(d.get("kid_friendly")), "is_indoor": False, "official_url": t["url"], "status": "approved",
