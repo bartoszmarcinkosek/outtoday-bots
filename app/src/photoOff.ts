@@ -196,4 +196,5 @@ export const PHOTO_OFF = new Set<string>([
   'a550f345-454a-4746-b3bb-38104d47594b', // Kebdah Canyon   Loop – AI 2026-12-09: Shows tennis at night, but the card is an afternoon canyon hike. (było sport-3)
   'c8cd768c-3a6a-48c7-aaad-ea02c338129e', // Christmas Eve Festive Roast – AI 2026-12-09: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills. (było xmas-9)
   'f68b8a4c-683e-49fc-a386-8bfeba5a1fd3', // (Women Only) The Pretty Little Evening – AI 2026-12-09: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai. (było nightlife-61)
+  '42a70158-151d-425f-9651-751bed12a415', // After Dark Friday Brunch – AI 2026-12-09: Card is an after-dark Friday night brunch, but the photo is clearly daytime. (było brunch-50)
 ]);

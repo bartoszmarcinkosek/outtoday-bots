@@ -176,3 +176,4 @@
 2026-12-09 | event | a550f345-454a-4746-b3bb-38104d47594b | Kebdah Canyon   Loop | got sport-3 | AI: Shows tennis at night, but the card is an afternoon canyon hike.
 2026-12-09 | event | c8cd768c-3a6a-48c7-aaad-ea02c338129e | Christmas Eve Festive Roast | got xmas-9 | AI: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills.
 2026-12-09 | event | f68b8a4c-683e-49fc-a386-8bfeba5a1fd3 | (Women Only) The Pretty Little Evening | got nightlife-61 | AI: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai.
+2026-12-09 | deal | 42a70158-151d-425f-9651-751bed12a415 | After Dark Friday Brunch | got brunch-50 | AI: Card is an after-dark Friday night brunch, but the photo is clearly daytime.
