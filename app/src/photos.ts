@@ -713,7 +713,7 @@ const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_ki
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'italian-2': 'Dubai', 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
@@ -733,6 +733,8 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // 9.12 przegląd: sushi z szampanem (brunch-5) przy brunchach w pubach i grillowniach – tylko brunch azjatycki / z owocami morza
+  ['brunch-5', /sushi|japan|asian|nikkei|seafood|oyster|surf|sanctum/i],
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
   // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
   ['sport-3', /tennis/i],
@@ -955,7 +957,7 @@ const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
 // 2.12 przegląd: fajerwerki nad wieżowcami (nye-1, nye-3) dostawały kolacje sylwestrowe w Fudżajrze, RAK, Ajmanie i UAQ
-const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
+const SKYLINE_FILES = new Set(['nye-4', 'nye-40', 'dinner-40', 'night_out-60', 'night_out-8', 'nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
 // Zdjęcia wyłączone (pliki zostają do decyzji właściciela): AI narysowało inny budynek niż prawdziwy
 // – Etihad Arena ma pofalowaną, poziomo żłobkowaną fasadę, a nie kopułę ani „czaszę” (zgłoszenie 27.11.2026)
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
@@ -967,7 +969,7 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
+const SEA_STRICT = new Set(['yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
@@ -1641,6 +1643,29 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 9.12 środowy przegląd całej bazy (plansze): karty z zastępczym zdjęciem po kontroli AI i pojedyncze złe rodzaje
+  ['1cf44007-333e-4588-90e0-41bdd8ff1ff0', ['coffeefest-70']],  // Coffee and Chocolate Event (Al Ain, park) – stoisko z kawą i czekoladą w parku (GPT 7.12, obejrzane)
+  ['5b6ee20a-0312-4490-8ee6-40618f8ea8c8', ['community-1']],  // Texas Holdem (Poker) – gra przy stole, nie rzeźba w galerii
+  ['1b4c0d0f-9f47-420f-b210-e24504c4035d', ['community-1']],  // Free Ludo Games – gra planszowa przy stole, nie latawce w parku
+  ['35ecfe64-fc76-4a72-99a6-0698b37839df', ['kids-4']],  // Playnest Sensory Session (XPark Jr) – sala zabaw z basenem kulek, nie plaża
+  ['bfbc4aa5-0f19-4413-b854-56c00fddc228', ['santa-61']],  // Beyond Frost & Wonder (Ibn Battuta Mall) – świąteczna wioska z Mikołajem w centrum handlowym, nie koncert
+  ['3e0d21ad-7f8a-462b-b044-b6893093f5bb', ['kids_art-80']],  // Christmas Party at Gogo Village – dzieci robią świąteczne ozdoby, nie nocny jarmark
+  ['e42eae0e-7797-4d47-b935-ac096bc6454c', ['theatre-82']],  // New Year Miracles – Children's Musical – noworoczny spektakl na scenie, nie spacer po plaży
+  ['1b41df58-a360-4f90-becf-89c630b51276', ['lm_khorfakkan_amph-30']],  // Kuwaiti Samra Night – amfiteatr w Khorfakkan (jak inne koncerty tam), nie wokalista rockowy
+  ['b20942f1-31a8-4bb1-9be8-55f956003ebd', ['arabic-60']],  // Rhythms of Tradition (Qasr Al Hosn) – muzyka tradycyjna, nie galeria
+  ['1a7e59ef-6816-4434-9e2b-732fb3a3e833', ['arabic-60']],  // Rhythms of Tradition (Al Maqta Museum) – muzyka tradycyjna, nie wnętrze muzeum
+  ['20787f35-20d1-41ee-ab6a-e919384ad2a6', ['lm_p_nhm_ad-30']],  // Yoga Beneath the Dinosaurs – prawdziwe zdjęcie Natural History Museum (szkielet dinozaura), nie plaża
+  ['6d9ced08-ef6c-4241-9fff-ab47c4c389a1', ['brunch-6']],  // New Year's Day Poolside Brunch – brunch przy basenie w dzień
+  ['ae3c7f6d-2b87-4650-9b1c-910c19d971f9', ['dinner-11']],  // A Celebration to Share at Mekong – kuchnia azjatycka
+  ['d8c223c7-68d8-4d91-8feb-d4386b4b82f1', ['dinner-11']],  // Spoons of the Season – lekcja gotowania kuchni tajskiej (Anantara), nie biuro
+  ['3bb7320a-40cb-40c7-8f0c-0dc85c90b230', ['yoga-51']],  // Full Moon Gong Bath Meditation – medytacja w grupie, nie spotkanie przy laptopach
+  ['597d6f4d-43d9-47b6-9602-56cbc3eafc8b', ['sportscreen-80']],  // Arsenal Fan Zone (Meydan) – kibice przed ekranem, nie ring bokserski
+  ['f84aab0a-b9ce-4621-9c72-1b96fbaa6ba0', ['fitness-1']],  // Bootcamp (Lions Sports) – trening w plenerze, nie ring
+  ['2bd34fff-aa93-480b-8e70-a9160b6009ef', ['concert-1']],  // Björn Again (zespół – hołd dla ABBA) – koncert, nie DJ
+  ['8bf54c2b-d2af-416e-a4f2-a6cb9e90d88b', ['talk-1']],  // TEDx Al Falah Youth – wystąpienia na scenie, nie galeria
+  ['b645768d-cc7d-4118-a870-6efcd0f88b54', ['talk-1']],  // Archaeology of the UAE Conference – sala konferencyjna, nie galeria
+  ['c00bd5d4-502f-454b-bc19-879759968b2a', ['theatre-1']],  // Le Porteur D'Histoire (The Junction) – spektakl, nie galeria
+  ['9c72f3a7-4b31-4f3d-8c95-bf88758e26e1', ['chocolate-80']],  // Chocolate Creation Experience (Mövenpick Marjan) – warsztat czekolady, nie basen
   ['498f2532-67e0-4fba-9414-69d186e9c315', ['golf-50']],  // Abu Dhabi Championship 2027 (Yas Links) – turniej, a dostawał Topgolf nocą (tester B 9.12)
   ['0ec96c16-cb75-490b-b232-c591f8919c10', ['yoga-1']],  // Stillness Under the Stars (Anantara Mina, plaża) – joga i medytacja, a dostawała wydmy z samotną postacią (tester A 9.12)
   ['dd7e85c9-fe1d-4024-8324-351e768557b0', ['dinner-50']],  // 7.12 Winter Flavours by the Beach (Sharjah Ladies Club): stół na plaży, bez ludzi i alkoholu

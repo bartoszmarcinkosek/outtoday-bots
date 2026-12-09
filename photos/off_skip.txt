@@ -6,3 +6,8 @@ cc1db7cb AI portret konkretnego miejsca (Abandoned Masjid Dibba) – zakaz
 d5177548 na ekranie prawdziwi bokserzy (wizerunek osób)
 dd7e85c9 mężczyzna w tle przy klubie tylko dla pań
 e42eae0e widoczne twarze dzieci
+795fab6d zielony ogród jak w Europie, dzieci na pierwszym planie (GPT 7.12)
+798b0580 ludzie w płaszczach i kurtkach – nie klimat ZEA (GPT 7.12)
+89cff76e stroje kąpielowe na pierwszym planie i napis na tabliczce (GPT 7.12)
+8af288df odkryty brzuch i ramiona na pierwszym planie, panorama miasta przy karcie z Abu Zabi (GPT 7.12)
+e6f2419b sukienki na ramiączkach na pierwszym planie (zasada skromnego ubioru, GPT 7.12)
