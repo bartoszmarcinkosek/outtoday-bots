@@ -159,3 +159,5 @@
 2026-12-09 | place | 62569975-f936-487e-b669-bcb6bf704b8f | Archaeological Tour | got daytrips-1 | AI WEAK: Pleasant photo, but the mountain wadi scenery doesn't match Mleiha's flat desert archaeological sites.
 2026-12-09 | place | 973e6854-386c-4e95-85f3-6c515460e536 | Royal Shaheen Private Dubai Falconry Safari With Breakfast | got daytrips-1 | AI WEAK: Shows a rocky mountain wadi rather than the Dubai desert reserve's dunes; a 4x4 on a road fits loosely.
 2026-12-09 | place | f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0 | Snorkeling Trip in Fujairah with Shared Transfers from Dubai | got daytrips-1 | AI WEAK: Fits Fujairah scenery but shows mountains, not the Gulf of Oman or snorkeling.
+2026-12-09 | place | 2f749fff-8a91-47e7-8ca4-4bd44a458cc5 | Dubai Morning Heritage Safari by Vintage G-Class & Al Marmoom Oasis | got daytrips-1 | AI WEAK: Shows a mountain gorge, not the Al Marmoom dunes; the oasis and vehicle loosely fit.
+2026-12-09 | place | 32f0726a-27d1-42d5-8d46-027bbc2926b6 | The Fort - Lisaili Desert Experience | got daytrips-1 | AI WEAK: Mountain wadi scene, not the dune desert camp the card describes; a generic arid landscape fits only loosely.
