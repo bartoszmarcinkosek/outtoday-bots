@@ -2,7 +2,7 @@ name: Board tours (tour sellers -> Day Trips)
 
 # Bartosz 9.12.2026: płatne wycieczki (safari, rejsy, zwiedzanie, góry) jako karty Day Trips – bot/board_tours.py.
 # Raz w tygodniu (czwartek ok. 05:20 Dubaj). Każdy przebieg kończy bramka jakości (qa-after-bots.yml) i dobór zdjęć
-# (photo-ai-check.yml). Koszt ok. 0,005 USD za otwartą stronę wycieczki (limit 60 = do ok. 0,30 USD).
+# (photo-ai-check.yml). Koszt ok. 0,0005 USD za otwartą stronę wycieczki (limit 60 = ok. 0,03 USD).
 on:
   schedule:
     - cron: "20 1 * * 4"

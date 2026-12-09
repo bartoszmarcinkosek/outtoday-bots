@@ -8,7 +8,7 @@ góry, wadi, kajaki z przewodnikiem…), i wypełnia kartę własnymi słowami: 
 Bilety wstępu do jednego miejsca (muzeum, park rozrywki, zoo) i jednorazowe wydarzenia odrzuca – to nie Day Trips.
 Duplikaty: ten sam link albo podobna nazwa w tym samym mieście (także odrzucone wcześniej) – pomija.
 Wpis idzie jako 'approved'; zaraz po przebiegu qa-after-bots.yml (bramka jakości) cofa do 'pending' wszystko z błędem,
-a photo-ai-check.yml dobiera zdjęcie. Koszt ok. 0,005 USD za stronę.
+a photo-ai-check.yml dobiera zdjęcie. Koszt ok. 0,0005 USD za stronę (pełny cennik liczy cachefix).
 Uruchomienie: python bot/board_tours.py [--limit 60] [--dry-run]"""
 from __future__ import annotations
 import argparse, json, os, re, sys, time
@@ -157,7 +157,7 @@ def main() -> int:
         with open(seen_f, "a", encoding="utf-8") as f:
             for u in new_seen:
                 f.write(f"{time.strftime('%Y-%m-%d')} | {u}\n")
-    cost = usage["in"] / 1e6 * 1 + usage["out"] / 1e6 * 5
+    cost = usage["in"] / 1e6 * 0.10 + usage["out"] / 1e6 * 0.50  # cennik Haiku 5.5 (jak cachefix)
     print(f"BT|SUMMARY|otwarte {opened}|dodane {added}|pominięte {skipped}|koszt ok. ${cost:.2f}" + (" [próba]" if a.dry_run else ""))
     if out:
         json.dump({"note": "board_tours.py – wycieczki jako Day Trips", "places": out},
