@@ -1665,6 +1665,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['8bf54c2b-d2af-416e-a4f2-a6cb9e90d88b', ['talk-1']],  // TEDx Al Falah Youth – wystąpienia na scenie, nie galeria
   ['b645768d-cc7d-4118-a870-6efcd0f88b54', ['talk-1']],  // Archaeology of the UAE Conference – sala konferencyjna, nie galeria
   ['c00bd5d4-502f-454b-bc19-879759968b2a', ['theatre-1']],  // Le Porteur D'Histoire (The Junction) – spektakl, nie galeria
+  ['d566947c-c768-44c7-ad33-1fb095d147fc', ['yoga-51']],  // The Wellness Circle (ZOYA, Ajman) – zajęcia wellness w grupie; joga na plaży odpadła (brak morza), a zastępstwem była gra planszowa
+  ['10f8fd9f-55d3-477b-b136-97ebd4bb95f0', ['nye-52']],  // Welcome 2027 at Vida Umm Al Quwain – fajerwerki nad plażą (bez wieżowców)
   ['9c72f3a7-4b31-4f3d-8c95-bf88758e26e1', ['chocolate-80']],  // Chocolate Creation Experience (Mövenpick Marjan) – warsztat czekolady, nie basen
   ['498f2532-67e0-4fba-9414-69d186e9c315', ['golf-50']],  // Abu Dhabi Championship 2027 (Yas Links) – turniej, a dostawał Topgolf nocą (tester B 9.12)
   ['0ec96c16-cb75-490b-b232-c591f8919c10', ['yoga-1']],  // Stillness Under the Stars (Anantara Mina, plaża) – joga i medytacja, a dostawała wydmy z samotną postacią (tester A 9.12)
