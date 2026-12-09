@@ -11,6 +11,14 @@ on:
       dry:
         type: string
         default: ""
+      minlen:
+        description: "Opis krótszy niż tyle znaków jest uzupełniany"
+        type: string
+        default: "40"
+      limit:
+        description: "Najwyżej tyle kart (ok. 0,004 USD za kartę)"
+        type: string
+        default: "150"
 permissions:
   contents: read
 jobs:
@@ -29,6 +37,8 @@ jobs:
           DRY: ${{ github.event.inputs.dry }}
           TABLE: ${{ github.event.inputs.table }}
           FROM: ${{ github.event.inputs.from || '2026-11-27' }}
+          MINLEN: ${{ github.event.inputs.minlen || '40' }}
+          LIMIT: ${{ github.event.inputs.limit || '150' }}
       - name: Bramka jakości – lista nowych pozycji do sprawdzenia (QA after bots)
         if: always()
         uses: actions/upload-artifact@v4
