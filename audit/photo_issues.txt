@@ -128,3 +128,18 @@
 2026-12-08 | event | ed81afd1-f7be-4107-9acd-15a824ed5b43 | Al Ain FC vs Hatta FC | got football-1 | AI: Night picture for a 16:45 afternoon match.
 2026-12-08 | event | 3e0d21ad-7f8a-462b-b044-b6893093f5bb | Christmas Party at Gogo Village | got xmas-60 | AI: Night market with adults drinking; card is a morning children's party with workshops and a Santa meet.
 2026-12-08 | event | c9ee70d9-cef2-4abe-9003-965b39c19437 | The World's Most Beautiful Voices: The Madrigal Singers Live in Concer | got concert-6 | AI: A standing electronic rave crowd does not match a seated choral madrigal concert in an auditorium.
+2026-12-09 | event | 2d764bff-c535-43b4-b0de-e928aed230e2 | Maya NYE Beach Party | got nye-50 | AI WEAK: Fits a New Year's party, but shows an indoor ballroom rather than a beach setting.
+2026-12-09 | event | a0241629-37ba-4e22-a028-07ca52e4d128 | New Year's Eve Gala Dinner with Sundeep Fernandes & Anand Raman | got nye-4 | AI WEAK: Fits New Year's Eve, but shows an outdoor beach scene rather than an indoor hotel gala.
+2026-12-09 | event | c53ed688-bdfd-4138-b6ab-42784743cb22 | Dubai Laughter Yoga Club Festive Special | got yoga-1 | AI WEAK: Beach and sunset scene doesn't match a city park event starting at 20:00
+2026-12-09 | event | 1b4c0d0f-9f47-420f-b210-e24504c4035d | Free Ludo Games Dubai @ Safa Sports Hall | got family-1 | AI: Outdoor kite-flying in a park, but the card is an indoor ludo games session at a sports hall.
+2026-12-09 | event | 20787f35-20d1-41ee-ab6a-e919384ad2a6 | Mindful Museum: Yoga Beneath the Dinosaurs (Mixed) | got yoga-1 | AI: Beach scene for an indoor museum yoga session under dinosaurs
+2026-12-09 | event | 2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc | UIM XCAT World Championship 2026 - Round Two | got sport-4 | AI: Boxing ring shows a different sport, not powerboat racing at a beach.
+2026-12-09 | event | 35ecfe64-fc76-4a72-99a6-0698b37839df | Playnest Sensory Session at XPark Jr | got family-4 | AI: Outdoor beach picnic for an indoor children's sensory play session at XPark Jr.
+2026-12-09 | event | 3bb7320a-40cb-40c7-8f0c-0dc85c90b230 | Full Moon Gong Bath Meditation | got yoga-1 | AI: Beach scene for an indoor gong bath at a healing institute
+2026-12-09 | event | 40a9ef58-9b42-4b72-979f-867fd46b1a47 | Little Acres Winter Holiday Camp | got kids-1 | AI: Soft-play hall doesn't match a holiday camp at a golf club with baking and exploring
+2026-12-09 | event | 5b6ee20a-0312-4490-8ee6-40618f8ea8c8 | Texas Holdem (Poker in Dubai) | got culture-2 | AI: Art installation in a gallery; the card is a Texas Hold'em poker night at a beach venue.
+2026-12-09 | event | 96020b28-7ab0-4f6e-94b4-0c782a1c98bd | Strength & Core Free Workout Session | got sport-4 | AI: A boxing arena does not match an outdoor free strength and core workout in a park.
+2026-12-09 | event | 9eaf203c-99f0-49c0-bd93-7bb999a4fbb5 | Desert Nomad Feta-Style Cheese Workshop | got workshop-80 | AI: Shows a office-style design meeting, not a hands-on cheese-making workshop with food.
+2026-12-09 | event | a529ca8a-f6d9-4217-ba8a-e34e717207fd | Evening Quest Walk: Dubai Boulevard, Downtown | got sport-4 | AI: Shows a boxing ring, but the card is an evening walking quest on Dubai Boulevard.
+2026-12-09 | event | b89135ec-3bf5-47b8-ac91-f5f26c2d400f | Cookie Decorating Workshop | got workshop-80 | AI: Shows a design studio meeting, not a cookie decorating workshop.
+2026-12-09 | event | bfbc4aa5-0f19-4413-b854-56c00fddc228 | Beyond Frost & Wonder | got festivals-3 | AI: Adult concert with fireworks doesn't match a family mall festive display with crafts and Santa.
