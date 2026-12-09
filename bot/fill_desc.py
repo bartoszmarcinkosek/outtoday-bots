@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 import anthropic
 import cachefix  # noqa: F401  (prompt caching)
+from desc_clean import clean_desc
 
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
 client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"].strip(), max_retries=6)
@@ -53,7 +54,7 @@ with R.Browser() as br:
             messages=[{"role": "user", "content": f"{KIND}: {e['title']} at {e.get('venue') or '?'} ({e['city']}) {e.get('start_date') or ''}.\n\nPAGE TEXT:\n{text}"}])
         usage["in"] += r.usage.input_tokens; usage["out"] += r.usage.output_tokens
         d = next((b.input for b in r.content if b.type == "tool_use"), {})
-        desc = (d.get("description") or "").strip()
+        desc = clean_desc((d.get("description") or "").strip())  # bez cen, biletów, godzin i dat; całe zdania
         old = (e.get("description") or "").strip()
         if len(desc) <= len(old) + 15:
             skip += 1; print("L|- nic nowego", e["title"][:50]); continue
