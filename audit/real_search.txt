@@ -1,11 +1,11 @@
-# 8.12 – słabe/zastępcze zdjęcia (Bartosz: „obejrzyj porządnie”)
-lm_p_cactus_farm_asimah | cactus farm Ras Al Khaimah
-lm_p_cactus_farm_asimah | cactus greenhouse succulents collection
-lm_p_kalba_corniche | Kalba Corniche
-lm_p_kalba_corniche | Kalba beach promenade Sharjah
-lm_al_majaz | Al Majaz Waterfront Sharjah
-lm_al_majaz | Khalid Lagoon Al Majaz park
-lm_p_hindu_temple_dubai | Hindu Temple Jebel Ali Dubai
-lm_p_hindu_temple_dubai | Hindu temple Dubai 2024
-lm_p_abandoned_masjid_dibba | Al Badiyah Mosque Fujairah
-lm_p_abandoned_masjid_dibba | old mosque Dibba ruins
+# 9.12 – miejsca z ogólnym obrazem rodzaju (środowy przegląd)
+lm_p_sharjah_archaeology_museum | Sharjah Archaeology Museum
+lm_p_al_qasimia_school | Al Qasimia School Sharjah museum of education
+lm_p_dubai_municipality_museum | Dubai Municipality Museum Deira
+lm_p_crossroads_civilizations | Crossroads of Civilizations Museum Dubai
+lm_p_hili_archaeological_park | Hili Archaeological Park Al Ain tomb
+lm_p_al_qassimi_palace | Al Qassimi Palace Ras Al Khaimah
+lm_p_rashid_al_khader_house | Ajman heritage house wind tower
+lm_p_hassa_buweid | Masfout castle Ajman fort
+lm_p_al_dhafra_fort | Al Dhafra fort Abu Dhabi
+lm_p_kalba_ice_factory | Kalba Ice Factory museum
