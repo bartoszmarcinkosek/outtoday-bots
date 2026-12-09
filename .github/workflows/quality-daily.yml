@@ -83,7 +83,9 @@ jobs:
           # startujemy boty nd/śr (czas Dubaju), jeśli nie ruszyły w ostatnich 20 h.
           DOW=$(TZ=Asia/Dubai date +%w)
           if [ "$DOW" = "0" ] || [ "$DOW" = "3" ]; then
-            for W in event-hints.yml coverage.yml; do
+            # 9.12 (Bartosz): bot prasowy tylko w niedzielę (0,52 USD za wydarzenie – za drogo); sprzedawcy biletów nd i śr
+            WS="coverage.yml"; [ "$DOW" = "0" ] && WS="event-hints.yml coverage.yml"
+            for W in $WS; do
               LAST=$(gh run list -w $W -L1 --json createdAt -q '.[0].createdAt' 2>/dev/null || true)
               if [ -z "$LAST" ] || [ $(( $(date +%s) - $(date -d "$LAST" +%s) )) -gt 72000 ]; then
                 echo "start $W"; gh workflow run $W || true
