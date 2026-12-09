@@ -777,3 +777,18 @@ weaving-2 | kobieta w abai tka tradycyjny dywan Al Sadu na krośnie pod daszkiem
 winter_camp-60 | dzieci z plecakami na zajęciach w ogrodzie Expo City (kopuła Al Wasl w tle), stół z lupą i roślinami
 kids_run-60 | dzieci biegną promenadą nad morzem, góry w tle (Fudżajra / Khor Fakkan)
 lm_v_bar_du_port_rak-33 | plaża z białymi kabanami i parasolami, turkusowe morze (Bar du Port Beach, RAK)
+rock-1 | gitarzysta metalowy z długimi włosami na scenie w dymie i czerwonych światłach, tłum z rogami
+yoga-51 | joga na tarasie na dachu o zachodzie słońca, kilka kobiet na matach, rośliny
+lm_p_mushrif_park-1 | prawdziwe zdjęcie: zielony trawnik i drzewa w Mushrif Park, dzień
+lm_burj_khalifa-30 | prawdziwe zdjęcie: Burj Khalifa nocą nad jeziorem Dubai Fountain, oświetlony dhow
+daytrips-4 | dhow z turystami na morzu, góry Musandam w mgiełce (rejs po fiordach)
+daytrips-80 | skalista góra nad czerwonym piaskiem, turyści idą szlakiem (wędrówka, nie safari)
+speedboat-1 | żółta łódź motorowa (RIB) z turystami w kamizelkach pędzi po turkusowej wodzie
+lm_palm-32 | prawdziwe zdjęcie: Palm Jumeirah z lotu ptaka, monorail, Atlantis w tle (widok z helikoptera)
+lm_marina-30 | prawdziwe zdjęcie: wieżowce Dubai Marina nad kanałem, palmy, dzień
+lm_burj_khalifa-34 | prawdziwe zdjęcie: Burj Khalifa od dołu, błękitne niebo
+balloon-20 | rozgrzewanie czerwonego balonu palnikiem na piasku o świcie, obsługa
+desert-1 | wydmy o zachodzie z akacjami, góry w oddali, bez ludzi
+desert-30 | pomarszczona wydma pod błękitnym niebem, bez ludzi
+cheese_making-1 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)
+lm_yas_marina_circuit-12 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)

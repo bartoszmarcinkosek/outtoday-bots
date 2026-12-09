@@ -567,7 +567,7 @@ const RULES: [RegExp, string][] = [
   [/comic ?con\b/i, 'comiccon'],  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
-  [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
+  [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha|b[aâ]oli)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|samra\b|kuwaiti (music|songs?|night)|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
@@ -733,6 +733,13 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
+  ['brunch-62', /^(?![\s\S]*(after ?party|\bdj\b))/i],
+  // tester A 10.12: gala w sali balowej (nye-50) przy imprezie sylwestrowej na plaży wyspy (Maya NYE Beach Party); fajerwerki nad plażą (nye-4) przy gali w hotelu w mieście
+  ['nye-50', /^(?![\s\S]*(beach|island|yacht|boat))/i],
+  ['nye-4', /^(?![\s\S]*gala dinner)/i],
+  // tester A 10.12: gala z czerwonymi obrusami w sali balowej (xmas-73) przy kolacji na plaży (Cielo, Five Luxe JBR) i lunchu na dachu (Luchador)
+  ['xmas-73', /^(?![\s\S]*(beach|rooftop|terrace|seaside|\bpool|\bjbr\b|fiesta))/i],
   // 9.12 przegląd: sushi z szampanem (brunch-5) przy brunchach w pubach i grillowniach – tylko brunch azjatycki / z owocami morza
   ['brunch-5', /sushi|japan|asian|nikkei|seafood|oyster|surf|sanctum/i],
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
@@ -862,10 +869,14 @@ const ONLY_IF = new Map<string, RegExp>([
   // prawdziwe zdjęcia ogólne z 28.11 – tylko gdy pasują do treści (Biennale to nie dinozaury, wędrówka po wadi to nie rejs dhow)
   ['museums-81', /natural history|dinosaur|fossil/i],
   ['museums-80', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
-  ['daytrips-4', /musandam|khasab|dhow|boat|cruise|fjord/i],
+  // tester A 10.12: dhow pod klifami Musandam (daytrips-4) dawał każdy rejs w Dubaju (Unique Sailing Boat Cruises, Dubai Marina Dinner Cruise) – tylko Musandam/Dibba
+  ['daytrips-4', /musandam|khasab|fjord|dibba/i],
+  // tester A 10.12: górska droga przez wadi (daytrips-1) była ostatnią siatką dla ~30 wycieczek (jachty, helikopter, balon, kajak, zwiedzanie miast) – tylko góry/wadi
+  ['daytrips-1', /wadi|mountain|jebel|jabal|hatta|hajar|jais|off.?road|4x4|musical road|masfout|fossil rock/i],
   // pustynne safari 4x4 tylko przy safari/wydmach – wędrówka po wadi to nie dune bashing; boisko amatorskie tylko przy grze amatorskiej, nie przy meczu ligi (28.11)
   ['daytrips-61', /safari|dune|desert|4x4|off.?road/i],
-  ['daytrips-80', /safari|dune|desert|4x4|off.?road/i],
+  // tester A 10.12: daytrips-80 to skalista góra z turystami (wędrówka), nie safari na wydmach – dawał Evening Desert Safari, Premium Red Dunes, BBQ Dinner
+  ['daytrips-80', /mleiha|fossil rock|hik(e|ing)|trek|mountain|wadi|jebel|jabal/i],
   ['football-80', /amateur|social|casual|pick.?up|futsal|5.?a.?side|7.?a.?side|kick.?about|league night|beginners?/i],
   ['yoga-2', /beach|sunrise|sea\b|shore/i],
   // kryty basen spa nocą i basen wśród wydm – tylko gdy oferta jest o spa / pustynnym kurorcie (Al Maya, Hilton Yas dostawały spa, 28.11)
@@ -1499,6 +1510,25 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
 // 29.11 (Bartosz: „Wariant 2”): miejsce bez prawdziwego zdjęcia dostaje OGÓLNY obraz rodzaju miejsca (fort, muzeum, souk, oaza…),
 // wybrane pliki, które nie udają konkretnego budynku. Nazwy jeszcze niewygenerowane (kolejka Canvy) zadziałają same po imporcie.
 const PLACE_TYPE: [RegExp, string[]][] = [
+  // tester A 10.12: wycieczki z Platinumlist / Arabian Adventures (board_tours) bez reguły dostawały ostatnią siatkę 'daytrips' = górską drogę przez wadi
+  // (rejsy jachtem, helikopter, balon, kajak, farma wielbłądów, zwiedzanie miast). Rodzaj wycieczki z nazwy (kolejność ma znaczenie):
+  [/hot air balloon/i, ['balloon-1', 'balloon-20']],
+  [/helicopter|helidubai/i, ['lm_palm-32']],
+  [/camel farm|camelicious/i, ['camel-5', 'camel-31']],
+  [/desert e-?jet|jet ski in the desert/i, ['desert-31']],
+  [/^kayak in dubai the palm/i, ['watersports-2']],
+  [/yas island .*boat tour/i, ['speedboat-1']],
+  [/creek .*cruise|dhow cruise|pirate ship cruise/i, ['lm_creek-1', 'lm_p_abra_creek-32']],
+  [/yacht|sailing boat cruise|marina .*cruise|dinner cruise|sightseeing boat tour|fishing trip/i, ['lm_marina-34', 'lm_marina-30']],
+  [/al ain city tour/i, ['lm_p_al_ain_oasis-2']],
+  [/sharjah city tour|sightseeing bus tour in sharjah/i, ['lm_p_heart_of_sharjah-2']],
+  [/abu dhabi city tour|highlights of abu dhabi|hop on hop off tour of abu dhabi/i, ['lm_grand_mosque-14', 'lm_grand_mosque-18']],
+  [/story of dubai|dubai food tour|half day morning city tour/i, ['lm_al_fahidi-1', 'lm_creek-1']],
+  [/modern dubai city tour|dubai hop on hop off|dubai city tour/i, ['lm_burj_khalifa-34', 'lm_downtown-32']],
+  [/archaeological tour|valley of the caves/i, ['lm_p_mleiha_national_park-2', 'lm_p_mleiha_national_park-3']],
+  [/horse back riding desert hack/i, ['horseriding-1']],
+  [/overnight wildlife adventure/i, ['desert_reserve-60']],
+  [/big red adventure/i, ['desert-1', 'desert-30']],
   // 2.12 przegląd nowych miejsc (Julka: Yas, lista top-55) i miejsc z ikonką: ogólny obraz rodzaju miejsca
   [/^house of hype/i, ['immersive-2']],
   [/^peaksy/i, ['kids_indoor-1']],
@@ -1643,6 +1673,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // tester A 10.12: wycieczki do Abu Zabi z odbiorem w Dubaju (miasto karty Dubaj – reguła rodzaju odrzuca zdjęcie z Abu Zabi)
+  ['a7154d06-ef1e-48b4-8172-1a32e47c3444', ['lm_grand_mosque-14']],  // From Dubai: Full Day Abu Dhabi City Tour – nie górska droga
+  ['9b835d60-638f-43e4-819b-68b6a8035ad4', ['lm_louvre-1', 'lm_grand_mosque-18']],  // Louvre & Grand Mosque Tour From Dubai
+  ['20daaea4-bedb-4852-a6b0-c211fc24fea2', ['immersive-2']],  // The Fixies New Year Adventure (ToDA) – spektakl dla dzieci w sali cyfrowej, nie spacer rodziny nad morzem
+  ['04acd033-2ac5-46a9-89cd-2fecbabfe4ee', ['concert-2']],  // Teacher's Thursday (Wanderers) – występ wokalisty, nie scena festiwalu
+  ['2ba4aa36-3d98-4dcc-936b-a2a200204f32', ['festivals-1']],  // Winter Season – New Shahama (gmina AD, targ i zabawy) – nie scena EDM
+  ['85ab39d2-04c7-401f-aceb-ea27018c1088', ['festivals-1']],  // Winter Season – Shakhbout City Square – nie scena EDM z laserami
+  ['4b0b4404-d851-4e1d-98d7-b556dde5dc04', ['dj-51']],  // Bioxal at Bâoli (14:00) – DJ w dzień przy plaży, nie scena koncertu
+  ['a648d8e1-7225-4a4f-99cb-1d1547d2937b', ['dj-51']],  // Sebastien Leger at Bâoli (14:00)
   // 9.12 środowy przegląd całej bazy (plansze): karty z zastępczym zdjęciem po kontroli AI i pojedyncze złe rodzaje
   ['1cf44007-333e-4588-90e0-41bdd8ff1ff0', ['coffeefest-70']],  // Coffee and Chocolate Event (Al Ain, park) – stoisko z kawą i czekoladą w parku (GPT 7.12, obejrzane)
   ['5b6ee20a-0312-4490-8ee6-40618f8ea8c8', ['community-1']],  // Texas Holdem (Poker) – gra przy stole, nie rzeźba w galerii

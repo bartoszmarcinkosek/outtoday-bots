@@ -281,6 +281,9 @@ for e in {x["id"]: x for x in events}.values():
     _bigev = re.search(r",\s*(gitex global|abu dhabi grand prix|world art dubai|art dubai)\b", e.get("venue") or "", re.I)
     if (_bigev and _bigev.group(1).lower() not in e["title"].lower()) or re.search(r"\b(available|open|exclusive) (only )?to (all )?[\w\s-]{0,25}ticket[- ]?holders\b|\b(main|cyber|conference)[- ]stage (session|talk)", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "część większego wydarzenia (sesja/turniej na targach, atrakcja tylko z biletem) – jedna karta głównego wydarzenia")
+    # wydarzenie wyprzedane: „sold out” w opisie (Premium Car Track Day, Track Day – Novice, Yas Marina – tester A 10.12.2026)
+    if re.search(r"\bsold[ -]?out\b", e.get("description") or "", re.I) and not re.search(r"\b(almost|nearly|before it)\b[^.]{0,20}sold[ -]?out|sell[s]? out fast", e.get("description") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi, że wydarzenie jest wyprzedane (sold out) – odrzucić")
     # oferta / nowe menu / otwarcie lokalu jako wydarzenie (Edge Walk Offer for UAE Nationals, Wagyu Menu Launch, House 49 Opening – tester B 29.11.2026)
     if re.search(r"\boffers?\b|menu launch|\bnew menu\b|\b(grand )?opening$", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "oferta / menu / otwarcie lokalu, nie wydarzenie – oferta do deals, lokal do places")
@@ -360,6 +363,9 @@ for p in {x["id"]: x for x in places}.values():
         if o["id"] != p["id"] and frozenset((o["id"], p["id"])) not in NOT_DUPES and R.titles_match(o["name"], p["name"]):
             out("FAIL", "place", p["id"], p["name"], f"możliwy duplikat: {o['id']} '{o['name'][:50]}'")
     check_link("place", p["id"], p["name"], p.get("official_url"), False)
+    # wycieczka szkolna (Arabian Adventures „/school-trips/”) jako miejsce dla zwiedzających – tester A 10.12.2026
+    if re.search(r"/school-trips?/", p.get("official_url") or "", re.I):
+        out("FAIL" if SINCE or p["id"] in GATE_IDS else "WARN", "place", p["id"], p["name"], "wycieczka szkolna (School Trips) – nie dla zwiedzających")
     oks += 1
 
 for tbl, ids in GATE.items():

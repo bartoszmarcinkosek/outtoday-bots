@@ -1,0 +1,158 @@
+{
+ "note": "Tester A 10.12.2026: 140 kart (61 wycieczek bez odznaki – nowe z Platinumlist/Arabian Adventures – i 79 nigdy nieoglądanych wydarzeń z 7–9.12). Zdjęcia: ok. 30 wycieczek (jachty, helikopter, balon, kajak, farma wielbłądów, zwiedzanie miast) dostawało górską drogę przez wadi (daytrips-1, ostatnia siatka 'daytrips'), safari – skalistą górę z turystami (daytrips-80), rejsy w Dubaju – dhow pod klifami Musandam (daytrips-4) → reguły rodzaju wycieczki w PLACE_TYPE + ONLY_IF. Verified (strona operatora Arabian Adventures potwierdza wycieczkę): 13. Odrzucone: 2 wycieczki szkolne Arabian Adventures (School Trips – nie dla zwiedzających), 2 track daye Yas Marina (strona: SOLD OUT), Rally Social Ride (miejsce ukryte do zapisu), Revelry Booze O'Clock (pakiet drinków = oferta, nie wydarzenie). McGet on Your Bicycle to nie kolarstwo – after-work InterNations w pubie. Tytuły: data w tytule (Teacher's Thursday), ucięte (Winter Season ×2), kod fazy (ILT20 Qualifier 2). Wycieczki z Platinumlist zostają bez odznaki – sprzedawca biletów, nie organizator.",
+ "update_event_ids": [
+  {
+   "id": "1c8221f5-c101-4871-a79c-a3cef6a8515c",
+   "set": {
+    "title": "InterNations After-Work Drinks at McGettigan's JLT",
+    "venue": "McGettigan's JLT, Jumeirah Lakes Towers",
+    "category": "community",
+    "description": "After-work drinks and pub food with the InterNations Dubai expat community at an Irish pub overlooking the JLT lakes. Sign-up through InterNations is required."
+   }
+  },
+  {
+   "id": "2b28e1c0-1ae0-4997-b144-1964d7f2ff67",
+   "set": {
+    "title": "Sounds by AKS: Bollywood Night at Helipad",
+    "category": "nightlife",
+    "description": "A Bollywood party night presented by Team Innovation, with DJs Flipsyd, Buddha and Gautam playing Bollywood hits, desi beats and remixes."
+   }
+  },
+  {
+   "id": "020d72fe-52c2-437d-8bb7-5b433b48d8fb",
+   "set": {
+    "price_text": "From AED 125",
+    "description": "Carlo the Lo, Iamduvall, Hodges UK and Tori Levett take over Bohemia Beach Club at FIVE Palm Jumeirah from 7pm with house, basslines and melodic techno in the open air."
+   }
+  },
+  {
+   "id": "7d24d139-855e-48a5-abbe-a41a2ef2ee36",
+   "set": {
+    "description": "The Norwegian trio The Bausa, behind the hit \"Magnetic\", play a house set at Bohemia Beach Club, FIVE Palm Jumeirah, from 7pm. Tickets and VIP tables via bohemiadubai.com."
+   }
+  },
+  {
+   "id": "be4625bb-5e95-4002-93d6-6ed8fc38527b",
+   "set": {
+    "venue": "TOKYOLISTENING Room, Warehouse 109, MiZa, Mina Zayed"
+   }
+  },
+  {
+   "id": "91a35cfa-c417-4b18-b7a0-e7f987d1b0d3",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "22:00",
+    "category": "food",
+    "price_text": "AED 399++"
+   }
+  },
+  {
+   "id": "04acd033-2ac5-46a9-89cd-2fecbabfe4ee",
+   "set": {
+    "title": "Teacher's Thursday with Joe Sheahan"
+   }
+  },
+  {
+   "id": "2ba4aa36-3d98-4dcc-936b-a2a200204f32",
+   "set": {
+    "title": "Winter Season at New Shahama Park",
+    "venue": "New Shahama Park"
+   }
+  },
+  {
+   "id": "85ab39d2-04c7-401f-aceb-ea27018c1088",
+   "set": {
+    "title": "Winter Season at Shakhbout City Square",
+    "venue": "Shakhbout City Square"
+   }
+  },
+  {
+   "id": "9ffe2ea5-b991-4e01-982a-1074602fe9a2",
+   "set": {
+    "title": "DP World ILT20 Qualifier 2"
+   }
+  },
+  {
+   "id": "2529e2f1-3111-4dca-a700-a3f2848c67de",
+   "set": {
+    "title": "Indoor Padel Game at Nad Al Hammar Park"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "10242d60-021c-4694-94e9-f8d66d339b3b",
+  "17eaff49-58d9-4d83-a2c0-f85a9af61618",
+  "734f446c-3af7-4248-93b2-0523d2a3c648",
+  "96357ad7-e7e2-4e87-92bf-acddcf5ea70f"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "1009f999-2304-4d94-91e9-c337255990ba",
+   "set": {
+    "area": "Hotel pick-up in Dubai; wadis, Fossil Rock and Mleiha"
+   }
+  }
+ ],
+ "reject_places": [
+  "18f7ec57-f3ca-46d5-9b3f-0c623849d9af",
+  "3e2c7867-4736-409c-975a-32ab36ac6289"
+ ],
+ "verified_place_ids": [
+  {
+   "id": "331e5c05-a483-4400-96d4-2d4dc91133dc",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "62f8042b-efc7-44e0-89b3-0d512354e176",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "e6f0f73b-fae0-45b5-920a-c2c264fd8dba",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "f7c52c33-b080-40f2-a4ce-0bb56a84a1f7",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "89920ab9-b3bd-4c40-af1b-84b1e01c5aaa",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "a03700d2-733e-4782-9af2-7127b3b1ab93",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "6a23182b-335e-42dd-88af-034fc675bf37",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "32f0726a-27d1-42d5-8d46-027bbc2926b6",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "1009f999-2304-4d94-91e9-c337255990ba",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "990b6527-a64a-47d5-b387-10d175500ba5",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "f606c77d-58cb-4f61-8da0-a1bc421d29f6",
+   "date": "2026-12-10"
+  },
+  {
+   "id": "6e1de641-7a84-4087-8657-6fdecae0dc51",
+   "date": "2026-12-10"
+  }
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
