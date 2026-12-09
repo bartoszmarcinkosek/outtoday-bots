@@ -1,0 +1,47 @@
+name: Board tours (tour sellers -> Day Trips)
+
+# Bartosz 9.12.2026: płatne wycieczki (safari, rejsy, zwiedzanie, góry) jako karty Day Trips – bot/board_tours.py.
+# Raz w tygodniu (czwartek ok. 05:20 Dubaj). Każdy przebieg kończy bramka jakości (qa-after-bots.yml) i dobór zdjęć
+# (photo-ai-check.yml). Koszt ok. 0,005 USD za otwartą stronę wycieczki (limit 60 = do ok. 0,30 USD).
+on:
+  schedule:
+    - cron: "20 1 * * 4"
+  workflow_dispatch:
+    inputs:
+      limit:
+        type: string
+        default: "60"
+      dry_run:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: board-tours
+  cancel-in-progress: false
+
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Wycieczki
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          IN_LIMIT: ${{ inputs.limit || '60' }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--limit "$IN_LIMIT"); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          python bot/board_tours.py "${ARGS[@]}"

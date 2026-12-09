@@ -10,7 +10,7 @@ on:
   # 9.12.2026 (Bartosz „3 ok”): zdjęcie sprawdzane zaraz po każdym bocie, który dodaje karty, a nie dopiero 09:40/22:40.
   workflow_run:
     workflows: ["Events bot", "Instagram (official accounts -> pending events)", "Pokrycie bazy (listy wzorcowe)",
-                "Event hints (press -> organiser pages)", "Board places (tourism boards -> places)",
+                "Event hints (press -> organiser pages)", "Board places (tourism boards -> places)", "Board tours (tour sellers -> Day Trips)",
                 "Hints from screenshots (zrzuty -> oficjalna strona)", "Manual add"]
     types: [completed]
   workflow_dispatch:
