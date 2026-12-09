@@ -792,3 +792,15 @@ desert-1 | wydmy o zachodzie z akacjami, góry w oddali, bez ludzi
 desert-30 | pomarszczona wydma pod błękitnym niebem, bez ludzi
 cheese_making-1 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)
 lm_yas_marina_circuit-12 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)
+falcon-1 | weterynarka w białym fartuchu bada sokoła, rząd sokołów w kapturach na grzędzie (szpital sokołów)
+lm_p_wadi_helo-2 | prawdziwe zdjęcie: suche koryto wadi z kwitnącymi krzewami, palmy i skaliste góry (Wadi Al Helo)
+lm_p_al_dhaid_fort-1 | prawdziwe zdjęcie: okrągła wieża fortu Al Dhaid nocą, podświetlona, wystawa zdjęć przy wejściu
+golf-62 | driving range w stylu Topgolf nocą, gracze w boksach, panorama Dubaju (nie turniej)
+golf_kids-50 | trener uczy dziewczynkę puttowania na zielonym greenie, dzień
+nationalday-51 | taniec Al Ayala – mężczyźni w kandurach z laskami, palmy, publiczność
+rally-80 | samochód rajdowy na wydmach w chmurze piasku (rajd terenowy)
+wreath-80 | ręce robią świąteczne wieńce z gałązek, suszonych pomarańczy i szyszek na drewnianym stole
+yoga-50 | joga na plaży o zachodzie słońca, kilka osób na matach, morze
+music-6 | wielki koncert w hali: lasery, reflektory, tłum z rękami w górze
+oasis-1 | ścieżka między palmami daktylowymi wzdłuż kanału falaj, góra w tle
+culture-4 | biała galeria z wielkimi obrazami abstrakcyjnymi, dwoje zwiedzających, ławka

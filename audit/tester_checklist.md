@@ -174,3 +174,7 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-10 | Opis wydarzenia z Meetup niezgodny ze stroną (tytuł-gra słów) | McGet on Your Bicycle = after-work drinki InterNations w pubie, nie jazda rowerem | tytuł, miejsce, kategoria i opis ze strony
 2026-12-10 | Wydarzenie wyprzedane (SOLD OUT na stronie) | Premium Car Track Day 19.12, Track Day – Novice 20.12 (Yas Marina Circuit) | odrzucone
 2026-12-10 | Zdjęcie: gala w sali balowej przy imprezie na plaży / na dachu; fajerwerki nad plażą przy gali w hotelu; muzyk z gitarą przy after party z DJ-em; DJ w dzień w Bâoli → scena koncertowa | Maya NYE Beach Party, Cielo (Five Luxe JBR), Luchador rooftop, Millennium Al Rawdah NYE Gala, Mama's Brunch After Party, Bioxal / Sebastien Leger at Bâoli | photos.ts ONLY_IF nye-50, nye-4, xmas-73, brunch-62; dj: „at Bâoli”; PHOTO_PICK 8 kart
+2026-12-10 | Kampania świąteczna centrum handlowego jako wydarzenie | Yas Mall Festive Season (8–24.12) | odrzucone (jak The Season Comes Alive 6.12)
+2026-12-10 | Link do strony innego hotelu (Rixos Bab Al Bahr) przy wydarzeniu w Fujairah Rotana | Orthodox Christmas Brunch | odrzucone – brak źródła
+2026-12-10 | Turniej golfowy ze zdjęciem Topgolfa nocą (drugi raz) | Hero Dubai Desert Classic | photos.ts ONLY_IF golf-62 (range/Topgolf/social/night)
+2026-12-10 | Ta sama wycieczka (SAF Archive) jako karta na każdy dzień | 12.12 i 13.12 | jedna karta 12–13.12 z godzinami w opisie

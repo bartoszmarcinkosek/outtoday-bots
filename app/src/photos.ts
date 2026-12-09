@@ -733,6 +733,8 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // tester B 10.12: Topgolf nocą z panoramą (golf-62) przy turnieju zawodowym (Hero Dubai Desert Classic) – drugi raz po Abu Dhabi Championship 9.12: reguła zamiast PHOTO_PICK
+  ['golf-62', /topgolf|driving range|\brange\b|after ?work|social|night|floodlit/i],
   // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
   ['brunch-62', /^(?![\s\S]*(after ?party|\bdj\b))/i],
   // tester A 10.12: gala w sali balowej (nye-50) przy imprezie sylwestrowej na plaży wyspy (Maya NYE Beach Party); fajerwerki nad plażą (nye-4) przy gali w hotelu w mieście
@@ -1673,6 +1675,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b8bc818c-2943-4314-8909-31498792ef8e', ['festivals-1']],  // Winter Garden by Marjan (rodzinny ogród zimowy) – nie scena EDM z laserami (tester B 10.12)
   // tester A 10.12: wycieczki do Abu Zabi z odbiorem w Dubaju (miasto karty Dubaj – reguła rodzaju odrzuca zdjęcie z Abu Zabi)
   ['a7154d06-ef1e-48b4-8172-1a32e47c3444', ['lm_grand_mosque-14']],  // From Dubai: Full Day Abu Dhabi City Tour – nie górska droga
   ['9b835d60-638f-43e4-819b-68b6a8035ad4', ['lm_louvre-1', 'lm_grand_mosque-18']],  // Louvre & Grand Mosque Tour From Dubai

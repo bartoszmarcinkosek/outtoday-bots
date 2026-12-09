@@ -1,0 +1,59 @@
+{
+ "note": "Tester B 10.12.2026: 140 kart (36 nigdy nieoglądanych z 7–9.12 + 104 najdawniej oglądane z 29.11–2.12: święta, sylwester, brunche, oferty, miejsca). Odrzucone: Track Day – Novice & Intermediate 26.12 (SOLD OUT), Yas Mall Festive Season (kampania centrum handlowego), Orthodox Christmas Brunch w Fujairah Rotana (link prowadził do strony Rixos Bab Al Bahr – innego hotelu, tylko dla gości; brak źródła), druga karta tej samej wycieczki po archiwum SAF (połączona 12–13.12), DP World ILT20 Qualifier 2 – duplikat karty a836b261 (QA po połowie A). Tytuły: rok następnego roku w sylwestrze (Valery Meladze), sam „New Years Eve” (Iris), „Special Price” w tytule (Lions Sports). Zikr ft Amandeep Khayal to storytelling → kultura. Zdjęcia: Topgolf nocą przy Hero Dubai Desert Classic → ONLY_IF golf-62; Winter Garden by Marjan ze sceną EDM → PHOTO_PICK.",
+ "update_event_ids": [
+  {
+   "id": "6cea6cbb-1a5d-4393-946c-b79f324d7f8a",
+   "set": {
+    "start_date": "2026-12-12",
+    "end_date": "2026-12-13",
+    "start_time": "16:00",
+    "end_time": "17:00",
+    "description": "A guided tour behind the scenes of the Sharjah Art Foundation's storage and archive, with a collection of over 5,000 artworks, sketches, publications and blueprints. Tours on Saturday 12 December (4–5pm) and Sunday 13 December (1:30–2:30pm and 4–5pm). Free; advance booking required."
+   }
+  },
+  {
+   "id": "f84aab0a-b9ce-4621-9c72-1b96fbaa6ba0",
+   "set": {
+    "title": "Bootcamp by Lions Sports"
+   }
+  },
+  {
+   "id": "eda71a19-b9e5-408e-9a45-0b8a1f871e50",
+   "set": {
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "id": "d3fee161-8434-4c34-87b6-c8d8773e5f5e",
+   "set": {
+    "title": "New Year's Eve at Iris Dubai"
+   }
+  },
+  {
+   "id": "dc886a8f-b793-42ec-b6f8-bf20b1cc8a1b",
+   "set": {
+    "title": "New Year's Eve with Valery Meladze"
+   }
+  },
+  {
+   "id": "f6fb96ee-6f46-4bc3-ad9c-3da3c1096b6b",
+   "set": {
+    "category": "culture"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "d0b79826-7a3b-40e5-82ad-01f81752b0e4",
+  "e02fdbf2-1def-46d4-90ba-e71efc22e36c",
+  "c45a1c7f-6c0d-4ca7-ad6c-e8bebf43426c",
+  "cd6e6bc0-7084-4ac9-a098-03ce5d05239c",
+  "9ffe2ea5-b991-4e01-982a-1074602fe9a2"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
