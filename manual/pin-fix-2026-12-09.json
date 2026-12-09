@@ -1,0 +1,133 @@
+{
+ "note": "9.12 (Bartosz: pinezki tylko prawidłowe + naprawa na stałe). Kontrola dzielnic (ZQ|PIN_FAR) wskazała pinezki daleko od adresu: QE2 Grand Lounge miał pinezkę w Media City → punkt statku QE2 z kart qe2.com; Souk Sharq (Khor Fakkan) miał pinezkę w mieście Szardża → usunięta; Cat Cafe Vibrissae: karta mówi Al Safa, pinezka wskazywała filię Creek Harbour (strona lokalu podaje 3 filie) → usunięta, adres ze strony; Abra Creek Crossing: pinezka w Festival City przy karcie „Bur Dubai – Deira” → usunięta; Soluna: lokal na Palmie (pinezka dobra), dopisana dzielnica; McGet on Your Bicycle (Meetup ukrywa adres): pinezka z opisu → usunięta. Do tego 9 wydarzeń dostaje pinezkę z kart o identycznej nazwie miejsca (ToDA, Al Majlis Madinat Jumeirah, The Junction).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "283edebd-1699-433e-80a3-0661a59b51a5",
+   "set": {
+    "lat": 25.262167,
+    "lng": 55.281018
+   }
+  },
+  {
+   "table": "places",
+   "id": "3a6d2fe7-38a3-4f56-9d2a-e746da3535ed",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "583ed38a-acdf-4b44-81cf-e281e52f7c41",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "area": "Al Safa Park Complex, Al Safa 1"
+   }
+  },
+  {
+   "table": "places",
+   "id": "af6a20cd-bb08-432f-ae0e-9ade4bc49454",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2108cecb-04f2-4d15-a248-f9b72a766e17",
+   "set": {
+    "area": "Palm Jumeirah"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fe9c6d87-34c5-49ee-a999-125d817d96e6",
+   "set": {
+    "area": "Palm Jumeirah"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c8221f5-c101-4871-a79c-a3cef6a8515c",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "area": "Jumeirah Lakes Towers"
+   }
+  },
+  {
+   "table": "events",
+   "id": "20daaea4-bedb-4852-a6b0-c211fc24fea2",
+   "set": {
+    "lat": 25.133565,
+    "lng": 55.18534
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b29438e-8d4d-427d-ae48-5e9f77dc6392",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "3cd8b2dd-fffe-4ec8-b9da-78e670da614e",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "48d2c9c0-f305-43e7-9dd9-bb5654598880",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "64ba7299-5abe-4aea-85ed-1a051fa3d6a4",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b037976-37ea-4dad-84ed-34162e3b59f3",
+   "set": {
+    "lat": 25.133565,
+    "lng": 55.18534
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c16473d-ae50-428c-a070-a72ec7ae9961",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "acb1ac13-4932-459a-9d4a-6742b3de5fc9",
+   "set": {
+    "lat": 25.133565,
+    "lng": 55.18534
+   }
+  },
+  {
+   "table": "events",
+   "id": "c00bd5d4-502f-454b-bc19-879759968b2a",
+   "set": {
+    "lat": 25.142395,
+    "lng": 55.224354
+   }
+  }
+ ]
+}
