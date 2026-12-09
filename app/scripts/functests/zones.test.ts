@@ -12,11 +12,16 @@ eq('JLT to Marina', placeOf('Dubai', 'PizzaExpress Live Jumeirah Lakes Towers').
 eq('Jumeirah Golf Estates to nie Jumeirah', placeOf('Dubai', 'Jumeirah Golf Estates - Ballroom').zone, 'dxb_hills');
 eq('Jumeirah Emirates Towers stoi przy DIFC', placeOf('Dubai', 'Winter District, Jumeirah Emirates Towers').zone, 'dxb_downtown');
 eq('Anantara The Palm', placeOf('Dubai', 'The Beach House, Anantara The Palm Dubai Resort').zone, 'dxb_palm');
+eq('„by the Beach” to nie The Beach przy JBR', placeOf('Dubai', 'Logs & Embers Smokehouse by the Beach').zone, null);
+eq('The Beach JBR', placeOf('Dubai', 'The Beach JBR').zone, 'dxb_marina');
 eq('Palm Jumeirah', placeOf('Dubai', 'Kyma Beach', 'Palm Jumeirah').zone, 'dxb_palm');
 eq('zwykłe Jumeirah', placeOf('Dubai', 'Kite Beach', 'Jumeirah 3').zone, 'dxb_jumeirah');
 eq('Sheikh Zayed Road to nie dzielnica', placeOf('Dubai', 'Some Tower', 'Sheikh Zayed Road').zone, null);
 eq('Al Dhaid w Regionie Centralnym', placeOf('Sharjah', 'Al Dhaid Fort', 'Al Dhaid').zone, 'shj_mleiha');
 eq('Al Gurm to nie Corniche', placeOf('Abu Dhabi', 'Al Gurm Corniche Park', 'Al Gurm').zone, 'bateen');
+eq('Baniyas to nie Yas', placeOf('Abu Dhabi', 'Baniyas Stadium').zone, 'mainland');
+eq('Yas w nawiasie', placeOf('Abu Dhabi', 'Etihad Park (Yas Island)').zone, 'yas');
+eq('Yas na początku', placeOf('Abu Dhabi', 'Yas Mall').zone, 'yas');
 eq('Sir Bani Yas to nie Yas', placeOf('Abu Dhabi', 'Desert Islands Resort, Sir Bani Yas Island').zone, 'dhafra');
 
 // 2) błąd z 9.12: „toda” łapało „OutToday” w nazwie źródła i cały Dubaj trafiał do Jumeirah
