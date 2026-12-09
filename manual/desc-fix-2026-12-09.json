@@ -1,0 +1,19 @@
+{
+ "note": "9.12: fill_desc zastąpił przy 2 ofertach ActionFlight praktyczną uwagę (rezerwacja 48 h wcześniej; loty o wschodzie, zależne od pogody) ogólnym opisem – uwagi wracają.",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "03cbe2cd-469a-4e23-a5a6-88cfd3f5c9a9",
+   "set": {
+    "details": "G-Force aerobatic flight in Ras Al Khaimah in an Extra 330 aircraft, with loops and rolls. Book at least 48 hours ahead."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "bd83ea46-7f81-4992-8aa3-c7c1351a63e9",
+   "set": {
+    "details": "Sunrise flights; weather dependent."
+   }
+  }
+ ]
+}
