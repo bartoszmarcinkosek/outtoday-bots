@@ -182,4 +182,10 @@ export const PHOTO_OFF = new Set<string>([
   'a648d8e1-7225-4a4f-99cb-1d1547d2937b', // Sebastien Leger at Bâoli Dubai – AI 2026-12-09: Night club scene, but the event starts at 14:00 in the afternoon. (było dj-2)
   'c5cc022a-2700-441c-9ecc-3b801a4e6151', // Bootcamp – AI 2026-12-09: Shows an outdoor beach-side sunset class, but the card is an indoor studio at a ladies club, with a man presen (było fitness-1)
   'feb76073-2007-4e67-8147-715ba57f2579', // Jason Derulo at Urban Be Beach – AI 2026-12-09: Bright daytime beach photo for a 21:00 night concert. (było beaches-60)
+  '1b93de52-8f41-4c54-b478-8ab1d1409424', // Sunlit Christmas by the Sea – AI 2026-12-09: Night indoor dinner scene, but the card is a daytime beachfront brunch at 13:00. (było xmas-1)
+  '1c8221f5-c101-4871-a79c-a3cef6a8515c', // InterNations After-Work Drinks at McGettigan's JLT – AI 2026-12-09: Shows a daytime café brunch, not evening drinks at an Irish pub. (było community-3)
+  '2689013e-0a65-4830-a9e9-fcea7d8bd1bd', // Mama's Brunch After Party – AI 2026-12-09: Card is an evening nightlife afterparty with DJ and drinks; photo shows a daytime brunch buffet. (było brunch-4)
+  'c407ca9d-ee48-4b9f-a6b8-5ed8d1148289', // New Year's Eve at Logs & Embers Smokehouse by the Beach – AI 2026-12-09: Skyline looks like another city's harbour, not Dubai or Palm Jumeirah. (było nye-40)
+  '4f5b1ee5-f559-4f65-8f76-e47936b6806e', // Luxury Sahara Desert Oasis Dinner Without Dune Bashing – AI 2026-12-09: Shows dune bashing, which the card explicitly excludes; no oasis camp or dinner (było daytrips-61)
+  '636d231e-2fc5-4076-b0f8-78921a34538e', // Dubai Marina Dinner Cruise with Live Music & Open Bar – AI 2026-12-09: Clearly daytime photo for an evening dinner cruise card. (było lm_marina-30)
 ]);

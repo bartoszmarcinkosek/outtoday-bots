@@ -301,7 +301,7 @@
 },
 "04acd033-2ac5-46a9-89cd-2fecbabfe4ee": {
 "date": "2026-12-09",
-"photo": "concert-50",
+"photo": "concert-2",
 "verdict": "OK"
 },
 "04cd2ca5-5021-45a8-b5a9-859bde8debde": {
@@ -317,6 +317,11 @@
 "051d601e-acd7-4b08-a93d-faf264733674": {
 "date": "2026-12-06",
 "photo": "brunch-6",
+"verdict": "OK"
+},
+"052d8645-4084-4e63-ae37-27cafc6b537e": {
+"date": "2026-12-09",
+"photo": "lm_marina-34",
 "verdict": "OK"
 },
 "05402ca0-06f2-4afa-a4ba-1a9ece5bdaf6": {
@@ -739,6 +744,11 @@
 "photo": "festivals-3",
 "verdict": "BAD"
 },
+"0c830326-38e0-40bc-be95-a35467f61648": {
+"date": "2026-12-09",
+"photo": "lm_p_abra_creek-32",
+"verdict": "OK"
+},
 "0c8d373a-87bd-4641-9cb7-32949c2d2918": {
 "date": "2026-12-06",
 "photo": "dj-50",
@@ -881,7 +891,7 @@
 },
 "1009f999-2304-4d94-91e9-c337255990ba": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "daytrips-80",
 "verdict": "OK"
 },
 "1017aa7c-f38c-4df6-bc18-38a6fd436103": {
@@ -1016,7 +1026,7 @@
 },
 "11c1c735-678b-4ef5-9588-6ba05796436e": {
 "date": "2026-12-09",
-"photo": "daytrips-4",
+"photo": "lm_marina-30",
 "verdict": "OK"
 },
 "11cc5a3d-aaa0-4c43-9f92-20f9da3149b7": {
@@ -1321,7 +1331,7 @@
 },
 "168adf60-ab54-4adc-8de3-6072bfe295f4": {
 "date": "2026-12-09",
-"photo": "daytrips-80",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "16954434-c3ff-4186-abb6-76c08c590bcb": {
@@ -1615,9 +1625,9 @@
 "verdict": "OK"
 },
 "1b93de52-8f41-4c54-b478-8ab1d1409424": {
-"date": "2026-12-08",
-"photo": "xmas-61",
-"verdict": "OK"
+"date": "2026-12-09",
+"photo": "xmas-1",
+"verdict": "BAD"
 },
 "1b967a0f-2d08-4867-a85c-7f04957c474c": {
 "date": "2026-11-30",
@@ -1671,8 +1681,8 @@
 },
 "1c8221f5-c101-4871-a79c-a3cef6a8515c": {
 "date": "2026-12-09",
-"photo": "cycling-2",
-"verdict": "OK"
+"photo": "community-3",
+"verdict": "BAD"
 },
 "1c930a1d-3d3a-4914-b714-be108fc3b14b": {
 "date": "2026-12-06",
@@ -1866,8 +1876,8 @@
 },
 "1fc5585c-d86e-4268-ad75-2629af6c376e": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
-"verdict": "WEAK"
+"photo": "lm_grand_mosque-14",
+"verdict": "OK"
 },
 "1fd24b2e-08c8-427b-8640-5a41ed7d18eb": {
 "date": "2026-12-09",
@@ -2296,8 +2306,8 @@
 },
 "2689013e-0a65-4830-a9e9-fcea7d8bd1bd": {
 "date": "2026-12-09",
-"photo": "brunch-62",
-"verdict": "OK"
+"photo": "brunch-4",
+"verdict": "BAD"
 },
 "2698106a-621f-436e-a94a-8b9d547761e7": {
 "date": "2026-12-06",
@@ -2494,6 +2504,11 @@
 "photo": "brunch-64",
 "verdict": "OK"
 },
+"2a3538a9-f408-41a0-b03e-7665a7eb0e71": {
+"date": "2026-12-09",
+"photo": "desert-31",
+"verdict": "OK"
+},
 "2a62a55e-c8cc-4695-a4d0-3ad243add952": {
 "date": "2026-12-06",
 "photo": "lm_p_al_qawasim_corniche-1",
@@ -2576,7 +2591,7 @@
 },
 "2b28e1c0-1ae0-4997-b144-1964d7f2ff67": {
 "date": "2026-12-09",
-"photo": "concert-51",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "2b29438e-8d4d-427d-ae48-5e9f77dc6392": {
@@ -2746,8 +2761,8 @@
 },
 "2d764bff-c535-43b4-b0de-e928aed230e2": {
 "date": "2026-12-09",
-"photo": "nye-50",
-"verdict": "WEAK"
+"photo": "nye-51",
+"verdict": "OK"
 },
 "2d87144e-94d6-4ce5-a6aa-b926f93c0e1d": {
 "date": "2026-12-06",
@@ -2826,8 +2841,8 @@
 },
 "2f749fff-8a91-47e7-8ca4-4bd44a458cc5": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
-"verdict": "WEAK"
+"photo": "daytrips-61",
+"verdict": "OK"
 },
 "2f786510-d552-45b6-bf93-38a2b3d30cf2": {
 "date": "2026-12-06",
@@ -3001,8 +3016,8 @@
 },
 "32f0726a-27d1-42d5-8d46-027bbc2926b6": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
-"verdict": "WEAK"
+"photo": "daytrips-61",
+"verdict": "OK"
 },
 "32fd705b-2909-45a9-88d6-6c7a6ead150f": {
 "date": "2026-12-07",
@@ -3016,7 +3031,7 @@
 },
 "331e5c05-a483-4400-96d4-2d4dc91133dc": {
 "date": "2026-12-09",
-"photo": "daytrips-80",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "3339794c-db3e-47f2-b468-97e4c0882334": {
@@ -3094,6 +3109,11 @@
 "photo": "painting-51",
 "verdict": "OK"
 },
+"34958332-8732-4364-aadc-c47e1f6b7a0a": {
+"date": "2026-12-09",
+"photo": "watersports-2",
+"verdict": "OK"
+},
 "34a50eb9-93bd-4216-9389-8d0e13b326f3": {
 "date": "2026-12-02",
 "photo": "ladies_night-5",
@@ -3147,6 +3167,11 @@
 "357517df-4476-4a4f-9164-b67b27fc0943": {
 "date": "2026-11-30",
 "photo": "expo-1",
+"verdict": "OK"
+},
+"3593449e-9ba8-4f6f-8477-e689e9f90fab": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "35a4dc41-87cc-4c5c-ad41-9725d5c111ee": {
@@ -3651,7 +3676,7 @@
 },
 "3d4b52ae-8ca9-4f2c-ad96-fa4657787e8a": {
 "date": "2026-12-09",
-"photo": "boat-2",
+"photo": "lm_marina-30",
 "verdict": "OK"
 },
 "3d68af20-a22c-47f1-a748-a7faa110978e": {
@@ -3841,7 +3866,7 @@
 },
 "3ff79d69-d063-44a3-bf01-3ea7cb313351": {
 "date": "2026-12-09",
-"photo": "boat-2",
+"photo": "lm_marina-30",
 "verdict": "OK"
 },
 "40924603-4d98-42c3-8a2a-af8b15c11c1b": {
@@ -4381,7 +4406,7 @@
 },
 "49bf657e-6c9b-4878-ac41-2605485c8a20": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "balloon-1",
 "verdict": "OK"
 },
 "49dec8fa-0a52-4df7-8486-adbc7a887047": {
@@ -4653,6 +4678,11 @@
 "date": "2026-12-06",
 "photo": "concert-51",
 "verdict": "OK"
+},
+"4f5b1ee5-f559-4f65-8f76-e47936b6806e": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
+"verdict": "BAD"
 },
 "4f7cb5d7-45c1-4768-90fe-5657224ddf8b": {
 "date": "2026-12-06",
@@ -5121,12 +5151,12 @@
 },
 "58c0ff22-2013-45c6-b6db-7625a0960ca0": {
 "date": "2026-12-09",
-"photo": "xmas-73",
+"photo": "xmas-1",
 "verdict": "OK"
 },
 "58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "lm_p_al_ain_oasis-2",
 "verdict": "OK"
 },
 "58e23849-ec0c-4150-a6ea-c6bf16f5dac6": {
@@ -5364,6 +5394,11 @@
 "photo": "culture-4",
 "verdict": "OK"
 },
+"5cb2a3a1-f985-4a15-ad14-e217b119b68a": {
+"date": "2026-12-09",
+"photo": "lm_marina-34",
+"verdict": "OK"
+},
 "5cbd986d-06e1-41bf-a1b6-af01955c5189": {
 "date": "2026-12-06",
 "photo": "night_out-8",
@@ -5512,6 +5547,11 @@
 "5e9216bc-0a6b-4f35-8f67-9fbce45af319": {
 "date": "2026-11-30",
 "photo": "ladies_night-7",
+"verdict": "OK"
+},
+"5ed3c9ff-c04f-4e42-b1a6-04159bdb1911": {
+"date": "2026-12-09",
+"photo": "lm_p_heart_of_sharjah-2",
 "verdict": "OK"
 },
 "5ee5d03e-640c-4870-b565-5cd658017273": {
@@ -5671,13 +5711,13 @@
 },
 "624f915c-fbf6-4533-8f69-a0e0f8e02d1b": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "camel-5",
 "verdict": "OK"
 },
 "62569975-f936-487e-b669-bcb6bf704b8f": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
-"verdict": "WEAK"
+"photo": "lm_p_mleiha_national_park-2",
+"verdict": "OK"
 },
 "6263d1e7-3d91-4e3a-a0d6-864e18b18a49": {
 "date": "2026-12-07",
@@ -5714,6 +5754,11 @@
 "photo": "dj-2",
 "verdict": "OK"
 },
+"62f8042b-efc7-44e0-89b3-0d512354e176": {
+"date": "2026-12-09",
+"photo": "lm_grand_mosque-18",
+"verdict": "OK"
+},
 "63045faa-9599-4867-be76-ec7b1ed92751": {
 "date": "2026-12-06",
 "photo": "brunch-10",
@@ -5728,6 +5773,11 @@
 "date": "2026-12-06",
 "photo": "attractions-1",
 "verdict": "OK"
+},
+"636d231e-2fc5-4076-b0f8-78921a34538e": {
+"date": "2026-12-09",
+"photo": "lm_marina-30",
+"verdict": "BAD"
 },
 "63764150-5349-42cb-90bb-e33b86beeb5a": {
 "date": "2026-12-06",
@@ -6084,6 +6134,11 @@
 "photo": "running-2",
 "verdict": "OK"
 },
+"68bc44f0-3354-40ee-9a1d-01de9ab65364": {
+"date": "2026-12-09",
+"photo": "desert-30",
+"verdict": "OK"
+},
 "68d761d3-9826-4a7d-b340-db664476bd22": {
 "date": "2026-12-03",
 "photo": "brunch-7",
@@ -6169,6 +6224,11 @@
 "photo": "nye-51",
 "verdict": "OK"
 },
+"6a23182b-335e-42dd-88af-034fc675bf37": {
+"date": "2026-12-09",
+"photo": "lm_al_fahidi-1",
+"verdict": "OK"
+},
 "6a28e660-b89a-4d0a-8b09-4efa4203d979": {
 "date": "2026-11-29",
 "photo": "lunch-6",
@@ -6194,6 +6254,11 @@
 "photo": "lm_p_al_qurm_kalba-3",
 "verdict": "OK"
 },
+"6a84175e-6272-4b0e-ae57-7f5dc4f2c4a8": {
+"date": "2026-12-09",
+"photo": "lm_marina-34",
+"verdict": "OK"
+},
 "6a8cc566-3b11-431d-9012-e2b58d587030": {
 "date": "2026-12-06",
 "photo": "concert-2",
@@ -6202,6 +6267,11 @@
 "6a9d7e54-cde7-42e0-8063-8222042edb40": {
 "date": "2026-12-06",
 "photo": "nye-1",
+"verdict": "OK"
+},
+"6ad6709b-20da-4464-acbf-1f2fc3dec906": {
+"date": "2026-12-09",
+"photo": "lm_al_fahidi-1",
 "verdict": "OK"
 },
 "6adaa426-9238-4366-a6fe-4bb22da1eaeb": {
@@ -6387,6 +6457,11 @@
 "6e14f449-5bc5-4361-b8d5-ab3825b3b45a": {
 "date": "2026-12-05",
 "photo": "dinner-11",
+"verdict": "OK"
+},
+"6e1de641-7a84-4087-8657-6fdecae0dc51": {
+"date": "2026-12-09",
+"photo": "lm_grand_mosque-14",
 "verdict": "OK"
 },
 "6e2aeda8-5598-4af5-9540-b148d61b2a82": {
@@ -6596,7 +6671,7 @@
 },
 "71c4fdd8-5f8c-4819-9826-2b94fd0a1469": {
 "date": "2026-12-09",
-"photo": "xmas-73",
+"photo": "xmas-9",
 "verdict": "OK"
 },
 "72134dab-cd49-470d-ad35-749e69034782": {
@@ -6682,6 +6757,11 @@
 "7316bc0c-c8ce-46fa-9e8b-a23602fac4ef": {
 "date": "2026-12-06",
 "photo": "concert-7",
+"verdict": "OK"
+},
+"7328af86-4258-4663-a3e7-263448919333": {
+"date": "2026-12-09",
+"photo": "lm_marina-34",
 "verdict": "OK"
 },
 "73341530-bcb8-4297-998d-fc1540b9aeca": {
@@ -7266,7 +7346,7 @@
 },
 "7fe471b2-5061-4dcc-99e0-67dd0c350fab": {
 "date": "2026-12-09",
-"photo": "daytrips-80",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "7fe756c4-5c98-4b84-b79b-71a44db3af00": {
@@ -7651,7 +7731,7 @@
 },
 "85ab39d2-04c7-401f-aceb-ea27018c1088": {
 "date": "2026-12-09",
-"photo": "festivals-3",
+"photo": "festivals-1",
 "verdict": "OK"
 },
 "85bf1c35-041f-4e08-9568-fb0cd9ea8120": {
@@ -8266,7 +8346,7 @@
 },
 "91a35cfa-c417-4b18-b7a0-e7f987d1b0d3": {
 "date": "2026-12-09",
-"photo": "concert-1",
+"photo": "food-1",
 "verdict": "OK"
 },
 "91a7dc04-256f-43c4-ace8-630cc5ee0f4c": {
@@ -8666,7 +8746,7 @@
 },
 "990b6527-a64a-47d5-b387-10d175500ba5": {
 "date": "2026-12-09",
-"photo": "daytrips-80",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "990eb7c3-1265-4382-85bf-414c69e5f8bf": {
@@ -8782,6 +8862,11 @@
 "9b7ae465-1171-4eb7-9046-ead02fdf2127": {
 "date": "2026-12-08",
 "photo": "concert-51",
+"verdict": "OK"
+},
+"9b835d60-638f-43e4-819b-68b6a8035ad4": {
+"date": "2026-12-09",
+"photo": "lm_grand_mosque-18",
 "verdict": "OK"
 },
 "9b84cfcc-beed-4497-b2b3-5d3ac36148b0": {
@@ -9026,12 +9111,17 @@
 },
 "a0241629-37ba-4e22-a028-07ca52e4d128": {
 "date": "2026-12-09",
-"photo": "nye-4",
-"verdict": "WEAK"
+"photo": "nye-50",
+"verdict": "OK"
 },
 "a025ae3b-b2a0-4c8d-8f31-70592a911737": {
 "date": "2026-12-06",
 "photo": "brunch-1",
+"verdict": "OK"
+},
+"a03700d2-733e-4782-9af2-7127b3b1ab93": {
+"date": "2026-12-09",
+"photo": "lm_burj_khalifa-34",
 "verdict": "OK"
 },
 "a05407a5-d073-4309-916f-d2533b9caaea": {
@@ -9206,7 +9296,12 @@
 },
 "a3445e35-7bb3-47d0-8533-b3aeed1bc270": {
 "date": "2026-12-09",
-"photo": "boat-2",
+"photo": "speedboat-1",
+"verdict": "OK"
+},
+"a359866d-bd1a-4323-8f47-dc8de90c73ee": {
+"date": "2026-12-09",
+"photo": "lm_downtown-32",
 "verdict": "OK"
 },
 "a3762159-c158-4d2b-a17c-490bff079547": {
@@ -9472,6 +9567,11 @@
 "a70dc5ed-d842-43aa-b759-dc9f1b5c6cc3": {
 "date": "2026-12-06",
 "photo": "workshop-80",
+"verdict": "OK"
+},
+"a7154d06-ef1e-48b4-8172-1a32e47c3444": {
+"date": "2026-12-09",
+"photo": "lm_grand_mosque-14",
 "verdict": "OK"
 },
 "a725be55-9598-4c4a-995c-9fc1c6c859c5": {
@@ -10504,6 +10604,11 @@
 "photo": "roast-1",
 "verdict": "OK"
 },
+"b87a9bdc-38ef-44db-b1c7-8f48cd079741": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
+"verdict": "OK"
+},
 "b89135ec-3bf5-47b8-ac91-f5f26c2d400f": {
 "date": "2026-12-09",
 "photo": "workshop-80",
@@ -10839,6 +10944,11 @@
 "photo": "brunch-3",
 "verdict": "OK"
 },
+"be1d0d80-aa2c-4743-99b5-34e8f28b9fe1": {
+"date": "2026-12-09",
+"photo": "lm_al_fahidi-1",
+"verdict": "OK"
+},
 "be4625bb-5e95-4002-93d6-6ed8fc38527b": {
 "date": "2026-12-09",
 "photo": "exhibition-50",
@@ -11134,6 +11244,11 @@
 "photo": "lm_p_alserkal_avenue-3",
 "verdict": "OK"
 },
+"c3802682-3298-4247-9d82-2cc774542659": {
+"date": "2026-12-09",
+"photo": "lm_palm-32",
+"verdict": "OK"
+},
 "c3a230e2-cbf5-4422-ba37-91d715b87fc6": {
 "date": "2026-12-06",
 "photo": "lm_v_rove_marjan-30",
@@ -11150,9 +11265,9 @@
 "verdict": "OK"
 },
 "c407ca9d-ee48-4b9f-a6b8-5ed8d1148289": {
-"date": "2026-12-08",
-"photo": "nye-1",
-"verdict": "OK"
+"date": "2026-12-09",
+"photo": "nye-40",
+"verdict": "BAD"
 },
 "c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f": {
 "date": "2026-12-06",
@@ -12266,7 +12381,7 @@
 },
 "d919f773-e786-4925-9d6b-2d116f1b81d2": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "lm_p_mleiha_national_park-3",
 "verdict": "OK"
 },
 "d924c7dc-736d-409d-baac-7a66f7342b32": {
@@ -12916,7 +13031,7 @@
 },
 "e49a0da5-3109-43ae-9218-66a41c8f7861": {
 "date": "2026-12-09",
-"photo": "daytrips-80",
+"photo": "horseriding-1",
 "verdict": "OK"
 },
 "e4abe0db-0dbd-471b-9fce-0a5f800544a2": {
@@ -13051,7 +13166,7 @@
 },
 "e6f0f73b-fae0-45b5-920a-c2c264fd8dba": {
 "date": "2026-12-09",
-"photo": "speedboat-1",
+"photo": "lm_marina-34",
 "verdict": "OK"
 },
 "e6f2419b-2a3f-4bed-895e-7e9901145ab8": {
@@ -13267,6 +13382,11 @@
 "eb28d886-0a3c-438a-a58b-8b81b696a17f": {
 "date": "2026-12-06",
 "photo": "orchestra-61",
+"verdict": "OK"
+},
+"eb2cd326-6814-4d17-9a18-27295b2efb25": {
+"date": "2026-12-09",
+"photo": "lm_p_abra_creek-32",
 "verdict": "OK"
 },
 "eb4a748a-ce8f-40f7-8eb9-b669be7f4b51": {
@@ -13869,6 +13989,11 @@
 "photo": "happy_hour-52",
 "verdict": "OK"
 },
+"f4b75363-70f3-493e-9b67-6f51a149d49e": {
+"date": "2026-12-09",
+"photo": "daytrips-61",
+"verdict": "OK"
+},
 "f4c1720e-0181-49e3-8a82-f755c1009dad": {
 "date": "2026-12-06",
 "photo": "nightlife-61",
@@ -13941,7 +14066,7 @@
 },
 "f606c77d-58cb-4f61-8da0-a1bc421d29f6": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "f6145b19-8f95-4578-9580-16061b41f21f": {
@@ -13986,7 +14111,7 @@
 },
 "f6c69790-d72b-4fd8-8393-bae93a3c4e1e": {
 "date": "2026-12-09",
-"photo": "nye-51",
+"photo": "nye-52",
 "verdict": "OK"
 },
 "f6e54a8b-47b4-46aa-8bd5-03f41d0a1006": {
@@ -14051,8 +14176,8 @@
 },
 "f7c52c33-b080-40f2-a4ce-0bb56a84a1f7": {
 "date": "2026-12-09",
-"photo": "daytrips-1",
-"verdict": "WEAK"
+"photo": "lm_p_heart_of_sharjah-2",
+"verdict": "OK"
 },
 "f7d6be1c-457f-4831-a515-a36caca9c573": {
 "date": "2026-12-06",
@@ -14302,6 +14427,11 @@
 "fc5d2d67-4fd4-4d71-8693-c09027894d53": {
 "date": "2026-12-06",
 "photo": "parade-1",
+"verdict": "OK"
+},
+"fc646210-de06-4560-9f3e-b2e6fd3ff4ed": {
+"date": "2026-12-09",
+"photo": "lm_p_abra_creek-32",
 "verdict": "OK"
 },
 "fc6c4d0e-01e7-44e5-887a-90ac45e0fe7c": {

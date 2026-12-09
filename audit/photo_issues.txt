@@ -162,3 +162,9 @@
 2026-12-09 | place | 2f749fff-8a91-47e7-8ca4-4bd44a458cc5 | Dubai Morning Heritage Safari by Vintage G-Class & Al Marmoom Oasis | got daytrips-1 | AI WEAK: Shows a mountain gorge, not the Al Marmoom dunes; the oasis and vehicle loosely fit.
 2026-12-09 | place | 32f0726a-27d1-42d5-8d46-027bbc2926b6 | The Fort - Lisaili Desert Experience | got daytrips-1 | AI WEAK: Mountain wadi scene, not the dune desert camp the card describes; a generic arid landscape fits only loosely.
 2026-12-09 | place | f7c52c33-b080-40f2-a4ce-0bb56a84a1f7 | Private Sharjah City Tour | got daytrips-1 | AI WEAK: Scenic drive fits, but it looks like a mountain wadi, not Sharjah City
+2026-12-09 | event | 1b93de52-8f41-4c54-b478-8ab1d1409424 | Sunlit Christmas by the Sea | got xmas-1 | AI: Night indoor dinner scene, but the card is a daytime beachfront brunch at 13:00.
+2026-12-09 | event | 1c8221f5-c101-4871-a79c-a3cef6a8515c | InterNations After-Work Drinks at McGettigan's JLT | got community-3 | AI: Shows a daytime café brunch, not evening drinks at an Irish pub.
+2026-12-09 | event | 2689013e-0a65-4830-a9e9-fcea7d8bd1bd | Mama's Brunch After Party | got brunch-4 | AI: Card is an evening nightlife afterparty with DJ and drinks; photo shows a daytime brunch buffet.
+2026-12-09 | event | c407ca9d-ee48-4b9f-a6b8-5ed8d1148289 | New Year's Eve at Logs & Embers Smokehouse by the Beach | got nye-40 | AI: Skyline looks like another city's harbour, not Dubai or Palm Jumeirah.
+2026-12-09 | place | 4f5b1ee5-f559-4f65-8f76-e47936b6806e | Luxury Sahara Desert Oasis Dinner Without Dune Bashing | got daytrips-61 | AI: Shows dune bashing, which the card explicitly excludes; no oasis camp or dinner
+2026-12-09 | place | 636d231e-2fc5-4076-b0f8-78921a34538e | Dubai Marina Dinner Cruise with Live Music & Open Bar | got lm_marina-30 | AI: Clearly daytime photo for an evening dinner cruise card.
