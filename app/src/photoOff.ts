@@ -188,4 +188,12 @@ export const PHOTO_OFF = new Set<string>([
   'c407ca9d-ee48-4b9f-a6b8-5ed8d1148289', // New Year's Eve at Logs & Embers Smokehouse by the Beach – AI 2026-12-09: Skyline looks like another city's harbour, not Dubai or Palm Jumeirah. (było nye-40)
   '4f5b1ee5-f559-4f65-8f76-e47936b6806e', // Luxury Sahara Desert Oasis Dinner Without Dune Bashing – AI 2026-12-09: Shows dune bashing, which the card explicitly excludes; no oasis camp or dinner (było daytrips-61)
   '636d231e-2fc5-4076-b0f8-78921a34538e', // Dubai Marina Dinner Cruise with Live Music & Open Bar – AI 2026-12-09: Clearly daytime photo for an evening dinner cruise card. (było lm_marina-30)
+  '0447da8c-cb5e-4648-a09e-4171374f361b', // Elite Running Race – AI 2026-12-09: Padel match shown for a running race; wrong sport and night picture for a morning event. (było sport-50)
+  '0f6fb766-1a9e-4604-8532-41697c206fcc', // Sake Cellar Dinner with Tony – AI 2026-12-09: Sake cellar dinner suggests Japanese food, but the photo shows steak, Italian pasta and wine. (było dinner-1)
+  '45b28da2-5954-4d82-af75-0c7567a00d30', // Walk & Talk: Weekly Stroll & Social – AI 2026-12-09: Card is an outdoor group walk, but the photo shows an indoor panel discussion. (było talk-51)
+  '70e39aac-215d-47be-b1c9-aafe49fed1e8', // Pranzo d'Affari at Paparazzi Tuscan Restaurant – AI 2026-12-09: Shows Middle Eastern food, but the card is a Tuscan Italian business lunch. (było food-1)
+  '90a75dfe-7fe0-4514-af7f-8e303c56cfd8', // Omaha 5 Cards Poker Night – AI 2026-12-09: Card is a poker night; photo shows a board game with no cards or poker table. (było community-1)
+  'a550f345-454a-4746-b3bb-38104d47594b', // Kebdah Canyon   Loop – AI 2026-12-09: Shows tennis at night, but the card is an afternoon canyon hike. (było sport-3)
+  'c8cd768c-3a6a-48c7-aaad-ea02c338129e', // Christmas Eve Festive Roast – AI 2026-12-09: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills. (było xmas-9)
+  'f68b8a4c-683e-49fc-a386-8bfeba5a1fd3', // (Women Only) The Pretty Little Evening – AI 2026-12-09: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai. (było nightlife-61)
 ]);
