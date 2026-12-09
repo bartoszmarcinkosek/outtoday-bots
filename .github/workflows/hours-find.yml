@@ -20,6 +20,10 @@ on:
       suffix:
         type: string
         default: ""
+      partial:
+        description: "1 = pokaż godziny także dla niepełnego tygodnia (tylko dni podane przez źródło)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -44,6 +48,7 @@ jobs:
           IGNORE_SKIP: ${{ inputs.ignore_skip }}
           NAME_RE: ${{ inputs.name_re }}
           FILE_SUFFIX: ${{ inputs.suffix }}
+          PARTIAL: ${{ inputs.partial }}
           ALLOW_SEARCH: "1"  # zgoda właściciela 30.11.2026 (bot godzin, szacunek ok. 2 USD)
         run: pip install -q anthropic requests && python bot/hours_find.py | tee /tmp/hf.log
       - env:
