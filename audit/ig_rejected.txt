@@ -387,3 +387,14 @@ expoassistnet | za mało obserwujących (140) | 2026-12-09
 fia_institute | za mało obserwujących (785) | 2026-12-09
 lifeplusworldwide | za mało obserwujących (515) | 2026-12-09
 raknyeofficial | za mało obserwujących (576) | 2026-12-09
+mancity | ręcznie: konto globalne, nie ZEA | 2026-12-09
+nitrocircus | ręcznie: konto globalne, nie ZEA | 2026-12-09
+sailgp | ręcznie: konto globalne, nie ZEA | 2026-12-09
+juliens_auctions | ręcznie: konto globalne, nie ZEA | 2026-12-09
+bigbadwolfbooks | ręcznie: konto globalne, nie ZEA | 2026-12-09
+districtdubai | ręcznie: sprzedawca biletów (portal) – tylko wskazówka | 2026-12-09
+qtickets_uae | ręcznie: sprzedawca biletów (portal) – tylko wskazówka | 2026-12-09
+hopasports | ręcznie: platforma zapisów (portal) – tylko wskazówka | 2026-12-09
+realmumsuae | ręcznie: blog/społeczność – tylko wskazówka | 2026-12-09
+funkomena | ręcznie: marka/sklep | 2026-12-09
+fitzeuae | ręcznie: marka (sieć siłowni) | 2026-12-09
