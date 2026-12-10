@@ -74,6 +74,7 @@ const FAVS_KEY = 'outtoday.favs.v1';
 // 1.12.2026: kopia zapisanych kart – gdy wpis zniknie z bazy (minął, duplikat scalony, oferta wygasła), zostaje w ulubionych
 const FAV_SNAP_KEY = 'outtoday.favsnap.v1';
 const normTitle = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const THIN_MIN = 5; // 10.12.2026: cienkie kategorie bez kafelka
 const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
 // 5.12: chowanie górnych pasków z animacją wysokości (LayoutAnimation na Androidzie nie animowało – paski znikały skokiem)
@@ -657,9 +658,12 @@ function Main({ fresh }: { fresh: boolean }) {
     for (const i of local) if (i.kind === KIND_OF[tab]) n[i.catKey] = (n[i.catKey] ?? 0) + 1;
     const liked = (k: string) => ((interests ?? []).includes(k) ? 0 : 1);
     const used = (k: string) => usage[`${tab}:${k}`] ?? 0;
-    return [...present].filter(Boolean).sort((a, b) =>
+    // 10.12.2026 (Bartosz 9.12 „ok”): kategoria z mniej niż 5 kartami w mieście nie dostaje kafelka (karty zostają w „All”);
+    // wybrana już kategoria zostaje, żeby można ją było odznaczyć
+    const chosen = cats[tab as ListTab] ?? [];
+    return [...present].filter(Boolean).filter((k) => (n[k] ?? 0) >= THIN_MIN || chosen.includes(k)).sort((a, b) =>
       liked(a) - liked(b) || used(b) - used(a) || (n[b] ?? 0) - (n[a] ?? 0) || lbl(a).localeCompare(lbl(b)));
-  }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [tab, local, (interests ?? []).join(','), Object.keys(usage).length > 0, (cats[tab as ListTab] ?? []).join(',')]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const activeCount =
     Number(free) + Number(kid) + Number(pet) + Number(ladies) + (tab === 'events' && evening ? 1 : 0) + (tab === 'events' && onNowEv ? 1 : 0) + (tab === 'events' && lastChance ? 1 : 0) +
@@ -1556,7 +1560,7 @@ function GridHome(props: { mode: 'places' | 'deals' | 'events'; local: Item[]; c
   const onNowN = isDeals ? places.filter((i) => dealOnNow(i.deal!, now)).length : 0;
   const style = (k: string) => (isDeals ? dealStyle(k) : cat(k));
   // „Other deal” bez kafelka – te pozycje są w „All deals”
-  const tiles = props.catKeys.filter((k) => !isDeals || DEAL_SUB[k]).filter((k) => !isEv || cat(k).label !== k).map((k) => ({ k, xs: places.filter((i) => i.catKey === k) })).filter((t) => t.xs.length);
+  const tiles = props.catKeys.filter((k) => !isDeals || DEAL_SUB[k]).filter((k) => !isEv || cat(k).label !== k).map((k) => ({ k, xs: places.filter((i) => i.catKey === k) })).filter((t) => t.xs.length >= THIN_MIN);
   const W = (Dimensions.get('window').width - 12 * 2 - 10) / 2;
   const Tile = (t: { label: string; sub: string; photo: number | null; color: string; icon: IconName; wide?: boolean; onPress: () => void }) => (
     <Pressable onPress={t.onPress} accessibilityRole="button" accessibilityLabel={t.label}
