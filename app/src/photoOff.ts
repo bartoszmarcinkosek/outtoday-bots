@@ -197,4 +197,5 @@ export const PHOTO_OFF = new Set<string>([
   'c8cd768c-3a6a-48c7-aaad-ea02c338129e', // Christmas Eve Festive Roast – AI 2026-12-09: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills. (było xmas-9)
   'f68b8a4c-683e-49fc-a386-8bfeba5a1fd3', // (Women Only) The Pretty Little Evening – AI 2026-12-09: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai. (było nightlife-61)
   '42a70158-151d-425f-9651-751bed12a415', // After Dark Friday Brunch – AI 2026-12-09: Card is an after-dark Friday night brunch, but the photo is clearly daytime. (było brunch-50)
+  '7328af86-4258-4663-a3e7-263448919333', // Evening 4 Hour Yacht Cruise with Unlimited Drinks – AI 2026-12-10: Clearly daytime photo for an evening cruise; the card is about a night sail. (było lm_marina-3)
 ]);

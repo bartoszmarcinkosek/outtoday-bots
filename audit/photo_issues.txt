@@ -177,3 +177,4 @@
 2026-12-09 | event | c8cd768c-3a6a-48c7-aaad-ea02c338129e | Christmas Eve Festive Roast | got xmas-9 | AI: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills.
 2026-12-09 | event | f68b8a4c-683e-49fc-a386-8bfeba5a1fd3 | (Women Only) The Pretty Little Evening | got nightlife-61 | AI: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai.
 2026-12-09 | deal | 42a70158-151d-425f-9651-751bed12a415 | After Dark Friday Brunch | got brunch-50 | AI: Card is an after-dark Friday night brunch, but the photo is clearly daytime.
+2026-12-10 | place | 7328af86-4258-4663-a3e7-263448919333 | Evening 4 Hour Yacht Cruise with Unlimited Drinks | got lm_marina-3 | AI: Clearly daytime photo for an evening cruise; the card is about a night sail.
