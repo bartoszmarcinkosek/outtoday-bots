@@ -1,0 +1,43 @@
+name: Price finder (ceny wydarzeń)
+# Zgoda Bartosza 10.12.2026 („robić”): ceny dla nadchodzących wydarzeń bez ceny; najpierw próba 20, potem reszta. Tylko ręcznie.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        type: string
+        default: "20"
+      days:
+        type: string
+        default: "10"
+      suffix:
+        type: string
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency: price-finder
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          LIMIT: ${{ inputs.limit || '20' }}
+          DAYS: ${{ inputs.days || '10' }}
+          SUFFIX: ${{ inputs.suffix }}
+          ALLOW_SEARCH: "1"   # zgoda właściciela 10.12.2026
+        run: python bot/price_finder.py | tee /tmp/pf.log
+      - if: always()
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add manual/prices-*.json audit/noprice_checked.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Price finder" && for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs; sleep $((i*5)); done)
+          F=$(grep -oE "PF\|FILE\|.*" /tmp/pf.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
