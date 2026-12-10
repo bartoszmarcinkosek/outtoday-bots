@@ -2148,6 +2148,32 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6386e8e7-814c-428b-9809-1712fb9a5d89', ['day_pass-40']],  // Resort Beach & Pool · Weekend Beach & Pool Pass – jak przed zmianą
   ['1b93de52-8f41-4c54-b478-8ab1d1409424', ['brunch-1']],  // Sunlit Christmas by the Sea (Shore House, Ritz-Carlton RAK) – dzienny brunch przy plaży: stół z owocami morza i morze w tle (xmas-1 to nocna kolacja we wnętrzu)
   ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_ain_dubai-32']],  // Dubai Marina Dinner Cruise – wieczorny rejs z widokiem na Ain Dubai: oświetlone koło nocą znad wody (lm_marina-30 było dzienne)
+  ['e5a2e2ec-0057-41d0-80e2-3fe7292768ec', ['lm_marina-7']],  // Dubai Marina Two-Hour Yacht Tour With Dining – statek z jadalnią w Marinie zamiast samej panoramy
+  // 10.12 nocna praca: zdjęcia wycieczek (Day Trips) – rejs → łódź, safari → wydmy/obóz, Abu Zabi → Abu Zabi
+  ['052d8645-4084-4e63-ae37-27cafc6b537e', ['lm_marina-5']],  // Private Luxury Yacht Cruise in 35FT – rejs jachtem: jachty w porcie zamiast samej panoramy Mariny
+  ['0c830326-38e0-40bc-be95-a35467f61648', ['lm_p_abra_creek-4']],  // Dubai Creek Luxury Dinner Dhow Cruise – drewniane dhow na Creek zamiast pustego nabrzeża z abrami
+  ['11c1c735-678b-4ef5-9588-6ba05796436e', ['sailing-2']],  // Unique Sailing Boat Cruises in Dubai – żaglówka na wodach Dubaju zamiast panoramy bez łodzi
+  ['14229276-b233-4a6b-9a2b-476119a772c9', ['desert-81']],  // Caravanserai Desert Dinner – kolacja w obozie na pustyni (nie dune bashing)
+  ['2f749fff-8a91-47e7-8ca4-4bd44a458cc5', ['desert_reserve-60']],  // Morning Heritage Safari Al Marmoom – rezerwat z oryksami zamiast tego samego zdjęcia auta na wydmach
+  ['331e5c05-a483-4400-96d4-2d4dc91133dc', ['desert_reserve-60']],  // Exclusive Desert Experience (Dubai Desert Conservation Reserve) – rezerwat z oryksami
+  ['34958332-8732-4364-aadc-c47e1f6b7a0a', ['mangrove-61']],  // Kayak in Dubai The Palm – kajaki zamiast deski SUP i skutera
+  ['3593449e-9ba8-4f6f-8477-e689e9f90fab', ['desert-3']],  // Red Dunes Safari, Sandboard & Camel Ride – karawana wielbłądów na czerwonych wydmach
+  ['37014548-093a-4df6-98f8-767cbb7db75e', ['desert-80']],  // Evening Heritage Safari Al Marmoom – obóz na pustyni o zachodzie słońca
+  ['3d4b52ae-8ca9-4f2c-ad96-fa4657787e8a', ['lm_marina-7']],  // 90 Mins Guided Sightseeing Boat Tour (Marina) – statek wycieczkowy w Marinie zamiast nabrzeża bez łodzi
+  ['3ff79d69-d063-44a3-bf01-3ea7cb313351', ['lm_marina-6']],  // Fishing Trip Boat Tour – łódź na wodzie Mariny zamiast nabrzeża
+  ['4f5b1ee5-f559-4f65-8f76-e47936b6806e', ['desert-50']],  // Sahara Desert Oasis Dinner Without Dune Bashing – wieczorny obóz z ogniskiem (bez jazdy po wydmach)
+  ['5cb2a3a1-f985-4a15-ad14-e217b119b68a', ['lm_marina-3']],  // Dubai Marina Three-Hour Yacht Tour with Lunch – jachty w Marinie
+  ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_marina-7']],  // Dubai Marina Dinner Cruise – rejs: statek wycieczkowy w Marinie (zasada nocnej pracy 10.12: rejs → zdjęcie łodzi; Ain Dubai nocą nie pokazywało łodzi)
+  ['6a84175e-6272-4b0e-ae57-7f5dc4f2c4a8', ['lm_marina-5']],  // 2 Hour Yacht Tour in Burj Coastline – jachty w porcie
+  ['7328af86-4258-4663-a3e7-263448919333', ['lm_marina-3']],  // Evening 4 Hour Yacht Cruise – jachty w Marinie
+  ['89920ab9-b3bd-4c40-af1b-84b1e01c5aaa', ['speedboat-1']],  // Black Boats Atlantis Tour – rejs motorówką zamiast widoku Palmy z góry
+  ['9a70bb1a-b52f-4351-bb59-c1bdf2ab6be8', ['lm_marina-5']],  // Dubai Harbour Superyacht Experience – jachty w porcie
+  ['a3445e35-7bb3-47d0-8533-b3aeed1bc270', ['speedboat-1']],  // 75-minute Yas Island Sightseeing Boat Tour (Abu Zabi) – łódź bez panoramy Dubaju (lm_yas-1 wyłączone: wymyślony budynek)
+  ['b87a9bdc-38ef-44db-b1c7-8f48cd079741', ['desert-34']],  // Overnight Red Dune Desert Safari – nocny obóz na pustyni
+  ['e6f0f73b-fae0-45b5-920a-c2c264fd8dba', ['speedboat-1']],  // Xclusive Yachts Speed Boat Tour – motorówka zamiast panoramy Mariny
+  ['eb2cd326-6814-4d17-9a18-27295b2efb25', ['lm_creek-2']],  // Creek Sightseeing Cruise (Al Seef) – łodzie na Creek zamiast pustego nabrzeża
+  ['f606c77d-58cb-4f61-8da0-a1bc421d29f6', ['desert-51']],  // Morning Desert Adventure – terenówki na wydmach za dnia (różnorodność, nie to samo zdjęcie co 14 innych safari)
+  ['fc646210-de06-4560-9f3e-b2e6fd3ff4ed', ['lm_creek-30']],  // Pirate Ship Cruise (Dubai Creek Harbour) – łodzie na wodach Creek zamiast pustego nabrzeża
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
