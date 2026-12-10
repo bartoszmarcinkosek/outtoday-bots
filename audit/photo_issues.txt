@@ -185,3 +185,4 @@
 2026-12-10 | event | 5c6c3e3c-0a92-462f-ac6b-015bac2a3c66 | Rihanna Tribute Show | got lm_global_village-30 | AI WEAK: Shows a decorative wall detail rather than the Global Village venue or a music stage
 2026-12-10 | event | c7049dc0-31aa-4457-8186-9afbba9c29bb | Storytelling with Amal | got theatre-1 | AI WEAK: Fits performance loosely, but shows dance in a grand theatre, not a bookshop storytelling session.
 2026-12-10 | deal | 4fcba347-9f4e-4074-a100-919d6e8017ab | Wednesday Poolside Bottomless Drinks and Lunch | got lm_marina-32 | AI WEAK: Fits Dubai, but shows a marina waterfront rather than a poolside setting.
+2026-12-10 | event | 2e0f09d2-af06-4ef6-81ae-542de9c76ec9 | Christmas Eve Dinner in the Sand | got xmas-70 | AI WEAK: Festive picture fits, but it shows an indoor lobby, not the beach dinner on the sand.
