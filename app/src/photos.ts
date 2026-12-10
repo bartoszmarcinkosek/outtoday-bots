@@ -2181,6 +2181,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['973e6854-386c-4e95-85f3-6c515460e536', ['desert_reserve-60']],  // Royal Shaheen Falconry Safari (Dubai Desert Conservation Reserve) – rezerwat (falcon-1 to szpital sokołów)
   ['b6dccbb5-4245-43fc-a285-830e8a253038', ['lm_creek-2']],  // Golden City of Dubai (Bastakiya, Creek) – łodzie na Creek zamiast górskiej drogi (Hatta)
   ['e377af3b-6a4b-4664-83b3-755546d45bfb', ['lm_marina-6']],  // Dubai 1-Hour Marina Ain Cruise – łódź na wodzie Mariny
+  // 10.12.2026 (kontrola czwartkowa): nowe wycieczki z board-tours – zdjęcia obejrzane przed zatwierdzeniem
+  ['57a86448-20fa-471e-b872-2c18d9da4ef2', ['lm_marina-33']],  // Sunseeker Superyacht Experience (Dubai Harbour) – jachty przy nabrzeżu; inne niż lm_marina-5 przy Dubai Harbour Superyacht Experience
+  ['9ce1110c-5193-49f5-ad9b-e3b7835c5ed4', ['lm_p_wadi_shawka-2']],  // Al Ghail Mountain Tour by 4WD (RAK) – szutrowa droga w górach Wadi Shawka (RAK), nie górska droga z domyślnego daytrips-1
+  ['4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4', ['quad_bike-1']],  // Yamaha 90 CC Quad Bike (Szardża) – quad na wydmach z daleka, bez twarzy (Unsplash)
+  ['48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8', ['desert-35']],  // Ras Al Khaimah Desert Safari, BBQ Dinner & Shows (Bassata) – wieczorny obóz z latarniami (desert-80/81/34 już przy innych safari)
+  ['a8f11ac3-fc31-4c15-90aa-0ffe2e982876', ['desert-82']],  // Jeep Wrangler Self-Drive Desert Safari (RAK) – terenówki pod czerwoną wydmą (inne niż desert-51 przy Morning Desert Adventure)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
