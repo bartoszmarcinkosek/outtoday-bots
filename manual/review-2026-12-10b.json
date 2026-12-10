@@ -1,0 +1,27 @@
+{
+ "note": "Poranny przegląd 10.12.2026 (b): poprawki po bramce QA – tytuły bez „|”, NYE w Gitano bez roku w tytule (to nie duplikat Troy/Vice – inne lokale), HUSHH Latino Nights: zostaje aktualna karta 12.12–30.01, stara karta z jedną datą 28.11 (minęła) odrzucona.",
+ "approve_event_ids": [
+  {
+   "id": "723231f9-6b68-493d-be0b-9de52ddc11af",
+   "set": {
+    "title": "New Year's Eve at Gitano Dubai"
+   }
+  },
+  {
+   "id": "d0bf474e-92c2-49aa-8630-3cf83fbaa0f2",
+   "set": {
+    "title": "The Morning Hike – Wake the Right Way"
+   }
+  },
+  {
+   "id": "e2fb7d4c-3eec-41ab-ad17-ccafc86c634a",
+   "set": {
+    "title": "The Hatta Heights – Free Morning Hike"
+   }
+  },
+  "2efcf006-69c2-4040-b72d-510271a2a208"
+ ],
+ "reject_event_ids": [
+  "444c2faf-d3aa-4b77-b875-e9ac8163aa11"
+ ]
+}
