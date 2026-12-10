@@ -22,6 +22,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           UNSPLASH_KEY: ${{ secrets.UNSPLASH_KEY }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GOOGLE_GEOCODE_KEY: ${{ secrets.GOOGLE_GEOCODE_KEY }}
       - uses: actions/upload-artifact@v4
         if: ${{ github.event.inputs.script == 'diag_realsearch' }}
         with:
