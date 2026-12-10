@@ -1,14 +1,18 @@
-# 10.12.2026 – cotygodniowe wydarzenia (quizy, stand-up, kluby biegowe)
-Dubai | FIVE LUXE JBR whats on | https://luxejbr.fivehotelsandresorts.com/whats-on/
-Dubai | FIVE Jumeirah Village whats on | https://jumeirahvillage.fivehotelsandresorts.com/whats-on/
-Dubai | FIVE Palm whats on | https://palmjumeirah.fivehotelsandresorts.com/whats-on/
-Dubai | Emirates Golf Club promotions events | https://dubaigolf.com/egc/promotions-events
-Dubai | Jumeirah Golf Estates news events | https://dubaigolf.com/jge/news/
-Dubai | Dubai Creek Golf promotions events | https://dubaigolf.com/dcgyc/promotions-events
-Dubai | Dubai Fitness Challenge free classes | https://www.dubaifitnesschallenge.com/whats-on/classes/free-classes
-Dubai | Dubomedy shows | https://www.dubomedy.com/shows
-Dubai | MadCat Comedy | https://www.madcatcomedy.com/
-Abu Dhabi | Yalla Laughs Comedy | https://www.yallalaughs.com/
-Dubai | Jumeirah Johns Running Club | https://runningcrews.com/crews/jumeirah-johns-running-club-dubai
-Dubai | Meetup running topic UAE | https://www.meetup.com/topics/running-training/ae
-Dubai | 25hours Dubai events | https://www.25hours-hotels.com/en/hotels/dubai/one-central/events
+# 11.12.2026 – małe emiraty: oferty (business lunch, happy hour, ladies night, quiz, wieczory tematyczne) – zadanie nocne
+Ajman | Fairmont Ajman offers | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html
+Ajman | Fairmont Ajman Gioia Business Lunch | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Gioia-Business-Lunch.html
+Ajman | Fairmont Ajman Bosphorus Lunch | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/The-Bosphorus-Lunch.html
+Ajman | Fairmont Ajman wings night | https://www.fairmont.com/ajman/offers/wings-night
+Ajman | Fairmont Ajman xolo ladies night | https://www.fairmont.com/ajman/offers/xolo-ladies-night
+Fujairah | Fairmont Fujairah offers | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers.html
+Sharjah | Centro Sharjah offers | https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah/offers
+Al Ain | Al Ain Rotana offers | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/offers
+Sharjah | Sheraton Sharjah dining | https://www.marriott.com/en-us/hotels/shjsi-sheraton-sharjah-beach-resort-and-spa/dining
+Sharjah | Four Points Sharjah dining | https://www.marriott.com/en-us/hotels/shjfp-four-points-sharjah/dining
+Sharjah | Chedi Al Bait packages | https://www.ghmhotels.com/en/the-chedi-al-bait-sharjah/packages-promotions/
+Sharjah | Copthorne Sharjah offers | https://www.millenniumhotels.com/en/sharjah/copthorne-hotel-sharjah/offers/
+Ras Al Khaimah | Sofitel Al Hamra offers | https://sofitel.accor.com/en/hotels/B9F8/offers.html
+Ras Al Khaimah | Anantara Mina Al Arab offers | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers
+Ras Al Khaimah | Rixos Bab Al Bahr offers | https://www.rixos.com/en/hotel-resort/rixos-bab-al-bahr/offers
+Fujairah | InterContinental Fujairah | https://fujairah.intercontinental.com/
+Sharjah | Al Badayer Sharjah restaurants | https://www.minorhotels.com/en/destinations/united-arab-emirates/sharjah/al-badayer-sharjah-resort/restaurants
