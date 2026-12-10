@@ -419,3 +419,4 @@ blueprintcookiesuae | ręcznie: sklep | 2026-12-10
 thaal_gcc | ręcznie: niejasne – tylko WhatsApp, brak strony | 2026-12-10
 kaskii.uae | ręcznie: sklep | 2026-12-10
 rive_gauche_fashion | ręcznie: sklep z modą | 2026-12-10
+emaardubai | ręcznie: konto dewelopera (sieć), wcześniej wykluczone w ig_discover SKIP (17.11) | 2026-12-10
