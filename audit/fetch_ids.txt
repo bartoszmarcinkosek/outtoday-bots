@@ -1,40 +1,39 @@
-0447da8c-cb5e-4648-a09e-4171374f361b Elite Running Race
-0785fdbf-075e-4783-ab89-6cb36640b637 The Big Fat Greek, Day and Night Editions
-0b48c8f8-4910-498b-9fb3-0405bcd00d6c QE2 Festive Turkey
-318d4712-6e74-4169-aa06-dec8d40a9b4f Dimash Qudaibergen: Dimensions World Tour in Abu Dhabi
-492eda43-159e-47d9-9d0f-5dfd6f5b50d3 Beginners Run
-6c11afe5-b634-422f-96ed-468ba267a29f Dimash Qudaibergen
-70e39aac-215d-47be-b1c9-aafe49fed1e8 Pranzo d'Affari at Paparazzi Tuscan Restaurant
-9309c22a-257f-4989-8773-3f345c29dec6 Krook & Kerm Festival
-9d18b303-9a0b-4e4c-a64a-62f94f588aed Dawahi Festival 26
-a550f345-454a-4746-b3bb-38104d47594b Kebdah Canyon   Loop
-b8509100-3ed8-43e9-b784-15514301012e Jones the Grocer Turkey Grazing
-be1af85d-a735-49a7-9222-f137fe2cc125 Athr × The Rage Oasis
-d04c3243-924d-446b-b806-42d93f2f001a Theatre – Meeting of Cleopatra and the Queen of Sheba (30/1)
-d707755b-12f3-4275-ab54-89daebd8065f Dubai GP Boat Racing Final Showdown
-09078754-a3b7-45d4-a962-8061acc41901 Twiggy by La Cantine
-1deb9a6f-5119-4edf-bc18-3699a545cea6 Bla Bla Dubai
-59a7bcf3-2c15-48a9-b114-86e3c17249ab Hili Fun City
-5c569953-230f-439e-8067-da075b712612 DEWA Sustainability and Innovation Centre
-6b48008c-f0a7-43ac-896f-fe5136ee0d45 Al Masar Garden
-6e702850-4de0-4f5a-ab81-1969c2772b20 Riverland Dubai
-806bae58-0da8-45c8-b6bc-68e1ab847d91 Kayaking at Louvre Abu Dhabi
-87b6ce51-c716-4e5c-a15e-d86952cdd5c0 Ripe Market
-b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 The Courtyard Playhouse
-ca5e557b-876b-4dae-bd9c-f2033dc534e6 Kayaking the Eastern Mangroves
-cfc63a0e-28a8-46f9-b61c-373349c7fa2c Real Madrid World
-df83436b-c3ca-4952-a105-75f2ca95579d Souk Al Bahar
-edd558ef-711a-4c49-a8d1-bfb234930711 The Lost World Aquarium
-f462f73d-ce0d-4134-9951-e1ac85987bf4 Fun City
-79484d1f-cbeb-4cb1-bd0a-cca6999d5c8a Royal Afternoon Tea
-8b8eff69-4feb-470b-856a-7b875c6313d0 Movie Nights
-98b2f096-2198-41d6-9fcb-9faffc681e14 Çay at Kiyi
-b1b83412-9bc8-4b2a-b26e-e71f03d0eca5 The Big Fat Greek Day Edition
-1c998ef1-05b0-43c3-af60-9fceb4acb448 Wednesday Night Out
-367a93d0-2ee9-4597-9ca6-ef12386436a7 Tuesday Ladies Night
-54d018bf-fb17-4d28-a40d-952d9f7f8f08 Set Lunch
-6a28e660-b89a-4d0a-8b09-4efa4203d979 Lunch Set Menu
-77a75751-a6b4-48f6-a660-3fa65237914a Daily Happy Hour
-9e286afb-5ea0-41c5-9360-a77928bf3b3a Saturday Brunch Package
-bd98a832-32ce-4ff9-af2a-7d1c1554ec48 Business Lunch
-c51fba5a-fe65-4467-9a33-c29be628bc19 Ladies' Night
+395de1db-d7f1-49b3-962c-d53da60ae523
+47a65c95-2066-43bf-b386-87e37f40ae26
+2840ecbd-5417-4827-b926-d2671bf5cf86
+50113f46-697d-4e7d-a51b-34c859389db7
+58c0ff22-2013-45c6-b6db-7625a0960ca0
+6c11afe5-b634-422f-96ed-468ba267a29f
+3cc0ad93-6917-4d1f-83e7-08e67d3f2b27
+d55b884c-1bb7-4adb-87f7-b6512bd126f9
+eae703e6-a459-4f48-8976-bb67608dc73f
+00917bec-81f3-49db-81aa-326853a2f9b2
+36de4b7e-8ae2-4208-8178-9dc9a1198a59
+e69e086a-c09c-481c-894f-afaa54458897
+86f70f93-17af-412b-9583-904dc8d828f8
+5ca055ed-cbe4-48ed-88a6-e0861d03d7f8
+6cea6cbb-1a5d-4393-946c-b79f324d7f8a
+492eda43-159e-47d9-9d0f-5dfd6f5b50d3
+f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0
+a7154d06-ef1e-48b4-8172-1a32e47c3444
+9631dc80-3487-42c3-b63f-dbeafa5276fa
+966bb24e-9c93-4c6a-91ba-321a6b2b1d65
+febcae36-c954-4fe8-9acd-06ad027d0520
+6a7772f2-c547-4c8f-a0e5-80d15afb181b
+2b5201bd-75fd-4de6-af5b-fc9d4f5612df
+d4a203fb-e9b9-42d5-b331-24f9928ab29f
+19128cd5-8668-4ad1-8102-60d64adfc4b7
+6054c53b-ecea-4ae8-b065-8bf1abeec487
+ee83a333-c7b5-46fc-8ecf-56b88637da1e
+6d9ced08-ef6c-4241-9fff-ab47c4c389a1
+90133797-9c5a-4ab0-bd33-0804f9987ece
+37aa9ce7-b3ff-4ace-a230-992a2093a983
+d04e6a63-5021-47e6-b0ec-ba11450c82a6
+ede06b5c-531a-4f73-b8cb-7884e2ee8568
+da0f07b0-3505-4579-a487-3fcb4b398eb9
+2a9ff285-b871-43a9-95c5-ed9e3309b96e
+61b48a3e-1b64-4c28-889b-c2d509d69137
+810b4794-8122-46e1-8957-de07d003a790
+8548f504-b12e-4682-bb8c-d342032de371
+9e8f4e91-4c20-428c-819a-fd1560dc71dc
+a508b7d8-d8a7-49ce-96fe-0f0281191dde
