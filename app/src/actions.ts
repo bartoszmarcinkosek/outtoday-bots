@@ -59,7 +59,31 @@ export function deepLinkId(url?: string | null): string {
   return url ? decodeURIComponent((url.match(/[?&]id=([^&]+)/) ?? [])[1] ?? '') : '';
 }
 
-/** Wpisy dodane po ostatniej wizycie (baner „N new listings since your last visit”). */
-export function newSince(items: Item[], prevVisit: number | null): Item[] {
-  return prevVisit ? items.filter((i) => i.created && Date.parse(i.created) > prevVisit) : [];
+/** Wpisy dodane po ostatniej wizycie. 10.12.2026: tylko wydarzenia z najbliższych 14 dni i oferty (miejsca nie są „nowością” do zaplanowania). */
+export function newSince(items: Item[], prevVisit: number | null, now: Date = new Date()): Item[] {
+  if (!prevVisit) return [];
+  const today = todayIso(now);
+  const until = todayIso(new Date(now.getTime() + 14 * 86400000));
+  return items.filter((i) => i.created && Date.parse(i.created) > prevVisit
+    && ((i.kind === 'event' && !!i.event && i.event.start_date <= until && (i.event.end_date ?? i.event.start_date) >= today) || i.kind === 'deal'));
+}
+
+/** 10.12.2026 (Bartosz „tak”): baner mówi CO nowego, np. „New this week: 5 in Music & Shows, 3 in Food · 4 free”.
+ *  Najpierw kategorie, które użytkownik ogląda najczęściej (profil „For you”), plus jedna spoza jego nawyków. Liczby powyżej 20 -> „20+”. */
+export function newBanner(list: Item[], habits: Record<string, number>, prevVisit: number | null, now: Date = new Date()): string {
+  if (!list.length) return '';
+  const n = (x: number) => (x > 20 ? '20+' : String(x));
+  const groups: Record<string, { label: string; cat: string; c: number }> = {};
+  for (const i of list) {
+    const label = i.look?.label ?? i.catKey;
+    (groups[label] ??= { label, cat: i.catKey, c: 0 }).c += 1;
+  }
+  const all = Object.values(groups).sort((a, b) => b.c - a.c || a.label.localeCompare(b.label));
+  const mine = all.filter((g) => (habits[g.cat] ?? 0) > 0).sort((a, b) => (habits[b.cat] ?? 0) - (habits[a.cat] ?? 0) || b.c - a.c);
+  const other = all.filter((g) => !((habits[g.cat] ?? 0) > 0));
+  const pick = mine.length ? [...mine.slice(0, 2), ...other.slice(0, 1)] : all.slice(0, 2);
+  const free = list.filter((i) => i.free).length;
+  const week = prevVisit != null && now.getTime() - prevVisit <= 7 * 86400000;
+  const parts = pick.map((g) => `${n(g.c)} in ${g.label}`).join(', ');
+  return `${week ? 'New this week' : 'New since your last visit'}: ${parts}${free ? ` · ${n(free)} free` : ''}`;
 }

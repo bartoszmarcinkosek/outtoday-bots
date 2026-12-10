@@ -25,7 +25,7 @@ import {
 import { ZoneMap } from './src/map';
 import { CityStats, Onboarding } from './src/onboarding';
 import { notifyAsk, notifyAsked, notifyAvailable, onNotificationTap, syncReminders, syncWeekend } from './src/notify';
-import { deepLinkId, newSince, pickedDateFor, planText } from './src/actions';
+import { deepLinkId, newBanner, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
@@ -825,8 +825,8 @@ function Main({ fresh }: { fresh: boolean }) {
       {newItems.length > 0 && (
         <Pressable onPress={() => { setShowNew(true); count('new'); }} style={styles.newBanner} accessibilityLabel="New since your last visit">
           <Ionicons name="sparkles" size={16} color={colors.primary} />
-          <Text style={styles.newBannerText}>
-            {newItems.length} new {newItems.length === 1 ? 'listing' : 'listings'} since your last visit
+          <Text style={styles.newBannerText} numberOfLines={2}>
+            {newBanner(newItems, profile.cats, prevVisit)}
           </Text>
           <Ionicons name="chevron-forward" size={16} color={colors.primary} />
         </Pressable>
