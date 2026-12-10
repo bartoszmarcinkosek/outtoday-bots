@@ -1,0 +1,7 @@
+{"note": "Weekend check 11-13.12.2026: duplicates rejected, 3 corrections from organiser pages",
+ "reject_event_ids": ["4958e9d0-b545-4b9b-9d64-f7df80b0dc24","9fc38963-b35d-4338-ae59-481eab4f17fe","4aa630eb-6712-4be5-95bc-feedcc8a4ce5","69cd86d5-c5fc-4195-9da8-c9d1c8176047","ff05b91f-5b2b-407b-ac79-f511e0224ba4","e7954bed-5f7b-4531-9c6a-77865a555652"],
+ "update_event_ids": [
+  {"id":"5ca055ed-cbe4-48ed-88a6-e0861d03d7f8","set":{"end_time":"21:00:00"}},
+  {"id":"006d5970-1bff-4e6e-bec5-6eb3e08dfb82","set":{"city":"Sharjah"}},
+  {"id":"86b3e68f-11b0-48f7-9084-97ddcc301908","set":{"city":"Dubai"}}
+ ]}
