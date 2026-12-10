@@ -52,6 +52,51 @@ TOOL = {"name": "tour", "description": "Card for a paid tour in an app about goi
     "required": ["keep", "name", "description", "kid_friendly"]}}
 
 
+# 10.12.2026 (nocna praca): ta sama wycieczka u dwóch sprzedawców (np. „The Fort – Lisaili” i „A Morning at The Fort – Lisaili”,
+# podobne rejsy po Marinie) – sprawdzenie bez AI: rdzeń nazwy bez słów ogólnych + obszar + operator.
+GENERIC = {"tour", "tours", "trip", "dubai", "abu", "dhabi", "sharjah", "ras", "al", "khaimah", "ain", "uae", "with", "and", "the", "from",
+           "in", "of", "a", "an", "by", "at", "to", "for", "experience", "private", "luxury", "premium", "shared", "transfers", "transfer",
+           "optional", "hour", "hours", "mins", "min", "minute", "minutes", "day", "full", "half", "tickets", "ticket", "adventure",
+           "exclusive", "standard", "vip", "or", "up", "passengers", "pax", "people", "person", "group",
+           # rodzaj wycieczki – wspólny dla wielu różnych ofert, nie odróżnia jednej od drugiej
+           "safari", "desert", "dune", "dunes", "red", "bashing", "camel", "ride", "riding", "bbq", "dinner", "lunch", "breakfast", "buffet",
+           "cruise", "boat", "yacht", "speed", "speedboat", "sightseeing", "city", "bus", "hop", "on", "off", "marina", "sandboard",
+           "sand", "boarding", "shows", "show", "drinks", "unlimited", "live", "music"}
+TIMES = {"morning", "evening", "sunset", "sunrise", "overnight", "night", "afternoon"}
+
+
+def core(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z0-9]+", (s or "").lower()) if w not in GENERIC and not w.isdigit() and len(w) > 1}
+
+
+def tour_dup(name: str, area: str, op: str, places: list[dict]) -> list[dict]:
+    """Inna karta Day Trips, która jest tą samą wycieczką u innego sprzedawcy: ten sam rdzeń nazwy (słowa poza ogólnymi,
+    ≥ 2/3 wspólnych, min. 2), a do tego ten sam operator albo ten sam obszar. Nie duplikat: inna pora dnia (rano / wieczorem)
+    albo inny czas trwania (12 vs 40 min). Różne wycieczki tego samego operatora (inny rdzeń) przechodzą."""
+    cn, ca, o = core(name), core(area), (op or "").lower().strip()
+    tn, dn = TIMES & set(re.findall(r"[a-z]+", name.lower())), set(re.findall(r"\d+", name))
+    if len(cn - TIMES) < 2:
+        return []
+    out = []
+    for p in places:
+        if p.get("category") != "daytrips":
+            continue
+        pn = p.get("name") or ""
+        cp = core(pn)
+        a, b = cn - TIMES, cp - TIMES
+        if len(b) < 2:
+            continue
+        tp, dp = TIMES & set(re.findall(r"[a-z]+", pn.lower())), set(re.findall(r"\d+", pn))
+        if (tn and tp and not tn & tp) or (dn and dp and not dn & dp):
+            continue
+        common = len(a & b) / min(len(a), len(b))
+        same_op = bool(o) and o in (p.get("source_name") or "").lower()
+        same_area = bool(ca) and len(ca & core(p.get("area") or "")) >= max(1, len(ca) // 2)
+        if common >= 0.67 and (same_op or same_area):
+            out.append(p)
+    return out
+
+
 def gather(br) -> list[dict]:
     """Kandydaci: [{'url','name','hint_city','seller'}] z list sprzedawców i organizatora."""
     cand: dict[str, dict] = {}
@@ -97,7 +142,7 @@ def main() -> int:
     import cachefix  # noqa: E402,F401  (koszt i limit miesięczny)
     db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
     client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"].strip(), max_retries=6)
-    places = db.get("places", {"select": "id,name,city,status,official_url", "limit": "9000"})
+    places = db.get("places", {"select": "id,name,city,status,official_url,area,source_name,category", "limit": "9000"})
     known_urls = {(p.get("official_url") or "").split("?")[0].rstrip("/").lower() for p in places}
     usage = {"in": 0, "out": 0}
     added = skipped = opened = 0
@@ -134,13 +179,13 @@ def main() -> int:
             if len(name) > 75:  # obcięcie na granicy słowa, bez urwanych końcówek
                 name = re.sub(r"[\s,&+–-]+\S*$", "", name[:76]).strip(" ,&+–-")
                 name = re.sub(r"\s+(at|with|and|in|the|of|for|from|to|by)$", "", name, flags=re.I)
-            dup = [p for p in places if p.get("city") == city and similar(name, p["name"])]
+            op = (d.get("operator") or "").strip()
+            dup = [p for p in places if p.get("city") == city and similar(name, p["name"])] or tour_dup(name, d.get("area") or "", op, places)
             if dup:
                 new_seen.append(t["url"]); print(f"BT|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue
             desc = (d.get("description") or "").strip()
             if len(desc) < 60 or re.search(r"\b(page|website|listing)\b", desc, re.I) or R.copied_text(desc, R.norm(text)):
                 new_seen.append(t["url"]); print(f"BT|NO|{name}|słaby lub skopiowany opis"); skipped += 1; continue
-            op = (d.get("operator") or "").strip()
             row = {"name": name, "category": "daytrips", "area": d.get("area") or None, "city": city, "description": desc[:300],
                    "hours_text": d.get("duration") or None, "price_text": d.get("price_text") or None, "is_free": False,
                    "kid_friendly": bool(d.get("kid_friendly")), "is_indoor": False, "official_url": t["url"], "status": "approved",
@@ -149,7 +194,8 @@ def main() -> int:
             out.append(row)
             if not a.dry_run:
                 db.insert("places", row)
-            places.append({"name": name, "city": city, "status": "approved", "official_url": t["url"]})
+            places.append({"name": name, "city": city, "status": "approved", "official_url": t["url"], "area": row.get("area"),
+                           "source_name": row["source_name"], "category": "daytrips"})
             added += 1
             print(f"BT|ADD|{name}|{city}|{d.get('price_text') or '-'}|{desc[:120]}")
             time.sleep(1)
