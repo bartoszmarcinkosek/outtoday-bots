@@ -1,18 +1,20 @@
-# 11.12.2026 – małe emiraty: oferty (business lunch, happy hour, ladies night, quiz, wieczory tematyczne) – zadanie nocne
-Ajman | Fairmont Ajman offers | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html
-Ajman | Fairmont Ajman Gioia Business Lunch | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Gioia-Business-Lunch.html
-Ajman | Fairmont Ajman Bosphorus Lunch | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/The-Bosphorus-Lunch.html
-Ajman | Fairmont Ajman wings night | https://www.fairmont.com/ajman/offers/wings-night
-Ajman | Fairmont Ajman xolo ladies night | https://www.fairmont.com/ajman/offers/xolo-ladies-night
-Fujairah | Fairmont Fujairah offers | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers.html
-Sharjah | Centro Sharjah offers | https://www.rotana.com/centrohotels/unitedarabemirates/sharjah/centrosharjah/offers
-Al Ain | Al Ain Rotana offers | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/offers
-Sharjah | Sheraton Sharjah dining | https://www.marriott.com/en-us/hotels/shjsi-sheraton-sharjah-beach-resort-and-spa/dining
-Sharjah | Four Points Sharjah dining | https://www.marriott.com/en-us/hotels/shjfp-four-points-sharjah/dining
-Sharjah | Chedi Al Bait packages | https://www.ghmhotels.com/en/the-chedi-al-bait-sharjah/packages-promotions/
-Sharjah | Copthorne Sharjah offers | https://www.millenniumhotels.com/en/sharjah/copthorne-hotel-sharjah/offers/
-Ras Al Khaimah | Sofitel Al Hamra offers | https://sofitel.accor.com/en/hotels/B9F8/offers.html
-Ras Al Khaimah | Anantara Mina Al Arab offers | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers
-Ras Al Khaimah | Rixos Bab Al Bahr offers | https://www.rixos.com/en/hotel-resort/rixos-bab-al-bahr/offers
-Fujairah | InterContinental Fujairah | https://fujairah.intercontinental.com/
-Sharjah | Al Badayer Sharjah restaurants | https://www.minorhotels.com/en/destinations/united-arab-emirates/sharjah/al-badayer-sharjah-resort/restaurants
+# 11.12.2026 – małe emiraty: oferty, runda 2 (zadanie nocne)
+Ajman | FA Turkish Sunset | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/TURKISH-SUNSET.html
+Ajman | FA Istanbul Nights | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/ISTANBUL-NIGHTS.html
+Ajman | FA Buckets Billiards | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/BUCKETS-AND-BILIARDS.html
+Ajman | FA XOLO Line-Up | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/The-XOLO-Line-Up--Bites---Brews.html
+Ajman | FA Wine Cheese | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Wine-Cheese-The-Classic-Pairing.html
+Ajman | FA Cay at Kiyi | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Cay-at-Kiyi.html
+Ajman | FA Happy Hour XOLO | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/HAPPY-HOUR-AT-XOLO.html
+Fujairah | FF After Nine | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers/After-Nine.html
+Fujairah | FF Social Pour | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers/The-Social-Pour.html
+Fujairah | FF Golden Hour Tea | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers/Golden-Hour-Tea-at-Arteasan.html
+Ras Al Khaimah | Sofitel afternoon tea | https://sofitel.accor.com/en/hotels/B9F8/offers/afternoon-tea-.html
+Ras Al Khaimah | Movenpick Marjan offers | https://movenpick.accor.com/en/middle-east/uae/ras-al-khaimah/resort-al-marjan-island/hotel-offers.html
+Ras Al Khaimah | Movenpick Marjan home | https://movenpick.accor.com/en/middle-east/uae/ras-al-khaimah/resort-al-marjan-island/
+Sharjah | Al Badayer offers | https://www.minorhotels.com/en/destinations/united-arab-emirates/sharjah/al-badayer-sharjah-resort/offers
+Sharjah | Sharjah Wanderers | https://www.sharjahwandererssc.com
+Al Ain | Aloft Al Ain dining | https://www.marriott.com/en-us/hotels/aanlo-aloft-al-ain/dining/
+Al Ain | Danat Al Ain dining | https://www.danathotels.com/alain/danatalainresort/dining
+Fujairah | morecravings Fujairah | https://www.morecravings.com/en/fujairah
+Ras Al Khaimah | Rixos Al Mairid | https://www.rixos.com/en/hotel-resort/rixos-al-mairid-ras-al-khaimah

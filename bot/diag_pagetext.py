@@ -5,7 +5,7 @@ import os, re, sys, time
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R  # noqa: E402
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-MAX = int(os.environ.get("PT_MAX") or 7000)
+MAX = int(os.environ.get("PT_MAX") or 4500)
 OFL = re.compile(r"offer|promotion|whats-on|what-s-on|event|dining|restaurant|bar|lounge|night|lunch|brunch|happy|quiz|ladies", re.I)
 rows = [[x.strip() for x in l.split("|")] for l in open(os.path.join(ROOT, "audit", "probe_urls.txt"), encoding="utf-8") if l.count("|") >= 2 and not l.startswith("#")]
 with R.Browser() as br:
