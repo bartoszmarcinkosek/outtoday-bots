@@ -734,6 +734,11 @@
 "photo": "dinner-3",
 "verdict": "OK"
 },
+"0b4959e9-884b-41e5-aee7-59a18f3373a6": {
+"date": "2026-12-10",
+"photo": "market-51",
+"verdict": "OK"
+},
 "0b650bbb-6d38-40f8-9f1b-e15d8fa6cc9a": {
 "date": "2026-12-09",
 "photo": "yoga-51",
@@ -1405,8 +1410,8 @@
 "verdict": "OK"
 },
 "168adf60-ab54-4adc-8de3-6072bfe295f4": {
-"date": "2026-12-09",
-"photo": "daytrips-61",
+"date": "2026-12-10",
+"photo": "desert-33",
 "verdict": "OK"
 },
 "16954434-c3ff-4186-abb6-76c08c590bcb": {
@@ -2456,7 +2461,7 @@
 },
 "274fd266-d6b5-4455-8b1c-0c698474b871": {
 "date": "2026-12-10",
-"photo": "lm_downtown-32",
+"photo": "lm_downtown-30",
 "verdict": "OK"
 },
 "27516dcc-eb40-4083-93ea-825f78003ead": {
@@ -3500,8 +3505,8 @@
 "verdict": "WEAK"
 },
 "38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93": {
-"date": "2026-12-09",
-"photo": "daytrips-61",
+"date": "2026-12-10",
+"photo": "desert-51",
 "verdict": "OK"
 },
 "38fa12fe-5348-4763-854b-55e1c8ea1c6c": {
@@ -4669,6 +4674,11 @@
 "photo": "fort-3",
 "verdict": "OK"
 },
+"4aa630eb-6712-4be5-95bc-feedcc8a4ce5": {
+"date": "2026-12-10",
+"photo": "lm_madinat-31",
+"verdict": "WEAK"
+},
 "4aaa898d-4123-41e9-aefa-4eb20ab468cc": {
 "date": "2026-12-06",
 "photo": "xmas-61",
@@ -4712,6 +4722,11 @@
 "4b7b1083-c107-40ee-bf61-a05d87842112": {
 "date": "2026-12-06",
 "photo": "tennis-1",
+"verdict": "OK"
+},
+"4ba8e519-65fa-458b-b142-5f1200df2d52": {
+"date": "2026-12-10",
+"photo": "market-51",
 "verdict": "OK"
 },
 "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f": {
@@ -5262,6 +5277,11 @@
 "55f0d0cf-3597-4a9f-84d2-f447e610fed2": {
 "date": "2026-12-06",
 "photo": "happy_hour-61",
+"verdict": "OK"
+},
+"56044a8f-b24b-4c5d-9b57-749c01ed23db": {
+"date": "2026-12-10",
+"photo": "workshop-80",
 "verdict": "OK"
 },
 "560e58e6-efd9-4835-965a-b8694ef55d85": {
@@ -5825,8 +5845,8 @@
 "verdict": "OK"
 },
 "5ed3c9ff-c04f-4e42-b1a6-04159bdb1911": {
-"date": "2026-12-09",
-"photo": "lm_p_heart_of_sharjah-2",
+"date": "2026-12-10",
+"photo": "lm_p_al_qasba-1",
 "verdict": "OK"
 },
 "5ee5d03e-640c-4870-b565-5cd658017273": {
@@ -6515,8 +6535,8 @@
 "verdict": "OK"
 },
 "6a23182b-335e-42dd-88af-034fc675bf37": {
-"date": "2026-12-09",
-"photo": "lm_al_fahidi-1",
+"date": "2026-12-10",
+"photo": "lm_al_fahidi-8",
 "verdict": "OK"
 },
 "6a28e660-b89a-4d0a-8b09-4efa4203d979": {
@@ -6565,8 +6585,8 @@
 "verdict": "OK"
 },
 "6ad6709b-20da-4464-acbf-1f2fc3dec906": {
-"date": "2026-12-09",
-"photo": "lm_al_fahidi-1",
+"date": "2026-12-10",
+"photo": "lm_al_fahidi-13",
 "verdict": "OK"
 },
 "6adaa426-9238-4366-a6fe-4bb22da1eaeb": {
@@ -6765,8 +6785,8 @@
 "verdict": "OK"
 },
 "6e1de641-7a84-4087-8657-6fdecae0dc51": {
-"date": "2026-12-09",
-"photo": "lm_grand_mosque-14",
+"date": "2026-12-10",
+"photo": "lm_qasr_al_watan-1",
 "verdict": "OK"
 },
 "6e2aeda8-5598-4af5-9540-b148d61b2a82": {
@@ -7730,8 +7750,8 @@
 "verdict": "OK"
 },
 "7fe471b2-5061-4dcc-99e0-67dd0c350fab": {
-"date": "2026-12-09",
-"photo": "daytrips-61",
+"date": "2026-12-10",
+"photo": "camel-81",
 "verdict": "OK"
 },
 "7fe756c4-5c98-4b84-b79b-71a44db3af00": {
@@ -7865,8 +7885,8 @@
 "verdict": "OK"
 },
 "81a8dc0c-0a00-42a9-9452-d960a1c0f185": {
-"date": "2026-12-09",
-"photo": "speedboat-1",
+"date": "2026-12-10",
+"photo": "lm_marina-6",
 "verdict": "OK"
 },
 "81ae6afd-03ab-4151-af9f-f4d53d59466a": {
@@ -9200,8 +9220,8 @@
 "verdict": "OK"
 },
 "990b6527-a64a-47d5-b387-10d175500ba5": {
-"date": "2026-12-09",
-"photo": "daytrips-61",
+"date": "2026-12-10",
+"photo": "desert-83",
 "verdict": "OK"
 },
 "990eb7c3-1265-4382-85bf-414c69e5f8bf": {
@@ -11515,8 +11535,8 @@
 "verdict": "OK"
 },
 "be1d0d80-aa2c-4743-99b5-34e8f28b9fe1": {
-"date": "2026-12-09",
-"photo": "lm_al_fahidi-1",
+"date": "2026-12-10",
+"photo": "lm_al_fahidi-3",
 "verdict": "OK"
 },
 "be4625bb-5e95-4002-93d6-6ed8fc38527b": {
@@ -12167,6 +12187,11 @@
 "cabfb3d4-df4b-432a-8be7-0e8695c5d3e2": {
 "date": "2026-12-06",
 "photo": "quiz-2",
+"verdict": "OK"
+},
+"cad3aed3-e3c6-44b0-9e7c-b1059c639252": {
+"date": "2026-12-10",
+"photo": "market-2",
 "verdict": "OK"
 },
 "cad49a3a-a126-4082-928c-89d5f9320d40": {
@@ -13665,8 +13690,8 @@
 "verdict": "OK"
 },
 "e4828e41-31e7-4af1-bbb7-7f468db4c027": {
-"date": "2026-12-09",
-"photo": "lm_burj_khalifa-34",
+"date": "2026-12-10",
+"photo": "lm_burj_khalifa-33",
 "verdict": "OK"
 },
 "e4838733-2f35-48e9-8ea1-b10f33b0bfab": {
