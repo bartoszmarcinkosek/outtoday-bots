@@ -1281,17 +1281,6 @@
    "note": "dodane 30.11.2026 (przebieg 2)"
   },
   {
-   "id": "egf_tournaments",
-   "name": "Emirates Golf Federation tournaments",
-   "city": "Dubai",
-   "single_venue": false,
-   "urls": [
-    "https://egfgolf.ae/tournaments"
-   ],
-   "trusted": true,
-   "note": "dodane 30.11.2026 (przebieg 2) – turnieje w całym kraju; miasto wg pola golfowego"
-  },
-  {
    "id": "expo_al_dhaid",
    "name": "Expo Al Dhaid",
    "city": "Sharjah",

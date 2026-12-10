@@ -1,0 +1,278 @@
+{
+ "note": "10.12.2026: zdj\u0119te amatorskie turnieje EGF (decyzja Bartosza)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1e5de90f-2ad0-4e0c-bdf9-5ef6e528f6eb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "167cf99d-32e9-4fa1-bc9e-b913061697ad",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff17ecd8-7b96-4223-9540-98dbbf5ce4cf",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd1fb90d-4cd9-45fa-b19d-8ab888641402",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba80fc79-c4e0-4a76-8923-948fcb37900a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c498d35-2af3-49e0-992c-0159a16e72ed",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb36d18a-b265-46d8-9a4c-9199f4abb212",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "70dba7f0-137c-4d8d-8144-9a6a47c1092a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ffc7d0dc-4280-482b-9c6b-dde2cbeb6586",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7784120-6540-4c09-b037-32854c4de606",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "27cb3dbe-c392-41a4-a7cb-c14cac0c8afc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "83f09ffc-ef3a-4bf6-a063-d37024cd1528",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b054777-a3d2-41fd-9eb5-463dae5f6935",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b9e77c6-fb62-4b16-b103-6f996843a363",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d5b0671-d4e1-4be8-8d36-b87564137fff",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a775105-ef83-44cd-83e7-e01d62c1fad9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "42bcb7a8-b923-46b3-b601-43e13b398744",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "67b52fb5-62f8-4de4-87dc-ceae1f076a48",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1d73a82b-a6f7-46de-860b-3490f27c6e38",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c887915-52af-4adc-911b-85a18ecfb9d6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "483865a0-209b-4e8e-b706-010b401fb8ea",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "93692680-e749-4be5-bdad-a1e0a2426e1d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "97405fb3-a6ce-43e9-a6cf-6f3009293201",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f5f7647d-5cb6-47e6-9e1f-0c42c961234a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dedbc687-af79-4c64-b276-793083530e50",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6e601b5-07f8-40ac-9f6b-b6f01f9a0220",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3998816-ba10-4e94-84e4-02bf8c17b7c4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "117f9fae-8c7f-4d94-a7ca-951211642e11",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6f6655a5-c469-454a-be05-aaf1b20d127a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2e7eae74-cf58-4fcf-96db-3a7e1fac612b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "313d8a24-fcbe-41ba-96b3-2d1deec46d9f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "438179f2-e674-4ce1-bf86-723e20a7e2d7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9215fa3a-2d52-4d23-8288-73918d600e64",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b1094c4-f8be-440c-8d73-a490e752b201",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b57ce0d-1b67-433e-bd33-8344049e5c25",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "907abc4b-c74b-476c-aa0f-1b4b511ba4c0",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3a65fc80-0f31-47e7-a0ce-87ca5ad9b807",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fedd61f8-8465-4368-bb85-46b099fbb883",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
