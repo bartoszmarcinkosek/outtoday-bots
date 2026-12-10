@@ -245,6 +245,12 @@ function host(url: string): string {
   const h = (url.match(/^https?:\/\/([^/?#]+)/i)?.[1] ?? url).replace(/^www\./i, '').toLowerCase();
   return h.length > 26 ? h.slice(0, 25) + '…' : h;
 }
+const OPEN_AIR = new Set(['beaches', 'parks', 'nature']);
+export function placeNoHours(catKey: string): string {
+  if (OPEN_AIR.has(catKey)) return 'Open-air – no fixed hours';
+  if (catKey === 'daytrips') return 'Times set when you book';
+  return 'Check with the venue';
+}
 export function linkLabel(url: string, ticketing: boolean): string {
   const soc = SOCIAL.find(([re]) => re.test(url));
   if (soc) return `Open on ${soc[1]}`;
@@ -283,7 +289,8 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   const isTicketing = /platinumlist|feverup|eventbrite|sevenrooms/i.test(item.officialUrl ?? '');
   const digits = (item.phone ?? '').replace(/[^\d+]/g, '');
   const facts: [string, string | null][] = [
-    [item.kind === 'place' ? 'Hours' : 'When', item.whenFull],
+    // 10.12.2026 (Bartosz 9.12 „ok”): miejsce bez godzin – zamiast pustego pola uczciwa informacja (bez „Open now / Closed”)
+    [item.kind === 'place' ? 'Hours' : 'When', item.whenFull || (item.kind === 'place' ? placeNoHours(item.catKey) : null)],
     ['Where', item.where],
     ['Price', item.free ? item.priceText ?? 'Free' : item.priceText],
     ['Booking', item.booking ? 'Registration required' : null],
