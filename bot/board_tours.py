@@ -7,7 +7,7 @@ czy to prawdziwa wycieczka z przewodnikiem/organizatorem w ZEA (safari, rejs, wy
 góry, wadi, kajaki z przewodnikiem…), i wypełnia kartę własnymi słowami: kategoria daytrips, cena, czas trwania w hours_text.
 Bilety wstępu do jednego miejsca (muzeum, park rozrywki, zoo) i jednorazowe wydarzenia odrzuca – to nie Day Trips.
 Duplikaty: ten sam link albo podobna nazwa w tym samym mieście (także odrzucone wcześniej) – pomija.
-Wpis idzie jako 'approved'; zaraz po przebiegu qa-after-bots.yml (bramka jakości) cofa do 'pending' wszystko z błędem,
+Wpis idzie jako 'pending' (Bartosz 10.12.2026: wycieczka trafia do apki dopiero po doborze i obejrzeniu zdjęcia – robi to zadanie czwartkowe 07:13 i zatwierdza przez approve_place_ids); zaraz po przebiegu qa-after-bots.yml (bramka jakości) cofa do 'pending' wszystko z błędem,
 a photo-ai-check.yml dobiera zdjęcie. Koszt ok. 0,0005 USD za stronę (pełny cennik liczy cachefix).
 Uruchomienie: python bot/board_tours.py [--limit 60] [--dry-run]"""
 from __future__ import annotations
@@ -188,13 +188,13 @@ def main() -> int:
                 new_seen.append(t["url"]); print(f"BT|NO|{name}|słaby lub skopiowany opis"); skipped += 1; continue
             row = {"name": name, "category": "daytrips", "area": d.get("area") or None, "city": city, "description": desc[:300],
                    "hours_text": d.get("duration") or None, "price_text": d.get("price_text") or None, "is_free": False,
-                   "kid_friendly": bool(d.get("kid_friendly")), "is_indoor": False, "official_url": t["url"], "status": "approved",
+                   "kid_friendly": bool(d.get("kid_friendly")), "is_indoor": False, "official_url": t["url"], "status": "pending",
                    "source_name": f"Tour seller list (bot): {t['seller']}" + (f" – {op}" if op and op != t["seller"] else "")}
             row = {k: v for k, v in row.items() if v is not None}
             out.append(row)
             if not a.dry_run:
                 db.insert("places", row)
-            places.append({"name": name, "city": city, "status": "approved", "official_url": t["url"], "area": row.get("area"),
+            places.append({"name": name, "city": city, "status": "pending", "official_url": t["url"], "area": row.get("area"),
                            "source_name": row["source_name"], "category": "daytrips"})
             added += 1
             print(f"BT|ADD|{name}|{city}|{d.get('price_text') or '-'}|{desc[:120]}")
