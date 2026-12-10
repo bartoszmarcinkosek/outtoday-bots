@@ -1,0 +1,231 @@
+{
+ "note": "11.12.2026 (zadanie nocne): oferty w małych emiratach, każda potwierdzona na oficjalnej stronie hotelu botem (diag_pagetext). Cena w walucie strony.",
+ "deals": [
+  {
+   "title": "Gioia Business Lunch",
+   "deal_type": "lunch",
+   "venue": "Gioia, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Gioia-Business-Lunch.html",
+   "days_of_week": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "start_time": "12:30",
+   "end_time": "15:30",
+   "price_text": "AED 69 per person",
+   "details": "A two-course Italian set lunch with water and coffee on weekdays at the hotel's Italian restaurant.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Turkish Sunset at Kiyi",
+   "deal_type": "happy_hour",
+   "venue": "Kiyi, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/TURKISH-SUNSET.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "17:00",
+   "end_time": "23:00",
+   "price_text": "AED 159 per person",
+   "details": "A selection of Turkish mezze served with two selected alcoholic drinks at the Turkish restaurant by the beach.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Istanbul Nights at Kiyi",
+   "deal_type": "dinner",
+   "venue": "Kiyi, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/ISTANBUL-NIGHTS.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "17:00",
+   "end_time": "23:00",
+   "price_text": "AED 249 per couple; AED 369 per couple with selected drinks",
+   "details": "A shared Turkish dinner for two with signature mezze, main courses and a traditional dessert. Advance booking is required.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Buckets and Billiards at XOLO",
+   "deal_type": "happy_hour",
+   "venue": "Xolo Sports Bar, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/BUCKETS-AND-BILIARDS.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "03:00",
+   "price_text": "AED 150 for 5 selected bottled drinks",
+   "details": "A bucket of five selected bottled drinks at the sports bar, with billiards and pool tables and live sports on screen.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "The XOLO Line-Up: Bites & Brews",
+   "deal_type": "night_out",
+   "venue": "Xolo Sports Bar, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/The-XOLO-Line-Up--Bites---Brews.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "03:00",
+   "price_text": "AED 225 per person",
+   "details": "A sharing platter of bar bites with a bucket of beer at the hotel's sports bar, with live sports on screen.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Wine & Cheese at Gioia",
+   "deal_type": "happy_hour",
+   "venue": "Gioia, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Wine-Cheese-The-Classic-Pairing.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "16:00",
+   "end_time": "19:00",
+   "price_text": "AED 145 for two",
+   "details": "A board of artisanal cheeses and savoury bites with a bottle of Italian red or white wine for two. Advance booking is required.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Çay at Kiyi",
+   "deal_type": "other",
+   "venue": "Kiyi, Fairmont Ajman",
+   "area": "Al Nakheel",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Cay-at-Kiyi.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "17:00",
+   "end_time": "19:00",
+   "price_text": "AED 49 per person",
+   "details": "Traditional Turkish tea served with baklava in the late afternoon at the hotel's Turkish restaurant.",
+   "source_name": "Fairmont Ajman (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "The Social Pour at Arena",
+   "deal_type": "happy_hour",
+   "venue": "Arena Sports Bar, Fairmont Fujairah Beach Resort",
+   "city": "Fujairah",
+   "official_url": "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers/The-Social-Pour.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "18:30",
+   "end_time": "02:00",
+   "price_text": "AED 199 (5 beers with a side, for sharing)",
+   "details": "Five chilled beers with a choice of truffle fries or loaded nachos, made for sharing at the resort's sports bar.",
+   "source_name": "Fairmont Fujairah (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Golden Hour Tea at Arteasan",
+   "deal_type": "lunch",
+   "venue": "Arteasan, Fairmont Fujairah Beach Resort",
+   "city": "Fujairah",
+   "official_url": "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers/Golden-Hour-Tea-at-Arteasan.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "14:00",
+   "end_time": "18:00",
+   "price_text": "AED 75 for one; AED 150 for two",
+   "details": "A high afternoon tea with savoury bites, fresh pastries and sweets, served with premium teas and drinks.",
+   "source_name": "Fairmont Fujairah (official site, checked 11.12)",
+   "status": "approved"
+  },
+  {
+   "title": "Afternoon Tea at Citron",
+   "deal_type": "lunch",
+   "venue": "Citron, Sofitel Ras Al Khaimah Al Hamra Beach Resort",
+   "area": "Al Hamra",
+   "city": "Ras Al Khaimah",
+   "official_url": "https://sofitel.accor.com/en/hotels/B9F8/offers/afternoon-tea-.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "15:00",
+   "end_time": "19:00",
+   "price_text": "AED 150 for two with unlimited tea and coffee; AED 245 for two with two glasses of prosecco",
+   "details": "An afternoon tea stand with finger sandwiches, pastries and desserts, served daily with tea and coffee or prosecco.",
+   "source_name": "Sofitel Ras Al Khaimah (official site, checked 11.12)",
+   "status": "approved"
+  }
+ ]
+}
