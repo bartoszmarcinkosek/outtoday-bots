@@ -1,0 +1,47 @@
+{
+ "note": "10.12.2026: Zero Gravity zamkni\u0119te w Dubai Marina (grudzie\u0144 2025, przeprowadzka), domena 0-gravity.ae nie istnieje",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "ac9f96e9-6420-448b-ab45-8c4d1e58df76",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "356ba539-81cb-4579-b3f9-e0327d64adc7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "39701e43-becc-4737-bc78-c4abff823f35",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "58602725-1528-4f5b-8029-64d89caf9f4a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9575bb23-a397-4151-8f0b-831384fd536f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f654e016-d309-4f35-baff-7d6c09270843",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
