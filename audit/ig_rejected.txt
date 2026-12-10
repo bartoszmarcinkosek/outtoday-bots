@@ -420,3 +420,30 @@ thaal_gcc | ręcznie: niejasne – tylko WhatsApp, brak strony | 2026-12-10
 kaskii.uae | ręcznie: sklep | 2026-12-10
 rive_gauche_fashion | ręcznie: sklep z modą | 2026-12-10
 emaardubai | ręcznie: konto dewelopera (sieć), wcześniej wykluczone w ig_discover SKIP (17.11) | 2026-12-10
+explorecentara | ręcznie: konto globalne sieci | 2026-12-10
+lpmrestaurants | ręcznie: konto globalne sieci | 2026-12-10
+viceroyhotels | ręcznie: konto globalne sieci | 2026-12-10
+thehuntrcom | ręcznie: portal/przewodnik | 2026-12-10
+petwithit | ręcznie: portal/przewodnik | 2026-12-10
+splidu | ręcznie: platforma/portal | 2026-12-10
+life_indxb | ręcznie: blog | 2026-12-10
+mumsandgist.dubai | ręcznie: blog | 2026-12-10
+realcontentrealpeople | ręcznie: blog/marka | 2026-12-10
+birthdayblissuae | ręcznie: firma usługowa | 2026-12-10
+crewclubofficial | ręcznie: networking biznesowy | 2026-12-10
+smallretailernetwork | ręcznie: społeczność biznesowa | 2026-12-10
+thewaterbarglobal | ręcznie: marka | 2026-12-10
+iqraauae | ręcznie: szkoła językowa | 2026-12-10
+mixrimglobal | ręcznie: niejasne | 2026-12-10
+tibidcommunity | ręcznie: niejasne | 2026-12-10
+womeninai_uae | ręcznie: społeczność zawodowa | 2026-12-10
+sfs.special.families.support | ręcznie: organizacja wsparcia | 2026-12-10
+thegivingfamily | ręcznie: organizacja charytatywna | 2026-12-10
+dubai.drives | ręcznie: klub samochodowy (prywatny) | 2026-12-10
+dxb_defender | ręcznie: klub samochodowy (prywatny) | 2026-12-10
+wheelers.ae | ręcznie: klub samochodowy (prywatny) | 2026-12-10
+_lounge_asia | ręcznie: grupa towarzyska | 2026-12-10
+kenyan_uaerunners | ręcznie: prywatna grupa biegowa | 2026-12-10
+9ersdxb | ręcznie: niejasne | 2026-12-10
+imagonation.community | ręcznie: niejasne | 2026-12-10
+ymk.lets.play | ręcznie: niejasne | 2026-12-10
