@@ -73,7 +73,8 @@ def main():
         q = [x.strip() for x in l.split("|")]
         if len(q) >= 3 and "finder" in l and q[0] >= (TODAY - dt.timedelta(days=7)).isoformat():
             seen[q[1]] = q[2]
-    ev = sorted([e for e in ev if e["id"] not in seen], key=lambda e: e["start_date"])[:LIMIT]
+    # najpierw wydarzenia, które dopiero się zaczną (koncerty, mecze, warsztaty), potem trwające wystawy
+    ev = sorted([e for e in ev if e["id"] not in seen], key=lambda e: (e["start_date"] < TODAY.isoformat(), e["start_date"]))[:LIMIT]
     print(f"PF|do sprawdzenia {len(ev)}")
     client = anthropic.Anthropic()
     br = None
