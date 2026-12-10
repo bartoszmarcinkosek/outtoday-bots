@@ -1,47 +1,41 @@
-# nocna praca 10.12.2026 – runda 2: konkretne strony wydarzeń + powtórka stron, których robots.txt nie odpowiadał
-Umm Al Quwain | Dreamland events | https://dreamlanduae.com/events/
-Umm Al Quwain | Dreamland events new | https://dreamlanduae.com/New/events/
-Umm Al Quwain | Visit Umm Al Quwain | https://visitummalquwain.ae/
-Umm Al Quwain | UAQ Government | https://www.uaq.gov.ae/
-Umm Al Quwain | UAQ Tourism | https://tourism.uaq.gov.ae/
-Umm Al Quwain | Kite Beach Centre | https://www.kitebeachcentre.com/
-Umm Al Quwain | UAQ Aeroclub | https://uaqaeroclub.com/
-Umm Al Quwain | Mangrove Beach Hotel UAQ | https://www.mangrovebeachhotel.com/
-Ajman | GMU events | https://gmu.ac.ae/events/
-Ajman | GMU TICS events | https://gmu.ac.ae/tics/events/
-Ajman | City Centre Ajman events | https://www.citycentreajman.com/en/events
-Ajman | Ajman Museum | https://www.ajmanmuseum.ae/
-Ajman | Marsa Ajman | https://marsaajman.com/
-Ajman | Ajman Club | https://ajmanclub.ae/
-Ajman | Ajman Government | https://www.ajman.ae/
-Fujairah | Fujairah Government events | https://fujairah.ae/en/Pages/allevents.aspx
-Fujairah | Fujairah festivals | https://fujairah.ae/en/Pages/festivals.aspx
-Fujairah | Fujairah Tourism events | https://tourism.fujairah.ae/en/events
-Fujairah | Fujairah Tourism | https://tourism.fujairah.ae/
-Fujairah | FFAA events | https://www.ffaa-fuj.com/home/events
-Fujairah | FFAA news | https://www.ffaa-fuj.com/home/news
-Fujairah | Fujairah Adventures events | https://fujairahadventures.ae/events
-Fujairah | City Centre Fujairah events | https://www.citycentrefujairah.com/en/events
-Fujairah | University of Fujairah | https://www.uof.ac.ae/
-Fujairah | Fujairah Sports Club | https://fujairahclub.ae/
-Sharjah | Sharjah Events events | https://sharjahevents.ae/en/events
-Sharjah | Expo Khorfakkan | https://www.expokhorfakkan.ae/
-Sharjah | Khorfakkan Club | https://www.khorfakkanclub.ae/
-Sharjah | Kalba Club | https://www.ittihadkalba.ae/
-Ras Al Khaimah | Al Naeem Mall events | https://alnaeemmall.com/events/
-Ras Al Khaimah | RAK Mall events | https://rakmall.com/events
-Ras Al Khaimah | Al Hamra Mall | https://www.alhamramall.com/
-Ras Al Khaimah | Visit RAK whats on | https://visitrasalkhaimah.com/whats-on/
-Ras Al Khaimah | Visit RAK events | https://visitrasalkhaimah.com/events/
-Ras Al Khaimah | AURAK | https://aurak.ac.ae/
-Ras Al Khaimah | RAK Museums | https://www.rakmuseums.ae/
-Ras Al Khaimah | Jais Adventure Peak | https://www.jaisadventurepeak.com/
-Ras Al Khaimah | RAK Equestrian | https://rakequestrian.com/
-Al Ain | Hili Mall events | https://hilimall.ae/events
-Al Ain | Al Foah Mall events | https://www.alfoahmall.ae/events
-Al Ain | Wadi Adventure | https://wadiadventure.ae/
-Al Ain | Hili Fun City | https://www.hilifuncity.ae/
-Al Ain | Al Ain Square | https://alainsquare.ae/
-Al Ain | Abu Dhabi Culture whats on | https://culture.abudhabi/en/whats-on
-Al Ain | Al Qattara Arts Centre | https://culture.abudhabi/en/qattara-arts-centre
-Al Ain | Al Ain Oasis | https://alainoasis.ae/
+# nocna praca 10.12.2026 – runda 3
+Umm Al Quwain | Barracuda whats on | https://www.barracuda.ae/whats-on
+Umm Al Quwain | Vida UAQ | https://www.vidahotels.com/en/hotels/vida-beach-resort-umm-al-quwain/
+Umm Al Quwain | Vida UAQ offers | https://www.vidahotels.com/en/hotels/vida-beach-resort-umm-al-quwain/offers/
+Umm Al Quwain | Vida blog UAQ | https://www.vidahotels.com/en/blog/
+Umm Al Quwain | Casa Mikoko activities | https://casamikoko.com/activities
+Ajman | Fairmont Ajman festive | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/activities/festive-season.html
+Ajman | Fairmont Ajman festive 2 | https://www.fairmont.com/ajman/festive-season
+Ajman | Ajman Saray experiences | https://www.marriott.com/en-us/hotels/shjlc-ajman-saray-a-luxury-collection-resort-ajman/experiences/
+Ajman | Radisson Blu Ajman | https://www.radissonhotels.com/en-us/hotels/radisson-blu-ajman-beach-resort
+Ajman | Ajman Hotel | https://www.ajmanhotel.com/
+Ajman | Ramada Ajman | https://www.wyndhamhotels.com/ramada/ajman-united-arab-emirates/ramada-hotel-and-suites-ajman/overview
+Fujairah | Address Beach Resort Fujairah | https://www.addresshotels.com/en/hotels/address-beach-resort-fujairah/
+Fujairah | Address Fujairah offers | https://www.addresshotels.com/en/hotels/address-beach-resort-fujairah/offers/
+Fujairah | Le Meridien Al Aqah experiences | https://www.marriott.com/en-us/hotels/fjrmd-le-meridien-al-aqah-beach-resort/experiences/
+Fujairah | Fairmont Fujairah offers | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers.html
+Fujairah | Novotel Fujairah | https://all.accor.com/hotel/7365/index.en.shtml
+Fujairah | Fujairah Adventures home | https://fujairahadventures.ae/
+Fujairah | Fujairah Adventure Park | https://fujairahadventurepark.ae/
+Fujairah | Al Aqah Rotana activities | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/fujairah/fujairahrotanaresortandspa/activities
+Fujairah | Sandy Beach Hotel | https://www.sandybm.com/
+Sharjah | Sharjah Events Khorfakkan | https://sharjahevents.ae/en/events?city=khorfakkan
+Sharjah | Shurooq Khorfakkan Beach | https://www.discovershurooq.ae/
+Sharjah | Al Noor Island events | https://www.alnoorisland.ae/events
+Sharjah | Kalba Kingfisher Retreat | https://www.kingfisherretreat.com/
+Ras Al Khaimah | Hilton Garden RAK | https://www.hilton.com/en/hotels/rktgigi-hilton-garden-inn-ras-al-khaimah/
+Ras Al Khaimah | Cove Rotana activities | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/coverotanaresort/activities
+Ras Al Khaimah | Movenpick Marjan | https://movenpick.accor.com/en/middle-east/uae/ras-al-khaimah/resort-al-marjan-island.html
+Ras Al Khaimah | DoubleTree Marjan | https://www.hilton.com/en/hotels/rktmidi-doubletree-resort-and-spa-by-hilton-marjan-island/
+Ras Al Khaimah | Al Hamra Golf events | https://www.alhamragolf.com/events
+Ras Al Khaimah | Visit RAK blog | https://visitrasalkhaimah.com/blog/
+Ras Al Khaimah | Bear Grylls Camp | https://beargryllsexplorerscamp.com/
+Ras Al Khaimah | Jais Flight | https://visitjebeljais.com/
+Al Ain | Hili Mall home | https://hilimall.ae/
+Al Ain | Visit Abu Dhabi Al Ain | https://visitabudhabi.ae/en/where-to-go/regions/al-ain
+Al Ain | Al Ain Rotana activities | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/activities
+Al Ain | Hilton Al Ain | https://www.hilton.com/en/hotels/aanhitw-hilton-al-ain/
+Al Ain | Mercure Jebel Hafeet | https://all.accor.com/hotel/5937/index.en.shtml
+Al Ain | Telal Resort | https://www.telalresort.com/
+Al Ain | Al Ain Equestrian club | https://www.aesgc.com/
+Al Ain | Al Ain Cycling | https://www.alaincyclingclub.ae/
