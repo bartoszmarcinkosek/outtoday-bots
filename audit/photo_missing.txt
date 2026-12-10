@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-10 05:04 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-10 06:02 Dubaj – nadpisywane po każdym przebiegu
 PA|event|0447da8c-cb5e-4648-a09e-4171374f361b|Abu Dhabi|sport|-|Elite Running Race|Hazza bin Zayed Stadium
 PA|event|a550f345-454a-4746-b3bb-38104d47594b|Sharjah|sport|-|Kebdah Canyon   Loop|Kebdah Canyon
 PA|event|f68b8a4c-683e-49fc-a386-8bfeba5a1fd3|Sharjah|nightlife|-|(Women Only) The Pretty Little Evening|Dubai Dubai, Dubai United Arab Emirates
