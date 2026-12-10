@@ -99,6 +99,12 @@ def sitemaps(br):
         time.sleep(5)
 
 
+# 10.12.2026: TL_ONLY="bookmyshow|ajman" zawęża test do pasujących adresów (np. powtórka dla tych, którzy nie odpowiedzieli)
+ONLY = os.environ.get("TL_ONLY")
+if ONLY:
+    PAGES[:] = [x for x in PAGES if re.search(ONLY, x[1])]
+    SITEMAPS[:] = [x for x in SITEMAPS if re.search(ONLY, x[0])]
+
 with R.Browser() as br:
     pages(br)
     sitemaps(br)
