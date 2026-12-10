@@ -1,4 +1,6 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-11 02:59 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-11 03:47 Dubaj – nadpisywane po każdym przebiegu
+PA|event|7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5|Abu Dhabi|festivals|-|Fairouz AI Inoue Meet & Greet at Animenia Abu Dhabi 2027|Manarat Al Saadiyat
+PA|event|d673c1fb-2d9f-4bb7-a1cf-06aec4504eda|Sharjah|sport|-|Strength & Core Free Workout Session|Al Tawar Park -1
 PA|deal|3dd5a7d9-5fb3-41d6-956c-9feb946ed531|Dubai|dinner|-|British Street Food Buffet|Monarch Coffee Shop, Elite Byblos Hotel
 PA|deal|7cd68f25-ad1b-4f23-ac0a-588f3ce4d20b|Dubai|ladies_night|-|Ladies Day with Bottomless Drinks|Wet Cherry, FIVE LUXE JBR
 PA|deal|98b2f096-2198-41d6-9fcb-9faffc681e14|Ajman|lunch|-|Çay at Kiyi – Turkish Tea & Baklava|Kiyi, Fairmont Ajman · Al Nakheel
