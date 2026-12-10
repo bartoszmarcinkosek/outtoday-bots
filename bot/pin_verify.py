@@ -72,6 +72,8 @@ def main() -> int:
                 why = None
             elif ggl is None and osm and near(osm, 300):
                 why = None  # Google niedostępny (limit) – na razie wystarczy OSM dla pełnej nazwy
+            elif (lambda gp: bool(gp) and near(gp, 1500 if big else 300))(G.lookup_places(venue, city, cache)):
+                why = None  # 10.12.2026: Google Maps (Places) zna to miejsce pod tą nazwą i w tym punkcie
             else:
                 why = f"niepotwierdzona: osm={'brak' if not osm else round(G.km(osm, pin), 1)} km, google={'brak' if not ggl else round(G.km(ggl, pin), 1)} km"
         verdict[(venue, city)] = why

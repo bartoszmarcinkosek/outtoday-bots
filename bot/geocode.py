@@ -100,6 +100,44 @@ def lookup(q: str, cache: dict) -> list | None:
     return cache[q]
 
 
+_PSTOP = {"the", "al", "at", "and", "of", "by", "a", "in", "hotel", "resort", "restaurant", "bar", "lounge", "dubai", "abu", "dhabi", "sharjah",
+          "ajman", "ras", "khaimah", "fujairah", "ain", "umm", "quwain", "uae", "spa"}
+
+
+def _pw(s: str) -> set:
+    return {x for x in re.findall(r"[a-z0-9]+", (s or "").lower().replace("'", "").replace("’", "")) if x not in _PSTOP}
+
+
+def lookup_places(venue: str, city: str, cache: dict) -> list | None:
+    """10.12.2026: Google Places (New) Text Search – znajduje restauracje, bary i atrakcje po nazwie (Geocoding API ich nie zna).
+    Przyjmujemy tylko, gdy WSZYSTKIE znaczące słowa nazwy (pierwsza część przed przecinkiem) są w nazwie z Google."""
+    global _g_used
+    k = f"p:{venue}|{city}"
+    if k in cache:
+        return cache[k]
+    if not GKEY or _g_used >= G_MAX:
+        return None
+    _g_used += 1
+    c = CITY[city]
+    try:
+        j = requests.post("https://places.googleapis.com/v1/places:searchText", timeout=30,
+                          headers={"X-Goog-Api-Key": GKEY, "X-Goog-FieldMask": "places.displayName,places.location,places.businessStatus"},
+                          json={"textQuery": f"{venue}, {city}, United Arab Emirates", "maxResultCount": 1, "regionCode": "AE",
+                                "locationBias": {"circle": {"center": {"latitude": c[0], "longitude": c[1]}, "radius": 50000}}}).json()
+    except (requests.RequestException, ValueError):
+        return None
+    if "error" in j:
+        print(f"[places] {str(j['error'].get('message', ''))[:120]}", flush=True)
+        return None
+    p = (j.get("places") or [None])[0]
+    want = _pw(venue.split(",")[0])
+    if not p or not want or not want <= _pw(p.get("displayName", {}).get("text", "")) or p.get("businessStatus") == "CLOSED_PERMANENTLY":
+        cache[k] = []
+    else:
+        cache[k] = [p["location"]["latitude"], p["location"]["longitude"]]
+    return cache[k]
+
+
 _BL = os.path.join(os.path.dirname(__file__), "..", "sources", "pin_blocked.json")
 BLOCKED = json.load(open(_BL, encoding="utf-8")) if os.path.exists(_BL) else {}
 GKEY = os.environ.get("GOOGLE_GEOCODE_KEY", "").strip()
@@ -170,6 +208,10 @@ def main() -> int:
                 if res and near_city(res, city):
                     hit = res
                     break
+        if not hit and GKEY:
+            res = lookup_places(venue.strip(), city, cache)
+            if res and near_city(res, city):
+                hit = res
         if not hit:
             miss += 1
             continue
