@@ -1,188 +1,384 @@
 {
+ "note": "10.12.2026: pinezki z OpenStreetMap sprawdzone ręcznie (nazwa obiektu = nazwa miejsca); głównie wschodnie wybrzeże, Hatta, Masfout, Al Dhafra – wcześniej odrzucane przez limit 70 km od środka miasta",
  "fix_ids": [
   {
-   "table": "events",
-   "id": "6b82434d-bb9f-4404-b7a4-9f18ac0596df",
+   "table": "places",
+   "id": "06fa39b5-52e4-4541-9cf1-8cf599a41ba5",
    "set": {
-    "lat": 25.68674,
-    "lng": 55.77376
-   }
+    "lat": 24.931618,
+    "lng": 56.220494
+   },
+   "_note": "Wadi Al Helo -> OSM Wadi Al Helo"
+  },
+  {
+   "table": "places",
+   "id": "10621be0-22b2-45cb-afa0-a3060206ec0f",
+   "set": {
+    "lat": 24.316642,
+    "lng": 52.599075
+   },
+   "_note": "Sir Bani Yas Island -> OSM صير بني ياس"
+  },
+  {
+   "table": "places",
+   "id": "125d8b6c-948a-46c8-ad12-9ac87a6ecf98",
+   "set": {
+    "lat": 24.834763,
+    "lng": 55.375976
+   },
+   "_note": "Al Qudra Lakes -> OSM Al Qudra Lakes"
+  },
+  {
+   "table": "places",
+   "id": "13b64412-c7e8-4e62-8e3c-1ac78bff423a",
+   "set": {
+    "lat": 24.742997,
+    "lng": 55.40458
+   },
+   "_note": "Al Marmoom Desert Conservation Reserve -> OSM محمية المرموم الصحراوية"
+  },
+  {
+   "table": "places",
+   "id": "2b89e75e-e98a-4fbb-b97d-f9b99230d650",
+   "set": {
+    "lat": 24.102289,
+    "lng": 53.484484
+   },
+   "_note": "Mirfa Public Beach -> OSM MIRFA PUBLIC BEACH"
+  },
+  {
+   "table": "places",
+   "id": "32b6fa1a-9e54-4c14-b9f2-436ce6809e14",
+   "set": {
+    "lat": 24.161031,
+    "lng": 54.747082
+   },
+   "_note": "Al Wathba Cycle Track -> OSM Al Wathba Cycle Track"
+  },
+  {
+   "table": "places",
+   "id": "41a58f4e-dac0-4ae9-8611-add701c9a118",
+   "set": {
+    "lat": 25.623193,
+    "lng": 56.272853
+   },
+   "_note": "Dibba Al Hisn Beach -> OSM Dibba Hisn Public Beach"
+  },
+  {
+   "table": "places",
+   "id": "490a6521-082a-4914-a07e-50bece34890f",
+   "set": {
+    "lat": 24.783625,
+    "lng": 56.114486
+   },
+   "_note": "Hatta Dam -> OSM Wadi Hatta Dam"
+  },
+  {
+   "table": "places",
+   "id": "4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8",
+   "set": {
+    "lat": 24.992981,
+    "lng": 56.324921
+   },
+   "_note": "Al Hefaiyah Mountain Conservation Centre -> OSM Al Hefaiyah Mountain Conservation Centre"
+  },
+  {
+   "table": "places",
+   "id": "4efb4f2f-5c2e-4d95-b76b-f78d1d815f26",
+   "set": {
+    "lat": 25.361459,
+    "lng": 56.348663
+   },
+   "_note": "Khorfakkan Beach -> OSM Khorfakkan Beach"
+  },
+  {
+   "table": "places",
+   "id": "595a3cfe-d320-4ad9-9807-a32827657bda",
+   "set": {
+    "lat": 24.795919,
+    "lng": 56.119184
+   },
+   "_note": "Hatta Heritage Village -> OSM Hatta Heritage Village"
+  },
+  {
+   "table": "places",
+   "id": "63b091bf-a241-4fbf-a9df-11ce9ce7bc0e",
+   "set": {
+    "lat": 25.348848,
+    "lng": 56.311264
+   },
+   "_note": "Al Rafisah Dam -> OSM Al Rafisah Dam"
+  },
+  {
+   "table": "places",
+   "id": "70aac5c5-1bc9-4bb3-bd41-eac1355f4e7d",
+   "set": {
+    "lat": 25.347031,
+    "lng": 56.316628
+   },
+   "_note": "Najd Al Maqsar Heritage Village -> OSM Najd Al Maqsar Heritage Village"
+  },
+  {
+   "table": "places",
+   "id": "791ff1ca-cf2e-4aec-b015-a2710a84fc9a",
+   "set": {
+    "lat": 25.015016,
+    "lng": 56.360437
+   },
+   "_note": "Khor Kalba Mangrove Centre -> OSM Khor Kalba Mangrove Centre"
+  },
+  {
+   "table": "places",
+   "id": "88a08e71-b9b1-4f27-bcd3-fca58de8ab1a",
+   "set": {
+    "lat": 25.105163,
+    "lng": 56.045081
+   },
+   "_note": "Wadi Shawka -> OSM Wadi Shawka Dam Reservoir"
+  },
+  {
+   "table": "places",
+   "id": "a8316631-7ebe-4716-9a8d-32ba8dfeb541",
+   "set": {
+    "lat": 25.005892,
+    "lng": 56.320066
+   },
+   "_note": "Kalba Dam -> OSM Ghail Kalba Dam"
+  },
+  {
+   "table": "places",
+   "id": "ac1856e5-7475-4c1f-9493-732e4358ce07",
+   "set": {
+    "lat": 25.227093,
+    "lng": 55.256325
+   },
+   "_note": "La Mer -> OSM La Mer"
+  },
+  {
+   "table": "places",
+   "id": "b2b9e0c1-151f-40b9-bdeb-ef04c2cbd049",
+   "set": {
+    "lat": 24.219843,
+    "lng": 55.685062
+   },
+   "_note": "Qasr Al Muwaiji -> OSM قصر المويجعي"
+  },
+  {
+   "table": "places",
+   "id": "bc1e1651-5707-4411-a6b3-8bfff8ec25e6",
+   "set": {
+    "lat": 25.320668,
+    "lng": 56.340602
+   },
+   "_note": "Resistance Monument -> OSM Resistance Monument"
+  },
+  {
+   "table": "places",
+   "id": "bf16f379-af00-4a1f-b387-144fcc038538",
+   "set": {
+    "lat": 24.48051,
+    "lng": 52.31463
+   },
+   "_note": "Dalma Island -> OSM دلما"
+  },
+  {
+   "table": "places",
+   "id": "d5191b33-4fb2-413f-828e-6fb6b56f8b8d",
+   "set": {
+    "lat": 24.834821,
+    "lng": 56.076573
+   },
+   "_note": "Masfout Castle -> OSM قلعة مصفوت"
+  },
+  {
+   "table": "places",
+   "id": "d578dd42-e18a-41e7-b5e2-6718e81003dd",
+   "set": {
+    "lat": 25.016685,
+    "lng": 56.36157
+   },
+   "_note": "Kalba Ice Factory -> OSM Kalba Ice Factory"
+  },
+  {
+   "table": "places",
+   "id": "db06e53c-d1b8-4219-987a-9d4f8232b585",
+   "set": {
+    "lat": 25.00184,
+    "lng": 56.324184
+   },
+   "_note": "Kalba Bird of Prey Centre -> OSM Kalba Bird of Prey Centre"
+  },
+  {
+   "table": "places",
+   "id": "de59272c-7795-40a6-bfb2-15b76eabc049",
+   "set": {
+    "lat": 24.102535,
+    "lng": 55.750418
+   },
+   "_note": "Green Mubazzarah -> OSM Green Mubazzarah"
+  },
+  {
+   "table": "places",
+   "id": "de593fb3-9bbf-462e-84e8-439339709ee8",
+   "set": {
+    "lat": 25.42602,
+    "lng": 55.498198
+   },
+   "_note": "Al Zorah Golf Club -> OSM Al Zorah Golf Club"
+  },
+  {
+   "table": "places",
+   "id": "f663fab1-94d6-4ac5-9fa8-d15254fac6e7",
+   "set": {
+    "lat": 24.784229,
+    "lng": 56.112291
+   },
+   "_note": "Hatta Kayak -> OSM Hatta Kayak"
+  },
+  {
+   "table": "places",
+   "id": "fbf671b3-e434-45cd-9c60-0a80d86b81cc",
+   "set": {
+    "lat": 25.294705,
+    "lng": 56.22658
+   },
+   "_note": "Shees Rest Area -> OSM Shees Rest Area"
+  },
+  {
+   "table": "places",
+   "id": "fd418970-2798-46d7-81a8-6126763a87eb",
+   "set": {
+    "lat": 25.293119,
+    "lng": 56.236046
+   },
+   "_note": "Shees Park -> OSM حديقة شيص الجديده"
   },
   {
    "table": "events",
-   "id": "b1fa44cf-7899-46af-92ea-4b154b098172",
+   "id": "001b7130-ed2c-4b86-8193-64c62aee5ecd",
    "set": {
-    "lat": 25.68674,
-    "lng": 55.77376
-   }
+    "lat": 24.413324,
+    "lng": 54.347347
+   },
+   "_note": "Marsana, Green Lawn -> OSM Marsana Beach"
   },
   {
    "table": "events",
-   "id": "b34c51a5-7a13-430e-9742-1655ff835ebb",
+   "id": "0447da8c-cb5e-4648-a09e-4171374f361b",
    "set": {
-    "lat": 22.9805,
-    "lng": 53.78659
-   }
-  },
-  {
-   "table": "deals",
-   "id": "72d18785-2276-41b8-acc4-b857a941e6dc",
-   "set": {
-    "lat": 25.41824,
-    "lng": 55.4392
-   }
-  },
-  {
-   "table": "deals",
-   "id": "c352c569-2972-44e9-b7b4-96a151e1bad4",
-   "set": {
-    "lat": 25.41824,
-    "lng": 55.4392
-   }
-  },
-  {
-   "table": "deals",
-   "id": "a5749c35-d0d2-4a10-9bef-d693597d62aa",
-   "set": {
-    "lat": 25.41824,
-    "lng": 55.4392
-   }
+    "lat": 24.244989,
+    "lng": 55.717019,
+    "city": "Al Ain"
+   },
+   "_note": "Hazza bin Zayed Stadium -> OSM استاد هزاع بن زايد"
   },
   {
    "table": "events",
-   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "id": "4b7b1083-c107-40ee-bf61-a05d87842112",
    "set": {
-    "lat": 25.41824,
-    "lng": 55.4392
-   }
+    "lat": 24.41364,
+    "lng": 54.459255
+   },
+   "_note": "International Tennis Centre, Zayed Sports City -> OSM مركز أبوظبي الدولي للتنس"
   },
   {
    "table": "events",
-   "id": "e7ca83bf-f2a4-4991-96a4-4fb8e0603914",
+   "id": "54841160-4f38-4720-9136-21f1b1c76e3e",
    "set": {
-    "lat": 25.41824,
-    "lng": 55.4392
-   }
+    "lat": 25.219484,
+    "lng": 55.283981
+   },
+   "_note": "25hours Hotel, Cinema Akil -> OSM 25hours Hotel Dubai One Central"
+  },
+  {
+   "table": "events",
+   "id": "63abdba8-f02b-4b81-8a20-a0b3e28b7b27",
+   "set": {
+    "lat": 25.135219,
+    "lng": 55.185805
+   },
+   "_note": "Jumeirah Mina Al Salam, Madinat Jumeirah -> OSM فندق مدينة جميرا ميناء السلام"
+  },
+  {
+   "table": "events",
+   "id": "6467642e-5ddd-4ae7-94ee-3a485ef347c1",
+   "set": {
+    "lat": 24.460452,
+    "lng": 54.348793
+   },
+   "_note": "Etihad Modern Art Gallery, Al Bateen -> OSM Etihad Modern Art Gallery"
+  },
+  {
+   "table": "events",
+   "id": "73aed5eb-02e4-4294-a244-d7350a95b6c4",
+   "set": {
+    "lat": 25.192697,
+    "lng": 55.28677
+   },
+   "_note": "Orange Feels, Hotel Indigo Dubai Downtown -> OSM Hotel Indigo Dubai Downtown"
+  },
+  {
+   "table": "events",
+   "id": "941107c9-46d8-4486-99c9-13f3a491e869",
+   "set": {
+    "lat": 25.368009,
+    "lng": 56.347328
+   },
+   "_note": "Khorfakkan Amphitheatre -> OSM مدرج خورفكان"
+  },
+  {
+   "table": "events",
+   "id": "a4710c98-e951-4350-b0a9-aecd46ad2b35",
+   "set": {
+    "lat": 25.368009,
+    "lng": 56.347328
+   },
+   "_note": "Khorfakkan Amphitheatre -> OSM مدرج خورفكان"
+  },
+  {
+   "table": "events",
+   "id": "a16e4626-72f9-4824-a599-e2fdb088b6d5",
+   "set": {
+    "lat": 25.369871,
+    "lng": 56.345063
+   },
+   "_note": "Saqr Bin Mohammad Al Qassimi Stadium -> OSM استاد صقر بن محمد القاسمي"
   },
   {
    "table": "deals",
-   "id": "a4b24e5b-fa87-48a8-95a4-970c05e79764",
+   "id": "810b4794-8122-46e1-8957-de07d003a790",
    "set": {
-    "lat": 25.58596,
-    "lng": 56.3549
-   }
+    "lat": 24.496685,
+    "lng": 54.37968
+   },
+   "_note": "49ers -> OSM 49ers"
   },
   {
    "table": "deals",
-   "id": "ced6d5fd-7a57-46b0-bd6a-4eb2cddb25b8",
+   "id": "a3b00a62-c97b-4ee9-baee-548eab9cc3d1",
    "set": {
-    "lat": 25.18676,
-    "lng": 55.26793
-   }
+    "lat": 24.325739,
+    "lng": 52.571784
+   },
+   "_note": "Anantara Sir Bani Yas Island Al Sahel Villa Resort -> OSM Anantara Sir Bani Yas Island Al Sahel Villa Resort"
   },
   {
    "table": "deals",
-   "id": "554aa809-f029-478b-95c1-8093a6376a9d",
+   "id": "3b494fc7-752e-4f96-a2c7-917cd69db011",
    "set": {
-    "lat": 25.18676,
-    "lng": 55.26793
-   }
+    "lat": 24.218804,
+    "lng": 55.748723
+   },
+   "_note": "Zest, Al Ain Rotana -> OSM Hotel Al Ain Rotana"
   },
   {
    "table": "deals",
-   "id": "78fbd267-b2df-4983-aef2-6a26fb3cb934",
+   "id": "a78c31f9-da89-4970-883e-27de810aa24a",
    "set": {
     "lat": 25.67795,
     "lng": 55.74031
-   }
-  },
-  {
-   "table": "deals",
-   "id": "ee2d990f-78ad-4470-a959-25cd79943976",
-   "set": {
-    "lat": 25.72184,
-    "lng": 55.85107
-   }
-  },
-  {
-   "table": "deals",
-   "id": "972d4364-1e7a-477f-bdd7-75d3587aebe2",
-   "set": {
-    "lat": 25.42003,
-    "lng": 55.44083
-   }
-  },
-  {
-   "table": "deals",
-   "id": "74cbf1d9-1a3f-425b-9bb3-43b5aec65e09",
-   "set": {
-    "lat": 25.1398,
-    "lng": 55.13362
-   }
-  },
-  {
-   "table": "deals",
-   "id": "3246299e-1824-4d31-bbef-7fa818bcecbc",
-   "set": {
-    "lat": 24.2188,
-    "lng": 55.74872
-   }
-  },
-  {
-   "table": "deals",
-   "id": "643cb4a2-611f-4bcc-8ccc-a18caf77c8fb",
-   "set": {
-    "lat": 24.50284,
-    "lng": 54.38774
-   }
-  },
-  {
-   "table": "deals",
-   "id": "0fdf9af8-fbbe-4f32-b526-b3675dce4703",
-   "set": {
-    "lat": 24.50284,
-    "lng": 54.38774
-   }
-  },
-  {
-   "table": "deals",
-   "id": "b742baae-e6f9-47d3-b63e-879b9ef46e97",
-   "set": {
-    "lat": 24.49983,
-    "lng": 54.38735
-   }
-  },
-  {
-   "table": "deals",
-   "id": "0dbaf302-570c-42a1-be1b-9b0f3a7098b8",
-   "set": {
-    "lat": 24.46741,
-    "lng": 54.60607
-   }
-  },
-  {
-   "table": "deals",
-   "id": "170724c0-4f2f-475c-acba-10ab8bd0a707",
-   "set": {
-    "lat": 24.41871,
-    "lng": 54.4347
-   }
-  },
-  {
-   "table": "deals",
-   "id": "8a629c2c-9915-4c70-b1c6-8a68a5e05566",
-   "set": {
-    "lat": 25.08089,
-    "lng": 55.13677
-   }
-  },
-  {
-   "table": "deals",
-   "id": "6b458c29-9386-4319-b3ee-dc4f8cc17e12",
-   "set": {
-    "lat": 25.08089,
-    "lng": 55.13677
-   }
+   },
+   "_note": "Karma Kafé RAK – jak inna karta"
   }
  ]
 }

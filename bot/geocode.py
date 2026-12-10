@@ -24,6 +24,17 @@ CACHE = os.path.join(os.path.dirname(__file__), "..", "sources", "geo_cache.json
 UA = "OutToday-app/1.0 (UAE events app; contact outtodayapp.uae@gmail.com)"
 CITY = {"Dubai": (25.20, 55.27), "Abu Dhabi": (24.45, 54.38), "Al Ain": (24.21, 55.74), "Sharjah": (25.34, 55.41),
         "Ajman": (25.40, 55.48), "Ras Al Khaimah": (25.79, 55.94), "Fujairah": (25.13, 56.33), "Umm Al Quwain": (25.56, 55.55)}
+# 10.12.2026: eksklawy i odległe części emiratów (Hatta, wschodnie wybrzeże Szardży, Masfout, Al Dhafra) leżą >70 km od
+# środka miasta wpisu – wcześniej ich pinezki były odrzucane. Teraz wynik może leżeć 70 km od środka miasta ALBO od jednego z tych punktów.
+EXTRA = {"Dubai": [(24.80, 56.12)], "Sharjah": [(25.34, 56.35), (25.07, 56.35), (25.62, 56.27)], "Ajman": [(24.81, 56.10), (25.33, 56.00)],
+         "Abu Dhabi": [(23.13, 53.77), (23.68, 53.70), (24.11, 52.73), (24.10, 53.53), (24.32, 52.60), (24.50, 52.31)],
+         "Al Ain": [(24.45, 55.20)]}
+
+
+def near_city(res, city: str, lim: float = 70) -> bool:
+    return any(km(res, c) <= lim for c in [CITY[city]] + EXTRA.get(city, []))
+
+
 VAGUE = re.compile(r"^(various|multiple|online|virtual|tbc|tba|-|uae|dubai|abu dhabi|sharjah|ajman|fujairah|al ain|"
                    r"ras al khaimah|umm al quwain|united arab emirates)\s*(region|desert|city|emirate)?\s*$|various venues|across (the )?(city|emirate|uae)", re.I)
 
@@ -150,13 +161,13 @@ def main() -> int:
         hit = None
         for q in candidates(venue, city):
             res = lookup(q, cache)
-            if res and km(res, CITY[city]) <= 70:
+            if res and near_city(res, city):
                 hit = res
                 break
         if not hit and GKEY:
             for q in candidates(venue, city)[:2]:
                 res = lookup_google(q, cache)
-                if res and km(res, CITY[city]) <= 70:
+                if res and near_city(res, city):
                     hit = res
                     break
         if not hit:
