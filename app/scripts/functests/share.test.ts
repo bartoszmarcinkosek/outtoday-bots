@@ -46,13 +46,13 @@ eq('event without venue/area -> title + city', I('event:x2').mapQuery, 'Food Fes
 
 // „N new listings since your last visit”
 const prev = Date.parse('2026-11-30T00:00:00Z');
-eq('new since last visit: count', newSince(items, prev).map((i) => i.key).sort(), ['deal:d-7', 'event:x2']);
+eq('new since last visit: count', newSince(items, prev, now).map((i) => i.key).sort(), ['deal:d-7', 'event:x2']);
 eq('first launch (no visit saved) -> no banner', newSince(items, null).length, 0);
 // zamknięcie listy = nowa data wizyty -> baner znika
-eq('after closing the list -> 0', newSince(items, Date.parse('2026-11-30T10:00:00Z')).length, 0);
+eq('after closing the list -> 0', newSince(items, Date.parse('2026-11-30T10:00:00Z'), now).length, 0);
 // restart: start apki zapisuje teraz, ale baner liczy od poprzedniej zapisanej wizyty
 let stored: number | null = prev; // zapis w telefonie
-const startApp = (t: number) => { const pv = stored; stored = t; return newSince(items, pv).length; };
+const startApp = (t: number) => { const pv = stored; stored = t; return newSince(items, pv, now).length; };
 eq('restart 1 shows items since previous visit', startApp(Date.parse('2026-11-30T12:00:00Z')), 2);
 eq('restart 2 later -> nothing new', startApp(Date.parse('2026-11-30T13:00:00Z')), 0);
 done('share');
