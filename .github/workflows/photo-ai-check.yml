@@ -71,5 +71,6 @@ jobs:
           CHANGED=0; git diff --quiet app/src/photoOff.ts || CHANGED=1
           if [ $CHANGED = 1 ]; then (cd app && npx tsc --noEmit -p .) || { git checkout app/src/photoOff.ts; CHANGED=0; echo "PX|TSC_FAIL – cofnięte"; }; fi
           git add audit/photo_ai_checked.json audit/photo_issues.txt audit/photo_missing.txt app/src/photoOff.ts
-          git diff --cached --quiet || (git commit -qm "Photo AI check" && (git push -q || (git pull -q --rebase && git push -q)))
+          # 10.12: przy zapisie w tym samym czasie co inny bot – pliki audit/photo_* są nadpisywane co przebieg, więc wygrywa nasza (najnowsza) wersja (-X theirs w rebase = nasz commit)
+          git diff --cached --quiet || (git commit -qm "Photo AI check" && (for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs || { git rebase --abort; git pull -q --rebase -X theirs; }; sleep $((i*5)); done))
           if [ $CHANGED = 1 ]; then gh workflow run publish-update.yml --ref main -f message="Zdjęcia: ikonki zamiast niepasujących (AI)" -f production=true; fi
