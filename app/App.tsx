@@ -74,6 +74,12 @@ const FAVS_KEY = 'outtoday.favs.v1';
 // 1.12.2026: kopia zapisanych kart – gdy wpis zniknie z bazy (minął, duplikat scalony, oferta wygasła), zostaje w ulubionych
 const FAV_SNAP_KEY = 'outtoday.favsnap.v1';
 const normTitle = (t: string) => t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+// 10.12.2026: pasek offline – kiedy zapisano dane (dziś: godzina, wcześniej: dzień i godzina)
+function savedAt(iso: string): string {
+  const d = new Date(iso);
+  const hm = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+  return d.toDateString() === new Date().toDateString() ? hm : `${d.getDate()} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][d.getMonth()]}, ${hm}`;
+}
 const THIN_MIN = 5; // 10.12.2026: cienkie kategorie bez kafelka
 const PROFILE_KEY = 'outtoday.profile.v1'; // profil „For you” – tylko w telefonie
 const VISIT_KEY = 'outtoday.lastVisit.v1';
@@ -822,7 +828,7 @@ function Main({ fresh }: { fresh: boolean }) {
 
       {error && (
         <View style={styles.errorBox}>
-          <Text style={styles.errorText}>Could not refresh. Showing saved data. {error}</Text>
+          <Text style={styles.errorText}>{data?.fetchedAt ? `Offline – showing data from ${savedAt(data.fetchedAt)}. Pull down to refresh.` : `Could not load. Pull down to try again.`}</Text>
         </View>
       )}
 
