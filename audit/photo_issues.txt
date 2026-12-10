@@ -178,3 +178,5 @@
 2026-12-09 | event | f68b8a4c-683e-49fc-a386-8bfeba5a1fd3 | (Women Only) The Pretty Little Evening | got nightlife-61 | AI: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai.
 2026-12-09 | deal | 42a70158-151d-425f-9651-751bed12a415 | After Dark Friday Brunch | got brunch-50 | AI: Card is an after-dark Friday night brunch, but the photo is clearly daytime.
 2026-12-10 | place | 7328af86-4258-4663-a3e7-263448919333 | Evening 4 Hour Yacht Cruise with Unlimited Drinks | got lm_marina-3 | AI: Clearly daytime photo for an evening cruise; the card is about a night sail.
+2026-12-10 | place | 14885aa6-cf4b-467a-a286-91edc2f87dd4 | Private Traditional Dubai City Tour | got lm_downtown-32 | AI: Shows modern Downtown Dubai landmark, not the heritage Al Fahidi, creek or souq tour
+2026-12-10 | place | b6dccbb5-4245-43fc-a285-830e8a253038 | Private Sightseeing Tour of the Golden City of Dubai | got daytrips-1 | AI: Rugged mountain wadi, not Dubai city sights like Burj Al Arab, Al Bastakiya or the souks.

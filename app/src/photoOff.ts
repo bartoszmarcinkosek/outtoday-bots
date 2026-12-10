@@ -198,4 +198,6 @@ export const PHOTO_OFF = new Set<string>([
   'f68b8a4c-683e-49fc-a386-8bfeba5a1fd3', // (Women Only) The Pretty Little Evening – AI 2026-12-09: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai. (było nightlife-61)
   '42a70158-151d-425f-9651-751bed12a415', // After Dark Friday Brunch – AI 2026-12-09: Card is an after-dark Friday night brunch, but the photo is clearly daytime. (było brunch-50)
   '7328af86-4258-4663-a3e7-263448919333', // Evening 4 Hour Yacht Cruise with Unlimited Drinks – AI 2026-12-10: Clearly daytime photo for an evening cruise; the card is about a night sail. (było lm_marina-3)
+  '14885aa6-cf4b-467a-a286-91edc2f87dd4', // Private Traditional Dubai City Tour – AI 2026-12-10: Shows modern Downtown Dubai landmark, not the heritage Al Fahidi, creek or souq tour (było lm_downtown-32)
+  'b6dccbb5-4245-43fc-a285-830e8a253038', // Private Sightseeing Tour of the Golden City of Dubai – AI 2026-12-10: Rugged mountain wadi, not Dubai city sights like Burj Al Arab, Al Bastakiya or the souks. (było daytrips-1)
 ]);
