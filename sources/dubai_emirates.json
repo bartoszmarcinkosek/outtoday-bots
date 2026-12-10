@@ -898,10 +898,11 @@
    "city": "Sharjah",
    "single_venue": false,
    "urls": [
-    "https://www.sharjahevents.ae/en"
+    "https://www.sharjahevents.ae/en",
+    "https://sharjahevents.ae/en/events"
    ],
    "trusted": true,
-   "note": "Dodane 25.11.2026 przy poszerzaniu listy źródeł."
+   "note": "Dodane 25.11.2026 przy poszerzaniu listy źródeł. 10.12.2026: dodana lista /en/events (także Khor Fakkan, Kalba, Dibba Al Hisn)."
   },
   {
    "id": "africa_institute",
@@ -2314,6 +2315,52 @@
    "trusted": true,
    "note": "9.12.2026: drugi przebieg What's on przeglądarką (diag_whatson2)",
    "default_venue": "Ajman Water Park"
+  },
+  {
+   "id": "se_fujairah_adventures_fujairah",
+   "name": "Fujairah Adventures – annual events calendar",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://fujairahadventures.ae/events"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)"
+  },
+  {
+   "id": "se_fairmont_ajman_festive_ajman",
+   "name": "Fairmont Ajman – festive season",
+   "city": "Ajman",
+   "single_venue": true,
+   "urls": [
+    "https://www.fairmont.com/ajman/festive-season"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)",
+   "default_venue": "Fairmont Ajman"
+  },
+  {
+   "id": "se_visit_rak_events_ras_al_khaimah",
+   "name": "Visit Ras Al Khaimah – events",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://visitrasalkhaimah.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)"
+  },
+  {
+   "id": "se_al_naeem_mall_ras_al_khaimah",
+   "name": "Al Naeem Mall events",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://alnaeemmall.com/events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)",
+   "default_venue": "Al Naeem Mall, Ras Al Khaimah"
   }
  ]
 }

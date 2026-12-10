@@ -758,6 +758,31 @@
    ],
    "trusted": true,
    "note": "9.12.2026: drugi przebieg What's on przeglądarką (diag_whatson2)"
+  },
+  {
+   "id": "se_hili_mall_al_ain",
+   "name": "Hili Mall events",
+   "city": "Al Ain",
+   "single_venue": true,
+   "urls": [
+    "https://hilimall.ae/events",
+    "https://hilimall.ae/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)",
+   "default_venue": "Hili Mall, Al Ain"
+  },
+  {
+   "id": "se_aesgc_festivals_al_ain",
+   "name": "Al Ain Equestrian, Shooting & Golf Club – festivals and events",
+   "city": "Al Ain",
+   "single_venue": true,
+   "urls": [
+    "https://www.aesgc.com/festivals-and-events/"
+   ],
+   "trusted": true,
+   "note": "9.12.2026: małe emiraty (nocna praca)",
+   "default_venue": "Al Ain Equestrian, Shooting & Golf Club"
   }
  ]
 }
