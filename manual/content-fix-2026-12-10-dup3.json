@@ -1,0 +1,75 @@
+{
+ "note": "10.12.2026: duplikaty \u2013 zostaje karta z oficjaln\u0105 stron\u0105 / sprzedawc\u0105 bilet\u00f3w i godzin\u0105 (Focal Point, Madinat Jumeirah market, Fujairah Tri Relay, Speed Interval, Goose Island roast, LOST Bohemia, ICD Brookfield, Secret Ladies Day, Mariah Carey, Sole DXB)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "01c57bdf-2f30-4418-bb43-87e51451e71d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7115bbef-0f1d-4a31-b42f-91586dcd47ca",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e03dda8-d024-4f1c-ba5a-4b9131f4418c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d84464e8-9764-4821-a52d-19eb6a01a9b4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fba4982-d78f-4542-92ba-3e1d507a6d6f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "95c83b7e-067a-4379-8df6-48dc8583c19f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "24a0319d-8e83-454a-9328-1f85249228ea",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b0df0b0-832b-41ac-8ac8-67d5e7c111dc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7fb5501a-ea5b-493f-9afd-a428faaffe1d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0c71dd8e-fe23-4cf5-900b-6271a65b3440",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
