@@ -1,0 +1,35 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "99418beb-d080-4a57-88b0-4453565534e3",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "03:00",
+    "description": "A Lebanese night at Bondz in DIFC, with Lebanese classics and current hits played through the night. Every guest receives one complimentary house drink."
+   }
+  },
+  {
+   "table": "events",
+   "id": "abc93290-78c4-4e2f-a671-09e48df7c035",
+   "set": {
+    "description": "Egyptian band Sharmoofers play a free concert by the creek at Festival Bay during Dubai Shopping Festival, mixing hip-hop, electronic beats and Arabic pop with songs such as Khamsa Santy and Habayeb."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4514a006-59dc-4cd6-9eb2-b2561cd7e61f",
+   "set": {
+    "venue": "Hazza bin Zayed Stadium, Al Ain – Sheikh Zayed Festival, Al Wathba",
+    "description": "Fifth edition of the mass-participation cycling race, now a UCI Gran Fondo World Series qualifier: a 150 km point-to-point route from Al Ain to Abu Dhabi for competitive and recreational riders."
+   }
+  },
+  {
+   "table": "places",
+   "id": "d94ef222-c2aa-4071-98f0-5f4ff9778a5b",
+   "set": {
+    "description": "Landmark palace hotel on a private beach, surrounded by landscaped palace gardens and awarded two Michelin Keys."
+   }
+  }
+ ]
+}
