@@ -1,55 +1,40 @@
-# 10.12.2026 weekend: ceny i godziny
-0447da8c-cb5e-4648-a09e-4171374f361b
-0652d75c-6d59-4400-aa55-309f32f72771
-0c4f5222-9e11-44fa-a2cf-18404a6123fd
-0e6a8b76-7666-4aae-be1c-5a54552b1890
-12cb698a-adde-45d5-98f0-4c1f821710e4
-157d0696-d7f3-45ed-9630-b627cca7e152
-1822b6dc-371e-40fa-9d59-444a1eaa6165
-26889d74-d2d9-4b52-8563-56009e6bd175
-2c6cca6e-759f-4f0d-9b2c-a5bc84afe246
-344c80e7-1cbd-4bcc-a613-8e8571d7a4f7
-3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb
-5ca055ed-cbe4-48ed-88a6-e0861d03d7f8
-5cab8f05-2160-4d2e-9303-cc928f53f27b
-5cfd7cac-bd9a-4520-9254-3d4b35bc1a62
-5dd35f47-d01e-4b46-ae34-63da548a154b
-5fe87b19-9849-45cf-aed5-73b9da368614
-69b5d0c7-97e9-4e06-b1d0-60d704a04a2e
-6b338ba3-2992-4091-8bf2-59984a0a77d7
-7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0
-77145433-2111-4ebc-9e28-c398235484ed
-78a1213a-3f5f-4d10-b6e6-786f60b1d3ec
-817798ba-9f85-46e9-b248-c6fb4455e568
-8188a04d-4db0-42f2-a89d-6b14a46123bd
-8229077f-5ddc-4c1f-bca1-bf8f537bfbd8
-872b221d-b6b7-4663-936d-3517aaea0925
-8b7f5b56-0b8e-4e17-b435-bea525e9dd9d
-91bf68aa-e0b5-4746-8442-08d02ec46606
-92d65815-3d1f-4376-b8da-2b644b6b8dac
-93af7039-bae6-4182-bede-a507bd4f232f
-968dff4d-c03b-4a09-92d0-b1d535cc3ed3
-97342bac-78ba-433a-a5b5-0405189b0c1c
-9d18b303-9a0b-4e4c-a64a-62f94f588aed
-9fd24dd9-30b2-4e3f-833c-43ebedfac31f
-a123a7b5-6293-468f-8027-fed2ce5c9128
-a550f345-454a-4746-b3bb-38104d47594b
-a648d8e1-7225-4a4f-99cb-1d1547d2937b
-abc93290-78c4-4e2f-a671-09e48df7c035
-ac6dc233-20b2-46c3-8dad-85bc101ebc15
-acbfc05c-2c71-4449-a2f9-c4bd317908d8
-b4b8c326-c81e-482d-8e4d-5df543e881b3
-b5d626d9-c842-4d37-bb7a-c767045e05f6
-b7dd2f84-befd-4b24-b392-5a33368bf5d2
-bf83a129-a051-4b25-951b-9c9db8d24091
-c28436f3-123f-463b-b319-447771a8da15
-c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f
-ca1bd774-a10b-4dd9-aac9-6388120a8873
-cf88d463-866e-4cbc-a394-bbec7370da5d
-e12fb032-125c-48b8-b65d-df984f1f11ff
-ea1a9ce4-069c-48fa-8ad7-e18c3090d467
-eb79632e-6bdc-4e49-a72e-e601e35305e1
-f1640aee-9cb9-4e12-80b8-401a06c3efd2
-fb5397fd-245e-4f2d-8a04-27098728f7f8
-ff56c7bf-b513-44b2-93ca-cbea41821e05
-ffa48030-bbd6-49d1-9864-95f92954ba78
+0447da8c-cb5e-4648-a09e-4171374f361b Elite Running Race
+0785fdbf-075e-4783-ab89-6cb36640b637 The Big Fat Greek, Day and Night Editions
+0b48c8f8-4910-498b-9fb3-0405bcd00d6c QE2 Festive Turkey
+318d4712-6e74-4169-aa06-dec8d40a9b4f Dimash Qudaibergen: Dimensions World Tour in Abu Dhabi
+492eda43-159e-47d9-9d0f-5dfd6f5b50d3 Beginners Run
+6c11afe5-b634-422f-96ed-468ba267a29f Dimash Qudaibergen
+70e39aac-215d-47be-b1c9-aafe49fed1e8 Pranzo d'Affari at Paparazzi Tuscan Restaurant
+9309c22a-257f-4989-8773-3f345c29dec6 Krook & Kerm Festival
+9d18b303-9a0b-4e4c-a64a-62f94f588aed Dawahi Festival 26
+a550f345-454a-4746-b3bb-38104d47594b Kebdah Canyon   Loop
+b8509100-3ed8-43e9-b784-15514301012e Jones the Grocer Turkey Grazing
+be1af85d-a735-49a7-9222-f137fe2cc125 Athr × The Rage Oasis
+d04c3243-924d-446b-b806-42d93f2f001a Theatre – Meeting of Cleopatra and the Queen of Sheba (30/1)
+d707755b-12f3-4275-ab54-89daebd8065f Dubai GP Boat Racing Final Showdown
+09078754-a3b7-45d4-a962-8061acc41901 Twiggy by La Cantine
+1deb9a6f-5119-4edf-bc18-3699a545cea6 Bla Bla Dubai
+59a7bcf3-2c15-48a9-b114-86e3c17249ab Hili Fun City
+5c569953-230f-439e-8067-da075b712612 DEWA Sustainability and Innovation Centre
+6b48008c-f0a7-43ac-896f-fe5136ee0d45 Al Masar Garden
+6e702850-4de0-4f5a-ab81-1969c2772b20 Riverland Dubai
+806bae58-0da8-45c8-b6bc-68e1ab847d91 Kayaking at Louvre Abu Dhabi
+87b6ce51-c716-4e5c-a15e-d86952cdd5c0 Ripe Market
+b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 The Courtyard Playhouse
+ca5e557b-876b-4dae-bd9c-f2033dc534e6 Kayaking the Eastern Mangroves
+cfc63a0e-28a8-46f9-b61c-373349c7fa2c Real Madrid World
+df83436b-c3ca-4952-a105-75f2ca95579d Souk Al Bahar
+edd558ef-711a-4c49-a8d1-bfb234930711 The Lost World Aquarium
+f462f73d-ce0d-4134-9951-e1ac85987bf4 Fun City
+79484d1f-cbeb-4cb1-bd0a-cca6999d5c8a Royal Afternoon Tea
+8b8eff69-4feb-470b-856a-7b875c6313d0 Movie Nights
+98b2f096-2198-41d6-9fcb-9faffc681e14 Çay at Kiyi
+b1b83412-9bc8-4b2a-b26e-e71f03d0eca5 The Big Fat Greek Day Edition
+1c998ef1-05b0-43c3-af60-9fceb4acb448 Wednesday Night Out
+367a93d0-2ee9-4597-9ca6-ef12386436a7 Tuesday Ladies Night
+54d018bf-fb17-4d28-a40d-952d9f7f8f08 Set Lunch
+6a28e660-b89a-4d0a-8b09-4efa4203d979 Lunch Set Menu
+77a75751-a6b4-48f6-a660-3fa65237914a Daily Happy Hour
+9e286afb-5ea0-41c5-9360-a77928bf3b3a Saturday Brunch Package
+bd98a832-32ce-4ff9-af2a-7d1c1554ec48 Business Lunch
+c51fba5a-fe65-4467-9a33-c29be628bc19 Ladies' Night
