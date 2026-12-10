@@ -134,3 +134,18 @@ CAME_BACK 40a9ef58-9b42-4b72-979f-867fd46b1a47  # 9.12: winter holiday camp, the
 CAME_BACK 4bdd8920-02d1-4c05-bf03-d6ac8166a4ab  # 9.12: the rejected one was a truncated poorer copy of this show
 CAME_BACK a2d9c4ed-14b9-45a4-8dd5-7128af4edd63  # 9.12: content control rejected the older copy 1f3bf4ce today, this one kept
 TIME_MISMATCH 606237de-6da2-4400-bf3c-42ee0a31e37c  # 9.12: market 13:00-20:00; 16:00-17:00 in text is a single activity slot
+CAME_BACK 255299c2-e00c-4a00-9cb2-4b0da89508aa  # 10.12: the rejected Laughter Factory card was a duplicate of this one
+CAME_BACK ff05b91f-5b2b-407b-ac79-f511e0224ba4  # 10.12: different show (Dukes The Palm); rejected one was a duplicate
+CAME_BACK 3bb7320a-40cb-40c7-8f0c-0dc85c90b230  # 10.12: rejected 4161d424 was the duplicate copy of this gong bath
+CAME_BACK 4edfa65f-2979-4715-bda9-b51fb11e36d1  # 10.12: concrete Café Nikki Christmas brunch; rejected one was a vaguer item
+CAME_BACK 6cea6cbb-1a5d-4393-946c-b79f324d7f8a  # 10.12: tester merged the two SAF tour cards into this one
+CAME_BACK 7fb5501a-ea5b-493f-9afd-a428faaffe1d  # 10.12: rejected c1224ed8 was a duplicate of the Mariah Carey concert
+CAME_BACK a7a5ac13-8801-4ba9-a698-8b326d19d1a2  # 10.12: different camp than rejected 'Winter Camp 1 Day'
+CAME_BACK d2c10837-25eb-48ea-b629-fb9a5e734667  # 10.12: different camp than rejected 'Winter Camp 1 Day'
+CAME_BACK d5411d8b-d6ee-49ba-a8b5-8e812418322e  # 10.12: different camp than rejected 'Winter Camp 1 Day'
+CAME_BACK e97a5122-1076-49dd-b03c-af1438c36482  # 10.12: different camp than rejected 'Winter Camp 1 Day'
+CITY_IN_NAME 1009f999-2304-4d94-91e9-c337255990ba  # 10.12: tour text mentions hotel pick-up in Dubai only
+DATE_MISMATCH 08480151-7b42-4782-9b92-63063a0bced6  # 10.12: 11 Dec in text is registration, course 28.12–7.02
+DATE_MISMATCH 56044a8f-b24b-4c5d-9b57-749c01ed23db  # 10.12: 11 Dec in text is registration, course 28.12–7.02
+DATE_MISMATCH a3cf8765-15c3-4e54-92b5-61b3cb0f6628  # 10.12: 11 Dec in text is registration, course 28.12–7.02
+TIME_MISMATCH 554aa809-f029-478b-95c1-8093a6376a9d  # 10.12: brunch 12:30-16:00 per Platinumlist; 16-18 is add-on package
