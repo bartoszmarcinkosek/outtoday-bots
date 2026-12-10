@@ -1,0 +1,90 @@
+{
+ "note": "Poranny przegląd 10.12.2026: brak oczekujących wydarzeń i zmian bota. Oferty wstrzymane: 4 oferty tylko z Time Out (Fado, Fahid Beach Club x2, W Lounge) – strony lokali nie potwierdzają (404/brak) → odrzucone; 3 ukryte dziś przez kontrolę treści zostają do jej decyzji. Z auto-zatwierdzonych odrzucone: ogólne spotkania towarzyskie/networking z Meetup (kawa, after-work InterNations, 'Millionaires Circle', spacery-rozmowy, Spiritual Tea, klub książki bez miejsca, prywatne mieszkanie, wieczory 'women only' bez programu), poker (Omaha/Texas Hold'em), Rally Social Ride (miejsce ukryte, jak wczoraj), Evanescence 2027 (data niepotwierdzona – wróciło), Winter Study Tour (dla studentów z zagranicy), pakiet wellness ZOYA (produkt); oferty-produkty: karnet Fun City, pakiet urodzinowy Peaksy, wypożyczenie roweru. Poprawki: Tête-à-Tête Christmas Eve na 24.12 19:00 (Platinumlist), Garba w MBR Library 18:00 (opis organizatora), NYE Gitano na 31.12.2026, Hatta → Dubai, ucięty opis wycieczki do Abu Zabi, pisownia Hushh / Mushrif Park, Hidden Soles darmowe. Read-back: 3 RB celowo nadpisane przez kontrolę treści 9–10.12.",
+ "reject_event_ids": [
+  "087e6005-58b2-4514-ab27-f1ba4f47856d",
+  "09117b29-b8b1-4f27-8034-aa3863050f9e",
+  "f68b8a4c-683e-49fc-a386-8bfeba5a1fd3",
+  "45b28da2-5954-4d82-af75-0c7567a00d30",
+  "3e06a00d-d33a-4ca6-abf2-29b89c8f56e4",
+  "a52d2d59-d1ac-429e-93c1-9de1d5d66ffa",
+  "b3947658-948f-419e-a24a-63a34d08d82e",
+  "1c8221f5-c101-4871-a79c-a3cef6a8515c",
+  "6356f5a3-f97f-467e-b97b-01736f33fc95",
+  "844bdc1e-fe2b-4a0c-a584-7eb91ba7dc6a",
+  "6ded1aee-ca4a-4008-9dcb-f5b842e930b6",
+  "e88957ad-034b-46a2-bda8-a96b1c53561d",
+  "90a75dfe-7fe0-4514-af7f-8e303c56cfd8",
+  "5b6ee20a-0312-4490-8ee6-40618f8ea8c8",
+  "ac6e16dc-863d-43e7-938c-48694ceff4d5",
+  "89839ec0-bb36-4294-b9ac-fdff3ebff4b5",
+  "3d1e23cd-94ad-4280-8504-43e60a80134c",
+  "9a4bfc8e-69e9-4c6a-b7a3-0afea1d81635"
+ ],
+ "reject_deal_ids": [
+  "109e9f0b-11e8-4a41-b586-5ba000080c89",
+  "5f0e62f6-3d00-4cff-b818-db57f8cfbaae",
+  "8ad20cb4-9dad-4def-9c1b-c88296982be2",
+  "1c930a1d-3d3a-4914-b714-be108fc3b14b",
+  "2ac0a44f-8685-42a7-856d-f5f3f80afc34",
+  "ed41f36a-ece8-4497-bd57-e9450cf1d9a3",
+  "bcbc7baf-92e9-4670-aead-246564fb5dc2"
+ ],
+ "update_event_ids": [
+  {
+   "id": "1d343531-dc9f-434b-899f-fa659284a159",
+   "set": {
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "start_time": "19:00",
+    "venue": "Tête-à-Tête, FIVE LUXE JBR",
+    "price_text": "From AED 299",
+    "description": "A three-course Christmas Eve dinner with free-flowing drinks and live entertainment at Tête-à-Tête on the 9th floor of FIVE LUXE JBR, with terrace seating facing Ain Dubai."
+   }
+  },
+  {
+   "id": "2b269bce-e2e7-4058-a344-b11985a0b3f2",
+   "set": {
+    "start_time": "18:00",
+    "description": "A Garba performance from Gujarat in the outdoor garden of Mohammed Bin Rashid Library, followed by an interactive workshop where everyone can join the dancers. Open to all ages; registration through the library."
+   }
+  },
+  {
+   "id": "723231f9-6b68-493d-be0b-9de52ddc11af",
+   "set": {
+    "start_date": "2026-12-31"
+   }
+  },
+  {
+   "id": "e2fb7d4c-3eec-41ab-ad17-ccafc86c634a",
+   "set": {
+    "city": "Dubai"
+   }
+  },
+  {
+   "id": "2efcf006-69c2-4040-b72d-510271a2a208",
+   "set": {
+    "venue": "Hushh"
+   }
+  },
+  {
+   "id": "d0bf474e-92c2-49aa-8630-3cf83fbaa0f2",
+   "set": {
+    "venue": "Mushrif Park"
+   }
+  },
+  {
+   "id": "04baa7be-8f71-4aab-84d8-26f61384c963",
+   "set": {
+    "is_free": true
+   }
+  }
+ ],
+ "update_place_ids": [
+  {
+   "id": "a7154d06-ef1e-48b4-8172-1a32e47c3444",
+   "set": {
+    "description": "A guided day trip from Dubai to Abu Dhabi covering Sheikh Zayed Mosque, Qasr Al Watan with a photo stop, Heritage Village and the Dates Market. The tour also passes Emirates Palace and Etihad Towers and includes a stroll along the Corniche. Pick-up from selected Dubai hotels, bottled water and a guide are included."
+   }
+  }
+ ]
+}

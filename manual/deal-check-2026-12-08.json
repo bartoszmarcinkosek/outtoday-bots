@@ -1,0 +1,45 @@
+{
+ "note": "8.12: darmowe por\u00f3wnanie ofert ze stron\u0105 (diag_deal_check) \u2013 nazwa i wszystkie kwoty z price_text s\u0105 na oficjalnej stronie.",
+ "verified_deal_ids": [
+  {
+   "id": "03cbe2cd-469a-4e23-a5a6-88cfd3f5c9a9",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "177b3e93-287c-4f24-872c-8f45c83179f5",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "25772d60-4812-4570-ae19-abb3f8ae7b89",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "30c5ef1f-4b4c-4511-9d12-8a544ec62795",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "40924603-4d98-42c3-8a2a-af8b15c11c1b",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "9bcc08ae-8216-4910-aa77-4120d44fc3da",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "aa59dc36-c63d-4429-8663-d47cb59a6cc6",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "aa7a7e9f-099b-485f-a48e-d17868f59e69",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "b26ef432-dc3d-4fc3-a270-720ea6756599",
+   "date": "2026-12-08"
+  },
+  {
+   "id": "d6b164b6-48aa-42a5-98a9-aebc5edcadc0",
+   "date": "2026-12-08"
+  }
+ ]
+}

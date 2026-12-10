@@ -41,12 +41,7 @@ def fetch(u):
 with cf.ThreadPoolExecutor(8) as ex:
     pages = {u: (st, fin, txt) for u, st, fin, txt in ex.map(fetch, urls)}
 words = lambda s: [w for w in re.findall(r"[a-z0-9]{3,}", R.norm(s)) if w not in STOP]
-cnt = collections.Counter()
-for table, r, title, venue in items:
-    u = r["official_url"]
-    if u not in pages:
-        continue
-    st, fin, txt = pages[u]
+def judge(table, title, venue, u, st, fin, txt):
     code = detail = ""
     p0, p1 = urlparse(u), urlparse(fin)
     if st == -404:
@@ -72,6 +67,55 @@ for table, r, title, venue in items:
             code, detail = "NO_MATCH", f"title words {tw[:5]} venue words {vw[:4]} not on page"
         elif table == "events" and len(tw) >= 2 and th / len(tw) < 0.34 and len(p1.path.strip("/")) <= 3:
             code, detail = "HOME_NOT_EVENT", f"{th}/{len(tw)} title words; link is a home page"
+    return code, detail
+
+
+# 10.12.2026 (Bartosz: „co zrobić, żeby te błędy się nie pojawiały?”): zwykłe pobieranie często dostaje blokadę robotów (403),
+# kolejkę biletowni albo pustą stronę ładowaną skryptem. Takie linki sprawdzamy drugi raz prawdziwą przeglądarką.
+# Gdy w przeglądarce strona działa – to nie jest błąd. Gdy dalej blokada – linia LB| (tylko informacja, człowiek widzi stronę normalnie).
+# W raporcie LK| zostają tylko prawdziwe problemy: brak strony, przekierowanie na główną, strona bez tego wydarzenia.
+DOUBT = {"BLOCKED_OR_ERROR", "NO_RESPONSE", "EMPTY_PAGE", "NO_MATCH", "HOME_NOT_EVENT"}
+first = {}
+for table, r, title, venue in items:
+    u = r["official_url"]
+    if u in pages:
+        first[(table, r["id"])] = judge(table, title, venue, u, *pages[u])
+recheck = sorted({r["official_url"] for table, r, *_ in items if first.get((table, r["id"]), ("",))[0] in DOUBT})[:int(os.environ.get("LK_BROWSER_MAX") or 150)]
+browser = {}
+if recheck and os.environ.get("LK_BROWSER", "1") == "1":
+    with R.Browser() as br:
+        if br._browser:
+            for u in recheck:
+                ctx = br._browser.new_context(user_agent=UA["User-Agent"], locale="en-US")
+                try:
+                    pg = ctx.new_page()
+                    resp = pg.goto(u, wait_until="domcontentloaded", timeout=20_000)
+                    try:
+                        pg.wait_for_load_state("networkidle", timeout=6_000)
+                    except Exception:
+                        pass
+                    browser[u] = (resp.status if resp else 0, pg.url, pg.inner_text("body")[:300000])
+                except Exception as e:
+                    browser[u] = (0, u, type(e).__name__)
+                finally:
+                    ctx.close()
+print(f"LA|browser recheck {len(browser)} of {len(recheck)} doubtful urls")
+cnt = collections.Counter()
+for table, r, title, venue in items:
+    u = r["official_url"]
+    if (table, r["id"]) not in first:
+        continue
+    code, detail = first[(table, r["id"])]
+    if code in DOUBT and u in browser:
+        st2, fin2, txt2 = browser[u]
+        code2, detail2 = judge(table, title, venue, u, st2, fin2, txt2)
+        if not code2:
+            continue  # w przeglądarce strona działa i ma to wydarzenie
+        if code2 in ("BLOCKED_OR_ERROR", "NO_RESPONSE"):
+            cnt["browser_blocked"] += 1
+            print("LB|" + "|".join(str(x).replace("|", "/")[:160] for x in (code2, table, r["id"], r.get("city") or "", title[:70], u, detail2)))
+            continue
+        code, detail = code2, f"{detail2} (browser)"
     if code:
         cnt[code] += 1
         print("LK|" + "|".join(str(x).replace("|", "/")[:160] for x in (code, table, r["id"], r.get("city") or "", title[:70], u, detail)))

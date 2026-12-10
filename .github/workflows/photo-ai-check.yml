@@ -7,6 +7,12 @@ on:
     - cron: "40 5 * * *"   # 09:40 Dubaj – po porannych botach
     - cron: "40 18 * * *"  # 22:40 Dubaj
     - cron: "10 20 * * 6"  # sobota 00:10 Dubaj (nd) – CAŁA baza raz w tygodniu
+  # 9.12.2026 (Bartosz „3 ok”): zdjęcie sprawdzane zaraz po każdym bocie, który dodaje karty, a nie dopiero 09:40/22:40.
+  workflow_run:
+    workflows: ["Events bot", "Instagram (official accounts -> pending events)", "Pokrycie bazy (listy wzorcowe)",
+                "Event hints (press -> organiser pages)", "Board places (tourism boards -> places)", "Board tours (tour sellers -> Day Trips)",
+                "Hints from screenshots (zrzuty -> oficjalna strona)", "Manual add"]
+    types: [completed]
   workflow_dispatch:
     inputs:
       days:
@@ -42,6 +48,12 @@ jobs:
         env:
           DAYS: ${{ inputs.days || (github.event.schedule == '10 20 * * 6' && '3650') || '2' }}
         run: npx --yes tsx --require ./scripts/jpg-hook.cjs scripts/photo_audit.ts > /tmp/pa.txt && grep -c "^PA" /tmp/pa.txt || true
+      - name: Karty bez zdjęcia (lista dla nocnej kontroli)
+        run: |
+          # PA|rodzaj|id|miasto|kategoria|zdjęcie|tytuł|miejsce – zdjęcie „-” = karta pokazuje ikonkę
+          awk -F'|' '$1=="PA" && $6=="-"' /tmp/pa.txt > /tmp/miss.txt || true
+          { echo "# Karty bez zdjęcia (ikonka), stan $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') Dubaj – nadpisywane po każdym przebiegu"; cat /tmp/miss.txt; } > audit/photo_missing.txt
+          echo "PM|karty bez zdjęcia: $(wc -l < /tmp/miss.txt)"
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: Ocena AI
@@ -58,6 +70,7 @@ jobs:
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
           CHANGED=0; git diff --quiet app/src/photoOff.ts || CHANGED=1
           if [ $CHANGED = 1 ]; then (cd app && npx tsc --noEmit -p .) || { git checkout app/src/photoOff.ts; CHANGED=0; echo "PX|TSC_FAIL – cofnięte"; }; fi
-          git add audit/photo_ai_checked.json audit/photo_issues.txt app/src/photoOff.ts
-          git diff --cached --quiet || (git commit -qm "Photo AI check" && (git push -q || (git pull -q --rebase && git push -q)))
+          git add audit/photo_ai_checked.json audit/photo_issues.txt audit/photo_missing.txt app/src/photoOff.ts
+          # 10.12: przy zapisie w tym samym czasie co inny bot – pliki audit/photo_* są nadpisywane co przebieg, więc wygrywa nasza (najnowsza) wersja (-X theirs w rebase = nasz commit)
+          git diff --cached --quiet || (git commit -qm "Photo AI check" && (for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs || { git rebase --abort; git pull -q --rebase -X theirs; }; sleep $((i*5)); done))
           if [ $CHANGED = 1 ]; then gh workflow run publish-update.yml --ref main -f message="Zdjęcia: ikonki zamiast niepasujących (AI)" -f production=true; fi

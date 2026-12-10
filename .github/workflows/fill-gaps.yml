@@ -5,6 +5,12 @@ on:
       dry:
         type: string
         default: ""
+      from:
+        type: string
+        default: ""
+      to:
+        type: string
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -21,6 +27,8 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           DRY: ${{ github.event.inputs.dry }}
+          FROM: ${{ github.event.inputs.from }}
+          TO: ${{ github.event.inputs.to }}
       - name: Bramka jakości – lista nowych pozycji do sprawdzenia (QA after bots)
         if: always()
         uses: actions/upload-artifact@v4

@@ -1,0 +1,139 @@
+{
+ "note": "10.12.2026 sesja: duplikaty, is_free przy 'free to join', pinezki, opisy",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "f1dc1093-1a99-41be-8453-e055cb542028",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2366cb9f-d79f-49c5-8e43-d48b43b75e69",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "255299c2-e00c-4a00-9cb2-4b0da89508aa",
+   "set": {
+    "title": "The Laughter Factory: The Ultimate Festive Tradition"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bd34fff-aa93-480b-8e70-a9160b6009ef",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "734f446c-3af7-4248-93b2-0523d2a3c648",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "485b0467-19c2-45b7-8357-475a4624d27a",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a529ca8a-f6d9-4217-ba8a-e34e717207fd",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e279c42-b295-4d3c-8304-60c688d58f98",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "20787f35-20d1-41ee-ab6a-e919384ad2a6",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "669fa607-430b-4f0f-ad3d-42bc85c70811",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "e1180e6c-5954-42c6-b9e3-e0aa21cafed9",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b4c0d0f-9f47-420f-b210-e24504c4035d",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "d84464e8-9764-4821-a52d-19eb6a01a9b4",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "006d5970-1bff-4e6e-bec5-6eb3e08dfb82",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c8221f5-c101-4871-a79c-a3cef6a8515c",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "674feaa1-a560-4b3d-ad1f-75d15845500f",
+   "set": {
+    "area": "Al Khalidiyah"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b20942f1-31a8-4bb1-9be8-55f956003ebd",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "set": {
+    "description": "A monthly community run series at The Ripe Market in the Dubai Police Academy park, open to runners of all ages and paces, with a family-friendly market atmosphere and support for The Child Fund."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9afc760b-47c9-401d-a9bf-0e48a15d0241",
+   "set": {
+    "description": "The 36th edition of Sharjah Theatre Days, the emirate's annual theatre festival organised by the Department of Culture, with a week of stage performances at the Cultural Palace."
+   }
+  }
+ ]
+}

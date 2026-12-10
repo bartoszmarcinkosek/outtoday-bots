@@ -1,0 +1,23 @@
+name: Inbox digest (skrót skrzynki OutToday)
+
+# Bartosz 9.12.2026 („2”): codzienny skrót nowych maili z outtodayapp.uae@gmail.com na adres z MAIL_TO.
+# Startuje z quality-daily.yml (Cloudflare, ok. 02:30 Dubaj) – raz na dobę. W logu tylko liczby (repo publiczne).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: inbox-digest
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python bot/inbox_digest.py

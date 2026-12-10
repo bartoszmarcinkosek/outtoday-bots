@@ -22,6 +22,9 @@ MAX_PLACES = int(os.environ.get("MAX_PLACES") or 200)
 CATS = {c for c in (os.environ.get("CATS") or "").split(",") if c}
 IGNORE_SKIP = os.environ.get("IGNORE_SKIP") == "1"
 NAME_RE = re.compile(os.environ.get("NAME_RE") or ".", re.I)
+# 9.12.2026 (Bartosz „tak”): PARTIAL=1 – gdy strona podaje godziny tylko dla części dni, pokazujemy to, co podaje pewnie
+# (tekst z dopiskiem „other days: check with the venue”); tabela godzin zostaje pusta, więc apka nie pokazuje „Open now / Closed”.
+PARTIAL = os.environ.get("PARTIAL") == "1"
 SKIP = os.path.join(ROOT, "audit/hours_skip.txt")
 TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
 URL, KEY = os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip()
@@ -45,6 +48,12 @@ Reply with JSON only:
 "hours_text": "<short English, e.g. 'Daily 10:00–22:00' or 'Sat–Thu 9:00–18:00, Fri 14:00–18:00'>",
 "days": {{"Sun": [["HH:MM","HH:MM"]], "Mon": [...], ...}} (24h; omit closed days; midnight close = "24:00"; after-midnight close like ["18:00","01:00"]; open 24 h = [["00:00","24:00"]] every day),
 "reason": "<why not found, max 12 words>"}}"""
+if PARTIAL:
+    RULES += """
+PARTIAL HOURS: if the official source clearly states regular hours for SOME days of the week and says nothing about the other days,
+answer found=true with "partial": true, list only the stated days in "days", and write hours_text for those days followed by
+" · other days: check with the venue" (e.g. "Sat–Thu 8:00–20:00 · other days: check with the venue"). Never fill in the missing days.
+Calendar-only hours, show times, booking-only and closed places are still found=false."""
 
 
 def sb(table, params):
@@ -132,7 +141,11 @@ def main():
             skipped.append(f"{p['id']} | {p['name']} | bot: {why} | {TODAY}")
             print(f"HF|SKIP|{p['name'][:50]}|{why}")
             continue
-        upd.append({"id": p["id"], "set": {"hours_text": str(x["hours_text"])[:160], "hours": hours}})
+        part = bool(x.get("partial")) or len(hours) < 7 and "other days" in str(x.get("hours_text")).lower()
+        if part and not PARTIAL:
+            skipped.append(f"{p['id']} | {p['name']} | bot: partial week only | {TODAY}")
+            continue
+        upd.append({"id": p["id"], "set": {"hours_text": str(x["hours_text"])[:160], "hours": {} if part else hours}})
         print(f"HF|SET|{p['name'][:50]}|{x['hours_text']}|{host}|„{str(x.get('quote'))[:90]}”")
     if skipped:
         with open(SKIP, "a", encoding="utf-8") as f:

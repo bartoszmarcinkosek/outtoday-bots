@@ -1,0 +1,101 @@
+{
+ "note": "10.12 03:07 (część F1): pinezki z OpenStreetMap – konkretny obiekt o tej samej nazwie w tym samym mieście (Raffles Dubai, Khorfakkan Amphitheatre, stadion Ittihad Kalba, Hotel Indigo Dubai Downtown, Rove City Walk, Green Mubazzarah, Fairmont Dubai, Al Bahar Hotel & Resort, The Club Abu Dhabi).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "18f6bf53-c3ed-4043-9c1a-be7db8fd8e9f",
+   "set": {
+    "lat": 25.227929,
+    "lng": 55.32048
+   }
+  },
+  {
+   "table": "events",
+   "id": "1cb525c6-56b8-470f-a11b-42429e26eb72",
+   "set": {
+    "lat": 25.227929,
+    "lng": 55.32048
+   }
+  },
+  {
+   "table": "deals",
+   "id": "04211d52-fa68-4025-909d-5a2cb51683cf",
+   "set": {
+    "lat": 25.227929,
+    "lng": 55.32048
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b41df58-a360-4f90-becf-89c630b51276",
+   "set": {
+    "lat": 25.368008,
+    "lng": 56.347328
+   }
+  },
+  {
+   "table": "events",
+   "id": "3b3b2703-038d-49dd-9e19-97e59dd020a8",
+   "set": {
+    "lat": 25.368008,
+    "lng": 56.347328
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddb833af-b6c9-42bf-99b0-83ac0cdb0c1c",
+   "set": {
+    "lat": 25.060085,
+    "lng": 56.346801
+   }
+  },
+  {
+   "table": "events",
+   "id": "b9938c3b-0c1b-40ba-95f5-fc55b68f5e1a",
+   "set": {
+    "lat": 25.192697,
+    "lng": 55.286769
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ce89c95-6216-4280-81b5-7e25edfa81ee",
+   "set": {
+    "lat": 25.205443,
+    "lng": 55.268003
+   }
+  },
+  {
+   "table": "events",
+   "id": "b3800fe1-7f32-40f4-81a9-21bd6874a729",
+   "set": {
+    "lat": 24.102534,
+    "lng": 55.750418
+   }
+  },
+  {
+   "table": "events",
+   "id": "a8b3e2ac-0f44-4257-b8e6-f8dbea70ed61",
+   "set": {
+    "lat": 25.226504,
+    "lng": 55.284151
+   }
+  },
+  {
+   "table": "events",
+   "id": "89d693a4-bfb8-4cdb-b8f6-8b849005f8a3",
+   "set": {
+    "lat": 25.129761,
+    "lng": 56.35691
+   }
+  },
+  {
+   "table": "events",
+   "id": "eae9260b-30e5-4f88-91ee-f2985c5f5e08",
+   "set": {
+    "lat": 24.513937,
+    "lng": 54.390149
+   }
+  }
+ ]
+}

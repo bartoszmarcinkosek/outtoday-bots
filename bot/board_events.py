@@ -32,21 +32,22 @@ TOOL = {"name": "event", "description": "Card for an event in an app about going
         "venue": {"type": "string", "description": "Venue name as on the page."},
         "city": {"type": "string", "enum": CITIES},
         "price_min_aed": {"type": ["number", "null"], "description": "Lowest ticket price in AED if stated."},
-        "description": {"type": "string", "description": "1–2 sentences, max 260 characters, plain English, your OWN words: who performs or what happens. No prices, no dates, no hype, never mention tickets, the page or the website."},
+        "description": {"type": "string", "description": "1–2 sentences, max 260 characters, plain English, your OWN words: who performs or what happens. No prices, no dates, no hype, never mention tickets, the page or the website. Aim for two sentences (90–260 characters) when the page gives enough facts: what happens, who performs or what is included, what is specific about it (line-up, programme, format). If the page gives too few facts, write one sentence – never pad with generic phrases."},
         "kid_friendly": {"type": "boolean"}},
     "required": ["keep", "title", "category", "start_date", "venue", "city", "description", "kid_friendly"]}}
 
 
-SELLER = {"platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster"}
+SELLER = {"dubaiopera.com": "Dubai Opera", "platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster", "feverup": "Fever"}
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--file", default="audit/coverage_missing.txt", help="lista braków (10.12.2026: np. audit/opera_missing.txt – tylko Dubai Opera)")
     a = ap.parse_args()
     todo = []
-    for l in open(os.path.join(ROOT, "audit", "coverage_missing.txt"), encoding="utf-8"):
+    for l in open(os.path.join(ROOT, a.file), encoding="utf-8"):
         p = [x.strip() for x in l.split("|")]
         if len(p) >= 4 and p[0] == "event" and p[3].startswith("http"):
             todo.append({"city": p[1], "name": p[2], "url": p[3]})

@@ -1,0 +1,1109 @@
+{
+ "note": "10.12.2026: pinezki z Google Maps (Places API) \u2013 nazwa miejsca sprawdzona r\u0119cznie",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1",
+   "set": {
+    "lat": 25.019404,
+    "lng": 56.349031
+   }
+  },
+  {
+   "table": "places",
+   "id": "eff8e443-d6e5-4502-8890-31ed829a6248",
+   "set": {
+    "lat": 23.733973,
+    "lng": 53.980629
+   }
+  },
+  {
+   "table": "places",
+   "id": "e3517d5c-8215-4490-9fc7-73d9984dc83d",
+   "set": {
+    "lat": 24.815346,
+    "lng": 56.159677
+   }
+  },
+  {
+   "table": "places",
+   "id": "e10437ec-7d18-4ab5-9eae-abf201b41e2b",
+   "set": {
+    "lat": 24.890581,
+    "lng": 55.768105
+   }
+  },
+  {
+   "table": "places",
+   "id": "cc900674-70b0-471f-a795-16487ce64709",
+   "set": {
+    "lat": 25.248309,
+    "lng": 55.925807
+   }
+  },
+  {
+   "table": "places",
+   "id": "c5cf693f-84c1-4c5b-b49f-0c7406713381",
+   "set": {
+    "lat": 24.87649,
+    "lng": 55.577132
+   }
+  },
+  {
+   "table": "places",
+   "id": "ad82cf62-be40-4b97-89aa-686e023ffc7a",
+   "set": {
+    "lat": 25.383386,
+    "lng": 56.359869
+   }
+  },
+  {
+   "table": "places",
+   "id": "a7340182-7b47-4a5a-8fe2-2a318dc53d6e",
+   "set": {
+    "lat": 24.819272,
+    "lng": 56.099235
+   }
+  },
+  {
+   "table": "places",
+   "id": "a096643f-552a-4118-8121-df117e7232b8",
+   "set": {
+    "lat": 25.155404,
+    "lng": 55.323372
+   }
+  },
+  {
+   "table": "places",
+   "id": "803e077f-381c-41c7-ac44-72872369fa8c",
+   "set": {
+    "lat": 24.487796,
+    "lng": 54.39967
+   }
+  },
+  {
+   "table": "places",
+   "id": "74af1429-501a-4f73-af65-0497c55c6df7",
+   "set": {
+    "lat": 24.469406,
+    "lng": 54.346665
+   }
+  },
+  {
+   "table": "places",
+   "id": "6cbc99d5-6655-431b-9376-124826d5528e",
+   "set": {
+    "lat": 25.086792,
+    "lng": 56.358881
+   }
+  },
+  {
+   "table": "places",
+   "id": "6c46cf95-a9a4-428a-a360-4e711d731b86",
+   "set": {
+    "lat": 24.486695,
+    "lng": 54.609371
+   }
+  },
+  {
+   "table": "places",
+   "id": "66abb49d-fe05-45e5-a392-a3b162b37810",
+   "set": {
+    "lat": 24.260572,
+    "lng": 55.748417
+   }
+  },
+  {
+   "table": "places",
+   "id": "669abeb1-02b9-4e8a-bd14-31374f125189",
+   "set": {
+    "lat": 24.815825,
+    "lng": 56.092984
+   }
+  },
+  {
+   "table": "places",
+   "id": "623aa9d3-d53d-44f0-a8bf-19738a73ad1a",
+   "set": {
+    "lat": 24.043607,
+    "lng": 55.836824
+   }
+  },
+  {
+   "table": "places",
+   "id": "5ab4df62-dafc-48f9-9f61-7ed6a30e7387",
+   "set": {
+    "lat": 25.199285,
+    "lng": 55.247412
+   }
+  },
+  {
+   "table": "places",
+   "id": "583ed38a-acdf-4b44-81cf-e281e52f7c41",
+   "set": {
+    "lat": 25.17951,
+    "lng": 55.242207
+   }
+  },
+  {
+   "table": "places",
+   "id": "393cd622-5465-482a-851f-5d347cba5bc2",
+   "set": {
+    "lat": 25.943675,
+    "lng": 56.14243
+   }
+  },
+  {
+   "table": "places",
+   "id": "36de4b7e-8ae2-4208-8178-9dc9a1198a59",
+   "set": {
+    "lat": 25.348034,
+    "lng": 56.365696
+   }
+  },
+  {
+   "table": "places",
+   "id": "144270c5-7967-4861-a46f-fa475c80d4d5",
+   "set": {
+    "lat": 25.143403,
+    "lng": 55.222381
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa97a56e-b274-41bb-b80a-d3fc80595f11",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa51a34c-2707-4dea-8f47-a68606bb8729",
+   "set": {
+    "lat": 25.188814,
+    "lng": 55.38412
+   }
+  },
+  {
+   "table": "events",
+   "id": "e0ed8f9f-1026-4f6e-856a-2ac843376aec",
+   "set": {
+    "lat": 25.114016,
+    "lng": 55.140207
+   }
+  },
+  {
+   "table": "events",
+   "id": "d69315f1-a896-429d-9cbb-25f1d718501b",
+   "set": {
+    "lat": 25.269321,
+    "lng": 55.316925
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3fee161-8434-4c34-87b6-c8d8773e5f5e",
+   "set": {
+    "lat": 25.159704,
+    "lng": 55.302214
+   }
+  },
+  {
+   "table": "events",
+   "id": "c77f6a98-d03d-4c62-bfe8-ae045cd43f62",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "02364afe-f92e-441f-b6a1-78ee4fdd78b7",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "c260c895-4398-4f1d-9bc1-a2a9c5b7f26e",
+   "set": {
+    "lat": 25.074842,
+    "lng": 55.129436
+   }
+  },
+  {
+   "table": "events",
+   "id": "bead78b6-e0b6-455c-8edc-a43d848e8525",
+   "set": {
+    "lat": 24.987383,
+    "lng": 55.021921
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7dd2f84-befd-4b24-b392-5a33368bf5d2",
+   "set": {
+    "lat": 24.47196,
+    "lng": 54.337492
+   }
+  },
+  {
+   "table": "events",
+   "id": "93af7039-bae6-4182-bede-a507bd4f232f",
+   "set": {
+    "lat": 24.47196,
+    "lng": 54.337492
+   }
+  },
+  {
+   "table": "events",
+   "id": "a974bf88-f9b3-49b2-bebf-117d58fb3efd",
+   "set": {
+    "lat": 25.05486,
+    "lng": 55.204994
+   }
+  },
+  {
+   "table": "events",
+   "id": "a64a0f8c-a8c7-4aab-92e4-de4cfc8c3db4",
+   "set": {
+    "lat": 25.106977,
+    "lng": 55.145673
+   }
+  },
+  {
+   "table": "events",
+   "id": "a1d26526-6bef-4c20-9162-68fb069f06cc",
+   "set": {
+    "lat": 25.129801,
+    "lng": 55.116342
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8af23f-4f14-4f15-a86a-1e79a7e9d553",
+   "set": {
+    "lat": 25.19365,
+    "lng": 55.281425
+   }
+  },
+  {
+   "table": "events",
+   "id": "88ee778f-d0b1-4a8a-a2a8-265b84bd37a9",
+   "set": {
+    "lat": 25.202608,
+    "lng": 55.276025
+   }
+  },
+  {
+   "table": "events",
+   "id": "8722d3fd-bd3b-4bee-bea3-94495f8bcd82",
+   "set": {
+    "lat": 25.130438,
+    "lng": 55.117188
+   }
+  },
+  {
+   "table": "events",
+   "id": "19a84245-1376-428b-8566-3a0a0269e1bd",
+   "set": {
+    "lat": 25.130438,
+    "lng": 55.117188
+   }
+  },
+  {
+   "table": "events",
+   "id": "83f55b78-bc50-4392-a0bb-6d47c65e0015",
+   "set": {
+    "lat": 24.426313,
+    "lng": 54.334062
+   }
+  },
+  {
+   "table": "events",
+   "id": "83d6c337-f2b7-4a05-9732-14a2aa1d052a",
+   "set": {
+    "lat": 25.130092,
+    "lng": 55.151961
+   }
+  },
+  {
+   "table": "events",
+   "id": "79e59ab7-f29c-4e01-8a10-52b2d449f02c",
+   "set": {
+    "lat": 25.088646,
+    "lng": 55.143837
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a20c886-28d3-48d6-8091-2a3dfee8f3c1",
+   "set": {
+    "lat": 25.690117,
+    "lng": 55.775652
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d1590dc-fa4b-4cd3-96bf-652763fc8d97",
+   "set": {
+    "lat": 24.533337,
+    "lng": 54.416761
+   }
+  },
+  {
+   "table": "events",
+   "id": "3b19e934-ea04-4496-844c-372d27adba7f",
+   "set": {
+    "lat": 25.075596,
+    "lng": 55.146065
+   }
+  },
+  {
+   "table": "events",
+   "id": "2393cb40-3555-4851-8e1e-153c4b5668e5",
+   "set": {
+    "lat": 25.346478,
+    "lng": 56.361879
+   }
+  },
+  {
+   "table": "events",
+   "id": "05507ec2-5cec-44d4-90f9-3fbc3498bfb9",
+   "set": {
+    "lat": 25.141842,
+    "lng": 55.225598
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f3a62b3f-f1ae-428c-aed3-88770c217227",
+   "set": {
+    "lat": 25.159704,
+    "lng": 55.302214
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ed7b7f41-58fb-4423-80fa-3b9381ad16a6",
+   "set": {
+    "lat": 25.159704,
+    "lng": 55.302214
+   }
+  },
+  {
+   "table": "deals",
+   "id": "60c556dd-65b9-46ab-b1a5-9b5829db087a",
+   "set": {
+    "lat": 25.159704,
+    "lng": 55.302214
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f348f938-7e90-442d-bf6f-2e8a6ec58ef2",
+   "set": {
+    "lat": 25.182777,
+    "lng": 55.27432
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e3ace58c-26d7-49bb-95c9-f83eb965fa2a",
+   "set": {
+    "lat": 25.193436,
+    "lng": 55.265438
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0954a724-d066-4a1a-b1dd-a7c797852ecb",
+   "set": {
+    "lat": 25.193436,
+    "lng": 55.265438
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e2820fd5-f6bd-4ecb-a037-bf0c854a0725",
+   "set": {
+    "lat": 25.081124,
+    "lng": 55.122661
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dd22361a-0264-4eef-b649-a21d08d413a6",
+   "set": {
+    "lat": 25.081124,
+    "lng": 55.122661
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9e286afb-5ea0-41c5-9360-a77928bf3b3a",
+   "set": {
+    "lat": 25.081124,
+    "lng": 55.122661
+   }
+  },
+  {
+   "table": "deals",
+   "id": "531cdbea-64a7-4668-8bc7-11123cfd88c3",
+   "set": {
+    "lat": 25.081124,
+    "lng": 55.122661
+   }
+  },
+  {
+   "table": "deals",
+   "id": "bfc991e0-ab23-4e3c-ad46-d18b626fece4",
+   "set": {
+    "lat": 25.193438,
+    "lng": 55.265437
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b22c01e2-f5c1-4f74-acef-84d0eb2a7809",
+   "set": {
+    "lat": 25.101247,
+    "lng": 55.177683
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ad3bcc3e-eb31-47c8-a84d-00d424042d13",
+   "set": {
+    "lat": 25.101247,
+    "lng": 55.177683
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ad211c9d-1b0f-4933-b68d-93ae1087c30a",
+   "set": {
+    "lat": 25.19365,
+    "lng": 55.281425
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ac2649ae-50ae-45a7-b90d-268198854411",
+   "set": {
+    "lat": 24.366111,
+    "lng": 52.594528
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ab92705e-f80d-4ae6-aa70-a401530a5b75",
+   "set": {
+    "lat": 25.178149,
+    "lng": 55.268213
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a7e8bc1a-f8f8-4e8c-b4ed-23071cc6bf50",
+   "set": {
+    "lat": 24.50264,
+    "lng": 54.387699
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a4abddb7-c79d-4e61-9706-0b7032c1054e",
+   "set": {
+    "lat": 24.873472,
+    "lng": 54.832777
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2c0c8888-5470-43c2-9a41-e1843eb8178a",
+   "set": {
+    "lat": 24.873472,
+    "lng": 54.832777
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a2b6f881-9b5b-47c0-af17-5ecc3b05e9e4",
+   "set": {
+    "lat": 25.129801,
+    "lng": 55.116342
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3420e7c7-d020-4926-bc1f-f2f2ad9ffced",
+   "set": {
+    "lat": 25.129801,
+    "lng": 55.116342
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9c90e3f7-b694-4029-9b93-fc1a36bc212e",
+   "set": {
+    "lat": 25.069277,
+    "lng": 55.128559
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1ad5efb0-f41b-4ce0-972c-db7f24bbb7a4",
+   "set": {
+    "lat": 25.069277,
+    "lng": 55.128559
+   }
+  },
+  {
+   "table": "deals",
+   "id": "98f5b820-f42a-4c1a-bc0d-27065920b3fa",
+   "set": {
+    "lat": 25.259272,
+    "lng": 55.319293
+   }
+  },
+  {
+   "table": "deals",
+   "id": "93c72c71-6f63-4d7b-9506-79209f73afcb",
+   "set": {
+    "lat": 25.202608,
+    "lng": 55.276025
+   }
+  },
+  {
+   "table": "deals",
+   "id": "87f78776-fa49-4b1e-88b4-3b486c4d16a1",
+   "set": {
+    "lat": 25.124583,
+    "lng": 55.15419
+   }
+  },
+  {
+   "table": "deals",
+   "id": "681d4b04-729a-4805-81ac-b8145a914c50",
+   "set": {
+    "lat": 25.041519,
+    "lng": 55.114814
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5f68c66a-9bba-4f6f-90bc-52dd1588ee1a",
+   "set": {
+    "lat": 24.983575,
+    "lng": 55.392834
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5af33c96-6ee5-4733-b85b-8eea21c482ee",
+   "set": {
+    "lat": 25.107142,
+    "lng": 55.240698
+   }
+  },
+  {
+   "table": "deals",
+   "id": "574f0e36-1561-45e5-a9a9-3f9b87af8935",
+   "set": {
+    "lat": 25.107142,
+    "lng": 55.240698
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2c282bb1-54d7-4137-8a83-88eb94aa227b",
+   "set": {
+    "lat": 25.107142,
+    "lng": 55.240698
+   }
+  },
+  {
+   "table": "deals",
+   "id": "51e4c34a-f608-454e-8149-73035e02f425",
+   "set": {
+    "lat": 25.09897,
+    "lng": 55.1543
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4ef9d434-13e9-454c-a639-356c15b7b6ea",
+   "set": {
+    "lat": 25.097111,
+    "lng": 55.143631
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4d55a517-b4e7-489d-bcbc-f71ac001bf49",
+   "set": {
+    "lat": 25.02125,
+    "lng": 55.200211
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4d429a6c-4b80-47ea-af24-c4b42f42c85c",
+   "set": {
+    "lat": 25.081815,
+    "lng": 55.120721
+   }
+  },
+  {
+   "table": "deals",
+   "id": "430761ee-b047-4ad3-a06c-6fbc928731ab",
+   "set": {
+    "lat": 25.107437,
+    "lng": 55.240922
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2e9ac5c7-46ac-4b72-8bf9-527b32aa6c84",
+   "set": {
+    "lat": 24.417846,
+    "lng": 54.439985
+   }
+  },
+  {
+   "table": "places",
+   "id": "e0361c55-e921-43a6-bd4c-84fbf6cf94db",
+   "set": {
+    "lat": 25.08066,
+    "lng": 56.359187
+   }
+  },
+  {
+   "table": "places",
+   "id": "d3fd47bd-bc6e-4816-a12f-e6deb4b45adf",
+   "set": {
+    "lat": 25.280373,
+    "lng": 55.694354
+   }
+  },
+  {
+   "table": "places",
+   "id": "2e0964f3-fec8-4f98-9077-5e34ed6d0954",
+   "set": {
+    "lat": 25.341506,
+    "lng": 56.359053
+   }
+  },
+  {
+   "table": "events",
+   "id": "6cea6cbb-1a5d-4393-946c-b79f324d7f8a",
+   "set": {
+    "lat": 25.2536,
+    "lng": 55.523206
+   }
+  },
+  {
+   "table": "deals",
+   "id": "803f80e6-e496-466a-81de-8f1ed34b61d0",
+   "set": {
+    "lat": 25.189185,
+    "lng": 55.413041
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2c6c7095-f62a-47d9-9248-75a0ae067f18",
+   "set": {
+    "lat": 25.085315,
+    "lng": 55.159838
+   }
+  },
+  {
+   "table": "places",
+   "id": "ebc59fe1-7104-4bb3-9173-c4bb9342d93b",
+   "set": {
+    "lat": 22.975006,
+    "lng": 53.785438
+   }
+  },
+  {
+   "table": "places",
+   "id": "97c7a335-709d-4f01-88ff-365f71a73391",
+   "set": {
+    "lat": 25.360764,
+    "lng": 56.32381
+   }
+  },
+  {
+   "table": "places",
+   "id": "8b7319d3-e7ca-4f65-9536-9634d7d82d22",
+   "set": {
+    "lat": 24.786665,
+    "lng": 56.113998
+   }
+  },
+  {
+   "table": "places",
+   "id": "82b036c6-5506-4f9f-b2ed-e6baf924e722",
+   "set": {
+    "lat": 25.346786,
+    "lng": 56.360682
+   }
+  },
+  {
+   "table": "places",
+   "id": "781d3018-ceec-4c87-aec4-954c7d8667b7",
+   "set": {
+    "lat": 25.411636,
+    "lng": 56.168827
+   }
+  },
+  {
+   "table": "places",
+   "id": "6fbdb921-fe34-461e-844c-313b470b6454",
+   "set": {
+    "lat": 25.367922,
+    "lng": 56.347398
+   }
+  },
+  {
+   "table": "places",
+   "id": "64a7dfc3-7295-4325-95f9-02a4d049063f",
+   "set": {
+    "lat": 24.988299,
+    "lng": 56.29939
+   }
+  },
+  {
+   "table": "places",
+   "id": "414493c8-c73f-4b93-90d2-4a5a7c930b9d",
+   "set": {
+    "lat": 24.260149,
+    "lng": 55.74909
+   }
+  },
+  {
+   "table": "places",
+   "id": "3428afed-2a9a-481b-9066-f5db2b17b20c",
+   "set": {
+    "lat": 24.817877,
+    "lng": 56.100946
+   }
+  },
+  {
+   "table": "places",
+   "id": "10830757-a6bb-46f9-bbac-b5d1c47a5256",
+   "set": {
+    "lat": 25.080693,
+    "lng": 56.357903
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fa4c672-df0d-4d16-b2d9-ca0fb4908c35",
+   "set": {
+    "lat": 25.148329,
+    "lng": 55.194509
+   }
+  },
+  {
+   "table": "places",
+   "id": "d4d158f4-d419-4c4c-864c-5353315755cc",
+   "set": {
+    "lat": 25.541496,
+    "lng": 55.533963
+   }
+  },
+  {
+   "table": "places",
+   "id": "c4836da2-6f98-4bfc-a40b-8ab2bded7b15",
+   "set": {
+    "lat": 25.777839,
+    "lng": 55.938844
+   }
+  },
+  {
+   "table": "places",
+   "id": "c32141ca-273a-41d5-986b-894f9da02e18",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "events",
+   "id": "18eedfd2-442c-4824-a7db-5f9916b651da",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b894ef47-12f1-46b4-85c2-a0cb3a321896",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "deals",
+   "id": "424dccfa-eb5a-44c7-9c84-faccf420dd6c",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2f8cb370-5f79-4b48-b18d-a3f656653988",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "places",
+   "id": "a253a6b7-d3d1-435d-8109-ba41d32b34b6",
+   "set": {
+    "lat": 24.819618,
+    "lng": 56.09777
+   }
+  },
+  {
+   "table": "places",
+   "id": "854b43dc-4779-4b74-b3bc-a8ffae3da5e6",
+   "set": {
+    "lat": 25.347997,
+    "lng": 56.309256
+   }
+  },
+  {
+   "table": "places",
+   "id": "7616215a-5a76-4a4e-b44f-8dad4d63fa0b",
+   "set": {
+    "lat": 25.352975,
+    "lng": 56.377877
+   }
+  },
+  {
+   "table": "events",
+   "id": "b20942f1-31a8-4bb1-9be8-55f956003ebd",
+   "set": {
+    "lat": 24.421213,
+    "lng": 54.488655
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a7e59ef-6816-4434-9e2b-732fb3a3e833",
+   "set": {
+    "lat": 24.421213,
+    "lng": 54.488655
+   }
+  },
+  {
+   "table": "events",
+   "id": "913e3d94-9c46-47b0-8b10-2af2307e9fac",
+   "set": {
+    "lat": 24.817877,
+    "lng": 56.100946
+   }
+  },
+  {
+   "table": "events",
+   "id": "18d452fa-4fbe-46c2-8a2a-52a7c4e45b4a",
+   "set": {
+    "lat": 25.142631,
+    "lng": 55.225139
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6386e8e7-814c-428b-9809-1712fb9a5d89",
+   "set": {
+    "lat": 25.245964,
+    "lng": 55.255372
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff",
+   "set": {
+    "lat": 25.245964,
+    "lng": 55.255372
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3a07322e-04f1-41bc-99c4-20e7e0b30b3d",
+   "set": {
+    "lat": 25.120441,
+    "lng": 55.110753
+   }
+  },
+  {
+   "table": "deals",
+   "id": "20577246-c436-46b9-8f55-6df7eda5831a",
+   "set": {
+    "lat": 25.120441,
+    "lng": 55.110753
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0860f2fa-b7d2-44ed-bf71-3fcd22e982d9",
+   "set": {
+    "lat": 25.120441,
+    "lng": 55.110753
+   }
+  },
+  {
+   "table": "places",
+   "id": "ebaadc2b-8b47-401b-b96f-c674de35b67f",
+   "set": {
+    "lat": 25.346478,
+    "lng": 56.361879
+   }
+  },
+  {
+   "table": "places",
+   "id": "6165dfd1-2db2-4166-b984-41df957d1bf1",
+   "set": {
+    "lat": 24.4788,
+    "lng": 54.347372
+   }
+  },
+  {
+   "table": "events",
+   "id": "81dc7dd4-1211-4c06-9527-431248fb665a",
+   "set": {
+    "lat": 24.439363,
+    "lng": 54.619897
+   }
+  },
+  {
+   "table": "events",
+   "id": "6f982c20-0d3d-4ea0-8a03-cba0273469f3",
+   "set": {
+    "lat": 24.228841,
+    "lng": 55.74362
+   }
+  },
+  {
+   "table": "places",
+   "id": "99972871-4bf2-4a94-b5c7-1c5a7781da7f",
+   "set": {
+    "lat": 25.325244,
+    "lng": 55.385238
+   }
+  },
+  {
+   "table": "places",
+   "id": "50c2996a-229b-4858-a5b9-0efc3cd7fe0d",
+   "set": {
+    "lat": 24.817295,
+    "lng": 56.092428
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb451528-75ed-4312-98d6-058dee9af117",
+   "set": {
+    "lat": 25.020571,
+    "lng": 55.199876
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f31bd7ab-2c33-40be-a9e3-8230e982be2e",
+   "set": {
+    "lat": 25.769181,
+    "lng": 55.938314
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f1494ffe-a5a8-4827-afe6-b67a4fa5373a",
+   "set": {
+    "lat": 25.769184,
+    "lng": 55.938551
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dfb9e5c0-01c8-478c-bdd0-60100741b3d0",
+   "set": {
+    "lat": 25.117772,
+    "lng": 55.110166
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6d667bf4-1bcd-48f3-bf08-288ebe389f70",
+   "set": {
+    "lat": 25.769184,
+    "lng": 55.938551
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5df48abe-a77a-4c52-8cb1-8504e13aff36",
+   "set": {
+    "lat": 25.769181,
+    "lng": 55.938314
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5c308c54-2bdb-4359-874f-8c3ebb177b13",
+   "set": {
+    "lat": 25.134151,
+    "lng": 55.186013
+   }
+  },
+  {
+   "table": "deals",
+   "id": "29175c15-e8d0-4d52-849b-03111cc3a1d8",
+   "set": {
+    "lat": 25.769181,
+    "lng": 55.938314
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1582501d-4016-492b-9503-397e63939f5e",
+   "set": {
+    "lat": 25.769181,
+    "lng": 55.938314
+   }
+  },
+  {
+   "table": "deals",
+   "id": "07e8be30-8d90-4346-a725-cecc7a8f6862",
+   "set": {
+    "lat": 25.226121,
+    "lng": 55.256325
+   }
+  }
+ ]
+}

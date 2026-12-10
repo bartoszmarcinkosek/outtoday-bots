@@ -1,0 +1,19 @@
+{
+ "note": "9.12: po pierwszym przebiegu nowych stron What's on – zdjęte 2 karty, które nie są wydarzeniami: karnet basenowy (jest już jako oferta) i zajęcia tylko dla członków klubu.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "7368f531-6f58-4f1b-96a2-7d3b3287226d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c163ed04-fc4b-4ef3-906b-6efa82938562",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

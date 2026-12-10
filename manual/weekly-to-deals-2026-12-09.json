@@ -1,0 +1,133 @@
+{
+ "note": "9.12 (Bartosz „4 ok”): cotygodniowe brunche i ladies' day/night zapisane jako wydarzenia trwające miesiące pokazywały się w apce codziennie. Przeniesione do ofert z dniem tygodnia (godziny i ceny z Platinumlist); Carnival Day zdjęty – ta sama sobota jest już ofertą „Saturday Brunch at Sheraton Jumeirah”.",
+ "deals": [
+  {
+   "title": "Deep South Social Brunch",
+   "deal_type": "brunch",
+   "venue": "FireLake Grill House, Radisson Blu Hotel Dubai Waterfront",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/deep-south-social-brunch-at-firelake-grill-house",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "12:30",
+   "end_time": "16:00",
+   "price_text": "From AED 110",
+   "details": "A Southern-themed Saturday brunch with BBQ and wood-fired stations, a seafood tower, and a live DJ and saxophonist. An after-brunch package (4–6 pm) is available as an add-on.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 9.12)"
+  },
+  {
+   "title": "Bisou Bisou Brunch",
+   "deal_type": "brunch",
+   "venue": "Bisou Bisou, FIVE LUXE JBR",
+   "area": "JBR",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/bisou-bisou-brunch",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:30",
+   "price_text": "From AED 350",
+   "details": "A Saturday afternoon brunch with a three-course South of France inspired menu, free-flowing drinks and live entertainment, with views of the sea and Ain Dubai.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 9.12)"
+  },
+  {
+   "title": "Ladies Day at Wet Cherry",
+   "deal_type": "ladies_night",
+   "venue": "Wet Cherry, FIVE LUXE JBR",
+   "area": "JBR",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/wet-cherry",
+   "days_of_week": [
+    3
+   ],
+   "start_time": "12:00",
+   "end_time": "17:00",
+   "price_text": "From AED 245",
+   "details": "A Wednesday ladies' day by the pools with DJs playing house and electro. Packages include bottomless drinks, a Mediterranean-Spanish lunch, pool access and a sun lounger, subject to availability.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 9.12)"
+  },
+  {
+   "title": "La Vita en Rose",
+   "deal_type": "brunch",
+   "venue": "African Queen, J1 Beach",
+   "area": "Jumeirah",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/la-vita-en-rose-at-african-queen",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "13:00",
+   "end_time": "17:00",
+   "price_text": "From AED 290",
+   "details": "A Riviera-style Sunday afternoon at African Queen on J1 Beach with live music and four hours of free-flowing rosé. 21+ only, booking required.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 9.12)"
+  },
+  {
+   "title": "Ladies Night with Live DJ",
+   "deal_type": "ladies_night",
+   "venue": "Hushh",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/ladies-night-every-friday-with-live-dj-by-hush",
+   "days_of_week": [
+    5
+   ],
+   "start_time": "20:30",
+   "end_time": "23:30",
+   "price_text": "Ladies: 3 drinks, 1 duckpin bowling game, AED 75 arcade credit",
+   "details": "A Friday ladies' night with a live DJ. Ladies get three drinks from a selected menu, a duckpin bowling game and arcade credit; gents get arcade game credit.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 9.12)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2bcec51b-c1a2-4f48-87f7-5b094198e2a2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fc9f9b34-8ffa-4299-9b28-3fb8ec4f7473",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb1fbc54-78c3-47b9-bde6-13df1521e2ac",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "49973b24-093a-4b25-b077-28a0b704f07c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b084a431-421d-405a-8604-0d28b78723a8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0bdde117-c5f6-4d36-a0d6-5af299821761",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

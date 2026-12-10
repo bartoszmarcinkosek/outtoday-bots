@@ -1,0 +1,123 @@
+{
+ "note": "10.12 (część H): cotygodniowe brunche/lunch zapisane jako wydarzenia na tygodnie – przeniesione do ofert z dniem tygodnia (dzień, godziny i ceny ze strony Platinumlist). Jazz to Havana, Joke Hub i Ppito's Spotlight to cotygodniowe występy – zostają wydarzeniami.",
+ "deals": [
+  {
+   "title": "After Dark Friday Brunch",
+   "deal_type": "brunch",
+   "venue": "Malibu Sky Lounge & Bar",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/after-dark-friday-brunch-at-malibu-sky-lounge",
+   "days_of_week": [
+    5
+   ],
+   "price_text": "Soft package AED 350; house package AED 525; premium Italian sparkling AED 699",
+   "details": "A Friday night brunch in a rooftop lounge 64 floors up, beside an infinity sky pool, with sushi and seafood, live cooking stations, desserts and live entertainment. For guests aged 21 and over; advance booking is recommended.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 10.12)"
+  },
+  {
+   "title": "Creekside Mediterranean Brunch",
+   "deal_type": "brunch",
+   "venue": "Skafos, Canopy by Hilton Dubai Al Seef",
+   "area": "Al Seef",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/creekside-mediterranean-brunch-at-skafos",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "price_text": "Adults from AED 249; 21+ package from AED 349; children 6–12 from AED 124.50",
+   "details": "A Saturday brunch on the deck by Dubai Creek with unlimited Mediterranean dishes, seafood and meat from live cooking stations, drinks according to the chosen package and a live DJ.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 10.12)"
+  },
+  {
+   "title": "Brunchtopia Family Brunch",
+   "deal_type": "brunch",
+   "venue": "Creek Kitchen, Marriott Marquis Dubai Creek",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/brunchtopia-family-brunch",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "price_text": "Adults from AED 245; 21+ package from AED 345; children 6–12 from AED 125",
+   "kid_friendly": true,
+   "details": "A Saturday family brunch with a buffet, live entertainment and activities for children, with soft, house or sparkling drinks packages. The kids' ticket for ages 6–12 includes brunch.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 10.12)"
+  },
+  {
+   "title": "Proper Sunday Roast",
+   "deal_type": "lunch",
+   "venue": "UBK – Urban Bar & Kitchen, Wyndham Residences The Palm",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/proper-sunday-roast-at-ubk",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "12:30",
+   "end_time": "16:30",
+   "price_text": "Chicken from AED 108; beef from AED 125; lamb from AED 138",
+   "details": "A Sunday roast with a choice of chicken, beef or lamb, served with roast potatoes, Yorkshire puddings and gravy, plus one complimentary glass of hops or grapes. For guests aged 21 and over.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 10.12)"
+  },
+  {
+   "title": "Nautiluna Seafood Night Brunch",
+   "deal_type": "brunch",
+   "venue": "Creek Kitchen, Marriott Marquis Dubai Creek",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/nautiluna-seafood-night-brunch",
+   "days_of_week": [
+    5
+   ],
+   "start_time": "18:30",
+   "end_time": "23:00",
+   "price_text": "Adults from AED 295; 21+ package from AED 395; children 6–12 from AED 125",
+   "details": "A Friday evening seafood buffet with live stations: freshly shucked oysters, lobster tails, prawns, poached salmon, grilled sea bass and baby octopus, with live entertainment and a choice of drinks packages.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 10.12)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "12dc8de8-7139-4929-b322-d29dede7a92c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "338df020-12be-441d-a923-387b59b39b13",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8ab97a4-ba4f-4a3c-933e-0c565ec66443",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ca410aad-fca6-4d85-b9ac-96b21ec0adbd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ec02ca8f-42a8-461c-9a22-8ad3d2eedc7d",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

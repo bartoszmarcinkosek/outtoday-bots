@@ -22,6 +22,9 @@ const DISABLED = new Set([
   'lm_p_hindi_lane-31', 'lm_p_spice_souk-31',
   // 7.12 Bartosz: zasada skromnego ubioru – odkryte ramiona/plecy, sukienki na ramiączkach
   'ladies_night-3', 'ladies_night-6', 'ladies_night-7', 'ladies_night-9', 'ladies_night-40', 'ladies_night-50', 'ladies_night-51', 'ladies_night-52',
+  // 8.12 przegląd słabych zdjęć (Bartosz: „obejrzyj porządnie”): tramwaj zamiast galerii, ucięty kadłub łodzi, plaża zamiast wioski
+  'lm_p_alserkal_avenue-3', 'lm_p_zayed_national_museum-2', 'lm_heritage_village_ad-3', 'lm_heritage_village_ad-6',
+  'lm_p_al_bateen_beach-2', 'lm_p_al_qasba-2', 'lm_p_masdar_park-1', 'lm_p_abra_creek-5', 'talk-50',  // prześwietlony zachód; krzywy kadr z krzesłami; puste niebo
   // 2.12 Julka: golf-1 (góry – w Dubaju ich nie ma), science-1 (widać dziecko)
   'golf-1', 'science-1',
   'motorsport-2',  // 3.12 Bartosz: prototyp wyścigowy (LMP) to nie F1
@@ -556,7 +559,7 @@ const RULES: [RegExp, string][] = [
   [/\b(and|in) conversation\b|\bconversation with\b/i, 'talk'],  // 2.12: rozmowa z artystką (Italian Cultural Institute) dostawała scenę opery
   [/comedy based on|based on the play/i, 'theatre'],
   [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
-  [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
+  [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
@@ -564,8 +567,8 @@ const RULES: [RegExp, string][] = [
   [/comic ?con\b/i, 'comiccon'],  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
-  [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
-  [/arabic music|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
+  [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha|b[aâ]oli)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
+  [/arabic music|samra\b|kuwaiti (music|songs?|night)|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
   [/rock republic|climbing|bouldering/i, 'active'],
   [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
   [/hunting (&|and) equestrian|hunting exhibition|adihex|aaihex/i, 'expo'],  // targi łowieckie, nie wyścigi konne
@@ -592,7 +595,7 @@ const RULES: [RegExp, string][] = [
   [/yoga|pilates|meditat(e|ion\b|ing)|breathwork|sound bath|sound healing/i, 'yoga'],
   [/bootcamp|hiit|workout|fitness|crossfit|strength training|circuit training|\bdeka\b|hyrox/i, 'fitness'],  // tester 5.12: DEKA STRONG dostawał kort tenisowy
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
-  [/football|soccer|super cup|\bfc\b|pro league|manchester city/i, 'football'],
+  [/football|soccer|super cup|\bfc\b|pro league|manchester city|arsenal/i, 'football'],  // tester A 9.12: Arsenal Fan Zone dostawał ring bokserski
   [/golf/i, 'golf'],
   [/badminton/i, 'badminton'],  // 1.12: ikonka do zdjęcia 458
   [/runway show|fashion show|catwalk/i, 'fashionshow'],  // 1.12: ikonka do zdjęcia 459
@@ -632,13 +635,13 @@ const RULES: [RegExp, string][] = [
   [/jury experience|murder mystery|immersive (theat|show)/i, 'theatre'],
   // chór (One Day Choir 'Unwritten') – nie zespół rockowy (tester A 27.11)
   [/\bcarols?\b|\b(choir|choral)\b[\s\S]*\b(xmas|christmas|festive)\b|christmas (concert|sing|choir)|festive (concert|choir)|season of wonder/i, 'carols'],
-  [/\bchoir\b|choral/i, 'choir'],  // chór bez świąt: własne zdjęcie albo ikonka
+  [/\bchoir\b|choral|madrigal/i, 'choir'],  // tester A 9.12: Madrigal Singers (chór) dostawał gitarzystę  // chór bez świąt: własne zdjęcie albo ikonka
   // Chinese New Year w parku to festiwal z lampionami, nie sylwester z fajerwerkami nad wieżowcami; obiad 1 stycznia to obiad (kontrola 28.11)
   [/chinese new year|lunar new year/i, 'festivals'],
   [/new year'?s day\b/i, 'dinner'],
   [/new year|\bnye\b|hogmanay/i, 'nye'],
   // świąteczny koncert / pokaz magii / warsztaty: rodzaj, nie choinka (przegląd 27.11)
-  [/\bmagic(ian)? show|magic phil|magic (and|&) illusion|illusionist/i, 'theatre'],  // Joe Labero (iluzjonista) dostawał wokalistę – tester A 2.12
+  [/\bmagic(ian)? show|magic phil|magic (and|&) illusion|illusionist|mentalist|mind[- ]?read/i, 'theatre'],  // tester A 9.12: mentalista (The Secret Letter) dostawał mężczyzn w galerii  // Joe Labero (iluzjonista) dostawał wokalistę – tester A 2.12
   [/\bmakers\b/i, 'workshop'],  // Little Christmas Makers (prace plastyczne) dostawał koło garncarskie (28.11)
   [/(christmas|xmas|festive)\b.*\bconcert\b/i, 'concert'],
   [/santa|christmas|xmas|\bnatale\b|\bno[eë]l\b/i, 'xmas'],  // brunch z Mikołajem → zdjęcie świąteczne (zgłoszenie 26.11)
@@ -710,7 +713,7 @@ const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_ki
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'italian-2': 'Dubai', 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
@@ -730,13 +733,25 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // tester B 10.12: Topgolf nocą z panoramą (golf-62) przy turnieju zawodowym (Hero Dubai Desert Classic) – drugi raz po Abu Dhabi Championship 9.12: reguła zamiast PHOTO_PICK
+  ['golf-62', /topgolf|driving range|\brange\b|after ?work|social|night|floodlit/i],
+  // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
+  ['brunch-62', /^(?![\s\S]*(after ?party|\bdj\b))/i],
+  // tester A 10.12: gala w sali balowej (nye-50) przy imprezie sylwestrowej na plaży wyspy (Maya NYE Beach Party); fajerwerki nad plażą (nye-4) przy gali w hotelu w mieście
+  ['nye-50', /^(?![\s\S]*(beach|island|yacht|boat))/i],
+  ['nye-4', /^(?![\s\S]*gala dinner)/i],
+  // tester A 10.12: gala z czerwonymi obrusami w sali balowej (xmas-73) przy kolacji na plaży (Cielo, Five Luxe JBR) i lunchu na dachu (Luchador)
+  ['xmas-73', /^(?![\s\S]*(beach|rooftop|terrace|seaside|\bpool|\bjbr\b|fiesta))/i],
+  // 9.12 przegląd: sushi z szampanem (brunch-5) przy brunchach w pubach i grillowniach – tylko brunch azjatycki / z owocami morza
+  ['brunch-5', /sushi|japan|asian|nikkei|seafood|oyster|surf|sanctum/i],
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
   // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
   ['sport-3', /tennis/i],
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
   ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
-  ['horse-1', /rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes/i],
+  // tester A 9.12: drugi wpis 'horse-1' niżej (nie polo) nadpisywał ten w Mapie – warunki połączone
+  ['horse-1', /^(?![\s\S]*\bpolo\b)[\s\S]*(rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes)/i],
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
   // tester B 5.12: kolarze (mężczyźni) przy Hudayriyat Women's Cycling; sprzedaż staroci w dzień przy RAK Night Market; hala targów książki przy klubie książki
   ['cycling-1', /^(?![\s\S]*\b(women'?s?|ladies|girls)\b)/i],
@@ -766,6 +781,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester 4.12: dinner-40 (stek, nocna panorama) dawało Filipino/Polynesian/Asian buffet, Wine and Cheese i grill w Fudżajrze; dinner-35 (Burj Al Arab w tle) przy Arabic Night w Al Barsha;
   // culture-6 (tancerze ludowi) przy sztuce teatralnej (This Room) i malajalamskim show (Alaypayuthey)
   ['dinner-40', /steak|tomahawk|wagyu|entrec|wellington|welly|ribeye|sirloin|\bgrill\b|grill house|chophouse|\bmeat/i],
+  // tester A 9.12: drugi wpis 'dinner-35' (kuchnia arabska) nadpisywał ten (okolice Burj Al Arab) – usunięty
   ['dinner-35', /burj al arab|madinat|umm suqeim|jumeirah beach hotel|jumeirah al naseem|al qasr|mina a.salam|marsa al arab|al sufouh/i],
   ['culture-6', /folk|folklore|heritage|traditional|harbiya|ayala|ayyala|dabke|eid al etihad|national day|cultural festival|emirati/i],
   ['dj-60', /beach|pool|day ?party|daytime|sunday|be beach|club \w* beach|cove|sunset/i],
@@ -830,13 +846,12 @@ const ONLY_IF = new Map<string, RegExp>([
   ['dinner-30', /seafood|calamari|fish|squid|fritto/i], ['dinner-31', /arab|leban|turkish|levant|manakish|manousheh|pide|mezze/i],
   ['desert-33', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-34', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['desert-35', /camp|safari|bedouin|bbq|dinner|overnight|glamping/i], ['dinner-32', /arab|leban|levant|falafel|mezze|syrian|middle east/i],
   ['happy_hour-30', /pool|beach|aperol|spritz|aperitivo|sunset|sundown/i],
-  ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-35', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
+  ['dinner-33', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['dinner-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['breakfast-34', /arab|leban|levant|emirati|turkish|shawarma|falafel|mezze|syrian|middle east|oriental|iftar|majlis|persian|moroccan|mixed grill|mangal/i], ['lunch-30', /soup|lentil|arab|leban|emirati|iftar|ramadan/i],
   // stek z czerwonym winem tylko tam, gdzie nie zapowiedziano innej kuchni; stolik przy księżycu nie dla lunchu/bufetu
   ['dinner-1', /^(?![\s\S]*(taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i], ['dinner-4', /^(?![\s\S]*(sultan|diwan|taco|pizza|ramen|thai|asian|filipino|sushi|bento|moules|mussel|dessert|schnitz|street food|greek|cheese|charcuterie|paella|ceviche|seafood|lobster|orient|indian|bhatia|arab|turkish|crab|vegan|vegetarian|pasta|italian|chinese|korean|japanese|mexican|curry|biryani|buffet))/i],
   ['dinner-9', /^(?![\s\S]*(lunch|buffet|brunch))/i],
   // dzienne zdjęcia brunchu nie dla brunchu nocnego / wieczornego
   ...['brunch-1', 'brunch-3', 'brunch-4', 'brunch-6', 'brunch-7', 'brunch-8', 'brunch-9'].map((n) => [n, /^(?![\s\S]*(night|evening|after dark))/i] as [string, RegExp]),
-  ['horse-1', /^(?![\s\S]*\bpolo\b)/i],  // wyścig konny nie dla klubu polo
   ['horse-80', /^(?![\s\S]*(race|racing|racecourse|derby|stakes|polo))/i],  // amazonka na pustyni nie dla dnia wyścigów (Al Ain Racecourse, tester A 1.12)
   ['nationalday-1', /^(?![\s\S]*(kids|children|family|morning|workshop|activities))/i],  // nocna flaga nie dla dziennych zajęć dla dzieci (mycaboodle, tester A 1.12)
   ['nye-2', /gala|dinner|degustation|brunch|party|feast|buffet|lounge|restaurant|hotel|resort/i],  // stół sylwestrowy nie dla publicznych fajerwerków (Manar Mall, tester A 1.12)
@@ -856,10 +871,14 @@ const ONLY_IF = new Map<string, RegExp>([
   // prawdziwe zdjęcia ogólne z 28.11 – tylko gdy pasują do treści (Biennale to nie dinozaury, wędrówka po wadi to nie rejs dhow)
   ['museums-81', /natural history|dinosaur|fossil/i],
   ['museums-80', /archaeolog|heritage|histor|artefact|artifact|ancient|antiquit/i],
-  ['daytrips-4', /musandam|khasab|dhow|boat|cruise|fjord/i],
+  // tester A 10.12: dhow pod klifami Musandam (daytrips-4) dawał każdy rejs w Dubaju (Unique Sailing Boat Cruises, Dubai Marina Dinner Cruise) – tylko Musandam/Dibba
+  ['daytrips-4', /musandam|khasab|fjord|dibba/i],
+  // tester A 10.12: górska droga przez wadi (daytrips-1) była ostatnią siatką dla ~30 wycieczek (jachty, helikopter, balon, kajak, zwiedzanie miast) – tylko góry/wadi
+  ['daytrips-1', /wadi|mountain|jebel|jabal|hatta|hajar|jais|off.?road|4x4|musical road|masfout|fossil rock/i],
   // pustynne safari 4x4 tylko przy safari/wydmach – wędrówka po wadi to nie dune bashing; boisko amatorskie tylko przy grze amatorskiej, nie przy meczu ligi (28.11)
   ['daytrips-61', /safari|dune|desert|4x4|off.?road/i],
-  ['daytrips-80', /safari|dune|desert|4x4|off.?road/i],
+  // tester A 10.12: daytrips-80 to skalista góra z turystami (wędrówka), nie safari na wydmach – dawał Evening Desert Safari, Premium Red Dunes, BBQ Dinner
+  ['daytrips-80', /mleiha|fossil rock|hik(e|ing)|trek|mountain|wadi|jebel|jabal/i],
   ['football-80', /amateur|social|casual|pick.?up|futsal|5.?a.?side|7.?a.?side|kick.?about|league night|beginners?/i],
   ['yoga-2', /beach|sunrise|sea\b|shore/i],
   // kryty basen spa nocą i basen wśród wydm – tylko gdy oferta jest o spa / pustynnym kurorcie (Al Maya, Hilton Yas dostawały spa, 28.11)
@@ -923,7 +942,9 @@ const ONLY_IF = new Map<string, RegExp>([
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
-  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar))/i] as [string, RegExp]),
+  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
+  // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
+  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -949,7 +970,7 @@ const MOUNTAIN_CITIES = new Set(['Fujairah', 'Ras Al Khaimah']);
 // tester A 28.11: śniadanie w łóżku z oknem na wieżowce (Anantara Mina RAK), koktajle z panoramą wieżowców (Bar du Port, RAK)
 // tester B 28.11: plaża z wieżowcami (day_pass-3) przy Vida Beach Resort Umm Al Quwain
 // 2.12 przegląd: fajerwerki nad wieżowcami (nye-1, nye-3) dostawały kolacje sylwestrowe w Fudżajrze, RAK, Ajmanie i UAQ
-const SKYLINE_FILES = new Set(['dinner-40', 'night_out-60', 'night_out-8', 'nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
+const SKYLINE_FILES = new Set(['nye-4', 'nye-40', 'dinner-40', 'night_out-60', 'night_out-8', 'nye-1', 'nye-3', 'ladies_night-6', 'parks-1', 'lunch-3', 'dinner-2', 'night_out-2', 'staycation-6', 'happy_hour-6', 'day_pass-3']);
 // Zdjęcia wyłączone (pliki zostają do decyzji właściciela): AI narysowało inny budynek niż prawdziwy
 // – Etihad Arena ma pofalowaną, poziomo żłobkowaną fasadę, a nie kopułę ani „czaszę” (zgłoszenie 27.11.2026)
 // przegląd 27.11 (Coca-Cola Arena-2 przywrócone: prawdziwa arena JEST okrągła z rombami – zdjęcie z Wikimedia); Opera ma kształt dhow, nie muszli;
@@ -961,9 +982,9 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
 const ALCOHOL_FILES = new Set(['pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_STRICT = new Set(['dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
+const SEA_STRICT = new Set(['happy_hour-61', 'happy_hour-2', 'yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
-const SEA_FILES = new Set(['italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
+const SEA_FILES = new Set(['happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -1014,6 +1035,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
     if (item.place?.is_indoor === false && INDOOR_KEYS.has(k)) return false;
   }
   const re = chosen ? undefined : ONLY_IF.get(n);  // chosen: plik wybrany ręcznie dla tego rodzaju miejsca (PLACE_TYPE)
+  // 8.12 przegląd: wystawy w galeriach Alserkal dostawały ulicę z markizami albo kawiarnię z lampkami – wystawa ma pokazywać galerię
+  if (n.startsWith('lm_p_alserkal_avenue') && item.kind === 'event' && !/market|food|cafe|café|restaurant|dinner|brunch|lunch|coffee|cinema|film|screening|music|concert|night/i.test(text)) return false;
   if (re && !re.test(text) && !(item.catKey === 'food' && (n === 'xmas-1' || n === 'xmas-2'))) return false;
   if (SKYLINE_FILES.has(n) && !TOWERS.has(item.city)) return false;
   if (MOUNTAIN_FILES.has(n) && !MOUNTAIN_CITIES.has(item.city) && !/khor ?fakkan|kalba|dibba|hatta|masfout|manama|hajar/i.test(text)) return false;
@@ -1194,7 +1217,7 @@ function pool(item: Item): number[] {
         : /champions league|\bp?fc\b|football/i.test(tt) && !/screening|fan ?zone|live at|bar\b/i.test(tt) ? 'football'
         : /tennis|abu dhabi open/i.test(tt) && !/padel/i.test(tt) ? 'tennis'
         : /\byoga\b/i.test(tt) ? 'yoga'
-        : /fight|boxing|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
+        : /fight|boxing(?! day)|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
     } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
@@ -1489,6 +1512,25 @@ const PLACE_ACTIVITY: [RegExp, string][] = [
 // 29.11 (Bartosz: „Wariant 2”): miejsce bez prawdziwego zdjęcia dostaje OGÓLNY obraz rodzaju miejsca (fort, muzeum, souk, oaza…),
 // wybrane pliki, które nie udają konkretnego budynku. Nazwy jeszcze niewygenerowane (kolejka Canvy) zadziałają same po imporcie.
 const PLACE_TYPE: [RegExp, string[]][] = [
+  // tester A 10.12: wycieczki z Platinumlist / Arabian Adventures (board_tours) bez reguły dostawały ostatnią siatkę 'daytrips' = górską drogę przez wadi
+  // (rejsy jachtem, helikopter, balon, kajak, farma wielbłądów, zwiedzanie miast). Rodzaj wycieczki z nazwy (kolejność ma znaczenie):
+  [/hot air balloon/i, ['balloon-1', 'balloon-20']],
+  [/helicopter|helidubai/i, ['lm_palm-32']],
+  [/camel farm|camelicious/i, ['camel-5', 'camel-31']],
+  [/desert e-?jet|jet ski in the desert/i, ['desert-31']],
+  [/^kayak in dubai the palm/i, ['watersports-2']],
+  [/yas island .*boat tour/i, ['speedboat-1']],
+  [/creek .*cruise|dhow cruise|pirate ship cruise/i, ['lm_creek-1', 'lm_p_abra_creek-32']],
+  [/yacht|sailing boat cruise|marina .*cruise|dinner cruise|sightseeing boat tour|fishing trip/i, ['lm_marina-34', 'lm_marina-30']],
+  [/al ain city tour/i, ['lm_p_al_ain_oasis-2']],
+  [/sharjah city tour|sightseeing bus tour in sharjah/i, ['lm_p_heart_of_sharjah-2']],
+  [/abu dhabi city tour|highlights of abu dhabi|hop on hop off tour of abu dhabi/i, ['lm_grand_mosque-14', 'lm_grand_mosque-18']],
+  [/story of dubai|dubai food tour|half day morning city tour/i, ['lm_al_fahidi-1', 'lm_creek-1']],
+  [/modern dubai city tour|dubai hop on hop off|dubai city tour/i, ['lm_burj_khalifa-34', 'lm_downtown-32']],
+  [/archaeological tour|valley of the caves/i, ['lm_p_mleiha_national_park-2', 'lm_p_mleiha_national_park-3']],
+  [/horse back riding desert hack/i, ['horseriding-1']],
+  [/overnight wildlife adventure/i, ['desert_reserve-60']],
+  [/big red adventure/i, ['desert-1', 'desert-30']],
   // 2.12 przegląd nowych miejsc (Julka: Yas, lista top-55) i miejsc z ikonką: ogólny obraz rodzaju miejsca
   [/^house of hype/i, ['immersive-2']],
   [/^peaksy/i, ['kids_indoor-1']],
@@ -1516,7 +1558,7 @@ const PLACE_TYPE: [RegExp, string[]][] = [
   [/pearls kingdom/i, ['waterpark-1']],
   // 1.12: obrazy w kolejce Canvy (pojawią się same po wygenerowaniu; do tego czasu ikonka)
   [/chaos karts/i, ['karting_indoor-1']],
-  [/aqua bounce/i, ['aquapark_sea-1']],
+  [/aqua bounce/i, ['watersports-2']],  // 8.12: aquapark_sea-1 ma w tle Dubai Marina, a Aqua Bounce jest w Adżmanie
   [/ajman stud/i, ['horse_stable-1']],
   [/funtastico|quest for adventure/i, ['kids_indoor-1']],
   [/al waraa lake|al hefaiyah lake/i, ['mountain_lake-1']],
@@ -1633,6 +1675,43 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b8bc818c-2943-4314-8909-31498792ef8e', ['festivals-1']],  // Winter Garden by Marjan (rodzinny ogród zimowy) – nie scena EDM z laserami (tester B 10.12)
+  // tester A 10.12: wycieczki do Abu Zabi z odbiorem w Dubaju (miasto karty Dubaj – reguła rodzaju odrzuca zdjęcie z Abu Zabi)
+  ['a7154d06-ef1e-48b4-8172-1a32e47c3444', ['lm_grand_mosque-14']],  // From Dubai: Full Day Abu Dhabi City Tour – nie górska droga
+  ['9b835d60-638f-43e4-819b-68b6a8035ad4', ['lm_louvre-1', 'lm_grand_mosque-18']],  // Louvre & Grand Mosque Tour From Dubai
+  ['20daaea4-bedb-4852-a6b0-c211fc24fea2', ['immersive-2']],  // The Fixies New Year Adventure (ToDA) – spektakl dla dzieci w sali cyfrowej, nie spacer rodziny nad morzem
+  ['04acd033-2ac5-46a9-89cd-2fecbabfe4ee', ['concert-2']],  // Teacher's Thursday (Wanderers) – występ wokalisty, nie scena festiwalu
+  ['2ba4aa36-3d98-4dcc-936b-a2a200204f32', ['festivals-1']],  // Winter Season – New Shahama (gmina AD, targ i zabawy) – nie scena EDM
+  ['85ab39d2-04c7-401f-aceb-ea27018c1088', ['festivals-1']],  // Winter Season – Shakhbout City Square – nie scena EDM z laserami
+  ['4b0b4404-d851-4e1d-98d7-b556dde5dc04', ['dj-51']],  // Bioxal at Bâoli (14:00) – DJ w dzień przy plaży, nie scena koncertu
+  ['a648d8e1-7225-4a4f-99cb-1d1547d2937b', ['dj-51']],  // Sebastien Leger at Bâoli (14:00)
+  // 9.12 środowy przegląd całej bazy (plansze): karty z zastępczym zdjęciem po kontroli AI i pojedyncze złe rodzaje
+  ['1cf44007-333e-4588-90e0-41bdd8ff1ff0', ['coffeefest-70']],  // Coffee and Chocolate Event (Al Ain, park) – stoisko z kawą i czekoladą w parku (GPT 7.12, obejrzane)
+  ['5b6ee20a-0312-4490-8ee6-40618f8ea8c8', ['community-1']],  // Texas Holdem (Poker) – gra przy stole, nie rzeźba w galerii
+  ['1b4c0d0f-9f47-420f-b210-e24504c4035d', ['community-1']],  // Free Ludo Games – gra planszowa przy stole, nie latawce w parku
+  ['35ecfe64-fc76-4a72-99a6-0698b37839df', ['kids-4']],  // Playnest Sensory Session (XPark Jr) – sala zabaw z basenem kulek, nie plaża
+  ['bfbc4aa5-0f19-4413-b854-56c00fddc228', ['santa-61']],  // Beyond Frost & Wonder (Ibn Battuta Mall) – świąteczna wioska z Mikołajem w centrum handlowym, nie koncert
+  ['3e0d21ad-7f8a-462b-b044-b6893093f5bb', ['kids_art-80']],  // Christmas Party at Gogo Village – dzieci robią świąteczne ozdoby, nie nocny jarmark
+  ['e42eae0e-7797-4d47-b935-ac096bc6454c', ['theatre-82']],  // New Year Miracles – Children's Musical – noworoczny spektakl na scenie, nie spacer po plaży
+  ['1b41df58-a360-4f90-becf-89c630b51276', ['lm_khorfakkan_amph-30']],  // Kuwaiti Samra Night – amfiteatr w Khorfakkan (jak inne koncerty tam), nie wokalista rockowy
+  ['b20942f1-31a8-4bb1-9be8-55f956003ebd', ['arabic-60']],  // Rhythms of Tradition (Qasr Al Hosn) – muzyka tradycyjna, nie galeria
+  ['1a7e59ef-6816-4434-9e2b-732fb3a3e833', ['arabic-60']],  // Rhythms of Tradition (Al Maqta Museum) – muzyka tradycyjna, nie wnętrze muzeum
+  ['20787f35-20d1-41ee-ab6a-e919384ad2a6', ['lm_p_nhm_ad-30']],  // Yoga Beneath the Dinosaurs – prawdziwe zdjęcie Natural History Museum (szkielet dinozaura), nie plaża
+  ['6d9ced08-ef6c-4241-9fff-ab47c4c389a1', ['brunch-6']],  // New Year's Day Poolside Brunch – brunch przy basenie w dzień
+  ['ae3c7f6d-2b87-4650-9b1c-910c19d971f9', ['dinner-11']],  // A Celebration to Share at Mekong – kuchnia azjatycka
+  ['d8c223c7-68d8-4d91-8feb-d4386b4b82f1', ['dinner-11']],  // Spoons of the Season – lekcja gotowania kuchni tajskiej (Anantara), nie biuro
+  ['3bb7320a-40cb-40c7-8f0c-0dc85c90b230', ['yoga-51']],  // Full Moon Gong Bath Meditation – medytacja w grupie, nie spotkanie przy laptopach
+  ['597d6f4d-43d9-47b6-9602-56cbc3eafc8b', ['sportscreen-80']],  // Arsenal Fan Zone (Meydan) – kibice przed ekranem, nie ring bokserski
+  ['f84aab0a-b9ce-4621-9c72-1b96fbaa6ba0', ['fitness-1']],  // Bootcamp (Lions Sports) – trening w plenerze, nie ring
+  ['2bd34fff-aa93-480b-8e70-a9160b6009ef', ['concert-1']],  // Björn Again (zespół – hołd dla ABBA) – koncert, nie DJ
+  ['8bf54c2b-d2af-416e-a4f2-a6cb9e90d88b', ['talk-1']],  // TEDx Al Falah Youth – wystąpienia na scenie, nie galeria
+  ['b645768d-cc7d-4118-a870-6efcd0f88b54', ['talk-1']],  // Archaeology of the UAE Conference – sala konferencyjna, nie galeria
+  ['c00bd5d4-502f-454b-bc19-879759968b2a', ['theatre-1']],  // Le Porteur D'Histoire (The Junction) – spektakl, nie galeria
+  ['d566947c-c768-44c7-ad33-1fb095d147fc', ['yoga-51']],  // The Wellness Circle (ZOYA, Ajman) – zajęcia wellness w grupie; joga na plaży odpadła (brak morza), a zastępstwem była gra planszowa
+  ['10f8fd9f-55d3-477b-b136-97ebd4bb95f0', ['nye-52']],  // Welcome 2027 at Vida Umm Al Quwain – fajerwerki nad plażą (bez wieżowców)
+  ['9c72f3a7-4b31-4f3d-8c95-bf88758e26e1', ['chocolate-80']],  // Chocolate Creation Experience (Mövenpick Marjan) – warsztat czekolady, nie basen
+  ['498f2532-67e0-4fba-9414-69d186e9c315', ['golf-50']],  // Abu Dhabi Championship 2027 (Yas Links) – turniej, a dostawał Topgolf nocą (tester B 9.12)
+  ['0ec96c16-cb75-490b-b232-c591f8919c10', ['yoga-1']],  // Stillness Under the Stars (Anantara Mina, plaża) – joga i medytacja, a dostawała wydmy z samotną postacią (tester A 9.12)
   ['dd7e85c9-fe1d-4024-8324-351e768557b0', ['dinner-50']],  // 7.12 Winter Flavours by the Beach (Sharjah Ladies Club): stół na plaży, bez ludzi i alkoholu
   // 7.12 Bartosz: Kai Beach (Saadiyat) nie ma basenu – prawdziwe zdjęcia plaży Saadiyat (Julka) zamiast basenu z day passa
   ['f3305766-4d13-4d83-a8b8-4732ec56389c', ['lm_saadiyat-31']],
@@ -1772,7 +1851,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['7edfb67b-cfda-4ca4-9589-51317356ee6c', ['football_skills-1']],  // Manchester City Challenge
   ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['flowerfarm-1']],  // UAE Flower Farm (RAK)
   ['cc900674-70b0-471f-a795-16487ce64709', ['safari-1']],  // Sharjah Safari – bez panoramy miasta (zoo-1 ma wieżowce)
-  ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['bungee-1']],  // Bungee at Yas Bay – skok nad mariną
+  ['4b0c69d2-2b7e-47eb-affd-621b2dc9434f', ['lm_yas-3']],  // Bungee at Yas Bay – 8.12: bungee-1 to Dubai Marina z wieżami (nie Abu Zabi); do czasu prawdziwego zdjęcia widok Yas
   ['bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf', ['flying-1']],  // ActionFlight RAK – lot mikrolotem nad wydmami i górami
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
@@ -1897,7 +1976,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['affd0f8e-28a0-4a78-b5e9-ee097d9aafbd', ['happy_hour-2']],  // Sundown Splash Al Maya – drinki na plaży (30.11 – karty z ikonką)
   ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['happy_hour-5']],  // Moules Frites Belgian Beer Cafe – pub z piwem (30.11 – karty z ikonką)
   ['f6fbf9a8-a938-4e70-b6f4-0442193358ef', ['happy_hour-4']],  // Spritz & Sips Laguna Beach – spritz nad morzem (30.11 – karty z ikonką)
-  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-50']],  // tester 5.12: talk-2 niedostępne → dostawał robienie świec (workshop-51)
+  ['4b5ee4aa-f44c-45ec-a834-f3c13a5e3218', ['talk-1']],  // 8.12: talk-50 wyłączone (Alpy na ekranie)  // tester 5.12: talk-2 niedostępne → dostawał robienie świec (workshop-51)
   // było: ['talk-2']  // Masterclass Mivan Makia – wykład (30.11 – karty z ikonką)
   ['813cb08f-c2d3-4b6c-ac29-5ebbf0ff4094', ['painting-1']],  // Paper Collage Workshop – pracownia plastyczna (30.11 – karty z ikonką)
   ['d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1', ['talk-2']],  // Night School Jameel – wykład (30.11 – karty z ikonką)
@@ -1987,9 +2066,174 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e74526fc-ae5c-4906-9166-486ce528d0eb', ['lm_yas-3']],  // Central Yas Bay
   ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-63']],  // Dolphin Park
   ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['ragas-60']],  // Hindu Temple Dubai – do czasu prawdziwego zdjęcia świątyni
+  // 8.12 słabe zdjęcia z kontroli AI – zamienniki obejrzane w powiększeniu
+  ['6dc0f4f6-5cf5-4c2e-922e-27d1576c9134', ['exhibition-53']],  // Yusuf – Line As Witness (1x1 Art Gallery): biała galeria zamiast tramwaju
+  ['f755dc52-9e71-4131-9d62-5746f4a13656', ['exhibition-40']],  // The Worlds We Carry (Firetti Contemporary): galeria z obrazami
+  ['8aa7b28a-869c-4bf4-b6cf-55292c39e289', ['lm_heritage_village_ad-2']],  // Abu Dhabi Heritage Village: budynek wioski (Aga)
+  ['f89c0c60-0d82-4889-9f66-fc043c0c2d4e', ['parks-51']],  // Al Majaz Waterfront: park nad laguną z fontanną (brak dobrego prawdziwego zdjęcia)
+  ['3255e4c8-0042-424d-aa27-69c0a1edc839', ['cactus-1']],  // Cactus Farm Asimah: szklarnia z kaktusami (obraz rodzaju miejsca, Unsplash)
+  ['167cf99d-32e9-4fa1-bc9e-b913061697ad', ['lm_p_al_hamra_golf-1']],  // RAK Seniors Open: prawdziwe pole Al Hamra zamiast wydm
+  ['ebc51592-6ade-4f33-a706-5f2233836883', ['lm_p_zayed_national_museum-1']],  // Tracks Through Time (ZNM): cała łódź w muzeum
+  ['ee6c2f55-bda1-4164-b3e8-c62f34587789', ['lm_p_zayed_national_museum-1']],
+  ['954fd533-7bdf-4da7-bea8-432637062f02', ['day_pass_dubai-3']],  // Sheraton JBR day pass: basen z wieżami JBR/Marina
+  ['119f033a-8a91-4b2e-815c-2c12ae2256c0', ['dinner-50']],  // NYE Pearl Garden, Fairmont Ajman: kolacja przy plaży (bez panoramy miasta)
+  ['74cbf1d9-1a3f-425b-9bb3-43b5aec65e09', ['xmas-70']],  // Gingerbread Cottage (Sofitel The Palm): piernikowy domek w lobby
+  ['ab0b7d47-151e-4bda-8ee5-bb47b51ce47f', ['lm_p_alserkal_avenue-1']],  // miejsce Alserkal Avenue: ulica z galeriami zamiast kawiarni
+  ['d1014fc1-12fc-4f5b-96bb-6820697ce23d', ['books-2']],  // Kefi Books, Board Games & Coffee: książki i kawa zamiast kolejki górskiej
+  ['2b89e75e-e98a-4fbb-b97d-f9b99230d650', ['beaches-4']],  // Mirfa Public Beach: płaska plaża zamiast górskiej drogi (wadi)
+  ['1b69373d-beb0-41c2-bd1f-8c74cd5a877b', ['market-60']],  // Masafi Friday Market: stragan z owocami zamiast nocnej ulicy z jedzeniem
+  ['930ea6bb-af37-4547-80db-3aad6e87b305', ['immersive-1']],  // Christmas at Arte Museum: sala z projekcjami zamiast białej galerii z rzeźbą
+  ['da0f07b0-3505-4579-a487-3fcb4b398eb9', ['droneshow-1']],  // DSF Light Show JBR: drony nad plażą zamiast plaży w dzień
+  ['b72273cf-59fa-4a9f-8a18-95e8f6a8e40c', ['xmas-70']],  // Gingerbread Decorating for Kids: piernikowy domek zamiast jarmarku
+  ['865dca14-64d2-4db2-8768-dd364247caa2', ['lm_grand_mosque-14']],  // Moon light show w Wielkim Meczecie: sam meczet z basenem (nie mamy nocnego zdjęcia) zamiast białej galerii
+  ['ee161460-39ce-45e5-93e7-37153be385d1', ['xmas-70']],  // Gingerbread House Christmas Fun (Al Ain): piernikowy domek
+  ['aa1a26b0-f5a1-4c72-bd7e-e7bf84f751b3', ['diving-80']],  // Deep Dive Dubai: nurkowanie zamiast ścianki wspinaczkowej
+  ['d3b712b6-1cdd-46f2-af20-8b12e1d18959', ['beaches-5']],  // Al Bateen Beach: plaża z panoramą Abu Zabi zamiast prześwietlonego zachodu
+  ['124e0e93-622f-4591-8d14-7061174c6fc8', ['parks-64']],  // Masdar Park: park z żaglami cienia zamiast pustego nieba z małym budynkiem
+  ['b7f07333-9556-4c05-8fc6-47acf13ef1bb', ['beaches-5']],  // Al Bateen Ladies Beach: jw. (prześwietlony zachód wyłączony)
+  ['bd4b1ae8-7916-4e1c-9164-5332e8cc60ee', ['lm_p_al_qasba-1']],  // Al Qasba: kanał z diabelskim młynem zamiast krzywego kadru z krzesłami
+  ['833210a7-de38-4f17-95fd-8ecdee747585', ['creek_boulevard-60']],  // Marsa Ajman: promenada nad wodą z restauracjami zamiast pustego chodnika
+  ['e7830f2b-65d3-482f-b7cc-062f90da3c4f', ['lm_p_dubai_aquarium_underwater_zo-2']],  // Dubai Aquarium: ostre zdjęcie akwarium zamiast rozmazanego
+  ['7f4ff6b3-df04-441e-9b41-7517bf797f5e', ['lm_p_emirates_park_zoo-2']],  // Emirates Park Zoo (Abu Zabi): prawdziwe zdjęcie zamiast safari z panoramą Dubaju
+  ['669abeb1-02b9-4e8a-bd14-31374f125189', ['mosque-1']],  // Bin Sultan Mosque (Masfout): mały tradycyjny meczet zamiast sali muzeum
+  ['af6a20cd-bb08-432f-ae0e-9ade4bc49454', ['lm_p_abra_creek-31']],  // Abra Creek Crossing: abra z flagą zamiast samego nieba
+  ['238dbcb9-2fe8-4ce9-b3b7-f6b91fc83f63', ['oasis-1']],  // Al Qattara Oasis: gaj palmowy z falajem zamiast ciemnego dziedzińca centrum sztuki
+  ['e3517d5c-8215-4490-9fc7-73d9984dc83d', ['lm_p_hatta-2']],  // Hatta Wadi Hub: góry Hatta zamiast wybrzeża (w Hatta nie ma morza)
+  ['7d51caef-5faf-4bfe-8954-b1e8cd72a1ce', ['mosque-1']],  // Aamnah Bint Ahmad Al Ghurair Mosque: meczet zamiast kolejki górskiej
+  ['a5261d9b-0b12-48cf-9085-15dea6660e89', ['lm_p_mleiha_national_park-3']],  // Fossil Rock (park Mleiha): skalny grzbiet zamiast górskiej drogi
+  ['f45115f5-0a58-4ec3-a77f-9bc6f096139e', ['fort-3']],  // Fili Fort: fort zamiast sali muzeum
+  ['265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab', ['classes-2']],  // Free Arabic Classes: grupa przy stole zamiast wykładu z Alpami na ekranie
   ['46f389a7-1ca9-4df4-9045-f3229723e998', ['ropes-1']],  // Sky Adventures
   ['396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a', ['lm_madinat-30']],  // Souk Madinat Jumeirah (Julka)
   ['0c0480c5-ae1e-47d0-bd34-415ebf271778', ['lm_p_manar_mall_promenade-31']],  // Restaurant Village – prawdziwa promenada Manar Mall (Julka)
+  // 9.12: nowe karty z nocy bez zdjęcia (zasada: żadna karta z ikonką)
+  ['2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc', ['powerboat-1']],  // UIM XCAT World Championship – Round Two: katamaran wyścigowy
+  ['254fd672-0d7b-4e7f-92d6-63d7d3a82e3f', ['xmas-61']],  // Boxing Day Chef's Brunch: świąteczny bufet (słowo „Boxing” dawało ring bokserski)
+  ['a529ca8a-f6d9-4217-ba8a-e34e717207fd', ['lm_burj_khalifa-30']],  // Evening Quest Walk, Dubai Boulevard: prawdziwe Downtown wieczorem
+  ['b89135ec-3bf5-47b8-ac91-f5f26c2d400f', ['cookie_decorating-1']],  // Cookie Decorating Workshop (ICD Brookfield): lukrowanie pierników (Unsplash)
+  ['9eaf203c-99f0-49c0-bd93-7bb999a4fbb5', ['cheese_making-1']],  // Desert Nomad Feta-Style Cheese Workshop: domowy biały ser (Unsplash)
+  ['96020b28-7ab0-4f6e-94b4-0c782a1c98bd', ['park_workout-1']],  // Strength & Core, Al Twar Park: trening grupowy na trawie, bez morza (Unsplash)
+  // 9.12: dzielnica z pinezki zmieniła pulę zdjęć (widok miasta tylko w dzielnicach, gdzie jest prawdziwy) – 36 ofert obejrzanych;
+  // tam, gdzie nowe zdjęcie nie pasowało do lokalu (plaża przy pubie, Burj Khalifa przy Palmie), zostaje zdjęcie sprzed zmiany.
+  ['dfb9e5c0-01c8-478c-bdd0-60100741b3d0', ['happy_hour-30']],  // ENVY · Back For More? (Two-for-one beverages) – jak przed zmianą
+  ['4ef9d434-13e9-454c-a639-356c15b7b6ea', ['happy_hour-52']],  // Bar du Port Dubai · BDP Sunsets – jak przed zmianą
+  ['9a138062-f763-4611-beb7-2503b33da4f8', ['day_pass-3']],  // Bohemia Beach Club · Beach Day Pass (Fri-Sun, sofa setting) – jak przed zmianą
+  ['a84a5832-f608-4dd3-8589-25124f55e235', ['day_pass-50']],  // Bohemia Beach Club · Beach Day Pass (Mon-Thu, sofa setting) – jak przed zmianą
+  ['424dccfa-eb5a-44c7-9c84-faccf420dd6c', ['day_pass-50']],  // Drift Beach · Chic Wednesdays – jak przed zmianą
+  ['22a6f658-104b-413b-bfea-49b846483dd6', ['happy_hour-80']],  // Cocktails by the Pool – jak przed zmianą
+  ['7681d2e0-b883-4548-a80d-210a8c412c04', ['happy_hour-1']],  // Crafty Hour – jak przed zmianą
+  ['17b630e5-e956-4dca-8236-86dfe13cee71', ['happy_hour-1']],  // ikandy ultralounge – jak przed zmianą
+  ['2c6c7095-f62a-47d9-9248-75a0ae067f18', ['day_pass-40']],  // Daily Pool Pass with Viya Fit – jak przed zmianą
+  ['9dc7045d-cf1a-4186-a29e-366105f41ccb', ['day_pass-40']],  // PJ O'Reilly's · Dip & Dine – jak przed zmianą
+  ['f3db5956-457f-46b7-b795-5dc6fd2c7574', ['happy_hour-80']],  // Lucky Voice · Double Fun Happy Hour Thursday and Sunday – dobrane ręcznie
+  ['0cac2513-a630-4bdb-8577-1659f0e4d7fa', ['happy_hour-1']],  // Lucky Voice · Double Fun Happy Hour Tuesday, Wednesday, Frid – jak przed zmianą
+  ['03fcb784-5b69-4b73-98e2-a9ad38ba38b3', ['happy_hour-1']],  // Armada Bar & Urban Eatery · Extended Happy Hour – jak przed zmianą
+  ['cf34e1de-a2d1-4bf8-a76a-8c37d048e41e', ['happy_hour-8']],  // The Black Sheep British Gastropub · Extended Happy Hour – jak przed zmianą
+  ['5e1e5d5c-f8e5-46fb-87a6-9fafc9d995ef', ['happy_hour-1']],  // Mama Zonia – jak przed zmianą
+  ['d6b164b6-48aa-42a5-98a9-aebc5edcadc0', ['happy_hour-80']],  // The Rose & Crown Dubai · Happy Hour – jak przed zmianą
+  ['40a3ba08-f7e3-484f-90ac-e6ce230867f4', ['happy_hour-9']],  // Revo Cafe – jak przed zmianą
+  ['0fd7a51b-7692-4a87-849f-2617db2eda3a', ['happy_hour-7']],  // The Tap House - Club Vista Mare · Happy Hours – jak przed zmianą
+  ['ad49e5a2-c675-4e32-83e1-801daa2e3271', ['happy_hour-80']],  // Mosaico · L'ora d'Oro Golden Hour Special - Solo Aperitivo – jak przed zmianą
+  ['d491a4ce-9f2b-4f12-998a-20302ba8037f', ['day_pass_dubai-3']],  // Mama's Pool Pass – dobrane ręcznie
+  ['05ad1646-d54a-4445-ab7e-ebe6e819b6b0', ['day_pass-60']],  // Kempinski Central Avenue Dubai – jak przed zmianą
+  ['15b3bcb9-5b2c-4d02-891b-6513f05ecda7', ['day_pass-60']],  // Khalidia Palace Hotel Dubai · Pool Daycation Access – dobrane ręcznie
+  ['834c2929-9a95-48dd-acea-429577f3646e', ['day_pass-40']],  // Poolside Staycation – jak przed zmianą
+  ['ba08398e-ccbc-4951-8038-4de0c8ae9b8f', ['day_pass-50']],  // Gigi Rigolatto · Private Beach Sunbed – jak przed zmianą
+  ['e3ace58c-26d7-49bb-95c9-f83eb965fa2a', ['happy_hour-1']],  // Melrose Bar & Lounge · Producer's Sundays – jak przed zmianą
+  ['32ab0874-e09a-4a34-971a-0fac30ed60b3', ['day_pass-50']],  // Serpenti Beach Club day pass – weekdays (fully redeemable) – jak przed zmianą
+  ['b24caa82-7edf-41a8-94d4-471afbaba25d', ['day_pass-5']],  // Serpenti Beach Club – jak przed zmianą
+  ['e184a65d-d32b-4405-ba5b-c0825a328d8b', ['happy_hour-80']],  // Fi'lia · Spritz O'Clock – jak przed zmianą
+  ['37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4', ['happy_hour-50']],  // Distillery Gastropub Souk Al Manzil · Sunday Afterhours Happ – jak przed zmianą
+  ['4ed854a3-f3c8-4bb3-85d6-aae7b8a2d1ff', ['day_pass-4']],  // Resort Beach & Pool · Weekday Beach & Pool Pass – jak przed zmianą
+  ['6386e8e7-814c-428b-9809-1712fb9a5d89', ['day_pass-40']],  // Resort Beach & Pool · Weekend Beach & Pool Pass – jak przed zmianą
+  ['1b93de52-8f41-4c54-b478-8ab1d1409424', ['brunch-1']],  // Sunlit Christmas by the Sea (Shore House, Ritz-Carlton RAK) – dzienny brunch przy plaży: stół z owocami morza i morze w tle (xmas-1 to nocna kolacja we wnętrzu)
+  ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_ain_dubai-32']],  // Dubai Marina Dinner Cruise – wieczorny rejs z widokiem na Ain Dubai: oświetlone koło nocą znad wody (lm_marina-30 było dzienne)
+  ['e5a2e2ec-0057-41d0-80e2-3fe7292768ec', ['lm_marina-7']],  // Dubai Marina Two-Hour Yacht Tour With Dining – statek z jadalnią w Marinie zamiast samej panoramy
+  // 10.12 nocna praca: zdjęcia wycieczek (Day Trips) – rejs → łódź, safari → wydmy/obóz, Abu Zabi → Abu Zabi
+  ['052d8645-4084-4e63-ae37-27cafc6b537e', ['lm_marina-5']],  // Private Luxury Yacht Cruise in 35FT – rejs jachtem: jachty w porcie zamiast samej panoramy Mariny
+  ['0c830326-38e0-40bc-be95-a35467f61648', ['lm_p_abra_creek-4']],  // Dubai Creek Luxury Dinner Dhow Cruise – drewniane dhow na Creek zamiast pustego nabrzeża z abrami
+  ['11c1c735-678b-4ef5-9588-6ba05796436e', ['sailing-2']],  // Unique Sailing Boat Cruises in Dubai – żaglówka na wodach Dubaju zamiast panoramy bez łodzi
+  ['14229276-b233-4a6b-9a2b-476119a772c9', ['desert-81']],  // Caravanserai Desert Dinner – kolacja w obozie na pustyni (nie dune bashing)
+  ['2f749fff-8a91-47e7-8ca4-4bd44a458cc5', ['desert_reserve-60']],  // Morning Heritage Safari Al Marmoom – rezerwat z oryksami zamiast tego samego zdjęcia auta na wydmach
+  ['331e5c05-a483-4400-96d4-2d4dc91133dc', ['desert_reserve-60']],  // Exclusive Desert Experience (Dubai Desert Conservation Reserve) – rezerwat z oryksami
+  ['34958332-8732-4364-aadc-c47e1f6b7a0a', ['mangrove-61']],  // Kayak in Dubai The Palm – kajaki zamiast deski SUP i skutera
+  ['3593449e-9ba8-4f6f-8477-e689e9f90fab', ['desert-3']],  // Red Dunes Safari, Sandboard & Camel Ride – karawana wielbłądów na czerwonych wydmach
+  ['37014548-093a-4df6-98f8-767cbb7db75e', ['desert-80']],  // Evening Heritage Safari Al Marmoom – obóz na pustyni o zachodzie słońca
+  ['3d4b52ae-8ca9-4f2c-ad96-fa4657787e8a', ['lm_marina-7']],  // 90 Mins Guided Sightseeing Boat Tour (Marina) – statek wycieczkowy w Marinie zamiast nabrzeża bez łodzi
+  ['3ff79d69-d063-44a3-bf01-3ea7cb313351', ['lm_marina-6']],  // Fishing Trip Boat Tour – łódź na wodzie Mariny zamiast nabrzeża
+  ['4f5b1ee5-f559-4f65-8f76-e47936b6806e', ['desert-50']],  // Sahara Desert Oasis Dinner Without Dune Bashing – wieczorny obóz z ogniskiem (bez jazdy po wydmach)
+  ['5cb2a3a1-f985-4a15-ad14-e217b119b68a', ['lm_marina-3']],  // Dubai Marina Three-Hour Yacht Tour with Lunch – jachty w Marinie
+  ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_marina-7']],  // Dubai Marina Dinner Cruise – rejs: statek wycieczkowy w Marinie (zasada nocnej pracy 10.12: rejs → zdjęcie łodzi; Ain Dubai nocą nie pokazywało łodzi)
+  ['6a84175e-6272-4b0e-ae57-7f5dc4f2c4a8', ['lm_marina-5']],  // 2 Hour Yacht Tour in Burj Coastline – jachty w porcie
+  ['7328af86-4258-4663-a3e7-263448919333', ['lm_marina-3']],  // Evening 4 Hour Yacht Cruise – jachty w Marinie
+  ['89920ab9-b3bd-4c40-af1b-84b1e01c5aaa', ['speedboat-1']],  // Black Boats Atlantis Tour – rejs motorówką zamiast widoku Palmy z góry
+  ['9a70bb1a-b52f-4351-bb59-c1bdf2ab6be8', ['lm_marina-5']],  // Dubai Harbour Superyacht Experience – jachty w porcie
+  ['a3445e35-7bb3-47d0-8533-b3aeed1bc270', ['speedboat-1']],  // 75-minute Yas Island Sightseeing Boat Tour (Abu Zabi) – łódź bez panoramy Dubaju (lm_yas-1 wyłączone: wymyślony budynek)
+  ['b87a9bdc-38ef-44db-b1c7-8f48cd079741', ['desert-34']],  // Overnight Red Dune Desert Safari – nocny obóz na pustyni
+  ['e6f0f73b-fae0-45b5-920a-c2c264fd8dba', ['speedboat-1']],  // Xclusive Yachts Speed Boat Tour – motorówka zamiast panoramy Mariny
+  ['eb2cd326-6814-4d17-9a18-27295b2efb25', ['lm_creek-2']],  // Creek Sightseeing Cruise (Al Seef) – łodzie na Creek zamiast pustego nabrzeża
+  ['f606c77d-58cb-4f61-8da0-a1bc421d29f6', ['desert-51']],  // Morning Desert Adventure – terenówki na wydmach za dnia (różnorodność, nie to samo zdjęcie co 14 innych safari)
+  ['fc646210-de06-4560-9f3e-b2e6fd3ff4ed', ['lm_creek-30']],  // Pirate Ship Cruise (Dubai Creek Harbour) – łodzie na wodach Creek zamiast pustego nabrzeża
+  // 10.12 nocna praca: zatwierdzone wstrzymane wycieczki
+  ['14885aa6-cf4b-467a-a286-91edc2f87dd4', ['lm_al_fahidi-1']],  // Private Traditional Dubai City Tour – stary Dubaj (Al Fahidi) zamiast Downtown
+  ['2c8841e2-5d75-4ba0-82f5-da9ead473fcb', ['desert-3']],  // Sunset Camel Safari – karawana wielbłądów na wydmach
+  ['3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55', ['lm_marina-7']],  // Dubai Marina Royal Dinner Cruise – dhow w Marinie zamiast nabrzeża bez łodzi
+  ['973e6854-386c-4e95-85f3-6c515460e536', ['desert_reserve-60']],  // Royal Shaheen Falconry Safari (Dubai Desert Conservation Reserve) – rezerwat (falcon-1 to szpital sokołów)
+  ['b6dccbb5-4245-43fc-a285-830e8a253038', ['lm_creek-2']],  // Golden City of Dubai (Bastakiya, Creek) – łodzie na Creek zamiast górskiej drogi (Hatta)
+  ['e377af3b-6a4b-4664-83b3-755546d45bfb', ['lm_marina-6']],  // Dubai 1-Hour Marina Ain Cruise – łódź na wodzie Mariny
+  // 10.12.2026 (kontrola czwartkowa): nowe wycieczki z board-tours – zdjęcia obejrzane przed zatwierdzeniem
+  ['57a86448-20fa-471e-b872-2c18d9da4ef2', ['lm_marina-33']],  // Sunseeker Superyacht Experience (Dubai Harbour) – jachty przy nabrzeżu; inne niż lm_marina-5 przy Dubai Harbour Superyacht Experience
+  ['9ce1110c-5193-49f5-ad9b-e3b7835c5ed4', ['lm_p_wadi_shawka-2']],  // Al Ghail Mountain Tour by 4WD (RAK) – szutrowa droga w górach Wadi Shawka (RAK), nie górska droga z domyślnego daytrips-1
+  ['4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4', ['quad_bike-1']],  // Yamaha 90 CC Quad Bike (Szardża) – quad na wydmach z daleka, bez twarzy (Unsplash)
+  ['48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8', ['desert-35']],  // Ras Al Khaimah Desert Safari, BBQ Dinner & Shows (Bassata) – wieczorny obóz z latarniami (desert-80/81/34 już przy innych safari)
+  ['a8f11ac3-fc31-4c15-90aa-0ffe2e982876', ['desert-82']],  // Jeep Wrangler Self-Drive Desert Safari (RAK) – terenówki pod czerwoną wydmą (inne niż desert-51 przy Morning Desert Adventure)
+  // 10.12.2026 kontrola czwartkowa: przypięte obejrzane zdjęcia starszych zatwierdzonych wycieczek (każda wycieczka ma wpis PHOTO_PICK); podobne karty rozróżnione
+  ['1009f999-2304-4d94-91e9-c337255990ba', ['daytrips-80']],  // Wadi Adventures (RAK) – skaliste góry i pustynia, jak dotąd
+  ['14f0264f-b01b-4526-9155-5cb73f46485d', ['speedboat-1']],  // Luxury Speed Boat Tour by The Black Boats – motorówka, jak dotąd
+  ['32f0726a-27d1-42d5-8d46-027bbc2926b6', ['daytrips-61']],  // The Fort – Lisaili Desert Experience – terenówka na wydmach, jak dotąd
+  ['f4b75363-70f3-493e-9b67-6f51a149d49e', ['daytrips-61']],  // Morning Desert Safari (dune bashing, sandboard, wielbłąd) – terenówka na wydmach, jak dotąd
+  ['168adf60-ab54-4adc-8de3-6072bfe295f4', ['desert-33']],  // Desert Safari & BBQ Dinner with Starlit Show – wieczorny obóz (zamiast daytrips-61 na 7 kartach)
+  ['38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93', ['desert-51']],  // The Ultimate Safari Experience & BBQ Dinner – terenówki na wydmach (zamiast daytrips-61; daytrips-3 wyłączone)
+  ['7fe471b2-5061-4dcc-99e0-67dd0c350fab', ['camel-81']],  // Premium Red Dunes Safari with Camel Ride – przejażdżka na wielbłądach o zachodzie (zamiast daytrips-61)
+  ['990b6527-a64a-47d5-b387-10d175500ba5', ['desert-83']],  // Evening Desert Safari – wydma o zachodzie słońca (zamiast daytrips-61)
+  ['e0da0c0e-0bf1-4020-9f5c-e1412b8fcd75', ['daytrips-61']],  // Red Dunes Desert Safari, Dune Bashing, Shows – terenówka na wydmach, jak dotąd (daytrips-2 wyłączone)
+  ['1fc5585c-d86e-4268-ad75-2629af6c376e', ['lm_grand_mosque-14']],  // Hop On Hop Off Tour Of Abu Dhabi – Wielki Meczet, jak dotąd
+  ['62f8042b-efc7-44e0-89b3-0d512354e176', ['lm_grand_mosque-18']],  // Private Highlights of Abu Dhabi – Wielki Meczet, jak dotąd
+  ['6e1de641-7a84-4087-8657-6fdecae0dc51', ['lm_qasr_al_watan-1']],  // Private Abu Dhabi City Tour – Qasr Al Watan (zamiast tego samego meczetu co Hop On Hop Off)
+  ['274fd266-d6b5-4455-8b1c-0c698474b871', ['lm_downtown-30']],  // Private Highlights of Dubai City Tour – Downtown (inne niż Big Bus)
+  ['a359866d-bd1a-4323-8f47-dc8de90c73ee', ['lm_downtown-32']],  // Dubai Hop On Hop Off Tour by Big Bus – Downtown z góry, jak dotąd
+  ['a03700d2-733e-4782-9af2-7127b3b1ab93', ['lm_burj_khalifa-34']],  // Modern Dubai City Tour – Burj Khalifa, jak dotąd
+  ['e4828e41-31e7-4af1-bbb7-7f468db4c027', ['lm_burj_khalifa-33']],  // Dubai City Tour With Blue Mosque And Burj Khalifa – Burj Khalifa za dnia (inne niż Modern Dubai City Tour)
+  ['2af1e080-46a3-4f49-8be6-8469a140c2ab', ['lm_yas_marina_circuit-1']],  // Yas Marina Circuit Venue Tour – tor nocą z hotelem W (lm_yas_marina_circuit-13 miało banery z logo ADNOC)
+  ['2a3538a9-f408-41a0-b03e-7665a7eb0e71', ['desert-31']],  // Jet Ski in the Desert (Al Badayer) – wydmy o zachodzie, jak dotąd
+  ['49bf657e-6c9b-4878-ac41-2605485c8a20', ['balloon-1']],  // Rising Sun Hot Air Balloon Ride (RAK) – balony nad wydmami, jak dotąd
+  ['58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d', ['lm_p_al_ain_oasis-2']],  // Private Al Ain City Tour – oaza Al Ain, jak dotąd
+  ['5ed3c9ff-c04f-4e42-b1a6-04159bdb1911', ['lm_p_al_qasba-1']],  // Hop-On Hop-Off Sharjah – Al Qasba z kołem (inne niż Private Sharjah City Tour)
+  ['f7c52c33-b080-40f2-a4ce-0bb56a84a1f7', ['lm_p_heart_of_sharjah-2']],  // Private Sharjah City Tour – Heart of Sharjah, jak dotąd
+  ['624f915c-fbf6-4533-8f69-a0e0f8e02d1b', ['camel-5']],  // Guided Camel Farm Tour – wielbłąd na farmie, jak dotąd
+  ['62569975-f936-487e-b669-bcb6bf704b8f', ['lm_p_mleiha_national_park-2']],  // Archaeological Tour (Mleiha) – grobowiec w Mleiha, jak dotąd
+  ['d919f773-e786-4925-9d6b-2d116f1b81d2', ['lm_p_mleiha_national_park-3']],  // Valley Of The Caves Tour (Mleiha) – skała Mleiha, jak dotąd
+  ['68bc44f0-3354-40ee-9a1d-01de9ab65364', ['desert-30']],  // Big Red Adventure Tours: Dune Buggy – wydmy, jak dotąd
+  ['6a23182b-335e-42dd-88af-034fc675bf37', ['lm_al_fahidi-8']],  // Private Authentic Dubai Food Tour – kawiarniane ławki w Al Fahidi (zamiast lm_al_fahidi-1 na 4 kartach)
+  ['6ad6709b-20da-4464-acbf-1f2fc3dec906', ['lm_al_fahidi-13']],  // Story of Dubai Tour – uliczka z wieżą wiatrową w Al Fahidi
+  ['be1d0d80-aa2c-4743-99b5-34e8f28b9fe1', ['lm_al_fahidi-3']],  // Dubai: Half Day Morning City Tour – wieża wiatrowa Al Fahidi
+  ['aecc7609-a6ac-492b-bfa6-ca7ee7bc3577', ['horseriding-1']],  // Sunset Horse Riding at Al Marmoom – jazda konna na pustyni, jak dotąd
+  ['e49a0da5-3109-43ae-9218-66a41c8f7861', ['horseriding-1']],  // Horse Back Riding Desert Hack (Szardża) – jazda konna na pustyni, jak dotąd (inne miasto niż Al Marmoom)
+  ['c3802682-3298-4247-9d82-2cc774542659', ['lm_palm-32']],  // Dubai Helicopter Tour – Palma z góry, jak dotąd
+  ['99972871-4bf2-4a94-b5c7-1c5a7781da7f', ['boat-1']],  // Sharjah Boat Tours – drewniana łódka, jak dotąd
+  ['f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0', ['daytrips-4']],  // Snorkeling Trip in Fujairah – łodzie na morzu przy górach, jak dotąd
+  ['81a8dc0c-0a00-42a9-9452-d960a1c0f185', ['lm_marina-6']],  // Speed Boat at Dubai Marina by Splash Tours – łódź na wodzie Mariny (zamiast speedboat-1 jak Black Boats)
+  // 10.12.2026 – słabe zdjęcia z audit/photo_issues.txt (AI WEAK), obejrzane
+  ['06243fb9-0423-4d50-9ab6-ebeaba9109be', ['snow-80']],  // Santa's Winter Wonderland w Ski Dubai – śnieg i choinki zamiast ogrodu z palmami
+  ['3899f70c-6576-4979-82f9-81ad40debd74', ['kids_art-80']],  // Winter Art Camp (Picasso Artists) – dziecięce prace plastyczne zamiast spaceru
+  ['5c6c3e3c-0a92-462f-ac6b-015bac2a3c66', ['concert-50']],  // Rihanna Tribute Show w Global Village – scena plenerowa zamiast detalu ściany
+  ['c7049dc0-31aa-4457-8186-9afbba9c29bb', ['books-1']],  // Storytelling with Amal w księgarni Bookends – książki zamiast sceny teatru
+  ['4fcba347-9f4e-4074-a100-919d6e8017ab', ['day_pass-52']],  // Poolside lunch w FIVE LUXE JBR – basen nad morzem zamiast panoramy Mariny
+  ['2e0f09d2-af06-4ef6-81ae-542de9c76ec9', ['xmas-9']],  // Christmas Eve Dinner in the Sand (Nikki Beach) – świąteczny stół na plaży zamiast lobby
+  ['4aa630eb-6712-4be5-95bc-feedcc8a4ce5', ['immersive-1']],  // Echoes of Japan w TODA (sztuka cyfrowa) – sala immersyjna zamiast tarasu
+  ['0447da8c-cb5e-4648-a09e-4171374f361b', ['running-40']],  // Elite Running Race (Hazza bin Zayed Stadium) – biegacze, bez Burj Khalifa (było bez zdjęcia)
+  ['a550f345-454a-4746-b3bb-38104d47594b', ['trail_mountain-1']],  // Kebdah Canyon Loop (Szardża) – górski szlak (było bez zdjęcia)
+  ['42a70158-151d-425f-9651-751bed12a415', ['brunch-62']],  // After Dark Friday Brunch (Malibu Sky Lounge) – wieczorny brunch (było bez zdjęcia)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [

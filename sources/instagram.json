@@ -3731,6 +3731,504 @@
   {
    "username": "thaer.select",
    "city": "Dubai"
+  },
+  {
+   "username": "brownbearmagicshop",
+   "city": "Dubai",
+   "venue": "Brown Bear Magic Cafe & Shop"
+  },
+  {
+   "username": "delanohotels",
+   "city": "Dubai",
+   "venue": "Gohan, Delano Dubai"
+  },
+  {
+   "username": "dubai_marine",
+   "city": "Dubai",
+   "venue": "Dubai Marine Beach Resort & Spa"
+  },
+  {
+   "username": "elitebybloshotel",
+   "city": "Dubai",
+   "venue": "Monarch Coffee Shop, Elite Byblos Hotel"
+  },
+  {
+   "username": "hiveboardgamecafe",
+   "city": "Dubai",
+   "venue": "Hive Board Game Cafe"
+  },
+  {
+   "username": "househype",
+   "city": "Dubai",
+   "venue": "House of Hype"
+  },
+  {
+   "username": "infinitylumieres",
+   "city": "Dubai",
+   "venue": "Infinity des Lumières"
+  },
+  {
+   "username": "khalidia_palace_hotel_dubai",
+   "city": "Dubai",
+   "venue": "Khalidia Palace Hotel Dubai"
+  },
+  {
+   "username": "mancitychallenge",
+   "city": "Abu Dhabi",
+   "venue": "Manchester City Challenge"
+  },
+  {
+   "username": "peaksy.ae",
+   "city": "Abu Dhabi",
+   "venue": "Peaksy"
+  },
+  {
+   "username": "picassoartists",
+   "city": "Dubai",
+   "venue": "Picasso Artists"
+  },
+  {
+   "username": "potsnpaints_cafe",
+   "city": "Dubai",
+   "venue": "Pots & Paints Cafe"
+  },
+  {
+   "username": "sharjah24",
+   "city": "Sharjah",
+   "venue": "Najd Al Maqsar Heritage Village"
+  },
+  {
+   "username": "sharjaharchaeology",
+   "city": "Sharjah",
+   "venue": "Dibba Al Hisn Fort"
+  },
+  {
+   "username": "straydogscenter",
+   "city": "Umm Al Quwain",
+   "venue": "Stray Dogs Center UAQ"
+  },
+  {
+   "username": "theworkshopdubai",
+   "city": "Dubai",
+   "venue": "The Workshop"
+  },
+  {
+   "username": "toshidubai2.0",
+   "city": "Dubai",
+   "venue": "Toshi, Grand Millennium Dubai"
+  },
+  {
+   "username": "uaemcy",
+   "city": "Umm Al Quwain",
+   "venue": "Falaj Al Mualla Fort"
+  },
+  {
+   "username": "zhic_uae",
+   "city": "Abu Dhabi",
+   "venue": "Free Arabic Classes – Zayed House for Islamic Culture"
+  },
+  {
+   "username": "redrockrak",
+   "city": "Ras Al Khaimah",
+   "venue": "Red Rock"
+  },
+  {
+   "username": "josettedubai",
+   "city": "Dubai",
+   "venue": "Josette Dubai"
+  },
+  {
+   "username": "brewdogdxb",
+   "city": "Dubai",
+   "venue": "BrewDog Bluewaters"
+  },
+  {
+   "username": "virgin.izakaya.dubai",
+   "city": "Dubai",
+   "venue": "Virgin Izakaya, Bluewaters"
+  },
+  {
+   "username": "mezzaninedubai",
+   "city": "Dubai",
+   "venue": "Mezzanine Bar & Kitchen, Souk Madinat Jumeirah"
+  },
+  {
+   "username": "revolutioncyclesdxb",
+   "city": "Dubai",
+   "venue": "Revolution Cycles Dubai"
+  },
+  {
+   "username": "evavolleyuae",
+   "city": "Abu Dhabi",
+   "venue": "EVA Volley"
+  },
+  {
+   "username": "feminite.dubai",
+   "city": "Dubai",
+   "venue": "Féminité Dubai"
+  },
+  {
+   "username": "thecopperheaddubai",
+   "city": "Dubai",
+   "venue": "The Copperhead"
+  },
+  {
+   "username": "breadstreetkitchendubai",
+   "city": "Dubai",
+   "venue": "Bread Street Kitchen, Atlantis The Palm"
+  },
+  {
+   "username": "dublinersdubai",
+   "city": "Dubai",
+   "venue": "The Dubliner's"
+  },
+  {
+   "username": "jalakeviewhotel",
+   "city": "Dubai",
+   "venue": "JA Lake View Hotel"
+  },
+  {
+   "username": "dxbwinterfestival",
+   "city": "Dubai",
+   "venue": "DXB Winter Festival"
+  },
+  {
+   "username": "wetdeckdubai",
+   "city": "Dubai",
+   "venue": "WET Deck, W Dubai The Palm"
+  },
+  {
+   "username": "azurebeachdubai",
+   "city": "Dubai",
+   "venue": "Azure Beach"
+  },
+  {
+   "username": "wetcherrydxb",
+   "city": "Dubai",
+   "venue": "Wet Cherry, FIVE LUXE JBR"
+  },
+  {
+   "username": "gitano.dubai",
+   "city": "Dubai",
+   "venue": "Gitano Dubai"
+  },
+  {
+   "username": "mamar.lab",
+   "city": "Abu Dhabi",
+   "venue": "MamarLab"
+  },
+  {
+   "username": "downtowndubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "dalongmartialarts.ae",
+   "city": "Dubai",
+   "venue": "Dalong Wushu Martial Arts"
+  },
+  {
+   "username": "arabiansalukichampionship",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "citysocial_dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "dearsantaexperience",
+   "city": "Dubai"
+  },
+  {
+   "username": "dimcuae",
+   "city": "Dubai"
+  },
+  {
+   "username": "emiratesgolffederation",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "etharaofficial",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "etihadlive.ae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "feastrestaurantdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "grosvenorhouse",
+   "city": "Dubai"
+  },
+  {
+   "username": "jltbydmcc",
+   "city": "Dubai"
+  },
+  {
+   "username": "labanuparabia",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "liwafest",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "mccaffertysalfurjan",
+   "city": "Dubai"
+  },
+  {
+   "username": "mccaffertyswafi",
+   "city": "Dubai"
+  },
+  {
+   "username": "mefcc",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "mintmarket.ae",
+   "city": "Dubai"
+  },
+  {
+   "username": "morecravings",
+   "city": "Dubai"
+  },
+  {
+   "username": "promosevensports",
+   "city": "Dubai"
+  },
+  {
+   "username": "qe2dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "racing.era",
+   "city": "Al Ain"
+  },
+  {
+   "username": "ranchesgolfclub",
+   "city": "Dubai"
+  },
+  {
+   "username": "rhodesw1",
+   "city": "Dubai"
+  },
+  {
+   "username": "secretpartiesdxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "sharjahculture",
+   "city": "Sharjah"
+  },
+  {
+   "username": "sirendragonboat",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "sorarooftopdubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "supercarsmajlis",
+   "city": "Dubai"
+  },
+  {
+   "username": "swissotelalghurair",
+   "city": "Dubai"
+  },
+  {
+   "username": "tamokadubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "tapasakedubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "therageuae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "thespanieldxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "uaeerf",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "westindubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "unwaterconfuae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "sireneventsuae",
+   "city": "Dubai"
+  },
+  {
+   "username": "admsc.ae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "bredabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "thenoodlehousedxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "ushna.uae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "shangrilaabudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "bakerist_uae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "tavernagreek.ae",
+   "city": "Dubai"
+  },
+  {
+   "username": "the_cheeseroom",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "jither.ae",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "cda_dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "teenovation.uae",
+   "city": "Dubai"
+  },
+  {
+   "username": "alhallabuae",
+   "city": "Dubai"
+  },
+  {
+   "username": "mya.dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "novikovcafedubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "wingers.uae",
+   "city": "Dubai"
+  },
+  {
+   "username": "tummytales_ae",
+   "city": "Dubai"
+  },
+  {
+   "username": "cafeisan_thai",
+   "city": "Dubai"
+  },
+  {
+   "username": "brick.abudhabi",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "yalumbadubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "adventuresforlifeuae",
+   "city": "Dubai"
+  },
+  {
+   "username": "aft.adventures",
+   "city": "Dubai"
+  },
+  {
+   "username": "allsportsdxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "asianahotel",
+   "city": "Dubai"
+  },
+  {
+   "username": "babalnojoum_hudayriyat",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "barjeelart",
+   "city": "Sharjah"
+  },
+  {
+   "username": "canvashoteldubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "donatellohoteldubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "emsouaeofficial",
+   "city": "Dubai"
+  },
+  {
+   "username": "grenade.arabia",
+   "city": "Dubai"
+  },
+  {
+   "username": "hhcgovae",
+   "city": "Dubai"
+  },
+  {
+   "username": "just_football_dubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "nest.hotelaljada",
+   "city": "Sharjah"
+  },
+  {
+   "username": "oceanwarriors.slsc",
+   "city": "Dubai"
+  },
+  {
+   "username": "sharjahheritage",
+   "city": "Sharjah"
+  },
+  {
+   "username": "societyofcyclist",
+   "city": "Dubai"
+  },
+  {
+   "username": "thelanadubai",
+   "city": "Dubai"
+  },
+  {
+   "username": "yasworldresort",
+   "city": "Abu Dhabi"
+  },
+  {
+   "username": "vinylsoukdxb",
+   "city": "Dubai"
+  },
+  {
+   "username": "eklafz2",
+   "city": "Dubai"
+  },
+  {
+   "username": "yrz.adventures",
+   "city": "Dubai"
   }
  ]
 }

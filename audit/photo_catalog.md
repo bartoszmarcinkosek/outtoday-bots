@@ -758,3 +758,49 @@ brunch-50 | brunch przy basenie: prosecco, croissanty, wędliny, owoce, kobiety 
 brunch-64 | hotelowy bufet z owocami morza (ostrygi, kraby), kucharz, goście z kieliszkami, sala z żyrandolami
 dinner-32 | falafel z warzywami i sosem tahini na talerzu (kuchnia arabska)
 happy_hour-50 | pub sportowy: przyjaciele z piwem i skrzydełkami cieszą się przed ekranami z meczem
+workshop-80 | warsztat przy długim stole w jasnej pracowni: kobiety w abajach i mężczyzna w kandurze przeglądają rysunki i zdjęcia, laptopy
+theatre-82 | rosyjska bajka na scenie: Śnieżynka w białym stroju, Dziadek Mróz, zimowa dekoracja z choinkami i chatką, widownia od tyłu
+music_camp-80 | lekcja muzyki w sali: młodzież z gitarą akustyczną i keyboardem, pulpity na nuty (od tyłu)
+santa-61 | Mikołaj na tronie w grocie świątecznej w centrum handlowym, rodziny z dziećmi w kolejce, renifery
+watersports-2 | z lotu ptaka: trzy osoby na deskach SUP w turkusowej wodzie przy plaży, skuter wodny
+kitesurf-1 | kitesurferzy nad morzem o zachodzie, plaża, w tle panorama Dubaju z Burj Al Arab
+music-4 | rockowy wokalista z mikrofonem na wielkiej scenie z reflektorami i pirotechniką, tłum
+xmas-7 | nocny jarmark świąteczny z palmami w lampkach: drewniane stragany, lampiony, choinka, przechodnie
+lm_grand_mosque-14 | Meczet Szejka Zayeda w dzień: biała kolumnada, kopuły i minaret, odbicie w basenie
+dj-50 | DJ przy konsoli na dachu o zachodzie, goście z drinkami, panorama Dubaju z Burj Al Arab
+sportscreen-80 | mecz piłki nożnej na dużym ekranie w pubie, kibice przy stolikach od tyłu
+lunch-50 | elegancki lunch przy oknie: ryba z warzywami, sałatka z burratą, deser, kieliszek białego wina, biały obrus
+desert-50 | obóz beduiński nocą na pustyni: ognisko, dywany i poduszki, namioty z lampkami, ludzie w kefijach
+parade-1 | parada emiracka w dzień: mężczyźni w kandurach z bębnami i flagami ZEA, dzieci w strojach, aleja palm
+golf-41 | Topgolf nocą: gracze na stanowiskach driving range, oświetlone tarcze na murawie
+weaving-2 | kobieta w abai tka tradycyjny dywan Al Sadu na krośnie pod daszkiem z palm, dziedziniec heritage
+winter_camp-60 | dzieci z plecakami na zajęciach w ogrodzie Expo City (kopuła Al Wasl w tle), stół z lupą i roślinami
+kids_run-60 | dzieci biegną promenadą nad morzem, góry w tle (Fudżajra / Khor Fakkan)
+lm_v_bar_du_port_rak-33 | plaża z białymi kabanami i parasolami, turkusowe morze (Bar du Port Beach, RAK)
+rock-1 | gitarzysta metalowy z długimi włosami na scenie w dymie i czerwonych światłach, tłum z rogami
+yoga-51 | joga na tarasie na dachu o zachodzie słońca, kilka kobiet na matach, rośliny
+lm_p_mushrif_park-1 | prawdziwe zdjęcie: zielony trawnik i drzewa w Mushrif Park, dzień
+lm_burj_khalifa-30 | prawdziwe zdjęcie: Burj Khalifa nocą nad jeziorem Dubai Fountain, oświetlony dhow
+daytrips-4 | dhow z turystami na morzu, góry Musandam w mgiełce (rejs po fiordach)
+daytrips-80 | skalista góra nad czerwonym piaskiem, turyści idą szlakiem (wędrówka, nie safari)
+speedboat-1 | żółta łódź motorowa (RIB) z turystami w kamizelkach pędzi po turkusowej wodzie
+lm_palm-32 | prawdziwe zdjęcie: Palm Jumeirah z lotu ptaka, monorail, Atlantis w tle (widok z helikoptera)
+lm_marina-30 | prawdziwe zdjęcie: wieżowce Dubai Marina nad kanałem, palmy, dzień
+lm_burj_khalifa-34 | prawdziwe zdjęcie: Burj Khalifa od dołu, błękitne niebo
+balloon-20 | rozgrzewanie czerwonego balonu palnikiem na piasku o świcie, obsługa
+desert-1 | wydmy o zachodzie z akacjami, góry w oddali, bez ludzi
+desert-30 | pomarszczona wydma pod błękitnym niebem, bez ludzi
+cheese_making-1 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)
+lm_yas_marina_circuit-12 | zdalne zdjęcie (brak pliku w repo) – nieobejrzane (tester A 10.12)
+falcon-1 | weterynarka w białym fartuchu bada sokoła, rząd sokołów w kapturach na grzędzie (szpital sokołów)
+lm_p_wadi_helo-2 | prawdziwe zdjęcie: suche koryto wadi z kwitnącymi krzewami, palmy i skaliste góry (Wadi Al Helo)
+lm_p_al_dhaid_fort-1 | prawdziwe zdjęcie: okrągła wieża fortu Al Dhaid nocą, podświetlona, wystawa zdjęć przy wejściu
+golf-62 | driving range w stylu Topgolf nocą, gracze w boksach, panorama Dubaju (nie turniej)
+golf_kids-50 | trener uczy dziewczynkę puttowania na zielonym greenie, dzień
+nationalday-51 | taniec Al Ayala – mężczyźni w kandurach z laskami, palmy, publiczność
+rally-80 | samochód rajdowy na wydmach w chmurze piasku (rajd terenowy)
+wreath-80 | ręce robią świąteczne wieńce z gałązek, suszonych pomarańczy i szyszek na drewnianym stole
+yoga-50 | joga na plaży o zachodzie słońca, kilka osób na matach, morze
+music-6 | wielki koncert w hali: lasery, reflektory, tłum z rękami w górze
+oasis-1 | ścieżka między palmami daktylowymi wzdłuż kanału falaj, góra w tle
+culture-4 | biała galeria z wielkimi obrazami abstrakcyjnymi, dwoje zwiedzających, ławka

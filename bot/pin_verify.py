@@ -26,10 +26,10 @@ def main() -> int:
     today = R.today_uae().isoformat()
     rows = []
     for table, col in (("events", "venue"), ("places", "name"), ("deals", "venue")):
-        q = {"select": f"id,{col},city,lat,lng", "lat": "not.is.null", "status": "neq.rejected", "limit": "5000"}
+        q = {"select": f"id,{col},city,lat,lng,official_url", "lat": "not.is.null", "status": "neq.rejected", "limit": "5000"}
         if table == "events":
             q["or"] = f"(end_date.gte.{today},and(end_date.is.null,start_date.gte.{today}))"
-        rows += [(table, r["id"], (r.get(col) or "").strip(), r.get("city") or "", (r["lat"], r["lng"])) for r in db.get(table, q)]
+        rows += [(table, r["id"], (r.get(col) or "").strip(), r.get("city") or "", (r["lat"], r["lng"]), (r.get("official_url") or "").strip()) for r in db.get(table, q)]
     # 3.12.2026: pinezki poprawione ręcznie (manual/pins-*.json, fix_ids z lat/lng) są potwierdzone – nie ruszać
     import glob
     manual_ok = set()
@@ -41,6 +41,14 @@ def main() -> int:
         except Exception:
             pass
     rows = [t for t in rows if t[1] not in manual_ok]
+    # 9.12.2026 (Bartosz „tak”): pinezka podana przez samego organizatora na jego stronie (bot/geo_pages.py,
+    # sources/pagegeo_cache.json) jest potwierdzona – nie usuwamy jej, nawet gdy OSM/Google jej nie znają.
+    pg = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "pagegeo_cache.json")
+    page_pts = json.load(open(pg, encoding="utf-8")) if os.path.exists(pg) else {}
+    own = lambda t: bool(page_pts.get(t[5])) and G.km(tuple(page_pts[t[5]]), t[4]) <= 0.3  # noqa: E731
+    kept = sum(1 for t in rows if own(t))
+    rows = [t for t in rows if not own(t)]
+    print(f"PV|ORGANISER|pinezki ze stron organizatorów (nie ruszane): {kept}")
     by_venue = collections.defaultdict(list)
     for t in rows:
         by_venue[(t[2], t[3])].append(t)
@@ -64,6 +72,8 @@ def main() -> int:
                 why = None
             elif ggl is None and osm and near(osm, 300):
                 why = None  # Google niedostępny (limit) – na razie wystarczy OSM dla pełnej nazwy
+            elif (lambda gp: bool(gp) and near(gp, 1500 if big else 300))(G.lookup_places(venue, city, cache)):
+                why = None  # 10.12.2026: Google Maps (Places) zna to miejsce pod tą nazwą i w tym punkcie
             else:
                 why = f"niepotwierdzona: osm={'brak' if not osm else round(G.km(osm, pin), 1)} km, google={'brak' if not ggl else round(G.km(ggl, pin), 1)} km"
         verdict[(venue, city)] = why

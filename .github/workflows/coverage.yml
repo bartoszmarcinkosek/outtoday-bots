@@ -3,8 +3,7 @@ name: Pokrycie bazy (listy wzorcowe)
 # Bartosz 30.11.2026: „robić 1 i 2” – co tydzień mierzymy, jaki procent miejsc (listy urzędów turystyki)
 # i wydarzeń (Platinumlist) mamy w bazie. Bez AI, koszt zero. Niedziela 23:37 Dubaj, przed poniedziałkowym zadaniem.
 on:
-  schedule:
-    - cron: "37 19 * * 0,3"   # 8.12: niedziela i środa (Platinumlist 25 stron + Q-Tickets, District, Ticketmaster)
+  # 9.12: bez cronu GitHuba (zawodzi) – startuje quality-daily (Cloudflare 02:30 Dubaj) w niedzielę i środę
   workflow_dispatch:
     inputs:
       only:

@@ -1,0 +1,136 @@
+{
+ "note": "Tester A 9.12.2026: 140 kart (45 miejsc bez odznaki + 69 dodanych 7–8.12 + 26 wydarzeń na najbliższy tydzień). Odrzucone: 4 karty Rixos Bab Al Bahr (Wigilia, Boże Narodzenie, sylwester dla dzieci, prawosławna Wigilia) – strona mówi „Exclusively for in-house guests” i jest z poprzedniego sezonu („Step into 2026”); Madrigal Singers jako 2 karty → jedna 11–13.12; warsztaty Almurabbaa jako osobna karta obok festiwalu. Tytuły ucięte/cyrylica poprawione; ceny Anantara bez waluty → AED; opisy bez „link in bio”/„individual events are not listed”; Bongo's Bingo → nightlife. Verified: ZETA Seventy Seven (addresshotels.com), Bookends (bookends.ae), Souk Al Jami (szgmc.gov.ae – Souq Al Jami), Al Dhafra Fort (visitabudhabi.ae), Al Ain Raceway (visitabudhabi.ae), Fujairah Adventure Park (tourism.fujairah.ae), Kuwaiti Souq (visitrasalkhaimah.com: „Kuwaiti Souq lies in the old town”). Checked by OutToday: UAE Flower Farm (Gulf News 21.01.2026: Asimah, otwarta codziennie; pin w Wadi Asimah).",
+ "update_event_ids": [
+  {
+   "id": "3af6e2b2-6437-437d-a53c-d84b223101cf",
+   "set": {
+    "title": "Vorovaiki at Harat's Republic"
+   }
+  },
+  {
+   "id": "1b41df58-a360-4f90-becf-89c630b51276",
+   "set": {
+    "title": "Kuwaiti Samra Night at Khorfakkan Amphitheatre"
+   }
+  },
+  {
+   "id": "9b7ae465-1171-4eb7-9046-ead02fdf2127",
+   "set": {
+    "title": "Elias J TV Band Meets Viva Hotbabes: The Rewind Concert"
+   }
+  },
+  {
+   "id": "d1e58dfa-e2d7-4a1f-9e81-2d4f4663c2ab",
+   "set": {
+    "title": "The Madrigal Singers Live in Concert",
+    "start_date": "2026-12-11",
+    "end_date": "2026-12-13",
+    "description": "The Philippine Madrigal Singers perform Renaissance madrigals, sacred works, Filipino folk songs and OPM classics, singing seated in a semicircle. Shows on 11 and 13 December at 7pm; doors open 5:30pm."
+   }
+  },
+  {
+   "id": "24a0319d-8e83-454a-9328-1f85249228ea",
+   "set": {
+    "description": "ICD Brookfield Place turns into a seasonal festive space from 7 to 12 December, with a different programme of festive activities each day of the week."
+   }
+  },
+  {
+   "id": "49e8888a-894d-4436-8f79-041dff76680b",
+   "set": {
+    "description": "Drop-in improv-style workshops at The Courtyard Playhouse focused on confidence, creativity, communication and storytelling through interactive exercises. Registration is required in advance."
+   }
+  },
+  {
+   "id": "03695aff-5615-457c-bc59-0ec1aa542541",
+   "set": {
+    "price_text": "From AED 871"
+   }
+  },
+  {
+   "id": "ae3c7f6d-2b87-4650-9b1c-910c19d971f9",
+   "set": {
+    "price_text": "From AED 162"
+   }
+  },
+  {
+   "id": "11406f68-6d11-47da-8534-e2fd8855a8e8",
+   "set": {
+    "category": "nightlife"
+   }
+  },
+  {
+   "id": "31562be5-c9b1-4f1a-b623-e81b7b478417",
+   "set": {
+    "official_url": "https://www.instagram.com/p/DgpEFrJBCgY/"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "dc5eb539-b0b1-49b2-937b-8e24f6d4b809",
+  "e67358ff-8e6c-4791-91b8-27f537130fe0",
+  "532c0132-1a20-40f2-b82b-f96b41ca2338",
+  "ec1e3f2a-e9a3-4f26-a58d-0f4122621ede",
+  "c9ee70d9-cef2-4abe-9003-965b39c19437",
+  "72f5fa19-0852-4fff-8da4-df5e7ce47cb3"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "067bf726-a842-4853-80ca-d65c901ef7ea",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/where-to-go/sports-clubs/al-ain-raceway"
+   }
+  },
+  {
+   "id": "b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/fujairah-adventure-park"
+   }
+  },
+  {
+   "id": "184f7149-e3e9-4cbd-af50-20d1bec7686f",
+   "set": {
+    "official_url": "https://visitrasalkhaimah.com/blog/where-to-buy-souvenirs-in-ras-al-khaimah/"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  {
+   "id": "6e9f2d5e-ca23-4335-8d2d-561558b8130d",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "3382dfbd-8f8f-44ee-8ebd-09b1131d7bad",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "46a345ab-300e-4dc0-8c8b-687baf2ce0b0",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "eff8e443-d6e5-4502-8890-31ed829a6248",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "067bf726-a842-4853-80ca-d65c901ef7ea",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f",
+   "date": "2026-12-09"
+  },
+  {
+   "id": "184f7149-e3e9-4cbd-af50-20d1bec7686f",
+   "date": "2026-12-09"
+  }
+ ],
+ "checked_place_ids": [
+  {
+   "id": "6e59028c-fcb7-4638-9b76-717e02cc9506",
+   "date": "2026-12-09"
+  }
+ ],
+ "fix_ids": []
+}

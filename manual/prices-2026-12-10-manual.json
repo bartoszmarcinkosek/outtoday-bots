@@ -1,0 +1,28 @@
+{
+ "note": "10.12.2026: r\u0119cznie \u2013 Ahmed Saad (Arabian Days, Platinumlist: koncerty AED 95, start 20:00), Global Village (bilet od AED 25), Holiday Market Al Jazeera Al Hamra (start 17:00 wg strony organizatora)",
+ "update_event_ids": [
+  {
+   "id": "3db46fcb-6ac6-467c-a8de-16e1f2a3b71b",
+   "set": {
+    "price_text": "Concert tickets AED 95",
+    "price_min_aed": 95,
+    "is_free": false,
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "e6a051fe-0cd1-4e29-8fa2-01e7c1930191",
+   "set": {
+    "price_text": "Entry from AED 25",
+    "price_min_aed": 25,
+    "is_free": false
+   }
+  },
+  {
+   "id": "968dff4d-c03b-4a09-92d0-b1d535cc3ed3",
+   "set": {
+    "start_time": "17:00"
+   }
+  }
+ ]
+}

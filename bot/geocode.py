@@ -24,6 +24,17 @@ CACHE = os.path.join(os.path.dirname(__file__), "..", "sources", "geo_cache.json
 UA = "OutToday-app/1.0 (UAE events app; contact outtodayapp.uae@gmail.com)"
 CITY = {"Dubai": (25.20, 55.27), "Abu Dhabi": (24.45, 54.38), "Al Ain": (24.21, 55.74), "Sharjah": (25.34, 55.41),
         "Ajman": (25.40, 55.48), "Ras Al Khaimah": (25.79, 55.94), "Fujairah": (25.13, 56.33), "Umm Al Quwain": (25.56, 55.55)}
+# 10.12.2026: eksklawy i odległe części emiratów (Hatta, wschodnie wybrzeże Szardży, Masfout, Al Dhafra) leżą >70 km od
+# środka miasta wpisu – wcześniej ich pinezki były odrzucane. Teraz wynik może leżeć 70 km od środka miasta ALBO od jednego z tych punktów.
+EXTRA = {"Dubai": [(24.80, 56.12)], "Sharjah": [(25.34, 56.35), (25.07, 56.35), (25.62, 56.27)], "Ajman": [(24.81, 56.10), (25.33, 56.00)],
+         "Abu Dhabi": [(23.13, 53.77), (23.68, 53.70), (24.11, 52.73), (24.10, 53.53), (24.32, 52.60), (24.50, 52.31)],
+         "Al Ain": [(24.45, 55.20)]}
+
+
+def near_city(res, city: str, lim: float = 70) -> bool:
+    return any(km(res, c) <= lim for c in [CITY[city]] + EXTRA.get(city, []))
+
+
 VAGUE = re.compile(r"^(various|multiple|online|virtual|tbc|tba|-|uae|dubai|abu dhabi|sharjah|ajman|fujairah|al ain|"
                    r"ras al khaimah|umm al quwain|united arab emirates)\s*(region|desert|city|emirate)?\s*$|various venues|across (the )?(city|emirate|uae)", re.I)
 
@@ -89,6 +100,44 @@ def lookup(q: str, cache: dict) -> list | None:
     return cache[q]
 
 
+_PSTOP = {"the", "al", "at", "and", "of", "by", "a", "in", "hotel", "resort", "restaurant", "bar", "lounge", "dubai", "abu", "dhabi", "sharjah",
+          "ajman", "ras", "khaimah", "fujairah", "ain", "umm", "quwain", "uae", "spa"}
+
+
+def _pw(s: str) -> set:
+    return {x for x in re.findall(r"[a-z0-9]+", (s or "").lower().replace("'", "").replace("’", "")) if x not in _PSTOP}
+
+
+def lookup_places(venue: str, city: str, cache: dict) -> list | None:
+    """10.12.2026: Google Places (New) Text Search – znajduje restauracje, bary i atrakcje po nazwie (Geocoding API ich nie zna).
+    Przyjmujemy tylko, gdy WSZYSTKIE znaczące słowa nazwy (pierwsza część przed przecinkiem) są w nazwie z Google."""
+    global _g_used
+    k = f"p:{venue}|{city}"
+    if k in cache:
+        return cache[k]
+    if not GKEY or _g_used >= G_MAX:
+        return None
+    _g_used += 1
+    c = CITY[city]
+    try:
+        j = requests.post("https://places.googleapis.com/v1/places:searchText", timeout=30,
+                          headers={"X-Goog-Api-Key": GKEY, "X-Goog-FieldMask": "places.displayName,places.location,places.businessStatus"},
+                          json={"textQuery": f"{venue}, {city}, United Arab Emirates", "maxResultCount": 1, "regionCode": "AE",
+                                "locationBias": {"circle": {"center": {"latitude": c[0], "longitude": c[1]}, "radius": 50000}}}).json()
+    except (requests.RequestException, ValueError):
+        return None
+    if "error" in j:
+        print(f"[places] {str(j['error'].get('message', ''))[:120]}", flush=True)
+        return None
+    p = (j.get("places") or [None])[0]
+    want = _pw(venue.split(",")[0])
+    if not p or not want or not want <= _pw(p.get("displayName", {}).get("text", "")) or p.get("businessStatus") == "CLOSED_PERMANENTLY":
+        cache[k] = []
+    else:
+        cache[k] = [p["location"]["latitude"], p["location"]["longitude"]]
+    return cache[k]
+
+
 _BL = os.path.join(os.path.dirname(__file__), "..", "sources", "pin_blocked.json")
 BLOCKED = json.load(open(_BL, encoding="utf-8")) if os.path.exists(_BL) else {}
 GKEY = os.environ.get("GOOGLE_GEOCODE_KEY", "").strip()
@@ -150,15 +199,19 @@ def main() -> int:
         hit = None
         for q in candidates(venue, city):
             res = lookup(q, cache)
-            if res and km(res, CITY[city]) <= 70:
+            if res and near_city(res, city):
                 hit = res
                 break
         if not hit and GKEY:
             for q in candidates(venue, city)[:2]:
                 res = lookup_google(q, cache)
-                if res and km(res, CITY[city]) <= 70:
+                if res and near_city(res, city):
                     hit = res
                     break
+        if not hit and GKEY:
+            res = lookup_places(venue.strip(), city, cache)
+            if res and near_city(res, city):
+                hit = res
         if not hit:
             miss += 1
             continue

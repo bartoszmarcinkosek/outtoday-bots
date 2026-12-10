@@ -42,6 +42,35 @@ for city, rows in by_city.items():
                 n += 1
                 print(f"D1|{city}|{sa[0]}..{sa[1]} {a.get('start_time') or ''} {a['title'][:50]} @{(a.get('venue') or '')[:25]} #{a['id']}"
                       f" <> {sb[0]}..{sb[1]} {b.get('start_time') or ''} {b['title'][:50]} @{(b.get('venue') or '')[:25]} #{b['id']}")
+# 10.12.2026: szersze sito – nocna kontrola przepuściła m.in. „Mariah Carey's Christmastime” vs „Mariah Carey Live at Etihad Arena”,
+# „Focal Point 2026” vs „Focal Point Art Book Fair”, „LOST” vs „LOST at Bohemia – Christmas Special”. Ten sam dzień (albo nakładające się daty)
+# + to samo miejsce (wspólne słowo nazwy miejsca) + wspólne rzadkie słowo w tytule -> kandydat D1 dla dupes_ai (AI ocenia każdą parę raz).
+GEN = set("""brunch dinner lunch breakfast party night day christmas festive season winter new year eve nye boxing roast menu market festival show live
+concert experience celebration celebrations edition special family kids ladies weekend friday saturday sunday thursday dubai abu dhabi sharjah ajman
+fujairah ain ras khaimah umm quwain uae emirati film month the and with from at for by club beach bar hotel resort tour workshop session class
+open championship challenge run race series presents music dj santa gala""".split())
+GEN |= set("art arts years year museum gallery exhibition park mall season2026 the".split())
+def rare(t):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", R.norm(t)) if w not in GEN and not w.isdigit()}
+seen_pairs = set()
+for city, rows in by_city.items():
+    for i, a in enumerate(rows):
+        for b in rows[i+1:i+400]:
+            sa, sb = span(a), span(b)
+            if not (sa[0] <= sb[1] and sb[0] <= sa[1]):
+                continue
+            if a["start_time"] and b["start_time"] and a["start_time"] != b["start_time"] and a["start_date"] == b["start_date"]:
+                continue
+            va, vb = rare((a.get("venue") or "").split(",")[0]), rare((b.get("venue") or "").split(",")[0])
+            if not (va & vb or not va or not vb):
+                continue
+            if not ((rare(a["title"]) - va - vb) & (rare(b["title"]) - va - vb)):
+                continue
+            if R.titles_match(ct(a), ct(b)):
+                continue  # już wypisane wyżej
+            n += 1
+            print(f"D1|{city}|{sa[0]}..{sa[1]} {a.get('start_time') or ''} {a['title'][:50]} @{(a.get('venue') or '')[:25]} #{a['id']}"
+                  f" <> {sb[0]}..{sb[1]} {b.get('start_time') or ''} {b['title'][:50]} @{(b.get('venue') or '')[:25]} #{b['id']}")
 dl = db.get("deals", {"select": "id,title,venue,city,deal_type,days_of_week,start_time", "status": "eq.approved", "limit": "5000"})
 by_v = {}
 for d in dl: by_v.setdefault((d["city"], R.norm((d.get("venue") or "").split(",")[0])), []).append(d)

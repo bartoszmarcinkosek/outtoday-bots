@@ -1,0 +1,7 @@
+{
+ "note": "8.12: poprawki po fill-gaps – AED 295 na stronie Dubai Flea Market to opłata za stoisko dla sprzedawcy, nie wstęp; Latin Jazz – czytelny zapis.",
+ "fix_ids": [
+  {"table": "events", "id": "7be597ef-6098-4f7b-b137-99ab12c908a5", "set": {"price_text": null}},
+  {"table": "events", "id": "8af288df-a1ca-4cf2-b02f-7a5913ad63b6", "set": {"price_text": "First class free"}}
+ ]
+}

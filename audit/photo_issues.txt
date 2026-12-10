@@ -128,3 +128,64 @@
 2026-12-08 | event | ed81afd1-f7be-4107-9acd-15a824ed5b43 | Al Ain FC vs Hatta FC | got football-1 | AI: Night picture for a 16:45 afternoon match.
 2026-12-08 | event | 3e0d21ad-7f8a-462b-b044-b6893093f5bb | Christmas Party at Gogo Village | got xmas-60 | AI: Night market with adults drinking; card is a morning children's party with workshops and a Santa meet.
 2026-12-08 | event | c9ee70d9-cef2-4abe-9003-965b39c19437 | The World's Most Beautiful Voices: The Madrigal Singers Live in Concer | got concert-6 | AI: A standing electronic rave crowd does not match a seated choral madrigal concert in an auditorium.
+2026-12-09 | event | 2d764bff-c535-43b4-b0de-e928aed230e2 | Maya NYE Beach Party | got nye-50 | AI WEAK: Fits a New Year's party, but shows an indoor ballroom rather than a beach setting.
+2026-12-09 | event | a0241629-37ba-4e22-a028-07ca52e4d128 | New Year's Eve Gala Dinner with Sundeep Fernandes & Anand Raman | got nye-4 | AI WEAK: Fits New Year's Eve, but shows an outdoor beach scene rather than an indoor hotel gala.
+2026-12-09 | event | c53ed688-bdfd-4138-b6ab-42784743cb22 | Dubai Laughter Yoga Club Festive Special | got yoga-1 | AI WEAK: Beach and sunset scene doesn't match a city park event starting at 20:00
+2026-12-09 | event | 1b4c0d0f-9f47-420f-b210-e24504c4035d | Free Ludo Games Dubai @ Safa Sports Hall | got family-1 | AI: Outdoor kite-flying in a park, but the card is an indoor ludo games session at a sports hall.
+2026-12-09 | event | 20787f35-20d1-41ee-ab6a-e919384ad2a6 | Mindful Museum: Yoga Beneath the Dinosaurs (Mixed) | got yoga-1 | AI: Beach scene for an indoor museum yoga session under dinosaurs
+2026-12-09 | event | 2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc | UIM XCAT World Championship 2026 - Round Two | got sport-4 | AI: Boxing ring shows a different sport, not powerboat racing at a beach.
+2026-12-09 | event | 35ecfe64-fc76-4a72-99a6-0698b37839df | Playnest Sensory Session at XPark Jr | got family-4 | AI: Outdoor beach picnic for an indoor children's sensory play session at XPark Jr.
+2026-12-09 | event | 3bb7320a-40cb-40c7-8f0c-0dc85c90b230 | Full Moon Gong Bath Meditation | got yoga-1 | AI: Beach scene for an indoor gong bath at a healing institute
+2026-12-09 | event | 40a9ef58-9b42-4b72-979f-867fd46b1a47 | Little Acres Winter Holiday Camp | got kids-1 | AI: Soft-play hall doesn't match a holiday camp at a golf club with baking and exploring
+2026-12-09 | event | 5b6ee20a-0312-4490-8ee6-40618f8ea8c8 | Texas Holdem (Poker in Dubai) | got culture-2 | AI: Art installation in a gallery; the card is a Texas Hold'em poker night at a beach venue.
+2026-12-09 | event | 96020b28-7ab0-4f6e-94b4-0c782a1c98bd | Strength & Core Free Workout Session | got sport-4 | AI: A boxing arena does not match an outdoor free strength and core workout in a park.
+2026-12-09 | event | 9eaf203c-99f0-49c0-bd93-7bb999a4fbb5 | Desert Nomad Feta-Style Cheese Workshop | got workshop-80 | AI: Shows a office-style design meeting, not a hands-on cheese-making workshop with food.
+2026-12-09 | event | a529ca8a-f6d9-4217-ba8a-e34e717207fd | Evening Quest Walk: Dubai Boulevard, Downtown | got sport-4 | AI: Shows a boxing ring, but the card is an evening walking quest on Dubai Boulevard.
+2026-12-09 | event | b89135ec-3bf5-47b8-ac91-f5f26c2d400f | Cookie Decorating Workshop | got workshop-80 | AI: Shows a design studio meeting, not a cookie decorating workshop.
+2026-12-09 | event | bfbc4aa5-0f19-4413-b854-56c00fddc228 | Beyond Frost & Wonder | got festivals-3 | AI: Adult concert with fireworks doesn't match a family mall festive display with crafts and Santa.
+2026-12-09 | event | 0ab3989b-0ed5-45f4-a28c-616ecc9bb7ab | Reformer Beginner (level 1) | got workshop-81 | AI: Shows an art or drawing workshop, not a Reformer Pilates studio class.
+2026-12-09 | event | 1af09639-bc97-4ff4-b392-579caada646f | Mama After Dark - Night Swim | got swimming-1 | AI: Card is a night pool party at a city rooftop pool, not open sea swimming at sunset.
+2026-12-09 | event | 20daaea4-bedb-4852-a6b0-c211fc24fea2 | The Fixies New Year Adventure | got nye-40 | AI: Night fireworks scene for a midday indoor children's theatre show; skyline looks like another city.
+2026-12-09 | event | 3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8 | Flames of Christmas | got xmas-8 | AI: Shows an indoor festive dessert and turkey buffet, not a beach asado grilled over open flame
+2026-12-09 | event | 4b0b4404-d851-4e1d-98d7-b556dde5dc04 | Bioxal at Bâoli Dubai | got concert-50 | AI: Event starts at 2pm, but the photo is clearly a night scene.
+2026-12-09 | event | 4b6fb64e-888f-4002-8c18-6d75f1381273 | New Year's Eve Bash | got nye-50 | AI: Alcohol is shown on a card for an event in Sharjah
+2026-12-09 | event | 57b91697-f12f-4ca6-885e-77536222d0d0 | Yoga Classes | got workshop-80 | AI: Shows a design meeting or studio workshop, not a yoga class at a sports club.
+2026-12-09 | event | 69498408-7b33-47e7-944b-3499ab6dc6fb | Valentine's Day at Taier Al Monal | got food-5 | AI: Shows alcohol (red wine glass) on a card in Sharjah, which is not allowed.
+2026-12-09 | event | 96357ad7-e7e2-4e87-92bf-acddcf5ea70f | Revelry Booze O’ Clock | got dj-2 | AI: Card is a noon-start daytime drinks event, but the photo is clearly a night party.
+2026-12-09 | event | a648d8e1-7225-4a4f-99cb-1d1547d2937b | Sebastien Leger at Bâoli Dubai | got dj-2 | AI: Night club scene, but the event starts at 14:00 in the afternoon.
+2026-12-09 | event | c5cc022a-2700-441c-9ecc-3b801a4e6151 | Bootcamp | got fitness-1 | AI: Shows an outdoor beach-side sunset class, but the card is an indoor studio at a ladies club, with a man present.
+2026-12-09 | event | feb76073-2007-4e67-8147-715ba57f2579 | Jason Derulo at Urban Be Beach | got beaches-60 | AI: Bright daytime beach photo for a 21:00 night concert.
+2026-12-09 | place | 1fc5585c-d86e-4268-ad75-2629af6c376e | Hop On Hop Off Tour Of Abu Dhabi | got daytrips-1 | AI WEAK: Shows a rural mountain wadi, not Abu Dhabi city sights or a red open-top bus tour
+2026-12-09 | place | 62569975-f936-487e-b669-bcb6bf704b8f | Archaeological Tour | got daytrips-1 | AI WEAK: Pleasant photo, but the mountain wadi scenery doesn't match Mleiha's flat desert archaeological sites.
+2026-12-09 | place | 973e6854-386c-4e95-85f3-6c515460e536 | Royal Shaheen Private Dubai Falconry Safari With Breakfast | got daytrips-1 | AI WEAK: Shows a rocky mountain wadi rather than the Dubai desert reserve's dunes; a 4x4 on a road fits loosely.
+2026-12-09 | place | f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0 | Snorkeling Trip in Fujairah with Shared Transfers from Dubai | got daytrips-1 | AI WEAK: Fits Fujairah scenery but shows mountains, not the Gulf of Oman or snorkeling.
+2026-12-09 | place | 2f749fff-8a91-47e7-8ca4-4bd44a458cc5 | Dubai Morning Heritage Safari by Vintage G-Class & Al Marmoom Oasis | got daytrips-1 | AI WEAK: Shows a mountain gorge, not the Al Marmoom dunes; the oasis and vehicle loosely fit.
+2026-12-09 | place | 32f0726a-27d1-42d5-8d46-027bbc2926b6 | The Fort - Lisaili Desert Experience | got daytrips-1 | AI WEAK: Mountain wadi scene, not the dune desert camp the card describes; a generic arid landscape fits only loosely.
+2026-12-09 | place | f7c52c33-b080-40f2-a4ce-0bb56a84a1f7 | Private Sharjah City Tour | got daytrips-1 | AI WEAK: Scenic drive fits, but it looks like a mountain wadi, not Sharjah City
+2026-12-09 | event | 1b93de52-8f41-4c54-b478-8ab1d1409424 | Sunlit Christmas by the Sea | got xmas-1 | AI: Night indoor dinner scene, but the card is a daytime beachfront brunch at 13:00.
+2026-12-09 | event | 1c8221f5-c101-4871-a79c-a3cef6a8515c | InterNations After-Work Drinks at McGettigan's JLT | got community-3 | AI: Shows a daytime café brunch, not evening drinks at an Irish pub.
+2026-12-09 | event | 2689013e-0a65-4830-a9e9-fcea7d8bd1bd | Mama's Brunch After Party | got brunch-4 | AI: Card is an evening nightlife afterparty with DJ and drinks; photo shows a daytime brunch buffet.
+2026-12-09 | event | c407ca9d-ee48-4b9f-a6b8-5ed8d1148289 | New Year's Eve at Logs & Embers Smokehouse by the Beach | got nye-40 | AI: Skyline looks like another city's harbour, not Dubai or Palm Jumeirah.
+2026-12-09 | place | 4f5b1ee5-f559-4f65-8f76-e47936b6806e | Luxury Sahara Desert Oasis Dinner Without Dune Bashing | got daytrips-61 | AI: Shows dune bashing, which the card explicitly excludes; no oasis camp or dinner
+2026-12-09 | place | 636d231e-2fc5-4076-b0f8-78921a34538e | Dubai Marina Dinner Cruise with Live Music & Open Bar | got lm_marina-30 | AI: Clearly daytime photo for an evening dinner cruise card.
+2026-12-09 | event | 0447da8c-cb5e-4648-a09e-4171374f361b | Elite Running Race | got sport-50 | AI: Padel match shown for a running race; wrong sport and night picture for a morning event.
+2026-12-09 | event | 0f6fb766-1a9e-4604-8532-41697c206fcc | Sake Cellar Dinner with Tony | got dinner-1 | AI: Sake cellar dinner suggests Japanese food, but the photo shows steak, Italian pasta and wine.
+2026-12-09 | event | 45b28da2-5954-4d82-af75-0c7567a00d30 | Walk & Talk: Weekly Stroll & Social | got talk-51 | AI: Card is an outdoor group walk, but the photo shows an indoor panel discussion.
+2026-12-09 | event | 70e39aac-215d-47be-b1c9-aafe49fed1e8 | Pranzo d'Affari at Paparazzi Tuscan Restaurant | got food-1 | AI: Shows Middle Eastern food, but the card is a Tuscan Italian business lunch.
+2026-12-09 | event | 90a75dfe-7fe0-4514-af7f-8e303c56cfd8 | Omaha 5 Cards Poker Night | got community-1 | AI: Card is a poker night; photo shows a board game with no cards or poker table.
+2026-12-09 | event | a550f345-454a-4746-b3bb-38104d47594b | Kebdah Canyon   Loop | got sport-3 | AI: Shows tennis at night, but the card is an afternoon canyon hike.
+2026-12-09 | event | c8cd768c-3a6a-48c7-aaad-ea02c338129e | Christmas Eve Festive Roast | got xmas-9 | AI: Shows sea and beach, but the venue is an inland restaurant in Dubai Hills.
+2026-12-09 | event | f68b8a4c-683e-49fc-a386-8bfeba5a1fd3 | (Women Only) The Pretty Little Evening | got nightlife-61 | AI: Women-only event in Sharjah shows men and alcohol, and the skyline looks like Dubai.
+2026-12-09 | deal | 42a70158-151d-425f-9651-751bed12a415 | After Dark Friday Brunch | got brunch-50 | AI: Card is an after-dark Friday night brunch, but the photo is clearly daytime.
+2026-12-10 | place | 7328af86-4258-4663-a3e7-263448919333 | Evening 4 Hour Yacht Cruise with Unlimited Drinks | got lm_marina-3 | AI: Clearly daytime photo for an evening cruise; the card is about a night sail.
+2026-12-10 | place | 14885aa6-cf4b-467a-a286-91edc2f87dd4 | Private Traditional Dubai City Tour | got lm_downtown-32 | AI: Shows modern Downtown Dubai landmark, not the heritage Al Fahidi, creek or souq tour
+2026-12-10 | place | b6dccbb5-4245-43fc-a285-830e8a253038 | Private Sightseeing Tour of the Golden City of Dubai | got daytrips-1 | AI: Rugged mountain wadi, not Dubai city sights like Burj Al Arab, Al Bastakiya or the souks.
+2026-12-10 | event | 06243fb9-0423-4d50-9ab6-ebeaba9109be | Santa's Winter Wonderland Christmas Experience | got xmas-74 | AI WEAK: Santa is tiny in frame; the scene looks like an outdoor palm garden, not Ski Dubai's snow experience.
+2026-12-10 | event | 3899f70c-6576-4979-82f9-81ad40debd74 | Winter Art Camp | got family-50 | AI WEAK: Family theme fits, but it shows an outdoor stroll, not a children's art camp or studio.
+2026-12-10 | event | 5c6c3e3c-0a92-462f-ac6b-015bac2a3c66 | Rihanna Tribute Show | got lm_global_village-30 | AI WEAK: Shows a decorative wall detail rather than the Global Village venue or a music stage
+2026-12-10 | event | c7049dc0-31aa-4457-8186-9afbba9c29bb | Storytelling with Amal | got theatre-1 | AI WEAK: Fits performance loosely, but shows dance in a grand theatre, not a bookshop storytelling session.
+2026-12-10 | deal | 4fcba347-9f4e-4074-a100-919d6e8017ab | Wednesday Poolside Bottomless Drinks and Lunch | got lm_marina-32 | AI WEAK: Fits Dubai, but shows a marina waterfront rather than a poolside setting.
+2026-12-10 | event | 2e0f09d2-af06-4ef6-81ae-542de9c76ec9 | Christmas Eve Dinner in the Sand | got xmas-70 | AI WEAK: Festive picture fits, but it shows an indoor lobby, not the beach dinner on the sand.
+2026-12-10 | event | 4aa630eb-6712-4be5-95bc-feedcc8a4ce5 | The Echoes of Japan: Whispers in the Wind | got lm_madinat-31 | AI WEAK: Right Dubai area, but shows an outdoor daytime terrace, not the indoor evening music venue.
+2026-12-10 | place | 2af1e080-46a3-4f49-8be6-8469a140c2ab | Yas Marina Circuit Venue Tour | got lm_yas_marina_circuit-1 | AI WEAK: Correct venue, but a night shot for a daytime guided tour
+2026-12-10 | event | 7f330c0b-faad-4dd5-ac63-89e29f1e6821 | The Mayfair Affair – New Year's Eve | got nye-40 | AI WEAK: Fits New Year's Eve, but shows a fireworks crowd, not a dinner at a restaurant; skyline doesn't look like Dubai

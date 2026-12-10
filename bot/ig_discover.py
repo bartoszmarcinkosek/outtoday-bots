@@ -70,6 +70,27 @@ def db_pages() -> list[dict]:
     return out
 
 
+PRESS = re.compile(r"gulfnews|thenational(?!aq)|khaleej|timeout|whatson|lovin|secretdubai|gulftoday|emirates247|arabianbusiness|"
+                   r"zawya|wamnews|dubaieye|curlytales|insidedubai|uncovered|blog|magazine|news|mag$|guide$|guides$", re.I)
+
+
+def event_pages() -> list[dict]:
+    """9.12.2026 (Bartosz: „spróbuj znaleźć 100 więcej”): strony organizatorów z WYDARZEŃ w bazie, jedna strona na domenę.
+    Konto ze strony wydarzenia to zwykle organizator, nie miejsce – bez domyślnego venue (single=False)."""
+    db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+    out, doms = [], set()
+    for r in db.get("events", {"select": "title,venue,city,official_url", "status": "eq.approved", "order": "start_date.desc", "limit": "9000"}):
+        u = (r.get("official_url") or "").strip()
+        if not u.startswith("http") or PORTAL.search(u) or not r.get("city"):
+            continue
+        d = re.sub(r"^www\.", "", u.split("/")[2].lower())
+        if d in doms:
+            continue
+        doms.add(d)
+        out.append({"name": r.get("venue") or r.get("title"), "city": r["city"], "url": u, "single": False})
+    return out
+
+
 def handles_on(url: str, br) -> set[str]:
     html = ""
     try:
@@ -85,7 +106,7 @@ def handles_on(url: str, br) -> set[str]:
             found = {h.rstrip(".").lower() for _, link in page.get("links") or [] for h in HANDLE.findall(link or "")}
         except Exception:
             pass
-    return {h for h in found if h not in SKIP}
+    return {h for h in found if h not in SKIP and not PRESS.search(h)}
 
 
 def main() -> int:
@@ -93,11 +114,12 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--limit", type=int, default=1000)
     ap.add_argument("--db", action="store_true", help="tylko strony z ofert i miejsc w bazie")
+    ap.add_argument("--events", action="store_true", help="strony organizatorów z wydarzeń w bazie (jedna na domenę)")
     a = ap.parse_args()
     tok = os.environ["IG_ACCESS_TOKEN"].strip()
     data = json.load(open(IG_FILE, encoding="utf-8"))
     have = {x["username"].lower() for x in data["accounts"]}
-    plist = (db_pages() if a.db else pages())[: a.limit]
+    plist = (event_pages() if a.events else db_pages() if a.db else pages())[: a.limit]
     seen_url, where = set(), collections.defaultdict(list)
     with R.Browser() as br:
         for p in plist:
@@ -120,7 +142,7 @@ def main() -> int:
         names = {R.norm(x["name"] or "") for x in ps}
         # 30.11: liczymy różne STRONY (domeny), nie nazwy – kilka ofert jednego hotelu (różne restauracje) ma tę samą stronę
         doms = {re.sub(r"^www\.", "", (x["url"].split("/")[2] if "//" in x["url"] else x["url"]).lower()) for x in ps}
-        if len(doms) > 2 or (not a.db and len(names) > 2):
+        if len(doms) > 2 or (not (a.db or a.events) and len(names) > 2):
             report.append((h, f"pominięte: konto sieci/wspólne ({len(doms)} stron, {len(names)} miejsc)"))
             continue
         for wait in range(7):

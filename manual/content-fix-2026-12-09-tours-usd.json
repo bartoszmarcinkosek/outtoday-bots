@@ -1,0 +1,131 @@
+{
+ "note": "9.12.2026: Bartosz – cen nie przeliczać; przywrócone oryginalne ceny w USD ze strony sprzedawcy",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "1009f999-2304-4d94-91e9-c337255990ba",
+   "set": {
+    "price_text": "From USD 524"
+   }
+  },
+  {
+   "table": "places",
+   "id": "14885aa6-cf4b-467a-a286-91edc2f87dd4",
+   "set": {
+    "price_text": "From USD 451"
+   }
+  },
+  {
+   "table": "places",
+   "id": "18f7ec57-f3ca-46d5-9b3f-0c623849d9af",
+   "set": {
+    "price_text": "From USD 150"
+   }
+  },
+  {
+   "table": "places",
+   "id": "274fd266-d6b5-4455-8b1c-0c698474b871",
+   "set": {
+    "price_text": "From USD 705"
+   }
+  },
+  {
+   "table": "places",
+   "id": "32f0726a-27d1-42d5-8d46-027bbc2926b6",
+   "set": {
+    "price_text": "From USD 27"
+   }
+  },
+  {
+   "table": "places",
+   "id": "331e5c05-a483-4400-96d4-2d4dc91133dc",
+   "set": {
+    "price_text": "From USD 816"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3e2c7867-4736-409c-975a-32ab36ac6289",
+   "set": {
+    "price_text": "From USD 27"
+   }
+  },
+  {
+   "table": "places",
+   "id": "58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d",
+   "set": {
+    "price_text": "From USD 678"
+   }
+  },
+  {
+   "table": "places",
+   "id": "62f8042b-efc7-44e0-89b3-0d512354e176",
+   "set": {
+    "price_text": "From USD 841"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6a23182b-335e-42dd-88af-034fc675bf37",
+   "set": {
+    "price_text": "From USD 483"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6e1de641-7a84-4087-8657-6fdecae0dc51",
+   "set": {
+    "price_text": "From USD 1,005"
+   }
+  },
+  {
+   "table": "places",
+   "id": "89920ab9-b3bd-4c40-af1b-84b1e01c5aaa",
+   "set": {
+    "price_text": "From USD 39"
+   }
+  },
+  {
+   "table": "places",
+   "id": "990b6527-a64a-47d5-b387-10d175500ba5",
+   "set": {
+    "price_text": "From USD 177"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a03700d2-733e-4782-9af2-7127b3b1ab93",
+   "set": {
+    "price_text": "From USD 54"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e6f0f73b-fae0-45b5-920a-c2c264fd8dba",
+   "set": {
+    "price_text": "From USD 44"
+   }
+  },
+  {
+   "table": "places",
+   "id": "ed09ba79-6f19-4b6d-a6d4-8219ec565f45",
+   "set": {
+    "price_text": "From USD 89.00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f606c77d-58cb-4f61-8da0-a1bc421d29f6",
+   "set": {
+    "price_text": "From USD 130"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f7c52c33-b080-40f2-a4ce-0bb56a84a1f7",
+   "set": {
+    "price_text": "From USD 460"
+   }
+  }
+ ]
+}

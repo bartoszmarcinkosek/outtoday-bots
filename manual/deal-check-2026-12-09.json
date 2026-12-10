@@ -1,0 +1,25 @@
+{
+ "note": "9.12 (Bartosz „1. zrób teraz”): oferty bez znaczka Verified porównane ze stroną lokalu. The Fore: brunch co drugą sobotę, pakiet dla dzieci AED 350 (było 250). Ukryte do potwierdzenia: Fado (strona 404), Fahid Beach Club (strona przekierowuje na 404), Ladies' Night w W Lounge (strona baru nie wymienia ladies' night).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "2eacba50-f35e-4793-8d15-aa33dd781e6d",
+   "set": {
+    "price_text": "AED 500 soft drinks, AED 750 premium wine package, AED 350 kids (4+)",
+    "details": "A brunch held every second Saturday, bringing together dishes from The Bombay Club, Umi Kei, Mirabelle and Madame Li at Jumeirah Marsa Al Arab."
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "2ac0a44f-8685-42a7-856d-f5f3f80afc34",
+  "ed41f36a-ece8-4497-bd57-e9450cf1d9a3",
+  "bcbc7baf-92e9-4670-aead-246564fb5dc2",
+  "1c930a1d-3d3a-4914-b714-be108fc3b14b"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "2eacba50-f35e-4793-8d15-aa33dd781e6d",
+   "date": "2026-12-09"
+  }
+ ]
+}

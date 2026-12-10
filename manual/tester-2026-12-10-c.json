@@ -1,0 +1,3 @@
+{"note": "Tester B 10.12.2026 (poprawka): tytuł „New Year's Eve at Iris Dubai” bramka QA brała za duplikat każdego sylwestra w Dubaju (ogólny tytuł) – tytuł z nazwą miejsca na początku.",
+ "update_event_ids": [{"id": "d3fee161-8434-4c34-87b6-c8d8773e5f5e", "set": {"title": "Iris Dubai Harbour Countdown Party"}}],
+ "reject_event_ids": [], "update_deal_ids": [], "reject_deal_ids": [], "update_place_ids": [], "reject_places": [], "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []}

@@ -11,6 +11,10 @@ on:
         description: "Strony z ofert i miejsc w bazie (zamiast plików sources)"
         type: boolean
         default: false
+      events:
+        description: "Strony organizatorów z wydarzeń w bazie"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,12 +43,14 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IN_DRY: ${{ inputs.dry_run }}
           IN_DB: ${{ inputs.db }}
+          IN_EV: ${{ inputs.events }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
         run: |
           ARGS=()
           if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
           if [ "$IN_DB" = "true" ]; then ARGS+=(--db); fi
+          if [ "$IN_EV" = "true" ]; then ARGS+=(--events); fi
           python bot/ig_discover.py "${ARGS[@]}"
       - name: Zapis listy
         if: ${{ !inputs.dry_run }}

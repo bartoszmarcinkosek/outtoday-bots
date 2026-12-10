@@ -66,7 +66,7 @@ def main() -> int:
     today = R.today_uae().isoformat()
     rows = []
     for table, name_col in (("events", "venue"), ("places", "name"), ("deals", "venue")):
-        q = {"select": f"id,{name_col},city,official_url", "lat": "is.null", "status": "eq.approved",
+        q = {"select": f"id,{name_col},area,city,official_url", "lat": "is.null", "status": "eq.approved",
              "official_url": "not.is.null", "limit": "5000"}
         if table == "events":
             q["or"] = f"(end_date.gte.{today},start_date.gte.{today})"
@@ -113,7 +113,15 @@ def main() -> int:
     # Zabezpieczenia: (1) punkt "środek miasta" (sprzedawca nie zna miejsca), (2) ten sam punkt dla różnych miejsc,
     # (3) to samo miejsce z różnymi punktami na różnych stronach.
     PLACEHOLDERS = [(25.2048, 55.2708), (24.4539, 54.3773), (25.3463, 55.4209), (25.8007, 55.9762), (24.2075, 55.7447),
-                    (25.4052, 55.5136), (25.1288, 56.3265), (25.5647, 55.5552)] + list(CITY.values())
+                    (25.4052, 55.5136), (25.1288, 56.3265), (25.5647, 55.5552),
+                    (25.1124, 55.139)] + list(CITY.values())  # ostatni: ogólny punkt „Palm Jumeirah” (9.12.2026)
+    # 9.12.2026: karta nazywa daleką miejscowość, a strona podaje punkt gdzie indziej (Hatta Dam dostawała punkt w Downtown) – pomijamy.
+    FAR = {"hatta": (24.80, 56.12), "khor fakkan": (25.34, 56.35), "khorfakkan": (25.34, 56.35), "kalba": (25.05, 56.35),
+           "dibba": (25.60, 56.27), "masfout": (24.84, 56.08), "mleiha": (25.13, 55.88), "dhaid": (25.28, 55.88),
+           "jebel jais": (25.95, 56.13), "liwa": (23.13, 53.77), "sir bani yas": (24.33, 52.60), "jebel hafit": (24.06, 55.78),
+           "jebel hafeet": (24.06, 55.78), "al wathba": (24.20, 54.70), "ghantoot": (24.85, 54.85), "al qudra": (24.85, 55.35),
+           "marjan": (25.67, 55.74), "al aqah": (25.49, 56.36), "masafi": (25.30, 56.16)}
+    far_off = lambda r, hit: next((w for w, c in FAR.items() if w in f"{r.get('venue') or r.get('name') or ''} {r.get('area') or ''}".lower() and km(hit, c) > 25), "")  # noqa: E731
     vname = lambda r: frozenset(t for t in R._tokens(r.get("venue") or r.get("name") or "") if len(t) > 2)  # noqa: E731
     by_pt: dict = {}
     by_name: dict = {}
@@ -125,6 +133,8 @@ def main() -> int:
         why = ""
         if any(km(hit, p) <= 0.4 for p in PLACEHOLDERS):
             why = "środek miasta"
+        elif far_off(r, hit):
+            why = f"punkt daleko od: {far_off(r, hit)}"
         elif any(not (n & vname(r)) for n in names):
             why = "ten sam punkt dla różnych miejsc"
         elif any(km(hit, h) > 1 for h in by_name.get(vname(r), [])):

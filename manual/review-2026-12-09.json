@@ -1,0 +1,32 @@
+{
+ "note": "Poranny przegląd 9.12.2026: brak oczekujących wydarzeń i zmian; 1 oferta zatwierdzona (Wild West Wednesday, CLAW BBQ RAK – środy); z auto-zatwierdzonych odrzucone: wycieczka do Musandam (Oman), turkey takeaway (produkt), duplikat wędrówki Mushrif z błędnym miastem, duplikat gong bath, ogólne spotkania przy kawie/kluby książki bez programu; oferty: zwykła pozycja menu (COCO) i jednorazowy brunch bez daty (Atlon). Poprawione miejsca: XCAT runda 2 w Dubaju (Sunset Beach), Björn Again (Bla Bla), ToDA, Fun Run w Fujairze. Pinezki Sunset Beach wg OpenStreetMap. RB z 9.12 (ceny Anantara) celowo nadpisane przez kontrolę treści – pominięte.",
+ "approve_deal_ids": ["ab95db5c-7044-4402-9c33-94f5475301cd"],
+ "update_deal_ids": [
+  {"id": "ab95db5c-7044-4402-9c33-94f5475301cd", "set": {"days_of_week": [3]}}
+ ],
+ "reject_event_ids": [
+  "cfa02b3c-49d7-44a5-aded-1d47d358aa5b",
+  "efc19fb8-b79d-4f4c-bcd1-4d29472c0ce6",
+  "3228d55f-493f-47b4-ba2a-d9931d50c68a",
+  "ef689c5f-6992-419e-a112-d549034387d3",
+  "e5fb2c8b-b007-47ec-96a4-24c952ab42c7",
+  "5f740f65-e19d-41fd-a391-662a567cccd2",
+  "3aaef1f1-53d9-4010-88e0-c566eeb3a70b",
+  "3ff6c4cf-7636-4258-9c13-98451e22e493",
+  "4161d424-065f-4fa3-a065-6d1d51cb9ea3"
+ ],
+ "reject_deal_ids": [
+  "14b18119-6b97-4bc3-ba73-49d8948ba264",
+  "a1a731f2-6410-4a30-b6fe-095a79c33bd7"
+ ],
+ "update_event_ids": [
+  {"id": "2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc", "set": {"venue": "Sunset Beach, Umm Suqeim", "city": "Dubai"}},
+  {"id": "2bd34fff-aa93-480b-8e70-a9160b6009ef", "set": {"venue": "Bla Bla by McGettigan's"}},
+  {"id": "d04e6a63-5021-47e6-b0ec-ba11450c82a6", "set": {"venue": "Theatre of Digital Art (ToDA)"}},
+  {"id": "c44eb6c3-79a9-40f6-84f8-0c2d7b63ec50", "set": {"venue": "Al Bahar Hotel & Resort, Fujairah"}}
+ ],
+ "fix_ids": [
+  {"table": "events", "id": "f23001bc-1590-4f8e-a9b0-a4dce922b283", "set": {"lat": 25.1481, "lng": 55.1941}},
+  {"table": "places", "id": "583aa87f-98d3-447b-b5f2-cb738796bbe6", "set": {"lat": 25.1481, "lng": 55.1941}}
+ ]
+}

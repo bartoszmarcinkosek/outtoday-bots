@@ -1,0 +1,30 @@
+# 10.12.2026 nocna praca: brakujące wydarzenia Dubai Opera z mapy strony (diag_dubaiopera) – dla board_events --file
+event | Dubai | European Classics | https://www.dubaiopera.com/en/events/classical/european-classics
+event | Dubai | Ministry Of Sound Classical | https://www.dubaiopera.com/en/events/concerts/ministry-of-sound-classical
+event | Dubai | Season Finale Rhythms Without Borders By Uae National Orchestra | https://www.dubaiopera.com/en/events/live-performance/season-finale-rhythms-without-borders-by-uae-national-orchestra
+event | Dubai | Muntazah Al Khairan | https://www.dubaiopera.com/en/events/comedy/muntazah-al-khairan
+event | Dubai | Jimmy Carr | https://www.dubaiopera.com/en/events/comedy/jimmy-carr
+event | Dubai | Mina Nader | https://www.dubaiopera.com/en/events/comedy/mina-nader
+event | Dubai | Taha Desouky Stand Up Comedy | https://www.dubaiopera.com/en/events/comedy/taha-desouky-stand-up-comedy
+event | Dubai | Dubai Opera 10Th Anniversary Gala | https://www.dubaiopera.com/en/events/classical/dubai-opera-10th-anniversary-gala
+event | Dubai | The Marriage Of Figaro Ballet | https://www.dubaiopera.com/en/events/ballet/the-marriage-of-figaro-ballet
+event | Dubai | To This Land We Belong Emirati Creations World Premiere | https://www.dubaiopera.com/en/events/concerts/to-this-land-we-belong-emirati-creations-world-premiere
+event | Dubai | God Save The Queen | https://www.dubaiopera.com/en/events/rock/god-save-the-queen
+event | Dubai | Marilyne Naaman | https://www.dubaiopera.com/en/events/concerts/marilyne-naaman
+event | Dubai | The Amy Winehouse Band | https://www.dubaiopera.com/en/events/concerts/the-amy-winehouse-band
+event | Dubai | Mohandis Al Thauq Al Aam | https://www.dubaiopera.com/en/events/comedy/mohandis-al-thauq-al-aam
+event | Dubai | Munawar Faruqui Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/munawar-faruqui-live-at-dubai-comedy-festival
+event | Dubai | Mo Gilligan Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/mo-gilligan-live-at-dubai-comedy-festival
+event | Dubai | Katherine Ryan Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/katherine-ryan-live-at-dubai-comedy-festival
+event | Dubai | Zarna Garg Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/zarna-garg-live-at-dubai-comedy-festival
+event | Dubai | John Achkar Feena Nehke Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/john-achkar-feena-nehke-live-at-dubai-comedy-festival
+event | Dubai | One Year Of Pepperoni Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/one-year-of-pepperoni-live-at-dubai-comedy-festival
+event | Dubai | Amit Tandon Live At Dubai Comedy Festival | https://www.dubaiopera.com/en/events/comedy/amit-tandon-live-at-dubai-comedy-festival
+event | Dubai | Gipsy Kings Symphonic | https://www.dubaiopera.com/en/events/pop/gipsy-kings-symphonic
+event | Dubai | Prateek Kuhad Full Moon Chamber Tour Dubai | https://www.dubaiopera.com/en/events/indie-folk/prateek-kuhad-full-moon-chamber-tour-dubai
+event | Dubai | Romantic Masters | https://www.dubaiopera.com/en/events/concerts/romantic-masters
+event | Dubai | Titize A Venetian Dream | https://www.dubaiopera.com/en/events/acrobatic/titize-a-venetian-dream
+event | Dubai | Rock Concert | https://www.dubaiopera.com/en/events/comedy/rock-concert
+event | Dubai | Benjamin Clementine | https://www.dubaiopera.com/en/events/pop/benjamin-clementine
+event | Dubai | Luca Minnelli | https://www.dubaiopera.com/en/events/classical-music/luca-minnelli
+event | Dubai | Queen Of The Night | https://www.dubaiopera.com/en/events/opera/queen-of-the-night

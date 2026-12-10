@@ -1,0 +1,45 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "715fbe2c-d0aa-4da6-a9d8-b3edc0996d69",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "bd0b91d8-cb4b-4239-8f5b-a7d21d68e7d0",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 40 (adults)",
+    "price_min_aed": 40.0
+   }
+  },
+  {
+   "id": "11e4ceec-de9c-49f2-96ca-3f58f6487f11",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "7ba0eaff-e570-4590-82e2-1fc07e3af435",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "689a7d3c-7b6f-490a-b0b7-f960c6efe079",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  }
+ ]
+}

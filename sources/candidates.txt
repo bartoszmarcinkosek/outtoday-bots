@@ -134,7 +134,7 @@ al_ain_fc | Al Ain | Al Ain FC fixtures | https://alainclub.ae/fc/ar/fixtures-re
 ad_media_office_alain | Al Ain | Abu Dhabi Media Office – events in Al Ain Region | https://www.mediaoffice.abudhabi/en/topic/events-in-al-ain-region/
 emirates_racing | Dubai | Emirates Racing Authority season calendar | https://emiratesracing.com/season-calendar/current-season
 uaeerf_jumping | Abu Dhabi | UAE Equestrian & Racing Federation jumping calendar | https://uaeerf.ae/en/Content/Jumping/Calendar
-egf_tournaments | Dubai | Emirates Golf Federation tournaments | https://egfgolf.ae/tournaments
+# ODRZUCONE 10.12.2026 (amatorskie turnieje) egf_tournaments | Dubai | Emirates Golf Federation tournaments | https://egfgolf.ae/tournaments
 difc_events | Dubai | DIFC what's on | https://www.difc.com/whats-on/events
 expo_al_dhaid | Sharjah | Expo Al Dhaid | https://expo-centre.ae/expo-al-dhaid-events/
 sharjah_ladies_club | Sharjah | Sharjah Ladies Club events calendar | https://www.slc.ae/en/events/eventcalendar

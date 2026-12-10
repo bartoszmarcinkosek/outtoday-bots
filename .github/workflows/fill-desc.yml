@@ -1,5 +1,8 @@
 name: Fill descriptions
 on:
+  # 10.12.2026 (Bartosz „tak”): co noc opisy NOWYCH kart z krótkim opisem – max 10 wydarzeń + 5 ofert + 5 miejsc (ok. 0,08 USD/noc)
+  schedule:
+    - cron: "41 22 * * *"   # 02:41 Dubaj
   workflow_dispatch:
     inputs:
       from:
@@ -11,8 +14,16 @@ on:
       dry:
         type: string
         default: ""
+      minlen:
+        description: "Opis krótszy niż tyle znaków jest uzupełniany"
+        type: string
+        default: "40"
+      limit:
+        description: "Najwyżej tyle kart (ok. 0,004 USD za kartę)"
+        type: string
+        default: "150"
 permissions:
-  contents: read
+  contents: write
 jobs:
   f:
     runs-on: ubuntu-latest
@@ -21,7 +32,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null && python bot/fill_desc.py
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
+      - if: github.event_name != 'schedule'
+        run: python bot/fill_desc.py
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
@@ -29,6 +42,24 @@ jobs:
           DRY: ${{ github.event.inputs.dry }}
           TABLE: ${{ github.event.inputs.table }}
           FROM: ${{ github.event.inputs.from || '2026-11-27' }}
+          MINLEN: ${{ github.event.inputs.minlen || '40' }}
+          LIMIT: ${{ github.event.inputs.limit || '150' }}
+      - if: github.event_name == 'schedule'
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TRIED: audit/desc_tried.txt
+          MINLEN: "40"
+        run: |
+          touch audit/desc_tried.txt
+          FROM=$(TZ=Asia/Dubai date +%F) TABLE=events LIMIT=10 python bot/fill_desc.py || true
+          TABLE=deals LIMIT=5 python bot/fill_desc.py || true
+          TABLE=places LIMIT=5 python bot/fill_desc.py || true
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/desc_tried.txt
+          git diff --cached --quiet || git commit -qm "Opisy nocne: lista sprawdzonych kart"
+          for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs; sleep $((i*5)); done
       - name: Bramka jakości – lista nowych pozycji do sprawdzenia (QA after bots)
         if: always()
         uses: actions/upload-artifact@v4

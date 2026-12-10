@@ -39,16 +39,24 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q -r requirements.txt
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
       - name: Darmowa kontrola
         run: |
           { echo "# Raport jakości $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') (Dubaj) – nadpisywany co noc"; 
-            python bot/linkcheck.py | grep -E "^(LK|LA)\|" || true;
+            python bot/linkcheck.py | grep -E "^(LK|LA|LB)\|" || true;
             python bot/link_tls_fix.py | grep -E "^LT\|" || true;
             python bot/diag_dupes2.py | python bot/dupes_ai.py | grep -E "^DUP\|" || true;
             python bot/quality_free.py | grep -E "^QF\|" || true;
-            python bot/popular.py || true; } > audit/quality_report.txt
+            python bot/popular.py || true;
+            python bot/diag_today.py || true;
+            python bot/diag_cost_event.py | grep -E "^CE\|" || true; } > audit/quality_report.txt
           grep -cE "^LK\|" audit/quality_report.txt || true
+      # 9.12.2026 (Bartosz: „jak to naprawić na zawsze?”): darmowa kontrola dzielnic tą samą logiką co apka.
+      # ZQ|OTHER – karty w „Other areas”; ZQ|PIN_FAR – pinezka daleko od dzielnicy z adresu (zła pinezka albo złe słowo).
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - name: Dzielnice (darmowe)
+        run: (npx -y tsx app/scripts/zone-check.ts | grep -E "^ZQ\|" >> audit/quality_report.txt) || true
       - name: Porównanie ze źródłem (AI)
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -62,7 +70,40 @@ jobs:
       - if: always()
         run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
-          git add data/popular.json audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
+          git add data/popular.json audit/cards_today.txt audit/cost_per_event.txt audit/quality_trend.txt audit/quality_report.txt audit/dupes_judged.json audit/source_checked.json audit/content_issues.txt manual/verified-*.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -qm "Quality daily" && (git push -q || (git pull -q --rebase && git push -q)))
           F=$(grep -oE "SV\|FILE\|.*" /tmp/sv.log 2>/dev/null | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; GH_TOKEN=${{ github.token }} gh workflow run manual-add.yml -f files="$F"; fi
+      - name: Godziny z grafik Instagrama (co noc, ok. 0,03 USD)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run ig-time.yml --ref main -f dry_run=false || true
+      - name: Sobota – oferty kontra strona lokalu (bez AI)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: '[ "$(TZ=Asia/Dubai date +%w)" = "6" ] && gh workflow run deal-check.yml --ref main || true'
+      - name: Skrót skrzynki OutToday (Bartosz 9.12)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run inbox-digest.yml --ref main || true
+      - name: Zapas dla spóźnionych cronów (event-hints, coverage – nd i śr)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 9.12: cron GitHuba nie odpalił event-hints w nocy; Cloudflare uruchamia quality-daily punktualnie, więc stąd
+          # startujemy boty nd/śr (czas Dubaju), jeśli nie ruszyły w ostatnich 20 h.
+          DOW=$(TZ=Asia/Dubai date +%w)
+          if [ "$DOW" = "0" ] || [ "$DOW" = "3" ]; then
+            # 9.12 (Bartosz): bot prasowy tylko w niedzielę (0,52 USD za wydarzenie – za drogo); sprzedawcy biletów nd i śr
+            WS="coverage.yml"; [ "$DOW" = "0" ] && WS="event-hints.yml coverage.yml"
+            for W in $WS; do
+              LAST=$(gh run list -w $W -L1 --json createdAt -q '.[0].createdAt' 2>/dev/null || true)
+              if [ -z "$LAST" ] || [ $(( $(date +%s) - $(date -d "$LAST" +%s) )) -gt 72000 ]; then
+                echo "start $W"; gh workflow run $W || true
+              fi
+            done
+          fi

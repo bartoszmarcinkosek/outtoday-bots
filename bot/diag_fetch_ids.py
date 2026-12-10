@@ -5,7 +5,7 @@ import os, sys, re
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-ids = [l.split()[0] for l in open(os.path.join(os.path.dirname(__file__), "..", "audit", "fetch_ids.txt")) if l.strip() and not l.startswith("#")][:40]
+ids = [l.split()[0] for l in open(os.path.join(os.path.dirname(__file__), "..", "audit", "fetch_ids.txt")) if l.strip() and not l.startswith("#")][:int(os.environ.get("FI_MAX") or 140)]
 rows = []
 for t, cols in (("deals", "id,city,title,venue,days_of_week,start_time,end_time,price_text,valid_until,official_url,details"),
                 ("events", "id,city,title,venue,start_date,start_time,end_time,price_text,end_date,official_url,description"),

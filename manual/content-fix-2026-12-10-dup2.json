@@ -1,0 +1,12 @@
+{
+ "note": "10.12.2026: duplikat \u2013 Hisn Khorfakkan (zostaje karta Hisn Khor Fakkan z linkiem Sharjah Museums)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "83101e8b-21b5-4ad8-9654-8acfd56fd9f6",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

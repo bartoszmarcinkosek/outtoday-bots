@@ -1,0 +1,43 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2b28e1c0-1ae0-4997-b144-1964d7f2ff67",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cd6e6bc0-7084-4ac9-a098-03ce5d05239c",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7f724fe-49c5-4f98-b3c2-42a0b1c2f396",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c44eb6c3-79a9-40f6-84f8-0c2d7b63ec50",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2fcfd471-6115-4bc5-ab04-f6ff9a288962",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00"
+   }
+  }
+ ]
+}

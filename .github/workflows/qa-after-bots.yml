@@ -19,6 +19,7 @@ on:
       - "Fill descriptions"
       - "Opening hours table (Open now)"
       - "Board places (tourism boards -> places)"
+      - "Board tours (tour sellers -> Day Trips)"
     types: [completed]
   workflow_dispatch:
     inputs:

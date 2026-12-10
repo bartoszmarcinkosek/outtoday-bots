@@ -1,0 +1,2 @@
+{"note": "10.12.2026 nocna praca: duplikat wycieczki u dwóch sprzedawców – The Black Boats (rejs motorówką Marina–Atlantis) jest i w Platinumlist (pełniejszy opis, 60/100 min, cena w AED – zostaje), i w Arabian Adventures (zdjęta).",
+ "fix_ids": [{"table": "places", "id": "89920ab9-b3bd-4c40-af1b-84b1e01c5aaa", "set": {"status": "rejected"}}]}

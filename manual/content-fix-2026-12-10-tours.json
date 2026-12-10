@@ -1,0 +1,103 @@
+{
+ "note": "10.12.2026 nocna praca: wstrzymane wycieczki (Day Trips) sprawdzone na stronach botem. Zatwierdzone: regularne wycieczki w ZEA. Zdjęte: 2 prywatne warianty HeliDubai (jest już karta Dubai Helicopter Tour z HeliDubai), Day Trip Grand Mosque+Louvre z Tiqets (ta sama wycieczka jest z Platinumlist z ceną w AED), House Of Pearls – Family of 12 (pakiet rodzinny z dziwną nazwą; link prowadzi do wersji dla 4 osób).",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "2af1e080-46a3-4f49-8be6-8469a140c2ab",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "14885aa6-cf4b-467a-a286-91edc2f87dd4",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "274fd266-d6b5-4455-8b1c-0c698474b871",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2c8841e2-5d75-4ba0-82f5-da9ead473fcb",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "973e6854-386c-4e95-85f3-6c515460e536",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "b6dccbb5-4245-43fc-a285-830e8a253038",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e377af3b-6a4b-4664-83b3-755546d45bfb",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0",
+   "set": {
+    "status": "approved"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4a6600f6-7ae2-42a3-b32c-5fd2a43805d3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "d25c3e4d-207b-4dbf-95a9-6114a2be3b98",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "ed09ba79-6f19-4b6d-a6d4-8219ec565f45",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "5ba563f4-c178-43fa-b827-3940efe2e92d",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

@@ -27,7 +27,8 @@ export function LocationSheet(props: {
   const km = (key: string) => (props.me && ZONE_CENTER[key] ? distanceKm(props.me, ZONE_CENTER[key]) : null);
   const zoneList = ZONES.filter((z) => (props.available[props.city] ?? []).includes(z.key))
     .map((z) => ({ ...z, km: km(z.key) }))
-    .sort((a, b) => (a.km != null && b.km != null ? a.km - b.km : a.label.localeCompare(b.label)));
+    // „Other areas” zawsze na końcu listy
+    .sort((a, b) => (Number(a.key.endsWith('_other')) - Number(b.key.endsWith('_other'))) || (a.km != null && b.km != null ? a.km - b.km : a.label.localeCompare(b.label)));
   const toggle = (key: string) => {
     const next = props.zones.includes(key) ? props.zones.filter((z) => z !== key) : [...props.zones, key];
     props.onChange(props.city, next);

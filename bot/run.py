@@ -463,7 +463,7 @@ ITEM_SCHEMA = {
         "is_free": {"type": "boolean", "description": "True ONLY if the page says free / free entry / complimentary."},
         "kid_friendly": {"type": "boolean", "description": "True only if the page says it is for children or families."},
         "registration_required": {"type": "boolean"},
-        "description": {"type": ["string", "null"], "description": "One or two short sentences written in YOUR OWN WORDS (never copy sentences from the page), only facts from the page."},
+        "description": {"type": ["string", "null"], "description": "One or two short sentences written in YOUR OWN WORDS (never copy sentences from the page), only facts from the page. Aim for two sentences (90–260 characters) when the page gives enough facts: what happens, who performs or what is included, what is specific about it (line-up, programme, format). If the page gives too few facts, write one sentence – never pad with generic phrases."},
         "detail_url": {"type": ["string", "null"], "description": "URL of this event's own page, copied from the LINKS list. Null if none."},
         "organiser_url": {"type": ["string", "null"], "description": "Only for tourism-board sources: the organiser's own website or ticket page for this event, copied exactly from the EXTERNAL LINKS list. Null if none."},
         "evidence": {
