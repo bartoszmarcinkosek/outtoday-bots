@@ -2231,6 +2231,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['4fcba347-9f4e-4074-a100-919d6e8017ab', ['day_pass-52']],  // Poolside lunch w FIVE LUXE JBR – basen nad morzem zamiast panoramy Mariny
   ['2e0f09d2-af06-4ef6-81ae-542de9c76ec9', ['xmas-9']],  // Christmas Eve Dinner in the Sand (Nikki Beach) – świąteczny stół na plaży zamiast lobby
   ['4aa630eb-6712-4be5-95bc-feedcc8a4ce5', ['immersive-1']],  // Echoes of Japan w TODA (sztuka cyfrowa) – sala immersyjna zamiast tarasu
+  ['0447da8c-cb5e-4648-a09e-4171374f361b', ['running-40']],  // Elite Running Race (Hazza bin Zayed Stadium) – biegacze, bez Burj Khalifa (było bez zdjęcia)
+  ['a550f345-454a-4746-b3bb-38104d47594b', ['trail_mountain-1']],  // Kebdah Canyon Loop (Szardża) – górski szlak (było bez zdjęcia)
+  ['42a70158-151d-425f-9651-751bed12a415', ['brunch-62']],  // After Dark Friday Brunch (Malibu Sky Lounge) – wieczorny brunch (było bez zdjęcia)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
