@@ -1,0 +1,36 @@
+name: Hours from Google (godziny nowych miejsc)
+# 10.12.2026 (Bartosz): godziny otwarcia nowych miejsc z Google Maps – bez AI, w darmowej puli Google. Co niedzielę 04:37 Dubaj.
+on:
+  schedule:
+    - cron: "37 0 * * 0"
+  workflow_dispatch:
+    inputs:
+      max:
+        type: string
+        default: "60"
+permissions:
+  contents: write
+  actions: write
+concurrency: hours-google
+jobs:
+  h:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          GOOGLE_GEOCODE_KEY: ${{ secrets.GOOGLE_GEOCODE_KEY }}
+          MAX: ${{ inputs.max || '60' }}
+        run: pip install -q -r requirements.txt && python bot/hours_google.py | tee /tmp/hg.log
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/hours_google_tried.txt manual/hours-google-*-auto.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "Godziny z Google" && for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs; sleep $((i*5)); done)
+          F=$(grep -oE "HG\|FILE\|.*" /tmp/hg.log | cut -d'|' -f3 || true)
+          if [ -n "$F" ]; then sleep 5; gh workflow run manual-add.yml -f files="$F"; fi
