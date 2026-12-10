@@ -16,6 +16,11 @@ FROM = int(os.environ.get("FROM_DAYS") or 0)
 CATS = set(filter(None, (os.environ.get("CATS") or "").split(",")))
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TODAY = R.today_uae()
+# 10.12.2026 (Bartosz „włączyć”, ok. 2–3 USD/mies.): tryb nocny PAGE_ONLY=1 – bez wyszukiwania w sieci, tylko strona z karty
+# (official_url) + najtańszy model, ok. 0,002 USD za kartę; NEW_DAYS=2 – tylko nowe karty.
+PAGE_ONLY = os.environ.get("PAGE_ONLY") == "1"
+NEW_DAYS = int(os.environ.get("NEW_DAYS") or 0)
+SOCIAL = ("instagram.com", "facebook.com", "tiktok.com", "x.com", "wa.me", "linktr.ee")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36", "Accept-Language": "en"}
 BAD = ("timeout", "whatson", "yalla", "wikipedia", "tripadvisor", "lovin", "blog", "reddit", "facebook.com", "tiktok.com", "allevents", "koobit", "cobone", "groupon")
 RULES = f"""You find the TICKET PRICE of one event in the United Arab Emirates. Today is {TODAY.isoformat()}. Use web search.
@@ -62,9 +67,12 @@ def num_forms(x):
 def main():
     db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
     end = (TODAY + dt.timedelta(days=DAYS)).isoformat()
-    ev = db.get("events", {"select": "id,title,venue,city,category,start_date,end_date,official_url,is_free", "status": "eq.approved", "price_text": "is.null",
+    ev = db.get("events", {"select": "id,title,venue,city,category,start_date,end_date,official_url,is_free,created_at", "status": "eq.approved", "price_text": "is.null",
                            "or": f"(end_date.gte.{TODAY.isoformat()},start_date.gte.{TODAY.isoformat()})", "limit": "3000"})
     ev = [e for e in ev if not e.get("is_free")]
+    if NEW_DAYS:  # tryb nocny: tylko karty dodane w ostatnich dniach
+        cut = (TODAY - dt.timedelta(days=NEW_DAYS)).isoformat()
+        ev = [e for e in ev if (e.get("created_at") or "")[:10] >= cut]
     start = (TODAY + dt.timedelta(days=FROM)).isoformat()
     ev = [e for e in ev if e["start_date"] <= end and (e.get("end_date") or e["start_date"]) >= start and (not CATS or e.get("category") in CATS)]
     seen = {}
@@ -81,9 +89,21 @@ def main():
     upd, log, usage = [], [], {"in": 0, "out": 0, "search": 0}
     for e in ev:
         q = f"Event: {e['title']}\nVenue: {e.get('venue') or ''}\nCity: {e['city']}\nDate: {e['start_date']}" + (f" to {e['end_date']}" if e.get("end_date") else "") + f"\nKnown link: {e.get('official_url') or '-'}"
+        kw = {"tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}]}
+        if PAGE_ONLY:
+            u0 = e.get("official_url") or ""
+            if not u0.startswith("http") or any(h in u0 for h in SOCIAL):
+                continue
+            if br is None:
+                br = R.Browser().__enter__()
+            pt = page_text(u0, br)
+            if len(pt) < 400:
+                log.append(f"{TODAY.isoformat()} | {e['id']} | unreadable (finder page)")
+                continue
+            q += f"\n\nDo NOT search. Use only this page ({u0}); put this exact link in url.\nPAGE TEXT:\n{pt[:9000]}"
+            kw = {}
         try:
-            m = client.messages.create(model=MODEL, max_tokens=1200, system=RULES, messages=[{"role": "user", "content": q}],
-                                       tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 3}])
+            m = client.messages.create(model=MODEL, max_tokens=1200, system=RULES, messages=[{"role": "user", "content": q}], **kw)
             usage["in"] += m.usage.input_tokens; usage["out"] += m.usage.output_tokens
             usage["search"] += getattr(getattr(m.usage, "server_tool_use", None), "web_search_requests", 0) or 0
             t = "".join(getattr(b, "text", "") or "" for b in m.content if getattr(b, "type", "") == "text")
