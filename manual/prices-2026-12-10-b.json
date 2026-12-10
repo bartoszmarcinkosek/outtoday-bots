@@ -1,0 +1,216 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "1fa4c672-df0d-4d16-b2d9-ca0fb4908c35",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "0b48c8f8-4910-498b-9fb3-0405bcd00d6c",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 395",
+    "price_min_aed": 395.0
+   }
+  },
+  {
+   "id": "0c71dd8e-fe23-4cf5-900b-6271a65b3440",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 345",
+    "price_min_aed": 345.0
+   }
+  },
+  {
+   "id": "270e8f43-4ee8-4914-8280-4c0fd03607e9",
+   "set": {
+    "is_free": false,
+    "price_text": "From USD 28.34"
+   }
+  },
+  {
+   "id": "2cc7df6f-5c81-43d9-9ce0-5f0e208ce1fc",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "d1e58dfa-e2d7-4a1f-9e81-2d4f4663c2ab",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 199",
+    "price_min_aed": 199.0
+   }
+  },
+  {
+   "id": "7fb5501a-ea5b-493f-9afd-a428faaffe1d",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 249",
+    "price_min_aed": 249.0
+   }
+  },
+  {
+   "id": "ac5e1b40-3992-46d6-aaa0-262f710475b0",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 157.50",
+    "price_min_aed": 157.5
+   }
+  },
+  {
+   "id": "bb865b94-d1f8-4891-aded-27adfc92c337",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 100",
+    "price_min_aed": 100.0
+   }
+  },
+  {
+   "id": "554fa09b-4c2a-4208-851d-7647fb47867d",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 116",
+    "price_min_aed": 116.0
+   }
+  },
+  {
+   "id": "5ee5d03e-640c-4870-b565-5cd658017273",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 265",
+    "price_min_aed": 265.0
+   }
+  },
+  {
+   "id": "5c40426a-57d2-4b33-bf19-b30d9775541f",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 350",
+    "price_min_aed": 350.0
+   }
+  },
+  {
+   "id": "6872e726-f9ea-405b-a47c-5b6522027e2a",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 149 a day",
+    "price_min_aed": 149.0
+   }
+  },
+  {
+   "id": "726493bc-8c15-44ec-8833-abfcde33bdc4",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 890",
+    "price_min_aed": 890.0
+   }
+  },
+  {
+   "id": "c816c8dd-07b9-42e8-96a5-9e9c758a80d5",
+   "set": {
+    "is_free": false,
+    "price_text": "From 70.84 USD"
+   }
+  },
+  {
+   "id": "feb76073-2007-4e67-8147-715ba57f2579",
+   "set": {
+    "is_free": false,
+    "price_text": "From 70.84 USD"
+   }
+  },
+  {
+   "id": "9225d7b6-dea3-47e4-9401-2ec248589d57",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 225",
+    "price_min_aed": 225.0
+   }
+  },
+  {
+   "id": "b34c51a5-7a13-430e-9742-1655ff835ebb",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 75",
+    "price_min_aed": 75.0
+   }
+  },
+  {
+   "id": "f457885f-4318-4021-9d97-eaea4bb0b15a",
+   "set": {
+    "is_free": false,
+    "price_text": "USD 34.01"
+   }
+  },
+  {
+   "id": "fbdf0868-2d68-4fd4-91cd-3359a9c46621",
+   "set": {
+    "is_free": false,
+    "price_text": "From USD 28.34"
+   }
+  },
+  {
+   "id": "8c127cfa-b061-459f-915d-d1fcbf60a1a9",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "16c7d6a5-b7bc-48be-978f-abfba96c053b",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 399",
+    "price_min_aed": 399.0
+   }
+  },
+  {
+   "id": "5b605ef9-6e0e-4671-bd71-c4ea4ebd0c46",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 85",
+    "price_min_aed": 85.0
+   }
+  },
+  {
+   "id": "9edbcda7-c467-48a8-a198-b01a718a45f1",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 85",
+    "price_min_aed": 85.0
+   }
+  },
+  {
+   "id": "ebadf8b1-696b-4f3b-81e4-2f76d47fce2a",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 85",
+    "price_min_aed": 85.0
+   }
+  },
+  {
+   "id": "24a0319d-8e83-454a-9328-1f85249228ea",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  },
+  {
+   "id": "eae9260b-30e5-4f88-91ee-f2985c5f5e08",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 95",
+    "price_min_aed": 95.0
+   }
+  }
+ ]
+}
