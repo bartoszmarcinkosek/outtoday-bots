@@ -56,7 +56,10 @@ TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets
                 ("Abu Dhabi", "https://feverup.com/en/abu-dhabi", r"feverup\.com/m/\d+/?$"),
                 ("Ras Al Khaimah", "https://rak.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
                 # 10.12.2026 (nocna praca): Platinumlist Ajman odpowiada botowi (diag_tl_bms: status 200, 5 linków do wydarzeń); BookMyShow nadal bez robots.txt – pomijamy
-                ("Ajman", "https://ajman.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$")]
+                ("Ajman", "https://ajman.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
+                # 10.12.2026 (kontrola czwartkowa): Platinumlist Al Ain i Fujairah odpowiadają botowi (diag_ticketlists2: status 200, 10 i 4 linki do wydarzeń)
+                ("Al Ain", "https://al-ain.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
+                ("Fujairah", "https://fujairah.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$")]
 # 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
 # 10.12.2026: mapy strony z adresami wydarzeń (lista na stronie w JavaScript): (miasto, mapa, wzorzec adresu wydarzenia)
 SITEMAP_LISTS = [("Dubai", "https://www.dubaiopera.com/sitemap/events", r"dubaiopera\.com/en/events/[a-z0-9-]+/[a-z0-9-]+/?$")]
