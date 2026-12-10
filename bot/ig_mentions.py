@@ -29,7 +29,11 @@ HUBS = ["dubai_calendar", "visitdubai", "dubaiculture", "visitabudhabi", "abudha
         "etihadarena.ae", "cocacolaarena", "dubaiopera", "alserkalavenue", "madinatjumeirah", "soukmadinatjumeirah",
         "visit.hatta", "eidaletihad", "dubaifitnesschallenge", "thegalleriauae", "marjanrak", "alainzoouae"]
 EXTRA_HUBS = ["khorfakkanbeach", "khorfakkanamphitheatre", "almajazwaterfront", "alnoorisland", "discovermleiha", "shurooqsharjah",
-              "citycentrefujairah", "fujairahmalluae", "albaharhotelandresort", "sharjahgsc", "shjladiesclub", "sharjahart"]
+              "citycentrefujairah", "fujairahmalluae", "albaharhotelandresort", "sharjahgsc", "shjladiesclub", "sharjahart",
+              # 10.12.2026 (cel 1000 kont): dzielnice, centra i duże ośrodki – oznaczają dziesiątki lokali i organizatorów
+              "citywalkdubai", "alqana_ae", "aljadashj", "thebeachdubai", "atlantisthepalm", "atlantistheroyal", "emaarentertainment",
+              "almajazamphitheatre", "alzorah", "hilimall", "mallofuaq", "citycentreajman", "almarjanisland", "visitjebeljais",
+              "mamshabeachsaadiyat", "artdubai", "jameelartscentre", "culturalfoundation", "manaratalsaadiyat", "louvreabudhabi"]
 PLAIN = re.compile(r"(?<![\w@./-])([a-z0-9]{2,}(?:[._][a-z0-9]{2,}){1,3}|[a-z]{4,24}(?:dubai|uae|abudhabi|dxb|auh|rak|shj|sharjah|ajman|fujairah|alain|hotel|resort|mall|beach|club|events|festival)\b)(?![\w/-])")
 JUNK = re.compile(r"^www\.|\.(com|net|org|co|io|me|ly|info|gov)$|^\d|\.\d+$", re.I)
 MENTION = re.compile(r"(?<![\w.])@([A-Za-z0-9_.]{3,30})")
