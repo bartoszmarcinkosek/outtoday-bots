@@ -39,7 +39,7 @@ import * as SplashScreen from 'expo-splash-screen';
 const BOOT = Date.now();
 SplashScreen.preventAutoHideAsync().catch(() => {});
 try { SplashScreen.setOptions({ duration: 350, fade: true }); } catch {}
-import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
+import { CITY_CENTER, DEFAULT_RADIUS, NEIGHBOURS, QUIET_MIN, QUIET_NEXT, ZONES, ZONE_CENTER, distanceKm } from './src/zones';
 
 type Tab = 'today' | 'events' | 'places' | 'deals';
 type ListTab = Exclude<Tab, 'today'>;
@@ -975,10 +975,28 @@ function Main({ fresh }: { fresh: boolean }) {
                 if (y != null && h > y) { restoreTo.current = null; listRef.current?.scrollToOffset({ offset: y, animated: false }); }
               }}
               scrollEventThrottle={32}
-              ListFooterComponent={endedCount > 0 ? (
-                <Pressable onPress={() => setShowEnded((v) => !v)} hitSlop={10} style={{ paddingVertical: 14, alignItems: 'center' }}>
-                  <Text style={styles.endedLine}>{endedCount} ended earlier today · <Text style={styles.seeAll}>{showEnded ? 'Hide' : 'Show'}</Text></Text>
-                </Pressable>
+              ListFooterComponent={(endedCount > 0 || (list.length < QUIET_MIN && !extra.length && (QUIET_NEXT[city] ?? []).length > 0)) ? (
+                <View>
+                  {endedCount > 0 && (
+                    <Pressable onPress={() => setShowEnded((v) => !v)} hitSlop={10} style={{ paddingVertical: 14, alignItems: 'center' }}>
+                      <Text style={styles.endedLine}>{endedCount} ended earlier today · <Text style={styles.seeAll}>{showEnded ? 'Hide' : 'Show'}</Text></Text>
+                    </Pressable>
+                  )}
+                  {list.length < QUIET_MIN && !extra.length && (QUIET_NEXT[city] ?? []).length > 0 && (
+                    <View style={styles.quietBox} accessibilityLabel={`Quiet week in ${city}`}>
+                      <Text style={styles.quietTitle}>Quiet week in {city}</Text>
+                      <Text style={styles.quietText}>See what's on nearby (20–30 min):</Text>
+                      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, marginTop: 10 }}>
+                        {(QUIET_NEXT[city] ?? []).map((n) => (
+                          <Pressable key={n.label} onPress={() => { count('filter', `quiet:${city}->${n.label}`, city); changeWhere(n.city, n.zone ? [n.zone] : []); offsets.current[tab] = 0; }}
+                            style={styles.quietBtn} accessibilityRole="button" accessibilityLabel={`Show ${n.label}`}>
+                            <Text style={styles.quietBtnText}>{n.label}</Text>
+                          </Pressable>
+                        ))}
+                      </View>
+                    </View>
+                  )}
+                </View>
               ) : undefined}
               ListHeaderComponent={!list.length && nearby.length ? (
                 <Text style={styles.todayDate}>Nothing in {zones.length ? zones.map((z) => ZONES.find((x) => x.key === z)?.label ?? z).join(', ') : 'this area'} for these filters. Closest to it:</Text>
@@ -1656,6 +1674,11 @@ const styles = StyleSheet.create({
   secTitle: { color: colors.text, fontSize: 21, fontFamily: fonts.head },
   seeAll: { color: colors.primary, fontSize: 14, fontWeight: '600' },
   endedLine: { color: colors.muted, fontSize: 14 },
+  quietBox: { marginTop: 18, padding: 16, borderRadius: 14, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface },
+  quietTitle: { color: colors.text, fontSize: 17, fontWeight: '700' },
+  quietText: { color: colors.muted, fontSize: 14, marginTop: 4 },
+  quietBtn: { paddingHorizontal: 14, paddingVertical: 9, borderRadius: 999, backgroundColor: colors.primary },
+  quietBtnText: { color: '#112141', fontSize: 14, fontWeight: '700' },
   endedTag: { color: colors.muted, fontSize: 12, fontWeight: '700', marginBottom: 4, marginLeft: 4, textTransform: 'uppercase' },
   strip: { backgroundColor: colors.surface, borderRadius: 16, padding: 12, marginBottom: 14 },
   stripBtn: { alignItems: 'center', paddingVertical: 8, borderRadius: 12, flex: 1, marginHorizontal: 2 },

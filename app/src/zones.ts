@@ -212,3 +212,13 @@ export const NEIGHBOURS: Record<string, string[]> = {
   'Umm Al Quwain': ['Ajman', 'Ras Al Khaimah'], 'Ras Al Khaimah': ['Umm Al Quwain'], 'Fujairah': [],
   'Abu Dhabi': [], 'Al Ain': [],
 };
+
+/** 10.12.2026 (Bartosz 8.12 „ok”): gdy w małym emiracie jest mało pozycji, pod listą propozycja sąsiednich (20–30 min jazdy).
+ *  Nie zmienia miasta bez stuknięcia. Klucz `city|zone` = konkretna dzielnica innego miasta (Khor Fakkan dla Fujairah). */
+export const QUIET_NEXT: Record<string, { city: string; zone?: string; label: string }[]> = {
+  'Umm Al Quwain': [{ city: 'Ajman', label: 'Ajman' }, { city: 'Ras Al Khaimah', label: 'RAK' }, { city: 'Sharjah', label: 'Sharjah' }],
+  'Fujairah': [{ city: 'Sharjah', zone: 'shj_east', label: 'Khor Fakkan' }, { city: 'Ras Al Khaimah', label: 'RAK' }],
+  'Al Ain': [{ city: 'Abu Dhabi', label: 'Abu Dhabi' }],
+  'Ajman': [{ city: 'Sharjah', label: 'Sharjah' }, { city: 'Umm Al Quwain', label: 'Umm Al Quwain' }],
+};
+export const QUIET_MIN = 5;
