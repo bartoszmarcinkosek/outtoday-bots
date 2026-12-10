@@ -27,6 +27,13 @@ else:
     ev = [dict(r, title=r["name"], venue=r["name"], start_date="") for r in db.get("places", {"select": "id,name,city,official_url,description", "status": "eq.approved", "limit": "8000"})]
 short = [e for e in ev if len((e.get("description") or "").strip()) < MINLEN]
 short.sort(key=lambda e: e.get("start_date") or "")  # najbliższe wydarzenia najpierw (LIMIT obcina resztę)
+# 10.12.2026 (Bartosz „tak”, ok. 2,4 USD/mies.): tryb nocny – TRIED=audit/desc_tried.txt pamięta karty już sprawdzone,
+# żeby co noc nie płacić drugi raz za te same karty bez faktów na stronie; bierze tylko nowe.
+TRIED = os.environ.get("TRIED", "")
+tried = set()
+if TRIED and os.path.exists(TRIED):
+    tried = {l.split("|")[0].strip() for l in open(TRIED, encoding="utf-8") if l.strip()}
+short = [e for e in short if e["id"] not in tried]
 todo = [e for e in short if (e.get("official_url") or e.get("url")) and not any(h in (e.get("official_url") or e.get("url") or "") for h in SOCIAL)][:LIMIT]
 print(f"L|{TABLE}: opis krótszy niż {MINLEN} znaków: {len(short)}, z czytelnym linkiem (do sprawdzenia): {len(todo)}, tylko social/bez linku: {len(short) - len([e for e in short if (e.get('official_url') or e.get('url')) and not any(h in (e.get('official_url') or e.get('url') or '') for h in SOCIAL)])}")
 if DRY:
@@ -63,4 +70,7 @@ with R.Browser() as br:
         db.update(TABLE, {"id": e["id"]}, {FIELD: desc[:400]})
         done += 1; print("L|OK", e["title"][:50], "|", desc[:120])
         time.sleep(1)
+if TRIED and todo:
+    with open(TRIED, "a", encoding="utf-8") as f:
+        f.write("".join(f"{e['id']} | {TABLE} | {R.today_uae().isoformat()}\n" for e in todo))
 print(f"L|opisy: {done}, pominięte: {skip}, koszt wg cennika licznika budżetu ok. ${usage['in']/1e6*0.10 + usage['out']/1e6*0.50:.3f}")
