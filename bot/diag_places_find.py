@@ -20,8 +20,16 @@ for t, nm in (("places", "name"), ("events", "venue"), ("deals", "venue")):
         if not v or G.VAGUE.search(v) or r["city"] not in G.CITY:
             continue
         items.append((t, r["id"], r["city"], v))
+FIELDS = {"places": "places.displayName,places.formattedAddress,places.location,places.primaryType,places.regularOpeningHours,places.businessStatus",
+          "events": "places.displayName,places.formattedAddress,places.location,places.primaryType",
+          "deals": "places.displayName,places.formattedAddress,places.location,places.primaryType,places.businessStatus"}
+# 10.12.2026: miejsca bez godzin też (Google regularOpeningHours) – linie PH|
+for r in db.get("places", {"select": "id,city,name,lat,hours_text,category", "status": "eq.approved", "lat": "not.is.null", "limit": "3000"}):
+    if not (r.get("hours_text") or "").strip() and r["city"] in G.CITY and r.get("category") not in ("daytrips",):
+        items.append(("places", r["id"], r["city"], r["name"]))
 seen = {}
 n = 0
+errs = 0
 for t, i, city, v in items:
     k = (v.lower(), city)
     if k not in seen:
@@ -31,14 +39,17 @@ for t, i, city, v in items:
         c = G.CITY[city]
         try:
             j = requests.post("https://places.googleapis.com/v1/places:searchText", timeout=30,
-                              headers={"X-Goog-Api-Key": KEY, "X-Goog-FieldMask": "places.displayName,places.formattedAddress,places.location,places.primaryType"},
+                              headers={"X-Goog-Api-Key": KEY, "X-Goog-FieldMask": FIELDS[t]},
                               json={"textQuery": f"{v}, {city}, United Arab Emirates", "maxResultCount": 1, "regionCode": "AE",
                                     "locationBias": {"circle": {"center": {"latitude": c[0], "longitude": c[1]}, "radius": 50000}}}).json()
         except Exception as e:
             j = {"error": {"message": type(e).__name__}}
         if "error" in j:
             print("PF|ERR|" + str(j["error"].get("message", ""))[:150]); seen[k] = None
-            if n <= 2: continue
+            errs += 1
+            if errs >= 3:
+                print("PF|STOP|3 błędy – przerywam"); break
+            continue
         p = (j.get("places") or [None])[0]
         seen[k] = p
     p = seen[k]
@@ -47,5 +58,8 @@ for t, i, city, v in items:
     la, lo = p["location"]["latitude"], p["location"]["longitude"]
     print("|".join(["PF", t, i, city, v.replace("|", "/"), p.get("displayName", {}).get("text", "").replace("|", "/"),
                     p.get("formattedAddress", "").replace("|", "/"), f"{la:.6f}", f"{lo:.6f}", str(round(G.km(G.CITY[city], (la, lo)), 1)),
-                    p.get("primaryType", ""), "BLOK" if f"{v}|{city}" in blocked else ""]))
+                    p.get("primaryType", ""), "BLOK" if f"{v}|{city}" in blocked else "", p.get("businessStatus", "")]))
+    oh = p.get("regularOpeningHours")
+    if oh:
+        print(f"PH|{t}|{i}|{v.replace('|', '/')}|" + " ; ".join(oh.get("weekdayDescriptions") or []) + "|" + json.dumps(oh.get("periods") or [], separators=(",", ":")))
 print(f"PF|SUMMARY|wpisów {len(items)}|zapytań {n}")
