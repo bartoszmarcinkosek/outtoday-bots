@@ -69,6 +69,35 @@ def core(s: str) -> set[str]:
     return {w for w in re.findall(r"[a-z0-9]+", (s or "").lower()) if w not in GENERIC and not w.isdigit() and len(w) > 1}
 
 
+# 10.12.2026 (Bartosz: „popraw” – kontrola duplikatów była za ostra): różne oferty tego samego rodzaju NIE są duplikatem,
+# gdy nazwy różnią się miejscem (Marina vs Creek), czasem trwania (1 h vs 3 h, także słownie), wielkością (35 ft vs 50 ft),
+# porą dnia (rano vs wieczór) albo jedna jest prywatna, a druga wspólna.
+PLACEW = {"marina", "creek", "palm", "jbr", "atlantis", "burj", "arab", "khalifa", "yas", "saadiyat", "corniche", "hatta", "lisaili",
+          "lahbab", "fossil", "liwa", "jais", "ghail", "harbour", "harbor", "bluewaters", "canal", "deira", "bastakiya", "kayak", "mangrove",
+          "louvre", "ferrari", "warner", "seaworld", "mosque", "frame", "miracle", "global", "musandam", "khor", "fakkan", "kalba", "dibba", "fujairah", "ajman"}
+NUMW = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6", "seven": "7", "eight": "8", "nine": "9", "ten": "10",
+        "twelve": "12", "half": "0.5"}
+
+
+def _feat(name: str) -> dict:
+    t = (name or "").lower().replace("-", " ")
+    words = re.findall(r"[a-z]+", t)
+    nums = set(re.findall(r"\d+(?:\.\d+)?", t)) | {NUMW[w] for w in words if w in NUMW and w != "half"}
+    return {"place": PLACEW & set(words), "nums": nums, "times": TIMES & set(words), "private": "private" in words}
+
+
+def distinct(a: str, b: str) -> bool:
+    """True, gdy dwie nazwy wycieczek to na pewno różne oferty (patrz komentarz wyżej)."""
+    fa, fb = _feat(a), _feat(b)
+    if fa["place"] != fb["place"]:  # inne miejsce albo dodatkowy punkt programu (np. „with Louvre”, „with Ferrari World”)
+        return True
+    if fa["nums"] and fb["nums"] and not fa["nums"] & fb["nums"]:
+        return True
+    if fa["times"] and fb["times"] and not fa["times"] & fb["times"]:
+        return True
+    return fa["private"] != fb["private"]
+
+
 def tour_dup(name: str, area: str, op: str, places: list[dict]) -> list[dict]:
     """Inna karta Day Trips, która jest tą samą wycieczką u innego sprzedawcy: ten sam rdzeń nazwy (słowa poza ogólnymi,
     ≥ 2/3 wspólnych, min. 2), a do tego ten sam operator albo ten sam obszar. Nie duplikat: inna pora dnia (rano / wieczorem)
@@ -180,7 +209,10 @@ def main() -> int:
                 name = re.sub(r"[\s,&+–-]+\S*$", "", name[:76]).strip(" ,&+–-")
                 name = re.sub(r"\s+(at|with|and|in|the|of|for|from|to|by)$", "", name, flags=re.I)
             op = (d.get("operator") or "").strip()
-            dup = [p for p in places if p.get("city") == city and similar(name, p["name"])] or tour_dup(name, d.get("area") or "", op, places)
+            # 10.12: porównujemy tylko z wycieczkami (nie z miejscami typu „Jebel Jais” czy „La Perle”) i bez kart zdjętych
+            tours_live = [p for p in places if p.get("status") != "rejected" and str(p.get("source_name") or "").startswith("Tour seller list")]
+            dup = [p for p in tours_live if p.get("city") == city and similar(name, p["name"])] or tour_dup(name, d.get("area") or "", op, tours_live)
+            dup = [p for p in dup if not distinct(name, p.get("name") or "")]
             if dup:
                 new_seen.append(t["url"]); print(f"BT|DUP|{name}|jest: {dup[0]['name']} ({dup[0]['status']})"); skipped += 1; continue
             desc = (d.get("description") or "").strip()
@@ -194,7 +226,7 @@ def main() -> int:
             out.append(row)
             if not a.dry_run:
                 db.insert("places", row)
-            places.append({"name": name, "city": city, "status": "pending", "official_url": t["url"], "area": row.get("area"),
+            places.append({"name": name, "city": city, "status": "pending", "source_name": row.get("source_name"), "official_url": t["url"], "area": row.get("area"),
                            "source_name": row["source_name"], "category": "daytrips"})
             added += 1
             print(f"BT|ADD|{name}|{city}|{d.get('price_text') or '-'}|{desc[:120]}")
