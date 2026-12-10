@@ -458,6 +458,8 @@ const RULES: [RegExp, string][] = [
   // tester B 6.12: Junior Dubai Desert Classic dostawał dorosłego golfistę (golf-50)
   [/\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
+  // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
+  [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
   [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],

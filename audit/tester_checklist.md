@@ -178,3 +178,7 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-10 | Link do strony innego hotelu (Rixos Bab Al Bahr) przy wydarzeniu w Fujairah Rotana | Orthodox Christmas Brunch | odrzucone – brak źródła
 2026-12-10 | Turniej golfowy ze zdjęciem Topgolfa nocą (drugi raz) | Hero Dubai Desert Classic | photos.ts ONLY_IF golf-62 (range/Topgolf/social/night)
 2026-12-10 | Ta sama wycieczka (SAF Archive) jako karta na każdy dzień | 12.12 i 13.12 | jedna karta 12–13.12 z godzinami w opisie
+2026-12-11 | Ten sam koncert jako 2 karty, jedna z datami innego wydarzenia z listy areny | Dimash Qudaibergen (Etihad Arena): 9.05 i „14–23.05” (daty Charlie and the Chocolate Factory) | błędna odrzucona
+2026-12-11 | Indyk na wynos / lunch biznesowy jako wydarzenie | QE2 Festive Turkey; Pranzo d'Affari (Paparazzi, Platinumlist) | odrzucone
+2026-12-11 | Złe miasto z opisu Meetup (Al Marjan Island = RAK, karta w Szardży) | Beginners Run (AFC) | miasto i miejsce poprawione
+2026-12-11 | Wyścig łodzi motorowych ze stadionem piłkarskim | Dubai GP Boat Racing Final Showdown (Nessnass Beach) | photos.ts RULES: power boat / xcat / boat racing → powerboat

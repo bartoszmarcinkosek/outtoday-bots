@@ -1,0 +1,21 @@
+{
+ "note": "Tester A 11.12.2026: 140 kart (56 miejsc bez odznaki + 84 nigdy nieoglądanych wydarzeń z 9–10.12). Odrzucone: Dimash Qudaibergen 6c11afe5 – druga karta tego samego koncertu z błędnymi datami 14–23.05 (to daty Charlie and the Chocolate Factory na etihadarena.ae; koncert 9.05.2027 zostaje w 318d4712); QE2 Festive Turkey – indyk na wynos (produkt); Pranzo d'Affari – zwykły lunch biznesowy z Platinumlist jako wydarzenie. Poprawki: Beginners Run – Al Marjan Island to Ras Al Khaimah (nie Szardża), co niedzielę; Kebdah Canyon / Loop – tytuł; teatr Alliance Française – tytuł bez „(30/1)” i miejsce; Elite Running Race – opis ze strony ADSC (1/3/5/10 km); Jones Turkey Grazing – cena bez waluty. Zdjęcie: Dubai GP Boat Racing ze stadionem piłkarskim → reguła powerboat. Checked by OutToday: Wadi Dahir Sulphur Pools (OSM: wadis Dahir ~1,4 km od pinezki), Madha & Nahwa (OSM: Wadi Madha / Nahwa, pinezka uzupełniona). UAQ Ghost Village – pinezka ze starego miasta UAQ (OSM), bez odznaki (część rozebrana, brak świeżego źródła).",
+ "update_event_ids": [
+  {"id": "492eda43-159e-47d9-9d0f-5dfd6f5b50d3", "set": {"city": "Ras Al Khaimah", "venue": "Running track, Al Marjan Island", "description": "A weekly beginners running session by Active Fitness Community (AFC) on the running track of Al Marjan Island, Ras Al Khaimah, every Sunday 6–7pm. For all fitness levels, focused on building confidence and consistency."}},
+  {"id": "a550f345-454a-4746-b3bb-38104d47594b", "set": {"title": "Kebdah Canyon Loop Hike"}},
+  {"id": "d04c3243-924d-446b-b806-42d93f2f001a", "set": {"title": "Meeting of Cleopatra and the Queen of Sheba (French theatre)", "venue": "Alliance Française de Dubai, Oud Metha", "price_text": "AED 150 (AED 130 early bird before 11 January)"}},
+  {"id": "0447da8c-cb5e-4648-a09e-4171374f361b", "set": {"description": "The Elite Race, organised by the Presidential Guard Command with the Abu Dhabi Sports Council for UAE National Day, at Hazza bin Zayed Stadium in Al Ain. Four distances – 1, 3, 5 and 10 km – open to the community, with prizes for participants. Registration on the ADSC page."}},
+  {"id": "b8509100-3ed8-43e9-b784-15514301012e", "set": {"price_text": "AED 1,199 for a whole turkey for up to 6 guests (72-hour advance booking)"}}
+ ],
+ "reject_event_ids": ["6c11afe5-b634-422f-96ed-468ba267a29f", "0b48c8f8-4910-498b-9fb3-0405bcd00d6c", "70e39aac-215d-47be-b1c9-aafe49fed1e8"],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [{"id": "f81fe899-f261-414d-838b-3c10ca0a8448", "date": "2026-12-11"}, {"id": "fc3ec583-9b8e-4d3f-b416-ce38541275a8", "date": "2026-12-11"}],
+ "fix_ids": [
+  {"table": "places", "id": "fc3ec583-9b8e-4d3f-b416-ce38541275a8", "set": {"lat": 25.2706, "lng": 56.2783}},
+  {"table": "places", "id": "a4a41f29-b56f-4306-8289-df81a59de0ee", "set": {"lat": 25.5909, "lng": 55.5754}}
+ ]
+}

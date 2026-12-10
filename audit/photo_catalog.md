@@ -804,3 +804,32 @@ yoga-50 | joga na plaży o zachodzie słońca, kilka osób na matach, morze
 music-6 | wielki koncert w hali: lasery, reflektory, tłum z rękami w górze
 oasis-1 | ścieżka między palmami daktylowymi wzdłuż kanału falaj, góra w tle
 culture-4 | biała galeria z wielkimi obrazami abstrakcyjnymi, dwoje zwiedzających, ławka
+attractions-3 | kryty rollercoaster w neonowych światłach, ludzie w wagoniku (park rozrywki)
+beaches-4 | pusta plaża z wieżą ratownika, fale, kilka osób w wodzie
+catcafe-1 | jasna kawiarnia z kotami: półki do wspinania, kanapa, goście, wieżowce za oknem
+cropfarm-3 | farma: wielbłądy, owce i kozy na piasku, poidło, zadaszenie z liści
+day_pass_dubai-3 | basen infinity z leżakami między wieżowcami Dubai Marina
+desert-35 | obóz na pustyni o zmierzchu: lampiony na piasku, siedziska, dekoracja
+desert-51 | terenówki na wydmach w dzień (dune bashing)
+desert-82 | trzy białe terenówki pod wysoką czerwoną wydmą, ludzie wchodzą na wydmę
+dressage-1 | jeździec na siwym koniu w ujeżdżeniu na piaszczystej arenie, palmy
+flowermarket-1 | hala targu kwiatowego: róże, lilie, storczyki, sprzedawczynie
+indoor_skydive-1 | tunel aerodynamiczny: osoba w niebieskim kombinezonie unosi się, instruktor
+lm_creek-2 | prawdziwe zdjęcie: abry z pasażerami na Dubai Creek, budynki Deiry
+lm_creek-30 | prawdziwe zdjęcie: przystań nad zatoką z drewnianą łodzią, niskie budynki (Creek / Festival City)
+lm_downtown-30 | prawdziwe zdjęcie: The Address Downtown i Souk Al Bahar nad jeziorem Burj, dzień
+lm_heritage_village_ad-2 | prawdziwe zdjęcie: wejście do budynku w stylu arabskim, trawnik, palmy (Heritage Village Abu Zabi)
+lm_marina-33 | prawdziwe zdjęcie: Dubai Marina – jachty przy promenadzie, wieżowce, palmy
+lm_marina-6 | prawdziwe zdjęcie: kanał Dubai Marina z wieżowcami, mała łódka
+lm_marina-7 | prawdziwe zdjęcie: drewniany dhow w Dubai Marina na tle wieżowców
+lm_p_abra_creek-31 | prawdziwe zdjęcie: abra z flagą ZEA płynie po Creek, panorama Deiry
+lm_p_arabias_wildlife-1 | prawdziwe zdjęcie: lampart arabski wśród traw w wybiegu
+lm_p_enam-2 | prawdziwe zdjęcie: biały mercedes na wielkich kołach monster truck przy hali muzeum
+lm_p_hatta-2 | prawdziwe zdjęcie: napis HATTA na zboczu górskim
+lm_p_jumeirah_mosque-3 | prawdziwe zdjęcie: Jumeirah Mosque – kopuła i dwa minarety, błękitne niebo
+lm_p_wadi_shawka-2 | prawdziwe zdjęcie: skaliste góry i szutrowa droga w wadi
+lm_rafisah-31 | prawdziwe zdjęcie: jezioro tamy Al Rafisah wśród gór, kajaki, ludzie na brzegu
+lm_yas_marina_circuit-1 | prawdziwe zdjęcie: tor Yas Marina nocą, smugi świateł, hotel W z kolorową siatką
+mtb-1 | rowerzysta MTB na suchym szlaku wśród akacji, wydmy w tle
+parks-51 | staw w parku z fontanną, rowerki wodne, palmy
+shelter-80 | psy ze schroniska głaskane przez wolontariusza pod zadaszeniem
