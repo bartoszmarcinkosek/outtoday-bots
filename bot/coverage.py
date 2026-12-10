@@ -58,6 +58,21 @@ TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets
                 # 10.12.2026 (nocna praca): Platinumlist Ajman odpowiada botowi (diag_tl_bms: status 200, 5 linków do wydarzeń); BookMyShow nadal bez robots.txt – pomijamy
                 ("Ajman", "https://ajman.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$")]
 # 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
+# 10.12.2026: mapy strony z adresami wydarzeń (lista na stronie w JavaScript): (miasto, mapa, wzorzec adresu wydarzenia)
+SITEMAP_LISTS = [("Dubai", "https://www.dubaiopera.com/sitemap/events", r"dubaiopera\.com/en/events/[a-z0-9-]+/[a-z0-9-]+/?$")]
+MONTHS = {m: i + 1 for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"])}
+
+
+def page_dates(txt: str) -> list[str]:
+    """Daty z tekstu strony („10 Dec 2026”, „Dec 10, 2026”) jako RRRR-MM-DD."""
+    out = []
+    for d, m, y in re.findall(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?,?\s+(20\d\d)", txt, re.I):
+        out.append(f"{y}-{MONTHS[m.lower()]:02d}-{int(d):02d}")
+    for m, d, y in re.findall(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)", txt, re.I):
+        out.append(f"{y}-{MONTHS[m.lower()]:02d}-{int(d):02d}")
+    return out
+
+
 PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$", re.I)
 # Na listach Platinumlist są też stałe atrakcje i bilety wstępu – to nie wydarzenia (porównujemy je osobno z miejscami).
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
@@ -201,6 +216,38 @@ def main() -> int:
                     if not have:
                         missing.append(("event", city, nm, href))
                 lines.append(f"events ({urlparse(url).netloc}) | {url} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
+            # 10.12.2026 (nocna praca): Dubai Opera – lista na stronie jest w JavaScript, ale mapa strony /sitemap/events ma adresy
+            # wydarzeń (52, w tym minione). Bez AI: otwieramy tylko brakujące strony i bierzemy je, gdy tekst ma datę od dziś wzwyż
+            # (inaczej board_events płaciłby co przebieg za minione spektakle).
+            for city, sm, pat in SITEMAP_LISTS:
+                n = h = 0
+                ok, why = R.robots_allows(sm)
+                if not ok:
+                    print(f"CX|{sm}|{why}")
+                    continue
+                st, body = br.fetch_raw(sm)
+                locs = [u for u in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", body or "", re.I) if re.search(pat, u)]
+                allk = {(e.get(k) or "").split("?")[0].rstrip("/").lower() for e in evs for k in ("official_url", "url", "source_url")}
+                for u in locs:
+                    n += 1
+                    if u.rstrip("/").lower() in allk:
+                        h += 1
+                        continue
+                    nm = name_from("", u)
+                    if any(similar(nm, e["title"]) for e in evs):
+                        h += 1
+                        continue
+                    try:
+                        pg = br.fetch(u)
+                    except Exception:  # noqa: BLE001
+                        continue
+                    dates = [x for x in page_dates(pg.get("text") or "") + [str(z.get("start") or "")[:10] for z in (pg.get("structured") or [])] if x]
+                    if dates and max(dates) >= today.isoformat():
+                        missing.append(("event", city, nm, u))
+                    else:
+                        print(f"CS|{u}|bez przyszłej daty na stronie ({max(dates) if dates else 'brak daty'}) – pomijam")
+                    time.sleep(2)
+                lines.append(f"events (mapa strony {urlparse(sm).netloc}) | {sm} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
             for city, (n, h) in sorted(per.items()):
                 lines.append(f"events (Platinumlist) | {city} | wzorzec {n} | mamy {h} | {round(100 * h / n) if n else 0}%")
     for l in lines:

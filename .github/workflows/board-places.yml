@@ -18,6 +18,10 @@ on:
         description: "events = tylko wydarzenia"
         type: string
         default: ""
+      file:
+        description: "lista braków dla wydarzeń (domyślnie audit/coverage_missing.txt)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -58,6 +62,8 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IN_DRY: ${{ inputs.dry_run }}
           IN_ONLY: ${{ inputs.only }}
+          IN_FILE: ${{ inputs.file }}
         run: |
           ARGS=(--limit 200); if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
+          if [ -n "$IN_FILE" ]; then ARGS+=(--file "$IN_FILE"); fi
           python bot/board_events.py "${ARGS[@]}"

@@ -37,16 +37,17 @@ TOOL = {"name": "event", "description": "Card for an event in an app about going
     "required": ["keep", "title", "category", "start_date", "venue", "city", "description", "kid_friendly"]}}
 
 
-SELLER = {"platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster", "feverup": "Fever"}
+SELLER = {"dubaiopera.com": "Dubai Opera", "platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster", "feverup": "Fever"}
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=100)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--file", default="audit/coverage_missing.txt", help="lista braków (10.12.2026: np. audit/opera_missing.txt – tylko Dubai Opera)")
     a = ap.parse_args()
     todo = []
-    for l in open(os.path.join(ROOT, "audit", "coverage_missing.txt"), encoding="utf-8"):
+    for l in open(os.path.join(ROOT, a.file), encoding="utf-8"):
         p = [x.strip() for x in l.split("|")]
         if len(p) >= 4 and p[0] == "event" and p[3].startswith("http"):
             todo.append({"city": p[1], "name": p[2], "url": p[3]})
