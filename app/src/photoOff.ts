@@ -211,4 +211,8 @@ export const PHOTO_OFF = new Set<string>([
   'b7948085-f74e-4378-8dbc-a92232d117f1', // Smokehouse Saturdays – AI 2026-12-10: Night scene for a 1 PM daytime Saturday BBQ and football deal. (było night_out-60)
   'ef33b71f-7642-4045-b430-62a1e7685c3a', // Mahjong Sessions at Ranches Restaurant – AI 2026-12-10: Night rooftop bar picture for a daytime 11:00 mahjong session at a golf club restaurant. (było night_out-60)
   'f541e1c0-f47b-491d-afc5-7526ed0aad94', // Seafood Dinner Buffet – AI 2026-12-10: Shows meat kebabs and mezze, not a seafood buffet; wrong cuisine for the card. (było dinner-5)
+  '25358f2a-e039-4b1a-8621-bd3f664ce2b5', // Happy Holiday Camp 2026 – AI 2026-12-10: Soft-play hall for a museum holiday camp; children's play area is not the museum. (było kids-4)
+  '3e9f7cfd-6ae5-4cf8-9521-f0c01946bdb5', // Rena Motomura Meet & Greet at Animenia Abu Dhabi 2027 – AI 2026-12-10: A big night concert doesn't fit an intimate afternoon-evening meet and greet with a guest. (było festivals-3)
+  '7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5', // Fairouz AI Inoue Meet & Greet at Animenia Abu Dhabi 2027 – AI 2026-12-10: Night festival concert picture for a 15:30 afternoon meet and greet. (było festivals-3)
+  'd673c1fb-2d9f-4bb7-a1cf-06aec4504eda', // Strength & Core Free Workout Session – AI 2026-12-10: Shows a boxing match, not a strength and core workout session in a park. (było sport-4)
 ]);
