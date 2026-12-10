@@ -189,15 +189,14 @@
 2026-12-10 | event | 4aa630eb-6712-4be5-95bc-feedcc8a4ce5 | The Echoes of Japan: Whispers in the Wind | got lm_madinat-31 | AI WEAK: Right Dubai area, but shows an outdoor daytime terrace, not the indoor evening music venue.
 2026-12-10 | place | 2af1e080-46a3-4f49-8be6-8469a140c2ab | Yas Marina Circuit Venue Tour | got lm_yas_marina_circuit-1 | AI WEAK: Correct venue, but a night shot for a daytime guided tour
 2026-12-10 | event | 7f330c0b-faad-4dd5-ac63-89e29f1e6821 | The Mayfair Affair – New Year's Eve | got nye-40 | AI WEAK: Fits New Year's Eve, but shows a fireworks crowd, not a dinner at a restaurant; skyline doesn't look like Dubai
-2026-12-10 | event | 0fc3738c-b014-4f0c-a183-5ade56e55292 | Boxing Day Japanese Afternoon at ROKA | got food-5 | AI: European fine-dining dishes and evening mood, not Japanese sushi or robata at a Boxing Day afternoon
-2026-12-10 | event | 5c40426a-57d2-4b33-bf19-b30d9775541f | Roots of the Union Winter Camp | got kids-4 | AI: Soft-play hall doesn't fit a museum heritage camp; the card expects museum or outdoor camp imagery.
-2026-12-10 | event | a65c75ba-577a-46a7-be93-e0c751c25988 | Mafia Game Night | got community-1 | AI: The event is a women's-only evening, but the photo shows a man prominently in the group.
-2026-12-10 | event | d5411d8b-d6ee-49ba-a8b5-8e812418322e | Ice Skating Winter Camp | got kids-4 | AI: Soft-play hall shown for an ice skating camp; wrong kind of venue.
-2026-12-10 | event | f45c9e91-5b9c-4e31-93df-f30da3d08123 | BDP Chalet Sunday Raclette | got food-2 | AI: Shows Middle Eastern food, but the card is a French-style raclette and mulled wine event.
-2026-12-10 | deal | 3dd5a7d9-5fb3-41d6-956c-9feb946ed531 | British Street Food Buffet | got dinner-5 | AI: Shows Middle Eastern food, but the card is a British street food buffet.
-2026-12-10 | deal | 7cd68f25-ad1b-4f23-ac0a-588f3ce4d20b | Ladies Day with Bottomless Drinks | got ladies_night-2 | AI: Evening rooftop lounge scene, but the card is a daytime poolside ladies' event.
-2026-12-10 | deal | 98b2f096-2198-41d6-9fcb-9faffc681e14 | Çay at Kiyi | got attractions-3 | AI: Shows a roller coaster ride, not a Turkish tea and baklava hotel restaurant deal.
-2026-12-10 | deal | b7948085-f74e-4378-8dbc-a92232d117f1 | Smokehouse Saturdays | got night_out-60 | AI: Night rooftop scene for a 1 PM Saturday daytime BBQ deal.
-2026-12-10 | deal | ef33b71f-7642-4045-b430-62a1e7685c3a | Mahjong Sessions at Ranches Restaurant | got night_out-60 | AI: Card is a daytime 11:00 mahjong session, but the photo is clearly a night scene.
-2026-12-10 | deal | f541e1c0-f47b-491d-afc5-7526ed0aad94 | Seafood Dinner Buffet | got dinner-5 | AI: Shows meat kebabs and mezze, not a seafood buffet.
-2026-12-10 | deal | fa749d0d-6a52-4175-b7c9-a3ba289989fd | Istanbul Nights at Kiyi | got dinner-1 | AI: Shows steak and pasta, not a Turkish mezze dinner, and it is clearly night for a 17:00 start.
+2026-12-10 | event | 0fc3738c-b014-4f0c-a183-5ade56e55292 | Boxing Day Japanese Afternoon at ROKA | got food-5 | AI: Shows European fine dining, not the Japanese sushi, sashimi and robata afternoon described
+2026-12-10 | event | 5c40426a-57d2-4b33-bf19-b30d9775541f | Roots of the Union Winter Camp | got kids-4 | AI: Soft-play hall is the wrong setting for a museum heritage camp.
+2026-12-10 | event | a65c75ba-577a-46a7-be93-e0c751c25988 | Mafia Game Night | got community-1 | AI: Women's-only event, but the photo shows a man, and the game is not Mafia.
+2026-12-10 | event | d5411d8b-d6ee-49ba-a8b5-8e812418322e | Ice Skating Winter Camp | got kids-4 | AI: Soft-play hall is not an ice skating camp; wrong kind of venue.
+2026-12-10 | event | f45c9e91-5b9c-4e31-93df-f30da3d08123 | BDP Chalet Sunday Raclette | got food-2 | AI: Shows Middle Eastern mezze, but the card is a French-style raclette and mulled wine event.
+2026-12-10 | deal | 3dd5a7d9-5fb3-41d6-956c-9feb946ed531 | British Street Food Buffet | got dinner-5 | AI: Levantine mezze and kebabs do not match a British street food buffet.
+2026-12-10 | deal | 7cd68f25-ad1b-4f23-ac0a-588f3ce4d20b | Ladies Day with Bottomless Drinks | got ladies_night-2 | AI: Night-time lounge scene for a daytime poolside ladies' day deal.
+2026-12-10 | deal | 98b2f096-2198-41d6-9fcb-9faffc681e14 | Çay at Kiyi – Turkish Tea & Baklava | got lunch-2 | AI: Shows a savoury Mediterranean lunch, not Turkish tea and baklava.
+2026-12-10 | deal | b7948085-f74e-4378-8dbc-a92232d117f1 | Smokehouse Saturdays | got night_out-60 | AI: Night scene for a 1 PM daytime Saturday BBQ and football deal.
+2026-12-10 | deal | ef33b71f-7642-4045-b430-62a1e7685c3a | Mahjong Sessions at Ranches Restaurant | got night_out-60 | AI: Night rooftop bar picture for a daytime 11:00 mahjong session at a golf club restaurant.
+2026-12-10 | deal | f541e1c0-f47b-491d-afc5-7526ed0aad94 | Seafood Dinner Buffet | got dinner-5 | AI: Shows meat kebabs and mezze, not a seafood buffet; wrong cuisine for the card.
