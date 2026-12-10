@@ -1,10 +1,5 @@
-# 11.12.2026 – małe emiraty: kandydaci na źródła (zadanie nocne) – diag_srcprobe
-Fujairah | Fairmont Fujairah offers | https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers.html
-Ras Al Khaimah | Sofitel Al Hamra offers | https://sofitel.accor.com/en/hotels/B9F8/offers.html
-Ras Al Khaimah | Sofitel Al Hamra events | https://sofitel.accor.com/en/hotels/B9F8.html
-Sharjah | Sahara Centre | https://saharacentre.com
-Sharjah | Sahara Centre events | https://saharacentre.com/events
-Ras Al Khaimah | Al Hamra Mall | https://www.alhamramall.com/
-Sharjah | Al Montazah Parks | https://www.almontazah.ae/
-Ajman | Fairmont Ajman social events | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/social-events.html
-Ras Al Khaimah | Movenpick Marjan home | https://movenpick.accor.com/en/hotels/ras-al-khaimah/B4W0.html
+# 11.12.2026 – małe emiraty: kandydaci na źródła, runda 2 (zadanie nocne) – diag_srcprobe
+Sharjah | Sahara Centre news events | https://www.saharacentre.com/news-events
+Ras Al Khaimah | Al Hamra Mall events | https://www.alhamramall.com/en/events/
+Ras Al Khaimah | Al Hamra Mall festive | https://www.alhamramall.com/en/events/festive2026/
+Sharjah | Sahara Centre promotions | https://www.saharacentre.com/promotions-offers
