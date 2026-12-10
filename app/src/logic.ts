@@ -347,19 +347,41 @@ const big = Number.MAX_SAFE_INTEGER;
 const byKm = (a: Item, b: Item) => (a.km ?? big) - (b.km ?? big);
 const byPrice = (a: Item, b: Item) => (a.price ?? big) - (b.price ?? big);
 
+// 10.12.2026 (Bartosz, MSAI-631): przy remisie nie alfabet (A–Z wiecznie faworyzuje te same nazwy), tylko pora dnia
+// (rano sport i natura, w dzień rodzina i kultura, wieczorem muzyka i wyjścia) i codziennie inna kolejność (stała przez cały dzień).
+const DAYPART: Record<string, string[]> = {
+  morning: ['sport', 'active', 'nature', 'parks', 'beaches', 'classes', 'breakfast', 'day_pass', 'kids', 'family'],
+  day: ['kids', 'family', 'culture', 'museums', 'attractions', 'market', 'markets', 'food', 'lunch', 'brunch', 'classes', 'day_pass'],
+  evening: ['music', 'nightlife', 'festivals', 'festival', 'food', 'dinner', 'night_out', 'happy_hour', 'quiz', 'community'],
+};
+export function daypartFit(catKey: string, now: Date): number {
+  const h = now.getHours();
+  const part = h >= 5 && h < 11 ? 'morning' : h >= 11 && h < 17 ? 'day' : 'evening';
+  return DAYPART[part].includes(catKey) ? 1 : 0;
+}
+export function dailyRot(key: string, today: string): number {
+  let h = 2166136261;
+  const s = `${today}|${key}`;
+  for (let k = 0; k < s.length; k++) { h ^= s.charCodeAt(k); h = Math.imul(h, 16777619); }
+  // dobre wymieszanie bitów (murmur3 fmix32) – inaczej zmiana daty prawie nie zmienia kolejności
+  h ^= h >>> 16; h = Math.imul(h, 0x85ebca6b); h ^= h >>> 13; h = Math.imul(h, 0xc2b2ae35); h ^= h >>> 16;
+  return (h >>> 0) / 4294967296;
+}
+
 export function sortItems(items: Item[], sort: SortKey, now: Date = new Date()): Item[] {
   const today = todayIso(now);
   const dow = now.getDay();
+  const tie = (a: Item, b: Item) => daypartFit(b.catKey, now) - daypartFit(a.catKey, now) || dailyRot(a.key, today) - dailyRot(b.key, today);
   const eff = (i: Item) => (i.event && i.event.start_date > today ? i.event.start_date : today);
   const base = (a: Item, b: Item): number => {
     if (a.kind === 'event' && b.kind === 'event') {
-      return eff(a).localeCompare(eff(b)) || byKm(a, b) || a.title.localeCompare(b.title);
+      return eff(a).localeCompare(eff(b)) || byKm(a, b) || tie(a, b);
     }
     if (a.kind === 'deal' && b.kind === 'deal') {
       const ta = Number(dealOnDay(b.deal!, dow)) - Number(dealOnDay(a.deal!, dow));
-      return ta || byKm(a, b) || a.title.localeCompare(b.title);
+      return ta || byKm(a, b) || tie(a, b);
     }
-    return byKm(a, b) || a.title.localeCompare(b.title);
+    return byKm(a, b) || tie(a, b);
   };
   const copy = [...items];
   if (sort === 'near') return copy.sort((a, b) => byKm(a, b) || base(a, b));
@@ -368,7 +390,7 @@ export function sortItems(items: Item[], sort: SortKey, now: Date = new Date()):
   if (sort === 'soon') {
     // najbliższe najpierw: dzień rozpoczęcia, potem godzina (bez godziny na końcu dnia)
     const t = (i: Item) => i.event?.start_time?.slice(0, 5) ?? '99:99';
-    return copy.sort((a, b) => eff(a).localeCompare(eff(b)) || t(a).localeCompare(t(b)) || a.title.localeCompare(b.title));
+    return copy.sort((a, b) => eff(a).localeCompare(eff(b)) || t(a).localeCompare(t(b)) || tie(a, b));
   }
   if (sort === 'ending') {
     const end = (i: Item) => i.deal?.valid_until ?? i.event?.end_date ?? '9999';

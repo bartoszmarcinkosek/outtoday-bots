@@ -94,4 +94,18 @@ eq('Nearest with location: beach first', sortItems(withLoc, 'near', now)[0].key,
 ok('km shown with location', withLoc.every((i) => i.km != null));
 const noLoc = buildItems(data(events, places, deals), null, now).filter((i) => i.kind === 'place');
 ok('no location: no km and sort still works', noLoc.every((i) => i.km == null) && sortItems(noLoc, 'near', now).length === 3);
+// 10.12.2026: remis bez alfabetu – pora dnia i codzienna rotacja (stała przez dzień)
+{
+  const { dailyRot, daypartFit } = require('../../src/logic');
+  const keys = Array.from({ length: 30 }, (_, k) => `event:x${k}`);
+  const d1 = keys.map((k) => dailyRot(k, '2026-12-10'));
+  const d1b = keys.map((k) => dailyRot(k, '2026-12-10'));
+  const d2 = keys.map((k) => dailyRot(k, '2026-12-11'));
+  ok('rotation stable within a day', d1.every((v, k) => v === d1b[k]));
+  ok('rotation changes next day', d1.some((v, k) => Math.sign(v - d1[(k + 1) % 30]) !== Math.sign(d2[k] - d2[(k + 1) % 30])));
+  ok('rotation in [0,1)', d1.every((v) => v >= 0 && v < 1));
+  eq('evening favours music', daypartFit('music', at(2026, 12, 10, 20)), 1);
+  eq('morning favours sport', daypartFit('sport', at(2026, 12, 10, 8)), 1);
+  eq('morning does not favour nightlife', daypartFit('nightlife', at(2026, 12, 10, 8)), 0);
+}
 done('search_filters');

@@ -20,7 +20,7 @@ import {
   Item, SORT_LABEL, Shortcut, SortKey, buildItems, setPopularity, dealEndedToday, dealOnDay, dealOnNow, searchItems, shortcutsFor, sortItems, todayIso,
   placeOpen, nearbyDeals,
   endedToday,
-  eventOnNow,
+  eventOnNow, dailyRot,
 } from './src/logic';
 import { ZoneMap } from './src/map';
 import { CityStats, Onboarding } from './src/onboarding';
@@ -1270,7 +1270,7 @@ function TodayScreen(props: {
   const freeEv = onToday.filter((i) => i.free);
   const freeToday = freeEv.length >= 15 ? freeEv : [...freeEv, ...props.local
     .filter((i) => i.kind === 'place' && i.free && FREE_PL.includes(i.catKey))
-    .sort((a, b) => FREE_PL.indexOf(a.catKey) - FREE_PL.indexOf(b.catKey) || a.title.localeCompare(b.title))].slice(0, 15);
+    .sort((a, b) => FREE_PL.indexOf(a.catKey) - FREE_PL.indexOf(b.catKey) || dailyRot(a.key, today) - dailyRot(b.key, today))].slice(0, 15);
   const deals = props.local.filter((i) => i.deal && dealOnDay(i.deal, now.getDay()) && !dealEndedToday(i.deal, now));
   const rank = (i: Item) => (dealOnNow(i.deal!, now) ? 0 : dealEndedToday(i.deal!, now) ? 2 : 1);
   const dealsSorted = sortItems(deals, 'default').sort((a, b) => rank(a) - rank(b));

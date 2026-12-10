@@ -168,6 +168,34 @@ export function recommend(profile: Profile, candidates: Item[], corpus: Item[], 
     perCat[r.item.catKey] = (perCat[r.item.catKey] ?? 0) + 1;
     out.push({ item: r.item, score: bestScore, why: explain(profile, r, interests, ctx, cold) });
   }
+  // 10.12.2026 (Bartosz, praca MSAI-631 „Bias in AI/HCI Interfaces”): „For you” bez bańki – 1–2 karty z kategorii, których
+  // użytkownik jeszcze nie oglądał ani nie wybrał (najbliższe w czasie / najbliżej), z jawnym powodem „Something different”.
+  const explore = cold ? 0 : Math.min(2, Math.floor(max / 3));
+  if (explore > 0) {
+    const seen = new Set(out.map((o) => o.item.key));
+    const fresh = scored
+      .filter((s) => !seen.has(s.item.key) && s.catFit === 0 && !(profile.cats[s.item.catKey] > 0) && timeFit(s.item, now) > 0)
+      .map((s) => {
+        const near = s.item.km == null ? 0.4 : s.item.km <= 5 ? 1 : s.item.km <= 15 ? 0.7 : s.item.km <= 40 ? 0.35 : 0.1;
+        return { s, v: 0.6 * timeFit(s.item, now) + 0.25 * near + 0.15 * (s.item.free ? 1 : 0) };
+      })
+      .sort((a, b) => b.v - a.v || a.s.item.key.localeCompare(b.s.item.key));
+    const cats = new Set<string>();
+    const picks: Rec[] = [];
+    for (const f of fresh) {
+      if (picks.length >= explore) break;
+      if (cats.has(f.s.item.catKey)) continue;
+      cats.add(f.s.item.catKey);
+      const label = ctx.catLabel ? ctx.catLabel(f.s.item.catKey, f.s.item) : f.s.item.catKey;
+      picks.push({ item: f.s.item, score: f.v, why: `Something different: ${label}` });
+    }
+    if (picks.length) {
+      // zastępują ostatnie pozycje, żeby lista nie urosła; stoją na miejscach 3 i 6 (nie na końcu, gdzie nikt nie przewija)
+      const keep = out.slice(0, Math.max(0, max - picks.length));
+      [2, 5].slice(0, picks.length).forEach((pos, k) => keep.splice(Math.min(pos, keep.length), 0, picks[k]));
+      return keep;
+    }
+  }
   return out;
 }
 
@@ -182,7 +210,7 @@ function explain(p: Profile, r: { item: Item; cos: number; catFit: number }, int
     const label = ctx.catLabel ? ctx.catLabel(i.catKey, i) : i.catKey;
     if (sim) parts.push(`Similar to ${sim.title.length > 34 ? `${sim.title.slice(0, 32)}…` : sim.title}`);
     else if (interests.has(i.catKey)) parts.push(`Your pick: ${label}`);
-    else if (r.catFit >= 0.3) parts.push(`You often check ${label}`);
+    else if (r.catFit >= 0.3) parts.push(`Because you viewed ${label}`);
     else parts.push('Based on what you viewed');
   } else parts.push('Popular pick');
   if (i.endsSoon) parts.push('ends soon');

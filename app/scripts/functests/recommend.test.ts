@@ -32,9 +32,12 @@ ok('liked item not recommended again', !recs.some((r) => r.item.key === 'event:r
 ok('similar run is #1', recs[0]?.item.key === 'event:run2', recs.map((r) => r.item.key));
 ok('never ended', !recs.some((r) => ['event:ended', 'event:early'].includes(r.item.key)));
 ok('never beyond 7 days', !recs.some((r) => r.item.key === 'event:far'));
-ok('explanation mentions similar item', /Similar to|You often|Based on/.test(recs[0]?.why ?? ''), recs[0]?.why);
+ok('explore: at most 2 cards from unseen categories, labelled', recs.filter((r) => r.why.startsWith('Something different')).length <= 2 && recs.filter((r) => r.why.startsWith('Something different')).every((r) => r.item.catKey !== I('run1').catKey), recs.map((r) => `${r.item.key}:${r.why}`));
+ok('explore: list never longer than max', recs.length <= 6, recs.length);
+ok('explanation mentions similar item', /Similar to|Because you viewed|Based on/.test(recs[0]?.why ?? ''), recs[0]?.why);
 // nie uczy się bez zachowania: ten sam profil pusty -> zimny start, bez „Similar to”
 const cold = recommend(EMPTY_PROFILE, cand, items, { now, max: 6 });
+ok('cold start: no explore cards', !cold.some((r) => r.why.startsWith('Something different')));
 ok('cold start: no personal explanation', cold.every((r) => r.why.startsWith('Popular pick')), cold.map((r) => r.why));
 // odlubienie
 const un = learn(p, I('run1'), -SIGNAL.fav);
