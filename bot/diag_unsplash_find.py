@@ -4,7 +4,7 @@ import os
 import requests
 
 k = os.environ.get("UNSPLASH_KEY", "")
-QUERIES = ["quad bike desert", "atv desert dunes", "quad bike sand dunes", "atv dune riding"]
+QUERIES = ["turkish tea baklava", "turkish tea glass", "mahjong tiles table", "mahjong game"]
 for q in QUERIES:
     r = requests.get("https://api.unsplash.com/search/photos", params={"query": q, "per_page": 8, "orientation": "portrait"},
                      headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1"}, timeout=20)
