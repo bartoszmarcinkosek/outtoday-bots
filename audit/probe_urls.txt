@@ -1,5 +1,6 @@
-# 11.12.2026 – małe emiraty: kandydaci na źródła, runda 2 (zadanie nocne) – diag_srcprobe
-Sharjah | Sahara Centre news events | https://www.saharacentre.com/news-events
-Ras Al Khaimah | Al Hamra Mall events | https://www.alhamramall.com/en/events/
-Ras Al Khaimah | Al Hamra Mall festive | https://www.alhamramall.com/en/events/festive2026/
-Sharjah | Sahara Centre promotions | https://www.saharacentre.com/promotions-offers
+# 11.12.2026 – małe emiraty: MIEJSCA z oficjalnych list urzędów turystyki (zadanie nocne)
+Ras Al Khaimah | VRAK attractions | https://visitrasalkhaimah.com/discover/attractions/
+Ras Al Khaimah | VRAK public beaches blog | https://visitrasalkhaimah.com/blog/best-public-beaches-to-explore-in-ras-al-khaimah
+Ajman | Visit Ajman destinations | https://visit-ajman.ae/en/destinations/
+Ajman | Visit Ajman things to do | https://visit-ajman.ae/en/things-to-do/
+Sharjah | Visit Sharjah attractions | https://www.visitsharjah.com/en/attractions/
