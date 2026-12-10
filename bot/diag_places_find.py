@@ -45,7 +45,7 @@ for t, i, city, v in items:
         except Exception as e:
             j = {"error": {"message": type(e).__name__}}
         if "error" in j:
-            print("PF|ERR|" + str(j["error"].get("message", ""))[:150]); seen[k] = None
+            print("PF|ERR|" + json.dumps(j["error"])[:700]); seen[k] = None
             errs += 1
             if errs >= 3:
                 print("PF|STOP|3 błędy – przerywam"); break
