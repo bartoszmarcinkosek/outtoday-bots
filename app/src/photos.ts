@@ -2174,6 +2174,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['eb2cd326-6814-4d17-9a18-27295b2efb25', ['lm_creek-2']],  // Creek Sightseeing Cruise (Al Seef) – łodzie na Creek zamiast pustego nabrzeża
   ['f606c77d-58cb-4f61-8da0-a1bc421d29f6', ['desert-51']],  // Morning Desert Adventure – terenówki na wydmach za dnia (różnorodność, nie to samo zdjęcie co 14 innych safari)
   ['fc646210-de06-4560-9f3e-b2e6fd3ff4ed', ['lm_creek-30']],  // Pirate Ship Cruise (Dubai Creek Harbour) – łodzie na wodach Creek zamiast pustego nabrzeża
+  // 10.12 nocna praca: zatwierdzone wstrzymane wycieczki
+  ['14885aa6-cf4b-467a-a286-91edc2f87dd4', ['lm_al_fahidi-1']],  // Private Traditional Dubai City Tour – stary Dubaj (Al Fahidi) zamiast Downtown
+  ['2c8841e2-5d75-4ba0-82f5-da9ead473fcb', ['desert-3']],  // Sunset Camel Safari – karawana wielbłądów na wydmach
+  ['3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55', ['lm_marina-7']],  // Dubai Marina Royal Dinner Cruise – dhow w Marinie zamiast nabrzeża bez łodzi
+  ['973e6854-386c-4e95-85f3-6c515460e536', ['desert_reserve-60']],  // Royal Shaheen Falconry Safari (Dubai Desert Conservation Reserve) – rezerwat (falcon-1 to szpital sokołów)
+  ['b6dccbb5-4245-43fc-a285-830e8a253038', ['lm_creek-2']],  // Golden City of Dubai (Bastakiya, Creek) – łodzie na Creek zamiast górskiej drogi (Hatta)
+  ['e377af3b-6a4b-4664-83b3-755546d45bfb', ['lm_marina-6']],  // Dubai 1-Hour Marina Ain Cruise – łódź na wodzie Mariny
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
