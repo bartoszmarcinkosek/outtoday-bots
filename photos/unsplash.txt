@@ -159,3 +159,5 @@ cheese_making-1 | tRIIdiLPA0Q | center
 park_workout-1 | q2aVGeMc374 | center
 # 10.12 kontrola czwartkowa: quad na wydmach (obejrzane), wycieczka Yamaha 90 CC Quad Bike
 quad_bike-1 | NJxFMByGd0Y | center
+# 11.12 kontrola 03:07: herbata turecka z baklawą (obejrzane), oferta Çay at Kiyi – Fairmont Ajman
+turkish_tea-1 | KWfCXzUMWIU | center
