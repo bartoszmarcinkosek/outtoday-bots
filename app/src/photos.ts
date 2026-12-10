@@ -2223,6 +2223,14 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['99972871-4bf2-4a94-b5c7-1c5a7781da7f', ['boat-1']],  // Sharjah Boat Tours – drewniana łódka, jak dotąd
   ['f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0', ['daytrips-4']],  // Snorkeling Trip in Fujairah – łodzie na morzu przy górach, jak dotąd
   ['81a8dc0c-0a00-42a9-9452-d960a1c0f185', ['lm_marina-6']],  // Speed Boat at Dubai Marina by Splash Tours – łódź na wodzie Mariny (zamiast speedboat-1 jak Black Boats)
+  // 10.12.2026 – słabe zdjęcia z audit/photo_issues.txt (AI WEAK), obejrzane
+  ['06243fb9-0423-4d50-9ab6-ebeaba9109be', ['snow-80']],  // Santa's Winter Wonderland w Ski Dubai – śnieg i choinki zamiast ogrodu z palmami
+  ['3899f70c-6576-4979-82f9-81ad40debd74', ['kids_art-80']],  // Winter Art Camp (Picasso Artists) – dziecięce prace plastyczne zamiast spaceru
+  ['5c6c3e3c-0a92-462f-ac6b-015bac2a3c66', ['concert-50']],  // Rihanna Tribute Show w Global Village – scena plenerowa zamiast detalu ściany
+  ['c7049dc0-31aa-4457-8186-9afbba9c29bb', ['books-1']],  // Storytelling with Amal w księgarni Bookends – książki zamiast sceny teatru
+  ['4fcba347-9f4e-4074-a100-919d6e8017ab', ['day_pass-52']],  // Poolside lunch w FIVE LUXE JBR – basen nad morzem zamiast panoramy Mariny
+  ['2e0f09d2-af06-4ef6-81ae-542de9c76ec9', ['xmas-9']],  // Christmas Eve Dinner in the Sand (Nikki Beach) – świąteczny stół na plaży zamiast lobby
+  ['4aa630eb-6712-4be5-95bc-feedcc8a4ce5', ['immersive-1']],  // Echoes of Japan w TODA (sztuka cyfrowa) – sala immersyjna zamiast tarasu
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
