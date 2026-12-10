@@ -129,6 +129,11 @@ def main():
             log.append(f"{TODAY.isoformat()} | {e['id']} | unreadable (finder)")
             continue
         cur = str(res.get("currency") or "AED").upper()
+        if not free and cur != "AED":
+            # 10.12.2026: Platinumlist i inne sklepy pokazują botowi (serwer w USA) ceny przeliczone na USD – w ZEA cena jest w AED.
+            print(f"PF|NOCONF|{e['id']}|{e['start_date']}|{e['title'][:60]}|waluta {cur} (przeliczona przez sklep)|{u}")
+            log.append(f"{TODAY.isoformat()} | {e['id']} | foreign currency (finder)")
+            continue
         if free:
             s = {"is_free": True, "price_text": "Free", "price_min_aed": 0}
         else:

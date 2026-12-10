@@ -1,0 +1,40 @@
+{
+ "note": "10.12.2026: cofni\u0119te ceny w USD \u2013 Platinumlist pokaza\u0142 botowi (serwer w USA) ceny przeliczone na dolary; w ZEA bilety s\u0105 w AED",
+ "update_event_ids": [
+  {
+   "id": "270e8f43-4ee8-4914-8280-4c0fd03607e9",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "c816c8dd-07b9-42e8-96a5-9e9c758a80d5",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "feb76073-2007-4e67-8147-715ba57f2579",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "f457885f-4318-4021-9d97-eaea4bb0b15a",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "fbdf0868-2d68-4fd4-91cd-3359a9c46621",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  }
+ ]
+}
