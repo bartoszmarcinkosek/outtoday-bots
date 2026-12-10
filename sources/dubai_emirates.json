@@ -2361,6 +2361,62 @@
    "trusted": true,
    "note": "9.12.2026: małe emiraty (nocna praca)",
    "default_venue": "Al Naeem Mall, Ras Al Khaimah"
+  },
+  {
+   "id": "wo_five_luxe_jbr_dubai",
+   "name": "FIVE LUXE JBR",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://luxejbr.fivehotelsandresorts.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
+  },
+  {
+   "id": "wo_five_jvc_dubai",
+   "name": "FIVE Jumeirah Village",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://jumeirahvillage.fivehotelsandresorts.com/whats-on-jumeirah-village/"
+   ],
+   "trusted": true,
+   "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
+  },
+  {
+   "id": "wo_five_palm_dubai",
+   "name": "FIVE Palm Jumeirah",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://palmjumeirah.fivehotelsandresorts.com/whats-on/"
+   ],
+   "trusted": true,
+   "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
+  },
+  {
+   "id": "wo_emirates_golf_club_dubai",
+   "name": "Emirates Golf Club",
+   "city": "Dubai",
+   "single_venue": true,
+   "default_venue": "Emirates Golf Club",
+   "urls": [
+    "https://dubaigolf.com/egc/promotions-events"
+   ],
+   "trusted": true,
+   "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
+  },
+  {
+   "id": "se_madcat_comedy_dubai",
+   "name": "MadCat Comedy",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.madcatcomedy.com/"
+   ],
+   "trusted": true,
+   "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
   }
  ]
 }
