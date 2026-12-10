@@ -1,0 +1,210 @@
+{
+ "note": "10.12.2026: krótkie opisy (miejsca, wydarzenia, 1 oferta) + poprawka NYE Emirates Golf Club (tytuł/link ze strony klubu)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "109f4919-43b0-47b3-b563-47d34875afe5",
+   "set": {
+    "description": "Gardens around Qasr Al Hosn with the House of Artisans, where Emirati crafts such as weaving and pottery are shown and taught."
+   }
+  },
+  {
+   "table": "places",
+   "id": "1b4873ac-c1a4-467a-9862-f87003301ced",
+   "set": {
+    "description": "Large park on Al Reem Island with lawns, gardens, walking paths, playgrounds and cafes."
+   }
+  },
+  {
+   "table": "places",
+   "id": "58999e62-eda0-41cb-9903-216f41cdec90",
+   "set": {
+    "description": "Museum on Saadiyat under a huge dome that creates a 'rain of light', with art from ancient times to today and changing exhibitions."
+   }
+  },
+  {
+   "table": "places",
+   "id": "803e077f-381c-41c7-ac44-72872369fa8c",
+   "set": {
+    "description": "Indoor snow park at Reem Mall with rides, sledding and snow play for the whole family."
+   }
+  },
+  {
+   "table": "places",
+   "id": "960a8f9a-ee13-47c3-adea-eefc99baab78",
+   "set": {
+    "description": "National museum on Saadiyat telling the story of the UAE and of Sheikh Zayed, from ancient times to today."
+   }
+  },
+  {
+   "table": "places",
+   "id": "9f6ca0c0-8c15-4ee8-9d43-9a60dd384793",
+   "set": {
+    "description": "Abu Dhabi's oldest stone building – a fort turned museum about the city's history and its ruling family."
+   }
+  },
+  {
+   "table": "places",
+   "id": "de1043d3-3289-427a-ba82-320a33ca7749",
+   "set": {
+    "description": "Natural history museum on Saadiyat with galleries on the Earth, life and people, including The Lost World of Abu Dhabi. Under 18s free."
+   }
+  },
+  {
+   "table": "places",
+   "id": "124e0e93-622f-4591-8d14-7061174c6fc8",
+   "set": {
+    "description": "Park in eco-friendly Masdar City with sports fields and a 5.6 km walking and running trail."
+   }
+  },
+  {
+   "table": "places",
+   "id": "32db9bdf-94fd-40c3-bf74-4c601977afc0",
+   "set": {
+    "description": "Indoor activity park with laser mazes and parkour challenges for kids and adults."
+   }
+  },
+  {
+   "table": "places",
+   "id": "d857f915-42e2-46c3-b375-58dad45954a4",
+   "set": {
+    "description": "Indoor adventure park at Dalma Mall with climbing walls, high ropes and zip lines."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c1f87478-2500-47a7-9cd6-a2a1ea26f1ef",
+   "set": {
+    "description": "Family park with barbecue spots, open lawns and playgrounds."
+   }
+  },
+  {
+   "table": "places",
+   "id": "e4c3816a-f278-4aad-915c-a5bb0ff762b7",
+   "set": {
+    "description": "Family play centre with toddler play areas, kids' workshops and an on-site cafe."
+   }
+  },
+  {
+   "table": "places",
+   "id": "b2b9e0c1-151f-40b9-bdeb-ef04c2cbd049",
+   "set": {
+    "description": "Restored fort in Al Ain, birthplace of Sheikh Khalifa, with an exhibition on its history."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c04bbd7b-5891-47a1-ae16-da61e0323805",
+   "set": {
+    "description": "One of the largest forts in the UAE, built in the 1890s, with a Wilfred Thesiger photo exhibition."
+   }
+  },
+  {
+   "table": "places",
+   "id": "414493c8-c73f-4b93-90d2-4a5a7c930b9d",
+   "set": {
+    "description": "Arts centre in a restored fort in Al Qattara Oasis with pottery, calligraphy, painting and music studios."
+   }
+  },
+  {
+   "table": "places",
+   "id": "b7f07333-9556-4c05-8fc6-47acf13ef1bb",
+   "set": {
+    "description": "Ladies-only section of Al Bateen Beach with lifeguards, sunbeds and a small entry fee."
+   }
+  },
+  {
+   "table": "places",
+   "id": "bc8c32c4-44c9-47d1-93d3-bd60426063d6",
+   "set": {
+    "description": "Indoor skydiving in a vertical wind tunnel at City Centre Mirdif – no jump needed."
+   }
+  },
+  {
+   "table": "places",
+   "id": "81c2d09e-95f8-4625-b9f6-ac476fa79584",
+   "set": {
+    "description": "One of the world's longest urban ziplines, flying over the towers of Dubai Marina."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d0bf474e-92c2-49aa-8630-3cf83fbaa0f2",
+   "set": {
+    "description": "Saturday sunrise hike in Mushrif Park with the Adventure Partners group. Starts at 6 am, fee AED 60."
+   }
+  },
+  {
+   "table": "events",
+   "id": "04baa7be-8f71-4aab-84d8-26f61384c963",
+   "set": {
+    "description": "Free exhibition at Alserkal Avenue marking 15 years of Sole DXB, the sneaker and street culture festival. Pets welcome."
+   }
+  },
+  {
+   "table": "events",
+   "id": "01c57bdf-2f30-4418-bb43-87e51451e71d",
+   "set": {
+    "description": "Art book fair in Sharjah's Arts Square (Bait Obaid Al Shamsi), 11–13 December, with artists' books, zines and independent publishers."
+   }
+  },
+  {
+   "table": "events",
+   "id": "555c9d9a-5a98-415f-b494-b486c9b7cb92",
+   "set": {
+    "description": "Louvre Abu Dhabi exhibition on sailing and trade across the Indian Ocean. Included in the museum ticket."
+   }
+  },
+  {
+   "table": "events",
+   "id": "22802e31-0e3c-43cd-a441-518b5b504dec",
+   "set": {
+    "description": "Art Here is Louvre Abu Dhabi's yearly show of new works by artists, this year on the theme Confluences. Included in the museum ticket."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c2503b0-ae02-4ab5-8af0-7b91820c0b31",
+   "set": {
+    "description": "Yearly festival at Al Hosn in Abu Dhabi celebrating Emirati heritage, with crafts, food, music and performances."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db7e998-c10b-457d-a428-618eff18b8a8",
+   "set": {
+    "description": "Exhibition at Manarat Al Saadiyat about the world of Studio Ghibli films. Tickets from AED 125."
+   }
+  },
+  {
+   "table": "events",
+   "id": "022f7691-5353-4534-918a-5413f3a5eeda",
+   "set": {
+    "description": "Guided walking tours of Public Art Abu Dhabi Biennial artworks in Al Ain, starting at Al Qattara Oasis. From AED 40."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7bb0382-0dc9-437e-9243-8a3dd60fc5ae",
+   "set": {
+    "description": "New Year's Eve gala dinner with a Rio carnival theme in the Gala Ballroom of Palazzo Versace Dubai, from 7 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c6bcb3e-2aeb-4cb1-a278-764d30b2552d",
+   "set": {
+    "title": "New Year's Eve: Midnight Sparkle",
+    "official_url": "https://dubaigolf.com/egc/promotions-events/new-year-s-eve-midnight-sparkle/",
+    "description": "New Year's Eve celebration at Emirates Golf Club, from 7 pm on 31 December."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7914580d-cf43-4cf0-807c-a36e52721912",
+   "set": {
+    "details": "Wednesdays 7–10 pm: ladies get unlimited cocktails, wine, beer and spirits for AED 99. Gents: AED 99 minimum spend on food and drinks. DJ from 8 pm."
+   }
+  }
+ ]
+}
