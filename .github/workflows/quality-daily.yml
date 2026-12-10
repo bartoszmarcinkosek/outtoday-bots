@@ -39,11 +39,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q -r requirements.txt
+      - run: pip install -q -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
       - name: Darmowa kontrola
         run: |
           { echo "# Raport jakości $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M') (Dubaj) – nadpisywany co noc"; 
-            python bot/linkcheck.py | grep -E "^(LK|LA)\|" || true;
+            python bot/linkcheck.py | grep -E "^(LK|LA|LB)\|" || true;
             python bot/link_tls_fix.py | grep -E "^LT\|" || true;
             python bot/diag_dupes2.py | python bot/dupes_ai.py | grep -E "^DUP\|" || true;
             python bot/quality_free.py | grep -E "^QF\|" || true;
