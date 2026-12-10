@@ -776,29 +776,29 @@
 2026-12-10 | event | 642c4292-5eb7-4202-ada8-3ef80b0bf205 | New Year's Eve at Cargo | end_time | End time 00:00 is before the 20:00 start on the same date; no end_date given for overnight run. | false
 2026-12-10 | event | 6d9ced08-ef6c-4241-9fff-ab47c4c389a1 | New Year's Day Poolside Brunch | start_time | Start time 13:00 conflicts with the description, which says the brunch runs from noon. | fixed
 2026-12-10 | event | 6d9ced08-ef6c-4241-9fff-ab47c4c389a1 | New Year's Day Poolside Brunch | end_time | End time 16:00 conflicts with the description, which says the brunch ends at 4pm. | fixed
-2026-12-10 | event | 734f446c-3af7-4248-93b2-0523d2a3c648 | Rally Social Ride · No-Drop Group Cycling | is_free | is_free is false, but price_text says free to join on Meetup. | open
+2026-12-10 | event | 734f446c-3af7-4248-93b2-0523d2a3c648 | Rally Social Ride · No-Drop Group Cycling | is_free | is_free is false, but price_text says free to join on Meetup. | fixed
 2026-12-10 | event | 734f446c-3af7-4248-93b2-0523d2a3c648 | Rally Social Ride · No-Drop Group Cycling | venue | Raw, garbled venue text 'Dubai Dubai, Dubai United Arab Emirates'. | open
-2026-12-10 | event | 485b0467-19c2-45b7-8357-475a4624d27a | Sunset Hike & Beach Camping Adventure | is_free | is_free is false, but price_text says free to join on Meetup. | open
-2026-12-10 | event | a529ca8a-f6d9-4217-ba8a-e34e717207fd | Evening Quest Walk: Dubai Boulevard, Downtown | is_free | is_free is false, but price_text says free to join on Meetup. | open
+2026-12-10 | event | 485b0467-19c2-45b7-8357-475a4624d27a | Sunset Hike & Beach Camping Adventure | is_free | is_free is false, but price_text says free to join on Meetup. | fixed
+2026-12-10 | event | a529ca8a-f6d9-4217-ba8a-e34e717207fd | Evening Quest Walk: Dubai Boulevard, Downtown | is_free | is_free is false, but price_text says free to join on Meetup. | fixed
 2026-12-10 | event | 874eaedf-ef79-44d7-bcc6-3f93670da1ce | Ring in the New Year | price_text | Contains a pipe character and raw-style joined text instead of a clean price. | open
 2026-12-10 | event | 7a2899f2-d60c-450e-81fd-2aa038fe5517 | Al Dhafra FC vs Al Nasr FC | city | Hamdan Bin Zayed Stadium is in Al Ain, not Abu Dhabi city. | false
-2026-12-10 | event | 3e279c42-b295-4d3c-8304-60c688d58f98 | Sunday Padel Tennis Social (Indoor) | is_free | Price text says free to join, but is_free is false. | open
-2026-12-10 | event | 20787f35-20d1-41ee-ab6a-e919384ad2a6 | Mindful Museum: Yoga Beneath the Dinosaurs (Mixed) | is_free | Marked not free, but price_text says free to join on Meetup. | open
-2026-12-10 | event | 669fa607-430b-4f0f-ad3d-42bc85c70811 | Sunday Morning Cycling | is_free | Marked not free, but price_text says free to join on Meetup. | open
+2026-12-10 | event | 3e279c42-b295-4d3c-8304-60c688d58f98 | Sunday Padel Tennis Social (Indoor) | is_free | Price text says free to join, but is_free is false. | fixed
+2026-12-10 | event | 20787f35-20d1-41ee-ab6a-e919384ad2a6 | Mindful Museum: Yoga Beneath the Dinosaurs (Mixed) | is_free | Marked not free, but price_text says free to join on Meetup. | fixed
+2026-12-10 | event | 669fa607-430b-4f0f-ad3d-42bc85c70811 | Sunday Morning Cycling | is_free | Marked not free, but price_text says free to join on Meetup. | fixed
 2026-12-10 | event | 255299c2-e00c-4a00-9cb2-4b0da89508aa | The Ultimate Festive Tradition in Dubai | category | Description is a stand-up comedy show, which belongs in music, not festivals. | open
-2026-12-10 | event | e1180e6c-5954-42c6-b9e3-e0aa21cafed9 | Healthy Morning Startup - Yoga and Walk | is_free | Description calls the session free, but is_free is false. | open
+2026-12-10 | event | e1180e6c-5954-42c6-b9e3-e0aa21cafed9 | Healthy Morning Startup - Yoga and Walk | is_free | Description calls the session free, but is_free is false. | fixed
 2026-12-10 | event | fedd61f8-8465-4368-bb85-46b099fbb883 | RAK Amateur World Junior Golf Championship | description | Only mentions registration on the page; no real event detail or reason to attend. | open
-2026-12-10 | event | 1b4c0d0f-9f47-420f-b210-e24504c4035d | Free Ludo Games Dubai @ Safa Sports Hall | is_free | Title and description say free, and price_text says free to join, but is_free is false. | open
+2026-12-10 | event | 1b4c0d0f-9f47-420f-b210-e24504c4035d | Free Ludo Games Dubai @ Safa Sports Hall | is_free | Title and description say free, and price_text says free to join, but is_free is false. | fixed
 2026-12-10 | event | 38fd8408-2e55-49ed-ae94-9c93d5193c1c | Chai with Chandan at Emirates Theatre Dubai | kid_friendly | Description says suitable for ages 3 and above, yet kid_friendly is false. | open
-2026-12-10 | event | d84464e8-9764-4821-a52d-19eb6a01a9b4 | Speed Interval Session (Running) | is_free | price_text says free to join, but is_free is false. | open
-2026-12-10 | event | 006d5970-1bff-4e6e-bec5-6eb3e08dfb82 | The Friday Night Social: Meet People Over Board Games | is_free | is_free is false but price_text says free to join on Meetup. | open
+2026-12-10 | event | d84464e8-9764-4821-a52d-19eb6a01a9b4 | Speed Interval Session (Running) | is_free | price_text says free to join, but is_free is false. | fixed
+2026-12-10 | event | 006d5970-1bff-4e6e-bec5-6eb3e08dfb82 | The Friday Night Social: Meet People Over Board Games | is_free | is_free is false but price_text says free to join on Meetup. | fixed
 2026-12-10 | event | 17eaff49-58d9-4d83-a2c0-f85a9af61618 | Track Day - Novice | description | Description refers to the source page's sold-out status, which is not user-facing event information. | open
 2026-12-10 | event | d0b79826-7a3b-40e5-82ad-01f81752b0e4 | Track Day - Novice & Intermediate | description | Description says the event is sold out, so it is not a reason to go out. | open
 2026-12-10 | event | e02fdbf2-1def-46d4-90ba-e71efc22e36c | Yas Mall Festive Season | description | Mall festive campaign with only vague lights and surprises; no specific event or reason to visit. | open
 2026-12-10 | deal | fe9c6d87-34c5-49ee-a999-125d817d96e6 | Soluna Poolside Single Sun Lounger (Weekends) | area | Area Palm Jumeirah conflicts with venue name, which places the beach club at Grand Millennium Business Bay. | open
 2026-12-10 | deal | 2108cecb-04f2-4d15-a248-f9b72a766e17 | Soluna Beach-Front Single Sun Lounger | area | Area Palm Jumeirah conflicts with venue name, which places the beach club at Grand Millennium Business Bay. | open
 2026-12-10 | deal | 2eacba50-f35e-4793-8d15-aa33dd781e6d | Saturday Brunch by The Fore | days_of_week | Set to every Saturday, but details say the brunch is held only every second Saturday. | open
-2026-12-10 | deal | ad211c9d-1b0f-4933-b68d-93ae1087c30a | Ladies Night with Live DJ | ladies_only | Ladies night offer for women with free drinks and bowling, but ladies_only is false. | open
+2026-12-10 | deal | ad211c9d-1b0f-4933-b68d-93ae1087c30a | Ladies Night with Live DJ | ladies_only | Ladies night offer for women with free drinks and bowling, but ladies_only is false. | false
 2026-12-10 | deal | 6b458c29-9386-4319-b3ee-dc4f8cc17e12 | Ladies Day at Wet Cherry | ladies_only | Ladies Day offer aimed at women (deal_type ladies_night), but ladies_only is false. | open
 2026-12-10 | place | d3b712b6-1cdd-46f2-af20-8b12e1d18959 | Al Bateen Beach | is_free | Marked free, but price_text states a paid women's beach entry of AED 25. | open
 2026-12-10 | place | a7154d06-ef1e-48b4-8172-1a32e47c3444 | From Dubai: Full Day Abu Dhabi City Tour | description | Description is cut off mid-sentence: "water and a guide are ". | open
@@ -819,7 +819,7 @@
 2026-12-10 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | title | "Book an Easel" reads as a booking instruction, not an event name, and the description is too vague to show a reason to visit. | open
 2026-12-10 | event | 3f01a3a8-72f1-4145-91c6-94c977dd4f60 | Madinat Jumeirah Festive Market | start_time | Start time 15:00 conflicts with the description, which says the market opens at noon Friday to Sunday. | false
 2026-12-10 | event | be4625bb-5e95-4002-93d6-6ed8fc38527b | Between the Real and the Imagined | venue | Venue is TOKYOLISTENING Room, but the description places the panel at AWL Gallery. The two locations conflict. | open
-2026-12-10 | event | 1c8221f5-c101-4871-a79c-a3cef6a8515c | InterNations After-Work Drinks at McGettigan's JLT | is_free | is_free is false, but price_text says the event is free to join. | open
+2026-12-10 | event | 1c8221f5-c101-4871-a79c-a3cef6a8515c | InterNations After-Work Drinks at McGettigan's JLT | is_free | is_free is false, but price_text says the event is free to join. | fixed
 2026-12-10 | event | 58c0ff22-2013-45c6-b6db-7625a0960ca0 | Cielo Christmas Eve Dinner | src:price | Card says from AED 135, but the page lists a starting price of 77.93 USD, roughly AED 286. [strona: „Price from: 77.93 USD”] | fixed
 2026-12-10 | event | 86966878-614a-4944-a1ca-4724d34c3aaf | Cato Anaya Ladies' Night | src:venue | Card lists Canary Club, Banyan Tree Residences, JLT; page places the Ladies Night at Mama Restaurant, Mama Shelter Dubai. [strona: „Mama Restaurant, Mama Shelter Dubai”] | fixed
 2026-12-10 | event | 86966878-614a-4944-a1ca-4724d34c3aaf | Cato Anaya Ladies' Night | src:time | Card end time is 01:00; page gives the Ladies Night as running until 03:00. [strona: „Each Thursday from 21:00 to 03:00”] | fixed
