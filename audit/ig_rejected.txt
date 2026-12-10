@@ -398,3 +398,24 @@ hopasports | ręcznie: platforma zapisów (portal) – tylko wskazówka | 2026-1
 realmumsuae | ręcznie: blog/społeczność – tylko wskazówka | 2026-12-09
 funkomena | ręcznie: marka/sklep | 2026-12-09
 fitzeuae | ręcznie: marka (sieć siłowni) | 2026-12-09
+lerendezvous_ae | ręcznie: sklep (concept store) | 2026-12-10
+samo_shalaby | ręcznie: osoba prywatna / projektant | 2026-12-10
+justpeachydubai | ręcznie: sklep | 2026-12-10
+kingspalace_dubai | ręcznie: niejasne – brak oficjalnej strony, link do TikToka | 2026-12-10
+pamukme_official | ręcznie: marka/sklep | 2026-12-10
+cal.moda | ręcznie: sklep z modą | 2026-12-10
+ksr_apothecary | ręcznie: sklep z kosmetykami | 2026-12-10
+mondoux_dubai | ręcznie: marka/sklep | 2026-12-10
+loveshackfancydubai | ręcznie: sklep (marka globalna) | 2026-12-10
+anthropologie_arabia | ręcznie: sklep (marka globalna) | 2026-12-10
+tesorocasa_uae | ręcznie: sklep | 2026-12-10
+central_uae | ręcznie: niejasne – nie wiadomo, czy lokal | 2026-12-10
+blendedwellnessdxb | ręcznie: salon/spa – usługi, nie wydarzenia | 2026-12-10
+zendiamond_uae | ręcznie: sklep z biżuterią | 2026-12-10
+innaradxb | ręcznie: niejasne – nie wiadomo, czy lokal | 2026-12-10
+misfits_dubai | ręcznie: niejasne – link do pliku, brak oficjalnej strony | 2026-12-10
+doors.dubaimall | ręcznie: sklep | 2026-12-10
+blueprintcookiesuae | ręcznie: sklep | 2026-12-10
+thaal_gcc | ręcznie: niejasne – tylko WhatsApp, brak strony | 2026-12-10
+kaskii.uae | ręcznie: sklep | 2026-12-10
+rive_gauche_fashion | ręcznie: sklep z modą | 2026-12-10
