@@ -1,0 +1,7 @@
+{"note": "10.12.2026: OpenStreetMap (Nominatim) – obiekt o tej samej nazwie w tym samym mieście, zgodny z adresem karty",
+ "fix_ids": [
+  {"table": "events", "id": "2cc9faca-0be7-4cca-a2aa-6cbba134826c", "set": {"lat": 25.08009, "lng": 55.13589}},
+  {"table": "deals", "id": "3d32ed1c-46ac-4970-b151-b8d5b8766f6d", "set": {"lat": 24.46506, "lng": 54.32567}},
+  {"table": "places", "id": "6ac9fdf3-30f6-4cb9-96d0-408f1fa77e30", "set": {"lat": 25.43126, "lng": 55.46416}},
+  {"table": "places", "id": "833210a7-de38-4f17-95fd-8ecdee747585", "set": {"hours_text": "Open 24 hours"}}
+ ]}
