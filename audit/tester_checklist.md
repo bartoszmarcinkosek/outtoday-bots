@@ -182,3 +182,5 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-11 | Indyk na wynos / lunch biznesowy jako wydarzenie | QE2 Festive Turkey; Pranzo d'Affari (Paparazzi, Platinumlist) | odrzucone
 2026-12-11 | Złe miasto z opisu Meetup (Al Marjan Island = RAK, karta w Szardży) | Beginners Run (AFC) | miasto i miejsce poprawione
 2026-12-11 | Wyścig łodzi motorowych ze stadionem piłkarskim | Dubai GP Boat Racing Final Showdown (Nessnass Beach) | photos.ts RULES: power boat / xcat / boat racing → powerboat
+2026-12-11 | Pokazy filmów tylko dla gości hotelu jako oferta | Movie Nights (QE2) | odrzucone (reguła „exclusively … in-house guests”)
+2026-12-11 | Herbata/afternoon tea z typem other/day_pass – zdjęcie rollercoastera / basenu | Çay at Kiyi, Royal Afternoon Tea (QE2) | typ → lunch
