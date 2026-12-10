@@ -7,5 +7,5 @@ ev = db.get("events", {"select": "id,title,venue,start_date,end_date,start_time,
                        "or": "(end_date.gte.2026-12-10,start_date.gte.2026-12-10)", "limit": "9000"})
 rx = re.compile(r"night market|marjan", re.I)
 for e in ev:
-    if rx.search((e["title"] or "") + " " + (e.get("venue") or "")) and "khaimah" in json.dumps(e).lower() + "rak exhibition marjan":
+    if rx.search((e["title"] or "") + " " + (e.get("venue") or "")):
         print("F|" + json.dumps(e, ensure_ascii=False))
