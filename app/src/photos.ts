@@ -2187,6 +2187,42 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4', ['quad_bike-1']],  // Yamaha 90 CC Quad Bike (Szardża) – quad na wydmach z daleka, bez twarzy (Unsplash)
   ['48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8', ['desert-35']],  // Ras Al Khaimah Desert Safari, BBQ Dinner & Shows (Bassata) – wieczorny obóz z latarniami (desert-80/81/34 już przy innych safari)
   ['a8f11ac3-fc31-4c15-90aa-0ffe2e982876', ['desert-82']],  // Jeep Wrangler Self-Drive Desert Safari (RAK) – terenówki pod czerwoną wydmą (inne niż desert-51 przy Morning Desert Adventure)
+  // 10.12.2026 kontrola czwartkowa: przypięte obejrzane zdjęcia starszych zatwierdzonych wycieczek (każda wycieczka ma wpis PHOTO_PICK); podobne karty rozróżnione
+  ['1009f999-2304-4d94-91e9-c337255990ba', ['daytrips-80']],  // Wadi Adventures (RAK) – skaliste góry i pustynia, jak dotąd
+  ['14f0264f-b01b-4526-9155-5cb73f46485d', ['speedboat-1']],  // Luxury Speed Boat Tour by The Black Boats – motorówka, jak dotąd
+  ['32f0726a-27d1-42d5-8d46-027bbc2926b6', ['daytrips-61']],  // The Fort – Lisaili Desert Experience – terenówka na wydmach, jak dotąd
+  ['f4b75363-70f3-493e-9b67-6f51a149d49e', ['daytrips-61']],  // Morning Desert Safari (dune bashing, sandboard, wielbłąd) – terenówka na wydmach, jak dotąd
+  ['168adf60-ab54-4adc-8de3-6072bfe295f4', ['desert-33']],  // Desert Safari & BBQ Dinner with Starlit Show – wieczorny obóz (zamiast daytrips-61 na 7 kartach)
+  ['38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93', ['desert-51']],  // The Ultimate Safari Experience & BBQ Dinner – terenówki na wydmach (zamiast daytrips-61; daytrips-3 wyłączone)
+  ['7fe471b2-5061-4dcc-99e0-67dd0c350fab', ['camel-81']],  // Premium Red Dunes Safari with Camel Ride – przejażdżka na wielbłądach o zachodzie (zamiast daytrips-61)
+  ['990b6527-a64a-47d5-b387-10d175500ba5', ['desert-83']],  // Evening Desert Safari – wydma o zachodzie słońca (zamiast daytrips-61)
+  ['e0da0c0e-0bf1-4020-9f5c-e1412b8fcd75', ['daytrips-61']],  // Red Dunes Desert Safari, Dune Bashing, Shows – terenówka na wydmach, jak dotąd (daytrips-2 wyłączone)
+  ['1fc5585c-d86e-4268-ad75-2629af6c376e', ['lm_grand_mosque-14']],  // Hop On Hop Off Tour Of Abu Dhabi – Wielki Meczet, jak dotąd
+  ['62f8042b-efc7-44e0-89b3-0d512354e176', ['lm_grand_mosque-18']],  // Private Highlights of Abu Dhabi – Wielki Meczet, jak dotąd
+  ['6e1de641-7a84-4087-8657-6fdecae0dc51', ['lm_qasr_al_watan-1']],  // Private Abu Dhabi City Tour – Qasr Al Watan (zamiast tego samego meczetu co Hop On Hop Off)
+  ['274fd266-d6b5-4455-8b1c-0c698474b871', ['lm_downtown-30']],  // Private Highlights of Dubai City Tour – Downtown (inne niż Big Bus)
+  ['a359866d-bd1a-4323-8f47-dc8de90c73ee', ['lm_downtown-32']],  // Dubai Hop On Hop Off Tour by Big Bus – Downtown z góry, jak dotąd
+  ['a03700d2-733e-4782-9af2-7127b3b1ab93', ['lm_burj_khalifa-34']],  // Modern Dubai City Tour – Burj Khalifa, jak dotąd
+  ['e4828e41-31e7-4af1-bbb7-7f468db4c027', ['lm_burj_khalifa-33']],  // Dubai City Tour With Blue Mosque And Burj Khalifa – Burj Khalifa za dnia (inne niż Modern Dubai City Tour)
+  ['2af1e080-46a3-4f49-8be6-8469a140c2ab', ['lm_yas_marina_circuit-1']],  // Yas Marina Circuit Venue Tour – tor nocą z hotelem W (lm_yas_marina_circuit-13 miało banery z logo ADNOC)
+  ['2a3538a9-f408-41a0-b03e-7665a7eb0e71', ['desert-31']],  // Jet Ski in the Desert (Al Badayer) – wydmy o zachodzie, jak dotąd
+  ['49bf657e-6c9b-4878-ac41-2605485c8a20', ['balloon-1']],  // Rising Sun Hot Air Balloon Ride (RAK) – balony nad wydmami, jak dotąd
+  ['58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d', ['lm_p_al_ain_oasis-2']],  // Private Al Ain City Tour – oaza Al Ain, jak dotąd
+  ['5ed3c9ff-c04f-4e42-b1a6-04159bdb1911', ['lm_p_al_qasba-1']],  // Hop-On Hop-Off Sharjah – Al Qasba z kołem (inne niż Private Sharjah City Tour)
+  ['f7c52c33-b080-40f2-a4ce-0bb56a84a1f7', ['lm_p_heart_of_sharjah-2']],  // Private Sharjah City Tour – Heart of Sharjah, jak dotąd
+  ['624f915c-fbf6-4533-8f69-a0e0f8e02d1b', ['camel-5']],  // Guided Camel Farm Tour – wielbłąd na farmie, jak dotąd
+  ['62569975-f936-487e-b669-bcb6bf704b8f', ['lm_p_mleiha_national_park-2']],  // Archaeological Tour (Mleiha) – grobowiec w Mleiha, jak dotąd
+  ['d919f773-e786-4925-9d6b-2d116f1b81d2', ['lm_p_mleiha_national_park-3']],  // Valley Of The Caves Tour (Mleiha) – skała Mleiha, jak dotąd
+  ['68bc44f0-3354-40ee-9a1d-01de9ab65364', ['desert-30']],  // Big Red Adventure Tours: Dune Buggy – wydmy, jak dotąd
+  ['6a23182b-335e-42dd-88af-034fc675bf37', ['lm_al_fahidi-8']],  // Private Authentic Dubai Food Tour – kawiarniane ławki w Al Fahidi (zamiast lm_al_fahidi-1 na 4 kartach)
+  ['6ad6709b-20da-4464-acbf-1f2fc3dec906', ['lm_al_fahidi-13']],  // Story of Dubai Tour – uliczka z wieżą wiatrową w Al Fahidi
+  ['be1d0d80-aa2c-4743-99b5-34e8f28b9fe1', ['lm_al_fahidi-3']],  // Dubai: Half Day Morning City Tour – wieża wiatrowa Al Fahidi
+  ['aecc7609-a6ac-492b-bfa6-ca7ee7bc3577', ['horseriding-1']],  // Sunset Horse Riding at Al Marmoom – jazda konna na pustyni, jak dotąd
+  ['e49a0da5-3109-43ae-9218-66a41c8f7861', ['horseriding-1']],  // Horse Back Riding Desert Hack (Szardża) – jazda konna na pustyni, jak dotąd (inne miasto niż Al Marmoom)
+  ['c3802682-3298-4247-9d82-2cc774542659', ['lm_palm-32']],  // Dubai Helicopter Tour – Palma z góry, jak dotąd
+  ['99972871-4bf2-4a94-b5c7-1c5a7781da7f', ['boat-1']],  // Sharjah Boat Tours – drewniana łódka, jak dotąd
+  ['f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0', ['daytrips-4']],  // Snorkeling Trip in Fujairah – łodzie na morzu przy górach, jak dotąd
+  ['81a8dc0c-0a00-42a9-9452-d960a1c0f185', ['lm_marina-6']],  // Speed Boat at Dubai Marina by Splash Tours – łódź na wodzie Mariny (zamiast speedboat-1 jak Black Boats)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
