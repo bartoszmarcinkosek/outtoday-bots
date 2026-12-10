@@ -1,31 +1,55 @@
-# 10.12.2026 opisy
-0dbaf302-570c-42a1-be1b-9b0f3a7098b8  Brunch: Garage
-0fdf9af8-fbbe-4f32-b526-b3675dce4703  Brunch: Crust
-7914580d-cf43-4cf0-807c-a36e52721912  Ladies' Night at Craft by Side Hustle
-80e30d72-7248-44df-97de-71c80a41ccb4  Socials Free Flow
-837c7b02-4c95-44b0-bfd4-97e993443685  Brunch: Hakkasan
-a012a140-87d1-4905-8aa3-ada770b178b6  Day pass: Grand Hyatt Abu Dhabi
-a18758a3-de6b-461c-be78-d8a749d6d696  Ladies Night at Socials
-bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5  Business Lunch at Socials
-ec21df5b-183c-4c37-8e08-f8c22c90a576  Brunch: Altitude Brunch by Ray's Bar
-ff8865df-379f-4c26-b6b6-db41135ae045  Day pass: Hilton Abu Dhabi Yas Island
-109f4919-43b0-47b3-b563-47d34875afe5  Al Hosn grounds and House of Artisans
-124e0e93-622f-4591-8d14-7061174c6fc8  Masdar Park
-1b4873ac-c1a4-467a-9862-f87003301ced  Reem Central Park
-32db9bdf-94fd-40c3-bf74-4c601977afc0  Madcap
-414493c8-c73f-4b93-90d2-4a5a7c930b9d  Al Qattara Arts Centre
-58999e62-eda0-41cb-9903-216f41cdec90  Louvre Abu Dhabi
-674feaa1-a560-4b3d-ad1f-75d15845500f  Sheikha Fatima Park
-803e077f-381c-41c7-ac44-72872369fa8c  Snow Abu Dhabi
-81c2d09e-95f8-4625-b9f6-ac476fa79584  XLine Dubai Marina
-960a8f9a-ee13-47c3-adea-eefc99baab78  Zayed National Museum
-9f6ca0c0-8c15-4ee8-9d43-9a60dd384793  Qasr Al Hosn fort museum
-b2b9e0c1-151f-40b9-bdeb-ef04c2cbd049  Qasr Al Muwaiji
-b7f07333-9556-4c05-8fc6-47acf13ef1bb  Al Bateen Ladies Beach
-bc8c32c4-44c9-47d1-93d3-bd60426063d6  iFLY Dubai
-c04bbd7b-5891-47a1-ae16-da61e0323805  Al Jahili Fort
-c1f87478-2500-47a7-9cd6-a2a1ea26f1ef  Dolphin Park
-d857f915-42e2-46c3-b375-58dad45954a4  Adventure Zone
-d94ef222-c2aa-4071-98f0-5f4ff9778a5b  Emirates Palace public areas
-de1043d3-3289-427a-ba82-320a33ca7749  Natural History Museum Abu Dhabi
-e4c3816a-f278-4aad-915c-a5bb0ff762b7  Orange Wheels
+# 10.12.2026 weekend: ceny i godziny
+0447da8c-cb5e-4648-a09e-4171374f361b
+0652d75c-6d59-4400-aa55-309f32f72771
+0c4f5222-9e11-44fa-a2cf-18404a6123fd
+0e6a8b76-7666-4aae-be1c-5a54552b1890
+12cb698a-adde-45d5-98f0-4c1f821710e4
+157d0696-d7f3-45ed-9630-b627cca7e152
+1822b6dc-371e-40fa-9d59-444a1eaa6165
+26889d74-d2d9-4b52-8563-56009e6bd175
+2c6cca6e-759f-4f0d-9b2c-a5bc84afe246
+344c80e7-1cbd-4bcc-a613-8e8571d7a4f7
+3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb
+5ca055ed-cbe4-48ed-88a6-e0861d03d7f8
+5cab8f05-2160-4d2e-9303-cc928f53f27b
+5cfd7cac-bd9a-4520-9254-3d4b35bc1a62
+5dd35f47-d01e-4b46-ae34-63da548a154b
+5fe87b19-9849-45cf-aed5-73b9da368614
+69b5d0c7-97e9-4e06-b1d0-60d704a04a2e
+6b338ba3-2992-4091-8bf2-59984a0a77d7
+7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0
+77145433-2111-4ebc-9e28-c398235484ed
+78a1213a-3f5f-4d10-b6e6-786f60b1d3ec
+817798ba-9f85-46e9-b248-c6fb4455e568
+8188a04d-4db0-42f2-a89d-6b14a46123bd
+8229077f-5ddc-4c1f-bca1-bf8f537bfbd8
+872b221d-b6b7-4663-936d-3517aaea0925
+8b7f5b56-0b8e-4e17-b435-bea525e9dd9d
+91bf68aa-e0b5-4746-8442-08d02ec46606
+92d65815-3d1f-4376-b8da-2b644b6b8dac
+93af7039-bae6-4182-bede-a507bd4f232f
+968dff4d-c03b-4a09-92d0-b1d535cc3ed3
+97342bac-78ba-433a-a5b5-0405189b0c1c
+9d18b303-9a0b-4e4c-a64a-62f94f588aed
+9fd24dd9-30b2-4e3f-833c-43ebedfac31f
+a123a7b5-6293-468f-8027-fed2ce5c9128
+a550f345-454a-4746-b3bb-38104d47594b
+a648d8e1-7225-4a4f-99cb-1d1547d2937b
+abc93290-78c4-4e2f-a671-09e48df7c035
+ac6dc233-20b2-46c3-8dad-85bc101ebc15
+acbfc05c-2c71-4449-a2f9-c4bd317908d8
+b4b8c326-c81e-482d-8e4d-5df543e881b3
+b5d626d9-c842-4d37-bb7a-c767045e05f6
+b7dd2f84-befd-4b24-b392-5a33368bf5d2
+bf83a129-a051-4b25-951b-9c9db8d24091
+c28436f3-123f-463b-b319-447771a8da15
+c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f
+ca1bd774-a10b-4dd9-aac9-6388120a8873
+cf88d463-866e-4cbc-a394-bbec7370da5d
+e12fb032-125c-48b8-b65d-df984f1f11ff
+ea1a9ce4-069c-48fa-8ad7-e18c3090d467
+eb79632e-6bdc-4e49-a72e-e601e35305e1
+f1640aee-9cb9-4e12-80b8-401a06c3efd2
+fb5397fd-245e-4f2d-8a04-27098728f7f8
+ff56c7bf-b513-44b2-93ca-cbea41821e05
+ffa48030-bbd6-49d1-9864-95f92954ba78

@@ -1,0 +1,29 @@
+{
+ "note": "10.12.2026: pinezki r\u0119cznie \u2013 Alserkal Avenue (Google Maps) i Al Ain Racecourse (Al Ain Equestrian, Shooting & Golf Club)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "05c57a45-9555-43cd-a620-c2d8c271495a",
+   "set": {
+    "lat": 25.143116,
+    "lng": 55.224613
+   }
+  },
+  {
+   "table": "events",
+   "id": "f755dc52-9e71-4131-9d62-5746f4a13656",
+   "set": {
+    "lat": 25.143116,
+    "lng": 55.224613
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6563311-9fa0-497c-af15-b31c71311fe1",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  }
+ ]
+}
