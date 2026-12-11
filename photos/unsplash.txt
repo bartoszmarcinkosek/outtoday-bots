@@ -165,3 +165,5 @@ turkish_tea-1 | KWfCXzUMWIU | center
 korean_bbq-1 | Ez_M1H9iUvg | center
 wings-1 | gE28aTnlqJA | center
 japanese_lunch-1 | beEHbPGjc00 | center
+# 11.12 kontrola 11:07 (część G, obejrzane): deska z sushi nigiri (Festive Sushi Saturday, Emirates Golf Club) – sushi-1 jest wyłączone, sushi-80 ma widok mariny
+sushi_board-1 | 5KS7T3Gs3CA | center
