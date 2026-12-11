@@ -1,16 +1,1 @@
-sbc1 | https://www.saadiyatbeachclub.ae/memberships-day-passes/
-sbc2 | https://saadiyatbeachclub.ae/membership/day-passes-cabana-rates
-sbc3 | https://www.saadiyatbeachclub.ae/offers/ladies-offers/
-yas1 | https://www.yasisland.com/en/things-to-do/leisure-activities/yas-beach
-yas2 | https://yasbeach.ae/offers/
-craft1 | https://brewery.ae/events/
-fd1 | https://www.fairmont.com/en/hotels/dubai/fairmont-dubai/offers/ladies-n-cheers.html
-fa1 | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/salsa-sip-ladies-night.html
-rove1 | https://www.rovehotels.com/en/hotels/rove-al-marjan-island/daily-restaurant
-raha1 | https://www.danathotels.com/abudhabi/alrahabeach/offers/89
-par1 | https://www.paradisoabudhabi.com/menus/
-kai1 | https://www.kaibeachsaadiyat.com/
-kai2 | https://www.saadiyatisland.ae/experience/kai-beach/
-banan1 | https://www.bananbeach.com/Events
-qasr1 | https://www.jumeirah.com/en/offers/category-offers/dine/jumeirah-al-qasr-arboretum/al-qasr-brunch
-ilios1 | https://www.hudayriyatisland.ae/en/eat/ilios
+sharm | https://www.visitdubai.com/en/dubai-shopping-festival-2027/sharmoofers-registration
