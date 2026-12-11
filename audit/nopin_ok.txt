@@ -1,0 +1,29 @@
+# Karty bez jednej pinezki z natury (sprawdzone ręcznie 11.12.2026) – raport jakości ich nie liczy. Format: id  # powód
+62f8042b-efc7-44e0-89b3-0d512354e176  # wycieczka z odbiorem
+331e5c05-a483-4400-96d4-2d4dc91133dc  # safari z odbiorem
+274fd266-d6b5-4455-8b1c-0c698474b871  # wycieczka po mieście
+58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d  # wycieczka po mieście
+a03700d2-733e-4782-9af2-7127b3b1ab93  # wycieczka po mieście
+14885aa6-cf4b-467a-a286-91edc2f87dd4  # wycieczka po mieście
+1fc5585c-d86e-4268-ad75-2629af6c376e  # autobus hop-on, wiele przystanków
+f606c77d-58cb-4f61-8da0-a1bc421d29f6  # safari z odbiorem
+be1d0d80-aa2c-4743-99b5-34e8f28b9fe1  # wycieczka po mieście
+9b835d60-638f-43e4-819b-68b6a8035ad4  # wycieczka z Dubaju do Abu Zabi
+9ce1110c-5193-49f5-ad9b-e3b7835c5ed4  # wycieczka 4x4 z odbiorem
+1009f999-2304-4d94-91e9-c337255990ba  # wycieczka z odbiorem z hotelu
+e0da0c0e-0bf1-4020-9f5c-e1412b8fcd75  # safari z odbiorem
+a8f11ac3-fc31-4c15-90aa-0ffe2e982876  # safari z odbiorem
+f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0  # wycieczka z Dubaju do Fudżajry
+49bf657e-6c9b-4878-ac41-2605485c8a20  # balon nad pustynią, odbiór z hotelu
+3339794c-db3e-47f2-b468-97e4c0882334  # rejs, kilka przystani
+68bc44f0-3354-40ee-9a1d-01de9ab65364  # buggy na pustyni, odbiór
+f462f73d-ce0d-4134-9951-e1ac85987bf4  # sieć, wiele oddziałów
+53355674-101a-43c1-959d-8dbedcfa34b8  # wiele miejsc w emiracie
+c7d50768-8ab4-49a1-99e1-12167b6b115c  # wiele miejsc
+ac6dc233-20b2-46c3-8dad-85bc101ebc15  # wiele miejsc
+9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # pustynia, trasa rajdu
+0c4f5222-9e11-44fa-a2cf-18404a6123fd  # festiwal w wielu miejscach
+429835e8-769c-40ef-b371-1cd26f263d1c  # pustynia Liwa
+ff56c7bf-b513-44b2-93ca-cbea41821e05  # region Al Dhafra
+25358f2a-e039-4b1a-8621-bd3f664ce2b5  # kilka muzeów
+2c6cca6e-759f-4f0d-9b2c-a5bc84afe246  # kilka muzeów

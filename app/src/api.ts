@@ -1,4 +1,5 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { applyGate } from './gate';
 import { SUPABASE_KEY, SUPABASE_URL } from './config';
 
 export type EventRow = {
@@ -156,7 +157,8 @@ export async function fetchAll(): Promise<AppData> {
     getTable<PlaceRow>('places', 'name.asc,id.asc', PLACE_COLS),
     getTable<DealRow>('deals', 'title.asc,id.asc', DEAL_COLS),
   ]);
-  const data: AppData = { events, places, deals, fetchedAt: new Date().toISOString() };
+  // Bramka kompletności (src/gate.ts): świeże karty z brakami czekają, aż nocne boty je uzupełnią.
+  const data: AppData = applyGate({ events, places, deals, fetchedAt: new Date().toISOString() });
   try {
     await saveCache(data);
   } catch {

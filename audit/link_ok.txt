@@ -1,0 +1,10 @@
+# Linki sprawdzone ręcznie – NO_MATCH to fałszywy alarm (11.12.2026). Format: id  # powód
+0652d75c-6d59-4400-aa55-309f32f72771  # dmt.gov.ae po arabsku, wydarzenie jest
+1cf44007-333e-4588-90e0-41bdd8ff1ff0  # dmt.gov.ae po arabsku
+b3800fe1-7f32-40f4-81a9-21bd6874a729  # dmt.gov.ae po arabsku
+b58401cb-872b-419e-85ae-c60840f918b6  # dmt.gov.ae po arabsku
+cf072bcd-5256-48ad-9c3d-79c8e55a7fda  # dmt.gov.ae po arabsku
+724de2a7-616f-4775-83f5-a033821ce7e3  # strona Spaniel z zakładką Festive
+a84abb36-855c-4c44-82f3-b479742db7d6  # Dubai Frame – strona po arabsku, właściwa
+dd164f53-99a8-4110-a02d-b8223dd5b9f5  # Funworks – właściwa strona
+e3557f26-9555-4308-8e86-d268b1b0f68f  # Stray Dogs Center – właściwa strona
