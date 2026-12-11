@@ -1,0 +1,3 @@
+# 2026-12-11 07:49 Dubaj
+WD|START|hours.yml|ostatni start 566 h temu|uruchomiony
+WD|SUMMARY|w porządku 24|uruchomione teraz 1|z błędem 0
