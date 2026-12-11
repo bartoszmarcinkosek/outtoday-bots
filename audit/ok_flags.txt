@@ -149,3 +149,134 @@ DATE_MISMATCH 08480151-7b42-4782-9b92-63063a0bced6  # 10.12: 11 Dec in text is r
 DATE_MISMATCH 56044a8f-b24b-4c5d-9b57-749c01ed23db  # 10.12: 11 Dec in text is registration, course 28.12–7.02
 DATE_MISMATCH a3cf8765-15c3-4e54-92b5-61b3cb0f6628  # 10.12: 11 Dec in text is registration, course 28.12–7.02
 TIME_MISMATCH 554aa809-f029-478b-95c1-8093a6376a9d  # 10.12: brunch 12:30-16:00 per Platinumlist; 16-18 is add-on package
+CAME_BACK c6ea2006-1669-4c84-b963-7d416690b79b  # 11.12: inna/potwierdzona pozycja
+CAME_BACK 00e63175-89f8-4438-9dd6-a055f06027e5  # 11.12: inna/potwierdzona pozycja
+CAME_BACK 1d343531-dc9f-434b-899f-fa659284a159  # 11.12: inna/potwierdzona pozycja
+CAME_BACK 2840ecbd-5417-4827-b926-d2671bf5cf86  # 11.12: inna/potwierdzona pozycja
+CAME_BACK d6f87efa-ed6c-4f48-bb93-5a115559efe2  # 11.12: inna/potwierdzona pozycja
+CITY_IN_NAME 4514a006-59dc-4cd6-9eb2-b2561cd7e61f  # 11.12: trasa przez kilka miejsc
+CUT_TEXT 2429f9a9-3d8a-4530-832e-50080dcd6e33  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 2e9ac5c7-46ac-4b72-8bf9-527b32aa6c84  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 5c4f584a-85d2-4309-aaff-be2bb70884b0  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 681d4b04-729a-4805-81ac-b8145a914c50  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 6bfc823e-bc97-486a-a503-fee8429f4eda  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 9153d44e-cb8a-452c-9e1c-f0dadb885c8b  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT 98f5b820-f42a-4c1a-bc0d-27065920b3fa  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT a2396899-2ab5-4923-9798-6fe5e92909d4  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT a6a8f798-41f7-403e-a44e-d2ed756f608b  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT e1d044f0-4330-4f56-9c7a-de6bf5f72e22  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT f55fb0e6-dd34-4d79-abfd-d4cf1fdeec44  # 11.12: tekst kończy się pełną frazą
+CUT_TEXT f680130f-0b92-4d65-933c-91a7e6ad786d  # 11.12: tekst kończy się pełną frazą
+DATE_MISMATCH 2ddc61dc-da32-4b26-913d-e63e80c7c619  # 11.12: 12 = godzina 12 PM / 3 PM
+DATE_MISMATCH 52304011-b621-49c5-8bba-9207b28c5bc3  # 11.12: 12 = godzina 12 PM / 3 PM
+DATE_MISMATCH 961bc536-fb05-48a9-8578-f3bb96e82992  # 11.12: 12 = godzina 12 PM / 3 PM
+GEO_OTHER_EMIRATE 1b41df58-a360-4f90-becf-89c630b51276  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 2393cb40-3555-4851-8e1e-153c4b5668e5  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 3b3b2703-038d-49dd-9e19-97e59dd020a8  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 485b0467-19c2-45b7-8357-475a4624d27a  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 8e23052b-42ee-4d0c-9c17-26038f08b803  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 913e3d94-9c46-47b0-8b10-2af2307e9fac  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 941107c9-46d8-4486-99c9-13f3a491e869  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE a16e4626-72f9-4824-a599-e2fdb088b6d5  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE a4710c98-e951-4350-b0a9-aecd46ad2b35  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE c8c6006b-eaa9-4954-b891-c4c65478114f  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE ddb833af-b6c9-42bf-99b0-83ac0cdb0c1c  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE e2fb7d4c-3eec-41ab-ad17-ccafc86c634a  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE e864aa10-24e4-4d60-911b-b884c74ed602  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 06fa39b5-52e4-4541-9cf1-8cf599a41ba5  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 10830757-a6bb-46f9-bbac-b5d1c47a5256  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 2e0964f3-fec8-4f98-9077-5e34ed6d0954  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 3428afed-2a9a-481b-9066-f5db2b17b20c  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 36de4b7e-8ae2-4208-8178-9dc9a1198a59  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 41a58f4e-dac0-4ae9-8611-add701c9a118  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 490a6521-082a-4914-a07e-50bece34890f  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 4a87d9cf-4e1d-44fb-a65c-a9f8dc798bee  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 4efb4f2f-5c2e-4d95-b76b-f78d1d815f26  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 50c2996a-229b-4858-a5b9-0efc3cd7fe0d  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 595a3cfe-d320-4ad9-9807-a32827657bda  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 5e2c568a-8599-461a-a81b-e5605fc7674b  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 63b091bf-a241-4fbf-a9df-11ce9ce7bc0e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 64a7dfc3-7295-4325-95f9-02a4d049063f  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 669abeb1-02b9-4e8a-bd14-31374f125189  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 6a7d5800-bea0-4879-a2dc-0dcbb1e0d255  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 6cbc99d5-6655-431b-9376-124826d5528e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 6fbdb921-fe34-461e-844c-313b470b6454  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 70aac5c5-1bc9-4bb3-bd41-eac1355f4e7d  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 7616215a-5a76-4a4e-b44f-8dad4d63fa0b  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 791ff1ca-cf2e-4aec-b015-a2710a84fc9a  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 7f2dd42e-56c0-4bc3-a7ec-0286b4b394df  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 80c65771-d49f-43e2-bd7f-c019f655678e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 82b036c6-5506-4f9f-b2ed-e6baf924e722  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 835a735d-fe79-4398-9203-f5057fa88ba9  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 854b43dc-4779-4b74-b3bc-a8ffae3da5e6  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 88a08e71-b9b1-4f27-bcd3-fca58de8ab1a  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 8b7319d3-e7ca-4f65-9536-9634d7d82d22  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 935bd4dd-f2a9-44e5-aa24-d7a7fe54a590  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE 97c7a335-709d-4f01-88ff-365f71a73391  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE a253a6b7-d3d1-435d-8109-ba41d32b34b6  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE a7340182-7b47-4a5a-8fe2-2a318dc53d6e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE a8316631-7ebe-4716-9a8d-32ba8dfeb541  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE ad82cf62-be40-4b97-89aa-686e023ffc7a  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE add7eabc-7419-4271-9c48-845bdb14d236  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE b5b65fe1-65e2-49fe-af56-f0abe095650e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE bc1e1651-5707-4411-a6b3-8bfff8ec25e6  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE cc306842-ba73-4429-ae46-b4622f3dda27  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE d5191b33-4fb2-413f-828e-6fb6b56f8b8d  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE d578dd42-e18a-41e7-b5e2-6718e81003dd  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE db06e53c-d1b8-4219-987a-9d4f8232b585  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE e0361c55-e921-43a6-bd4c-84fbf6cf94db  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE e3517d5c-8215-4490-9fc7-73d9984dc83d  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE eb87cf34-f343-4f8a-84ca-b783a9c844c3  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE ebaadc2b-8b47-401b-b96f-c674de35b67f  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE ed063a34-e26f-4991-bb88-e524aaf3bfb3  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE efe471cb-e423-4700-9e8a-ca35241c09fd  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE f45115f5-0a58-4ec3-a77f-9bc6f096139e  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE f663fab1-94d6-4ac5-9fa8-d15254fac6e7  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE f81fe899-f261-414d-838b-3c10ca0a8448  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE fbf671b3-e434-45cd-9c60-0a80d86b81cc  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+GEO_OTHER_EMIRATE fd418970-2798-46d7-81a8-6126763a87eb  # 11.12: eksklawa/daleki obszar emiratu, pinezka OK
+LONG_EVENT 049b65cf-92a8-4ff8-848d-63adfee590c2  # 11.12: wystawa/sezon
+LONG_EVENT 12cb698a-adde-45d5-98f0-4c1f821710e4  # 11.12: wystawa/sezon
+LONG_EVENT 35eb6532-27ab-47ad-abe4-edd5957234bd  # 11.12: wystawa/sezon
+LONG_EVENT 40dd1ff5-28a7-4806-8232-2565b1d1cde2  # 11.12: wystawa/sezon
+LONG_EVENT 52ee117a-629f-41e9-820b-f1eab133a20d  # 11.12: wystawa/sezon
+LONG_EVENT 53355674-101a-43c1-959d-8dbedcfa34b8  # 11.12: wystawa/sezon
+LONG_EVENT 555c9d9a-5a98-415f-b494-b486c9b7cb92  # 11.12: wystawa/sezon
+LONG_EVENT 689a7d3c-7b6f-490a-b0b7-f960c6efe079  # 11.12: wystawa/sezon
+LONG_EVENT 6b338ba3-2992-4091-8bf2-59984a0a77d7  # 11.12: wystawa/sezon
+LONG_EVENT 715fbe2c-d0aa-4da6-a9d8-b3edc0996d69  # 11.12: wystawa/sezon
+LONG_EVENT 80d6780d-3ee5-42cf-a964-e822b82ad10f  # 11.12: wystawa/sezon
+LONG_EVENT 8a000c93-ffdb-41e9-bd41-d17b4613fe2d  # 11.12: wystawa/sezon
+LONG_EVENT 91008690-f362-40eb-8aee-5af951761c15  # 11.12: wystawa/sezon
+LONG_EVENT 91bf68aa-e0b5-4746-8442-08d02ec46606  # 11.12: wystawa/sezon
+LONG_EVENT 92b11cd2-65fe-48f8-8205-142e299d8552  # 11.12: wystawa/sezon
+LONG_EVENT a79ad4d0-3860-4201-8406-a22212afcac4  # 11.12: wystawa/sezon
+LONG_EVENT ac6dc233-20b2-46c3-8dad-85bc101ebc15  # 11.12: wystawa/sezon
+LONG_EVENT ba517567-1659-4c04-b514-9dbdd80bd3af  # 11.12: wystawa/sezon
+LONG_EVENT bab6e402-b970-4e3b-a035-dd601b26e762  # 11.12: wystawa/sezon
+LONG_EVENT bd0b91d8-cb4b-4239-8f5b-a7d21d68e7d0  # 11.12: wystawa/sezon
+LONG_EVENT bf83a129-a051-4b25-951b-9c9db8d24091  # 11.12: wystawa/sezon
+LONG_EVENT ca1bd774-a10b-4dd9-aac9-6388120a8873  # 11.12: wystawa/sezon
+LONG_EVENT e11c0b88-545e-4e89-b7f7-808dfb51d998  # 11.12: wystawa/sezon
+LONG_EVENT ec2c45a7-effa-467c-83bc-039a107795f7  # 11.12: wystawa/sezon
+LONG_EVENT f2a4cdcc-cc7f-4b3b-afde-6b3afce527a0  # 11.12: wystawa/sezon
+LONG_EVENT fb5397fd-245e-4f2d-8a04-27098728f7f8  # 11.12: wystawa/sezon
+LONG_EVENT ff56c7bf-b513-44b2-93ca-cbea41821e05  # 11.12: wystawa/sezon
+OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 11.12: sezon 2026–2027 / tytuł dzieła
+OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 11.12: sezon 2026–2027 / tytuł dzieła
+OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 11.12: sezon 2026–2027 / tytuł dzieła
+PIN_MISMATCH 9ff03c0c-0624-461a-91ca-68158fc19e97  # 11.12: ogólne miejsce Saadiyat Island
+PRICE_SAYS_FREE 11f3263e-1d02-40dc-bd33-e719d99d3c80  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 2b269bce-e2e7-4058-a344-b11985a0b3f2  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 2c0380f5-4044-4611-921e-d2520f969b2c  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 5797dc48-3596-4d0c-a678-061523d17bd7  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 7dc44bb5-7ea8-44ad-93a0-4955221dfe4c  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 82059491-b2c1-4e13-b393-35cc883fa0b8  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE bd22ad3c-0f54-4728-a889-7eefcad5c585  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE c498f28d-522e-4f87-89d8-3f7266c8b79e  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE d673c1fb-2d9f-4bb7-a1cf-06aec4504eda  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE da9c9103-5de9-43ed-87f7-02dace96cd6e  # 11.12: standardowy tekst Meetup
+PRICE_SAYS_FREE e2fb7d4c-3eec-41ab-ad17-ccafc86c634a  # 11.12: standardowy tekst Meetup
+TIME_MISMATCH 2eec84db-cffa-4637-ba16-3865aac8ae7a  # 11.12: 16-18 to after party

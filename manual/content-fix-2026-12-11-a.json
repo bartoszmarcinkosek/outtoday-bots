@@ -1,0 +1,236 @@
+{
+ "note": "11.12 03:07 kontrola treści: zgłoszenia botów sprawdzone na stronach organizatorów (A), linki i duplikaty (B), godzina (D), 1 opis (F2). Ukryte do potwierdzenia: 2 for 1 Manava (lokal podaje AED 195 za osobę, bez 2 za 1), Neo Ladies Night (brak u lokalu), City Getaway Special (strona oferty 404).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "395de1db-d7f1-49b3-962c-d53da60ae523",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2840ecbd-5417-4827-b926-d2671bf5cf86",
+   "set": {
+    "start_date": "2027-06-04",
+    "end_date": "2027-06-13",
+    "description": "Andrew Lloyd Webber's musical CATS staged at Etihad Arena on Yas Island."
+   }
+  },
+  {
+   "table": "events",
+   "id": "50113f46-697d-4e7d-a51b-34c859389db7",
+   "set": {
+    "end_date": "2026-12-27"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c11afe5-b634-422f-96ed-468ba267a29f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86f70f93-17af-412b-9583-904dc8d828f8",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3cc0ad93-6917-4d1f-83e7-08e67d3f2b27",
+   "set": {
+    "hours_text": "Daily 3pm–9pm"
+   }
+  },
+  {
+   "table": "places",
+   "id": "d55b884c-1bb7-4adb-87f7-b6512bd126f9",
+   "set": {
+    "hours_text": "Sun–Thu 11:00–20:00 (last entry 19:00), Fri–Sat 11:00–23:00 (last entry 22:00)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "eae703e6-a459-4f48-8976-bb67608dc73f",
+   "set": {
+    "hours_text": "Sun–Thu 10:00–22:00, Fri–Sat 10:00–midnight"
+   }
+  },
+  {
+   "table": "places",
+   "id": "47a65c95-2066-43bf-b386-87e37f40ae26",
+   "set": {
+    "official_url": "https://www.rolldxb.com/",
+    "hours_text": "Mon–Thu 11:00–22:00; Fri 11:00–24:00; Sat–Sun 10:00–23:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "00917bec-81f3-49db-81aa-326853a2f9b2",
+   "set": {
+    "hours_text": "Pool & Beach: Beach daily 10:00–sunset; Pool daily 10:00–19:00. Restaurant: Sun–Thu 12:00–22:30, Fri–Sat 12:00–23:30. Ladies Day: Thursday 10:00–17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5ca055ed-cbe4-48ed-88a6-e0861d03d7f8",
+   "set": {
+    "description": "Try Risograph printing, a screen-printing and photocopier hybrid from Japan, to make multilayered images in vibrant colours at this Sharjah Art Foundation station."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9631dc80-3487-42c3-b63f-dbeafa5276fa",
+   "set": {
+    "city": "Abu Dhabi"
+   }
+  },
+  {
+   "table": "events",
+   "id": "966bb24e-9c93-4c6a-91ba-321a6b2b1d65",
+   "set": {
+    "venue": "Jones the Grocer, Emirates Golf Club",
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "description": "A festive morning at Jones the Grocer where children meet Santa in his traditional green attire, share their Christmas wishes and take photos."
+   }
+  },
+  {
+   "table": "events",
+   "id": "febcae36-c954-4fe8-9acd-06ad027d0520",
+   "set": {
+    "city": "Dubai",
+    "area": "Al Qusais",
+    "price_text": "AED 122",
+    "description": "A vision board workshop for the new year run by Divine Wellness at Scarab Cafe in Al Qusais, with coffee and a croissant available as an add-on."
+   }
+  },
+  {
+   "table": "events",
+   "id": "492eda43-159e-47d9-9d0f-5dfd6f5b50d3",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ede06b5c-531a-4f73-b8cb-7884e2ee8568",
+   "set": {
+    "start_date": "2026-12-12",
+    "venue": "Fujairah Corniche, next to Al Bahr Hotel",
+    "description": "A 1 km children's fun run on Fujairah Corniche on the Fujairah triathlon weekend, organised by Endurance Sports Services."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5b98659-7d3b-47d0-878e-902d85e9e999",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "21:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724de2a7-616f-4775-83f5-a033821ce7e3",
+   "set": {
+    "official_url": "https://www.thespanieldxb.com/festive"
+   }
+  },
+  {
+   "table": "events",
+   "id": "157d0696-d7f3-45ed-9630-b627cca7e152",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "92b11cd2-65fe-48f8-8205-142e299d8552",
+   "set": {
+    "title": "Living Legacies. Protecting Heritage. Building Hope"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b20942f1-31a8-4bb1-9be8-55f956003ebd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5798b85b-b37e-4cd1-8116-8b9f857242c5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6731ef5-ea43-40be-8c7c-f6cfbe37742b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9eaa9360-3d8d-4a2d-b056-0045fc9dd31a",
+   "set": {
+    "description": "Singer Mai Farouk performs a tribute to Umm Kulthum at Al Majaz Amphitheatre, with Arabic classics including Alf Leila Wa Leila."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ef33b71f-7642-4045-b430-62a1e7685c3a",
+   "set": {
+    "details": "Mahjong at Ranches Restaurant with Mahjong World: beginner classes plus guided and independent club play. Discounts for UBE members."
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "61b48a3e-1b64-4c28-889b-c2d509d69137",
+  "9e8f4e91-4c20-428c-819a-fd1560dc71dc",
+  "3993a849-9067-4cec-a279-c30ec09e9ee2"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "a508b7d8-d8a7-49ce-96fe-0f0281191dde",
+   "date": "2026-12-11"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "2840ecbd-5417-4827-b926-d2671bf5cf86",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "50113f46-697d-4e7d-a51b-34c859389db7",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "86f70f93-17af-412b-9583-904dc8d828f8",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "966bb24e-9c93-4c6a-91ba-321a6b2b1d65",
+   "date": "2026-12-11"
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "3cc0ad93-6917-4d1f-83e7-08e67d3f2b27",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "d55b884c-1bb7-4adb-87f7-b6512bd126f9",
+   "date": "2026-12-11"
+  },
+  {
+   "id": "00917bec-81f3-49db-81aa-326853a2f9b2",
+   "date": "2026-12-11"
+  }
+ ]
+}

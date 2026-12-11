@@ -1,0 +1,90 @@
+{
+ "note": "11.12 przegląd dzienny: readback (Garba 18:00), samozatwierdzone (produkty, promocje bez wydarzenia, stoisko na targach, miniona edycja, zwykły bufet/zniżka biletów), miasta Meetup (Nad Al Hamar, Al Twar = Dubaj), godziny ze strony, pisownia miejsc.",
+ "reject_event_ids": [
+  "b8509100-3ed8-43e9-b784-15514301012e",
+  "1af8b0c1-4135-465c-8327-d0b1ff315754",
+  "6d58852c-5325-4994-a7f9-8e8589403672",
+  "3b848ac1-94fe-4d9b-9858-bde867f007cc",
+  "45fb20f0-49f7-4f46-829c-477e796804d5",
+  "6d10e38c-7f0a-45d1-97e0-5ad6f445b8db",
+  "8c137e7e-427c-43c0-a4b4-cca69b75c707",
+  "10a45220-4b55-4806-ac7b-e72f492b7535"
+ ],
+ "reject_deal_ids": [
+  "0f807903-aab1-47ee-ad6c-52add2822c98",
+  "28b2a0e7-3ec0-4b3b-aa7c-0087efb05100",
+  "3d53bf75-7815-4cd7-b214-56a89b2535cc",
+  "f5222276-a81f-4626-981c-49f650afb675"
+ ],
+ "update_event_ids": [
+  {
+   "id": "2b269bce-e2e7-4058-a344-b11985a0b3f2",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "id": "0c9e72d9-2d13-4391-ac82-e8da4a5a9dd3",
+   "set": {
+    "city": "Dubai"
+   }
+  },
+  {
+   "id": "d673c1fb-2d9f-4bb7-a1cf-06aec4504eda",
+   "set": {
+    "city": "Dubai"
+   }
+  },
+  {
+   "id": "e7fc6267-b2b7-497e-b70e-244ffed8c195",
+   "set": {
+    "start_time": "17:15",
+    "end_time": "20:30"
+   }
+  },
+  {
+   "id": "53023118-4b7a-490d-97a4-3ae173af0d4e",
+   "set": {
+    "start_time": "16:00"
+   }
+  },
+  {
+   "id": "30e7dfc0-3368-4822-8f9d-237df9d22444",
+   "set": {
+    "price_text": null
+   }
+  },
+  {
+   "id": "0447da8c-cb5e-4648-a09e-4171374f361b",
+   "set": {
+    "venue": "Hazza Bin Zayed Stadium"
+   }
+  },
+  {
+   "id": "aa1db280-ee52-4390-8b32-cf615005f189",
+   "set": {
+    "venue": "Tête-à-Tête, FIVE LUXE JBR"
+   }
+  },
+  {
+   "id": "b170c03b-18a6-45ca-a5ce-59c9d07cc118",
+   "set": {
+    "venue": "Mohammed bin Rashid Library"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "10ca5dd6-b710-4299-8350-a8b720ea040d",
+   "set": {
+    "venue": "Jones the Grocer, Emirates Golf Club"
+   }
+  },
+  {
+   "id": "3a5e2048-49e0-4d2d-8c6e-a566ccf5fd3c",
+   "set": {
+    "venue": "Jones the Grocer, Emirates Golf Club"
+   }
+  }
+ ]
+}

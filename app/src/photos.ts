@@ -458,6 +458,8 @@ const RULES: [RegExp, string][] = [
   // tester B 6.12: Junior Dubai Desert Classic dostawał dorosłego golfistę (golf-50)
   [/\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
+  // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
+  [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
   [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],
@@ -2234,6 +2236,14 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0447da8c-cb5e-4648-a09e-4171374f361b', ['running-40']],  // Elite Running Race (Hazza bin Zayed Stadium) – biegacze, bez Burj Khalifa (było bez zdjęcia)
   ['a550f345-454a-4746-b3bb-38104d47594b', ['trail_mountain-1']],  // Kebdah Canyon Loop (Szardża) – górski szlak (było bez zdjęcia)
   ['42a70158-151d-425f-9651-751bed12a415', ['brunch-62']],  // After Dark Friday Brunch (Malibu Sky Lounge) – wieczorny brunch (było bez zdjęcia)
+  // 11.12.2026 kontrola 03:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – zdjęcia obejrzane
+  ['3dd5a7d9-5fb3-41d6-956c-9feb946ed531', ['roast-50']],  // British Street Food Buffet – bufet z brytyjską klasyką (stacja z pieczenią i Yorkshire puddings), lokal w głębi lądu
+  ['7cd68f25-ad1b-4f23-ac0a-588f3ce4d20b', ['day_pass_dubai-3']],  // Ladies Day with Bottomless Drinks (Wet Cherry, FIVE LUXE JBR) – basen w dzień na tle wież Mariny (nie nocny lounge)
+  ['98b2f096-2198-41d6-9fcb-9faffc681e14', ['turkish_tea-1']],  // Çay at Kiyi – turecka herbata w szklance i baklawa (Unsplash)
+  ['b7948085-f74e-4378-8dbc-a92232d117f1', ['sports_bar-60']],  // Smokehouse Saturdays – dzienny bar sportowy z meczem na ekranach, jedzenie i napoje
+  ['ef33b71f-7642-4045-b430-62a1e7685c3a', ['community-1']],  // Mahjong Sessions at Ranches Restaurant – znajomi przy grze stołowej z kawą (zdjęcia mahjonga bez twarzy dziecka nie ma także na Unsplash)
+  ['7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5', ['comiccon-1']],  // Fairouz Ai Meet & Greet, Animenia Abu Dhabi – konwent z cosplayem (nie nocny koncert)
+  ['d673c1fb-2d9f-4bb7-a1cf-06aec4504eda', ['park_workout-1']],  // Strength & Core Free Workout Session, Al Tawar Park – trening siłowy na trawie w parku (Unsplash)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [

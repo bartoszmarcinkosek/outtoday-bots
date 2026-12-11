@@ -1,0 +1,133 @@
+{
+ "note": "11.12 03:07 część F1. PIN_FAR: QE2 Pavilion (pinezka była w Dubai South → punkt statku QE2), Emirates Golf Club NYE (była w Downtown → klub), rejs Marina Royal Dinner i Big Red Dune Buggy (pinezki w Deirze / Marinie nie pasują do miejsca → usunięte), Fishing Trip i Marina Ain Cruise (strona: punkt wejścia Xclusive Yachts, Dubai Marina – OSM), Story of Dubai (strona: zbiórka w SMCCU, Al Fahidi – OSM). NO_PIN: 5 ofert Gioia/Kiyi w Fairmont Ajman (pinezka z kart o tej samej nazwie miejsca, OSM: hotel), Beginners Run (współrzędne ze strony Meetup), Mina Rashid Marina, Hotel Indigo Dubai Downtown, Hatta Wadi Hub (OSM).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "09681e7f-a66a-4dee-a2bc-8f590258a4e5",
+   "set": {
+    "lat": 25.262167,
+    "lng": 55.281018
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c6bcb3e-2aeb-4cb1-a278-764d30b2552d",
+   "set": {
+    "lat": 25.085315,
+    "lng": 55.159838
+   }
+  },
+  {
+   "table": "places",
+   "id": "3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "68bc44f0-3354-40ee-9a1d-01de9ab65364",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "3ff79d69-d063-44a3-bf01-3ea7cb313351",
+   "set": {
+    "lat": 25.074862,
+    "lng": 55.136925
+   }
+  },
+  {
+   "table": "places",
+   "id": "e377af3b-6a4b-4664-83b3-755546d45bfb",
+   "set": {
+    "lat": 25.074862,
+    "lng": 55.136925
+   }
+  },
+  {
+   "table": "places",
+   "id": "6ad6709b-20da-4464-acbf-1f2fc3dec906",
+   "set": {
+    "lat": 25.264143,
+    "lng": 55.300721
+   }
+  },
+  {
+   "table": "deals",
+   "id": "873dcbf0-79bf-45e7-9bf9-661e413635e5",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8ce9c05d-f835-4763-adf8-5847615a6110",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "98b2f096-2198-41d6-9fcb-9faffc681e14",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c7f20123-b269-4331-9adf-5edc50beeb62",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fa749d0d-6a52-4175-b7c9-a3ba289989fd",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "events",
+   "id": "492eda43-159e-47d9-9d0f-5dfd6f5b50d3",
+   "set": {
+    "lat": 25.669111,
+    "lng": 55.740833
+   }
+  },
+  {
+   "table": "places",
+   "id": "11c1c735-678b-4ef5-9588-6ba05796436e",
+   "set": {
+    "lat": 25.260006,
+    "lng": 55.275606
+   }
+  },
+  {
+   "table": "places",
+   "id": "390f1d2b-9375-45d7-b7d6-e2de5239eaa7",
+   "set": {
+    "lat": 25.192697,
+    "lng": 55.286769
+   }
+  },
+  {
+   "table": "places",
+   "id": "ed063a34-e26f-4991-bb88-e524aaf3bfb3",
+   "set": {
+    "lat": 24.81398,
+    "lng": 56.159861
+   }
+  }
+ ]
+}

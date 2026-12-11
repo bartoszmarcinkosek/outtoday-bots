@@ -1,0 +1,17 @@
+{
+ "note": "Tester B 11.12.2026: 140 kart (50 nigdy nieoglądanych z 9–10.12 + 90 najdawniej oglądanych z 30.11: oferty, day passy, miejsca). Odrzucone: Movie Nights (QE2) – post mówi „Exclusively complimentary for in-house guests”; The Big Fat Greek Day Edition jako cotygodniowa oferta – to jednorazowy brunch 25.12, który już jest kartą wydarzenia (0785fdbf). Typ: Royal Afternoon Tea (QE2) day_pass → lunch; Çay at Kiyi (herbata turecka z baklawą) other → lunch (miało zdjęcie rollercoastera). Tytuły bez nazwy miejsca: Day Pass Facility, Classics.",
+ "update_event_ids": [],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {"id": "79484d1f-cbeb-4cb1-bd0a-cca6999d5c8a", "set": {"deal_type": "lunch"}},
+  {"id": "98b2f096-2198-41d6-9fcb-9faffc681e14", "set": {"deal_type": "lunch", "title": "Çay at Kiyi – Turkish Tea & Baklava"}},
+  {"id": "cb1c81a7-6b72-4639-a558-d6b787feb71f", "set": {"title": "Day Pass at Royal Beach Hotel & Resort"}},
+  {"id": "cb1adf77-9245-4f74-99cc-5eb655f4bc4f", "set": {"title": "Classics at Sorso"}}
+ ],
+ "reject_deal_ids": ["8b8eff69-4feb-470b-856a-7b875c6313d0", "b1b83412-9bc8-4b2a-b26e-e71f03d0eca5"],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

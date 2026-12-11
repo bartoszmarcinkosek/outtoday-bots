@@ -6,6 +6,10 @@ on:
     - cron: "13 23 * * *"
   workflow_dispatch:
     inputs:
+      nightly:
+        description: "Tryb nocny (uruchamia quality-daily, bo cron GitHuba bywa pomijany)"
+        type: boolean
+        default: false
       limit:
         type: string
         default: "20"
@@ -32,12 +36,12 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
-          LIMIT: ${{ github.event_name == 'schedule' && '60' || inputs.limit || '20' }}
-          DAYS: ${{ github.event_name == 'schedule' && '60' || inputs.days || '10' }}
-          PAGE_ONLY: ${{ github.event_name == 'schedule' && '1' || '' }}
-          NEW_DAYS: ${{ github.event_name == 'schedule' && '2' || '' }}
+          LIMIT: ${{ (github.event_name == 'schedule' || inputs.nightly) && '60' || inputs.limit || '20' }}
+          DAYS: ${{ (github.event_name == 'schedule' || inputs.nightly) && '60' || inputs.days || '10' }}
+          PAGE_ONLY: ${{ (github.event_name == 'schedule' || inputs.nightly) && '1' || '' }}
+          NEW_DAYS: ${{ (github.event_name == 'schedule' || inputs.nightly) && '2' || '' }}
           SUFFIX: ${{ inputs.suffix }}
-          ALLOW_SEARCH: ${{ github.event_name == 'schedule' && '0' || '1' }}   # wyszukiwanie tylko przy ręcznym uruchomieniu
+          ALLOW_SEARCH: ${{ (github.event_name == 'schedule' || inputs.nightly) && '0' || '1' }}   # wyszukiwanie tylko przy ręcznym uruchomieniu
         run: python bot/price_finder.py | tee /tmp/pf.log
       - if: always()
         run: |

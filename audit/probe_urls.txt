@@ -1,14 +1,6 @@
-# 10.12.2026 – cotygodniowe wydarzenia (quizy, stand-up, kluby biegowe)
-Dubai | FIVE LUXE JBR whats on | https://luxejbr.fivehotelsandresorts.com/whats-on/
-Dubai | FIVE Jumeirah Village whats on | https://jumeirahvillage.fivehotelsandresorts.com/whats-on/
-Dubai | FIVE Palm whats on | https://palmjumeirah.fivehotelsandresorts.com/whats-on/
-Dubai | Emirates Golf Club promotions events | https://dubaigolf.com/egc/promotions-events
-Dubai | Jumeirah Golf Estates news events | https://dubaigolf.com/jge/news/
-Dubai | Dubai Creek Golf promotions events | https://dubaigolf.com/dcgyc/promotions-events
-Dubai | Dubai Fitness Challenge free classes | https://www.dubaifitnesschallenge.com/whats-on/classes/free-classes
-Dubai | Dubomedy shows | https://www.dubomedy.com/shows
-Dubai | MadCat Comedy | https://www.madcatcomedy.com/
-Abu Dhabi | Yalla Laughs Comedy | https://www.yallalaughs.com/
-Dubai | Jumeirah Johns Running Club | https://runningcrews.com/crews/jumeirah-johns-running-club-dubai
-Dubai | Meetup running topic UAE | https://www.meetup.com/topics/running-training/ae
-Dubai | 25hours Dubai events | https://www.25hours-hotels.com/en/hotels/dubai/one-central/events
+# 11.12.2026 – małe emiraty: MIEJSCA z oficjalnych list urzędów turystyki (zadanie nocne)
+Ras Al Khaimah | VRAK attractions | https://visitrasalkhaimah.com/discover/attractions/
+Ras Al Khaimah | VRAK public beaches blog | https://visitrasalkhaimah.com/blog/best-public-beaches-to-explore-in-ras-al-khaimah
+Ajman | Visit Ajman destinations | https://visit-ajman.ae/en/destinations/
+Ajman | Visit Ajman things to do | https://visit-ajman.ae/en/things-to-do/
+Sharjah | Visit Sharjah attractions | https://www.visitsharjah.com/en/attractions/

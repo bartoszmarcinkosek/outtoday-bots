@@ -2406,6 +2406,43 @@
    ],
    "trusted": true,
    "note": "10.12.2026: cotygodniowe wydarzenia (quizy, stand-up) – sprawdzone diag_srcprobe"
+  },
+  {
+   "id": "wo_fairmont_fujairah_offers_fujairah",
+   "name": "Fairmont Fujairah Beach Resort – offers and weekly nights",
+   "city": "Fujairah",
+   "single_venue": true,
+   "urls": [
+    "https://www.fairmont.com/en/hotels/fujairah/fairmont-fujairah-beach-resort/offers.html"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: małe emiraty (zadanie nocne) – lista ofert bez JavaScriptu (diag_srcprobe 200, 10 380 znaków), jak fairmont_ajman_offers",
+   "default_venue": "Fairmont Fujairah Beach Resort"
+  },
+  {
+   "id": "wo_sahara_centre_sharjah",
+   "name": "Sahara Centre – news and events",
+   "city": "Sharjah",
+   "single_venue": true,
+   "urls": [
+    "https://www.saharacentre.com/news-events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: małe emiraty (zadanie nocne) – lista wydarzeń galerii (diag_srcprobe 200, daty w tekście); otwarcia sklepów to nie wydarzenia",
+   "default_venue": "Sahara Centre"
+  },
+  {
+   "id": "wo_al_hamra_mall_ras_al_khaimah",
+   "name": "Al Hamra Mall – events",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.alhamramall.com/en/events/",
+    "https://www.alhamramall.com/en/events/festive2026/"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: małe emiraty (zadanie nocne) – strona sezonu świątecznego 10–24.12.2026 czytelna (diag_srcprobe 200); lista /events krótka",
+   "default_venue": "Al Hamra Mall"
   }
  ]
 }
