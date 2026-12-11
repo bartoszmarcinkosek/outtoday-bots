@@ -1,11 +1,34 @@
-# 11.12.2026: linki z raportu jakości (NO_MATCH / NOT_FOUND) do ręcznego rozstrzygnięcia
-Al Ain | kairuk | https://www.dmt.gov.ae/aam/Media-Centre/Events/Kairuk-and-Carrom-Event
-Al Ain | coffee | https://www.dmt.gov.ae/aam/Media-Centre/Events/Coffee-and-Chocolate-Event
-Al Ain | anime | https://www.dmt.gov.ae/aam/Media-Centre/Events/Anime-World
-Al Ain | alainai | https://www.dmt.gov.ae/aam/Media-Centre/Events/Al-Ain-AI
-Al Ain | retro | https://www.dmt.gov.ae/aam/Media-Centre/Events/Al-Ain-Retro-Event
-Dubai | spaniel | https://www.thespanieldxb.com/
-Sharjah | goldensands | https://www.goldensandshotelsharjah.com/news-offers/
-Dubai | frame | https://www.dubaiframe.ae/
-Abu Dhabi | funworks | https://funworks.ae
-Umm Al Quwain | straydogs | https://www.straydogscenteruae.com/
+# 11.12.2026: kandydaci na strony What's on (diag_whatson_db)
+Dubai | soho_garden | https://sohogardendxb.com/events/
+Dubai | hive_board_game | https://www.hiveboardgame.com/events
+Abu Dhabi | wb_world | https://www.wbworldabudhabi.com/en/events
+Abu Dhabi | masdar_city | https://masdarcity.ae/events
+Dubai | jam_jar | https://www.thejamjardubai.com/artevents
+Dubai | wild_wadi | https://www.wildwadi.com/en/events
+Abu Dhabi | yas_waterworld | https://www.yaswaterworld.com/en/events
+Dubai | dubai_autodrome | https://dubaiautodrome.ae/whats-on/
+Dubai | hamdan_sports | https://www.hamdansc.com/search-event
+Abu Dhabi | 421_arts | https://www.421.online/whats-on/
+Dubai | cinema_akil | https://www.cinemaakil.com/calendar
+Abu Dhabi | seaworld | https://www.seaworldabudhabi.com/en/events
+Dubai | the_workshop | https://www.theworkshopdubai.com/events-1
+Abu Dhabi | air_maniax | https://airmaniax.com/whats-on.html
+Dubai | waterfront_market | https://waterfrontmarket.ae/whats-on?target=events
+Dubai | view_palm | https://www.theviewpalm.ae/en/events
+Abu Dhabi | emirates_park_zoo | https://emiratesparkzooandresort.com/event/
+Dubai | hero_balloon | https://uae.heroballoonflights.com/events
+Abu Dhabi | ferrari_world | https://www.ferrariworldabudhabi.com/en/events
+Dubai | al_seef | https://soukalseef.ae/en/whats-on/events
+Dubai | tashkeel | https://tashkeel.org/calendar
+Fujairah | umbrella_beach | https://www.umbrella-beach.com/events
+Dubai | infinity_lumieres | https://www.infinitylumieres.com/events-dubai/
+Umm Al Quwain | stray_dogs | https://www.straydogscenteruae.com/events
+Abu Dhabi | yas_skydive | https://www.yasskydivearena.com/en/events
+Abu Dhabi | craft_side_hustle | http://brewery.ae/events/
+Ras Al Khaimah | banan_beach | https://www.bananbeach.com/Home/Events
+Abu Dhabi | yas_marina | https://www.yasmarina.ae/events
+Abu Dhabi | coopers | https://www.coopersabudhabi.com/events
+Abu Dhabi | jazzbar | https://jazzbar.ae/events/
+Dubai | miracle_garden | https://www.dubaimiraclegarden.com/events
+Dubai | top_chef | https://www.topchefdubai.com/concept-events/
+Dubai | camel_riding | https://adcrc.me/event/c1-championship-carnival/
