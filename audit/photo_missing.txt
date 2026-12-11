@@ -1,7 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-11 11:26 Dubaj – nadpisywane po każdym przebiegu
-PA|event|2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3|Dubai|food|-|Festive Sushi Saturday|Emirates Golf Club
-PA|event|6236280d-b9c0-4efc-b557-dc76a3de3853|Dubai|sport|-|Dubai GP Race Weekend|Nessnass Beach
-PA|event|961bc536-fb05-48a9-8578-f3bb96e82992|Dubai|food|-|Christmas Eve Unlimited Samgyupsal at Yuraku|Yuraku Restaurant, Asiana Hotel Dubai
-PA|event|fc5bb7e9-90b7-4530-9179-41ab9d19f5c7|Abu Dhabi|sport|-|Race Village and Race Bag Collection|Bainuna Park & ADNOC HQ
-PA|deal|c649faf4-dc2f-417d-b516-645328c21e4c|Dubai|lunch|-|Yuraku Lunch Special|Asiana Hotel Dubai
-PA|deal|f71f93aa-ca9f-4912-93be-8320f6d2518e|Dubai|dinner|-|Wingsday Wednesday|WINGERS UAE
+# Karty bez zdjęcia (ikonka), stan 2026-12-11 13:25 Dubaj – nadpisywane po każdym przebiegu
