@@ -1066,3 +1066,24 @@
 2026-12-12 | deal | d0ee4f93-c34f-46fa-963a-3e93d99483e7 | Seafood Beach BBQ – SmokeBreakers | src:title | nazwa nie na stronie (1/3) – sprawdzić u lokalu (diag_deal_check, https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort) | open
 2026-12-12 | deal | d960a94f-fd30-494a-ab1f-c1ca315bc69f | Day pass: Emirates Palace Beach Club | src:price_text | kwota 400,450 nie na stronie – sprawdzić u lokalu (diag_deal_check, https://www.mandarinoriental.com/en/abu-dhabi/emirates-palace) | open
 2026-12-12 | deal | db744180-ce5a-406d-843a-315434e994d7 | Day pass: ILIOS Beach Club | src:price_text | kwota 100,200 nie na stronie – sprawdzić u lokalu (diag_deal_check, https://www.hudayriyatisland.ae/en/events/dining-at-ilios) | open
+2026-12-12 | event | 64859ab4-5e60-4207-bb06-73f17ba85f27 | Notes from the Agriculture School | is_free | price_text says "Free" but is_free is false. | open
+2026-12-12 | event | 48998bf3-1060-4164-b8de-e7be6b3aa375 | RAK NYE Sky Show Live Broadcast | description | Describes a live stream for viewers at home, which is online-only, not an in-UAE outing. | open
+2026-12-12 | event | 9631dc80-3487-42c3-b63f-dbeafa5276fa | Geminid Meteor Shower Stargazing Night | is_free | price_text says free to join on Meetup, but is_free is false. | open
+2026-12-12 | event | 06328a68-772a-402c-8728-e46cedb29bf1 | New Year's Eve Gala Dinner at The Bay | city | Venue FIVE Palm Jumeirah is in Dubai, but the card says Ras Al Khaimah. | open
+2026-12-12 | event | 627678d5-8a6c-4425-9391-7fc43f811279 | New Year 2027 Christmas Dinner Party | price_text | Price AED 500 is shown, but the description says no price is given on the listing. | open
+2026-12-12 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | is_free | Festival is described as free and price says AED 0.00, yet is_free is false. | open
+2026-12-12 | event | f57ebfb8-fe79-4df1-a270-66d4350da8c1 | Arabian Days Festival | start_time | Start time is 21:00, but the description says evening concerts start at 8 PM. | open
+2026-12-12 | event | 8c382314-1bce-49a6-abdc-6ba4e8b108d3 | The Comedy Lab by Mad Cat Comedy | category | Stand-up comedy night is filed under culture; stand-up comedy belongs in music. | open
+2026-12-12 | event | 03401f66-7e2f-4110-8123-a303db1529c1 | Lost Frequencies Live at Bohemia | description | Text describes a social media post ('The post promises...') rather than the event, with invented-sounding promises. | open
+2026-12-12 | event | b92051f1-fc5f-4452-8857-6f830b52d6db | Shimza Live in Dubai | price_text | Ladies' discounted price is shown, but the card has no ladies_only marking for this ladies' offer. | open
+2026-12-12 | event | 744e8c24-e51f-4c7c-a35c-b166fa691531 | Glamorous Seaside New Year's Eve Gala | description | Contains editor note about the page referring to 2025; meta text does not belong in the event description. | open
+2026-12-12 | event | 977f5964-ec5f-46a0-a353-18d822aaf1cb | Step into the New Year at Zuma | description | Sentence is garbled: "rooftop celebration to welcome that continues" is missing the object, so it reads as broken text. | open
+2026-12-12 | event | e3c1de73-0ab7-4bc1-80dd-1415ecdb8853 | Dragon Boat Race | venue | Venue is given as Jebel Ali Beach, but the description says no venue is given. | open
+2026-12-12 | event | e3c1de73-0ab7-4bc1-80dd-1415ecdb8853 | Dragon Boat Race | description | Placeholder text: "details still to be announced" gives no usable information about the event. | open
+2026-12-12 | event | 34179561-2435-43f5-b881-43c6d9290386 | Honouring the Authors of the Department of Culture's 2026 Publications | description | Describes the source page ("The page gives no venue or programme details") rather than the event itself. | open
+2026-12-12 | event | 425b565b-1ce6-49a4-8cc2-99e1f8dc4777 | Ladies Night | start_date | Start date is 2026-12-12, but the description says the upcoming date is 10 December. | open
+2026-12-12 | event | f222dea8-171a-4cb5-a415-e22a7dcf4020 | The Festive Season | description | Mentions 'freshest catch', which reads like a seafood market and doesn't fit a festive programme. | open
+2026-12-12 | event | c1af6de3-5879-477c-95a0-1442bf6b0628 | Dried Resin Flowers In Trinket Tray Workshop | price_text | Price says 5% VAT is included, but the description says VAT is charged plus the price. | open
+2026-12-12 | place | 59df6883-b92e-40b6-9a7d-8515ba41390c | Al Mazraa Fort | city | Description and area say Ajman, but the city is filed as Ras Al Khaimah. | open
+2026-12-12 | place | f6602545-1d80-438b-b9db-5090dda9e092 | Creative Hands Pottery Studio | kid_friendly | Description says classes are for adults and kids, but kid_friendly is false. | open
+2026-12-12 | place | 8b836892-5543-4fbb-a97a-98dc899ac7c1 | Battleworld Al Ain | category | Description says the arena is for teens and adults, so the 'kids' category does not fit. | open
