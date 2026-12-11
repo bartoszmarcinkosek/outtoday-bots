@@ -460,6 +460,8 @@ const RULES: [RegExp, string][] = [
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
   [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
+  // tester A 12.12: Crazy Horse Paris (kabaret w Jumeirah Zabeel Saray) dostawał jeźdźców na koniach na pustyni (horse-80) – scena teatralna
+  [/crazy horse/i, 'theatre'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
   [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],
@@ -566,13 +568,14 @@ const RULES: [RegExp, string][] = [
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
   [/(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)\b.*(cinema|film|screening|movie)|(cinema|film|screening|movie).*\b(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)/i, 'cinema'],
-  [/comic ?con\b/i, 'comiccon'],  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
+  [/comic ?con\b|(meet ?(&|and) ?greet|cosplay)[\s\S]*animenia/i, 'comiccon'],  // tester A 12.12: spotkania z gośćmi Animenii dostawały scenę EDM z laserami (festivals-3)  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
   [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha|b[aâ]oli)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|samra\b|kuwaiti (music|songs?|night)|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
-  [/rock republic|climbing|bouldering/i, 'active'],
-  [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
+  // tester A 12.12: Rock Skills Introduction (Fujairah Adventures, wspinaczka) dostawał metalowego gitarzystę (rock-1)
+  [/rock republic|climbing|bouldering|\brock skills\b/i, 'active'],
+  [/\brock\b(?! skills)|\bmetal\b|\bpunk\b/i, 'rock'],
   [/hunting (&|and) equestrian|hunting exhibition|adihex|aaihex/i, 'expo'],  // targi łowieckie, nie wyścigi konne
   // nauka jazdy konnej (Horse Riding Training Course w Mleiha) – nie wyścigi konne (tester 26.11)
   [/hatta horses|horse (trail|trek)s?\b/i, 'horseriding'], // stajnia z przejażdżkami bez słowa „riding” w nazwie (zgłoszenie 28.11)
@@ -1677,6 +1680,17 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // tester A 12.12.2026: ogólna pula sport (stadion piłkarski sport-1, kort tenisowy sport-3, piłka 5-osobowa sport-51) przy wyścigach rowerowych, rajdzie pustynnym, bootcampie, smoczych łodziach
+  ['339325c9-8bd3-4d05-94d5-042ab0e71726', ['mtb-1']],  // 11th Al Salam Championship – Desert Race (MTB, Al Qudra) – nie stadion
+  ['c7a392fa-a501-47e7-b0d4-7b40f87dfb90', ['cycling-60']],  // Al Salam Championship – Women's Race (kolarstwo) – kolarka na czele, nie tenisistka
+  ['86c192f2-e168-49db-87d1-90b035957d6b', ['desert-31']],  // Rahal Desert Crossing (Western Region) – wydmy, nie stadion
+  ['583b9917-73a9-4495-aab3-3d64ae48f0da', ['fitness-1']],  // Bootcamp by Lions Sports (Corniche Family Park) – trening grupowy, nie mecz piłki
+  ['e3c1de73-0ab7-4bc1-80dd-1415ecdb8853', ['rowing-1']],  // Dragon Boat Race (DIMC, Jebel Ali Beach) – wioślarze, nie mecz piłki
+  ['07a2b408-68c5-4343-9411-f0698c0a726d', ['active-80']],  // Rock Skills Introduction (Fujairah Adventures) – wspinaczka, nie gitarzysta metalowy
+  ['09bfc6b6-90ce-4512-b45c-009eaee649b6', ['trail_mountain-1']],  // Hiking Skills (Fujairah Adventures) – szlak górski, nie warsztat przy stole
+  ['c04bf2d2-e001-4220-92f9-c8af46615d9f', ['carshow-80']],  // The Collectors Hub at DSF Auto Season (pokaz aut) – nie scena EDM z fajerwerkami
+  ['ef8dcbd3-8cc0-4429-ba7b-8cfb685b6693', ['shelter-80']],  // Christmas Paws & Play (RAK Animal Welfare Centre) – psy ze schroniska, nie scena teatru
+  ['13411461-a172-4f3b-94d8-6e2c41f0b340', ['orchestra-80']],  // Trees – Sam Green x UAE National Orchestra (NYUAD) – orkiestra, nie pusty dziedziniec kampusu
   ['b8bc818c-2943-4314-8909-31498792ef8e', ['festivals-1']],  // Winter Garden by Marjan (rodzinny ogród zimowy) – nie scena EDM z laserami (tester B 10.12)
   // tester A 10.12: wycieczki do Abu Zabi z odbiorem w Dubaju (miasto karty Dubaj – reguła rodzaju odrzuca zdjęcie z Abu Zabi)
   ['a7154d06-ef1e-48b4-8172-1a32e47c3444', ['lm_grand_mosque-14']],  // From Dubai: Full Day Abu Dhabi City Tour – nie górska droga

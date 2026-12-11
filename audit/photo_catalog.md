@@ -833,3 +833,17 @@ lm_yas_marina_circuit-1 | prawdziwe zdjęcie: tor Yas Marina nocą, smugi świat
 mtb-1 | rowerzysta MTB na suchym szlaku wśród akacji, wydmy w tle
 parks-51 | staw w parku z fontanną, rowerki wodne, palmy
 shelter-80 | psy ze schroniska głaskane przez wolontariusza pod zadaszeniem
+active-80 | kobieta wspina się na ściance wspinaczkowej w hali, kolorowe chwyty, uprząż
+attractions-60 | park rozrywki w dzień: kolejka górska z pętlą i diabelski młyn, palmy, rodziny w strojach emirackich
+comiccon-1 | konwent: dwóch cosplayerów w zbrojach sci-fi w hali, scena z ekranami, fani z telefonami
+horse-80 | kobieta i mężczyzna jadą konno po wydmach o zachodzie (przejażdżka konna, nie kabaret)
+lm_p_mamzar-2 | prawdziwe zdjęcie: plaża Al Mamzar z palmami, biały piasek, spokojne morze, dzień
+museums-80 | sala muzeum z gablotami starych map i manuskryptów, zwiedzający w kanadurze i abai
+parks-50 | alejka w zielonym parku z palmami, trawnik, spacerowicze, dzień
+parks-62 | piknik na trawie w parku o zmierzchu: rodziny na kocach, girlandy lampek, palmy
+rock-2 | gitarzysta rockowy (łysy mężczyzna) przy mikrofonie, czerwone światła sceny
+triathlon-80 | kolarze triathlonu na drodze nadmorskiej pod górami (wschodnie wybrzeże / RAK)
+workshop-50 | pracownia ceramiki: kobieta i mężczyźni toczą naczynia na kole garncarskim
+japanese_lunch-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) japoński zestaw obiadowy
+korean_bbq-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) koreański grill z boczkiem i przystawkami
+wings-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) skrzydełka kurczaka z sosem
