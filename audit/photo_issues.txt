@@ -221,3 +221,6 @@
 2026-12-11 | place | 3af3f91f-58dd-4791-a612-2df9891e29b9 | Al Rams Mangroves | got parks-60 | AI WEAK: Generic landscaped park with palms, not the mangrove wetland the card describes
 2026-12-11 | place | ccef48fc-7615-481b-9971-eec09015ddec | Dino World | got kids_indoor-1 | AI WEAK: Fits children's theme, but it is an indoor play zone, not the outdoor dinosaur park described.
 2026-12-11 | event | c099b6e7-b537-4c79-a89c-89d928fd7b75 | Winter Nights | got festivals-1 | AI WEAK: Fits a festival, but the card describes a beach terrace by the sea, and the photo shows desert dunes instead.
+2026-12-11 | event | aa3921c4-70f5-4ad0-854b-4125d33968bb | Coral Crown Creation | got family-50 | AI WEAK: Fits family theme, but sunset promenade doesn't match an 11:30 indoor kids craft session.
+2026-12-11 | event | c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f | Cookie & Gingerbread Decoration | got xmas-52 | AI WEAK: Festive and fitting, but dark, cropped, and shows no baking, cookies or children
+2026-12-11 | event | fb523d2d-c456-4592-a020-ec83f24f5722 | Christmas Day at The Frisky Fox and Fresca | got xmas-70 | AI WEAK: Fits the Christmas theme but shows a lobby, not the pool bar or restaurant, and looks like evening for a 1 PM event
