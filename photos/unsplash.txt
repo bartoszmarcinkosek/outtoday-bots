@@ -161,3 +161,7 @@ park_workout-1 | q2aVGeMc374 | center
 quad_bike-1 | NJxFMByGd0Y | center
 # 11.12 kontrola 03:07: herbata turecka z baklawą (obejrzane), oferta Çay at Kiyi – Fairmont Ajman
 turkish_tea-1 | KWfCXzUMWIU | center
+# 11.12 kontrola 11:07 (część G, obejrzane): koreański grill z boczkiem i przystawkami (Samgyupsal w Yuraku), skrzydełka z sosem (Wingsday Wednesday), japoński zestaw obiadowy (Yuraku Lunch Special)
+korean_bbq-1 | Ez_M1H9iUvg | center
+wings-1 | gE28aTnlqJA | center
+japanese_lunch-1 | beEHbPGjc00 | center
