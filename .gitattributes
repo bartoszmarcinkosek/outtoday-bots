@@ -1,3 +1,9 @@
 audit/content_issues_ig.txt merge=union
 audit/content_issues.txt merge=union
 audit/ig_poster_stats.csv merge=union
+# 11.12.2026: listy dopisywane przez kilka botów naraz – przy konflikcie łączyć obie wersje (ig-time vs kontrola godzin)
+audit/notime_checked.txt merge=union
+audit/noprice_checked.txt merge=union
+audit/desc_tried.txt merge=union
+audit/hours_google_tried.txt merge=union
+audit/ig_rejected.txt merge=union
