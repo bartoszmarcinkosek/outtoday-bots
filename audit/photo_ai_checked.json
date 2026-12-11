@@ -3847,7 +3847,7 @@
 "3af3f91f-58dd-4791-a612-2df9891e29b9": {
 "date": "2026-12-11",
 "photo": "parks-60",
-"verdict": "OK"
+"verdict": "WEAK"
 },
 "3af6e2b2-6437-437d-a53c-d84b223101cf": {
 "date": "2026-12-08",
@@ -13004,6 +13004,11 @@
 "photo": "lm_yas_marina_circuit-1",
 "verdict": "OK"
 },
+"ccef48fc-7615-481b-9971-eec09015ddec": {
+"date": "2026-12-11",
+"photo": "kids_indoor-1",
+"verdict": "WEAK"
+},
 "cd13eb94-4b5e-497d-9de4-9f6b9bc92888": {
 "date": "2026-12-06",
 "photo": "lm_nyuad-2",
@@ -15217,6 +15222,11 @@
 "efe471cb-e423-4700-9e8a-ca35241c09fd": {
 "date": "2026-12-06",
 "photo": "petting-80",
+"verdict": "OK"
+},
+"eff637c7-41dc-43b1-b26f-b47e39fbdc42": {
+"date": "2026-12-11",
+"photo": "active-1",
 "verdict": "OK"
 },
 "eff8e443-d6e5-4502-8890-31ed829a6248": {
