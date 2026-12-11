@@ -216,4 +216,6 @@ export const PHOTO_OFF = new Set<string>([
   '961bc536-fb05-48a9-8578-f3bb96e82992', // Christmas Eve Unlimited Samgyupsal at Yuraku – AI 2026-12-11: Roast turkey feast and beach sunset don't match a Korean samgyupsal barbecue at an indoor restaurant, midday. (było xmas-9)
   'c649faf4-dc2f-417d-b516-645328c21e4c', // Yuraku Lunch Special – AI 2026-12-11: Shows Middle Eastern or Mediterranean food, but the card is a Japanese set lunch at Yuraku. (było lunch-6)
   'f71f93aa-ca9f-4912-93be-8320f6d2518e', // Wingsday Wednesday – AI 2026-12-11: Shows a steak dinner, but the card is a wings deal at Wingers. (było dinner-4)
+  'd5411d8b-d6ee-49ba-a8b5-8e812418322e', // Ice Skating Winter Camp – AI 2026-12-11: Sea-front sunset promenade doesn't fit an indoor ice skating camp in the morning. (było family-50)
+  'f45c9e91-5b9c-4e31-93df-f30da3d08123', // BDP Chalet Sunday Raclette – AI 2026-12-11: Shows Levantine food, but the card is a French-style raclette and mulled wine event. (było food-1)
 ]);
