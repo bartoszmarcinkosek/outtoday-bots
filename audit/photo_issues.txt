@@ -220,3 +220,4 @@
 2026-12-11 | event | f45c9e91-5b9c-4e31-93df-f30da3d08123 | BDP Chalet Sunday Raclette | got food-1 | AI: Wrong cuisine: the card is for Swiss raclette and French-style food, not Middle Eastern mezze.
 2026-12-11 | place | 3af3f91f-58dd-4791-a612-2df9891e29b9 | Al Rams Mangroves | got parks-60 | AI WEAK: Generic landscaped park with palms, not the mangrove wetland the card describes
 2026-12-11 | place | ccef48fc-7615-481b-9971-eec09015ddec | Dino World | got kids_indoor-1 | AI WEAK: Fits children's theme, but it is an indoor play zone, not the outdoor dinosaur park described.
+2026-12-11 | event | c099b6e7-b537-4c79-a89c-89d928fd7b75 | Winter Nights | got festivals-1 | AI WEAK: Fits a festival, but the card describes a beach terrace by the sea, and the photo shows desert dunes instead.
