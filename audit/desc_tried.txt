@@ -33,3 +33,8 @@ e4c3816a-f278-4aad-915c-a5bb0ff762b7 | sprawdzone ręcznie 10.12 (strona blokuje
 4c29a291-6dd6-4b21-bc8c-c65f1df94c67 | deals | 2026-12-11
 55f0d0cf-3597-4a9f-84d2-f447e610fed2 | deals | 2026-12-11
 648ef520-b7d2-4b94-a662-b8a25e4be06a | deals | 2026-12-11
+88321a49-0d85-4862-b6ee-27821dcad8a2 | deals | 2026-12-11
+a01dafbb-2374-436f-957f-f1d0a969c51c | deals | 2026-12-11
+bd83ea46-7f81-4992-8aa3-c7c1351a63e9 | deals | 2026-12-11
+be01a9df-5244-4a2a-891c-df724bb716cc | deals | 2026-12-11
+e7abbb6f-5ca5-4d99-9c83-7202ac0cdbbf | deals | 2026-12-11
