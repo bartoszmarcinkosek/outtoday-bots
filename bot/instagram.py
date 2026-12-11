@@ -50,7 +50,12 @@ AR_DATE = re.compile(r"يناير|فبراير|مارس|أبريل|ابريل|م
 # (~0,003–0,004 USD za obrazek, ok. 0,40 USD na noc).
 PSTATS: dict = {}  # konto -> [przeczytane plakaty, nowe pozycje z plakatów] – statystyka opłacalności (Bartosz 4.12)
 POSTER_STATS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "ig_poster_stats.csv")
-MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "120"))
+MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "200"))  # 11.12.2026 (Bartosz „tak, masz to włączyć”): 120 → 200
+# 11.12.2026: hotele wrzucają cały świąteczny program jako karuzelę (10–15 zdjęć) z opisem „Discover our festive calendar”.
+# Gdy opis wygląda na program, czytamy do CAROUSEL_MAX zdjęć karuzeli (wcześniej tylko pierwsze), nawet jeśli opis ma datę.
+CAROUSEL_MAX = int(os.environ.get("IG_CAROUSEL_MAX", "8"))
+CAL_HINT = re.compile(r"calendar|programme|program\b|schedule|line-?up|festive|what'?s on|happenings|season|agenda|"
+                      r"swipe|events? (this|for|at)|برنامج|جدول|فعاليات", re.I)
 POSTER_PROMPT = ("Transcribe ALL text visible on this Instagram image exactly as written, line by line (titles, dates, times, "
                  "venue, prices, phone numbers). For every Arabic line, write the Arabic text and then an English translation "
                  "in square brackets, keeping numbers and dates exact. Do not add anything that is not on the image. "
@@ -68,6 +73,13 @@ def poster_url(p: dict) -> str | None:
             if ch.get("media_type") == "IMAGE" and ch.get("media_url"):
                 return ch["media_url"]
     return None
+
+
+def carousel_urls(p: dict, n: int) -> list:
+    if p.get("media_type") != "CAROUSEL_ALBUM":
+        return []
+    return [ch["media_url"] for ch in ((p.get("children") or {}).get("data") or [])
+            if ch.get("media_type") == "IMAGE" and ch.get("media_url")][:n]
 
 
 def read_poster(client, url: str, usage: dict) -> str:
@@ -236,7 +248,21 @@ def main() -> int:
             seen.add(url)
             poster_used = False
             _pst = PSTATS.setdefault(u, [0, 0])
-            if not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
+            slides = carousel_urls(p, CAROUSEL_MAX) if CAL_HINT.search(cap) else []
+            if len(slides) > 1 and usage.get("posters", 0) < MAX_POSTERS:
+                parts = []
+                for i, img in enumerate(slides, 1):
+                    if usage.get("posters", 0) >= MAX_POSTERS:
+                        break
+                    t = read_poster(client, img, usage)
+                    _pst[0] += 1
+                    if t:
+                        parts.append(f"Slide {i}:\n{t}")
+                if parts:
+                    poster_used = True
+                    print(f"   [karuzela] @{u} {url}: {len(parts)} z {len(slides)} zdjęć przeczytane")
+                    cap = (cap + "\n\nText on the post's images (carousel, each slide may be a separate event):\n" + "\n\n".join(parts)).strip()
+            elif not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
                 img = poster_url(p)
                 ptxt = read_poster(client, img, usage) if img else ""
                 if img:
