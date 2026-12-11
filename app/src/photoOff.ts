@@ -217,4 +217,12 @@ export const PHOTO_OFF = new Set<string>([
   'd673c1fb-2d9f-4bb7-a1cf-06aec4504eda', // Strength & Core Free Workout Session – AI 2026-12-10: Shows a boxing match, not a strength and core workout session in a park. (było sport-4)
   '2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3', // Festive Sushi Saturday – AI 2026-12-11: Shows a Christmas roast buffet, not sushi; wrong cuisine for a sushi event. (było xmas-61)
   'fc5bb7e9-90b7-4530-9179-41ab9d19f5c7', // Race Village and Race Bag Collection – AI 2026-12-11: Boxing ring doesn't match a running race village in an outdoor park. (było sport-4)
+  '170f5ab5-4548-4269-ae28-952c98477e6b', // Be the CEO of Your Future (Teenovation x National Bonds) – AI 2026-12-11: Outdoor family leisure photo doesn't match a teen leadership programme held in an office. (było family-1)
+  '5831bb88-2b66-46d3-ba03-6edebac9df04', // Ocean Warriors Winter Camp – AI 2026-12-11: Card is an outdoor beach lifesaving camp; photo shows an indoor soft-play hall. (było kids-1)
+  '6236280d-b9c0-4efc-b557-dc76a3de3853', // Dubai GP Race Weekend – AI 2026-12-11: Card is a Dubai GP motor race weekend; photo shows a football match, not racing. (było sport-51)
+  '7c6ee74b-8867-4dc4-950f-25087b9ba4ef', // Future Minds – AI 2026-12-11: A beach picnic does not match a university teen programme in Dubai. (było family-4)
+  '961bc536-fb05-48a9-8578-f3bb96e82992', // Christmas Eve Unlimited Samgyupsal at Yuraku – AI 2026-12-11: Roast turkey feast and beach sunset don't match a Korean samgyupsal barbecue at an indoor restaurant, midday. (było xmas-9)
+  'ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314', // Dimanche au Port – AI 2026-12-11: Evening fine dining, not a daytime Swiss chalet raclette lunch. (było food-5)
+  'c649faf4-dc2f-417d-b516-645328c21e4c', // Yuraku Lunch Special – AI 2026-12-11: Shows Middle Eastern or Mediterranean food, but the card is a Japanese set lunch at Yuraku. (było lunch-6)
+  'f71f93aa-ca9f-4912-93be-8320f6d2518e', // Wingsday Wednesday – AI 2026-12-11: Shows a steak dinner, but the card is a wings deal at Wingers. (było dinner-4)
 ]);

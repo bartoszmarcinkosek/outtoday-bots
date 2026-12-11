@@ -206,3 +206,13 @@
 2026-12-10 | event | d673c1fb-2d9f-4bb7-a1cf-06aec4504eda | Strength & Core Free Workout Session | got sport-4 | AI: Shows a boxing match, not a strength and core workout session in a park.
 2026-12-11 | event | 2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3 | Festive Sushi Saturday | got xmas-61 | AI: Shows a Christmas roast buffet, not sushi; wrong cuisine for a sushi event.
 2026-12-11 | event | fc5bb7e9-90b7-4530-9179-41ab9d19f5c7 | Race Village and Race Bag Collection | got sport-4 | AI: Boxing ring doesn't match a running race village in an outdoor park.
+2026-12-11 | event | 17666871-dc12-4ef2-938c-65d7c1869b72 | Gingerbread Man Decorating | got xmas-52 | AI WEAK: Festive theme fits, but it looks like evening, not a noon kids' activity, and shows no children or decorating.
+2026-12-11 | event | 59857ddb-7daf-465d-b064-27bba7f942a3 | The Ultimate New Year's Eve Party at Arabesque Café | got nye-2 | AI WEAK: Fits NYE, but it is a table detail rather than the venue, and the waterfront skyline doesn't read as inland Al Ain.
+2026-12-11 | event | 170f5ab5-4548-4269-ae28-952c98477e6b | Be the CEO of Your Future (Teenovation x National Bonds) | got family-1 | AI: Outdoor family leisure photo doesn't match a teen leadership programme held in an office.
+2026-12-11 | event | 5831bb88-2b66-46d3-ba03-6edebac9df04 | Ocean Warriors Winter Camp | got kids-1 | AI: Card is an outdoor beach lifesaving camp; photo shows an indoor soft-play hall.
+2026-12-11 | event | 6236280d-b9c0-4efc-b557-dc76a3de3853 | Dubai GP Race Weekend | got sport-51 | AI: Card is a Dubai GP motor race weekend; photo shows a football match, not racing.
+2026-12-11 | event | 7c6ee74b-8867-4dc4-950f-25087b9ba4ef | Future Minds | got family-4 | AI: A beach picnic does not match a university teen programme in Dubai.
+2026-12-11 | event | 961bc536-fb05-48a9-8578-f3bb96e82992 | Christmas Eve Unlimited Samgyupsal at Yuraku | got xmas-9 | AI: Roast turkey feast and beach sunset don't match a Korean samgyupsal barbecue at an indoor restaurant, midday.
+2026-12-11 | event | ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314 | Dimanche au Port | got food-5 | AI: Evening fine dining, not a daytime Swiss chalet raclette lunch.
+2026-12-11 | deal | c649faf4-dc2f-417d-b516-645328c21e4c | Yuraku Lunch Special | got lunch-6 | AI: Shows Middle Eastern or Mediterranean food, but the card is a Japanese set lunch at Yuraku.
+2026-12-11 | deal | f71f93aa-ca9f-4912-93be-8320f6d2518e | Wingsday Wednesday | got dinner-4 | AI: Shows a steak dinner, but the card is a wings deal at Wingers.
