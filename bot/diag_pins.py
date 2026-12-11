@@ -5,8 +5,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
 
-PREFIXES = ("09681e7f", "9c6bcb3e", "3f3b4b24", "3ff79d69", "68bc44f0", "6ad6709b", "b6dccbb5", "e377af3b", "e4828e41")
-NAMES = ("pavilion, qe2", "fairmont ajman", "fairmont fujairah")
+PREFIXES = ("a4604cbf", "0d76d38d", "53023118", "a005484c", "6a7d5800", "a6580709", "9631dc80", "fda92eab", "b6dccbb5", "e4828e41", "ce066a32", "e5cc8d8a")
+NAMES = ("banan beach", "irish village", "th8 palm", "sharjah cricket stadium", "intercontinental abu dhabi", "souq al mina", "winter city", "helipad", "pixoul", "erth ", "qe2", "sharjah art museum", "minit", "fujairah creative", "zabeel saray", "liwa village", "petshop megastore", "hatta wadi hub", "shees", "beach terrace")
 COORD = (0.0, 0.0)
 
 for t in ("places", "events", "deals"):
