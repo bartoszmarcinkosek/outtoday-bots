@@ -215,4 +215,6 @@ export const PHOTO_OFF = new Set<string>([
   '3e9f7cfd-6ae5-4cf8-9521-f0c01946bdb5', // Rena Motomura Meet & Greet at Animenia Abu Dhabi 2027 – AI 2026-12-10: A big night concert doesn't fit an intimate afternoon-evening meet and greet with a guest. (było festivals-3)
   '7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5', // Fairouz AI Inoue Meet & Greet at Animenia Abu Dhabi 2027 – AI 2026-12-10: Night festival concert picture for a 15:30 afternoon meet and greet. (było festivals-3)
   'd673c1fb-2d9f-4bb7-a1cf-06aec4504eda', // Strength & Core Free Workout Session – AI 2026-12-10: Shows a boxing match, not a strength and core workout session in a park. (było sport-4)
+  '2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3', // Festive Sushi Saturday – AI 2026-12-11: Shows a Christmas roast buffet, not sushi; wrong cuisine for a sushi event. (było xmas-61)
+  'fc5bb7e9-90b7-4530-9179-41ab9d19f5c7', // Race Village and Race Bag Collection – AI 2026-12-11: Boxing ring doesn't match a running race village in an outdoor park. (było sport-4)
 ]);

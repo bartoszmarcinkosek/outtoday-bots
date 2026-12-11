@@ -2854,6 +2854,11 @@
 "photo": "brunch-9",
 "verdict": "OK"
 },
+"2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3": {
+"date": "2026-12-11",
+"photo": "xmas-61",
+"verdict": "BAD"
+},
 "2bd34fff-aa93-480b-8e70-a9160b6009ef": {
 "date": "2026-12-09",
 "photo": "concert-1",
@@ -15558,6 +15563,11 @@
 "date": "2026-12-06",
 "photo": "italian-2",
 "verdict": "OK"
+},
+"fc5bb7e9-90b7-4530-9179-41ab9d19f5c7": {
+"date": "2026-12-11",
+"photo": "sport-4",
+"verdict": "BAD"
 },
 "fc5d2d67-4fd4-4d71-8693-c09027894d53": {
 "date": "2026-12-06",

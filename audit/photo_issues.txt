@@ -204,3 +204,5 @@
 2026-12-10 | event | 3e9f7cfd-6ae5-4cf8-9521-f0c01946bdb5 | Rena Motomura Meet & Greet at Animenia Abu Dhabi 2027 | got festivals-3 | AI: A big night concert doesn't fit an intimate afternoon-evening meet and greet with a guest.
 2026-12-10 | event | 7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5 | Fairouz AI Inoue Meet & Greet at Animenia Abu Dhabi 2027 | got festivals-3 | AI: Night festival concert picture for a 15:30 afternoon meet and greet.
 2026-12-10 | event | d673c1fb-2d9f-4bb7-a1cf-06aec4504eda | Strength & Core Free Workout Session | got sport-4 | AI: Shows a boxing match, not a strength and core workout session in a park.
+2026-12-11 | event | 2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3 | Festive Sushi Saturday | got xmas-61 | AI: Shows a Christmas roast buffet, not sushi; wrong cuisine for a sushi event.
+2026-12-11 | event | fc5bb7e9-90b7-4530-9179-41ab9d19f5c7 | Race Village and Race Bag Collection | got sport-4 | AI: Boxing ring doesn't match a running race village in an outdoor park.
