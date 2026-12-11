@@ -1,257 +1,251 @@
-# Raport jakości 2026-12-11 00:43 (Dubaj) – nadpisywany co noc
-LA|items with link 2451 | unique urls to fetch 1637
+# Raport jakości 2026-12-12 00:52 (Dubaj) – nadpisywany co noc
+LA|items with link 2585 | unique urls to fetch 1722
 LA|browser recheck 150 of 150 doubtful urls
 LK|BLOCKED_OR_ERROR|events|049b65cf-92a8-4ff8-848d-63adfee590c2|Abu Dhabi|Art in Scents Experience|https://www.louvreabudhabi.ae/en/whats-on/olfactory-experience-art-in-scents|403
 LK|BLOCKED_OR_ERROR|events|04cd2ca5-5021-45a8-b5a9-859bde8debde|Abu Dhabi|Sounds of Memory: A Musical Journey Across the Indian Ocean|https://www.louvreabudhabi.ae/en/whats-on/sounds-of-memory-a-musical-journey-across-the-indian-ocean|403
-LK|NO_MATCH|events|0652d75c-6d59-4400-aa55-309f32f72771|Al Ain|Kairuk and Carrom Event|https://www.dmt.gov.ae/aam/Media-Centre/Events/Kairuk-and-Carrom-Event|title words ['kairuk', 'carrom', 'event'] venue words ['reef', 'park'] not on page
 LK|EMPTY_PAGE|events|0fe5641c-65fb-4753-904c-2bccec839fd8|Dubai|Christmas Day Brunch at McGettigan's Ibn Battuta Gate|https://www.sevenrooms.com/experiences/mcgettigansibnbattuta|25
 LK|BLOCKED_OR_ERROR|events|10f8fd9f-55d3-477b-b136-97ebd4bb95f0|Umm Al Quwain|Welcome 2027 at Vida Umm Al Quwain|https://www.vidahotels.com/en/resorts/vida-beach-resort-umm-al-quwain/|403
 LK|BLOCKED_OR_ERROR|events|1245fa5c-0cad-4e84-9d12-34e3efebc915|Dubai|Christmas at Tamoka|https://www.tamokadubai.com/private-dining-restaurants-dubai|403
 LK|BLOCKED_OR_ERROR|events|12cb698a-adde-45d5-98f0-4c1f821710e4|Abu Dhabi|The Pyxis of Prince Al-Mughira at Louvre Abu Dhabi|https://www.louvreabudhabi.ae/en/uae|403
-LK|BLOCKED_OR_ERROR|events|157d0696-d7f3-45ed-9630-b627cca7e152|Abu Dhabi|Living Legacies. Protecting Heritage. Building Hope|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|403
-LK|NO_MATCH|events|1cf44007-333e-4588-90e0-41bdd8ff1ff0|Al Ain|Coffee and Chocolate Event|https://www.dmt.gov.ae/aam/Media-Centre/Events/Coffee-and-Chocolate-Event|title words ['coffee', 'chocolate', 'event'] venue words ['falaj', 'hazza', 'park'] not on page
+LK|NOT_FOUND|events|1f01d403-2c7c-4ced-ba75-799d48a9ee99|Abu Dhabi|Brunch with Santa Claus|https://tickets.virginmegastore.me/ae/event/36294/family/brunch-with-santa-claus|404
 LK|BLOCKED_OR_ERROR|events|22802e31-0e3c-43cd-a441-518b5b504dec|Abu Dhabi|Art Here 2026: Confluences|https://www.louvreabudhabi.ae|403
+LK|EMPTY_PAGE|events|25358f2a-e039-4b1a-8621-bd3f664ce2b5|Sharjah|Happy Holiday Camp 2026|https://www.sharjahevents.ae/en/event/happy-holiday-camp-2026|42
 LK|NO_RESPONSE|events|291aec2c-6c0c-495a-aa03-32faed3929d4|Dubai|Christmas Day Brunch at Rotisserie at One&Only Royal Mirage|https://www.oneandonlyresorts.com/royal-mirage/festive|ReadTimeout
-LB|NO_RESPONSE|events|318d4712-6e74-4169-aa06-dec8d40a9b4f|Abu Dhabi|Dimash Qudaibergen: Dimensions World Tour in Abu Dhabi|https://abu-dhabi.platinumlist.net/event-tickets/110594/dimash-quadibergen-dimensions-world-tour|Error
-LB|BLOCKED_OR_ERROR|events|330409ce-58c1-49d8-ad55-eac1a7dc354b|Fujairah|Christmas Day Brunch at Address Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-the-season-at-address-fujairah/|403
+LK|BLOCKED_OR_ERROR|events|29c95efd-475c-49fe-bd77-699c1d0b2417|Sharjah|The Light Village|https://www.sharjahlightfestival.ae/light-village/|500
 LK|BLOCKED_OR_ERROR|events|35eb6532-27ab-47ad-abe4-edd5957234bd|Abu Dhabi|Storytelling Tours|https://www.louvreabudhabi.ae/en/visit-us/individual-express-tours|403
-LB|BLOCKED_OR_ERROR|events|375dd602-bd51-4d5c-b792-f135118771c2|Dubai|Christmas Day at The Coterie|https://dubai.platinumlist.net/event-tickets/christmas-day-at-the-coterie|waiting room
 LK|NO_RESPONSE|events|3b2c8db3-ea8c-48ce-a1a8-f9105ae543fb|Abu Dhabi|Meet Santa at Snow Abu Dhabi|https://www.skidxb.com/en-ae/snow-abu-dhabi/meet-santa|ReadTimeout
-LK|EMPTY_PAGE|events|3b62f351-dae2-4226-87c1-40e886fa0a3b|Dubai|Max Amini: United Nations of Comedy|https://coca-cola-arena.com/comedy/2240/max-amini|217 (browser)
 LK|BLOCKED_OR_ERROR|events|3eea7803-b7bf-4b4b-aac6-a31c24c09f62|Abu Dhabi|VR Experience: Quantum Dome Project|https://www.louvreabudhabi.ae/en/whats-on/vr-experience|403
-LK|EMPTY_PAGE|events|444dc0b4-f6bf-405b-a2d6-28fba6e2bd8b|Dubai|Sitar for Mental Health by Rishab Rikhiram Sharma 2027 in Dubai|https://coca-cola-arena.com/music/2158/sitar-for-mental-health-rishab-rikhiram-sharma|217 (browser)
 LK|NO_RESPONSE|events|4fcd48b9-a639-432f-9666-469de8d4e181|Dubai|Meet Santa & Snow Park at Ski Dubai|https://www.skidxb.com/en-ae/ski-dubai/meet-santa-and-snow-park|ReadTimeout
+LK|EMPTY_PAGE|events|53023118-4b7a-490d-97a4-3ae173af0d4e|Abu Dhabi|Mirbad Exhibition at Erth Abu Dhabi|https://www.mirbad.ae/|167
 LK|BLOCKED_OR_ERROR|events|555c9d9a-5a98-415f-b494-b486c9b7cb92|Abu Dhabi|Spices and Wonders: Sailing the Indian Ocean|https://www.louvreabudhabi.ae/en/exhibitions/spices-and-wonders-exhibition|403
 LB|NO_RESPONSE|events|5563fc78-2a8a-4f8b-bfec-e0e9d24b4dbf|Ras Al Khaimah|Christmas Dinner at Saffar Kitchen Collective, InterContinental Ras Al|https://icrasalkhaimah.com/en/festive-season-2026/|Error
 LK|EMPTY_PAGE|events|65218c05-781f-4ab2-ba26-94ec7ea196da|Dubai|World Series of Darts - Dubai Darts Masters|https://coca-cola-arena.com/sports/2249/world-series-of-darts-dubai-darts-masters|217 (browser)
 LK|EMPTY_PAGE|events|6ab13e3e-6143-41cf-a6dc-71521c68e149|Dubai|Paradiso Brunch: Boxing Day Edition|https://www.sevenrooms.com/experiences/paradisodubai|17
 LB|BLOCKED_OR_ERROR|events|70dadc04-6fcb-49c0-b562-254898f9b88d|Dubai|Christmas Day at Pepe Cucina|https://www.addresshotels.com/en/offers/come-tpg/|403
 LK|EMPTY_PAGE|events|715fbe2c-d0aa-4da6-a9d8-b3edc0996d69|Sharjah|Photographic Encounters along the Gulf Coasts|https://www.sharjahevents.ae/en/event/photographic-encounters-along-the-gulf-coasts|42
-LK|NO_MATCH|events|724de2a7-616f-4775-83f5-a033821ce7e3|Dubai|Boxing Day Festive Brunch at The Spaniel|https://www.thespanieldxb.com/|title words ['boxing', 'festive', 'spaniel'] venue words ['spaniel'] not on page
 LK|EMPTY_PAGE|events|7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0|Sharjah|Sharjah Desert Theatre Festival|https://www.sharjahevents.ae/en/event/sharjah-desert-theatre-festival|42
 LK|BLOCKED_OR_ERROR|events|78a1213a-3f5f-4d10-b6e6-786f60b1d3ec|Dubai|Dubai Shopping Festival|https://www.mydsf.ae|403
-LK|NO_RESPONSE|events|7e0f686b-aadd-4a76-8638-ac32a2cd2c80|Dubai|Christmas Day Brunch at Jones the Grocer|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|ReadTimeout
+LK|BLOCKED_OR_ERROR|events|7e0f686b-aadd-4a76-8638-ac32a2cd2c80|Dubai|Christmas Day Brunch at Jones the Grocer|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|403
+LK|NO_RESPONSE|events|872b221d-b6b7-4663-936d-3517aaea0925|Dubai|Culinara Festive Market at The Link, One Za'abeel|https://www.culinaradubai.com|ReadTimeout
 LK|EMPTY_PAGE|events|8a843814-4ed3-4687-a1e7-796a4257c821|Dubai|Christmas Day Brunch at Casita by Casa Amor|https://www.sevenrooms.com/experiences/casitamodub?tracking=mo-com|28
 LK|EMPTY_PAGE|events|8b7f5b56-0b8e-4e17-b435-bea525e9dd9d|Abu Dhabi|Al Dhafra Festival|https://www.wam.ae/en/article/c132qw2-under-patronage-uae-president-20th-dhafra-festival|20
 LK|EMPTY_PAGE|events|8bc441c9-8475-4f43-a3ad-d0549eee2b3d|Sharjah|Shams Creative Fest|https://www.sharjahevents.ae/en/event/shams-creative-fest-2|42
 LK|EMPTY_PAGE|events|8e23052b-42ee-4d0c-9c17-26038f08b803|Sharjah|Khorfakkan Marine Festival|https://www.sharjahevents.ae/en/event/khorfakkan-marine-festival|42
-LK|NO_RESPONSE|events|90133797-9c5a-4ab0-bd33-0804f9987ece|Ras Al Khaimah|Under The Stars New Year's Eve Dinner at Lexington Grill & Bar|https://www.hilton.com/en/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/things-to-do/festive-season|ReadTimeout
+LK|BLOCKED_OR_ERROR|events|90133797-9c5a-4ab0-bd33-0804f9987ece|Ras Al Khaimah|Under The Stars New Year's Eve Dinner at Lexington Grill & Bar|https://www.hilton.com/en/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/things-to-do/festive-season|403
 LK|BLOCKED_OR_ERROR|events|91bf68aa-e0b5-4746-8442-08d02ec46606|Abu Dhabi|Drawing at Louvre Abu Dhabi|https://www.louvreabudhabi.ae/en/whats-on/drawing-at-the-museum|403
 LK|BLOCKED_OR_ERROR|events|91d91833-dd20-4695-9116-be8985890187|Abu Dhabi|A Board Game Adventure Winter Camp|https://www.louvreabudhabi.ae/en/whats-on/a-board-game-adventure-winter-camp|403
-LK|BLOCKED_OR_ERROR|events|92b11cd2-65fe-48f8-8205-142e299d8552|Abu Dhabi|Living Legacies Exhibition|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|403
-LK|EMPTY_PAGE|events|990eb7c3-1265-4382-85bf-414c69e5f8bf|Dubai|Rahat Fateh Ali Khan & Shah Zaman Ali Khan – Once Upon a Time World To|https://coca-cola-arena.com/music/2137/rahat-fateh-ali-khan-and-shah-zaman-ali-khan-once-upon-a-time-world-tour|217 (browser)
-LK|EMPTY_PAGE|events|9919c939-6d41-4834-b858-f5c8f996e1a9|Dubai|Coca-Cola Arena Winter Market|https://coca-cola-arena.com/family/2213/coca-cola-arena-winter-market|217 (browser)
+LK|BLOCKED_OR_ERROR|events|92b11cd2-65fe-48f8-8205-142e299d8552|Abu Dhabi|Living Legacies. Protecting Heritage. Building Hope|https://www.louvreabudhabi.ae/en/exhibitions/living-legacies-protecting-heritage-building-hope|403
+LK|NO_MATCH|events|9cc2ca0e-b6f9-4763-84d9-0dad14aded8b|Dubai|Fe Eid Amina by Amina Hussain Live at The Junction in Dubai|https://www.thejunctiondubai.com/|title words ['eid', 'amina', 'amina', 'hussain', 'junction'] venue words ['junction'] not on page
 LK|EMPTY_PAGE|events|9d18b303-9a0b-4e4c-a64a-62f94f588aed|Sharjah|Dawahi Festival 26|https://www.sharjahevents.ae/en/event/dawahi-festival-26|42
-LK|EMPTY_PAGE|events|a0fd6936-904d-4163-ab9a-eee3a970545c|Dubai|Kino Band|https://coca-cola-arena.com/music/2129/kino-band|217 (browser)
 LK|EMPTY_PAGE|events|a1fe7596-04ee-4e4a-9007-e3d113ed9913|Sharjah|Sharjah Old Cars Festival|https://www.sharjahevents.ae/en/event/sharjah-old-cars-festival-2|42
-LK|EMPTY_PAGE|events|a45ed924-2cae-4177-8f98-7048acf84921|Dubai|Dubai Basketball vs Perspektiva Ilirija|https://coca-cola-arena.com/sports/2235/dubai-basketball-vs-perspektiva-ilirija|217 (browser)
 LK|BLOCKED_OR_ERROR|events|abc93290-78c4-4e2f-a671-09e48df7c035|Dubai|Sharmoofers live|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/sharmoofers-live|403
-LK|BLOCKED_OR_ERROR|events|ae47f92a-7b96-4066-b831-0eb0a99bd0b9|Dubai|Music Loves DJaneMag Party|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/music-loves-djanemag-party|403
-LK|NO_MATCH|events|b3800fe1-7f32-40f4-81a9-21bd6874a729|Al Ain|Anime World|https://www.dmt.gov.ae/aam/Media-Centre/Events/Anime-World|title words ['anime', 'world'] venue words ['green', 'mubazzarah'] not on page
-LK|EMPTY_PAGE|events|b3b61c6a-f149-4ce5-bc0a-0b1e42014e36|Dubai|Dubai Basketball vs Bosna BH Telecom|https://coca-cola-arena.com/sports/2236/dubai-basketball-vs-bosna-bh-telecom|217 (browser)
-LK|EMPTY_PAGE|events|b4b8c326-c81e-482d-8e4d-5df543e881b3|Abu Dhabi|The Rage Oasis By Athar|https://therage.ae/e/the-rage-oasis-by-athar|242 (browser)
-LK|NO_MATCH|events|b58401cb-872b-419e-85ae-c60840f918b6|Al Ain|Al Ain AI|https://www.dmt.gov.ae/aam/Media-Centre/Events/Al-Ain-AI|title words ['ain'] venue words ['municipality', 'square'] not on page
-LK|EMPTY_PAGE|events|b72d2db7-b28b-41ac-a2ff-1c41d48bcfda|Dubai|Dubai Basketball vs Panathinaikos Aktor Athens|https://coca-cola-arena.com/sports/2238/dubai-basketball-vs-panathinaikos-aktor-athens|217 (browser)
+LK|EMPTY_PAGE|events|b4b8c326-c81e-482d-8e4d-5df543e881b3|Abu Dhabi|The Rage Oasis By Athar|https://therage.ae/e/the-rage-oasis-by-athar|222 (browser)
 LK|BLOCKED_OR_ERROR|events|bab6e402-b970-4e3b-a035-dd601b26e762|Abu Dhabi|A Board Game Adventure|https://www.louvreabudhabi.ae/en/explore/a-board-game-adventure|403
 LB|BLOCKED_OR_ERROR|events|bce4d136-986f-463b-8d8d-f869cb892d0f|Fujairah|Christmas Eve Buffet at Ewaan, Palace Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-christmas-at-palace-fujairah/|403
 LK|BLOCKED_OR_ERROR|events|bd0b91d8-cb4b-4239-8f5b-a7d21d68e7d0|Abu Dhabi|Quantum Dome Project: A Collective VR Experience|https://www.louvreabudhabi.ae/en/whats-on/vr-experience|403
-LB|BLOCKED_OR_ERROR|events|be48ec09-46a4-40b8-bfb6-0cc5f654d87b|Dubai|The Prima Ballerina Brunch – Christmas Day at ENVY|https://dubai.platinumlist.net/event-tickets/the-prima-ballerina-brunch-christmas-day-at-envy|waiting room
 LK|EMPTY_PAGE|events|c0c525d7-2a48-454e-ad2c-211cbce98cc5|Dubai|Christmas Day Brunch at Bounty Beets|https://www.sevenrooms.com/experiences/bountybeets|21
 LK|EMPTY_PAGE|events|c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad|Dubai|Christmas Day Brunch at McGettigan's JLT|https://www.sevenrooms.com/experiences/mcgettigansjlt|29
-LK|EMPTY_PAGE|events|c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f|Abu Dhabi|Eid Al Etihad Celebrations at Majalis Abu Dhabi|https://www.eidaletihad.ae/|13
-LK|EMPTY_PAGE|events|c56fcbae-d3e6-411a-9ff6-e1167a96b7a7|Dubai|Jake Paul vs. Cédric Doumbé|https://coca-cola-arena.com/sports/2226/jake-paul-vs-cedric-doumbe|217 (browser)
 LK|EMPTY_PAGE|events|c8cd768c-3a6a-48c7-aaad-ea02c338129e|Dubai|Christmas Eve Festive Roast|https://thetaphouse.ae/menu/dhe-christmas-eve/|26 (browser)
+LB|BLOCKED_OR_ERROR|events|c8d7582a-43ac-4ff7-bbd7-84d209dd2ae7|Fujairah|New Year's Eve Gala Dinner at The Lawn, Address Beach Resort Fujairah|https://addresshotels.com/en/offers/new-years-eve-gala-dinner-at-the-lawn|403
 LK|BLOCKED_OR_ERROR|events|ca1bd774-a10b-4dd9-aac9-6388120a8873|Abu Dhabi|Book an Easel|https://www.louvreabudhabi.ae/en/whats-on/book-an-easel|403
-LK|NO_MATCH|events|cf072bcd-5256-48ad-9c3d-79c8e55a7fda|Al Ain|Al Ain Retro Event|https://www.dmt.gov.ae/aam/Media-Centre/Events/Al-Ain-Retro-Event|title words ['ain', 'retro', 'event'] venue words ['nahel', 'park'] not on page
-LB|BLOCKED_OR_ERROR|events|d08c7008-9392-4210-8b63-46570a338604|Dubai|Taste of Dubai 2027|https://dubai.platinumlist.net/event-tickets/tasteofdubai|waiting room
-LK|NO_RESPONSE|events|d8cb5886-3f90-4965-8dad-bcf9d362fc7e|Dubai|Christmas Eve at Mowsem|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|ReadTimeout
-LK|NO_RESPONSE|events|d92bd98b-4f37-4ad0-85d2-1a8d04657d6b|Ras Al Khaimah|The Royal New Year's Eve Dinner at Qasr Al Bahar|https://www.hilton.com/en/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/things-to-do/festive-season|ReadTimeout
+LK|BLOCKED_OR_ERROR|events|d8cb5886-3f90-4965-8dad-bcf9d362fc7e|Dubai|Christmas Eve at Mowsem|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/festive-season/|403
+LK|BLOCKED_OR_ERROR|events|d92bd98b-4f37-4ad0-85d2-1a8d04657d6b|Ras Al Khaimah|The Royal New Year's Eve Dinner at Qasr Al Bahar|https://www.hilton.com/en/hotels/rktwawa-waldorf-astoria-ras-al-khaimah/things-to-do/festive-season|403
 LK|BLOCKED_OR_ERROR|events|da0f07b0-3505-4579-a487-3fcb4b398eb9|Dubai|DSF Light Show at Bluewaters and The Beach, JBR|https://www.visitdubai.com/en/dubai-shopping-festival-2027|403
 LK|EMPTY_PAGE|events|e0ed8f9f-1026-4f6e-856a-2ac843376aec|Dubai|Christmas Day Brunch at SUSHISAMBA|https://www.sevenrooms.com/experiences/sushisambadubai/christmas-brunch-5968503957848064|35
+LK|BLOCKED_OR_ERROR|events|e28516e4-caaf-4e7b-a71d-a4df108da356|Dubai|Singing Santa at Arabian Square|https://www.globalvillage.ae/en/events|403
 LB|NO_RESPONSE|events|e47308c5-9634-43be-8433-6efecc5bf4ca|Dubai|Feliz Navidad Brunch at Above Eleven|https://aboveeleven.com/dubai-festive-dining/|Error
-LB|BLOCKED_OR_ERROR|events|e6bcc330-2661-41ed-b752-57b5fc50127f|Dubai|Soul of Cavo featuring Airsand & Turaniqa|https://dubai.platinumlist.net/event-tickets/soul-of-cavo-featuring-airsand-turaniqa-live-in-dubai|waiting room
-LK|EMPTY_PAGE|events|e9a9591b-a9d2-492d-9d59-eba186cdfbda|Dubai|Dubai Basketball vs Besiktas Istanbul|https://coca-cola-arena.com/sports/2237/dubai-basketball-vs-besiktas-istanbul|217 (browser)
-LK|EMPTY_PAGE|events|eb79632e-6bdc-4e49-a72e-e601e35305e1|Abu Dhabi|The Journey: Eid Al Etihad|https://www.eidaletihad.ae/|13
-LB|BLOCKED_OR_ERROR|events|eba2cf48-50ab-4785-b318-bf52ae8d905a|Dubai|Sole DXB 2026 in Dubai|https://dubai.platinumlist.net/event-tickets/soledxb|waiting room
+LK|BLOCKED_OR_ERROR|events|eba12564-03cc-41d0-b0e5-1307313f1f5d|Sharjah|F1H2O Sharjah World Championship Week|https://www.visitsharjah.com/en/events/sharjah-world-championship-week/|500
 LB|BLOCKED_OR_ERROR|events|ee83a333-c7b5-46fc-8ecf-56b88637da1e|Dubai|Boxing Day Christmas Brunch at CLAW BBQ|https://hilton-dubai-palm-jumeirah.shopin1.com/collections/festive|429
 LK|EMPTY_PAGE|events|f136877c-80f2-4450-b7cc-b4c476392e7d|Dubai|Chicago the Musical|https://coca-cola-arena.com/theater/1894/chicago-the-musical|217 (browser)
-LB|BLOCKED_OR_ERROR|events|f8a22bf7-fb7f-4e90-8cdc-968839bf5d7a|Fujairah|Christmas Eve Buffet at Address Beach Resort Fujairah|https://www.addresshotels.com/en/offers/celebrate-the-season-at-address-fujairah/|403
 LK|NO_RESPONSE|events|fd5383da-1d61-4cb5-ae50-a30e95fd48e7|Dubai|Morning Book Programme: 'Stars Shine' by Nadia Hashemi (in Arabic)|https://www.meetup.com/al-raweyat-reading-group-%D9%85%D9%84%D8%AA%D9%82%D9%89-%D8%A7%D9%84%D8%B1%D8%A7%D9%88%D9%8A%D8%A7%D8%AA/events/316524630/?recId=84f09a65|TooManyRedirects
-LK|NO_RESPONSE|deals|00dfff8c-afeb-41ba-867b-695870541117|Abu Dhabi|Foodie Fridays at Café 302|https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/abudhabi/almahaarjaanbyrotana|ConnectTimeout
 LB|NO_RESPONSE|deals|03256b0d-bc75-4f87-bd62-15546cc7f4bf|Ras Al Khaimah|Sunset Margaritas|https://icrasalkhaimah.com/en/offers/dining/|Error
 LK|BLOCKED_OR_ERROR|deals|0787600a-db89-4e69-90d2-63250206070d|Dubai|The Art of Dim Sum – dim sum making class|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
 LK|EMPTY_PAGE|deals|07ac1de7-1ac9-4c36-8f25-a56f0dd36c79|Abu Dhabi|Weekday Day Pass|https://www.mamshabeachsaadiyat.com/?lang=en|12
 LK|NO_RESPONSE|deals|0dbaf302-570c-42a1-be1b-9b0f3a7098b8|Abu Dhabi|Brunch: Garage|https://www.garageabudhabi.com/big|ConnectTimeout
-LK|NO_RESPONSE|deals|0ebbaa76-b0bc-4bce-ab18-ed726bc76c1a|Dubai|Once Upon a Brunch|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|0ebbaa76-b0bc-4bce-ab18-ed726bc76c1a|Dubai|Once Upon a Brunch|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|403
 LK|BLOCKED_OR_ERROR|deals|0fdf9af8-fbbe-4f32-b526-b3675dce4703|Abu Dhabi|Brunch: Crust|https://www.fourseasons.com/abudhabi/dining/restaurants/crust/|403
 LK|BLOCKED_OR_ERROR|deals|120171e5-a0ab-4d9e-8813-c5a949860bf3|Dubai|Dim Sum Brunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
 LK|BLOCKED_OR_ERROR|deals|16458e2c-c634-474c-91bf-415775a72e94|Abu Dhabi|International buffet: Sofra bld|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/theme-nights-at-sofra/|403
 LK|BLOCKED_OR_ERROR|deals|170724c0-4f2f-475c-acba-10ab8bd0a707|Abu Dhabi|Ladies' Day at The Lean|https://www.hyatt.com/andaz/abdcc-andaz-capital-gate-abu-dhabi|403
+LB|BLOCKED_OR_ERROR|deals|177b3e93-287c-4f24-872c-8f45c83179f5|Fujairah|Day Pass at Palace Beach Resort Fujairah|https://www.addresshotels.com/en/offers/day-pass-at-palace-beach-resort-fujairah-2/|403
 LK|BLOCKED_OR_ERROR|deals|17b630e5-e956-4dca-8236-86dfe13cee71|Dubai|Daily Happy Hours|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/ikandy-ultralounge-experiences/|403
 LB|BLOCKED_OR_ERROR|deals|1d6b1174-2ffe-4436-bbd3-c4400089cce2|Abu Dhabi|Irish Sunday Roast|https://mabuckleys.com/|403
-LB|BLOCKED_OR_ERROR|deals|22a6f658-104b-413b-bfea-49b846483dd6|Dubai|Cocktails by the Pool|https://dubaicreekresort.com/pool-bar/|522
 LK|BLOCKED_OR_ERROR|deals|22d1bb2a-f295-49aa-a407-1664cfb276d1|Dubai|Brunch & Stay|https://www.radissonhotels.com/en-us/hotel-deals/staycation-uae|403
 LK|BLOCKED_OR_ERROR|deals|2a192a5e-92f5-4752-bb27-d0e4f6e38d12|Dubai|Friday Brunch in Mina Brasserie|https://www.fourseasons.com/dubaijb/dining/brunch/|403
 LB|NO_RESPONSE|deals|2a8855bd-892e-4d46-888f-59118bcbcc60|Al Ain|Happy Hours at Boat House|https://tradervicsalain.com/offers-promotions/|Error
-LK|NO_RESPONSE|deals|2a9ff285-b871-43a9-95c5-ed9e3309b96e|Ras Al Khaimah|Beach BBQ – SmokeBreakers|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort|ConnectTimeout
-LK|NO_RESPONSE|deals|2e9ac5c7-46ac-4b72-8bf9-527b32aa6c84|Abu Dhabi|Ladies' Night at The Warehouse|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/abudhabi/pearlrotana/diningout/thewarehousewinetapasbar|ConnectTimeout
-LK|NO_RESPONSE|deals|3099ec03-b92a-4eae-b5c6-9292ba445828|Ras Al Khaimah|Day pass: The Cove Rotana Resort|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/4164|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|30c5ef1f-4b4c-4511-9d12-8a544ec62795|Umm Al Quwain|Festive Afternoon Tea|https://www.vidahotels.com/en/offers/christmas-eve-dinner-buffet-4-2/?hotel=vida-beach-resort-umm-al-quwain|403
 LB|BLOCKED_OR_ERROR|deals|31763567-ce0e-4364-b5c7-df06732046c3|Abu Dhabi|Bingo & Wings Night|https://mabuckleys.com/|403
-LK|NO_RESPONSE|deals|3246299e-1824-4d31-bbef-7fa818bcecbc|Al Ain|Italian Night at Zest|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/diningout/zest|ConnectTimeout
 LB|BLOCKED_OR_ERROR|deals|32ab0874-e09a-4a34-971a-0fac30ed60b3|Dubai|Serpenti Beach Club day pass – weekdays (fully redeemable)|https://www.bulgarihotels.com/en_US/dubai/the-resort/serpenti-beach-club|403
 LK|BLOCKED_OR_ERROR|deals|353cccee-b691-4633-9fc0-b680af15904f|Dubai|Ceviche Thursdays|https://www.radissonhotels.com/en-us/hotels/radisson-dubai-damac-hills/dining/issei-skybar-restaurant|403
-LK|NO_RESPONSE|deals|372e6fb7-c45e-42ea-8d98-381ba1a5418b|Dubai|Sunday Roast at JB's|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/amwajrotana/diningout/jbsgastropub/booknow|ConnectTimeout
-LK|NOT_FOUND|deals|3993a849-9067-4cec-a279-c30ec09e9ee2|Sharjah|The City Getaway Special|https://www.goldensandshotelsharjah.com/news-offers/offers-sctda|404
 LB|NO_RESPONSE|deals|3a679326-c766-4437-ac37-4dfe96bf0f89|Ras Al Khaimah|Rosé & Pearls|https://icrasalkhaimah.com/en/offers/dining/|Error
-LK|NO_RESPONSE|deals|3b494fc7-752e-4f96-a2c7-917cd69db011|Al Ain|Seafood Night|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/diningout/zest|ConnectTimeout
-LK|NO_RESPONSE|deals|3cf6dc9f-3f71-4107-87b0-f145ed0c2a47|Abu Dhabi|Brunch: Dino's Bistro Italiano|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/abudhabi/pearlrotana/diningout/dinosbistroitaliano|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|3d32ed1c-46ac-4970-b151-b8d5b8766f6d|Abu Dhabi|The Bay Brunch|https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-abu-dhabi-corniche/dining/west-bay-lounge|403
 LK|EMPTY_PAGE|deals|3dc8b3d2-ba1a-4c21-8a48-b95b272a7269|Abu Dhabi|Ladies' Night at Loca|https://www.locauae.com/|217
-LK|NO_RESPONSE|deals|3f6e071e-5011-410b-a852-37df7d23be67|Dubai|Happy Hour at Sundeck Pool Bar|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/amwajrotana/diningout/sundeckpoolbar|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|40924603-4d98-42c3-8a2a-af8b15c11c1b|Umm Al Quwain|Day Pass at Vida Beach Resort Umm Al Quwain|https://www.vidahotels.com/en/offers/day-pass-at-vida-beach-resort-umm-al-quwain/|403
 LK|BLOCKED_OR_ERROR|deals|47b68fdb-2737-407a-a91c-cde445e41e23|Dubai|Overtime – 5 Hour Brunch|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/dining/mcgettigansfactory-thepalm/|403
-LK|NO_RESPONSE|deals|485e17ea-9b1d-418c-a9a1-48fd93bcd13a|Abu Dhabi|Happy hour: Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|ReadTimeout
-LK|NO_RESPONSE|deals|4875d9c7-8e52-430a-8d15-4ac78fdeb7f0|Abu Dhabi|Ladies Night|https://www.rotana.com/centrohotels/unitedarabemirates/abudhabi/centrocapitalcentre/diningout/cmondo|ConnectTimeout
+LK|BLOCKED_OR_ERROR|deals|485e17ea-9b1d-418c-a9a1-48fd93bcd13a|Abu Dhabi|Happy hour: Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|403
 LB|BLOCKED_OR_ERROR|deals|4b5eec81-1cba-4479-9c09-ba24f20e6945|Sharjah|Pool & Beach Day Pass|https://marriott.com/hotels/hotel-deals/shjsi-sheraton-sharjah-beach-resort-and-spa/|403
 LK|NO_RESPONSE|deals|4c29a291-6dd6-4b21-bc8c-c65f1df94c67|Ajman|Seafood Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
-LK|NO_RESPONSE|deals|4cf546cd-3a17-4442-910c-bc1ac0db0007|Dubai|City Brunch|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|4cf546cd-3a17-4442-910c-bc1ac0db0007|Dubai|City Brunch|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
 LK|BLOCKED_OR_ERROR|deals|4ed0dec3-0799-41b0-8a3a-5c0a19bac27c|Abu Dhabi|Breakfast on Abra|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/abra-dining-experiences/|403
-LK|NO_RESPONSE|deals|4efa65fc-b0c4-410d-af2e-10a3f00690b4|Dubai|Budget Combo – Soft Deal|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/jumeirarotana/diningout/thebostonbar|ConnectTimeout
-LK|NO_RESPONSE|deals|531bea6f-1554-4209-9a83-f717a54faa71|Abu Dhabi|Business Lunch at Café 302|https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/abudhabi/almahaarjaanbyrotana/diningout/cafethreezerotwo|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|5529d565-3fd7-4c96-9f78-9d659d9a11ad|Dubai|Deep South Social Brunch|https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-waterfront/whats-on|403
 LB|NO_RESPONSE|deals|552db673-a830-4109-8b22-4da8615224ab|Ras Al Khaimah|Brunch & Nar|https://icrasalkhaimah.com/en/offers/dining/|Error
-LK|NO_RESPONSE|deals|5572a000-3c9a-4da4-999d-3c6164c86e79|Abu Dhabi|Breakfast with Pool access|https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/abudhabi/halaarjaanbyrotana/offers/4202|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|55f0d0cf-3597-4a9f-84d2-f447e610fed2|Dubai|Drunch at McGettigan's Factory|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/dining/mcgettigansfactory-thepalm/|403
 LK|NO_RESPONSE|deals|58ffabbc-a8fa-4c06-b99c-e962d969c848|Ajman|Saturday Brunch at Cafe Naseem|https://www.hotelajman.com/offers/brunch-in-the-gardens-of-cafe-naseem|ConnectionError
-LK|NO_RESPONSE|deals|613ab812-b742-4c85-9263-ea6dcf561ddb|Abu Dhabi|Afternoon Tea & Delights at Café 302|https://www.rotana.com/arjaanhotelapartments/unitedarabemirates/abudhabi/almahaarjaanbyrotana/diningout/cafethreezerotwo|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|643cb4a2-611f-4bcc-8ccc-a18caf77c8fb|Abu Dhabi|Business Lunch|https://www.fourseasons.com/abudhabi/dining/restaurants/cafe_milano/|403
-LK|NO_RESPONSE|deals|648ef520-b7d2-4b94-a662-b8a25e4be06a|Dubai|Themed Nights - Pan Asian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
-LK|NO_RESPONSE|deals|66b82941-e9c1-480c-adab-a243b3956a18|Abu Dhabi|The Overlook Wine & Charcuterie Soirée|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/dining/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|648ef520-b7d2-4b94-a662-b8a25e4be06a|Dubai|Themed Nights - Pan Asian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|BLOCKED_OR_ERROR|deals|66b82941-e9c1-480c-adab-a243b3956a18|Abu Dhabi|The Overlook Wine & Charcuterie Soirée|https://www.hilton.com/en/hotels/auhwbqq-the-wb-abu-dhabi-hotel/dining/|403
 LK|BLOCKED_OR_ERROR|deals|68d761d3-9826-4a7d-b340-db664476bd22|Dubai|SHIO Sunday Lunch at Sea Fu|https://www.fourseasons.com/dubaijb/dining/restaurants/sea_fu/|403
-LB|BLOCKED_OR_ERROR|deals|6b458c29-9386-4319-b3ee-dc4f8cc17e12|Dubai|Ladies Day at Wet Cherry|https://dubai.platinumlist.net/event-tickets/wet-cherry|waiting room
 LK|BLOCKED_OR_ERROR|deals|725afc00-4b40-4971-970b-05fcebb4651d|Dubai|Business Lunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
 LK|BLOCKED_OR_ERROR|deals|73f8a2ea-8c25-41d4-8258-8931780ad278|Al Ain|Flavours Sea and Meat Night|https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-al-ain/dining/flavours|403
 LK|BLOCKED_OR_ERROR|deals|75f73083-0d66-4de0-b581-3c9c692ad9d2|Abu Dhabi|Quiz night: Loca|https://www.thegalleria.ae/en/offer/tuesdays-at-loca|403
 LK|BLOCKED_OR_ERROR|deals|765d0318-e5ad-4d08-bfed-678dc5ceff8f|Dubai|Pool Day Pass – Vida Emirates Hills|https://www.vidahotels.com/en/offers/the-hills-are-calling-a-poolcation|403
-LK|NO_RESPONSE|deals|77f7c07c-3ee8-4c38-a89a-47cad9a3ee80|Al Ain|Hinky Dinks Brunch|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/diningout/tradervics|ConnectTimeout
-LK|NO_RESPONSE|deals|78fbd267-b2df-4983-aef2-6a26fb3cb934|Ras Al Khaimah|Pink Wednesdays – Ladies Night|https://www.hilton.com/en/hotels/rktmahx-hampton-marjan-island/dining/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|78fbd267-b2df-4983-aef2-6a26fb3cb934|Ras Al Khaimah|Pink Wednesdays – Ladies Night|https://www.hilton.com/en/hotels/rktmahx-hampton-marjan-island/dining/|403
 LK|BLOCKED_OR_ERROR|deals|7ccfdbde-3e5d-43c5-bae2-ef8a4926d797|Dubai|Anise Saturday Family Brunch|https://www.ihg.com/intercontinental/hotels/us/en/dubai/dxbhb/hoteldetail/local-area-guide/ihg-hotels-dubai|403
-LK|NO_RESPONSE|deals|7f4776e5-15fe-4168-93c9-937360faca0f|Dubai|Indian Lunch|https://www.rotana.com/centrohotels/unitedarabemirates/dubai/centrobarsha/diningout/ctaste|ConnectTimeout
 LB|NO_RESPONSE|deals|803b84cc-c021-40fd-b89c-43f7451459d7|Fujairah|Day Pass Beach Access|https://sandybeach.ae/|Error
 LB|BLOCKED_OR_ERROR|deals|8054d8a2-1ed6-4c0c-92ef-8e3662f0e52b|Fujairah|Happy Hour at O'Learys Fujairah|https://olearys.com/ar-ae/fujairah-mall|429
 LK|EMPTY_PAGE|deals|80899fc7-fb3c-4d67-b255-36346a654402|Abu Dhabi|Ladies' Night at HuQQabaz|https://www.sevenrooms.com/experiences/huqqabazabudhabi/ladies-night-4683728184950784|40
 LB|BLOCKED_OR_ERROR|deals|837c7b02-4c95-44b0-bfd4-97e993443685|Abu Dhabi|Brunch: Hakkasan|https://hakkasan.com/stories/abu-dhabi-night-brunch/|522
 LK|BLOCKED_OR_ERROR|deals|866e2926-f22f-4b9a-9877-3cbd2e30aafe|Dubai|Ladies' Night at McGettigan's Factory|https://www.hilton.com/en/hotels/dxbpjhi-hilton-dubai-palm-jumeirah/dining/mcgettigansfactory-thepalm/|403
 LB|BLOCKED_OR_ERROR|deals|87f78776-fa49-4b1e-88b4-3b486c4d16a1|Dubai|Redeemable Pool & Beach Day Pass – Taj Exotica The Palm|https://giftvouchers.tajexoticapalmdubai.com/products/60849/redeemable-pool-beach-day-pass|429
-LK|NO_RESPONSE|deals|88321a49-0d85-4862-b6ee-27821dcad8a2|Dubai|Themed Nights - BBQ Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
-LK|NO_RESPONSE|deals|88332e8f-1ed6-45ba-b7b2-8d0330af732c|Ras Al Khaimah|Tipsy Tempura Night Brunch|https://www.hilton.com/en/hotels/rktmidi-doubletree-resort-and-spa-marjan-island/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|88321a49-0d85-4862-b6ee-27821dcad8a2|Dubai|Themed Nights - BBQ Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
+LK|BLOCKED_OR_ERROR|deals|88332e8f-1ed6-45ba-b7b2-8d0330af732c|Ras Al Khaimah|Tipsy Tempura Night Brunch|https://www.hilton.com/en/hotels/rktmidi-doubletree-resort-and-spa-marjan-island/|403
 LK|BLOCKED_OR_ERROR|deals|89e7cc49-ef71-467b-a427-bde159bee99f|Dubai|Steak and Grape|https://www.radissonhotels.com/en-us/hotels/radisson-dubai-damac-hills/dining/issei-skybar-restaurant|403
-LK|NO_RESPONSE|deals|8a53c6de-bc2a-4acb-ba74-02ee0496a41a|Dubai|Filipino Night|https://www.rotana.com/centrohotels/unitedarabemirates/dubai/centrobarsha/diningout/ctaste|ConnectTimeout
 LB|NO_RESPONSE|deals|8d0dc0a1-e975-42c2-991b-2959a468c0f0|Al Ain|Adventure Pass|https://alainadventure.com/|Error
 LB|NO_RESPONSE|deals|8e484e19-6937-4084-94a2-7e6777894d10|Al Ain|Eco Lodge Private Camp Staycation|https://alainadventure.com/eco-lodges/|Error
 LK|EMPTY_PAGE|deals|9117a1eb-a823-468e-a2d5-20c10129cd7a|Abu Dhabi|Early Bird Offer|https://www.kaibeachsaadiyat.com/?lang=en|9
 LK|NO_RESPONSE|deals|92156f19-f8dc-42fa-b670-f022228e479f|Ajman|Arabic Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
 LK|EMPTY_PAGE|deals|9247677c-9da8-4f7b-b6bb-0f998d914565|Abu Dhabi|Daycation Fridays|https://www.kaibeachsaadiyat.com/kai-offers?lang=en|9
-LB|NO_RESPONSE|deals|98f5b820-f42a-4c1a-bc0d-27065920b3fa|Dubai|International Dinner Buffet at Salt & Pepper|https://rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/albandarrotana/diningout/saltpepperrestaurant|TimeoutError
+LK|BLOCKED_OR_ERROR|deals|94f0c8fa-db9c-49c0-beb3-1a7f635258bd|Abu Dhabi|Ladies' Night at Stars N Bars|https://www.yasmarina.ae/promotions/wednesdays-1882|500
 LK|BLOCKED_OR_ERROR|deals|a012a140-87d1-4905-8aa3-ada770b178b6|Abu Dhabi|Day pass: Grand Hyatt Abu Dhabi|https://www.hyatt.com/grand-hyatt/en-US/auhgh-grand-hyatt-abu-dhabi-hotel-and-residences|403
 LK|BLOCKED_OR_ERROR|deals|a01dafbb-2374-436f-957f-f1d0a969c51c|Abu Dhabi|Day pass: The Abu Dhabi EDITION|https://www.editionhotels.com/abu-dhabi/beach-and-pools/|403
-LK|EMPTY_PAGE|deals|a025ae3b-b2a0-4c8d-8f31-70592a911737|Dubai|Al Qasr Brunch|https://www.jumeirah.com/en/offers/category-offers/dine/jumeirah-al-qasr-arboretum/al-qasr-brunch|0
 LK|BLOCKED_OR_ERROR|deals|a7e8bc1a-f8f8-4e8c-b4ed-23071cc6bf50|Abu Dhabi|L'Italia In Tavola|https://www.fourseasons.com/abudhabi/dining/restaurants/cafe_milano/|403
+LK|EMPTY_PAGE|deals|a83dd95a-2a71-48f9-80a8-4521fd54ade9|Dubai|Ladies Night at Del Mar|https://www.delmardubai.com/whats-on/|0
 LB|BLOCKED_OR_ERROR|deals|b24caa82-7edf-41a8-94d4-471afbaba25d|Dubai|Serpenti Beach Club day pass – weekends|https://www.bulgarihotels.com/en_US/dubai/the-resort/serpenti-beach-club|403
-LK|NO_RESPONSE|deals|b49cb215-d614-4cdc-9a91-c7476457e640|Al Ain|Ladies Fiesta|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/diningout/tradervics|ConnectTimeout
-LK|NO_RESPONSE|deals|b5369ae2-294f-4706-a91b-fecbf1a28414|Dubai|Happy Hour at Benihana|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/amwajrotana/diningout/benihanaseafoodandsushi|ConnectTimeout
-LK|NO_RESPONSE|deals|b5657f6c-27cc-4331-87af-64ae222ca095|Abu Dhabi|Day pass: Conrad Abu Dhabi Etihad Towers|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|ReadTimeout
-LK|NO_RESPONSE|deals|b56638ae-1925-4570-9444-57cda4a8f925|Al Ain|Tiki Thursday at the Terrace|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/diningout/tradervics|ConnectTimeout
+LK|BLOCKED_OR_ERROR|deals|b26ef432-dc3d-4fc3-a270-720ea6756599|Abu Dhabi|Ladies' Night at Bla Bla Bar|https://www.yasmarina.ae/dine/american/bla-bla-bar|500
+LK|BLOCKED_OR_ERROR|deals|b5657f6c-27cc-4331-87af-64ae222ca095|Abu Dhabi|Day pass: Conrad Abu Dhabi Etihad Towers|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining|403
 LK|NO_RESPONSE|deals|b61d0ff7-5e1e-45c7-b4eb-20eb59c4976b|Ajman|Asian Night|https://www.hotelajman.com/restaurants-bars/restaurants/cafe-naseem|ConnectionError
 LK|EMPTY_PAGE|deals|b7b64cd6-4042-47dc-a7de-e0bc79b6aef8|Abu Dhabi|Family Day Pass Offer|https://www.kaibeachsaadiyat.com/?lang=en|9
 LK|BLOCKED_OR_ERROR|deals|bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5|Ras Al Khaimah|Business Lunch at Socials|https://www.socialsrak.com/|403
-LK|NO_RESPONSE|deals|bd7ee7f1-b427-4d57-9bce-91d700a59c40|Dubai|Street Food Night|https://www.rotana.com/centrohotels/unitedarabemirates/dubai/centrobarsha/diningout/ctaste|ConnectTimeout
-LK|NO_RESPONSE|deals|be01a9df-5244-4a2a-891c-df724bb716cc|Dubai|Themed Nights - Seafood Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|be01a9df-5244-4a2a-891c-df724bb716cc|Dubai|Themed Nights - Seafood Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
 LK|BLOCKED_OR_ERROR|deals|c76399d7-4dcd-42ea-8438-6d26bd426296|Dubai|Sky Pool Access|https://www.ihg.com/vignettecollection/hotels/us/en/dubai/dxbma/hoteldetail/dining/dining-nuage|403
 LK|BLOCKED_OR_ERROR|deals|ced6d5fd-7a57-46b0-bd6a-4eb2cddb25b8|Dubai|Brunch on you, stay on us (Friday Brunch + room)|https://www.radissonhotels.com/en-us/hotels/radisson-blu-dubai-waterfront/whats-on|403
-LK|NO_RESPONSE|deals|d0ee4f93-c34f-46fa-963a-3e93d99483e7|Ras Al Khaimah|Seafood Beach BBQ – SmokeBreakers|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort|ConnectTimeout
-LK|NO_RESPONSE|deals|d59b02be-6f95-4395-9f3d-dcbf3194caae|Dubai|Sushi Night at Benihana|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/amwajrotana|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|dac9b0b0-6127-4e49-9715-f68aba90195a|Dubai|Evening Brunch at Luna Sky Bar|https://www.fourseasons.com/dubaijb/dining/brunch/|403
+LK|EMPTY_PAGE|deals|dacc3390-1591-4dc4-883b-add6e18bff02|Abu Dhabi|Day pass: Al Raha Beach Resort & Spa|https://www.danathotels.com/abudhabi/alrahabeach/offers/89|0
 LK|BLOCKED_OR_ERROR|deals|de9ad05a-be0e-4fb4-bec8-9aacbd33e41c|Dubai|Unlimited Pizza and Beer|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/ikandy-ultralounge-experiences/|403
-LK|NO_RESPONSE|deals|dece496a-8a7c-4ec6-a450-c622edd1743c|Dubai|Happy Hour at JB's|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/amwajrotana/diningout/jbsgastropub/booknow|ConnectTimeout
 LB|NO_RESPONSE|deals|df5fc1d0-50de-487e-9a23-f855c73e83ec|Dubai|Hola Chicas|https://canaryclub.com/vibes/|Error
-LK|NO_RESPONSE|deals|e0829801-e509-4876-8d22-46f30a4ed571|Dubai|Themed Nights at Mezzerie|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|ReadTimeout
-LK|EMPTY_PAGE|deals|e3100c42-d78f-408b-973c-ad760aca68bd|Dubai|New Ladies Night|https://www.theblacksheepdubai.com/post/the-black-sheep-british-gastropub-presents-new-ladies-night-in-jlt|329
-LK|NO_RESPONSE|deals|e7abbb6f-5ca5-4d99-9c83-7202ac0cdbbf|Dubai|Themed Nights - Arabian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|e0829801-e509-4876-8d22-46f30a4ed571|Dubai|Themed Nights at Mezzerie|https://www.hilton.com/en/hotels/dxbpdwa-waldorf-astoria-dubai-palm-jumeirah/dining/mezzerie/|403
+LK|BLOCKED_OR_ERROR|deals|e7abbb6f-5ca5-4d99-9c83-7202ac0cdbbf|Dubai|Themed Nights - Arabian Night|https://www.hilton.com/en/hotels/dxbahhi-hilton-dubai-al-habtoor-city/dining/the-market/|403
 LK|BLOCKED_OR_ERROR|deals|e86b76c8-30bd-4853-91a5-39c9c778f58f|Dubai|Journey To The Orient|https://www.ihg.com/vignettecollection/hotels/us/en/dubai/dxbma/hoteldetail/dining/dining-nuage|403
 LK|BLOCKED_OR_ERROR|deals|eab26a9b-56b6-453a-bdb9-22f35f514573|Ras Al Khaimah|Sunday Roast|https://www.radissonhotels.com/en-us/hotels/radisson-resort-marjan-island/whats-on|403
-LK|NO_RESPONSE|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|403
 LK|BLOCKED_OR_ERROR|deals|ee6b18cb-246c-40da-b536-bc322396f657|Dubai|Weekend Lazy Breakfast & Pool Access|https://www.radissonhotels.com/en-us/hotels/park-inn-dubai-motor-city/dining/live-inn-room|403
-LK|NO_RESPONSE|deals|f0ffdefa-be6e-4c55-b1c7-bbb9f527dc04|Abu Dhabi|Ladies' Night at Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|ReadTimeout
-LK|NO_RESPONSE|deals|f21c346d-59ac-42e6-bb85-9c4372ede138|Dubai|Arabic Night|https://www.rotana.com/centrohotels/unitedarabemirates/dubai/centrobarsha/diningout/ctaste|ConnectTimeout
+LK|BLOCKED_OR_ERROR|deals|f0ffdefa-be6e-4c55-b1c7-bbb9f527dc04|Abu Dhabi|Ladies' Night at Ray's Bar|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/rays-bar/|403
 LB|NO_RESPONSE|deals|f2655389-0f40-43b2-bc14-9af02525ce45|Dubai|Cheeky Doubles|https://canaryclub.com/vibes/|Error
 LK|EMPTY_PAGE|deals|f3305766-4d13-4d83-a8b8-4732ec56389c|Abu Dhabi|Day pass: Kai Beach|https://www.kaibeachsaadiyat.com/|9
-LK|NO_RESPONSE|deals|f422d2f5-c33c-41fa-a01c-e293fda763cd|Dubai|3 Hours, One Price – AED 150|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/jumeirarotana|ConnectTimeout
-LK|NO_RESPONSE|deals|f6ee9a90-d259-4e18-b7a1-aa1d3e8617ac|Ras Al Khaimah|Delicious Sunday Roast|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/diningout/basilicomediterraneanrestaurant|ConnectTimeout
-LK|NO_RESPONSE|deals|f9b6c5ce-33ba-4c93-ab9b-5f9f92bfe26b|Ras Al Khaimah|Karma Session – Live Grill & Live Sushi|https://www.hilton.com/en/hotels/rktmahx-hampton-marjan-island/dining/|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|f9b6c5ce-33ba-4c93-ab9b-5f9f92bfe26b|Ras Al Khaimah|Karma Session – Live Grill & Live Sushi|https://www.hilton.com/en/hotels/rktmahx-hampton-marjan-island/dining/|403
 LK|BLOCKED_OR_ERROR|deals|fc21a8a0-ad09-4ceb-9389-31bd5f4e99ee|Abu Dhabi|Surf and Turf Night: Sofra bld|https://www.shangri-la.com/abudhabi/shangrila/offer-detail/dining/theme-nights-at-sofra/|403
-LK|NO_RESPONSE|deals|fcd9c776-94d0-4bb0-a289-bb2694a4feb7|Dubai|Family Beach Getaway – A Full Day by the Sea|https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/dubai/jumeirarotana|ConnectTimeout
 LK|BLOCKED_OR_ERROR|deals|fe8e3153-3d6c-47bc-81a9-a7a2ca1150d6|Dubai|Night Brunch|https://www.shangri-la.com/dubai/shangrila/offer-detail/dining/experience-shang-palace/|403
-LK|NO_RESPONSE|deals|feb53f4e-2096-4bd8-a648-35b020c8aa0f|Dubai|Pool & Beach Day Pass – Hilton Dubai Jumeirah|https://www.hilton.com/en/hotels/dxbjbhi-hilton-dubai-jumeirah/dining/wavebreaker|ReadTimeout
+LK|BLOCKED_OR_ERROR|deals|feb53f4e-2096-4bd8-a648-35b020c8aa0f|Dubai|Pool & Beach Day Pass – Hilton Dubai Jumeirah|https://www.hilton.com/en/hotels/dxbjbhi-hilton-dubai-jumeirah/dining/wavebreaker|403
 LK|BLOCKED_OR_ERROR|deals|ff8865df-379f-4c26-b6b6-db41135ae045|Abu Dhabi|Day pass: Hilton Abu Dhabi Yas Island|https://www.hilton.com/en/hotels/auhyihi-hilton-abu-dhabi-yas-island/things-to-do/|403
 LB|NO_RESPONSE|places|00094ba9-3913-4671-8c6e-f189b9680b83|Fujairah|Al Bidya Mosque|https://tourism.fujairah.ae/destinations/al-bidya-mosque|Error
 LK|BLOCKED_OR_ERROR|places|025ebe0a-f446-4c70-9b48-b6cda9281ee0|Dubai|Dubai Ice Rink|https://www.dubaiicerink.com/|403
+LK|BLOCKED_OR_ERROR|places|06fa39b5-52e4-4541-9cf1-8cf599a41ba5|Sharjah|Wadi Al Helo|https://www.visitsharjah.com/en/activities/nature/wadi-al-helo/|500
 LK|EMPTY_PAGE|places|09078754-a3b7-45d4-a962-8061acc41901|Dubai|Twiggy by La Cantine|https://twiggy.ae/|0 (browser)
 LK|BLOCKED_OR_ERROR|places|0a49d92d-314a-4fd8-a60d-e9fa8f6d59cc|Dubai|Palm West Beach|https://www.visitdubai.com/en/places-to-visit/palm-west-beach|403
+LK|BLOCKED_OR_ERROR|places|10411df7-fe38-40e4-8e86-9dd7218d6d84|Sharjah|Al Dhaid Fort|https://www.visitsharjah.com/activities/heritage/al-dhaid-fort/|500
+LK|BLOCKED_OR_ERROR|places|10830757-a6bb-46f9-bbac-b5d1c47a5256|Sharjah|Khor Kalba Fort|https://www.visitsharjah.com/activities/heritage/khor-kalba-fort/|500
 LB|NO_RESPONSE|places|109cdc74-cc89-4a7e-b2b9-97cfbebfa162|Fujairah|Ain Al Madhab Gardens|https://tourism.fujairah.ae/destinations/parks|Error
+LK|BLOCKED_OR_ERROR|places|11bccd7b-96fe-4315-870c-968c57f6b8d3|Sharjah|Dr. Sultan Al-Qasimi Centre|https://www.visitsharjah.com/activities/culture/dr-sultan-al-qasimi-centre/|500
 LK|BLOCKED_OR_ERROR|places|125d8b6c-948a-46c8-ad12-9ac87a6ecf98|Dubai|Al Qudra Lakes|https://www.visitdubai.com/en/places-to-visit/al-qudra-lakes|403
 LK|BLOCKED_OR_ERROR|places|13631161-9f0b-489e-b0a3-d6c716b86344|Dubai|Wild Wadi Waterpark|https://www.wildwadi.com/en|403
+LK|BLOCKED_OR_ERROR|places|13926295-4195-4a7d-8013-e6f69d120bcf|Sharjah|XQuarry Off-Road Adventure Park|https://www.visitsharjah.com/activities/sports/xquarry-off-road-adventure-park/|500
 LK|BLOCKED_OR_ERROR|places|183a94fa-18a3-4430-9979-5e97142e9e22|Dubai|Kite Beach|https://www.visitdubai.com/en/places-to-visit/kite-beach|403
 LB|NO_RESPONSE|places|1a86b159-8505-4a74-b051-4ed9bb88a63b|Fujairah|Fujairah Fort|https://tourism.fujairah.ae/destinations/fujairah-fort|Error
+LK|BLOCKED_OR_ERROR|places|1ab895f3-578a-41a6-bba0-11799b1954b6|Sharjah|The Flying Saucer|https://www.visitsharjah.com/activities/arts/the-flying-saucer/|500
 LK|NO_RESPONSE|places|1b4873ac-c1a4-467a-9862-f87003301ced|Abu Dhabi|Reem Central Park|https://www.reemcentralpark.com/|ConnectTimeout
 LB|NO_RESPONSE|places|1b69373d-beb0-41c2-bd1f-8c74cd5a877b|Fujairah|Masafi Friday Market|https://tourism.fujairah.ae/destinations/souq-al-juma|Error
 LB|NO_RESPONSE|places|1deb9a6f-5119-4edf-bc18-3699a545cea6|Dubai|Bla Bla Dubai|https://www.blabladubai.com/|Error
 LK|EMPTY_PAGE|places|23c73ebe-f4af-42e2-a8c9-72edea907191|Dubai|IMG Worlds of Adventure|https://www.imgworlds.com/|0
 LK|EMPTY_PAGE|places|27516dcc-eb40-4083-93ea-825f78003ead|Al Ain|Emirates Bio Farm|https://www.emiratesbiofarm.com/|73
+LK|BLOCKED_OR_ERROR|places|28a13823-c777-4856-b331-c57e90f538e9|Sharjah|Big Red|https://www.visitsharjah.com/activities/sports/big-red/|500
+LK|BLOCKED_OR_ERROR|places|28e5cd44-e95e-40e6-ad28-d42637a87d92|Sharjah|Al Heera Beach|https://www.visitsharjah.com/activities/beaches/al-heera-beach/|500
 LK|BLOCKED_OR_ERROR|places|2a978417-20e9-4d38-9b3c-3db5ab0de44f|Dubai|Coins Museum|https://www.visitdubai.com/en/places-to-visit/coins-museum|403
+LK|BLOCKED_OR_ERROR|places|2e0964f3-fec8-4f98-9077-5e34ed6d0954|Sharjah|Al Rabi Tower and Hiking Trail|https://www.visitsharjah.com/en/activities/heritage/al-rabi-tower/|500
+LB|BLOCKED_OR_ERROR|places|312b1add-e8e3-4120-b977-2e498cd1f706|Al Ain|Al Ain Museum|https://www.alainmuseum.ae/en|403
 LK|BLOCKED_OR_ERROR|places|35bae0be-d310-4202-a375-3c16f3ef1244|Dubai|Al Qudra Cycle Track|https://www.visitdubai.com/en/places-to-visit/al-qudra-cycling-track|403
+LK|BLOCKED_OR_ERROR|places|36de4b7e-8ae2-4208-8178-9dc9a1198a59|Sharjah|Al Adwani Tower|https://www.visitsharjah.com/activities/heritage/al-adwani-tower/|500
 LK|BLOCKED_OR_ERROR|places|375fbfce-ebd0-4bf1-93fb-c7c790883122|Dubai|Gold Souk|https://www.visitdubai.com/en/places-to-visit/the-gold-souk|403
+LK|BLOCKED_OR_ERROR|places|38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc|Sharjah|Al Montazah Parks|https://www.visitsharjah.com/en/activities/theme-and-water-parks/al-montazah-parks/|500
+LK|BLOCKED_OR_ERROR|places|3948ce64-f089-48ec-b93c-961fa5952455|Sharjah|Al Hamriyah Beach|https://www.visitsharjah.com/activities/beaches/al-hamriyah-beach/|500
 LK|BLOCKED_OR_ERROR|places|396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a|Dubai|Souk Madinat Jumeirah|https://www.visitdubai.com/en/places-to-visit/souk-madinat|403
+LK|BLOCKED_OR_ERROR|places|3a6d2fe7-38a3-4f56-9d2a-e746da3535ed|Sharjah|Souk Sharq|https://www.visitsharjah.com/activities/shopping/souk-sharq/|500
+LK|BLOCKED_OR_ERROR|places|3d0185e6-3a31-4546-afc0-2d1574d9a8db|Sharjah|Shajar|https://www.visitsharjah.com/activities/nature-and-wildlife/shajar/|500
+LK|BLOCKED_OR_ERROR|places|40d72064-a0af-4837-b7ad-87e8bb867ca6|Sharjah|Jebel Faya (Faya Palaeolandscape)|https://www.visitsharjah.com/activities/heritage/jebel-faya/|500
 LK|EMPTY_PAGE|places|419b1b74-bcd1-4495-a691-fdfe081c1848|Abu Dhabi|Souk Qaryat Al Beri|https://www.soukqaryatalberi.com/|117
+LK|BLOCKED_OR_ERROR|places|41a58f4e-dac0-4ae9-8611-add701c9a118|Sharjah|Dibba Al Hisn Beach|https://www.visitsharjah.com/regions/east-coast/dibba-al-hisn/|500
 LB|NO_RESPONSE|places|423f893a-426f-45fa-9589-bbc5f3c8be21|Umm Al Quwain|Umm Al Quwain Mangrove Beach|https://visituaq.ae/|TimeoutError
 LB|BLOCKED_OR_ERROR|places|440018e3-39f3-4a10-833b-b163332cd093|Abu Dhabi|Pixoul Gaming|https://pixoulgaming.com/|503
+LK|BLOCKED_OR_ERROR|places|44b70416-be5f-4650-a37e-72f52a400568|Sharjah|Madar|https://www.visitsharjah.com/activities/family/al-jada/|500
 LK|BLOCKED_OR_ERROR|places|46b5f442-c366-4bc2-9bfd-fa431301859e|Dubai|Safa Park|https://www.visitdubai.com/en/places-to-visit/safa-park|403
+LK|BLOCKED_OR_ERROR|places|46f389a7-1ca9-4df4-9045-f3229723e998|Sharjah|Sky Adventures|https://www.visitsharjah.com/activities/adventure/sky-adventures/|500
+LK|NO_RESPONSE|places|47a65c95-2066-43bf-b386-87e37f40ae26|Dubai|RollDXB|https://www.rolldxb.com/|ConnectTimeout
 LK|BLOCKED_OR_ERROR|places|490a6521-082a-4914-a07e-50bece34890f|Dubai|Hatta Dam|https://www.visitdubai.com/en/hatta|403
-LK|NO_RESPONSE|places|4e72a832-7977-4ac5-bf22-c2d352033660|Abu Dhabi|Etihad Towers Observation Deck|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/observation-deck-at-300/|ReadTimeout
+LK|BLOCKED_OR_ERROR|places|4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8|Sharjah|Al Hefaiyah Mountain Conservation Centre|https://www.visitsharjah.com/en/activities/nature-and-wildlife/al-hefaiyah-mountain-conservation-centre/|500
+LK|BLOCKED_OR_ERROR|places|4e72a832-7977-4ac5-bf22-c2d352033660|Abu Dhabi|Etihad Towers Observation Deck|https://www.hilton.com/en/hotels/auhetci-conrad-abu-dhabi-etihad-towers/dining/observation-deck-at-300/|403
+LK|BLOCKED_OR_ERROR|places|4efb4f2f-5c2e-4d95-b76b-f78d1d815f26|Sharjah|Khorfakkan Beach|https://www.visitsharjah.com/activities/beaches/khorfakkan-beach/|500
+LK|BLOCKED_OR_ERROR|places|4f238160-ee73-48e1-904e-01fc63761756|Sharjah|Diving in Khorfakkan|https://www.visitsharjah.com/activities/sports/diving-in-khorfakkan/|500
 LK|NO_RESPONSE|places|55dd86da-2fb2-48b7-9141-b63e35145d8f|Dubai|Ski Dubai|https://www.skidxb.com/|ReadTimeout
 LK|BLOCKED_OR_ERROR|places|583aa87f-98d3-447b-b5f2-cb738796bbe6|Dubai|Sunset Beach|https://www.visitdubai.com/en/places-to-visit/sunset-beach|403
 LK|BLOCKED_OR_ERROR|places|58999e62-eda0-41cb-9903-216f41cdec90|Abu Dhabi|Louvre Abu Dhabi|https://www.louvreabudhabi.ae|403
 LK|EMPTY_PAGE|places|5ab4df62-dafc-48f9-9f61-7ed6a30e7387|Dubai|The Workshop|https://www.theworkshopdubai.com/|110
+LK|BLOCKED_OR_ERROR|places|5ae329a6-c957-47b8-82c4-65b52327095c|Sharjah|Islamic Botanical Garden|https://www.visitsharjah.com/activities/nature-and-wildlife/islamic-botanical-garden/|500
 LK|BLOCKED_OR_ERROR|places|5c569953-230f-439e-8067-da075b712612|Dubai|DEWA Sustainability and Innovation Centre|https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2022/12/visitors-to-innovation-centre-at-mohammed-bin-rashid-al-maktoum-solar-park-can-explor|403
 LK|BLOCKED_OR_ERROR|places|5f2d6e2a-7c0f-43a8-993b-2f3aecc25ee6|Dubai|Roofline by DIFC|https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar/roofline-difc|403
 LK|BLOCKED_OR_ERROR|places|61b89c3a-2991-43b9-9d39-494e3ae63dd2|Dubai|The Green Planet|https://www.thegreenplanetdubai.com/en|403
+LK|BLOCKED_OR_ERROR|places|635ec3c5-cb6e-4e2f-8713-8caebc18ffc9|Sharjah|Aljada|https://www.visitsharjah.com/regions/sharjah-city/al-jada/|500
+LK|BLOCKED_OR_ERROR|places|63b091bf-a241-4fbf-a9df-11ce9ce7bc0e|Sharjah|Al Rafisah Dam|https://www.visitsharjah.com/al-rafisah-dam/|500
+LK|BLOCKED_OR_ERROR|places|6462cdad-9a0f-4b47-ac63-b8cf8f4d3926|Sharjah|Arabia's Wildlife Centre|https://www.visitsharjah.com/activities/nature-and-wildlife/arabias-wildlife-centre/|500
+LK|BLOCKED_OR_ERROR|places|64a7dfc3-7295-4325-95f9-02a4d049063f|Sharjah|Kalba Hanging Gardens|https://www.visitsharjah.com/en/activities/family/hanging-gardens-in-kalba/|500
 LK|BLOCKED_OR_ERROR|places|64ffb5fb-1bfd-4401-8362-f7498e5f8dd5|Dubai|Al Mamzar Beach Park|https://www.visitdubai.com/en/places-to-visit/al-mamzar-beach-park|403
 LK|BLOCKED_OR_ERROR|places|674feaa1-a560-4b3d-ad1f-75d15845500f|Abu Dhabi|Sheikha Fatima Park|https://www.sheikhafatimapark.com/en/|403
 LK|BLOCKED_OR_ERROR|places|6855bc3e-7b66-4e10-83a1-bc7fe213d30f|Dubai|Lake of Expo|https://www.visitdubai.com/en/places-to-visit/lake-of-expo|403
+LK|BLOCKED_OR_ERROR|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|https://www.visitsharjah.com/activities/nature-and-wildlife/al-qurm-protected-area/|500
 LK|BLOCKED_OR_ERROR|places|6b48008c-f0a7-43ac-896f-fe5136ee0d45|Abu Dhabi|Al Masar Garden|https://zayednationalmuseum.ae/en|403
+LK|BLOCKED_OR_ERROR|places|6cbc99d5-6655-431b-9376-124826d5528e|Sharjah|Kalba Corniche|https://www.visitsharjah.com/activities/nature-and-wildlife/kalba-corniche-park/|500
 LK|BLOCKED_OR_ERROR|places|6e702850-4de0-4f5a-ab81-1969c2772b20|Dubai|Riverland Dubai|https://www.riverlanddubai.com/|403
-LB|BLOCKED_OR_ERROR|places|6e9f2d5e-ca23-4335-8d2d-561558b8130d|Dubai|ZETA Seventy Seven|https://www.addresshotels.com/en/restaurant/address-beach-resort/zeta-seventy-seven/|403
 LB|NO_RESPONSE|places|6f902435-3e5d-4862-96ab-68cf5e5b2028|Fujairah|Fujairah Museum|https://tourism.fujairah.ae/destinations/fujairah-museum|Error
 LB|NO_RESPONSE|places|74af1429-501a-4f73-af65-0497c55c6df7|Abu Dhabi|Abu Dhabi Pottery|https://www.abudhabipottery.com|Error
-LB|BLOCKED_OR_ERROR|places|78299e3b-ef73-4b65-8b02-9f191a0acd30|Dubai|Sheikh Mohammed Centre for Cultural Understanding|https://www.cultures.ae/|403
+LK|BLOCKED_OR_ERROR|places|7616215a-5a76-4a4e-b44f-8dad4d63fa0b|Sharjah|Sira Khorfakkan (Shark Island)|https://www.visitsharjah.com/en/activities/nature/shark-island/|500
+LK|BLOCKED_OR_ERROR|places|778d6fd6-0fb8-4ade-aac2-909a369241d4|Sharjah|Central Souk (Blue Souk)|https://www.visitsharjah.com/en/activities/shopping/central-souk-blue-souk/|500
+LK|BLOCKED_OR_ERROR|places|78299e3b-ef73-4b65-8b02-9f191a0acd30|Dubai|Sheikh Mohammed Centre for Cultural Understanding|https://www.cultures.ae/|403
+LK|BLOCKED_OR_ERROR|places|791ff1ca-cf2e-4aec-b015-a2710a84fc9a|Sharjah|Khor Kalba Mangrove Centre|https://www.visitsharjah.com/en/activities/nature-and-wildlife/khor-kalba-mangrove-centre/|500
 LK|BLOCKED_OR_ERROR|places|799e8577-5e2c-4ad6-bc4a-7cc6519efbd4|Dubai|The View at The Palm|https://www.theviewpalm.ae/en|403
 LK|BLOCKED_OR_ERROR|places|7a440c9c-e137-4d48-ba07-d7fdbecda613|Dubai|Al Fahidi Fort Museum|https://www.visitdubai.com/en/places-to-visit/al-fahidi-fort|403
 LK|BLOCKED_OR_ERROR|places|7d276953-3e82-49d9-aa8f-5a0747eba1bc|Dubai|Spice Souk|https://www.visitdubai.com/en/places-to-visit/the-spice-souk|403
-LB|BLOCKED_OR_ERROR|places|7fe471b2-5061-4dcc-99e0-67dd0c350fab|Dubai|Premium Red Dunes Safari with Camel Ride & Buffet Dinner|https://dubai.platinumlist.net/event-tickets/premium-evening-red-dunes-desert-safari-with-bbq-at-al-khayma-camp|waiting room
+LK|BLOCKED_OR_ERROR|places|7f2dd42e-56c0-4bc3-a7ec-0286b4b394df|Sharjah|Shees Village|https://www.visitsharjah.com/activities/nature-and-wildlife/shees-village/|500
 LK|NO_RESPONSE|places|803e077f-381c-41c7-ac44-72872369fa8c|Abu Dhabi|Snow Abu Dhabi|https://www.skidxb.com/en-ae/snow-abu-dhabi|ReadTimeout
 LK|BLOCKED_OR_ERROR|places|806bae58-0da8-45c8-b6bc-68e1ab847d91|Abu Dhabi|Kayaking at Louvre Abu Dhabi|https://www.louvreabudhabi.ae|403
+LK|BLOCKED_OR_ERROR|places|8076d70f-9387-4c4f-8c8b-bf9dd0f1c019|Sharjah|Sharjah Public Library|https://www.visitsharjah.com/activities/culture/sharjah-public-library/|500
+LK|BLOCKED_OR_ERROR|places|82e1126d-b48b-457c-abe2-719028131c41|Sharjah|Wadi Shees Nature Trail|https://www.visitsharjah.com/activities/hiking-trails/wadi-shees-nature-trail/|500
 LK|EMPTY_PAGE|places|853a9d25-e88e-4484-b491-db7bfc5473b9|Dubai|Etihad Museum|https://etihadmuseum.dubaiculture.gov.ae/en/PlanYourVisit/Pages/default.aspx|0 (browser)
+LK|BLOCKED_OR_ERROR|places|854b43dc-4779-4b74-b3bc-a8ffae3da5e6|Sharjah|Al Khor Kayak (Al Rafisah Dam)|https://www.visitsharjah.com/al-rafisah-dam/experiences/al-khor-kayak/|500
 LK|EMPTY_PAGE|places|89820ec8-624f-404c-9b70-183085f32aa5|Sharjah|House of Wisdom|https://www.how.ae/|268
 LK|BLOCKED_OR_ERROR|places|8a46d8f0-4864-49e1-a706-a21dc9c87b11|Dubai|The Dubai Balloon|https://www.visitdubai.com/en/places-to-visit/the-dubai-balloon|403
 LB|NO_RESPONSE|places|8f9d6d1c-82fb-434e-8665-291eefc4bec3|Al Ain|Al Ain Adventure|https://alainadventure.com/|Error
+LK|BLOCKED_OR_ERROR|places|90f428d3-0ae2-4a0f-9a9a-974906ed19bb|Sharjah|Pearls Kingdom|https://www.visitsharjah.com/activities/family/pearls-kingdom/|500
 LK|BLOCKED_OR_ERROR|places|960a8f9a-ee13-47c3-adea-eefc99baab78|Abu Dhabi|Zayed National Museum|https://zayednationalmuseum.ae|403
+LK|BLOCKED_OR_ERROR|places|97c7a335-709d-4f01-88ff-365f71a73391|Sharjah|Al Suhub Rest House|https://www.visitsharjah.com/activities/nature/al-suhub-rest-house/|500
+LK|BLOCKED_OR_ERROR|places|a2a9a612-23c7-4746-937d-07f60c86e143|Sharjah|Souq Al Jubail|https://www.visitsharjah.com/activities/shopping/souq-al-jubail/|500
 LK|EMPTY_PAGE|places|a2e16499-76f5-4588-b3a9-fe6871204a24|Dubai|Splash 'n' Party|https://www.splashnparty.ae/|202
 LB|NO_RESPONSE|places|a3762159-c158-4d2b-a17c-490bff079547|Fujairah|Sheikh Zayed Mosque Fujairah|https://tourism.fujairah.ae/destinations/sheikh-zayed-mosque|Error
+LK|BLOCKED_OR_ERROR|places|a3fe492a-0545-4953-8644-1cec4b928dbc|Sharjah|Al Noor Mosque|https://www.visitsharjah.com/activities/culture/al-noor-mosque/|500
+LK|BLOCKED_OR_ERROR|places|a5261d9b-0b12-48cf-9085-15dea6660e89|Sharjah|Fossil Rock|https://www.visitsharjah.com/activities/nature-and-wildlife/fossil-rock/|500
 LK|BLOCKED_OR_ERROR|places|a537fdbd-89b6-48e3-9911-0bc83c41fc5b|Dubai|Zabeel Park|https://www.visitdubai.com/en/places-to-visit/zabeel-park|403
+LK|BLOCKED_OR_ERROR|places|a7757508-8b2d-4a96-a267-60ce7710bec2|Sharjah|Souq Sharia't Al Dhaid|https://www.visitsharjah.com/activities/shopping/souq-sharia-t-al-dhaid/|500
 LK|BLOCKED_OR_ERROR|places|a8186e03-32c5-4829-8d4e-f56e1a8544f9|Dubai|Creek Park|https://www.visitdubai.com/en/places-to-visit/creek-park|403
-LK|NO_MATCH|places|a84abb36-855c-4c44-82f3-b479742db7d6|Dubai|Dubai Frame|https://www.dubaiframe.ae/|title words ['frame'] venue words [] not on page
-LK|EMPTY_PAGE|places|aa4b050c-3877-4f8c-abdc-84095aac8b78|Dubai|Burj Khalifa: At the Top|https://www.burjkhalifa.ae/en/|180 (browser)
+LB|BLOCKED_OR_ERROR|places|aa4b050c-3877-4f8c-abdc-84095aac8b78|Dubai|Burj Khalifa: At the Top|https://www.burjkhalifa.ae/en/|403
+LK|BLOCKED_OR_ERROR|places|ad82cf62-be40-4b97-89aa-686e023ffc7a|Sharjah|Al Luluyah Beach|https://www.visitsharjah.com/activities/beaches/al-luluyah-beach/|500
+LK|BLOCKED_OR_ERROR|places|add7eabc-7419-4271-9c48-845bdb14d236|Sharjah|Fili Heritage Souq|https://www.visitsharjah.com/activities/heritage/fili-heritage-souq/|500
 LB|NO_RESPONSE|places|ae2d12fb-82ba-4dff-9a87-2ae55f0400b7|Ajman|Ajman Museum|https://www.ajman.ae/en/node/332|TimeoutError
 LK|BLOCKED_OR_ERROR|places|af6a20cd-bb08-432f-ae0e-9ade4bc49454|Dubai|Abra Creek Crossing|https://www.visitdubai.com/en/places-to-visit/abra-creek-crossing|403
 LK|BLOCKED_OR_ERROR|places|b237a4b4-a601-4275-a66b-17e24414211d|Dubai|Love Lake|https://www.visitdubai.com/en/places-to-visit/love-lake-dubai|403
@@ -259,12 +253,18 @@ LB|NO_RESPONSE|places|b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f|Fujairah|Fujairah Adv
 LB|NO_RESPONSE|places|b3023289-6f64-4bac-9369-524d77c55a27|Fujairah|Al Aqah Beach|https://tourism.fujairah.ae/destinations/al-aqah-beach|Error
 LK|BLOCKED_OR_ERROR|places|b3a6f04a-1267-4187-8401-00002a662170|Dubai|Al Fahidi Historical Neighbourhood|https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood|403
 LB|NO_RESPONSE|places|b44d2556-f995-4188-8b41-d6475f56ac85|Fujairah|Fujairah Heritage Village|https://tourism.fujairah.ae/destinations/heritage-village-museum|Error
+LK|BLOCKED_OR_ERROR|places|b5b65fe1-65e2-49fe-af56-f0abe095650e|Sharjah|Al Hefaiyah Lake|https://www.visitsharjah.com/activities/family/al-hefaiyah-lake/|500
 LK|BLOCKED_OR_ERROR|places|b6192241-8cd4-48dd-ab9b-727e280fa61d|Dubai|Sky Views Dubai|https://www.skyviewsdubai.com/|403
 LB|BLOCKED_OR_ERROR|places|b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839|Dubai|The Courtyard Playhouse|https://www.courtyardplayhouse.com/|403
+LK|BLOCKED_OR_ERROR|places|b8ef7e38-85e6-466a-ac19-0bb4e01591e8|Sharjah|Children's Farm (Sharjah Desert Park)|https://www.visitsharjah.com/activities/family/children-s-farm/|500
 LK|NO_RESPONSE|places|ba49757a-ecfb-4b75-b120-dfcc79c88d24|Dubai|Snow Cinema at Ski Dubai|https://www.skidxb.com/en/snow-cinema|ReadTimeout
 LK|NO_RESPONSE|places|bc8c32c4-44c9-47d1-93d3-bd60426063d6|Dubai|iFLY Dubai|https://www.iflyme.com/|ReadTimeout
+LK|BLOCKED_OR_ERROR|places|bd4b1ae8-7916-4e1c-9164-5332e8cc60ee|Sharjah|Al Qasba|https://www.visitsharjah.com/regions/sharjah-city/al-qasba/|500
 LK|BLOCKED_OR_ERROR|places|bf7895a8-ffb1-4f60-b678-dc83f52ff5bf|Dubai|Dubai Polo & Equestrian Club|https://www.poloclubdubai.com/|403
 LB|NO_RESPONSE|places|c12d510f-db70-4e8e-9ea4-0b1da3bfefd2|Fujairah|Snoopy Island|https://sandybeach.ae/|Error
+LK|EMPTY_PAGE|places|c66cf6fd-4904-43fe-8663-ad059b22b591|Al Ain|Sci Fi Land Al Ain|https://www.scifihub.ae/|164
+LK|BLOCKED_OR_ERROR|places|c8807f89-e9b5-4673-a128-587c2691a43f|Sharjah|Al Dhaid Wildlife Museum|https://www.visitsharjah.com/activities/nature-and-wildlife/al-dhaid-wildlife-museum/|500
+LB|BLOCKED_OR_ERROR|places|c9c61846-029b-40d4-90b4-b67a79ff9046|Abu Dhabi|Guggenheim Abu Dhabi|https://guggenheimabudhabi.ae|403
 LK|BLOCKED_OR_ERROR|places|cc900674-70b0-471f-a795-16487ce64709|Sharjah|Sharjah Safari|https://www.sharjahsafari.ae/|403
 LK|NO_RESPONSE|places|cd8d82ab-2a05-432b-9ad9-8ceb32d0e21f|Abu Dhabi|The Founder's Memorial|https://www.thefoundersmemorial.ae/en/visitors-guide|ConnectTimeout
 LK|BLOCKED_OR_ERROR|places|cdc7e56e-357d-4969-9a77-cc9466ffc1a2|Dubai|Al Barsha Pond Park|https://www.visitdubai.com/en/places-to-visit/al-barsha-pond-park|403
@@ -272,283 +272,342 @@ LK|BLOCKED_OR_ERROR|places|cf59e64c-f665-4f90-9885-2dfc466159a5|Dubai|MOTIONGATE
 LK|NO_RESPONSE|places|cfc63a0e-28a8-46f9-b61c-373349c7fa2c|Dubai|Real Madrid World|https://www.realmadridworld.ae/|ConnectionError
 LK|NO_RESPONSE|places|d1014fc1-12fc-4f5b-96bb-6820697ce23d|Dubai|Kefi Books, Board Games & Coffee|https://www.kefi.ae|ConnectionError
 LK|BLOCKED_OR_ERROR|places|d1192884-64d2-485c-bfe0-3dda198924b6|Dubai|Ras Al Khor Wildlife Sanctuary|https://www.visitdubai.com/en/places-to-visit/ras-al-khor-wildlife-sanctuary|403
+LB|BLOCKED_OR_ERROR|places|d12f3807-4bdb-4299-9fcf-0bebdcb2da8f|Sharjah|Orange Wheels Al Mamsha|https://orangewheels.com/|403
+LK|BLOCKED_OR_ERROR|places|d1bced8f-248d-466e-b3d8-b5e34fff91ac|Sharjah|Maraya Art Centre|https://www.visitsharjah.com/activities/arts/maraya-arts-centre/|500
+LK|BLOCKED_OR_ERROR|places|d2ea6b67-1ef1-4aa8-997b-a20fa7078962|Sharjah|Shees Heritage Museum and Library|https://www.visitsharjah.com/activities/heritage/shees-heritage-museum-and-library/|500
+LK|BLOCKED_OR_ERROR|places|d3fd47bd-bc6e-4816-a12f-e6deb4b45adf|Sharjah|Natural History & Botanical Museum|https://www.visitsharjah.com/activities/family/natural-history-botanical-museum/|500
+LK|BLOCKED_OR_ERROR|places|d41489f0-7a56-4dfc-b77f-844977b4637d|Sharjah|Bait Al Serkal and Bait Obaid Al Shamsi|https://www.visitsharjah.com/activities/arts/bait-al-serkal-and-bait-obaid-al-shamsi/|500
+LK|BLOCKED_OR_ERROR|places|d578dd42-e18a-41e7-b5e2-6718e81003dd|Sharjah|Kalba Ice Factory|https://www.visitsharjah.com/activities/arts/kalba-ice-factory/|500
 LK|EMPTY_PAGE|places|d857f915-42e2-46c3-b375-58dad45954a4|Abu Dhabi|Adventure Zone|https://adventurezone.ae/booking/product-category/the-dalma-mall/|138 (browser)
 LK|BLOCKED_OR_ERROR|places|d9fbd787-00f6-4583-877c-dbd3f21d30e4|Dubai|The World Islands|https://www.visitdubai.com/en/places-to-visit/the-world-islands|403
+LK|BLOCKED_OR_ERROR|places|db06e53c-d1b8-4219-987a-9d4f8232b585|Sharjah|Kalba Bird of Prey Centre|https://www.visitsharjah.com/activities/nature-and-wildlife/kalba-birds-of-prey-centre/|500
 LK|BLOCKED_OR_ERROR|places|dc3730bc-05e3-41fa-963b-2e0841331fa7|Dubai|Global Village|https://www.globalvillage.ae/|403
-LK|NO_MATCH|places|dd164f53-99a8-4110-a02d-b8223dd5b9f5|Abu Dhabi|Funworks|https://funworks.ae|title words ['funworks'] venue words [] not on page (browser)
 LK|BLOCKED_OR_ERROR|places|de1043d3-3289-427a-ba82-320a33ca7749|Abu Dhabi|Natural History Museum Abu Dhabi|https://www.nhmad.ae/en/visit-us|403
 LK|NO_RESPONSE|places|df83436b-c3ca-4952-a105-75f2ca95579d|Dubai|Souk Al Bahar|https://www.soukalbahar.ae/|ConnectTimeout
+LK|BLOCKED_OR_ERROR|places|e10437ec-7d18-4ab5-9eae-abf201b41e2b|Sharjah|Al Madam Buried Village|https://www.visitsharjah.com/activities/adventure/al-madam-buried-village/|500
 LK|EMPTY_PAGE|places|e120652b-48f9-450f-852e-6402f538c80e|Dubai|Kyma Beach|https://kymabeach.com/|89 (browser)
-LK|NO_MATCH|places|e3557f26-9555-4308-8e86-d268b1b0f68f|Umm Al Quwain|Stray Dogs Center UAQ|https://www.straydogscenteruae.com/|title words ['stray', 'dogs', 'center', 'uaq'] venue words [] not on page
+LK|BLOCKED_OR_ERROR|places|e1afdfe2-d2bf-485f-bf36-2cd0258f7379|Sharjah|Holy Quran Academy|https://www.visitsharjah.com/activities/culture/holy-quran-academy/|500
 LB|BLOCKED_OR_ERROR|places|e4c3816a-f278-4aad-915c-a5bb0ff762b7|Abu Dhabi|Orange Wheels|https://orangewheels.com/en/contact|403
+LK|BLOCKED_OR_ERROR|places|e69e086a-c09c-481c-894f-afaa54458897|Sharjah|Wasit Nature Reserve|https://www.visitsharjah.com/activities/nature-and-wildlife/wasit-nature-reserve/|500
 LK|BLOCKED_OR_ERROR|places|e7830f2b-65d3-482f-b7cc-062f90da3c4f|Dubai|Dubai Aquarium & Underwater Zoo|https://www.thedubaiaquarium.com/|403
+LK|BLOCKED_OR_ERROR|places|e80c2ed8-63bd-4fde-9c4b-c11a426cd115|Sharjah|Al Khan Beach|https://www.visitsharjah.com/activities/beaches/al-khan-beach/|500
 LK|NO_RESPONSE|places|e8554278-d060-48ef-bad8-49d5188f02b9|Dubai|Mohammed Bin Rashid Library|https://www.mbrl.ae/|ConnectTimeout
 LK|EMPTY_PAGE|places|e997c10b-a09f-484a-81b7-06d788af6014|Abu Dhabi|Jubail Mangrove Park|https://www.jubailmangrovepark.ae/|100
+LK|BLOCKED_OR_ERROR|places|edfc80ac-3063-4978-b09f-6d968407548e|Sharjah|The Island of Legends|https://www.visitsharjah.com/activities/family/the-island-of-legends/|500
+LK|BLOCKED_OR_ERROR|places|efe471cb-e423-4700-9e8a-ca35241c09fd|Sharjah|Fili Petting Farm|https://www.visitsharjah.com/activities/nature-and-wildlife/fili-petting-farm/|500
+LK|BLOCKED_OR_ERROR|places|f1978601-3881-4d3d-8beb-1e6d17985209|Sharjah|Sharjah Mosque|https://www.visitsharjah.com/activities/culture/sharjah-mosque/|500
 LK|EMPTY_PAGE|places|f2f8661e-e422-40ba-954c-ee6696014361|Dubai|Al Shindagha Museum|https://alshindagha.dubaiculture.gov.ae/|0 (browser)
+LK|BLOCKED_OR_ERROR|places|f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1|Sharjah|Kalba Clock Tower|https://www.visitsharjah.com/activities/family/kalba-clock-tower/|500
+LK|BLOCKED_OR_ERROR|places|f45115f5-0a58-4ec3-a77f-9bc6f096139e|Sharjah|Fili Fort|https://www.visitsharjah.com/activities/heritage/fili-fort/|500
 LK|NO_RESPONSE|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|https://www.funcity.ae/|TooManyRedirects
 LB|BLOCKED_OR_ERROR|places|f696bbad-e3c1-4ea5-819b-8fb4ca6f759a|Dubai|AURA Skypool|https://auraskypool.com/|503
-LA|BLOCKED_OR_ERROR=101 EMPTY_PAGE=51 NOT_FOUND=1 NO_MATCH=9 NO_RESPONSE=69 browser_blocked=55
-LT|SUMMARY|linków 2119|poprawionych 0
+LK|BLOCKED_OR_ERROR|places|f6e54a8b-47b4-46aa-8bd5-03f41d0a1006|Sharjah|Flag Island|https://www.visitsharjah.com/activities/family/flag-island/|500
+LK|BLOCKED_OR_ERROR|places|f89c0c60-0d82-4889-9f66-fc043c0c2d4e|Sharjah|Al Majaz Waterfront|https://www.visitsharjah.com/regions/sharjah-city/al-majaz-waterfront/|500
+LK|BLOCKED_OR_ERROR|places|fbf671b3-e434-45cd-9c60-0a80d86b81cc|Sharjah|Shees Rest Area|https://www.visitsharjah.com/activities/family/shees-rest-area/|500
+LK|BLOCKED_OR_ERROR|places|fd418970-2798-46d7-81a8-6126763a87eb|Sharjah|Shees Park|https://www.visitsharjah.com/activities/family/shees-park/|500
+LA|BLOCKED_OR_ERROR=192 EMPTY_PAGE=41 NOT_FOUND=1 NO_MATCH=1 NO_RESPONSE=22 browser_blocked=47 ok_reviewed=10
+LT|places|2ed21d11-e07b-41ab-aeae-4130a0c22409|The Zoo Wildlife Park UAQ|https|http://www.thezoopark.com/ → https://thezoopark.com/
+LT|places|78f67ea4-3b5b-4266-9d45-68005f4ad1a1|Barracuda Diving Center|https|http://bdcfuj.com/ → https://bdcfuj.com/
+LT|places|87349bef-8a01-45a2-abf1-c23be547ef49|Cheeky Monkeys Al Ain|brak https|http://www.cheekymonkeysuae.com/ → usunięty
+LT|places|e9164037-54df-4ad0-a1a2-5d0ab7741b53|Fujairah International Marine Club|https|http://www.fimc.ae/club → https://fimc.ae/club/
+LT|SUMMARY|linków 2271|poprawionych 4
 DUP|ERR|ValueError
-DUP|D1|Abu Dhabi|2026-11-25..2027-04-25  Living Legacies. Protecting Heritage. Building Hop @Louvre Abu Dhabi, Saadiya #157d0696-d7f3-45ed-9630-b627cca7e152 <> 2026-11-25..2027-04-25  Living Legacies Exhibition @Louvre Abu Dhabi #92b11cd2-65fe-48f8-8205-142e299d8552
-DUP|D1|Abu Dhabi|2026-12-10..2026-12-10 20:00:00 Rhythms of Tradition (Al Maqta Museum) @Al Maqta Museum #1a7e59ef-6816-4434-9e2b-732fb3a3e833 <> 2026-12-10..2026-12-10 20:00:00 Rhythms of Tradition (in Arabic: إيقاعات من التراث @Al Maqta Museum #b20942f1-31a8-4bb1-9be8-55f956003ebd
-DUP|D1|Abu Dhabi|2026-12-10..2026-12-10  Soraya Sikander: Seasons @Etihad Modern Art Gallery #5798b85b-b37e-4cd1-8116-8b9f857242c5 <> 2026-12-10..2026-12-10 18:00:00 Soraya Sikander: New Solo Exhibition – Opening Nig @Etihad Modern Art Gallery #6467642e-5ddd-4ae7-94ee-3a485ef347c1
 DUP|ERR|ValueError
-DUP|D1|Sharjah|2026-12-19..2026-12-19 21:00:00 Laylat Kawkab Al Sharq – Featuring Mai Farouk @Al Majaz Amphitheatre #9eaa9360-3d8d-4a2d-b056-0045fc9dd31a <> 2026-12-19..2026-12-19 21:00:00 Mai Farouk: An Evening Celebrating Umm Kulthum @Al Majaz Amphitheatre, Sh #a6731ef5-ea43-40be-8c7c-f6cfbe37742b
+DUP|ERR|ValueError
+DUP|ERR|JSONDecodeError
+DUP|ERR|ValueError
+DUP|ERR|ValueError
+DUP|D1|Sharjah|2026-12-12..2026-12-12 21:00:00 Kuwaiti Samra Night at Khorfakkan Amphitheatre @Khorfakkan Amphitheatre #1b41df58-a360-4f90-becf-89c630b51276 <> 2026-12-12..2026-12-12 21:00:00 Nabil Shuail, Al Dhuwaihi & Ali Abdullah in a Kuwa @Khorfakkan Amphitheatre #3b3b2703-038d-49dd-9e19-97e59dd020a8
+DUP|D1|Sharjah|2026-12-18..2026-12-18  Qualifier 2: Loser of Q1 vs Winner of Eliminator @Sharjah Cricket Stadium #516e751c-cb24-4edd-895d-95263998854b <> 2026-12-18..2026-12-18 18:30:00 DP World ILT20 Qualifier 2 @Sharjah Cricket Stadium #a836b261-cb19-4783-95ea-1dde24cd30bd
 DUP|FAV|e1400cc7-268c-4360-ad2a-c7681c2076fa|1 zapisów – przy scalaniu zostaw ten wpis
-DUP|SUMMARY|candidates 1138|new judged 272|duplicates 28
-QF|NO_PIN|events|0c4f5222-9e11-44fa-a2cf-18404a6123fd|Abu Dhabi|Abu Dhabi Festival 2026|Abu Dhabi
-QF|SHORT_DESC|events|0f9dbd90-df37-43e6-b8fb-7f66da79951a|Dubai|Christmas Day Family Brunch at McCafferty's Wafi|49 znaków: Christmas Day Family Brunch at McCafferty's Wafi.
-QF|NO_PIN|events|11032540-304b-4cb6-b77a-3d9c4f215843|Dubai|Christmas Day with Santa at Palm Tree Court|Palm Tree Court, Crafty Fox Gastropub & Sports Bar
-QF|SHORT_DESC|events|201681bb-fe94-4f0c-b3e3-a83c6d8184c2|Dubai|A Very Glam Christmas|50 znaków: A festive show at TODA's 360° hall on 25 December.
-QF|SHORT_DESC|events|21ce670f-050a-46ff-9412-f64e683bb624|Ras Al Khaimah|Live Music with Ben Jacobs|53 znaków: Acoustic live performance at The Bay with Ben Jacobs.
-QF|SHORT_DESC|events|2698106a-621f-436e-a94a-8b9d547761e7|Fujairah|New Year's Day Lunch|46 znaków: A New Year's Day lunch at Mozaique restaurant.
-QF|SHORT_DESC|events|2a65365c-eb45-4105-bdda-11fc042c6e50|Ras Al Khaimah|Live Music with Ben Jacobs|53 znaków: Acoustic live performance at The Bay with Ben Jacobs.
-QF|NO_PIN|events|2c6cca6e-759f-4f0d-9b2c-a5bc84afe246|Sharjah|Experience Winter Differently at Sharjah Museums|Sharjah Museums
+DUP|SUMMARY|candidates 1320|new judged 226|duplicates 30
+QF|SHORT_DESC|events|07e6f191-2081-42fc-938f-85baf2c486de|Dubai|SLAWN / Made You Look|OLD 0 znaków: 
+QF|NO_PIN|events|09bfc6b6-90ce-4512-b45c-009eaee649b6|Fujairah|Hiking Skills|NEW Al tawiayn
+QF|SHORT_DESC|events|0f6fb766-1a9e-4604-8532-41697c206fcc|Dubai|Sake Cellar Dinner with Tony|OLD 0 znaków: 
+QF|SHORT_DESC|events|0f9dbd90-df37-43e6-b8fb-7f66da79951a|Dubai|Christmas Day Family Brunch at McCafferty's Wafi|OLD 49 znaków: Christmas Day Family Brunch at McCafferty's Wafi.
+QF|SHORT_DESC|events|0fd1b6da-812b-4fce-89e8-b77b66f33c50|Abu Dhabi|Saadiyat Nights - Kadim AlSahir Live at Abu Dhabi|OLD 38 znaków: Concert by Kadim AlSahir in Abu Dhabi.
+QF|NO_PIN|events|119f4063-9c7b-40fb-84a6-c24f580fa23a|Sharjah|Sharjah Marmalade Carnival for Aquatic Life (Karnaval Murabba Al Sharqa lil Ahyaa al Maeya)|NEW Sharjah Marmalade for Aquatic Life
+QF|NO_PIN|events|1715fbe5-765e-4419-9fd5-dd3fc1e9dec5|Sharjah|Special Museum Programmes in Sharjah Museums in December|NEW متحف الشارقة للفنون
+QF|WEEKLY|events|19269777-6e3d-4dc7-837f-1ef988153acb|Dubai|Wellington Wednesdays at Bull & Bear, Waldorf Astoria DIFC|2026-12-09 .. 2027-02-24 – cotygodniowe? przenieść do ofert
+QF|SHORT_DESC|events|201681bb-fe94-4f0c-b3e3-a83c6d8184c2|Dubai|A Very Glam Christmas|OLD 50 znaków: A festive show at TODA's 360° hall on 25 December.
+QF|SHORT_DESC|events|21ce670f-050a-46ff-9412-f64e683bb624|Ras Al Khaimah|Live Music with Ben Jacobs|OLD 53 znaków: Acoustic live performance at The Bay with Ben Jacobs.
+QF|SHORT_DESC|events|2698106a-621f-436e-a94a-8b9d547761e7|Fujairah|New Year's Day Lunch|OLD 46 znaków: A New Year's Day lunch at Mozaique restaurant.
+QF|SHORT_DESC|events|2bb093fe-1273-4dbf-8f14-8575258d72cc|Dubai|Fe Eid Amina by Amina Hussain Live at The Junction in Dubai|NEW 53 znaków: Amina Hussain performs live at The Junction in Dubai.
+QF|SHORT_DESC|events|2e03bc89-bc2d-40b9-aec0-f6d0cc9592e6|Dubai|High Tea at Mosaico|OLD 33 znaków: A high tea experience at Mosaico.
 QF|WEEKLY|events|2efcf006-69c2-4040-b72d-510271a2a208|Dubai|HUSHH Latino Nights, Every Saturday|2026-12-12 .. 2027-01-30 – cotygodniowe? przenieść do ofert
-QF|SHORT_DESC|events|35eb6532-27ab-47ad-abe4-edd5957234bd|Abu Dhabi|Storytelling Tours|56 znaków: Guided storytelling tours running through late December.
-QF|NO_PIN|events|3c091c11-4b49-4634-8f7b-9b2b5d2463ad|Ras Al Khaimah|Emirates Villages Festivals: Al Rams|Al Rams
-QF|NO_PIN|events|3c0a7119-7cf1-4d63-9637-43f81b254ba6|Fujairah|Emirates Villages Festivals: Qidfa|Qidfa
-QF|NO_PIN|events|429835e8-769c-40ef-b371-1cd26f263d1c|Abu Dhabi|Liwa International Festival|Liwa desert, Al Dhafra
-QF|NO_PIN|events|485b0467-19c2-45b7-8357-475a4624d27a|Sharjah|Sunset Hike & Beach Camping Adventure|Khorfakkan
-QF|NO_PIN|events|492eda43-159e-47d9-9d0f-5dfd6f5b50d3|Ras Al Khaimah|Beginners Run|Running track, Al Marjan Island
-QF|NO_PIN|events|53355674-101a-43c1-959d-8dbedcfa34b8|Sharjah|Sharjah Biennial 17: What remains, sits restive|Multiple venues across the emirate of Sharjah
+QF|NO_PIN|events|34179561-2435-43f5-b881-43c6d9290386|Sharjah|Honouring the Authors of the Department of Culture's 2026 Publications|NEW Sharjah Department of Culture
+QF|SHORT_DESC|events|35eb6532-27ab-47ad-abe4-edd5957234bd|Abu Dhabi|Storytelling Tours|OLD 56 znaków: Guided storytelling tours running through late December.
+QF|NO_PIN|events|3c9359f9-3f72-4b3f-90a8-56c11bc1b86f|Dubai|Team Innovation Present Sounds by AKS|NEW Helipad
+QF|NO_PIN|events|3fe55c6f-1514-4418-b945-5f6779c94bdb|Abu Dhabi|Join Dunes Warrior / Christmas Celebration & Meditation|OLD Sweihan Desert
+QF|SHORT_DESC|events|411b389c-ec2a-43ca-82e8-fc121068898b|Abu Dhabi|Recital Series: Dr Noura Al Mazrouei, Saif Al Naqbi and Ahmed Al Mansouri|OLD 0 znaków: 
+QF|WEEKLY|events|48c63c4a-b49a-4c18-ad37-ac58de3931c6|Abu Dhabi|The Garden Social – Saturday Brunch at Belgian Beer Cafe Abu Dhabi|2026-12-05 .. 2027-02-27 – cotygodniowe? przenieść do ofert
+QF|NO_PIN|events|516e751c-cb24-4edd-895d-95263998854b|Sharjah|Qualifier 2: Loser of Q1 vs Winner of Eliminator|NEW Sharjah Cricket Stadium
+QF|SHORT_DESC|events|52cebdee-e2bb-427e-adb8-f4db82a6c9b4|Dubai|Hatta Run 2026: 10k, 5k, 2.5k|NEW 54 znaków: A run at Hatta Dam with 10km, 5km and 2.5km distances.
 QF|WEEKLY|events|5430c46d-786b-4640-831b-99d6be625050|Dubai|Jazz to Havana with Live Duo|2026-12-11 .. 2027-01-29 – cotygodniowe? przenieść do ofert
-QF|NO_PIN|events|5cfe4e96-2761-4429-9200-9dfeb194b443|Abu Dhabi|Abu Dhabi Culture Winter Camps|
-QF|NO_PIN|events|5fe87b19-9849-45cf-aed5-73b9da368614|Fujairah|Fujairah International Show Jumping (CSI3*)|Fujairah
+QF|SHORT_DESC|events|582f1935-6cc7-4bc2-9835-56c1d848d563|Dubai|Comedy Line Up at Emirates Theatre Dubai|OLD 46 znaków: Comedy line-up show at Emirates Theatre Dubai.
+QF|NO_PIN|events|5fe87b19-9849-45cf-aed5-73b9da368614|Fujairah|Fujairah International Show Jumping (CSI3*)|OLD Fujairah
 QF|WEEKLY|events|60a85450-4c77-4d1e-a22c-85b56148d37b|Dubai|Joke Hub - Madcat Comedy Show|2026-11-28 .. 2026-12-26 – cotygodniowe? przenieść do ofert
-QF|SHORT_DESC|events|65218c05-781f-4ab2-ba26-94ec7ea196da|Dubai|World Series of Darts - Dubai Darts Masters|55 znaków: Darts tournament held over two days at Coca-Cola Arena.
+QF|SHORT_DESC|events|6112e56b-a0aa-48e1-acec-648c3f23f1d9|Dubai|Comedy Line Up at Emirates Theatre Dubai|NEW 48 znaków: A comedy line-up show at Emirates Theatre Dubai.
+QF|NO_PIN|events|627678d5-8a6c-4425-9391-7fc43f811279|Ras Al Khaimah|New Year 2027 Christmas Dinner Party|NEW Banan Beach, Marjan Island
+QF|SHORT_DESC|events|65218c05-781f-4ab2-ba26-94ec7ea196da|Dubai|World Series of Darts - Dubai Darts Masters|OLD 55 znaków: Darts tournament held over two days at Coca-Cola Arena.
+QF|SHORT_DESC|events|724db54b-3537-4f81-8a5e-8a6c7746a08b|Dubai|Signature Afternoon Tea at Peacock Alley DIFC|OLD 39 znaków: An afternoon tea at Peacock Alley DIFC.
 QF|WEEKLY|events|73341530-bcb8-4297-998d-fc1540b9aeca|Dubai|Ppito's Spotlight at Flashback Speakeasy|2026-12-05 .. 2027-01-30 – cotygodniowe? przenieść do ofert
-QF|NO_PIN|events|7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0|Sharjah|Sharjah Desert Theatre Festival|Al Kahif Area, Maliha Road, Sharjah
-QF|NO_PIN|events|775b6a9c-3a74-416e-bca9-0710c90c407c|Abu Dhabi|Majed Al-Muhandis and Hamad Al Ameri Concert|Qaryat Liwa (Liwa Village)
-QF|NO_PIN|events|7a2899f2-d60c-450e-81fd-2aa038fe5517|Abu Dhabi|Al Dhafra FC vs Al Nasr FC|Hamdan Bin Zayed Stadium
-QF|NO_PIN|events|7b47256a-798b-4c61-b9c8-d158176abd28|Al Ain|Al Ain Racecourse Race Meeting (10 January)|Al Ain Racecourse
-QF|SHORT_DESC|events|7e0f686b-aadd-4a76-8638-ac32a2cd2c80|Dubai|Christmas Day Brunch at Jones the Grocer|41 znaków: Christmas Day Brunch at Jones the Grocer.
-QF|NO_PIN|events|8b7f5b56-0b8e-4e17-b435-bea525e9dd9d|Abu Dhabi|Al Dhafra Festival|Madinat Zayed, Al Dhafra Region
-QF|NO_PIN|events|8bc441c9-8475-4f43-a3ad-d0549eee2b3d|Sharjah|Shams Creative Fest|
-QF|NO_PIN|events|8e23052b-42ee-4d0c-9c17-26038f08b803|Sharjah|Khorfakkan Marine Festival|Khorfakkan
-QF|NO_PIN|events|9abbce22-70b3-417d-a1e3-c9cdd6c4e43e|Al Ain|Abu Dhabi Baja Challenge 2026–2027 – Round 4 (Al Ain desert)|Al Ain desert
-QF|SHORT_DESC|events|9f46b29d-34dd-4f8d-b4b0-c1739f1da204|Dubai|Christmas Eve Dinner at Fi'lia|53 znaków: Italian festive Christmas Eve dinner at Fi'lia Dubai.
-QF|NO_PIN|events|9ff03c0c-0624-461a-91ca-68158fc19e97|Abu Dhabi|Saadiyat Nights|Saadiyat Island
-QF|NO_PIN|events|a123a7b5-6293-468f-8027-fed2ce5c9128|Abu Dhabi|Abu Dhabi Baja Challenge 2026–2027 – Round 2 (Liwa)|Liwa, Al Dhafra Region
-QF|NO_PIN|events|a1fe7596-04ee-4e4a-9007-e3d113ed9913|Sharjah|Sharjah Old Cars Festival|
-QF|NO_PIN|events|a3e060a2-c1a9-4f51-8d75-924d8dd9047c|Al Ain|Al Ain Racecourse Race Meeting (2 January)|Al Ain Racecourse
-QF|NO_PIN|events|a529ca8a-f6d9-4217-ba8a-e34e717207fd|Dubai|Evening Quest Walk: Dubai Boulevard, Downtown|Dubai Boulevard, Downtown
-QF|NO_PIN|events|a550f345-454a-4746-b3bb-38104d47594b|Sharjah|Kebdah Canyon Loop Hike|Kebdah Canyon
-QF|NO_PIN|events|a65c75ba-577a-46a7-be93-e0c751c25988|Dubai|Mafia Game Night|Féminité Dubai
-QF|SHORT_DESC|events|a77c8d41-a0a0-4730-ab48-732aa743a45f|Dubai|Santa's Little Presents|50 znaków: A festive show at TODA's 360° hall on 26 December.
-QF|NO_PIN|events|ac6dc233-20b2-46c3-8dad-85bc101ebc15|Sharjah|Sharjah Architecture Triennial: Architecture Otherwise|Al Qasimiyah School, Al Jubail Vegetable Market, Al Madam Buried Village and Sharjah Museum of Islamic Civilization
-QF|NO_PIN|events|b4b8c326-c81e-482d-8e4d-5df543e881b3|Abu Dhabi|The Rage Oasis By Athar|Mzeerah, Liwa
-QF|NO_PIN|events|b58401cb-872b-419e-85ae-c60840f918b6|Al Ain|Al Ain AI|Municipality Square
-QF|NO_PIN|events|b809dd87-914e-4b53-a585-31500be611d0|Fujairah|UAE Calisthenics Reps Battles 2|Fujairah Creative Centre (Ministry of Culture)
-QF|SHORT_DESC|events|b816c707-92ee-4e84-baa9-642b549a39ed|Dubai|Christmas Day Festive Feast at McCafferty's Al Furjan|54 znaków: Christmas Day Festive Feast at McCafferty's Al Furjan.
-QF|NO_PIN|events|be1af85d-a735-49a7-9222-f137fe2cc125|Abu Dhabi|Athr × The Rage Oasis|Under Liwa Sign
-QF|NO_PIN|events|c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f|Abu Dhabi|Eid Al Etihad Celebrations at Majalis Abu Dhabi|Majlis Al Bateen
-QF|NO_PIN|events|c7049dc0-31aa-4457-8186-9afbba9c29bb|Abu Dhabi|Storytelling with Amal|Bookends Preloved Bookshop
-QF|NO_PIN|events|c7d50768-8ab4-49a1-99e1-12167b6b115c|Abu Dhabi|Public Art Abu Dhabi Biennial|Various locations
-QF|NO_PIN|events|c8c6006b-eaa9-4954-b891-c4c65478114f|Ajman|Emirates Villages Festivals: Masfout|Masfout
-QF|NO_PIN|events|e2fb7d4c-3eec-41ab-ad17-ccafc86c634a|Dubai|The Hatta Heights – Free Morning Hike|Hatta
-QF|SHORT_DESC|events|e3ff3b29-c51d-4e48-a7d4-89d0432e0f55|Abu Dhabi|Christmas Eve at Si Ristorante|53 znaków: A four-course Italian festive menu for Christmas Eve.
-QF|NO_PIN|events|e5cc56f4-541e-4b9c-9c42-22668afb669e|Abu Dhabi|Abu Dhabi Baja Challenge 2026–2027 – Round 3 (Liwa)|Liwa
-QF|NO_PIN|events|e864aa10-24e4-4d60-911b-b884c74ed602|Sharjah|Khorfakkan Theatre Festival "12"|Khorfakkan
-QF|NO_PIN|events|e90a9622-954c-4ee3-8955-b48c0ffd2b13|Abu Dhabi|Nitro Circus Crossover at Liwa, Abu Dhabi|Liwa, Abu Dhabi
+QF|NO_PIN|events|7553c09d-bbe3-4ca9-8d90-ee4506ca5cb0|Sharjah|Sharjah Desert Theatre Festival|OLD Al Kahif Area, Maliha Road, Sharjah
+QF|SHORT_DESC|events|7e0f686b-aadd-4a76-8638-ac32a2cd2c80|Dubai|Christmas Day Brunch at Jones the Grocer|OLD 41 znaków: Christmas Day Brunch at Jones the Grocer.
+QF|NO_PIN|events|806fc5a4-941a-4118-b040-f9c955baf915|Abu Dhabi|Marina Festive Market at InterContinental Abu Dhabi|NEW InterContinental Abu Dhabi
+QF|SHORT_DESC|events|866ce760-e2b0-4275-9ad3-686c41fa5a1e|Dubai|Little Planters Workshop|OLD 0 znaków: 
+QF|SHORT_DESC|events|8c382314-1bce-49a6-abdc-6ba4e8b108d3|Abu Dhabi|The Comedy Lab by Mad Cat Comedy|NEW 0 znaków: 
+QF|SHORT_DESC|events|8ea80383-9911-4965-b407-340169a2d825|Dubai|Hakim Jemili Spectacle in Dubai|NEW 48 znaków: Hakim Jemili presents a spectacle show in Dubai.
+QF|PIN_CITY|events|9631dc80-3487-42c3-b63f-dbeafa5276fa|Abu Dhabi|Geminid Meteor Shower Stargazing Night|25.3533,55.4126 poza: Abu Dhabi
+QF|SHORT_DESC|events|977f5964-ec5f-46a0-a353-18d822aaf1cb|Ras Al Khaimah|Step into the New Year at Zuma|NEW 0 znaków: 
+QF|NO_PIN|events|980efda1-d21f-4fa7-8132-1569df3f7161|Ras Al Khaimah|Christmas at Banan Beach|NEW Banan Beach, Marjan Island
+QF|SHORT_DESC|events|9f45d858-2275-4f63-b37e-98a7b63d592f|Dubai|JBR Run & Pilates Club|NEW 54 znaków: A morning run session from the JBR Run & Pilates Club.
+QF|SHORT_DESC|events|9f46b29d-34dd-4f8d-b4b0-c1739f1da204|Dubai|Christmas Eve Dinner at Fi'lia|OLD 53 znaków: Italian festive Christmas Eve dinner at Fi'lia Dubai.
+QF|SHORT_DESC|events|a027efcf-1564-4c89-84b0-0a00f31e15b6|Abu Dhabi|Scorpions: Love, Peace & Rock 'n' Roll Tour 2027|OLD 0 znaków: 
+QF|SHORT_DESC|events|a11443e9-f8a6-467b-910f-7fc3f8071e8d|Dubai|Joke Hub - Madcat Comedy Show|NEW 57 znaków: A Madcat comedy show in Dubai, running 12 to 26 December.
+QF|SHORT_DESC|events|a237fb4f-27f4-4b75-b6dd-4f973118c4aa|Dubai|Poorangalude Pooram 2026|OLD 31 znaków: Pooram festival event in Dubai.
+QF|NO_PIN|events|a23c8e20-6894-42e4-b770-0958b83918e6|Dubai|Weekly Adoption and Foster Event in Dubai|NEW The Petshop Megastore, DIP, Stray Dogs Center UAQ
+QF|SHORT_DESC|events|a5918173-a678-4f68-945e-d06cc43464a4|Dubai|Al Laila Byerja'u in Dubai|OLD 34 znaków: Show listed for Sunday 31 January.
+QF|NO_PIN|events|a65c75ba-577a-46a7-be93-e0c751c25988|Dubai|Mafia Game Night|OLD Féminité Dubai
+QF|SHORT_DESC|events|a77c8d41-a0a0-4730-ab48-732aa743a45f|Dubai|Santa's Little Presents|OLD 50 znaków: A festive show at TODA's 360° hall on 26 December.
+QF|SHORT_DESC|events|aa2f7b82-38ce-43fc-b0ff-7c530a24589d|Dubai|Gulf Giants vs Desert Vipers|OLD 52 znaków: Cricket match between Gulf Giants and Desert Vipers.
+QF|SHORT_DESC|events|b75979c8-a333-4aa9-8b48-3a744863bf42|Dubai|Reimagining Return to the Marshes by Tamara Abdul Hadi (Book Launch and Talk)|OLD 0 znaków: 
+QF|NO_PIN|events|b809dd87-914e-4b53-a585-31500be611d0|Fujairah|UAE Calisthenics Reps Battles 2|OLD Fujairah Creative Centre (Ministry of Culture)
+QF|SHORT_DESC|events|b816c707-92ee-4e84-baa9-642b549a39ed|Dubai|Christmas Day Festive Feast at McCafferty's Al Furjan|OLD 54 znaków: Christmas Day Festive Feast at McCafferty's Al Furjan.
+QF|NO_PIN|events|b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c|Dubai|Proper Sunday Roast at TH8 Palm|OLD TH8 Palm
+QF|SHORT_DESC|events|b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c|Dubai|Proper Sunday Roast at TH8 Palm|OLD 27 znaków: A Sunday roast at TH8 Palm.
+QF|SHORT_DESC|events|b92051f1-fc5f-4452-8857-6f830b52d6db|Dubai|Shimza Live in Dubai|OLD 0 znaków: 
+QF|SHORT_DESC|events|bb8d00a0-eb37-4003-b50d-78c24df93b54|Dubai|Sawa Rah N'ghanni in Dubai|OLD 33 znaków: Show listed for Sunday 3 January.
+QF|NO_PIN|events|c099b6e7-b537-4c79-a89c-89d928fd7b75|Sharjah|Winter Nights|NEW Beach Terrace
+QF|SHORT_DESC|events|c5465671-ac34-4d87-9872-6e350da79e15|Dubai|Animal Rights Day Workshop|OLD 0 znaków: 
+QF|NO_PIN|events|d5f1cb49-2eab-42b2-b4f7-8440f8ad0935|Dubai|The Irish Village Presents: Christmas Cracker Concert|OLD The Irish Village
+QF|SHORT_DESC|events|d5f1cb49-2eab-42b2-b4f7-8440f8ad0935|Dubai|The Irish Village Presents: Christmas Cracker Concert|OLD 54 znaków: Christmas concert at The Irish Village on 25 December.
+QF|SHORT_DESC|events|d9db1125-7804-4307-9add-d6cba3f2cb98|Dubai|New Year Resolution Run 2027|NEW 49 znaków: A New Year run in Dubai listed on Premier Online.
+QF|NO_PIN|events|da5427fa-af68-4b8f-bf77-c96b97da0523|Abu Dhabi|Culinary & Sonic Performance - OO! (Oven-Organ)|NEW Souq Al Mina
+QF|SHORT_DESC|events|dc99827a-eef9-4b94-bf08-e7d3b1b6d3d9|Dubai|Sustainable Living Workshop|OLD 0 znaków: 
+QF|SHORT_DESC|events|e0a437ee-7295-466b-8c1c-105f1ecc1706|Dubai|You Don't Need a Therapist Vol.3 at The Junction in Dubai|OLD 37 znaków: Comedy show at The Junction in Dubai.
+QF|SHORT_DESC|events|e26e8bb7-cc86-472c-970a-c9d91285b8b1|Dubai|Wellrun 10k 5k 3k 1k|NEW 53 znaków: A run in Dubai with 10km, 5km, 3km and 1km distances.
+QF|SHORT_DESC|events|e3ff3b29-c51d-4e48-a7d4-89d0432e0f55|Abu Dhabi|Christmas Eve at Si Ristorante|OLD 53 znaków: A four-course Italian festive menu for Christmas Eve.
+QF|SHORT_DESC|events|e7f2e74b-c7fb-4f46-a61b-5abfb1e19766|Dubai|Theatre – Meeting of Cleopatra and the Queen of Sheba (29/1)|OLD 0 znaków: 
 QF|LONG|events|ec2c45a7-effa-467c-83bc-039a107795f7|Dubai|Playscape: I Dreamt of a City Everyone Calls Home|2023-11-25 .. 2027-05-31
-QF|SHORT_DESC|events|f136877c-80f2-4450-b7cc-b4c476392e7d|Dubai|Chicago the Musical|50 znaków: Musical performance of Chicago at Coca-Cola Arena.
-QF|NO_PIN|events|fda92eab-dfb0-4e41-ba33-4e59c125a60b|Al Ain|Emirates Villages Festivals: Al Shuwaib|Al Shuwaib
-QF|NO_PIN|events|ff56c7bf-b513-44b2-93ca-cbea41821e05|Abu Dhabi|Arabian Saluki Championship - Al Dhafra|Al Dhafra
-QF|SHORT_DESC|deals|0dbaf302-570c-42a1-be1b-9b0f3a7098b8|Abu Dhabi|Brunch: Garage|0 znaków: 
-QF|SHORT_DESC|deals|0fdf9af8-fbbe-4f32-b526-b3675dce4703|Abu Dhabi|Brunch: Crust|0 znaków: 
-QF|NO_PIN|deals|258eafa2-f89d-4f3a-b6c2-97b005ad86e1|Fujairah|Golden Hour Tea at Arteasan|Arteasan, Fairmont Fujairah Beach Resort
-QF|NO_PIN|deals|6e53e5f7-f059-467d-80af-e5446e76d867|Ajman|The XOLO Line-Up: Bites & Brews|Xolo Sports Bar, Fairmont Ajman
-QF|NO_PIN|deals|7907b99b-58f4-4ef4-93c2-fcd3ae3463e8|Ajman|Buckets and Billiards at XOLO|Xolo Sports Bar, Fairmont Ajman
-QF|SHORT_DESC|deals|80e30d72-7248-44df-97de-71c80a41ccb4|Ras Al Khaimah|Socials Free Flow|15 znaków: Every Thursday.
-QF|SHORT_DESC|deals|837c7b02-4c95-44b0-bfd4-97e993443685|Abu Dhabi|Brunch: Hakkasan|26 znaków: First Friday of each month
-QF|NO_PIN|deals|873dcbf0-79bf-45e7-9bf9-661e413635e5|Ajman|Wine & Cheese at Gioia|Gioia, Fairmont Ajman
-QF|NO_PIN|deals|8ce9c05d-f835-4763-adf8-5847615a6110|Ajman|Turkish Sunset at Kiyi|Kiyi, Fairmont Ajman
-QF|NO_PIN|deals|98b2f096-2198-41d6-9fcb-9faffc681e14|Ajman|Çay at Kiyi – Turkish Tea & Baklava|Kiyi, Fairmont Ajman
-QF|SHORT_DESC|deals|a012a140-87d1-4905-8aa3-ada770b178b6|Abu Dhabi|Day pass: Grand Hyatt Abu Dhabi|0 znaków: 
-QF|SHORT_DESC|deals|a18758a3-de6b-461c-be78-d8a749d6d696|Ras Al Khaimah|Ladies Night at Socials|14 znaków: Every Tuesday.
-QF|SHORT_DESC|deals|bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5|Ras Al Khaimah|Business Lunch at Socials|17 znaków: Monday to Friday.
-QF|NO_PIN|deals|c6ea2006-1669-4c84-b963-7d416690b79b|Ras Al Khaimah|Afternoon Tea at Citron|Citron, Sofitel Ras Al Khaimah Al Hamra Beach Resort
-QF|NO_PIN|deals|c7f20123-b269-4331-9adf-5edc50beeb62|Ajman|Gioia Business Lunch|Gioia, Fairmont Ajman
-QF|NO_PIN|deals|cfd8f61b-e6cb-46a4-937b-da0c76dad9bf|Fujairah|The Social Pour at Arena|Arena Sports Bar, Fairmont Fujairah Beach Resort
-QF|SHORT_DESC|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|0 znaków: 
-QF|SHORT_DESC|deals|ef33b71f-7642-4045-b430-62a1e7685c3a|Dubai|Mahjong Sessions at Ranches Restaurant|0 znaków: 
-QF|NO_PIN|deals|fa749d0d-6a52-4175-b7c9-a3ba289989fd|Ajman|Istanbul Nights at Kiyi|Kiyi, Fairmont Ajman
-QF|SHORT_DESC|deals|ff8865df-379f-4c26-b6b6-db41135ae045|Abu Dhabi|Day pass: Hilton Abu Dhabi Yas Island|0 znaków: 
-QF|NO_PIN|places|052d8645-4084-4e63-ae37-27cafc6b537e|Dubai|Private Luxury Yacht Cruise in 35FT|Dubai Harbour
-QF|NO_PIN|places|05b376a2-6228-4263-8686-b3214609fc29|Dubai|Moon Lake (Crescent Lake)|Al Qudra desert
-QF|SHORT_DESC|places|09078754-a3b7-45d4-a962-8061acc41901|Dubai|Twiggy by La Cantine|53 znaków: Lagoon beach club and restaurant at Park Hyatt Dubai.
-QF|NO_HOURS|places|0a21b4c4-b95e-4458-abd6-bdb349b4dc54|Ras Al Khaimah|Dhayah Fort|museums
-QF|NO_PIN|places|1009f999-2304-4d94-91e9-c337255990ba|Ras Al Khaimah|Wadi Adventures|Hotel pick-up in Dubai; wadis, Fossil Rock and Mleiha
-QF|NO_HOURS|places|10830757-a6bb-46f9-bbac-b5d1c47a5256|Sharjah|Khor Kalba Fort|museums
-QF|NO_HOURS|places|109cdc74-cc89-4a7e-b2b9-97cfbebfa162|Fujairah|Ain Al Madhab Gardens|parks
-QF|NO_PIN|places|11c1c735-678b-4ef5-9588-6ba05796436e|Dubai|Unique Sailing Boat Cruises in Dubai|Mina Rashid Marina, Port Rashid
-QF|NO_HOURS|places|124e0e93-622f-4591-8d14-7061174c6fc8|Abu Dhabi|Masdar Park|parks
-QF|NO_PIN|places|14885aa6-cf4b-467a-a286-91edc2f87dd4|Dubai|Private Traditional Dubai City Tour|Jumeirah Archaeological Site, Al Fahidi, Dubai Creek
-QF|NO_HOURS|places|184f7149-e3e9-4cbd-af50-20d1bec7686f|Ras Al Khaimah|Kuwaiti Souq|markets
-QF|NO_HOURS|places|1b69373d-beb0-41c2-bd1f-8c74cd5a877b|Fujairah|Masafi Friday Market|markets
-QF|SHORT_DESC|places|1deb9a6f-5119-4edf-bc18-3699a545cea6|Dubai|Bla Bla Dubai|53 znaków: Beach club with a pool by day and many bars by night.
-QF|NO_HOURS|places|1eaf3cf4-0c02-4938-aebe-531f1b9b26c0|Ras Al Khaimah|Mohammed Bin Salem Mosque|attractions
-QF|NO_PIN|places|1fc5585c-d86e-4268-ad75-2629af6c376e|Abu Dhabi|Hop On Hop Off Tour Of Abu Dhabi|Abu Dhabi Mall
-QF|NO_HOURS|places|20862435-1062-4212-9a05-d6b8760bce73|Dubai|Expo City Dubai|attractions
-QF|NO_PIN|places|274fd266-d6b5-4455-8b1c-0c698474b871|Dubai|Private Highlights of Dubai City Tour|Dubai city centre and Palm Jumeirah
-QF|NO_PIN|places|2d58a344-44f7-421f-b594-ac8f8081cdff|Fujairah|Musical Road|Sheikh Khalifa Street, Fujairah
-QF|NO_HOURS|places|2d58a344-44f7-421f-b594-ac8f8081cdff|Fujairah|Musical Road|attractions
-QF|NO_PIN|places|331e5c05-a483-4400-96d4-2d4dc91133dc|Dubai|Exclusive Desert Experience|Dubai Desert Conservation Reserve
-QF|NO_PIN|places|3339794c-db3e-47f2-b468-97e4c0882334|Abu Dhabi|Emirates Palace, Corniche and Lulu Island boat tour|Emirates Palace Marina
-QF|NO_PIN|places|34958332-8732-4364-aadc-c47e1f6b7a0a|Dubai|Kayak in Dubai The Palm|Palm Jumeirah
-QF|NO_HOURS|places|3791580f-3c8e-4a6c-a4bd-be284e2bb25c|Dubai|Hindi Lane|markets
-QF|NO_HOURS|places|38703f9f-aa7a-452c-aa01-5f65dc86c3f4|Ras Al Khaimah|Bear Grylls Explorers Camp|active
-QF|NO_PIN|places|390f1d2b-9375-45d7-b7d6-e2de5239eaa7|Dubai|Art Tour at Hotel Indigo Dubai Downtown|Marasi Drive, Business Bay
-QF|NO_HOURS|places|390f1d2b-9375-45d7-b7d6-e2de5239eaa7|Dubai|Art Tour at Hotel Indigo Dubai Downtown|museums
-QF|NO_PIN|places|3a6d2fe7-38a3-4f56-9d2a-e746da3535ed|Sharjah|Souk Sharq|Khor Fakkan
-QF|NO_HOURS|places|3a6d2fe7-38a3-4f56-9d2a-e746da3535ed|Sharjah|Souk Sharq|markets
-QF|NO_PIN|places|3d4b52ae-8ca9-4f2c-ad96-fa4657787e8a|Dubai|90 Mins Guided Sightseeing Boat Tour|Dubai Marina
-QF|SHORT_DESC|places|423f893a-426f-45fa-9589-bbc5f3c8be21|Umm Al Quwain|Umm Al Quwain Mangrove Beach|55 znaków: Beach and lagoon with mangroves, kayaking and birdlife.
-QF|NO_PIN|places|42991db7-1337-4788-9ce2-77cf86d9430a|Ajman|Ajman Murals|Al Bustan & city centre
-QF|NO_HOURS|places|42991db7-1337-4788-9ce2-77cf86d9430a|Ajman|Ajman Murals|attractions
-QF|SHORT_DESC|places|43fd00af-5639-4af8-88ba-afe6e46ade58|Dubai|Nikki Beach Dubai|55 znaków: Beach club with a large pool, daybeds and a restaurant.
-QF|NO_PIN|places|440018e3-39f3-4a10-833b-b163332cd093|Abu Dhabi|Pixoul Gaming|Al Qana
-QF|NO_HOURS|places|44b70416-be5f-4650-a37e-72f52a400568|Sharjah|Madar|attractions
-QF|NO_HOURS|places|48650433-0c3e-4ebc-83b8-0ca52867957f|Abu Dhabi|Yas Marina Circuit driving experience|active
-QF|NO_PIN|places|49bf657e-6c9b-4878-ac41-2605485c8a20|Ras Al Khaimah|Rising Sun Hot Air Balloon Ride in Ras Al Khaimah|Ras Al Khaimah desert
-QF|NO_PIN|places|4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4|Sharjah|Yamaha 90 CC Quad Bike Desert Self Drive Experience|Royal Adventure Buggy Camp
-QF|NO_PIN|places|4f238160-ee73-48e1-904e-01fc63761756|Sharjah|Diving in Khorfakkan|Khorfakkan
-QF|NO_HOURS|places|4f238160-ee73-48e1-904e-01fc63761756|Sharjah|Diving in Khorfakkan|active
-QF|NO_PIN|places|58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d|Al Ain|Private Al Ain City Tour|Al Ain
-QF|NO_PIN|places|5ed3c9ff-c04f-4e42-b1a6-04159bdb1911|Sharjah|Hop-On Hop-Off City Sightseeing Bus Tour in Sharjah|Central Souk I, Sharjah
-QF|NO_PIN|places|62569975-f936-487e-b669-bcb6bf704b8f|Sharjah|Archaeological Tour|Mleiha Archaeological Centre
-QF|NO_PIN|places|62f8042b-efc7-44e0-89b3-0d512354e176|Abu Dhabi|Private Highlights of Abu Dhabi|Abu Dhabi city sights
-QF|NO_HOURS|places|635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5|Dubai|Brown Bear Magic Cafe & Shop|kids
-QF|NO_HOURS|places|669abeb1-02b9-4e8a-bd14-31374f125189|Ajman|Bin Sultan Mosque|museums
-QF|SHORT_DESC|places|674feaa1-a560-4b3d-ad1f-75d15845500f|Abu Dhabi|Sheikha Fatima Park|47 znaków: Skate park, dog park, cafes and outdoor cinema.
-QF|NO_HOURS|places|68639982-c1a6-43be-a2fc-dc4be41e4bf3|Umm Al Quwain|Al Labsah Camel Racetrack|attractions
-QF|NO_PIN|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|Kalba
-QF|NO_HOURS|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|parks
-QF|NO_HOURS|places|6cbc99d5-6655-431b-9376-124826d5528e|Sharjah|Kalba Corniche|parks
-QF|NO_PIN|places|7328af86-4258-4663-a3e7-263448919333|Dubai|Evening 4 Hour Yacht Cruise with Unlimited Drinks|Dubai Marina
-QF|NO_HOURS|places|7616215a-5a76-4a4e-b44f-8dad4d63fa0b|Sharjah|Sira Khorfakkan (Shark Island)|active
-QF|NO_HOURS|places|7b9d5eb7-b579-4cef-a795-7e3f384e16ce|Ras Al Khaimah|Al Qawasim Corniche|parks
-QF|NO_HOURS|places|7d276953-3e82-49d9-aa8f-5a0747eba1bc|Dubai|Spice Souk|markets
-QF|NO_HOURS|places|7d51caef-5faf-4bfe-8954-b1e8cd72a1ce|Ajman|Aamnah Bint Ahmad Al Ghurair Mosque|attractions
-QF|NO_PIN|places|7f2dd42e-56c0-4bc3-a7ec-0286b4b394df|Sharjah|Shees Village|Khorfakkan
-QF|NO_PIN|places|80c65771-d49f-43e2-bd7f-c019f655678e|Ajman|Al Sharia Rest Area (Masfut)|Masfut
-QF|NO_HOURS|places|80c65771-d49f-43e2-bd7f-c019f655678e|Ajman|Al Sharia Rest Area (Masfut)|parks
-QF|NO_PIN|places|835a735d-fe79-4398-9203-f5057fa88ba9|Dubai|Hatta|Hatta
-QF|NO_PIN|places|8a7091f2-e76c-4529-9179-98575bed4f2c|Ras Al Khaimah|Al Sawan Camel Race Track|Digdaga
-QF|NO_HOURS|places|8adde3f6-2757-47a6-9421-bea2c79216bb|Ras Al Khaimah|Mangrove kayaking (Al Qawasim Corniche)|active
-QF|NO_HOURS|places|90f428d3-0ae2-4a0f-9a9a-974906ed19bb|Sharjah|Pearls Kingdom|active
-QF|NO_PIN|places|9b835d60-638f-43e4-819b-68b6a8035ad4|Dubai|Louvre Museum Abu Dhabi And Grand Mosque Tour From Dubai|Abu Dhabi
-QF|NO_PIN|places|9ce1110c-5193-49f5-ad9b-e3b7835c5ed4|Ras Al Khaimah|Al Ghail Mountain Tour by 4WD with Hotel Transfer|Al Ghail
-QF|NO_HOURS|places|9dd7def3-ea5b-45fb-bff9-669289909f3d|Ajman|Al Zorah Mangrove Kayaking|active
-QF|NO_PIN|places|a03700d2-733e-4782-9af2-7127b3b1ab93|Dubai|Modern Dubai City Tour|Dubai Marina
-QF|NO_HOURS|places|a253a6b7-d3d1-435d-8109-ba41d32b34b6|Ajman|Masfout Museum|museums
-QF|NO_HOURS|places|a2c0488f-a8ee-4042-aa65-a1b1fa84f67a|Dubai|Mushrif Mountain Bike Trail|active
-QF|SHORT_DESC|places|a7ec0b70-ed20-4e5c-84eb-662f58221e4d|Abu Dhabi|Capital Garden|50 znaków: Central fountain, playground and basketball court.
-QF|NO_PIN|places|a8f11ac3-fc31-4c15-90aa-0ffe2e982876|Ras Al Khaimah|Jeep Wrangler Self-Drive Desert Safari with BBQ Dinner and Shows|Bassata Village
-QF|NO_HOURS|places|a9487299-c84c-4813-a73a-7851c47e35c3|Ajman|Ajman Dhow Yard|attractions
-QF|NO_HOURS|places|add7eabc-7419-4271-9c48-845bdb14d236|Sharjah|Fili Heritage Souq|markets
-QF|NO_PIN|places|af6a20cd-bb08-432f-ae0e-9ade4bc49454|Dubai|Abra Creek Crossing|Bur Dubai – Deira
-QF|NO_HOURS|places|b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f|Fujairah|Fujairah Adventure Park|active
-QF|NO_PIN|places|b3b89e10-4697-422a-9171-91199c2eb965|Ras Al Khaimah|San Enertech Farm|
-QF|SHORT_DESC|places|b3dfb4d3-b321-490d-8397-b3cbdae1b1cc|Dubai|Skydive Dubai|58 znaków: Tandem skydives over Palm Jumeirah and a desert drop zone.
-QF|NO_PIN|places|b4195768-be79-40c4-8a52-18c686185475|Ajman|Al Waraa Lake (Masfut)|Masfut
-QF|NO_HOURS|places|b4195768-be79-40c4-8a52-18c686185475|Ajman|Al Waraa Lake (Masfut)|parks
-QF|SHORT_DESC|places|b46f7da9-9987-40cc-a683-ea4c2a06e8fd|Abu Dhabi|Hudayriyat Mar Vista Public Beach|53 znaków: Public beach next to cycling routes and sports zones.
-QF|NO_PIN|places|b5b65fe1-65e2-49fe-af56-f0abe095650e|Sharjah|Al Hefaiyah Lake|Kalba
-QF|NO_HOURS|places|b5b65fe1-65e2-49fe-af56-f0abe095650e|Sharjah|Al Hefaiyah Lake|parks
-QF|SHORT_DESC|places|b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839|Dubai|The Courtyard Playhouse|52 znaków: Community theatre for improv, comedy and screenings.
-QF|NO_HOURS|places|b84b8a91-e3d9-40d6-aaa3-d5d5b3ad39a6|Ajman|Funtastico|attractions
-QF|NO_HOURS|places|ba49757a-ecfb-4b75-b120-dfcc79c88d24|Dubai|Snow Cinema at Ski Dubai|attractions
-QF|NO_HOURS|places|bc28002b-1a82-45ec-b622-a2f2b27f75ed|Sharjah|Al Noor Island|parks
-QF|NO_HOURS|places|bd4b1ae8-7916-4e1c-9164-5332e8cc60ee|Sharjah|Al Qasba|markets
-QF|NO_PIN|places|be1d0d80-aa2c-4743-99b5-34e8f28b9fe1|Dubai|Dubai: Half Day Morning City Tour|Al Seef
-QF|SHORT_DESC|places|c12d510f-db70-4e8e-9ea4-0b1da3bfefd2|Fujairah|Snoopy Island|56 znaków: Small island off Al Aqah beach, popular for snorkelling.
-QF|NO_HOURS|places|c7af6f85-8e66-40ac-92de-aab4fe2a6078|Dubai|Reem Flora Flower Market|markets
-QF|NO_HOURS|places|ca5e557b-876b-4dae-bd9c-f2033dc534e6|Abu Dhabi|Kayaking the Eastern Mangroves|active
-QF|NO_PIN|places|cc1db7cb-6147-40f1-860c-dbc197bd60b1|Fujairah|Abandoned Masjid Dibba|Dibba Al Fujairah
-QF|NO_HOURS|places|cc306842-ba73-4429-ae46-b4622f3dda27|Ajman|Manama Museum|museums
-QF|NO_HOURS|places|cdc7e56e-357d-4969-9a77-cc9466ffc1a2|Dubai|Al Barsha Pond Park|parks
-QF|SHORT_DESC|places|cfc63a0e-28a8-46f9-b61c-373349c7fa2c|Dubai|Real Madrid World|50 znaków: Football-themed park with rides and club exhibits.
-QF|NO_PIN|places|d2ea6b67-1ef1-4aa8-997b-a20fa7078962|Sharjah|Shees Heritage Museum and Library|Khorfakkan
-QF|NO_HOURS|places|d2ea6b67-1ef1-4aa8-997b-a20fa7078962|Sharjah|Shees Heritage Museum and Library|museums
-QF|NO_HOURS|places|d3fd47bd-bc6e-4816-a12f-e6deb4b45adf|Sharjah|Natural History & Botanical Museum|museums
-QF|NO_HOURS|places|d41489f0-7a56-4dfc-b77f-844977b4637d|Sharjah|Bait Al Serkal and Bait Obaid Al Shamsi|museums
-QF|NO_HOURS|places|d578dd42-e18a-41e7-b5e2-6718e81003dd|Sharjah|Kalba Ice Factory|museums
-QF|NO_HOURS|places|d94ef222-c2aa-4071-98f0-5f4ff9778a5b|Abu Dhabi|Emirates Palace public areas|attractions
-QF|NO_PIN|places|dee8396e-2a12-45e7-89d8-767c2fbbbe03|Sharjah|Dibba Al Hisn Fort|Dibba Al Hisn
-QF|NO_HOURS|places|dee8396e-2a12-45e7-89d8-767c2fbbbe03|Sharjah|Dibba Al Hisn Fort|museums
-QF|NO_PIN|places|e0da0c0e-0bf1-4020-9f5c-e1412b8fcd75|Dubai|Dubai Red Dunes Desert Safari, Dune Bashing, Shows And BBQ Dinner|Red Dunes desert
-QF|SHORT_DESC|places|e120652b-48f9-450f-852e-6402f538c80e|Dubai|Kyma Beach|57 znaków: Greek-style beach club and restaurant on Palm West Beach.
-QF|NO_HOURS|places|e3557f26-9555-4308-8e86-d268b1b0f68f|Umm Al Quwain|Stray Dogs Center UAQ|kids
-QF|NO_PIN|places|e49a0da5-3109-43ae-9218-66a41c8f7861|Sharjah|Horse Back Riding Desert Hack|Mleiha Archaeological Centre
-QF|NO_HOURS|places|e74526fc-ae5c-4906-9166-486ce528d0eb|Abu Dhabi|Central Yas Bay|attractions
-QF|NO_HOURS|places|ead8daca-663f-41bb-94c9-e400fdf69d3d|Fujairah|Al Aqah Heritage Village and Car Museum|museums
-QF|NO_PIN|places|ed063a34-e26f-4991-bb88-e524aaf3bfb3|Dubai|Hatta Horses at Wadi Hub|Hatta Wadi Hub, Hatta
-QF|NO_HOURS|places|efe471cb-e423-4700-9e8a-ca35241c09fd|Sharjah|Fili Petting Farm|active
-QF|NO_HOURS|places|f45115f5-0a58-4ec3-a77f-9bc6f096139e|Sharjah|Fili Fort|museums
-QF|NO_PIN|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|Dubai
-QF|NO_HOURS|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|kids
-QF|NO_PIN|places|f606c77d-58cb-4f61-8da0-a1bc421d29f6|Dubai|Morning Desert Adventure|Dubai Desert Conservation Reserve
-QF|NO_HOURS|places|f6e54a8b-47b4-46aa-8bd5-03f41d0a1006|Sharjah|Flag Island|parks
-QF|NO_PIN|places|f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0|Dubai|Snorkeling Trip in Fujairah with Shared Transfers from Dubai|Fujairah (Dibba Rock, Snoopy Island)
-QF|NO_HOURS|places|fa2d33bd-387e-4118-bfda-845fd09302e0|Dubai|Dubai Opera|museums
-QF|SUM|NO_PIN=98|SHORT_DESC=35|NO_HOURS=59
+QF|SHORT_DESC|events|f136877c-80f2-4450-b7cc-b4c476392e7d|Dubai|Chicago the Musical|OLD 50 znaków: Musical performance of Chicago at Coca-Cola Arena.
+QF|SHORT_DESC|events|f1590884-2318-480a-ab0f-74a8fc89305a|Sharjah|Photographic Encounters along the Gulf Coasts|NEW 0 znaków: 
+QF|SHORT_DESC|events|f3dafd72-ae05-42b6-8a65-1f167668ea8f|Dubai|Animal Enrichment Family Day|OLD 0 znaków: 
+QF|SHORT_DESC|events|f54e4f3d-dcdd-4f1d-b4b8-4be56a02ceb8|Abu Dhabi|Mistletoe Christmas Brunch|NEW 0 znaków: 
+QF|NO_PIN|events|f8048e43-19dc-4277-a94b-59ae4061dadc|Dubai|SKECHERS Xmas Night Run at Winter City: 10k/5k/3k/1k|NEW Winter City
+QF|SHORT_DESC|events|fda35a45-b382-42e9-b0e6-3c72be059431|Al Ain|A Day Well Spent with Matt Ryder|NEW 0 znaków: 
+QF|PIN_CITY|events|fda92eab-dfb0-4e41-ba33-4e59c125a60b|Al Ain|Emirates Villages Festivals: Al Shuwaib|24.7385,55.7891 poza: Al Ain
+QF|SHORT_DESC|deals|0dbaf302-570c-42a1-be1b-9b0f3a7098b8|Abu Dhabi|Brunch: Garage|OLD 0 znaków: 
+QF|SHORT_DESC|deals|0fdf9af8-fbbe-4f32-b526-b3675dce4703|Abu Dhabi|Brunch: Crust|OLD 0 znaków: 
+QF|SHORT_DESC|deals|5dbf3d59-4633-464f-ade1-cf3e8c97e8e6|Abu Dhabi|Weekday Happy Hours|NEW 0 znaków: 
+QF|SHORT_DESC|deals|80e30d72-7248-44df-97de-71c80a41ccb4|Ras Al Khaimah|Socials Free Flow|OLD 15 znaków: Every Thursday.
+QF|SHORT_DESC|deals|837c7b02-4c95-44b0-bfd4-97e993443685|Abu Dhabi|Brunch: Hakkasan|OLD 26 znaków: First Friday of each month
+QF|SHORT_DESC|deals|a012a140-87d1-4905-8aa3-ada770b178b6|Abu Dhabi|Day pass: Grand Hyatt Abu Dhabi|OLD 0 znaków: 
+QF|SHORT_DESC|deals|a18758a3-de6b-461c-be78-d8a749d6d696|Ras Al Khaimah|Ladies Night at Socials|OLD 14 znaków: Every Tuesday.
+QF|SHORT_DESC|deals|bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5|Ras Al Khaimah|Business Lunch at Socials|OLD 17 znaków: Monday to Friday.
+QF|SHORT_DESC|deals|ec21df5b-183c-4c37-8e08-f8c22c90a576|Abu Dhabi|Brunch: Altitude Brunch by Ray's Bar|OLD 0 znaków: 
+QF|SHORT_DESC|deals|ff8865df-379f-4c26-b6b6-db41135ae045|Abu Dhabi|Day pass: Hilton Abu Dhabi Yas Island|OLD 0 znaków: 
+QF|NO_HOURS|places|00567a8f-04ad-40ba-936e-14f571f3f64e|Ras Al Khaimah|Flipped Park Ras Al Khaimah|NEW kids
+QF|NO_HOURS|places|0087c915-48d0-4649-a044-e5fe2a3a523f|Sharjah|Sharjah Paintball Park|NEW active
+QF|SHORT_DESC|places|09078754-a3b7-45d4-a962-8061acc41901|Dubai|Twiggy by La Cantine|OLD 53 znaków: Lagoon beach club and restaurant at Park Hyatt Dubai.
+QF|NO_HOURS|places|0a21b4c4-b95e-4458-abd6-bdb349b4dc54|Ras Al Khaimah|Dhayah Fort|OLD museums
+QF|NO_HOURS|places|10830757-a6bb-46f9-bbac-b5d1c47a5256|Sharjah|Khor Kalba Fort|OLD museums
+QF|NO_HOURS|places|109cdc74-cc89-4a7e-b2b9-97cfbebfa162|Fujairah|Ain Al Madhab Gardens|OLD parks
+QF|NO_HOURS|places|124b25b0-e172-4689-9779-00c80d527839|Al Ain|Trampo Al Ain|NEW kids
+QF|NO_HOURS|places|124e0e93-622f-4591-8d14-7061174c6fc8|Abu Dhabi|Masdar Park|OLD parks
+QF|NO_HOURS|places|129eba96-e1cc-4818-acce-4ec8c878b8ee|Ajman|Ajman Flag Park|NEW parks
+QF|NO_HOURS|places|140d60b8-0dcd-4e18-83cf-0616bf273cd1|Ras Al Khaimah|Adventure Sports RAK|NEW active
+QF|NO_HOURS|places|14faf6bf-3a5d-4a50-9bf9-ac001dd179fd|Ras Al Khaimah|Wadi Naqab Trail|NEW active
+QF|NO_HOURS|places|176fbcad-aada-4a54-8cea-ecba6ca3e7b8|Ajman|Al Jurf Family Park|NEW parks
+QF|NO_HOURS|places|184f7149-e3e9-4cbd-af50-20d1bec7686f|Ras Al Khaimah|Kuwaiti Souq|OLD markets
+QF|NO_HOURS|places|1b69373d-beb0-41c2-bd1f-8c74cd5a877b|Fujairah|Masafi Friday Market|OLD markets
+QF|SHORT_DESC|places|1deb9a6f-5119-4edf-bc18-3699a545cea6|Dubai|Bla Bla Dubai|OLD 53 znaków: Beach club with a pool by day and many bars by night.
+QF|NO_HOURS|places|1eaf3cf4-0c02-4938-aebe-531f1b9b26c0|Ras Al Khaimah|Mohammed Bin Salem Mosque|OLD attractions
+QF|NO_HOURS|places|20862435-1062-4212-9a05-d6b8760bce73|Dubai|Expo City Dubai|OLD attractions
+QF|NO_HOURS|places|209f2772-a8c0-4396-970e-0781e659d2e1|Ajman|Ajman Gold Souq|NEW markets
+QF|NO_HOURS|places|2a0afc41-df18-4195-8210-1706a723da48|Ras Al Khaimah|Bassata Village|NEW attractions
+QF|NO_HOURS|places|2d58a344-44f7-421f-b594-ac8f8081cdff|Fujairah|Musical Road|OLD attractions
+QF|NO_HOURS|places|2ed21d11-e07b-41ab-aeae-4130a0c22409|Umm Al Quwain|The Zoo Wildlife Park UAQ|NEW kids
+QF|NO_HOURS|places|3791580f-3c8e-4a6c-a4bd-be284e2bb25c|Dubai|Hindi Lane|OLD markets
+QF|NO_HOURS|places|38703f9f-aa7a-452c-aa01-5f65dc86c3f4|Ras Al Khaimah|Bear Grylls Explorers Camp|OLD active
+QF|NO_HOURS|places|390f1d2b-9375-45d7-b7d6-e2de5239eaa7|Dubai|Art Tour at Hotel Indigo Dubai Downtown|OLD museums
+QF|NO_HOURS|places|39d8998d-b06b-43f6-968e-80a258bee51b|Al Ain|Sheikh Zayed Desert Learning Centre|NEW museums
+QF|NO_HOURS|places|3a6d2fe7-38a3-4f56-9d2a-e746da3535ed|Sharjah|Souk Sharq|OLD markets
+QF|NO_HOURS|places|3af3f91f-58dd-4791-a612-2df9891e29b9|Ras Al Khaimah|Al Rams Mangroves|NEW parks
+QF|SHORT_DESC|places|423f893a-426f-45fa-9589-bbc5f3c8be21|Umm Al Quwain|Umm Al Quwain Mangrove Beach|OLD 55 znaków: Beach and lagoon with mangroves, kayaking and birdlife.
+QF|NO_PIN|places|42991db7-1337-4788-9ce2-77cf86d9430a|Ajman|Ajman Murals|OLD Al Bustan & city centre
+QF|NO_HOURS|places|42991db7-1337-4788-9ce2-77cf86d9430a|Ajman|Ajman Murals|OLD attractions
+QF|SHORT_DESC|places|43fd00af-5639-4af8-88ba-afe6e46ade58|Dubai|Nikki Beach Dubai|OLD 55 znaków: Beach club with a large pool, daybeds and a restaurant.
+QF|NO_PIN|places|440018e3-39f3-4a10-833b-b163332cd093|Abu Dhabi|Pixoul Gaming|OLD Al Qana
+QF|NO_HOURS|places|44b70416-be5f-4650-a37e-72f52a400568|Sharjah|Madar|OLD attractions
+QF|NO_HOURS|places|48650433-0c3e-4ebc-83b8-0ca52867957f|Abu Dhabi|Yas Marina Circuit driving experience|OLD active
+QF|NO_HOURS|places|49673f79-ee80-4385-8ea2-61ee1c31ecc3|Fujairah|Seven Summit Hiking Trail|NEW active
+QF|NO_HOURS|places|4d3b37d3-ac89-4ad0-87ba-cca16e193ba6|Ras Al Khaimah|Ras Al Khaimah Zoo|NEW kids
+QF|NO_HOURS|places|4e889f7f-0696-4e5e-be73-39e69e3667e9|Sharjah|Sharjah National Park|NEW parks
+QF|NO_HOURS|places|4f238160-ee73-48e1-904e-01fc63761756|Sharjah|Diving in Khorfakkan|OLD active
+QF|NO_HOURS|places|5072e5f2-7947-417d-ac62-facb6d79a1db|Al Ain|Al Amal Park|NEW parks
+QF|NO_HOURS|places|564f16da-11cc-46b1-880c-4fc0d8eed6ed|Ajman|Ghabat Al Regayeb Park|NEW parks
+QF|NO_HOURS|places|59df6883-b92e-40b6-9a7d-8515ba41390c|Ras Al Khaimah|Al Mazraa Fort|NEW museums
+QF|NO_HOURS|places|5c97574f-9043-4e49-8e98-ef28c2a63a2c|Ras Al Khaimah|Al Uraibi Park|NEW parks
+QF|NO_HOURS|places|635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5|Dubai|Brown Bear Magic Cafe & Shop|OLD kids
+QF|NO_HOURS|places|669abeb1-02b9-4e8a-bd14-31374f125189|Ajman|Bin Sultan Mosque|OLD museums
+QF|SHORT_DESC|places|674feaa1-a560-4b3d-ad1f-75d15845500f|Abu Dhabi|Sheikha Fatima Park|OLD 47 znaków: Skate park, dog park, cafes and outdoor cinema.
+QF|NO_HOURS|places|67dc0b77-0a3e-42bf-bbe1-1e5d8499aa54|Ajman|Hamidiya Park|NEW parks
+QF|NO_HOURS|places|68639982-c1a6-43be-a2fc-dc4be41e4bf3|Umm Al Quwain|Al Labsah Camel Racetrack|OLD attractions
+QF|NO_HOURS|places|6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8|Ras Al Khaimah|Tridom Indoor Theme Park|NEW kids
+QF|PIN_CITY|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|25.7632,55.9568 poza: Sharjah
+QF|NO_HOURS|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|OLD parks
+QF|NO_HOURS|places|6cbc99d5-6655-431b-9376-124826d5528e|Sharjah|Kalba Corniche|OLD parks
+QF|SHORT_DESC|places|709fdb38-1644-4d38-ac3f-815ed48ce9dc|Ajman|Ajman Open Beach|NEW 58 znaków: Open public beach in Ajman for swimming and evening walks.
+QF|NO_HOURS|places|7616215a-5a76-4a4e-b44f-8dad4d63fa0b|Sharjah|Sira Khorfakkan (Shark Island)|OLD active
+QF|NO_HOURS|places|777260ac-730d-47f3-b7cc-97ded031156e|Umm Al Quwain|Umm Al Quwain Corniche|NEW parks
+QF|NO_HOURS|places|7829d0f6-3e63-4bdd-bee7-e5492702fa67|Sharjah|Al Safya Park|NEW parks
+QF|NO_HOURS|places|78f67ea4-3b5b-4266-9d45-68005f4ad1a1|Fujairah|Barracuda Diving Center|NEW active
+QF|NO_HOURS|places|7b9d5eb7-b579-4cef-a795-7e3f384e16ce|Ras Al Khaimah|Al Qawasim Corniche|OLD parks
+QF|NO_HOURS|places|7d276953-3e82-49d9-aa8f-5a0747eba1bc|Dubai|Spice Souk|OLD markets
+QF|NO_HOURS|places|7d51caef-5faf-4bfe-8954-b1e8cd72a1ce|Ajman|Aamnah Bint Ahmad Al Ghurair Mosque|OLD attractions
+QF|NO_HOURS|places|7f9e5b7c-43d4-46a8-aea5-1d1d92f21096|Ajman|Ajman Water Park|NEW active
+QF|NO_HOURS|places|80c65771-d49f-43e2-bd7f-c019f655678e|Ajman|Al Sharia Rest Area (Masfut)|OLD parks
+QF|NO_HOURS|places|82f57486-d26d-4c12-8f91-a7fe30b00143|Ajman|Ajman Marina|NEW attractions
+QF|NO_HOURS|places|87349bef-8a01-45a2-abf1-c23be547ef49|Al Ain|Cheeky Monkeys Al Ain|NEW kids
+QF|NO_HOURS|places|8adde3f6-2757-47a6-9421-bea2c79216bb|Ras Al Khaimah|Mangrove kayaking (Al Qawasim Corniche)|OLD active
+QF|NO_HOURS|places|8b836892-5543-4fbb-a97a-98dc899ac7c1|Al Ain|Battleworld Al Ain|NEW kids
+QF|NO_HOURS|places|90610ecf-6323-4759-a374-674d70ea5a32|Sharjah|Prison Island Sharjah|NEW active
+QF|NO_HOURS|places|90f428d3-0ae2-4a0f-9a9a-974906ed19bb|Sharjah|Pearls Kingdom|OLD active
+QF|NO_HOURS|places|9437b695-b01a-43da-be3b-5a9a12ab022c|Sharjah|Flipped Park Sharjah|NEW kids
+QF|NO_HOURS|places|9dd7def3-ea5b-45fb-bff9-669289909f3d|Ajman|Al Zorah Mangrove Kayaking|OLD active
+QF|NO_HOURS|places|a253a6b7-d3d1-435d-8109-ba41d32b34b6|Ajman|Masfout Museum|OLD museums
+QF|NO_HOURS|places|a2c0488f-a8ee-4042-aa65-a1b1fa84f67a|Dubai|Mushrif Mountain Bike Trail|OLD active
+QF|NO_HOURS|places|a5092200-1fbb-492f-8a54-e94a30a048d0|Sharjah|Kshisha Park|NEW parks
+QF|PIN_CITY|places|a6580709-89e2-479d-9ac0-8b74c71aa195|Fujairah|Awhala Fort|24.9079,56.3039 poza: Fujairah
+QF|NO_HOURS|places|a6580709-89e2-479d-9ac0-8b74c71aa195|Fujairah|Awhala Fort|NEW museums
+QF|SHORT_DESC|places|a7ec0b70-ed20-4e5c-84eb-662f58221e4d|Abu Dhabi|Capital Garden|OLD 50 znaków: Central fountain, playground and basketball court.
+QF|NO_HOURS|places|a9404db8-4230-42c3-b2c6-c8d77dade588|Fujairah|Fujairah Corniche|NEW parks
+QF|NO_HOURS|places|a9487299-c84c-4813-a73a-7851c47e35c3|Ajman|Ajman Dhow Yard|OLD attractions
+QF|NO_HOURS|places|add7eabc-7419-4271-9c48-845bdb14d236|Sharjah|Fili Heritage Souq|OLD markets
+QF|NO_HOURS|places|b0421ecf-21ac-43d7-9dd6-ce924587ed47|Ras Al Khaimah|Al Rams Museum|NEW museums
+QF|NO_HOURS|places|b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f|Fujairah|Fujairah Adventure Park|OLD active
+QF|NO_PIN|places|b3b89e10-4697-422a-9171-91199c2eb965|Ras Al Khaimah|San Enertech Farm|OLD 
+QF|SHORT_DESC|places|b3dfb4d3-b321-490d-8397-b3cbdae1b1cc|Dubai|Skydive Dubai|OLD 58 znaków: Tandem skydives over Palm Jumeirah and a desert drop zone.
+QF|NO_HOURS|places|b4195768-be79-40c4-8a52-18c686185475|Ajman|Al Waraa Lake (Masfut)|OLD parks
+QF|SHORT_DESC|places|b46f7da9-9987-40cc-a683-ea4c2a06e8fd|Abu Dhabi|Hudayriyat Mar Vista Public Beach|OLD 53 znaków: Public beach next to cycling routes and sports zones.
+QF|NO_HOURS|places|b5b3476c-8394-470c-9e99-4fbd99d67fc5|Umm Al Quwain|Umm Al Quwain Fish Market|NEW markets
+QF|NO_HOURS|places|b5b65fe1-65e2-49fe-af56-f0abe095650e|Sharjah|Al Hefaiyah Lake|OLD parks
+QF|SHORT_DESC|places|b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839|Dubai|The Courtyard Playhouse|OLD 52 znaków: Community theatre for improv, comedy and screenings.
+QF|NO_HOURS|places|b84b8a91-e3d9-40d6-aaa3-d5d5b3ad39a6|Ajman|Funtastico|OLD attractions
+QF|NO_HOURS|places|ba49757a-ecfb-4b75-b120-dfcc79c88d24|Dubai|Snow Cinema at Ski Dubai|OLD attractions
+QF|NO_HOURS|places|bad27142-201c-4937-bbe5-21d0a89af5d8|Ajman|Good Earth Organic Farm|NEW kids
+QF|NO_HOURS|places|bc28002b-1a82-45ec-b622-a2f2b27f75ed|Sharjah|Al Noor Island|OLD parks
+QF|NO_HOURS|places|bd4b1ae8-7916-4e1c-9164-5332e8cc60ee|Sharjah|Al Qasba|OLD markets
+QF|SHORT_DESC|places|c12d510f-db70-4e8e-9ea4-0b1da3bfefd2|Fujairah|Snoopy Island|OLD 56 znaków: Small island off Al Aqah beach, popular for snorkelling.
+QF|NO_HOURS|places|c66cf6fd-4904-43fe-8663-ad059b22b591|Al Ain|Sci Fi Land Al Ain|NEW kids
+QF|NO_HOURS|places|c7af6f85-8e66-40ac-92de-aab4fe2a6078|Dubai|Reem Flora Flower Market|OLD markets
+QF|NO_HOURS|places|ca5e557b-876b-4dae-bd9c-f2033dc534e6|Abu Dhabi|Kayaking the Eastern Mangroves|OLD active
+QF|NO_PIN|places|cc1db7cb-6147-40f1-860c-dbc197bd60b1|Fujairah|Abandoned Masjid Dibba|OLD Dibba Al Fujairah
+QF|NO_HOURS|places|cc306842-ba73-4429-ae46-b4622f3dda27|Ajman|Manama Museum|OLD museums
+QF|NO_HOURS|places|ccef48fc-7615-481b-9971-eec09015ddec|Ras Al Khaimah|Dino World|NEW kids
+QF|NO_HOURS|places|cdc7e56e-357d-4969-9a77-cc9466ffc1a2|Dubai|Al Barsha Pond Park|OLD parks
+QF|NO_HOURS|places|cefda1a8-e854-4c59-a703-5f7cb814d7d8|Sharjah|Adventureland Sharjah|NEW kids
+QF|SHORT_DESC|places|cfc63a0e-28a8-46f9-b61c-373349c7fa2c|Dubai|Real Madrid World|OLD 50 znaków: Football-themed park with rides and club exhibits.
+QF|NO_HOURS|places|d06853b3-918c-4ea4-b244-a910f98e1322|Ras Al Khaimah|Hidden Oasis Wadi Shehah|NEW active
+QF|NO_HOURS|places|d0f21470-33a3-4b69-b0de-1ff1df865f54|Umm Al Quwain|Orange Hub UAQ|NEW kids
+QF|NO_HOURS|places|d12f3807-4bdb-4299-9fcf-0bebdcb2da8f|Sharjah|Orange Wheels Al Mamsha|NEW kids
+QF|NO_HOURS|places|d21c15c0-9125-4bb3-9fd6-acec460130e9|Fujairah|Fujairah Dam|NEW attractions
+QF|NO_PIN|places|d2ea6b67-1ef1-4aa8-997b-a20fa7078962|Sharjah|Shees Heritage Museum and Library|OLD Khorfakkan
+QF|NO_HOURS|places|d2ea6b67-1ef1-4aa8-997b-a20fa7078962|Sharjah|Shees Heritage Museum and Library|OLD museums
+QF|NO_HOURS|places|d3fd47bd-bc6e-4816-a12f-e6deb4b45adf|Sharjah|Natural History & Botanical Museum|OLD museums
+QF|NO_HOURS|places|d41489f0-7a56-4dfc-b77f-844977b4637d|Sharjah|Bait Al Serkal and Bait Obaid Al Shamsi|OLD museums
+QF|NO_HOURS|places|d578dd42-e18a-41e7-b5e2-6718e81003dd|Sharjah|Kalba Ice Factory|OLD museums
+QF|NO_HOURS|places|d94ef222-c2aa-4071-98f0-5f4ff9778a5b|Abu Dhabi|Emirates Palace public areas|OLD attractions
+QF|NO_HOURS|places|d968699c-a0a8-48a3-a1e5-3f3369eec873|Al Ain|Kids Nation Makani Zakher|NEW kids
+QF|NO_HOURS|places|dee8396e-2a12-45e7-89d8-767c2fbbbe03|Sharjah|Dibba Al Hisn Fort|OLD museums
+QF|SHORT_DESC|places|e120652b-48f9-450f-852e-6402f538c80e|Dubai|Kyma Beach|OLD 57 znaków: Greek-style beach club and restaurant on Palm West Beach.
+QF|NO_HOURS|places|e3557f26-9555-4308-8e86-d268b1b0f68f|Umm Al Quwain|Stray Dogs Center UAQ|OLD kids
+QF|NO_HOURS|places|e74526fc-ae5c-4906-9166-486ce528d0eb|Abu Dhabi|Central Yas Bay|OLD attractions
+QF|NO_HOURS|places|e9164037-54df-4ad0-a1a2-5d0ab7741b53|Fujairah|Fujairah International Marine Club|NEW active
+QF|NO_HOURS|places|ead8daca-663f-41bb-94c9-e400fdf69d3d|Fujairah|Al Aqah Heritage Village and Car Museum|OLD museums
+QF|NO_HOURS|places|efe471cb-e423-4700-9e8a-ca35241c09fd|Sharjah|Fili Petting Farm|OLD active
+QF|NO_HOURS|places|eff637c7-41dc-43b1-b26f-b47e39fbdc42|Sharjah|Escapology Sharjah|NEW active
+QF|NO_HOURS|places|f45115f5-0a58-4ec3-a77f-9bc6f096139e|Sharjah|Fili Fort|OLD museums
+QF|NO_HOURS|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|OLD kids
+QF|NO_HOURS|places|f4b01d41-6ac2-4a7b-b3cf-278c6ce2dddf|Al Ain|Al Ain Central Market|NEW markets
+QF|NO_HOURS|places|f58d82a4-826f-4f3c-8686-6a695ad36fbc|Al Ain|Jebel Hafeet Park|NEW parks
+QF|NO_HOURS|places|f6602545-1d80-438b-b9db-5090dda9e092|Ras Al Khaimah|Creative Hands Pottery Studio|NEW studios
+QF|NO_HOURS|places|f6e54a8b-47b4-46aa-8bd5-03f41d0a1006|Sharjah|Flag Island|OLD parks
+QF|NO_HOURS|places|fa2d33bd-387e-4118-bfda-845fd09302e0|Dubai|Dubai Opera|OLD museums
+QF|NO_HOURS|places|fc418f0f-427e-4341-9df2-248ee55ae24d|Fujairah|Al Taiba Heritage Museum|NEW museums
+QF|NO_HOURS|places|ff5caadf-6c96-4642-890b-9436ffbea108|Umm Al Quwain|Old Bazaar Umm Al Quwain|NEW markets
+QF|SUM|NO_PIN=25 (nowe 13, stare 12)|SHORT_DESC=70 (nowe 15, stare 55)|NO_HOURS=110 (nowe 51, stare 59)
 QF|DONE
-POP|396 wpisów
-TD|2026-12-11|218|411|540|1169
-TD|2026-12-12|262|395|540|1197
-TD|2026-12-13|229|360|540|1129
-TD|2026-12-14|191|364|540|1095
-TD|2026-12-15|185|394|540|1119
-TD|2026-12-16|180|415|540|1135
-TD|2026-12-17|190|397|540|1127
-TD|2026-12-18|198|409|540|1147
-CE|Strony organizatorów i Meetup (bot wydarzeń)|207|3.89|0.019
-CE|Instagram (oficjalne konta)|184|0.94|0.005
-CE|Sprzedawcy biletów (Platinumlist, Q-Tickets)|55|0.05|0.001
+POP|403 wpisów
+TD|2026-12-12|305|396|596|1297
+TD|2026-12-13|264|359|596|1219
+TD|2026-12-14|223|367|596|1186
+TD|2026-12-15|219|396|596|1211
+TD|2026-12-16|221|418|596|1235
+TD|2026-12-17|230|398|596|1224
+TD|2026-12-18|234|409|596|1239
+TD|2026-12-19|256|394|596|1246
+CE|Strony organizatorów i Meetup (bot wydarzeń)|328|4.92|0.015
+CE|Instagram (oficjalne konta)|198|1.14|0.006
+CE|Sprzedawcy biletów (Platinumlist, Q-Tickets)|108|0.19|0.002
 CE|Prasa (wskazówki)|2|1.03|0.515
 CE|Newslettery|0|0.00|brak nowych
-CE|RAZEM 7 dni|448|5.91|0.013
-CE|KONTROLA I POPRAWKI (nie tworzą wydarzeń)|-|12.14|price_finder.py 6.47, hours_find.py 4.02, photo_ai_check.py 0.57, source_verify.py 0.51, content_ai_check.py 0.18, hotels.py 0.16, board_tours.py 0.12, fill_desc.py 0.07
-CE|EMIRAT|Dubai|225|660
-CE|EMIRAT|Abu Dhabi|136|274
-CE|EMIRAT|Sharjah|26|65
-CE|EMIRAT|Ras Al Khaimah|33|61
-CE|EMIRAT|Fujairah|5|32
-CE|EMIRAT|Al Ain|17|25
-CE|EMIRAT|Ajman|6|20
+CE|RAZEM 7 dni|636|7.29|0.011
+CE|KONTROLA I POPRAWKI (nie tworzą wydarzeń)|-|12.12|price_finder.py 6.48, hours_find.py 4.02, photo_ai_check.py 0.66, source_verify.py 0.48, content_ai_check.py 0.20, board_tours.py 0.12, fill_desc.py 0.07, ig_time_image.py 0.03
+CE|EMIRAT|Dubai|319|748
+CE|EMIRAT|Abu Dhabi|180|312
+CE|EMIRAT|Ras Al Khaimah|72|104
+CE|EMIRAT|Sharjah|30|67
+CE|EMIRAT|Fujairah|10|37
+CE|EMIRAT|Al Ain|17|27
+CE|EMIRAT|Ajman|8|19
 CE|EMIRAT|Umm Al Quwain|0|2
-ZQ|PIN_FAR|events|09681e7f-a66a-4dee-a2bc-8f590258a4e5|Dubai|The Pavilion, QE2|Deira & Bur Dubai|Expo City & Dubai South|32.9
 ZQ|OTHER|events|0c4f5222-9e11-44fa-a2cf-18404a6123fd|Abu Dhabi|Abu Dhabi|brak pinezki
-ZQ|OTHER|events|11032540-304b-4cb6-b77a-3d9c4f215843|Dubai|Palm Tree Court, Crafty Fox Gastropub & Sports Bar|brak pinezki
+ZQ|PIN_FAR|events|0d76d38d-4d4d-4e20-8868-d2522cb90607|Abu Dhabi|Grand Arena, Liwa Village|Al Dhafra|Downtown|daleko
+ZQ|OTHER|events|119f4063-9c7b-40fb-84a6-c24f580fa23a|Sharjah|Sharjah Marmalade for Aquatic Life|brak pinezki
+ZQ|OTHER|events|14aca233-91be-4e54-a3dd-8d6eeed6c186|Dubai|Buffalo Wings & Rings|brak pinezki
+ZQ|OTHER|events|1715fbe5-765e-4419-9fd5-dd3fc1e9dec5|Sharjah|متحف الشارقة للفنون|brak pinezki
+ZQ|OTHER|events|25358f2a-e039-4b1a-8621-bd3f664ce2b5|Sharjah|Sharjah Museums|brak pinezki
 ZQ|OTHER|events|29f02bdc-4510-49a8-893b-55547f694536|Abu Dhabi|Fahid Island|pin
+ZQ|OTHER|events|2b1edf9a-dd64-4384-bb30-b5b9f49cb215|Abu Dhabi|Kayan Wellness Festival, Fahid Island|pin
 ZQ|OTHER|events|2c6cca6e-759f-4f0d-9b2c-a5bc84afe246|Sharjah|Sharjah Museums|brak pinezki
 ZQ|OTHER|events|2d764bff-c535-43b4-b0de-e928aed230e2|Abu Dhabi|Al Maya Island & Resort|pin
+ZQ|OTHER|events|339325c9-8bd3-4d05-94d5-042ab0e71726|Dubai|Al Qudra desert|pin
+ZQ|OTHER|events|34179561-2435-43f5-b881-43c6d9290386|Sharjah|Sharjah Department of Culture|brak pinezki
+ZQ|OTHER|events|36f32b6b-d309-4f95-825d-9add21319c4e|Sharjah|Sharjah Archaeology Museum|pin
 ZQ|OTHER|events|3bc1f80e-8386-458b-930f-e65801fe3bfe|Dubai|Al Marmoom Oasis|pin
+ZQ|OTHER|events|3c9359f9-3f72-4b3f-90a8-56c11bc1b86f|Dubai|Helipad|brak pinezki
+ZQ|OTHER|events|3fe55c6f-1514-4418-b945-5f6779c94bdb|Abu Dhabi|Sweihan Desert|brak pinezki
+ZQ|OTHER|events|48c63c4a-b49a-4c18-ad37-ac58de3931c6|Abu Dhabi|Belgian Beer Cafe Abu Dhabi|pin
 ZQ|OTHER|events|4b6fb64e-888f-4002-8c18-6d75f1381273|Sharjah|Sharjah Wanderers Sports Club|pin
+ZQ|OTHER|events|516e751c-cb24-4edd-895d-95263998854b|Sharjah|Sharjah Cricket Stadium|brak pinezki
+ZQ|PIN_FAR|events|53023118-4b7a-490d-97a4-3ae173af0d4e|Abu Dhabi|Erth Abu Dhabi|Khor Al Maqta|Downtown|12.1
 ZQ|OTHER|events|5cfe4e96-2761-4429-9200-9dfeb194b443|Abu Dhabi|Abu Dhabi Culture Winter Camps|brak pinezki
 ZQ|OTHER|events|715fbe2c-d0aa-4da6-a9d8-b3edc0996d69|Sharjah|The Photography Gallery|pin
-ZQ|OTHER|events|86b3e68f-11b0-48f7-9084-97ddcc301908|Dubai|Pearl Wisdom School, Abu Hail|pin
-ZQ|OTHER|events|8bc441c9-8475-4f43-a3ad-d0549eee2b3d|Sharjah|Shams Creative Fest|brak pinezki
+ZQ|OTHER|events|806fc5a4-941a-4118-b040-f9c955baf915|Abu Dhabi|InterContinental Abu Dhabi|brak pinezki
+ZQ|OTHER|events|8bc441c9-8475-4f43-a3ad-d0549eee2b3d|Sharjah|Shams Creative Fest|pin
+ZQ|OTHER|events|9631dc80-3487-42c3-b63f-dbeafa5276fa|Abu Dhabi|Al Qua'a, Abu Dhabi|pin
 ZQ|OTHER|events|9afc760b-47c9-401d-a9bf-0e48a15d0241|Sharjah|Cultural Palace, Sharjah|pin
-ZQ|PIN_FAR|events|9c6bcb3e-2aeb-4cb1-a278-764d30b2552d|Dubai|Emirates Golf Club|Dubai Marina & JBR|Downtown & Business Bay|13.3
 ZQ|OTHER|events|9eaf203c-99f0-49c0-bd93-7bb999a4fbb5|Dubai|Kutubna Cultural Center|pin
-ZQ|OTHER|events|a1fe7596-04ee-4e4a-9007-e3d113ed9913|Sharjah|Sharjah Old Cars Festival|brak pinezki
-ZQ|OTHER|events|a550f345-454a-4746-b3bb-38104d47594b|Sharjah|Kebdah Canyon|brak pinezki
+ZQ|PIN_FAR|events|a005484c-af78-4080-8971-3e952888672e|Dubai|Jumeirah Zabeel Saray|Deira & Bur Dubai|Dubai Marina & JBR|21.5
+ZQ|OTHER|events|a1fe7596-04ee-4e4a-9007-e3d113ed9913|Sharjah|Sharjah Old Cars Festival|pin
+ZQ|OTHER|events|a23c8e20-6894-42e4-b770-0958b83918e6|Dubai|The Petshop Megastore, DIP, Stray Dogs Center UAQ|brak pinezki
+ZQ|PIN_FAR|events|a4604cbf-a9b7-4eab-8b49-844cf6e0be0c|Dubai|Grand Lounge, QE2|Deira & Bur Dubai|Dubai Marina & JBR|18.6
 ZQ|OTHER|events|a65c75ba-577a-46a7-be93-e0c751c25988|Dubai|Féminité Dubai|brak pinezki
 ZQ|OTHER|events|a836b261-cb19-4783-95ea-1dde24cd30bd|Sharjah|Sharjah Cricket Stadium|pin
-ZQ|OTHER|events|b08a6ca7-d1e5-487d-b59d-61476f6539e6|Sharjah|Sharjah Cricket Stadium|pin
-ZQ|OTHER|events|c7049dc0-31aa-4457-8186-9afbba9c29bb|Abu Dhabi|Bookends Preloved Bookshop|brak pinezki
+ZQ|OTHER|events|ac5bde93-3418-4df0-9511-782c5b473344|Abu Dhabi|Fahid Island|pin
+ZQ|OTHER|events|c099b6e7-b537-4c79-a89c-89d928fd7b75|Sharjah|Beach Terrace|brak pinezki
+ZQ|OTHER|events|c7a392fa-a501-47e7-b0d4-7b40f87dfb90|Dubai|Saih Al Salam (Al Qudra)|pin
 ZQ|OTHER|events|c7d50768-8ab4-49a1-99e1-12167b6b115c|Abu Dhabi|Various locations|brak pinezki
 ZQ|OTHER|events|d7b414e4-afd6-47a9-b12a-6fbeb785a033|Dubai|The Fort – Lisaili|pin
 ZQ|OTHER|events|dd7e85c9-fe1d-4024-8324-351e768557b0|Sharjah|Sharjah Ladies Club|pin
-ZQ|OTHER|events|febcae36-c954-4fe8-9acd-06ad027d0520|Sharjah|Scarab Coffee Tech, Roastery & Café Solutions|pin
+ZQ|PIN_FAR|events|e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca|Abu Dhabi|Bani Yas Sports Club, Al Bateen Ladies Beach|Yas Island|Al Bateen|20.6
+ZQ|OTHER|events|f1590884-2318-480a-ab0f-74a8fc89305a|Sharjah|The Photography Gallery|pin
+ZQ|OTHER|events|f8048e43-19dc-4277-a94b-59ae4061dadc|Dubai|Winter City|brak pinezki
 ZQ|OTHER|deals|2c0c8888-5470-43c2-9a41-e1843eb8178a|Abu Dhabi|Anantara Retreat Santorini Abu Dhabi|pin
 ZQ|OTHER|deals|2e35cd68-91be-497c-9fda-747a3aff84d5|Abu Dhabi|25 Minutes to Tulum|pin
 ZQ|OTHER|deals|3341b243-7001-4a75-a787-c699cd68652d|Abu Dhabi|Al Maya Island & Resort|pin
-ZQ|OTHER|deals|3993a849-9067-4cec-a279-c30ec09e9ee2|Sharjah|Golden Sands Hotel & Residences|pin
 ZQ|OTHER|deals|4263aa62-69c4-46c9-b8a5-fe1be368f4e3|Sharjah|Coral Beach Resort Sharjah|pin
 ZQ|OTHER|deals|4b5eec81-1cba-4479-9c09-ba24f20e6945|Sharjah|Sheraton Sharjah Beach Resort & Spa|pin
 ZQ|OTHER|deals|6de03fcb-2932-4a60-8b26-302b832aaf54|Abu Dhabi|25 Minutes to Tulum|pin
@@ -563,10 +622,12 @@ ZQ|OTHER|deals|ccc59222-ea52-4565-afeb-8a6e73392ef4|Abu Dhabi|Al Maya Grill, Al 
 ZQ|OTHER|deals|d312d8bf-631e-4785-ab1d-436678dcb20c|Sharjah|Coral Beach Resort Sharjah|pin
 ZQ|OTHER|deals|d55f9f3a-9988-4301-8e3c-16bbc07ded9c|Sharjah|Coral Beach Resort Sharjah|pin
 ZQ|OTHER|deals|f3841500-4037-4957-a8e8-d9479ca3db49|Abu Dhabi|Al Maya Island & Resort|pin
-ZQ|OTHER|places|05b376a2-6228-4263-8686-b3214609fc29|Dubai|Moon Lake (Crescent Lake)|brak pinezki
+ZQ|OTHER|places|0087c915-48d0-4649-a044-e5fe2a3a523f|Sharjah|Sharjah Paintball Park|pin
+ZQ|OTHER|places|05b376a2-6228-4263-8686-b3214609fc29|Dubai|Moon Lake (Crescent Lake)|pin
 ZQ|OTHER|places|125d8b6c-948a-46c8-ad12-9ac87a6ecf98|Dubai|Al Qudra Lakes|pin
 ZQ|OTHER|places|13b64412-c7e8-4e62-8e3c-1ac78bff423a|Dubai|Al Marmoom Desert Conservation Reserve|pin
 ZQ|OTHER|places|1ab895f3-578a-41a6-bba0-11799b1954b6|Sharjah|The Flying Saucer|pin
+ZQ|OTHER|places|1bcf1a25-26dd-45a2-9509-dc0188ae1e5b|Sharjah|Al Heerah Beach|pin
 ZQ|OTHER|places|1fc5585c-d86e-4268-ad75-2629af6c376e|Abu Dhabi|Hop On Hop Off Tour Of Abu Dhabi|brak pinezki
 ZQ|OTHER|places|28e5cd44-e95e-40e6-ad28-d42637a87d92|Sharjah|Al Heera Beach|pin
 ZQ|OTHER|places|2c8841e2-5d75-4ba0-82f5-da9ead473fcb|Dubai|Sunset Camel Safari Dubai with Al Khayma Camp, BBQ Dinner and Stargazi|pin
@@ -576,21 +637,20 @@ ZQ|OTHER|places|331e5c05-a483-4400-96d4-2d4dc91133dc|Dubai|Exclusive Desert Expe
 ZQ|OTHER|places|35bae0be-d310-4202-a375-3c16f3ef1244|Dubai|Al Qudra Cycle Track|pin
 ZQ|OTHER|places|37014548-093a-4df6-98f8-767cbb7db75e|Dubai|Evening Luxury Heritage Safari At Al Marmoom Bedouin Experience|pin
 ZQ|OTHER|places|3948ce64-f089-48ec-b93c-961fa5952455|Sharjah|Al Hamriyah Beach|pin
-ZQ|PIN_FAR|places|3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55|Dubai|Dubai Marina Royal Dinner Cruise + Shared Transfers|Dubai Marina & JBR|Deira & Bur Dubai|20.7
-ZQ|PIN_FAR|places|3ff79d69-d063-44a3-bf01-3ea7cb313351|Dubai|Fishing Trip Boat Tour|Dubai Marina & JBR|Deira & Bur Dubai|20.3
 ZQ|OTHER|places|4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4|Sharjah|Yamaha 90 CC Quad Bike Desert Self Drive Experience|brak pinezki
+ZQ|OTHER|places|4e889f7f-0696-4e5e-be73-39e69e3667e9|Sharjah|Sharjah National Park|pin
 ZQ|OTHER|places|5c569953-230f-439e-8067-da075b712612|Dubai|DEWA Sustainability and Innovation Centre|pin
-ZQ|OTHER|places|5ed3c9ff-c04f-4e42-b1a6-04159bdb1911|Sharjah|Hop-On Hop-Off City Sightseeing Bus Tour in Sharjah|brak pinezki
 ZQ|OTHER|places|62f8042b-efc7-44e0-89b3-0d512354e176|Abu Dhabi|Private Highlights of Abu Dhabi|brak pinezki
 ZQ|OTHER|places|6855bc3e-7b66-4e10-83a1-bc7fe213d30f|Dubai|Lake of Expo|pin
-ZQ|PIN_FAR|places|68bc44f0-3354-40ee-9a1d-01de9ab65364|Dubai|Big Red Adventure Tours: Dune Buggy in Dubai|Hatta|Dubai Marina & JBR|daleko
 ZQ|OTHER|places|69227039-8435-4605-b526-6a6e9a290f98|Dubai|Platinum Heritage|pin
-ZQ|PIN_FAR|places|6ad6709b-20da-4464-acbf-1f2fc3dec906|Dubai|Story of Dubai Tour with Lunch & Shared Transfers|Deira & Bur Dubai|Downtown & Business Bay|4.1
+ZQ|PIN_FAR|places|6a7d5800-bea0-4879-a2dc-0dcbb1e0d255|Sharjah|Al Qurm Protected Area|Khor Fakkan & Kalba|Mleiha & Central Region|daleko
 ZQ|OTHER|places|7b6d6c60-93cf-4759-8f8d-97b6be176478|Sharjah|Sharjah Archaeology Museum|pin
 ZQ|OTHER|places|7c7e2f5d-6ab9-4d75-822b-251726f9ed18|Dubai|Arabian Desert Camel Riding Centre|pin
 ZQ|OTHER|places|8076d70f-9387-4c4f-8c8b-bf9dd0f1c019|Sharjah|Sharjah Public Library|pin
+ZQ|OTHER|places|9437b695-b01a-43da-be3b-5a9a12ab022c|Sharjah|Flipped Park Sharjah|pin
 ZQ|OTHER|places|9b835d60-638f-43e4-819b-68b6a8035ad4|Dubai|Louvre Museum Abu Dhabi And Grand Mosque Tour From Dubai|brak pinezki
 ZQ|OTHER|places|a24b0d17-ddc8-47fb-804b-17d12700c576|Dubai|Al Marmoom Camel Racetrack|pin
+ZQ|OTHER|places|a5092200-1fbb-492f-8a54-e94a30a048d0|Sharjah|Kshisha Park|pin
 ZQ|OTHER|places|a81e0e58-e50d-4b12-960f-e3dd1beba9c1|Sharjah|Masaar Track|pin
 ZQ|OTHER|places|aecc7609-a6ac-492b-bfa6-ca7ee7bc3577|Dubai|Sunset Horse Riding at Al Marmoom Oasis with a 6-Course Bedouin Dinner|pin
 ZQ|OTHER|places|b2022ba9-84c2-4eca-bc36-49791e1a8185|Sharjah|Sharjah Science Museum|pin
@@ -598,20 +658,21 @@ ZQ|OTHER|places|b237a4b4-a601-4275-a66b-17e24414211d|Dubai|Love Lake|pin
 ZQ|PIN_FAR|places|b6dccbb5-4245-43fc-a285-830e8a253038|Dubai|Private Sightseeing Tour of the Golden City of Dubai|Jumeirah & City Walk|Deira & Bur Dubai|4.2
 ZQ|OTHER|places|c5cf693f-84c1-4c5b-b49f-0c7406713381|Dubai|Dubai Desert Conservation Reserve|pin
 ZQ|PIN_FAR|places|ce066a32-f5ef-42b7-bcdd-cd1dfb480f4d|Abu Dhabi|Art House Cafe & Etihad Modern Art Gallery|Al Bateen|Downtown|3.9
+ZQ|OTHER|places|cefda1a8-e854-4c59-a703-5f7cb814d7d8|Sharjah|Adventureland Sharjah|pin
 ZQ|OTHER|places|e0da0c0e-0bf1-4020-9f5c-e1412b8fcd75|Dubai|Dubai Red Dunes Desert Safari, Dune Bashing, Shows And BBQ Dinner|brak pinezki
-ZQ|PIN_FAR|places|e377af3b-6a4b-4664-83b3-755546d45bfb|Dubai|Dubai 1-Hour Marina Ain Cruise|Dubai Marina & JBR|Mirdif & Silicon Oasis|27.5
 ZQ|PIN_FAR|places|e4828e41-31e7-4af1-bbb7-7f468db4c027|Dubai|Dubai City Tour With Blue Mosque And Burj Khalifa|Palm Jumeirah|Downtown & Business Bay|13.6
 ZQ|OTHER|places|e69e086a-c09c-481c-894f-afaa54458897|Sharjah|Wasit Nature Reserve|pin
+ZQ|OTHER|places|eff637c7-41dc-43b1-b26f-b47e39fbdc42|Sharjah|Escapology Sharjah|pin
 ZQ|OTHER|places|f1978601-3881-4d3d-8beb-1e6d17985209|Sharjah|Sharjah Mosque|pin
 ZQ|OTHER|places|f462f73d-ce0d-4134-9951-e1ac85987bf4|Dubai|Fun City|brak pinezki
 ZQ|OTHER|places|f606c77d-58cb-4f61-8da0-a1bc421d29f6|Dubai|Morning Desert Adventure|brak pinezki
 ZQ|OTHER|places|f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0|Dubai|Snorkeling Trip in Fujairah with Shared Transfers from Dubai|brak pinezki
-ZQ|SUM|Abu Dhabi|Yas Island=119, Saadiyat Island=97, Downtown=95, Corniche=69, Mainland & Suburbs=41, Khor Al Maqta=37, Al Maryah Island=20, Al Dhafra=19, Other areas=18, Hudayriyat=17, ADNEC & Capital=14, Reem Island=10, Mina Zayed=10, Al Bateen=8
-ZQ|SUM|Ajman|Ajman=83
-ZQ|SUM|Al Ain|Al Ain=65
-ZQ|SUM|Dubai|Dubai Marina & JBR=293, Downtown & Business Bay=243, Palm Jumeirah=180, Jumeirah & City Walk=175, Deira & Bur Dubai=115, Al Quoz & Al Barsha=113, Dubai Hills & Al Khail=81, Creek Harbour & Festival City=44, Expo City & Dubai South=40, Mirdif & Silicon Oasis=31, Other areas=28, Hatta=10
-ZQ|SUM|Fujairah|Fujairah=77
-ZQ|SUM|Ras Al Khaimah|Ras Al Khaimah=158
-ZQ|SUM|Sharjah|Khor Fakkan & Kalba=45, Al Majaz & Al Qasba=38, Mleiha & Central Region=31, Other areas=30, Heart of Sharjah=26, Aljada & University City=13
-ZQ|SUM|Umm Al Quwain|Umm Al Quwain=16
-ZQ|DONE|kart 2509|other 76|pin_far 10
+ZQ|SUM|Abu Dhabi|Yas Island=128, Saadiyat Island=111, Downtown=92, Corniche=72, Mainland & Suburbs=43, Khor Al Maqta=42, Other areas=23, Al Dhafra=22, Al Maryah Island=19, Hudayriyat=18, ADNEC & Capital=15, Mina Zayed=11, Reem Island=10, Al Bateen=8
+ZQ|SUM|Ajman|Ajman=92
+ZQ|SUM|Al Ain|Al Ain=76
+ZQ|SUM|Dubai|Dubai Marina & JBR=301, Downtown & Business Bay=251, Palm Jumeirah=188, Jumeirah & City Walk=188, Deira & Bur Dubai=131, Al Quoz & Al Barsha=122, Dubai Hills & Al Khail=85, Expo City & Dubai South=49, Creek Harbour & Festival City=47, Mirdif & Silicon Oasis=38, Other areas=32, Hatta=12
+ZQ|SUM|Fujairah|Fujairah=91
+ZQ|SUM|Ras Al Khaimah|Ras Al Khaimah=214
+ZQ|SUM|Sharjah|Khor Fakkan & Kalba=45, Other areas=40, Al Majaz & Al Qasba=39, Mleiha & Central Region=31, Heart of Sharjah=26, Aljada & University City=14
+ZQ|SUM|Umm Al Quwain|Umm Al Quwain=21
+ZQ|DONE|kart 2747|other 95|pin_far 9
