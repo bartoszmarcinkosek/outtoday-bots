@@ -1,0 +1,22 @@
+# 11.12.2026: trudne karty bez pinezki – zapytania do Google Places (diag_places_find, PF_MANUAL=1)
+b3b89e10 | places | Ras Al Khaimah | San Enertech Farm Ras Al Khaimah
+440018e3 | places | Abu Dhabi | Pixoul Gaming Al Qana Abu Dhabi
+dee8396e | places | Sharjah | Dibba Al Hisn Fort
+62569975 | places | Sharjah | Mleiha Archaeological Centre
+3a6d2fe7 | places | Sharjah | Souk Sharq Khor Fakkan
+05b376a2 | places | Dubai | Moon Lake Al Qudra Dubai
+cc1db7cb | places | Fujairah | abandoned mosque Dibba Fujairah
+42991db7 | places | Ajman | Ajman murals street art
+b4195768 | places | Ajman | Al Waraa Lake Masfout
+d2ea6b67 | places | Sharjah | Shees Heritage Museum and Library Khor Fakkan
+8bc441c9 | events | Sharjah | Shams Sharjah Media City
+11032540 | events | Dubai | Crafty Fox Gastropub Palm Tree Court Dubai
+7553c09d | events | Sharjah | Al Kahif Desert Sharjah Maliha Road
+a1fe7596 | events | Sharjah | Sharjah Old Cars Club
+c7049dc0 | events | Abu Dhabi | Bookends Preloved Bookshop Abu Dhabi
+5fe87b19 | events | Fujairah | Fujairah equestrian club show jumping
+be1af85d | events | Abu Dhabi | Liwa sign Liwa Oasis
+b809dd87 | events | Fujairah | Fujairah Creative Centre
+36713166 | events | Ras Al Khaimah | Cedrus Ras Al Khaimah
+a550f345 | events | Sharjah | Kebdah canyon hike Sharjah
+a65c75ba | events | Dubai | Féminité Dubai
