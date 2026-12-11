@@ -218,3 +218,4 @@
 2026-12-11 | deal | f71f93aa-ca9f-4912-93be-8320f6d2518e | Wingsday Wednesday | got dinner-4 | AI: Shows a steak dinner, but the card is a wings deal at Wingers.
 2026-12-11 | event | d5411d8b-d6ee-49ba-a8b5-8e812418322e | Ice Skating Winter Camp | got family-50 | AI: Shows a sunset beach promenade, not an indoor ice skating camp or rink.
 2026-12-11 | event | f45c9e91-5b9c-4e31-93df-f30da3d08123 | BDP Chalet Sunday Raclette | got food-1 | AI: Wrong cuisine: the card is for Swiss raclette and French-style food, not Middle Eastern mezze.
+2026-12-11 | place | 140d60b8-0dcd-4e18-83cf-0616bf273cd1 | Adventure Sports RAK | got active-80 | AI WEAK: Fits the active theme, but shows an indoor gym, while the card is an outdoor operator.
