@@ -1,0 +1,69 @@
+{
+ "note": "12.12 03:07: Erth Abu Dhabi – pinezka była na restauracji Erth w Al Hosn, wydarzenie jest w hotelu Erth (OSM, strona organizatora: Erth Hotel); usunięte błędne: Grand Arena Liwa Village (geokoder: osiedle Liwa Village w mieście Abu Zabi), Al Qua'a (pinezka w Szardży), Al Qurm Protected Area w Kalbie (pinezka w Ras Al Khaimah). Dodane: Helipad i Banan Beach (ta sama nazwa miejsca co zatwierdzona karta z pinezką), Sharjah Ladies Club (OSM).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "53023118-4b7a-490d-97a4-3ae173af0d4e",
+   "set": {
+    "lat": 24.400291,
+    "lng": 54.475706
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "9631dc80-3487-42c3-b63f-dbeafa5276fa",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "6a7d5800-bea0-4879-a2dc-0dcbb1e0d255",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c9359f9-3f72-4b3f-90a8-56c11bc1b86f",
+   "set": {
+    "lat": 25.220889,
+    "lng": 55.349175
+   }
+  },
+  {
+   "table": "events",
+   "id": "627678d5-8a6c-4425-9391-7fc43f811279",
+   "set": {
+    "lat": 25.658579,
+    "lng": 55.748395
+   }
+  },
+  {
+   "table": "events",
+   "id": "980efda1-d21f-4fa7-8132-1569df3f7161",
+   "set": {
+    "lat": 25.658579,
+    "lng": 55.748395
+   }
+  },
+  {
+   "table": "events",
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "set": {
+    "lat": 25.37806,
+    "lng": 55.396357
+   }
+  }
+ ]
+}

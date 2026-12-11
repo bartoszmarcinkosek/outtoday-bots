@@ -1,0 +1,385 @@
+{
+ "note": "12.12 03:07 kontrola treści: zgłoszenia botów sprawdzone na stronach organizatorów i sprzedawców biletów (A), link, duplikaty (B), godziny (D), opisy (F2). Zdjęte: 18 kart pending z błędną datą, które mają zatwierdzonego bliźniaka z dobrą datą (Platinumlist), duplikaty (Fe Eid Amina, Trees, Elvis/TODA z Instagrama, recital Bait Al Oud, koncert w Khorfakkan, Liwa 31.12, karnawał akwarium z błędnie przetłumaczonym tytułem), bieg w City Centre Ajman (strona opisuje edycję 2024), Brunch with Santa 12.12 (strona biletów 404). Ukryta do potwierdzenia: Day pass The Cove Rotana (bot cytuje „valid until 30 September 2026”, strona Rotany dziś nie odpowiada).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "63764150-5349-42cb-90bb-e33b86beeb5a",
+   "set": {
+    "price_text": "Ladies Night Special: AED 79"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a025ae3b-b2a0-4c8d-8f31-70592a911737",
+   "set": {
+    "price_text": "From AED 495 per person; children 4–11 AED 350"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bb093fe-1273-4dbf-8f14-8575258d72cc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9cc2ca0e-b6f9-4763-84d9-0dad14aded8b",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/109938/fe-eid-amina-by-amina-hussain-live-at-the-junction-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1230902a-c1ab-4140-993a-34ad58250dce",
+   "set": {
+    "start_date": "2026-12-27",
+    "end_date": null,
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b89cfb18-55ea-445f-a32e-6d3c7493b235",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "806fc5a4-941a-4118-b040-f9c955baf915",
+   "set": {
+    "start_date": "2026-12-12",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0bc51fa0-7a08-4398-bce0-8c918e91457f",
+   "set": {
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b154db25-adae-476f-82b0-c55d499b08fb",
+   "set": {
+    "end_date": "2027-01-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "13411461-a172-4f3b-94d8-6e2c41f0b340",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a5918173-a678-4f68-945e-d06cc43464a4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2a6a858d-c923-4242-8339-a913ff746b10",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "582f1935-6cc7-4bc2-9835-56c1d848d563",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6112e56b-a0aa-48e1-acec-648c3f23f1d9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "563bf998-8d08-445d-a571-e6a722e2a482",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4eb1df6c-b78e-4a26-9044-d429807bc07c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ea47503c-5350-4068-b1e5-d7b2f5ffc91a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8ea80383-9911-4965-b407-340169a2d825",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "68043e1e-0b9e-431b-9496-237ba3e8de43",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5f1cb49-2eab-42b2-b4f7-8440f8ad0935",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "14185edc-b54b-4ef3-b169-01ee03f0fe9e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4604cbf-a9b7-4eab-8b49-844cf6e0be0c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7fea70fc-e0c6-47f5-a6f4-50aa2ab07cfc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2401896d-b6e7-4aa0-9c86-5412e3b9524c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b1edf9a-dd64-4384-bb30-b5b9f49cb215",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d06fc311-9695-449c-b5ab-0b315c31e9e2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c84ef98-d85f-4903-9d6e-7ca510f3c96f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "516e751c-cb24-4edd-895d-95263998854b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5b98659-7d3b-47d0-878e-902d85e9e999",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f01d403-2c7c-4ced-ba75-799d48a9ee99",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b41df58-a360-4f90-becf-89c630b51276",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "119f4063-9c7b-40fb-84a6-c24f580fa23a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "775b6a9c-3a74-416e-bca9-0710c90c407c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "744e8c24-e51f-4c7c-a35c-b166fa691531",
+   "set": {
+    "description": "A gala dinner at Shore House with live seafood and steak stations, followed by DJ music into the night."
+   }
+  },
+  {
+   "table": "places",
+   "id": "209f2772-a8c0-4396-970e-0781e659d2e1",
+   "set": {
+    "area": "Al Nakheel, Ajman"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/108444/new-years-eve-gala-dinner-at-jumeirah-beach-hotel",
+    "start_time": "20:00",
+    "end_time": "02:00",
+    "price_text": "From AED 6,000 per adult; AED 3,000 per child"
+   }
+  },
+  {
+   "table": "events",
+   "id": "205017b2-9e48-4a07-97d1-13795be125b7",
+   "set": {
+    "official_url": "https://www.aventuraparks.com/spring-winter-camps"
+   }
+  },
+  {
+   "table": "events",
+   "id": "313d005a-6b8a-4b9b-b5f8-0f07ef51af6d",
+   "set": {
+    "start_time": "14:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c676c4d-b757-4b97-b954-5aad174aca6c",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8048e43-19dc-4277-a94b-59ae4061dadc",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fd178c4-ab6e-4afe-8d98-b1dcb01ce4e6",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "425b565b-1ce6-49a4-8cc2-99e1f8dc4777",
+   "set": {
+    "start_date": "2026-12-10",
+    "start_time": "17:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d9db1125-7804-4307-9add-d6cba3f2cb98",
+   "set": {
+    "description": "A New Year's Day run and walk of 2,027 metres at Kite Beach: participants write their resolution for the year on their bib number and cover the distance together with family and friends."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "set": {
+    "venue": "Beach Terrace, Sharjah Ladies Club",
+    "end_time": "21:00",
+    "is_free": true,
+    "price_text": "Free entry",
+    "description": "Saturday evenings by the sea on the Beach Terrace of Sharjah Ladies Club throughout December, with live entertainment, food and activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "09bfc6b6-90ce-4512-b45c-009eaee649b6",
+   "set": {
+    "description": "A full-day hiking skills session run by Fujairah Adventures at Al Tawyeen."
+   }
+  },
+  {
+   "table": "events",
+   "id": "34179561-2435-43f5-b881-43c6d9290386",
+   "set": {
+    "description": "A ceremony honouring the authors of the books published by the Sharjah Department of Culture in 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1715fbe5-765e-4419-9fd5-dd3fc1e9dec5",
+   "set": {
+    "venue": "Sharjah Museums (various museums)",
+    "description": "Workshops across Sharjah's museums through December: abstract painting sessions at Sharjah Art Museum, building a miniature aquarium at Sharjah Aquarium, and an evening of observing the night sky at Sharjah Science Museum."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d960a94f-fd30-494a-ab1f-c1ca315bc69f",
+   "set": {
+    "price_text": "Mon–Thu AED 450 (incl. AED 125 dining credit), children AED 250; Fri–Sun AED 475, children AED 275"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "3099ec03-b92a-4eae-b5c6-9292ba445828"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "63764150-5349-42cb-90bb-e33b86beeb5a",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "a025ae3b-b2a0-4c8d-8f31-70592a911737",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "d960a94f-fd30-494a-ab1f-c1ca315bc69f",
+   "date": "2026-12-12"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "date": "2026-12-12"
+  }
+ ]
+}

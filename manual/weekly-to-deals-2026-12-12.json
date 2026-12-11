@@ -1,0 +1,55 @@
+{
+ "note": "12.12 03:07 (część H): dwa cotygodniowe wydarzenia z Platinumlist (strona potwierdza „Every Wednesday 7:00 PM - 11:00 PM” i „Saturday 01:00 pm – 4:00 pm”) przeniesione do ofert z dniem tygodnia; wydarzenia (pending) zdjęte. Duplikatów wśród ofert nie ma (diag_kw).",
+ "deals": [
+  {
+   "title": "Wellington Wednesdays",
+   "deal_type": "dinner",
+   "venue": "Bull & Bear, Waldorf Astoria DIFC",
+   "area": "DIFC",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/wellington-wednesdays-at-bull-bear-waldorf-astoria-difc",
+   "days_of_week": [
+    3
+   ],
+   "start_time": "19:00",
+   "end_time": "23:00",
+   "price_text": "From AED 250",
+   "details": "A Wednesday dinner built around the steakhouse's Prime Angus Beef Wellington: a 250 g slice served with truffle jus, caramelised onion and two sides of your choice, with views of Burj Khalifa and the DIFC skyline.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 12.12)"
+  },
+  {
+   "title": "The Garden Social – Saturday Brunch",
+   "deal_type": "brunch",
+   "venue": "Belgian Beer Café, Novotel Gate Abu Dhabi",
+   "area": "Abu Dhabi Gate City",
+   "city": "Abu Dhabi",
+   "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/the-garden-social-saturday-brunch-at-belgian-beer-cafe-abu-dhabi",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "price_text": "From AED 99",
+   "details": "A Saturday garden brunch with outdoor food carts, a live braai and BBQ grill and a mussel bar, plus Aperol Spritz, Espresso Martini and draught beer stations and live music from The International Playboys Duo. The entry-level package covers the live food stations and entertainment.",
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 12.12)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "19269777-6e3d-4dc7-837f-1ef988153acb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "48c63c4a-b49a-4c18-ad37-ac58de3931c6",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
