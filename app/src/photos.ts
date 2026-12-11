@@ -2244,6 +2244,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ef33b71f-7642-4045-b430-62a1e7685c3a', ['community-1']],  // Mahjong Sessions at Ranches Restaurant – znajomi przy grze stołowej z kawą (zdjęcia mahjonga bez twarzy dziecka nie ma także na Unsplash)
   ['7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5', ['comiccon-1']],  // Fairouz Ai Meet & Greet, Animenia Abu Dhabi – konwent z cosplayem (nie nocny koncert)
   ['d673c1fb-2d9f-4bb7-a1cf-06aec4504eda', ['park_workout-1']],  // Strength & Core Free Workout Session, Al Tawar Park – trening siłowy na trawie w parku (Unsplash)
+  // 11.12.2026 kontrola 11:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – zdjęcia obejrzane
+  ['2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3', ['sushi_board-1']],  // Festive Sushi Saturday (Emirates Golf Club) – deska z sushi nigiri, bez widoku morza (klub w głębi lądu; Unsplash)
+  ['6236280d-b9c0-4efc-b557-dc76a3de3853', ['powerboat-1']],  // Dubai GP Race Weekend (XCAT, Nessnass Beach) – wyścigowe katamarany motorowe przy brzegu
+  ['961bc536-fb05-48a9-8578-f3bb96e82992', ['korean_bbq-1']],  // Christmas Eve Unlimited Samgyupsal at Yuraku – koreański grill z boczkiem i przystawkami (Unsplash)
+  ['fc5bb7e9-90b7-4530-9179-41ab9d19f5c7', ['fun_run_park-60']],  // Race Village and Race Bag Collection (maraton w Abu Zabi, Bainuna Park) – biegacze przy bramie startowej w parku, bez panoramy Dubaju
+  ['c649faf4-dc2f-417d-b516-645328c21e4c', ['japanese_lunch-1']],  // Yuraku Lunch Special (japońska restauracja, Asiana Hotel) – japoński zestaw obiadowy (Unsplash)
+  ['f71f93aa-ca9f-4912-93be-8320f6d2518e', ['wings-1']],  // Wingsday Wednesday (Wingers) – skrzydełka z sosem (Unsplash)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
