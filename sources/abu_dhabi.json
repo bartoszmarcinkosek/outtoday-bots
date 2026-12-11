@@ -783,6 +783,112 @@
    "trusted": true,
    "note": "9.12.2026: małe emiraty (nocna praca)",
    "default_venue": "Al Ain Equestrian, Shooting & Golf Club"
+  },
+  {
+   "id": "wo_warner_bros_world_abu_dhabi",
+   "name": "Warner Bros. World Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.wbworldabudhabi.com/en/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Warner Bros. World Abu Dhabi"
+  },
+  {
+   "id": "wo_masdar_city_abu_dhabi",
+   "name": "Masdar City",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://masdarcity.ae/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)"
+  },
+  {
+   "id": "wo_421_arts_campus_abu_dhabi",
+   "name": "421 Arts Campus",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.421.online/whats-on/"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "421 Arts Campus"
+  },
+  {
+   "id": "wo_seaworld_yas_island_abu_dhabi",
+   "name": "SeaWorld Yas Island Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.seaworldabudhabi.com/en/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "SeaWorld Yas Island Abu Dhabi"
+  },
+  {
+   "id": "wo_ferrari_world_abu_dhabi",
+   "name": "Ferrari World Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.ferrariworldabudhabi.com/en/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Ferrari World Abu Dhabi"
+  },
+  {
+   "id": "wo_yas_skydive_arena_abu_dhabi",
+   "name": "Yas SkyDive Arena",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.yasskydivearena.com/en/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Yas SkyDive Arena"
+  },
+  {
+   "id": "wo_yas_marina_abu_dhabi",
+   "name": "Yas Marina",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://www.yasmarina.ae/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)"
+  },
+  {
+   "id": "wo_coopers_abu_dhabi",
+   "name": "Cooper's Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://www.coopersabudhabi.com/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Cooper's Abu Dhabi"
+  },
+  {
+   "id": "wo_jazzbar_abu_dhabi",
+   "name": "JazzBar Abu Dhabi",
+   "city": "Abu Dhabi",
+   "single_venue": true,
+   "urls": [
+    "https://jazzbar.ae/events/"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "JazzBar Abu Dhabi"
   }
  ]
 }

@@ -2443,6 +2443,90 @@
    "trusted": true,
    "note": "11.12.2026: małe emiraty (zadanie nocne) – strona sezonu świątecznego 10–24.12.2026 czytelna (diag_srcprobe 200); lista /events krótka",
    "default_venue": "Al Hamra Mall"
+  },
+  {
+   "id": "wo_cinema_akil_dubai",
+   "name": "Cinema Akil",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.cinemaakil.com/calendar"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Cinema Akil"
+  },
+  {
+   "id": "wo_the_workshop_dubai",
+   "name": "The Workshop Dubai",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.theworkshopdubai.com/events-1"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "The Workshop Dubai"
+  },
+  {
+   "id": "wo_waterfront_market_dubai",
+   "name": "Waterfront Market",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://waterfrontmarket.ae/whats-on?target=events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Waterfront Market"
+  },
+  {
+   "id": "wo_al_seef_dubai",
+   "name": "Al Seef",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://soukalseef.ae/en/whats-on/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Al Seef"
+  },
+  {
+   "id": "wo_stray_dogs_center_umm_al_quwain",
+   "name": "Stray Dogs Center UAQ",
+   "city": "Umm Al Quwain",
+   "single_venue": true,
+   "urls": [
+    "https://www.straydogscenteruae.com/events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Stray Dogs Center UAQ"
+  },
+  {
+   "id": "wo_banan_beach_ras_al_khaimah",
+   "name": "Banan Beach, Marjan Island",
+   "city": "Ras Al Khaimah",
+   "single_venue": true,
+   "urls": [
+    "https://www.bananbeach.com/Home/Events"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Banan Beach, Marjan Island"
+  },
+  {
+   "id": "wo_tashkeel_dubai",
+   "name": "Tashkeel",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://tashkeel.org/calendar"
+   ],
+   "trusted": true,
+   "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
+   "default_venue": "Tashkeel"
   }
  ]
 }
