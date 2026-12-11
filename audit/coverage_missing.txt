@@ -1,45 +1,14 @@
 # 2026-12-11 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
 # rodzaj | miasto | nazwa | url
+event | Dubai | Deep Dive Dubai Surface Snorkeling Experience | https://dubai.platinumlist.net/event-tickets/deep-dive-dubai
 event | Dubai | New Years Eve at Ronin | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-ronin
 event | Dubai | Around the World in One Night – NYE at NH Collection Dubai Ibn Battuta | https://dubai.platinumlist.net/event-tickets/around-the-world-in-one-night-new-years-eve-at-nh-collection-dubai
 event | Dubai | A Surreal New Years Eve at Paradiso | https://dubai.platinumlist.net/event-tickets/a-surreal-new-years-eve-at-paradiso
 event | Dubai | Cielo Beachside New Year’s Eve | https://dubai.platinumlist.net/event-tickets/cielo-beachside-new-years-eve
 event | Dubai | Bisou Bisou New Years Eve Edition | https://dubai.platinumlist.net/event-tickets/bisou-bisou-new-years-eve-edition
-event | Dubai | New Year Eve at Coco – Tokyo After Dark | https://dubai.platinumlist.net/event-tickets/new-year-eve-at-coco-tokyo-after-dark
-event | Dubai | New Year Eve The Final Toast – Mystery on 8 | https://dubai.platinumlist.net/event-tickets/new-year-eve-the-final-toast-mystery-on-8
 event | Dubai | NYE Gala Dinner at Kanpai | https://dubai.platinumlist.net/event-tickets/nye-gala-dinner-at-kanpai
 event | Dubai | V Gostyakh U Morozko V Gostiax U Morozko At Toda In Dubai | https://dubai.platinumlist.net/event-tickets/110366/v-gostyakh-u-morozko-v-gostiax-u-morozko-at-toda-in-dubai
 event | Dubai | Christmas Eve with Joe Labero - Illusion Show at Paramount Hotel Dubai | https://dubai.platinumlist.net/event-tickets/christmas-eve-with-joe-labero-illusion-show-at-paramount-hotel-dubai
-event | Dubai | Firdaus Orchestra Presents ‘Holiday Classics Around The World’ Featuring NAS Gio | https://dubai.platinumlist.net/event-tickets/firdaus-orchestra
-event | Dubai | Mi Amie Dinner & Show Experience | https://dubai.platinumlist.net/event-tickets/mi-amie-dinner-show-experience
-event | Dubai | Traditional Emirati Cooking Class & Bedouin Dinner | https://dubai.platinumlist.net/event-tickets/traditional-emirati-cooking-class-bedouin-dinner
-event | Dubai | Dinner at East & Seaboard Restaurant - Aloft Palm Jumeirah | https://dubai.platinumlist.net/event-tickets/dinner-at-east-seaboard-restaurant-aloft-palm-jumeirah
-event | Dubai | Steak Saturdays at Bull & Bear, Waldorf Astoria DIFC | https://dubai.platinumlist.net/event-tickets/steak-saturdays-at-bull-bear-waldorf-astoria-difc
-event | Dubai | A Romantic Dinner for Two at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge
-event | Dubai | Christmas Day at Papagalos Restaurant at Mileo The Palm | https://dubai.platinumlist.net/event-tickets/109942/christmas-day-at-papagalos-restaurant-at-mileo-the-palm
-event | Dubai | Christmas Day at AKA Sushi Restaurant at Mileo The Palm | https://dubai.platinumlist.net/event-tickets/109947/christmas-day-at-aka-sushi-restaurant-at-mileo-the-palm
-event | Dubai | Christmas Eve Dinner at East & Seaboard - Aloft Palm Jumeirah | https://dubai.platinumlist.net/event-tickets/christmas-eve-dinner-at-east-seaboard-aloft-palm-jumeirah
-event | Dubai | Christmas Eve at AKA Sushi Restaurant at Mileo The Palm | https://dubai.platinumlist.net/event-tickets/110638/christmas-eve-at-aka-sushi-restaurant-at-mileo-the-palm
-event | Dubai | Paris Paradis Dubai – Dinner Show & Live Cabaret Experience | https://dubai.platinumlist.net/event-tickets/paris-paradis-cabaret-show-with-dinner
-event | Dubai | ACBJJ 24 in Dubai | https://dubai.platinumlist.net/event-tickets/110404/acbjj-24
-event | Dubai | 60 Min Group Yoga Session at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/60-min-group-yoga-session
-event | Dubai | Dubai Fountain Boardwalk | https://dubai.platinumlist.net/event-tickets/dubai-fountain-boardwalk
-event | Dubai | Activate Game Experience | https://dubai.platinumlist.net/event-tickets/activate-game-experience
-event | Dubai | 60 Min Aromatherapy Wellness Massage at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/60-min-aromatherapy-wellness-massage
-event | Dubai | Soul Senses Spa Experience at Oasis Mall | https://dubai.platinumlist.net/event-tickets/dubais-viral-flower-bath-journey-bali-inspired-spa-experience-at-oasis-mall
-event | Dubai | Floatation Pod Experience At Waldorf Astoria Spa Difc | https://dubai.platinumlist.net/event-tickets/floatation-pod-experience-at-waldorf-astoria-spa-difc
-event | Dubai | Signature Spa Package At Waldorf Astoria Spa Difc | https://dubai.platinumlist.net/event-tickets/signature-spa-package-at-waldorf-astoria-spa-difc
-event | Dubai | Day Spa Journey at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/day-spa-journey-at-sohum-wellness-sanctuary
-event | Dubai | Couple’s Spa Package at Waldorf Astoria Spa DIFC | https://dubai.platinumlist.net/event-tickets/couples-spa-package-at-waldorf-astoria-spa-difc
-event | Dubai | Banya Forrest – Ladies Wellness Fridays | https://dubai.platinumlist.net/event-tickets/banya-forrest-ladies-wellness-fridays
-event | Dubai | Banya Forrest – Bring a Friend Tuesday (2 Guests) | https://dubai.platinumlist.net/event-tickets/banya-forrest-bring-a-friend-tuesday-2-guests
-event | Dubai | Banya Forrest – Platinum Package | https://dubai.platinumlist.net/event-tickets/banya-forrest-platinum-package
-event | Dubai | Banya Forrest – Monday General Access | https://dubai.platinumlist.net/event-tickets/banya-forrest-monday-general-access
-event | Dubai | Banya Forrest – Off-Peak General Access (Tuesday to Friday) | https://dubai.platinumlist.net/event-tickets/banya-forrest-off-peak-general-access-tuesday-to-friday
-event | Dubai | 90 Min Sohum Signature Massage at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/90-min-sohum-signature-massage
-event | Dubai | Refive Spa At Palm Jumeriah | https://dubai.platinumlist.net/event-tickets/refive-spa-at-palm-jumeriah
-event | Dubai | ReFIVE Spa at FIVE Jumeriah Village Circle | https://dubai.platinumlist.net/event-tickets/refive-spa-at-five-jumeriah-village-circle
-event | Dubai | 4.1 Recommended | https://dubai.platinumlist.net/event-tickets/playdxb
 event | Abu Dhabi | Argy Presents Neworld - New Year's Eve at Ushuaïa Dubai Harbour Experience | https://dubai.platinumlist.net/event-tickets/108451/argy-presents-neworld-new-years-eve-at-ushuaia-dubai-harbour-experience
 event | Abu Dhabi | Tony Ann At Dubai Opera | https://dubai.platinumlist.net/event-tickets/107287/tony-ann-at-dubai-opera
 event | Abu Dhabi | Yas Island Multi-Park Tickets – Ferrari World Abu Dhabi, Yas Waterworld, Warner  | https://abu-dhabi.platinumlist.net/event-tickets/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world
@@ -52,14 +21,13 @@ event | Abu Dhabi | SeaWorld® Yas Island, Abu Dhabi | https://abu-dhabi.platinu
 event | Abu Dhabi | Warner Bros. World™, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/warner-bros-abu-dhabi
 event | Abu Dhabi | Yas Waterworld Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi
 event | Abu Dhabi | Marina Festive Market At Intercontinental Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/109748/marina-festive-market-at-intercontinental-abu-dhabi
-event | Abu Dhabi | Lucky 8 Arcade & Billiards | https://abu-dhabi.platinumlist.net/event-tickets/lucky-8-arcade-billiards
 event | Sharjah | Al Noor Island - Sharjah | https://sharjah.platinumlist.net/event-tickets/al-noor-island-sharjah
 event | Sharjah | Mleiha Overnight Camping - Panoramic Lounge | https://sharjah.platinumlist.net/event-tickets/mleiha-overnight-camping
 event | Sharjah | Mleiha Panorama Lounge (Non Exclusive) | https://sharjah.platinumlist.net/event-tickets/mleiha-panorama-lounge
 event | Sharjah | Mleiha Archaeological Center | https://sharjah.platinumlist.net/event-tickets/museum-of-mleiha
 event | Sharjah | Ground Zero - Laser Tag Arena Sharjah | https://sharjah.platinumlist.net/event-tickets/ground-zero-laser-tag-arena-sharjah
-event | Sharjah | Al Montazah Amusement Park - Island of Legends | https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends
 event | Sharjah | Flipped Popup Sharjah | https://sharjah.platinumlist.net/event-tickets/flipped-popup-sharjah
+event | Sharjah | Al Montazah Amusement Park - Island of Legends | https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends
 event | Sharjah | Flipped Park Sharjah | https://sharjah.platinumlist.net/event-tickets/flipped-park-sharjah
 event | Dubai | ALAIPAYUTHEY SEASON 1 12-12-2026 SHARJAH EXPO CENTER BOOK NOW | https://events.q-tickets.com/uae/eventdetails/6538766292/alaipayuthey-season-1
 event | Dubai | Exclusive HEARTS OF VEERAMANI 28-03-2027 DUBAI FOLKLORE THEATRE, DUBAI, UAE BOOK | https://events.q-tickets.com/uae/eventdetails/6510595084/hearts-of-veeramani
@@ -74,7 +42,7 @@ event | Dubai | 336724 | https://feverup.com/m/336724
 event | Dubai | 802123 | https://feverup.com/m/802123
 event | Dubai | 336723 | https://feverup.com/m/336723
 event | Dubai | Candlelight: Disney Love Songs - Waitlist - Jumeirah Mina Al Salam - Madinat Jum | https://feverup.com/m/866616
-event | Dubai | 844652 | https://feverup.com/m/844652
+event | Dubai | 520840 | https://feverup.com/m/520840
 event | Dubai | Plaza Premium Lounge Dubai - Plaza Premium Lounge Dubai | https://feverup.com/m/133830
 event | Dubai | 133866 | https://feverup.com/m/133866
 event | Dubai | 140653 | https://feverup.com/m/140653
@@ -82,7 +50,6 @@ event | Dubai | XLine Dubai Marina Zip Line with Photos & Videos - XLine Dubai |
 event | Dubai | 137704 | https://feverup.com/m/137704
 event | Dubai | Ski Dubai: Ski Slope - 2 hour or full day access - Ski Dubai | https://feverup.com/m/111928
 event | Dubai | 500270 | https://feverup.com/m/500270
-event | Dubai | ‘Before We Disappear’, Digital Documentary Exhibition by Poliforma - Kanvas, Dub | https://feverup.com/m/804457
 event | Dubai | 528885 | https://feverup.com/m/528885
 event | Dubai | Dinner Tales: Seven Paintings - Sofitel Dubai Downtown | https://feverup.com/m/369071
 event | Dubai | Golden Hours - Room 44 Dubai | https://feverup.com/m/543798
@@ -98,7 +65,6 @@ event | Dubai | Brain Game - Brain Game Dubai - Escape Rooms | Café | https://f
 event | Dubai | Secrets of Old Dubai: Sand Whispers Outdoor Exploration Game - Al Fahidi Fort | https://feverup.com/m/643274
 event | Dubai | Game Space - Video Gaming Lounge in Dubai - Airport Terminal 3 | https://feverup.com/m/173765
 event | Dubai | 520842 | https://feverup.com/m/520842
-event | Dubai | 520840 | https://feverup.com/m/520840
 event | Dubai | 135770 | https://feverup.com/m/135770
 event | Dubai | 336720 | https://feverup.com/m/336720
 event | Dubai | 336689 | https://feverup.com/m/336689
@@ -107,7 +73,6 @@ event | Dubai | 336722 | https://feverup.com/m/336722
 event | Abu Dhabi | - 20% 4 4 Chaos Karts Dubai: The Immersive Karting Experience | https://feverup.com/m/147816
 event | Abu Dhabi | Hyper Tag: The Ultimate Immersive Gaming Adventure in Dubai - Dubai | https://feverup.com/m/498560
 event | Abu Dhabi | Quiz Room: UAE’s First Immersive Game Show Experience - Abu Dhabi - Quiz Room Ab | https://feverup.com/m/554043
-event | Abu Dhabi | 9 9 Culinary & Sonic Performance - OO! (Oven-Organ) | https://feverup.com/m/834626
 event | Abu Dhabi | The World of Studio Ghibli 2027 - Manarat Al Saadiyat | https://feverup.com/m/520852
 event | Abu Dhabi | 336728 | https://feverup.com/m/336728
 event | Abu Dhabi | 137990 | https://feverup.com/m/137990
@@ -118,7 +83,6 @@ event | Abu Dhabi | 336730 | https://feverup.com/m/336730
 event | Abu Dhabi | 336727 | https://feverup.com/m/336727
 event | Abu Dhabi | 336731 | https://feverup.com/m/336731
 event | Abu Dhabi | Candlelight: Disney Love Songs - Waitlist - Emirates Palace Mandarin Oriental | https://feverup.com/m/860174
-event | Abu Dhabi | 844652 | https://feverup.com/m/844652
 event | Abu Dhabi | SeaWorld Abu Dhabi - SeaWorld Yas Island, Abu Dhabi | https://feverup.com/m/133711
 event | Abu Dhabi | Louvre Abu Dhabi: Skip The Line - Louvre Abu Dhabi | https://feverup.com/m/118699
 event | Abu Dhabi | Qasr Al Hosn: Fast Track - Qasr Al Hosn | https://feverup.com/m/137702

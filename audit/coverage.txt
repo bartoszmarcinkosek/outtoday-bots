@@ -2,6 +2,22 @@
 
 ## 2026-12-11
 events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 16 | mamy 12 | 75%
+events (feverup.com) | https://feverup.com/en/dubai | wzorzec 66 | mamy 29 | 44%
+events (feverup.com) | https://feverup.com/en/abu-dhabi | wzorzec 55 | mamy 27 | 49%
+events (rak.platinumlist.net) | https://rak.platinumlist.net/ | wzorzec 7 | mamy 4 | 57%
+events (ajman.platinumlist.net) | https://ajman.platinumlist.net/ | wzorzec 5 | mamy 5 | 100%
+events (al-ain.platinumlist.net) | https://al-ain.platinumlist.net/ | wzorzec 8 | mamy 7 | 88%
+events (fujairah.platinumlist.net) | https://fujairah.platinumlist.net/ | wzorzec 4 | mamy 4 | 100%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--dubai/events/ | wzorzec 0 | mamy 0 | 0%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--abu-dhabi/events/ | wzorzec 0 | mamy 0 | 0%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--sharjah/events/ | wzorzec 0 | mamy 0 | 0%
+events (mapa strony www.dubaiopera.com) | https://www.dubaiopera.com/sitemap/events | wzorzec 49 | mamy 26 | 53%
+events (Platinumlist) | Abu Dhabi | wzorzec 64 | mamy 52 | 81%
+events (Platinumlist) | Dubai | wzorzec 189 | mamy 180 | 95%
+events (Platinumlist) | Sharjah | wzorzec 19 | mamy 11 | 58%
+
+## 2026-12-11
+events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 16 | mamy 12 | 75%
 events (feverup.com) | https://feverup.com/en/dubai | wzorzec 66 | mamy 27 | 41%
 events (feverup.com) | https://feverup.com/en/abu-dhabi | wzorzec 55 | mamy 25 | 45%
 events (rak.platinumlist.net) | https://rak.platinumlist.net/ | wzorzec 7 | mamy 4 | 57%
