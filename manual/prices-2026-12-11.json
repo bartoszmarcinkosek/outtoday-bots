@@ -1,0 +1,21 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "9c6bcb3e-2aeb-4cb1-a278-764d30b2552d",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 1,100",
+    "price_min_aed": 1100.0
+   }
+  },
+  {
+   "id": "bbded16b-a5ac-40cc-a5a5-35810d611240",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 950 minimum spend per person",
+    "price_min_aed": 950.0
+   }
+  }
+ ]
+}
