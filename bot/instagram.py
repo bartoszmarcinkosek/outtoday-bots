@@ -249,6 +249,7 @@ def main() -> int:
             poster_used = False
             _pst = PSTATS.setdefault(u, [0, 0])
             slides = carousel_urls(p, CAROUSEL_MAX) if CAL_HINT.search(cap) else []
+            carousel_used = False
             if len(slides) > 1 and usage.get("posters", 0) < MAX_POSTERS:
                 parts = []
                 for i, img in enumerate(slides, 1):
@@ -259,7 +260,7 @@ def main() -> int:
                     if t:
                         parts.append(f"Slide {i}:\n{t}")
                 if parts:
-                    poster_used = True
+                    poster_used = carousel_used = True
                     print(f"   [karuzela] @{u} {url}: {len(parts)} z {len(slides)} zdjęć przeczytane")
                     cap = (cap + "\n\nText on the post's images (carousel, each slide may be a separate event):\n" + "\n\n".join(parts)).strip()
             elif not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
@@ -274,7 +275,8 @@ def main() -> int:
             if len(cap) < 40:
                 continue
             text = f"Instagram post by @{u} ({name}), posted on {posted.isoformat()}.\n\n{cap}"
-            is_offer = bool(OFFER_HINT.search(cap)) and (bool(RECUR.search(cap)) or not DATE_HINT.search(cap))
+            # karuzela z programem = lista wydarzeń z datami, nie stała oferta (11.12.2026)
+            is_offer = not carousel_used and bool(OFFER_HINT.search(cap)) and (bool(RECUR.search(cap)) or not DATE_HINT.search(cap))
             if is_offer:
                 page_norm = R.norm(text)
                 venue_name = acc.get("venue") or name
