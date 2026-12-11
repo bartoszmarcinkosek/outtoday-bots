@@ -221,7 +221,7 @@
 },
 "03401f66-7e2f-4110-8123-a303db1529c1": {
 "date": "2026-12-11",
-"photo": "dj-50",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "0358e0f6-6728-4d81-a85d-ddd2833d4703": {
@@ -579,6 +579,11 @@
 "photo": "lunch-4",
 "verdict": "OK"
 },
+"07a2b408-68c5-4343-9411-f0698c0a726d": {
+"date": "2026-12-11",
+"photo": "active-80",
+"verdict": "OK"
+},
 "07aa5510-e880-4108-9aa2-5e583898a8f9": {
 "date": "2026-12-06",
 "photo": "roast-40",
@@ -737,6 +742,11 @@
 "099c1c3d-71e7-4884-8577-438b59ddf3ff": {
 "date": "2026-12-06",
 "photo": "night_out-3",
+"verdict": "OK"
+},
+"09bfc6b6-90ce-4512-b45c-009eaee649b6": {
+"date": "2026-12-11",
+"photo": "trail_mountain-1",
 "verdict": "OK"
 },
 "09eba138-e49c-49d8-9f06-ec8ce498adca": {
@@ -1336,7 +1346,7 @@
 },
 "13411461-a172-4f3b-94d8-6e2c41f0b340": {
 "date": "2026-12-11",
-"photo": "lm_nyuad-3",
+"photo": "orchestra-80",
 "verdict": "OK"
 },
 "13511412-06c6-4b57-abe8-96d6283cbc07": {
@@ -1485,8 +1495,8 @@
 "verdict": "OK"
 },
 "153e7cc1-3102-4931-8577-80a87c10fae8": {
-"date": "2026-12-10",
-"photo": "festivals-3",
+"date": "2026-12-11",
+"photo": "comiccon-1",
 "verdict": "OK"
 },
 "157d0696-d7f3-45ed-9630-b627cca7e152": {
@@ -3534,6 +3544,11 @@
 "photo": "brunch-60",
 "verdict": "OK"
 },
+"339325c9-8bd3-4d05-94d5-042ab0e71726": {
+"date": "2026-12-11",
+"photo": "mtb-1",
+"verdict": "OK"
+},
 "33997815-1dfe-444d-b47e-442e53de8597": {
 "date": "2026-12-11",
 "photo": "comedy-40",
@@ -5550,8 +5565,8 @@
 "verdict": "OK"
 },
 "53023118-4b7a-490d-97a4-3ae173af0d4e": {
-"date": "2026-12-10",
-"photo": "culture-1",
+"date": "2026-12-11",
+"photo": "exhibition-40",
 "verdict": "OK"
 },
 "531bea6f-1554-4209-9a83-f717a54faa71": {
@@ -5880,8 +5895,8 @@
 "verdict": "BAD"
 },
 "583b9917-73a9-4495-aab3-3d64ae48f0da": {
-"date": "2026-12-10",
-"photo": "sport-51",
+"date": "2026-12-11",
+"photo": "fitness-1",
 "verdict": "OK"
 },
 "583ed38a-acdf-4b44-81cf-e281e52f7c41": {
@@ -6110,8 +6125,8 @@
 "verdict": "BAD"
 },
 "5b8168f4-d5fb-47c0-81db-4625e5da9a37": {
-"date": "2026-12-10",
-"photo": "festivals-3",
+"date": "2026-12-11",
+"photo": "comiccon-1",
 "verdict": "OK"
 },
 "5bb54907-6ded-49d7-b40a-9de4fe04ba1b": {
@@ -8929,6 +8944,11 @@
 "photo": "badminton-1",
 "verdict": "OK"
 },
+"86c192f2-e168-49db-87d1-90b035957d6b": {
+"date": "2026-12-11",
+"photo": "desert-31",
+"verdict": "OK"
+},
 "86eb5cb8-95a4-401a-9682-c58b397bcda8": {
 "date": "2026-12-06",
 "photo": "market-80",
@@ -10391,7 +10411,7 @@
 },
 "9f45d858-2275-4f63-b37e-98a7b63d592f": {
 "date": "2026-12-11",
-"photo": "running-60",
+"photo": "running-40",
 "verdict": "OK"
 },
 "9f46b29d-34dd-4f8d-b4b0-c1739f1da204": {
@@ -10442,6 +10462,11 @@
 "a001290c-2d94-40ce-b718-7f82fd7f4f15": {
 "date": "2026-12-06",
 "photo": "happy_hour-5",
+"verdict": "OK"
+},
+"a005484c-af78-4080-8971-3e952888672e": {
+"date": "2026-12-11",
+"photo": "theatre-1",
 "verdict": "OK"
 },
 "a012a140-87d1-4905-8aa3-ada770b178b6": {
@@ -12691,7 +12716,7 @@
 },
 "c04bf2d2-e001-4220-92f9-c8af46615d9f": {
 "date": "2026-12-11",
-"photo": "festivals-3",
+"photo": "carshow-80",
 "verdict": "OK"
 },
 "c099b6e7-b537-4c79-a89c-89d928fd7b75": {
@@ -13102,6 +13127,11 @@
 "c77f6a98-d03d-4c62-bfe8-ae045cd43f62": {
 "date": "2026-12-06",
 "photo": "running-1",
+"verdict": "OK"
+},
+"c7a392fa-a501-47e7-b0d4-7b40f87dfb90": {
+"date": "2026-12-11",
+"photo": "cycling-60",
 "verdict": "OK"
 },
 "c7af6f85-8e66-40ac-92de-aab4fe2a6078": {
@@ -15601,7 +15631,7 @@
 },
 "edf5dabc-4fa9-4a11-aadc-ed5b18b8cf45": {
 "date": "2026-12-11",
-"photo": "culture-4",
+"photo": "theatre-40",
 "verdict": "OK"
 },
 "edfc80ac-3063-4978-b09f-6d968407548e": {
@@ -15712,6 +15742,11 @@
 "ef8bdfb3-b4fd-488a-9f5c-6875e9020d29": {
 "date": "2026-12-04",
 "photo": "day_pass-4",
+"verdict": "OK"
+},
+"ef8dcbd3-8cc0-4429-ba7b-8cfb685b6693": {
+"date": "2026-12-11",
+"photo": "shelter-80",
 "verdict": "OK"
 },
 "ef8eab24-1aa1-411f-b3e2-4b02678d6477": {
