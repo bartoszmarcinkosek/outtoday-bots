@@ -59,7 +59,11 @@ TICKET_LISTS = [("Dubai", "https://events.q-tickets.com/uae/events", r"q-tickets
                 ("Ajman", "https://ajman.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
                 # 10.12.2026 (kontrola czwartkowa): Platinumlist Al Ain i Fujairah odpowiadają botowi (diag_ticketlists2: status 200, 10 i 4 linki do wydarzeń)
                 ("Al Ain", "https://al-ain.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
-                ("Fujairah", "https://fujairah.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$")]
+                ("Fujairah", "https://fujairah.platinumlist.net/", r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?[a-z0-9-]+/?$"),
+                # 11.12.2026 (Bartosz: „tak, 1 i 2”): Eventbrite – lista przez przeglądarkę daje 65 / 34 / 11 linków (test diag_ticketlists)
+                ("Dubai", "https://www.eventbrite.com/d/united-arab-emirates--dubai/events/", r"eventbrite\.[a-z.]+/e/[a-z0-9-]+-\d+/?$"),
+                ("Abu Dhabi", "https://www.eventbrite.com/d/united-arab-emirates--abu-dhabi/events/", r"eventbrite\.[a-z.]+/e/[a-z0-9-]+-\d+/?$"),
+                ("Sharjah", "https://www.eventbrite.com/d/united-arab-emirates--sharjah/events/", r"eventbrite\.[a-z.]+/e/[a-z0-9-]+-\d+/?$")]
 # 8.12: District i Ticketmaster nie pokazują listy botowi (strona w JavaScript, 0 linków) – usunięte; ich wydarzenia łapie bot z prasy.
 # 10.12.2026: mapy strony z adresami wydarzeń (lista na stronie w JavaScript): (miasto, mapa, wzorzec adresu wydarzenia)
 SITEMAP_LISTS = [("Dubai", "https://www.dubaiopera.com/sitemap/events", r"dubaiopera\.com/en/events/[a-z0-9-]+/[a-z0-9-]+/?$")]
@@ -81,6 +85,11 @@ PL_ITEM = re.compile(r"platinumlist\.net/(?:[a-z]{2,3}/)?event-tickets/(?:\d+/)?
 PL_NOT_EVENT = re.compile(r"combo|\+ ?free|playground|dolphinarium|garden|green planet|view at the palm|aya |house of hype|oktopus|admission|entry|day pass|attraction|museum|aquarium|waterpark|water park|theme park|"
                           r"burj khalifa|frame|safari|tour\b|cruise|desert|yacht|skydive|zipline|gift card|membership|pass\b|"
                           r"menu|buffet|brunch|lunch|breakfast|high tea|omakase|daycation|apres-sun|season card|congress|minigolf|horse riding|sound healing|dining", re.I)
+
+# Eventbrite: dużo targów edukacyjnych, webinarów i spotkań biznesowych – to nie wydarzenia dla OutToday.
+EB_NOT_EVENT = re.compile(r"education|university|info ?day|admission|webinar|online|seminar|summit|conference|expo\b|exhibition stand|career|job|recruit|"
+                          r"networking|business|investor|investment|property|real estate|visa|immigration|certification|training|course|"
+                          r"forex|crypto|trading|mlm|leadership|entrepreneur|startup|b2b|sales|marketing|hiring", re.I)
 
 STOP = {"the", "and", "at", "of", "in", "a", "al", "el", "uae", "dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "khaimah",
         "fujairah", "umm", "quwain", "ain", "by", "with", "for", "to", "on", "live", "presents", "tickets", "2026", "2027"}
@@ -211,7 +220,7 @@ def main() -> int:
                 got = collect(br, url, pat)
                 n = h = 0
                 for href, nm in got.items():
-                    if PL_NOT_EVENT.search(nm):
+                    if PL_NOT_EVENT.search(nm) or ("eventbrite" in href and EB_NOT_EVENT.search(nm)):
                         continue
                     have = href.split("?")[0].rstrip("/").lower() in known or any(similar(nm, e["title"]) for e in evs)
                     n += 1
