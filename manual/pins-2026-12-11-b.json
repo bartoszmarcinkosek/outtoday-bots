@@ -1,44 +1,84 @@
 {
- "note": "11.12 11:07 (część F1): pinezki z OpenStreetMap – hotel Fairmont Ajman (Xolo Sports Bar), Fairmont Fujairah Beach Resort (Arteasan, Arena Sports Bar), Boulevard Plaza Tower 2 (punkt zbiórki Evening Quest Walk wg strony Meetup).",
+ "note": "11.12.2026 wieczór: 10 trudnych pinezek z Google Places (zapytania ręczne, audit/pf_queries.txt): Dibba Al Hisn Fort, Mleiha (Archaeological Tour), Souq Sharq, Half Moon Lake (Moon Lake), Al Waraa Lake, Shams (Sharjah Media City), JA Palm Tree Court, Sharjah Classic Cars Club, Bookends AUH (Masdar), LIWA Sign",
  "fix_ids": [
   {
-   "table": "deals",
-   "id": "7907b99b-58f4-4ef4-93c2-fcd3ae3463e8",
+   "table": "places",
+   "id": "dee8396e-2a12-45e7-89d8-767c2fbbbe03",
    "set": {
-    "lat": 25.418242,
-    "lng": 55.439195
+    "lat": 25.625116,
+    "lng": 56.271174
    }
   },
   {
-   "table": "deals",
-   "id": "6e53e5f7-f059-467d-80af-e5446e76d867",
+   "table": "places",
+   "id": "62569975-f936-487e-b669-bcb6bf704b8f",
    "set": {
-    "lat": 25.418242,
-    "lng": 55.439195
+    "lat": 25.125877,
+    "lng": 55.859335
    }
   },
   {
-   "table": "deals",
-   "id": "258eafa2-f89d-4f3a-b6c2-97b005ad86e1",
+   "table": "places",
+   "id": "3a6d2fe7-38a3-4f56-9d2a-e746da3535ed",
    "set": {
-    "lat": 25.585963,
-    "lng": 56.354902
+    "lat": 25.346779,
+    "lng": 56.360843
    }
   },
   {
-   "table": "deals",
-   "id": "cfd8f61b-e6cb-46a4-937b-da0c76dad9bf",
+   "table": "places",
+   "id": "05b376a2-6228-4263-8686-b3214609fc29",
    "set": {
-    "lat": 25.585963,
-    "lng": 56.354902
+    "lat": 24.786897,
+    "lng": 55.306562
+   }
+  },
+  {
+   "table": "places",
+   "id": "b4195768-be79-40c4-8a52-18c686185475",
+   "set": {
+    "lat": 24.816324,
+    "lng": 56.103845
    }
   },
   {
    "table": "events",
-   "id": "a529ca8a-f6d9-4217-ba8a-e34e717207fd",
+   "id": "8bc441c9-8475-4f43-a3ad-d0549eee2b3d",
    "set": {
-    "lat": 25.199864,
-    "lng": 55.273857
+    "lat": 25.278446,
+    "lng": 55.67829
+   }
+  },
+  {
+   "table": "events",
+   "id": "11032540-304b-4cb6-b77a-3d9c4f215843",
+   "set": {
+    "lat": 24.987383,
+    "lng": 55.021921
+   }
+  },
+  {
+   "table": "events",
+   "id": "a1fe7596-04ee-4e4a-9007-e3d113ed9913",
+   "set": {
+    "lat": 25.318216,
+    "lng": 55.52647
+   }
+  },
+  {
+   "table": "events",
+   "id": "c7049dc0-31aa-4457-8186-9afbba9c29bb",
+   "set": {
+    "lat": 24.439363,
+    "lng": 54.619897
+   }
+  },
+  {
+   "table": "events",
+   "id": "be1af85d-a735-49a7-9222-f137fe2cc125",
+   "set": {
+    "lat": 23.130314,
+    "lng": 53.749617
    }
   }
  ]

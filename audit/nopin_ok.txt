@@ -27,3 +27,12 @@ ac6dc233-20b2-46c3-8dad-85bc101ebc15  # wiele miejsc
 ff56c7bf-b513-44b2-93ca-cbea41821e05  # region Al Dhafra
 25358f2a-e039-4b1a-8621-bd3f664ce2b5  # kilka muzeów
 2c6cca6e-759f-4f0d-9b2c-a5bc84afe246  # kilka muzeów
+34958332-8732-4364-aadc-c47e1f6b7a0a  # kajaki, różne miejsca startu
+4f238160-ee73-48e1-904e-01fc63761756  # nurkowanie z łodzi, różne miejsca
+052d8645-4084-4e63-ae37-27cafc6b537e  # rejs jachtem, przystań zależy od operatora
+7328af86-4258-4663-a3e7-263448919333  # rejs jachtem, przystań zależy od operatora
+3d4b52ae-8ca9-4f2c-ad96-fa4657787e8a  # rejs, przystań zależy od operatora
+4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4  # quady na pustyni, odbiór
+e49a0da5-3109-43ae-9218-66a41c8f7861  # jazda konna na pustyni, miejsce zależy od operatora
+5cfe4e96-2761-4429-9200-9dfeb194b443  # obozy w wielu miejscach
+14aca233-91be-4e54-a3dd-8d6eeed6c186  # sieć, oddział nieznany
