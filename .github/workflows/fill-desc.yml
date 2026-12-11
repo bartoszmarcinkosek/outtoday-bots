@@ -57,9 +57,9 @@ jobs:
           MINLEN: "40"
         run: |
           touch audit/desc_tried.txt
-          # Przyspieszenie do premiery (Bartosz 11.12: „włącz a b c i d”): do 20.12 włącznie 40 wydarzeń i 15 ofert na noc, potem jak dawniej.
+          # Bartosz 11.12.2026: 40 wydarzeń i 15 ofert na noc – na stałe („tak” 19:19).
           # Progi jak w raporcie jakości i bramce apki (src/gate.ts): wydarzenia i miejsca 60 znaków, oferty 30.
-          if [ "$(TZ=Asia/Dubai date +%Y%m%d)" -le 20261220 ]; then EV=40; DL=15; else EV=10; DL=5; fi
+          EV=40; DL=15
           FROM=$(TZ=Asia/Dubai date +%F) TABLE=events LIMIT=$EV MINLEN=60 python bot/fill_desc.py || true
           TABLE=deals LIMIT=$DL MINLEN=30 python bot/fill_desc.py || true
           TABLE=places LIMIT=5 MINLEN=60 python bot/fill_desc.py || true
