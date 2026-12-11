@@ -1,0 +1,12 @@
+{
+ "note": "11.12.2026: Typography Without Words – grafika IG „4:00–6:00 مساءً” = 16:00–18:00 (bot wpisał 04:00–06:00)",
+ "update_event_ids": [
+  {
+   "id": "7cea8572-dae5-4c84-aea9-398f16b9ddb5",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "18:00"
+   }
+  }
+ ]
+}

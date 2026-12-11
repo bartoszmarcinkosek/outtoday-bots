@@ -96,6 +96,13 @@ def main() -> int:
                                        messages=[{"role": "user", "content": content}])
             d = next((b.input for b in m.content if b.type == "tool_use"), {})
             st, en = (d.get("start_time") or "").strip(), (d.get("end_time") or "").strip()
+            # 11.12.2026: „4:00–6:00 مساءً” (arabskie „wieczorem/po południu” = PM) model wpisał jako 04:00–06:00.
+            # Gdy cytat ma PM/مساء, a godzina < 12 – dodajemy 12 h; gdy ma صباح/AM – zostaje.
+            q = d.get("quote") or ""
+            if re.search(r"مساء|\bpm\b|p\.m\.", q, re.I) and not re.search(r"صباح|\bam\b|a\.m\.", q, re.I):
+                def _pm(x):
+                    return f"{int(x[:2]) + 12:02d}{x[2:]}" if HHMM.match(x) and 1 <= int(x[:2]) < 12 else x
+                st, en = _pm(st), _pm(en)
             if d.get("same_event") and HHMM.match(st):
                 s = {"start_time": st}
                 if HHMM.match(en):
