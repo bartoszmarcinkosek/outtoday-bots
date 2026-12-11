@@ -5,6 +5,10 @@ on:
     - cron: "41 22 * * *"   # 02:41 Dubaj
   workflow_dispatch:
     inputs:
+      nightly:
+        description: "Tryb nocny (uruchamia quality-daily, bo cron GitHuba bywa pomijany)"
+        type: boolean
+        default: false
       from:
         type: string
         default: ""
@@ -33,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
-      - if: github.event_name != 'schedule'
+      - if: github.event_name != 'schedule' && !inputs.nightly
         run: python bot/fill_desc.py
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -44,7 +48,7 @@ jobs:
           FROM: ${{ github.event.inputs.from || '2026-11-27' }}
           MINLEN: ${{ github.event.inputs.minlen || '40' }}
           LIMIT: ${{ github.event.inputs.limit || '150' }}
-      - if: github.event_name == 'schedule'
+      - if: (github.event_name == 'schedule' || inputs.nightly)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}

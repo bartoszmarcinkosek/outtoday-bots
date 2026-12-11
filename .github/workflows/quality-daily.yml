@@ -84,6 +84,15 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: '[ "$(TZ=Asia/Dubai date +%w)" = "6" ] && gh workflow run deal-check.yml --ref main || true'
+      - name: Nocne opisy i ceny nowych kart + niedzielne godziny z Google (11.12 – cron GitHuba ich nie odpalił)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run fill-desc.yml --ref main -f nightly=true || true
+          gh workflow run price-finder.yml --ref main -f nightly=true || true
+          [ "$(TZ=Asia/Dubai date +%w)" = "0" ] && gh workflow run hours-google.yml --ref main || true
+          [ "$(TZ=Asia/Dubai date +%w)" = "4" ] && [ -z "$(gh run list -w board-tours.yml -L1 --json createdAt -q '.[0].createdAt | select(. > (now - 72000 | todate))' 2>/dev/null)" ] && gh workflow run board-tours.yml --ref main || true
       - name: Skrót skrzynki OutToday (Bartosz 9.12)
         if: always()
         env:
