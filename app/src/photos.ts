@@ -2225,6 +2225,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['99972871-4bf2-4a94-b5c7-1c5a7781da7f', ['boat-1']],  // Sharjah Boat Tours – drewniana łódka, jak dotąd
   ['f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0', ['daytrips-4']],  // Snorkeling Trip in Fujairah – łodzie na morzu przy górach, jak dotąd
   ['81a8dc0c-0a00-42a9-9452-d960a1c0f185', ['lm_marina-6']],  // Speed Boat at Dubai Marina by Splash Tours – łódź na wodzie Mariny (zamiast speedboat-1 jak Black Boats)
+  ['c04207aa-92d1-4ef9-95e8-f5229f446eb1', ['lm_burj_khalifa-1']],  // 11.12 Bartosz: Emaar NYE at Burj Park – Burj Khalifa z fontannami o zmierzchu (jak w kampanii), zamiast fajerwerków nad wodą bez Burj
   // 10.12.2026 – słabe zdjęcia z audit/photo_issues.txt (AI WEAK), obejrzane
   ['06243fb9-0423-4d50-9ab6-ebeaba9109be', ['snow-80']],  // Santa's Winter Wonderland w Ski Dubai – śnieg i choinki zamiast ogrodu z palmami
   ['3899f70c-6576-4979-82f9-81ad40debd74', ['kids_art-80']],  // Winter Art Camp (Picasso Artists) – dziecięce prace plastyczne zamiast spaceru
