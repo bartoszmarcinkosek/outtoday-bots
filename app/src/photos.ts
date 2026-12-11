@@ -2251,6 +2251,15 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['fc5bb7e9-90b7-4530-9179-41ab9d19f5c7', ['fun_run_park-60']],  // Race Village and Race Bag Collection (maraton w Abu Zabi, Bainuna Park) – biegacze przy bramie startowej w parku, bez panoramy Dubaju
   ['c649faf4-dc2f-417d-b516-645328c21e4c', ['japanese_lunch-1']],  // Yuraku Lunch Special (japońska restauracja, Asiana Hotel) – japoński zestaw obiadowy (Unsplash)
   ['f71f93aa-ca9f-4912-93be-8320f6d2518e', ['wings-1']],  // Wingsday Wednesday (Wingers) – skrzydełka z sosem (Unsplash)
+  ['25358f2a-e039-4b1a-8621-bd3f664ce2b5', ['off-25358f2a']],  // Happy Holiday Camp 2026 – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8', ['off-3a5decff']],  // Flames of Christmas – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['5c40426a-57d2-4b33-bf19-b30d9775541f', ['off-5c40426a']],  // Roots of the Union Winter Camp – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['69498408-7b33-47e7-944b-3499ab6dc6fb', ['off-69498408']],  // Valentine's Day at Taier Al Monal – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['a65c75ba-577a-46a7-be93-e0c751c25988', ['off-a65c75ba']],  // Mafia Game Night – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['d5411d8b-d6ee-49ba-a8b5-8e812418322e', ['off-d5411d8b']],  // Ice Skating Winter Camp – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['ed81afd1-f7be-4107-9acd-15a824ed5b43', ['off-ed81afd1']],  // Al Ain FC vs Hatta FC – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314', ['off-ee4faa61']],  // Dimanche au Port – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['f45c9e91-5b9c-4e31-93df-f30da3d08123', ['off-f45c9e91']],  // BDP Chalet Sunday Raclette – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
