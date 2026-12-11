@@ -28,3 +28,8 @@ d857f915-42e2-46c3-b375-58dad45954a4 | sprawdzone ręcznie 10.12 (strona blokuje
 d94ef222-c2aa-4071-98f0-5f4ff9778a5b | sprawdzone ręcznie 10.12 (strona blokuje boty / opis dopisany) | 2026-12-10
 de1043d3-3289-427a-ba82-320a33ca7749 | sprawdzone ręcznie 10.12 (strona blokuje boty / opis dopisany) | 2026-12-10
 e4c3816a-f278-4aad-915c-a5bb0ff762b7 | sprawdzone ręcznie 10.12 (strona blokuje boty / opis dopisany) | 2026-12-10
+0ebbaa76-b0bc-4bce-ab18-ed726bc76c1a | deals | 2026-12-11
+47b68fdb-2737-407a-a91c-cde445e41e23 | deals | 2026-12-11
+4c29a291-6dd6-4b21-bc8c-c65f1df94c67 | deals | 2026-12-11
+55f0d0cf-3597-4a9f-84d2-f447e610fed2 | deals | 2026-12-11
+648ef520-b7d2-4b94-a662-b8a25e4be06a | deals | 2026-12-11
