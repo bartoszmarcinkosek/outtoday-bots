@@ -7,3 +7,4 @@ audit/noprice_checked.txt merge=union
 audit/desc_tried.txt merge=union
 audit/hours_google_tried.txt merge=union
 audit/ig_rejected.txt merge=union
+audit/watchdog.txt merge=union
