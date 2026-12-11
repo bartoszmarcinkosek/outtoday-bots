@@ -217,7 +217,19 @@ def main() -> int:
                     if not have:
                         missing.append(("event", city, nm, href))
             for city, url, pat in TICKET_LISTS:
-                got = collect(br, url, pat)
+                if "eventbrite" in url:
+                    # 11.12.2026: w osobnym teście (diag_eb) Eventbrite daje 63/33/11 linków, a w tym przebiegu po wielu innych stronach
+                    # dawał 0 – osobna, świeża przeglądarka i jedna ponowna próba po 20 s.
+                    got = {}
+                    for attempt in (1, 2):
+                        with R.Browser() as br2:
+                            got = collect(br2, url, pat)
+                        print(f"CX|{url}|eventbrite próba {attempt}: linków {len(got)}")
+                        if got:
+                            break
+                        time.sleep(20)
+                else:
+                    got = collect(br, url, pat)
                 n = h = 0
                 for href, nm in got.items():
                     if PL_NOT_EVENT.search(nm) or ("eventbrite" in href and EB_NOT_EVENT.search(nm)):
