@@ -1,0 +1,7 @@
+<html><body style="font-family:sans-serif">
+<h3>OutToday: bot godzin z grafik Instagrama nie zapisuje wyników</h3>
+<p><b>Co nie działa:</b> workflow <i>Instagram – godziny z grafik postów</i> (ig-time.yml) kończy się błędem drugą noc z rzędu (9.12 i 10.12). Odczytuje grafiki (płatnie, ok. 0,0003 USD za post), ale przy zapisie do repo trafia na konflikt w pliku audit/notime_checked.txt. Do tego samego pliku w tym samym czasie pisze kontrola godzin (time-finder / kontrola treści), więc znalezione godziny przepadają i nie trafiają do apki.</p>
+<p><b>Od kiedy:</b> od 9.12.2026, czyli od pierwszego nocnego przebiegu po włączeniu.</p>
+<p><b>Co zrobiłem:</b> nic w kodzie, bo poranny przegląd nie zmienia workflowów i nie uruchamia ponownie płatnych botów. Inne nocne boty działają normalnie.</p>
+<p><b>Co trzeba:</b> poprawić krok zapisu w ig-time.yml (przy konflikcie w notime_checked.txt połączyć oba pliki, zamiast przerywać) albo zapisywać wyniki do osobnego pliku. Wystarczy napisać Claude'owi „napraw ig-time”. Do tego czasu bot co noc płaci za odczyt grafik, których wynik się nie zapisuje (koszt mały).</p>
+</body></html>
