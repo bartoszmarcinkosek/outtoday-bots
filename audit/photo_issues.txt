@@ -224,3 +224,4 @@
 2026-12-11 | event | 40060982-fc4a-42ec-ab4e-31860b4d8236 | Cookie & Gingerbread Decoration | got xmas-52 | AI WEAK: Festive fit, but no baking or children; dark, evening-looking lighting for a 13:00 event
 2026-12-11 | event | c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f | Cookie & Gingerbread Decoration | got xmas-52 | AI WEAK: Festive theme fits, but it looks like evening, dark and crowded with adults, not a 13:00 children's baking class
 2026-12-11 | event | 5fcdc956-2162-45c2-a279-6e531247c461 | Wild Festive Season | got xmas-52 | AI WEAK: Festive, but an indoor hotel lobby doesn't suggest the outdoor family safari park event.
+2026-12-12 | event | 45d68cac-4f67-4604-9a99-92dd549b6c38 | The Mermaid Kingdom Weekend Show | got family-4 | AI WEAK: Fits the family theme, but shows a beach picnic rather than a pool show with children.

@@ -4844,6 +4844,11 @@
 "photo": "talk-51",
 "verdict": "BAD"
 },
+"45d68cac-4f67-4604-9a99-92dd549b6c38": {
+"date": "2026-12-12",
+"photo": "family-4",
+"verdict": "WEAK"
+},
 "45db54a5-aa25-44e8-85e9-d484d0bb207f": {
 "date": "2026-12-10",
 "photo": "jazz-1",
@@ -6645,8 +6650,8 @@
 "verdict": "OK"
 },
 "627678d5-8a6c-4425-9391-7fc43f811279": {
-"date": "2026-12-11",
-"photo": "nye-52",
+"date": "2026-12-12",
+"photo": "nye-51",
 "verdict": "OK"
 },
 "62820434-1bef-4efa-9968-e8d8670b19cc": {
@@ -9114,6 +9119,11 @@
 "photo": "brunch-64",
 "verdict": "OK"
 },
+"878f97c7-4327-4844-adf0-2d759f4f4015": {
+"date": "2026-12-12",
+"photo": "workshop-80",
+"verdict": "OK"
+},
 "8799f446-1212-429c-a0c4-0f7d01dda13c": {
 "date": "2026-12-06",
 "photo": "ladies_night-2",
@@ -10747,6 +10757,11 @@
 "a2396899-2ab5-4923-9798-6fe5e92909d4": {
 "date": "2026-12-06",
 "photo": "brunch-2",
+"verdict": "OK"
+},
+"a23c8e20-6894-42e4-b770-0958b83918e6": {
+"date": "2026-12-12",
+"photo": "family-1",
 "verdict": "OK"
 },
 "a24b0d17-ddc8-47fb-804b-17d12700c576": {
@@ -16042,6 +16057,11 @@
 "f21c346d-59ac-42e6-bb85-9c4372ede138": {
 "date": "2026-12-06",
 "photo": "dinner-35",
+"verdict": "OK"
+},
+"f222dea8-171a-4cb5-a415-e22a7dcf4020": {
+"date": "2026-12-12",
+"photo": "xmas-6",
 "verdict": "OK"
 },
 "f22fb8df-f973-4006-b1b9-ec1c206c948e": {
