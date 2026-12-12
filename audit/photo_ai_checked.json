@@ -1789,6 +1789,11 @@
 "photo": "nye-4",
 "verdict": "OK"
 },
+"17afd182-7e99-490f-80cd-5e63bc4f5ab4": {
+"date": "2026-12-12",
+"photo": "nightlife-2",
+"verdict": "OK"
+},
 "17b630e5-e956-4dca-8236-86dfe13cee71": {
 "date": "2026-12-06",
 "photo": "happy_hour-1",
@@ -2359,6 +2364,11 @@
 "photo": "roast-51",
 "verdict": "OK"
 },
+"2013cce1-d9ad-4b5b-b2e8-3844c93d7e8c": {
+"date": "2026-12-12",
+"photo": "comiccon-1",
+"verdict": "OK"
+},
 "201681bb-fe94-4f0c-b3e3-a83c6d8184c2": {
 "date": "2026-12-06",
 "photo": "xmas-52",
@@ -2420,8 +2430,8 @@
 "verdict": "OK"
 },
 "209f2772-a8c0-4396-970e-0781e659d2e1": {
-"date": "2026-12-11",
-"photo": "market-2",
+"date": "2026-12-12",
+"photo": "market-80",
 "verdict": "OK"
 },
 "209f6e8a-b4a3-4871-8ae9-c9e758b79f6b": {
@@ -5882,6 +5892,11 @@
 "523b4564-3b64-4511-ba0d-9ec6e70a3e45": {
 "date": "2026-12-11",
 "photo": "festivals-1",
+"verdict": "OK"
+},
+"527b06db-8493-4efd-963d-017338cf345b": {
+"date": "2026-12-12",
+"photo": "nye-4",
 "verdict": "OK"
 },
 "529a5c88-8575-49bd-b987-2da8ff58b81c": {
@@ -9640,8 +9655,8 @@
 "verdict": "OK"
 },
 "8952ec22-1daf-40e8-8319-79bc0394eef8": {
-"date": "2026-12-11",
-"photo": "lm_expo_city-30",
+"date": "2026-12-12",
+"photo": "family-1",
 "verdict": "OK"
 },
 "89589254-f45e-4c5a-9896-a4ad99c970d1": {
@@ -15384,6 +15399,11 @@
 "photo": "dinner-13",
 "verdict": "OK"
 },
+"dd2f539e-2f1c-49c0-8973-d75e14a5c6fa": {
+"date": "2026-12-12",
+"photo": "xmas-1",
+"verdict": "OK"
+},
 "dd3eb73f-5f5b-495c-a434-9b00c23a75f3": {
 "date": "2026-12-06",
 "photo": "dinner-13",
@@ -15428,6 +15448,11 @@
 "date": "2026-12-11",
 "photo": "comedy-40",
 "verdict": "OK"
+},
+"ddfc1497-b85c-4266-b66b-06e6777166a3": {
+"date": "2026-12-12",
+"photo": "nye-40",
+"verdict": "WEAK"
 },
 "de1043d3-3289-427a-ba82-320a33ca7749": {
 "date": "2026-12-06",
@@ -16262,6 +16287,11 @@
 "e9a9591b-a9d2-492d-9d59-eba186cdfbda": {
 "date": "2026-12-06",
 "photo": "basketball-1",
+"verdict": "OK"
+},
+"e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9": {
+"date": "2026-12-12",
+"photo": "comedy-50",
 "verdict": "OK"
 },
 "ea07899f-59ce-47e0-a656-992b67bbf963": {
@@ -17652,6 +17682,11 @@
 "fd165cb1-1507-497f-9fbb-566d4cebf8f1": {
 "date": "2026-12-07",
 "photo": "concert-51",
+"verdict": "OK"
+},
+"fd2022db-6cfb-4620-9fcb-8293e3db57a8": {
+"date": "2026-12-12",
+"photo": "market-2",
 "verdict": "OK"
 },
 "fd418970-2798-46d7-81a8-6126763a87eb": {
