@@ -2372,6 +2372,10 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['140d60b8-0dcd-4e18-83cf-0616bf273cd1', ['watersports-1']],  // Adventure Sports RAK – nowe miejsce z Google 12.12
   ['399ca660-8212-4945-8d2e-ded124ecb20a', ['petting-80']],  // UAE Pygmy Zoo – nowe miejsce z Google 12.12
   ['4d3b37d3-ac89-4ad0-87ba-cca16e193ba6', ['petting-80']],  // Ras Al Khaimah Zoo – nowe miejsce z Google 12.12
+  ['37578abc-41cb-47f2-b5d3-6c310d0d7901', ['tactical-1']],  // UAE SWAT Challenge – zespół taktyczny pokonuje ścianę (Unsplash), bez twarzy i logo
+  ['a173db98-98fd-459f-ab20-ab0208f8221c', ['rally-81']],  // Toyota Freestyle Car Show Championship, Liwa – samochód na wydmach o zachodzie (pokazy wieczorne)
+  ['ffb2129b-f61c-4224-91c1-caf353821a91', ['lm_yas_marina_circuit-1']],  // Marina Hop 2027, Yas Marina – widok Yas Marina z hotelem nad mariną (strona nie podaje formatu wydarzenia)
+  ['a237fb4f-27f4-4b75-b6dd-4f973118c4aa', ['music-2']],  // Poorangalude Pooram 2026, Meydan – duża plenerowa scena festiwalowa o zmierzchu (festiwal kultury Kerali pod gołym niebem)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
