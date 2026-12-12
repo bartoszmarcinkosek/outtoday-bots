@@ -33,3 +33,21 @@
 2026-12-05 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-12-05 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
 2026-12-08 | platinumlist_dxb | pozycje z coverage_missing (Moska 26.12, Nutcracker 12.12) nie trafiły z listy – sprawdzić zakres stron i odczyt pozycji | wtorek (czego brakuje)
+2026-12-12 | Abu Dhabi Culture (DCT) events | robots.txt ZABRANIA
+2026-12-12 | Bedrock (Pier 7, Dubai Marina) | HTTP 404, 308 znaków (pusta lub błąd)
+2026-12-12 | Cultural Foundation | robots.txt ZABRANIA
+2026-12-12 | Dubai Creek Striders Half Marathon (official) | robots.txt nie odpowiada, dziś pomijam
+2026-12-12 | Global Village – Eid Al Etihad | błąd pobierania: TimeoutError
+2026-12-12 | Global Village | błąd pobierania: TimeoutError
+2026-12-12 | Jumeirah Burj Al Arab | HTTP 404, 417 znaków (pusta lub błąd)
+2026-12-12 | Madinat Theatre | robots.txt nie odpowiada, dziś pomijam
+2026-12-12 | Mall of the Emirates events | robots.txt nie odpowiada, dziś pomijam
+2026-12-12 | Meetup Dubai – art and culture | HTTP 404, 920 znaków (pusta lub błąd)
+2026-12-12 | Meetup Dubai – community and environment | HTTP 404, 920 znaków (pusta lub błąd)
+2026-12-12 | Meetup Dubai – health and wellbeing | HTTP 404, 920 znaków (pusta lub błąd)
+2026-12-12 | Nikki Beach Dubai | HTTP 403, 100 znaków (pusta lub błąd)
+2026-12-12 | Spartan World Championship Abu Dhabi (official) | HTTP 404, 438 znaków (pusta lub błąd)
+2026-12-12 | Super Sports Run Series | HTTP 403, 100 znaków (pusta lub błąd)
+2026-12-12 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
+2026-12-12 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
+2026-12-12 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
