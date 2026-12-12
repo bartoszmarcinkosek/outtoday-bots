@@ -14,6 +14,9 @@ names = {norm(p["name"]) for p in have}
 pts = [(p["lat"], p["lng"]) for p in have if p.get("lat") is not None]
 CITIES = {"Umm Al Quwain": "Umm Al Quwain", "Fujairah": "Fujairah", "Al Ain": "Al Ain", "Ajman": "Ajman", "Ras Al Khaimah": "Ras Al Khaimah",
           "Sharjah": "Sharjah"}
+# 12.12.2026 (Bartosz: „chcemy mieć 1500”): też Dubaj i Abu Zabi – miasta z PD_CITIES (po przecinku).
+if os.environ.get("PD_CITIES"):
+    CITIES = {c.strip(): c.strip() for c in os.environ["PD_CITIES"].split(",")}
 CATS = {"museums": ["museum", "heritage fort"], "parks": ["public park", "nature reserve"], "beaches": ["public beach"],
         "kids": ["kids play centre", "family entertainment centre"], "active": ["adventure park", "water sports centre"],
         "attractions": ["tourist attraction"], "markets": ["traditional souk market"], "studios": ["art studio workshop"]}
