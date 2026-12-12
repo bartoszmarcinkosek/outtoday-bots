@@ -1,34 +1,94 @@
-# 11.12.2026: kandydaci na strony What's on (diag_whatson_db)
-Dubai | soho_garden | https://sohogardendxb.com/events/
-Dubai | hive_board_game | https://www.hiveboardgame.com/events
-Abu Dhabi | wb_world | https://www.wbworldabudhabi.com/en/events
-Abu Dhabi | masdar_city | https://masdarcity.ae/events
-Dubai | jam_jar | https://www.thejamjardubai.com/artevents
-Dubai | wild_wadi | https://www.wildwadi.com/en/events
-Abu Dhabi | yas_waterworld | https://www.yaswaterworld.com/en/events
-Dubai | dubai_autodrome | https://dubaiautodrome.ae/whats-on/
-Dubai | hamdan_sports | https://www.hamdansc.com/search-event
-Abu Dhabi | 421_arts | https://www.421.online/whats-on/
-Dubai | cinema_akil | https://www.cinemaakil.com/calendar
-Abu Dhabi | seaworld | https://www.seaworldabudhabi.com/en/events
-Dubai | the_workshop | https://www.theworkshopdubai.com/events-1
-Abu Dhabi | air_maniax | https://airmaniax.com/whats-on.html
-Dubai | waterfront_market | https://waterfrontmarket.ae/whats-on?target=events
-Dubai | view_palm | https://www.theviewpalm.ae/en/events
-Abu Dhabi | emirates_park_zoo | https://emiratesparkzooandresort.com/event/
-Dubai | hero_balloon | https://uae.heroballoonflights.com/events
-Abu Dhabi | ferrari_world | https://www.ferrariworldabudhabi.com/en/events
-Dubai | al_seef | https://soukalseef.ae/en/whats-on/events
-Dubai | tashkeel | https://tashkeel.org/calendar
-Fujairah | umbrella_beach | https://www.umbrella-beach.com/events
-Dubai | infinity_lumieres | https://www.infinitylumieres.com/events-dubai/
-Umm Al Quwain | stray_dogs | https://www.straydogscenteruae.com/events
-Abu Dhabi | yas_skydive | https://www.yasskydivearena.com/en/events
-Abu Dhabi | craft_side_hustle | http://brewery.ae/events/
-Ras Al Khaimah | banan_beach | https://www.bananbeach.com/Home/Events
-Abu Dhabi | yas_marina | https://www.yasmarina.ae/events
-Abu Dhabi | coopers | https://www.coopersabudhabi.com/events
-Abu Dhabi | jazzbar | https://jazzbar.ae/events/
-Dubai | miracle_garden | https://www.dubaimiraclegarden.com/events
-Dubai | top_chef | https://www.topchefdubai.com/concept-events/
-Dubai | camel_riding | https://adcrc.me/event/c1-championship-carnival/
+# 12.12.2026: linki nowych miejsc z Google (sprawdzenie przed wypuszczeniem)
+Dubai | 250c06a7 | https://hellokids.ae/
+Abu Dhabi | 2db1bc9b | https://orangehub.ae/
+Sharjah | 07a042db | https://questa.ae/
+Sharjah | e060af36 | https://www.fabyland.ae/
+Dubai | bb8b1aba | https://www.ecm.ae/en/communities/dubai-hills-estate/discover/whats-around/dubai-hills-park/
+Dubai | 5352d472 | https://bounce.ae/locations/springs-souk-dubai/
+Dubai | c938a236 | https://aquafun.ae/
+Dubai | 78b81524 | https://actionpark.ae/
+Dubai | 0c39ff7a | http://www.souqnaif.com/
+Abu Dhabi | acf34c1c | https://www.dmt.gov.ae/ar-AE/adm
+Abu Dhabi | 2645f6d8 | https://www.dmt.gov.ae/ar/adm
+Abu Dhabi | fcc206c1 | https://www.wheeplay.ae/
+Abu Dhabi | a13edbd7 | https://fearfactory.ae/
+Abu Dhabi | e3eca934 | https://adrenark.com/
+Abu Dhabi | 5f8a93a2 | http://www.prisonisland.ae/
+Abu Dhabi | 98386ae5 | https://murjansplashpark.com/
+Abu Dhabi | 24b91ad6 | https://www.tleib.space/
+Sharjah | 2d7a451c | https://www.magicplanetmena.com/en-ae/store-city-centre-sharjah
+Dubai | 97317016 | https://www.dm.gov.ae/
+Dubai | 8babf6d0 | http://dm.gov.ae/
+Dubai | 8434f209 | https://dubairetail.ae/en/destinations/dubai-islands-beach
+Dubai | 05afd3c9 | https://entertainment.emaar.com/
+Dubai | 73d17e98 | https://phobia.ae/
+Dubai | d2a74b54 | https://flowstudiobysuruchi.ae/
+Abu Dhabi | d612b8e8 | http://www.dmt.gov.ae/
+Abu Dhabi | 7c9334b0 | https://www.dmt.gov.ae/ar-AE/adm
+Abu Dhabi | 8e7affb2 | https://www.dmt.gov.ae/ar/adm
+Abu Dhabi | 9ad761a4 | https://www.escapegameover.ae/
+Abu Dhabi | 47032c64 | http://www.alforsan.com/
+Al Ain | b0414967 | https://airmaniax.com/al-jimi-mall-al-ain-abu-dhabi/
+Sharjah | ed3a789b | https://golfandshootingshj.com/
+Dubai | 472012cd | http://www.switchbowling.ae/
+Dubai | 794dbdc3 | http://www.bowlingdubai.com
+Dubai | 6ba4ea87 | https://dubaigolf.com/tigerstrikes
+Dubai | b68cc5c1 | https://thelane88.com/
+Dubai | e16f6935 | https://www.totalninjainteractive.com/
+Dubai | a92b6d56 | https://www.rush-racing.com/
+Dubai | 9e3abf16 | https://www.battlekart.com/en/dubai
+Dubai | 3fae33f1 | https://nowayout.ae/
+Dubai | 1fde6a8d | https://horrorrooms.ae/
+Dubai | ca8059f4 | http://www.jump-boxx.com/
+Dubai | 0f77e92b | https://bounce.ae/locations/festival-city-dubai/
+Dubai | f60d18e2 | http://weplay.ae/
+Umm Al Quwain | d0f21470 | https://www.orangehub.ae/
+Fujairah | 78f67ea4 | https://bdcfuj.com/
+Ajman | 209f2772 | https://visit-ajman.ae/en/destinations/shopping/gold-souq
+Dubai | 4ee068b4 | http://www.kidshq.ae/
+Al Ain | c66cf6fd | https://www.scifihub.ae/
+Al Ain | 124b25b0 | https://trampo.ae/
+Ajman | 7f9e5b7c | https://www.ajmanwaterpark.com/
+Al Ain | d968699c | https://kidsnationuae.com/
+Sharjah | 9437b695 | https://flippedpark.com/flipped-sharjah/
+Sharjah | d12f3807 | https://orangewheels.com/
+Sharjah | cefda1a8 | https://www.adventurelanduae.com/
+Sharjah | 90610ecf | https://prisonisland.ae/
+Dubai | 8cb1b9dd | https://orangewheels.com/
+Abu Dhabi | 9967112a | http://www.zsc.ae/en/
+Ras Al Khaimah | 6a0d5fcf | https://tridom.ae/
+Ras Al Khaimah | 140d60b8 | https://www.adventuresports.ae/
+Ras Al Khaimah | ccef48fc | https://dinoworld.ae/
+Abu Dhabi | 03b754fe | https://www.darkroomae.com/
+Abu Dhabi | 7299424b | https://bounce.ae/locations/khalifa-city-abu-dhabi/
+Abu Dhabi | 8eded69a | https://flippedpark.com/flipped-abu-dhabi/
+Abu Dhabi | cb23a700 | https://www.dmt.gov.ae/ar/adm
+Sharjah | 2ff7bac1 | https://golfandshootingshj.com/karting-town/
+Ras Al Khaimah | f6602545 | https://creativehands.ae/
+Ras Al Khaimah | 00567a8f | https://flippedpark.com/flipped-ras-al-khaimah/
+Ras Al Khaimah | 4d3b37d3 | https://rakprivatezoo.com/
+Sharjah | 5f163a9b | https://playatpiccoli.com/
+Sharjah | 0087c915 | https://golfandshootingshj.com/outdoor-activites/paintball/
+Sharjah | eff637c7 | https://www.escapology.com/en/sharjah/
+Al Ain | 39d8998d | https://alainzoo.ae/sheikh-zayed-desert-learning-centre
+Umm Al Quwain | 2ed21d11 | https://thezoopark.com/
+Fujairah | e9164037 | https://fimc.ae/club/
+Ajman | bead590d | https://www.findout.ae/
+Ajman | 1ad01516 | https://www.sprinklesplay.com/
+Ajman | 1663749d | https://funcity.ae/
+Ras Al Khaimah | a72edf47 | http://www.cheekymonkeysuae.com/
+Fujairah | 01135ccb | https://extremesports.ae/
+Al Ain | 371ea379 | http://dmt.gov.ae/
+Al Ain | 036f58ed | https://kidzfactory-uae.com/
+Umm Al Quwain | f689bf1e | http://www.palmabeachuaq.com/
+Umm Al Quwain | f6914ccf | https://motorplex.ae/
+Umm Al Quwain | 1f6a31e9 | http://www.uaqmarineclub.com/
+Al Ain | 8b836892 | https://alain.battleworld.ae/
+Ras Al Khaimah | 2a0afc41 | https://bassatars.ae/
+Dubai | 98b59410 | https://www.goclimb.ae/
+Dubai | e24df8df | https://escapehunt.com/ae/dubai/
+Dubai | ee98484f | https://skyzone.ae/
+Dubai | 500ae51f | http://www.streetmaniax.com/
+Dubai | 64e52ec6 | https://jumpnfun.ae/
+Dubai | 17dec9ff | https://leoloona.ae/
+Dubai | c65947bc | http://www.dubaibowlingcentre.ae/
