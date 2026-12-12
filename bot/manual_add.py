@@ -163,6 +163,14 @@ def main() -> int:
                     if row["status"] == "pending":
                         db.update(tbl, {"id": pid}, {"status": "approved"})
                         print(f"✓ {tbl} zatwierdzone: {row[nm]}")
+        # "restore_place_ids" / "restore_event_ids" (12.12.2026): przywraca pozycje ukryte tymczasowo przez "rejected"
+        # (np. nowe miejsca ukryte do czasu dobrania zdjęć). Działa tylko na status rejected → approved.
+        for tbl, key, nm in (("places", "restore_place_ids", "name"), ("events", "restore_event_ids", "title")):
+            for pid in data.get(key, []):
+                for row in db.get(tbl, {"select": f"id,{nm},status", "id": f"eq.{pid}"}):
+                    if row["status"] in ("rejected", "pending"):
+                        db.update(tbl, {"id": pid}, {"status": "approved"})
+                        print(f"✓ {tbl} przywrócone: {row[nm]}")
         # "approve_deal_ids": ["uuid" lub {"id": ..., "set": {...}}] – zatwierdza oczekujące oferty (opcjonalnie z poprawką).
         for r in data.get("approve_deal_ids", []):
             did, fix = (r, {}) if isinstance(r, str) else (r["id"], r.get("set") or {})
