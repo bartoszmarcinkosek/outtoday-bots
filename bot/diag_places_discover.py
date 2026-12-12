@@ -20,6 +20,10 @@ if os.environ.get("PD_CITIES"):
 CATS = {"museums": ["museum", "heritage fort"], "parks": ["public park", "nature reserve"], "beaches": ["public beach"],
         "kids": ["kids play centre", "family entertainment centre"], "active": ["adventure park", "water sports centre"],
         "attractions": ["tourist attraction"], "markets": ["traditional souk market"], "studios": ["art studio workshop"]}
+# 12.12.2026: druga lista kategorii (PD_EXTRA=1) – więcej rodzajów atrakcji dla celu 1500 kart.
+if os.environ.get("PD_EXTRA") == "1":
+    CATS = {"museums": ["art gallery", "heritage village"], "active": ["bowling alley", "indoor climbing gym", "go karting track", "escape room", "kayak tour"],
+            "kids": ["trampoline park", "indoor playground"], "parks": ["botanical garden", "hiking trail"], "attractions": ["aquarium", "observation deck", "camel farm"]}
 FM = ("places.displayName,places.formattedAddress,places.location,places.businessStatus,places.userRatingCount,places.rating,"
       "places.websiteUri,places.primaryType,places.editorialSummary")
 seen = set()
