@@ -1,0 +1,101 @@
+{
+ "note": "13.12 03:07 część F1/B: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście); Findout Escape Rooms (Ajman) – pinezka wskazywała Dubaj, usunięta.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1dacc671-33cd-49b4-908b-fc429b6e80ea",
+   "set": {
+    "lat": 25.33489,
+    "lng": 55.39591
+   }
+  },
+  {
+   "table": "events",
+   "id": "31c5d1f4-3949-4f6f-b5a2-43200110cfae",
+   "set": {
+    "lat": 25.05016,
+    "lng": 55.23634
+   }
+  },
+  {
+   "table": "events",
+   "id": "41783466-d6d8-421a-ab22-257588fe5f7e",
+   "set": {
+    "lat": 25.20622,
+    "lng": 55.27296
+   }
+  },
+  {
+   "table": "events",
+   "id": "729375b5-096b-4a57-a7dd-3e858a948b00",
+   "set": {
+    "lat": 25.22187,
+    "lng": 55.35259
+   }
+  },
+  {
+   "table": "events",
+   "id": "9daa24fd-4379-45f3-89d5-4762e20276fc",
+   "set": {
+    "lat": 24.51394,
+    "lng": 54.39015
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc55239c-76eb-4cfe-8520-d62309224c9a",
+   "set": {
+    "lat": 25.24862,
+    "lng": 55.34765
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f7becb86-d864-4966-9cc3-5747c2ccbd98",
+   "set": {
+    "lat": 25.07902,
+    "lng": 55.12372
+   }
+  },
+  {
+   "table": "events",
+   "id": "46f0d2ee-0daa-451b-a5ea-6fe9ccdedfe3",
+   "set": {
+    "lat": 25.163,
+    "lng": 55.20672
+   }
+  },
+  {
+   "table": "events",
+   "id": "14668f0a-ed52-422c-a9fe-8f77777c9afe",
+   "set": {
+    "lat": 24.41181,
+    "lng": 54.48502
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d",
+   "set": {
+    "lat": 25.15502,
+    "lng": 55.29964
+   }
+  },
+  {
+   "table": "events",
+   "id": "76580aef-c77a-4b0f-8357-1d1420ac0ae0",
+   "set": {
+    "lat": 25.12017,
+    "lng": 56.32491
+   }
+  },
+  {
+   "table": "places",
+   "id": "bead590d-98c5-45e4-bbdb-62d0a5b1aac2",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}
