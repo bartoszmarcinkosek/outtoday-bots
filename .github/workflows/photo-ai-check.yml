@@ -11,7 +11,8 @@ on:
   workflow_run:
     workflows: ["Events bot", "Instagram (official accounts -> pending events)", "Pokrycie bazy (listy wzorcowe)",
                 "Event hints (press -> organiser pages)", "Board places (tourism boards -> places)", "Board tours (tour sellers -> Day Trips)",
-                "Hints from screenshots (zrzuty -> oficjalna strona)", "Manual add"]
+                "Hints from screenshots (zrzuty -> oficjalna strona)", "Manual add",
+                "QA pending (sprawdź i zatwierdź czekające)"]
     types: [completed]
   workflow_dispatch:
     inputs:

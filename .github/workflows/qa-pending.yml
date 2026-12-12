@@ -2,13 +2,18 @@ name: QA pending (sprawdź i zatwierdź czekające)
 # 12.12.2026: czekające wydarzenia (pending) przechodzą PEŁNĄ kontrolę jakości (duplikat, daty, agregator, martwy link,
 # opis) przez bot/qa_after_add.py. Zatwierdzane są tylko te, które przejdą; reszta zostaje niewidoczna.
 on:
+  # 12.12.2026 (Bartosz „Tak” 14:31): co noc czekające nadchodzące wydarzenia – opis z podpisu IG, pełna kontrola,
+  # potem od razu kontrola zdjęć (Photo AI check startuje po tym workflow). Koszt ok. 0,01 USD/noc.
+  schedule:
+    - cron: "23 23 * * *"   # 03:23 Dubaj
   workflow_dispatch:
     inputs:
       file:
-        description: "Plik z listą id, np. audit/qa-pending-2026-12-12.json ({\"events\":[...]})"
-        required: true
+        description: "Plik z listą id ({\"events\":[...]}); pusto = wybór automatyczny jak w nocy"
+        required: false
+        default: ""
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: qa-after-bots
   cancel-in-progress: false
@@ -23,11 +28,21 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - name: Wybór czekających i opisy z Instagrama (tryb nocny)
+        if: ${{ !inputs.file }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          (cd bot && python pending_pick.py)
+          IDS_FILE=/tmp/pending_pick.json python bot/desc_from_ig.py || true
       - name: Lista id jako plik dla kontroli
         run: |
           python - <<'P'
           import json
-          d = json.load(open("${{ inputs.file }}"))
+          d = json.load(open("${{ inputs.file || '/tmp/pending_pick.json' }}"))
           json.dump({"update_event_ids": [{"id": i} for i in d.get("events", [])],
                      "update_deal_ids": [{"id": i} for i in d.get("deals", [])],
                      "update_place_ids": [{"id": i} for i in d.get("places", [])]}, open("manual/_qa_tmp.json", "w"))
@@ -38,5 +53,13 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           FILES: manual/_qa_tmp.json
           QA_FIX: "1"
-          QA_GATE_FILE: ${{ inputs.file }}
-        run: python bot/qa_after_add.py
+          QA_GATE_FILE: ${{ inputs.file || '/tmp/pending_pick.json' }}
+        run: python bot/qa_after_add.py | tee /tmp/qa.txt
+      - name: Zatwierdzone dziś – do kontroli zdjęć (Photo AI check czyta audit/pending_passed.txt)
+        run: |
+          grep -oE "QA\|PASSED\|events\|[0-9a-f-]{36}" /tmp/qa.txt | cut -d'|' -f4 | sort -u > audit/pending_passed.txt || true
+          echo "PP|zatwierdzone: $(wc -l < audit/pending_passed.txt)"
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audit/pending_passed.txt
+          git diff --cached --quiet || git commit -qm "Czekające: lista zatwierdzonych do kontroli zdjęć"
+          for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs; sleep $((i*5)); done
