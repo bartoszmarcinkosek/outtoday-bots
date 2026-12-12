@@ -949,7 +949,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
   ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
   // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
-  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
+  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|sake|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -1680,6 +1680,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // tester A 13.12: klub książki → książki i kawa (nie mężczyźni w galerii); wyścigi aut na Autodromie → tor (nie bolid F1 nocą); recital oud/kanun → oud (nie skrzypce); obóz golfowy dzieci → golf_kids (nie basen z kulkami); kolacja z sake → kuchnia azjatycka
+  ['11fd37a8-a629-4966-8721-a7c896a20795', ['books-2']],  // Al-Bat'a (The Slow) – Milan Kundera, klub książki
+  ['31c5d1f4-3949-4f6f-b5a2-43200110cfae', ['lm_p_autodrome-2']],  // NGK Spark Plugs Race Weekends (Dubai Autodrome)
+  ['411b389c-ec2a-43ca-82e8-fc121068898b', ['arabic-2']],  // Emirati Recital Series (oud, kanun)
+  ['4316b4a9-accb-4f50-9824-30179851b95c', ['golf_kids-50']],  // CH3 Winter Camp – golf dla dzieci 5–8 (The Els Club)
+  ['0f6fb766-1a9e-4604-8532-41697c206fcc', ['dinner-11']],  // Sake Cellar Dinner (BOCA)
+  ['78b81524-8a51-4a9c-b11b-f27d8939184e', ['paintball-90']],  // Action Park Dubai – paintball, łucznictwo (nie trawnik w parku)
   // 12.12.2026 przegląd czekających wydarzeń: zdjęcia dopasowane ręcznie (pula sport/biegi nie pasowała)
   ['2099c049-c9a3-4fc7-8e8d-99e2ce0a5632', ['cycling-60']],  // Al Salam Championship – Amateur Men (kolarstwo)
   ['def28199-e2a8-49a7-b6e7-c22d2743612e', ['cycling-2']],  // Al Salam Championship – Elite Men (kolarstwo)
@@ -2293,19 +2300,19 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['500ae51f-a795-40c6-91f8-d6cae6cddead', ['trampoline-1']],  // Street Maniax – nowe miejsce z Google 12.12
   ['036f58ed-3cad-4f77-b7f1-5dff427511ef', ['softplay-90']],  // Kidz Factory Al Jimi Mall – nowe miejsce z Google 12.12
   ['4e8f498b-400b-4b83-8914-0f3740c6b97b', ['softplay-91']],  // Kidz Factory Al Hamra Mall – nowe miejsce z Google 12.12
-  ['0cfc3b3e-7a60-46aa-9f38-f28879eecc00', ['softplay-92']],  // Cheeky Lolo – nowe miejsce z Google 12.12
+  ['0cfc3b3e-7a60-46aa-9f38-f28879eecc00', ['softplay-90']],  // Cheeky Lolo – nowe miejsce z Google 12.12
   ['87349bef-8a01-45a2-abf1-c23be547ef49', ['kids_indoor-50']],  // Cheeky Monkeys Al Ain – nowe miejsce z Google 12.12
   ['a72edf47-a221-42b5-bbec-52d403c124a8', ['softplay-90']],  // Cheeky Monkeys RAK – nowe miejsce z Google 12.12
   ['14dd7ccf-8334-4672-b6ae-1c202ffc0134', ['softplay-91']],  // Funix Entertainment – nowe miejsce z Google 12.12
-  ['1ad01516-28ed-4925-8569-024267eaad40', ['softplay-92']],  // Sprinkles Play – nowe miejsce z Google 12.12
+  ['1ad01516-28ed-4925-8569-024267eaad40', ['softplay-90']],  // Sprinkles Play – nowe miejsce z Google 12.12
   ['17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6', ['kids_indoor-50']],  // Leo & Loona Dubai – nowe miejsce z Google 12.12
   ['4ee068b4-f40f-4abd-82a2-8b2150cc23ca', ['softplay-90']],  // Kids HQ – nowe miejsce z Google 12.12
   ['f60d18e2-b1ae-443d-a044-79ae4fa203ad', ['softplay-91']],  // Oktopus Park – nowe miejsce z Google 12.12
-  ['9e758143-e7f6-4826-833c-31ba70b0e2e2', ['softplay-92']],  // Happynest Playhouse – nowe miejsce z Google 12.12
+  ['9e758143-e7f6-4826-833c-31ba70b0e2e2', ['softplay-90']],  // Happynest Playhouse – nowe miejsce z Google 12.12
   ['fcc206c1-36ea-4691-922e-f7c7295b7437', ['kids_indoor-50']],  // Wheeplay – nowe miejsce z Google 12.12
   ['e060af36-cdd7-4736-a62f-a1cf0235d92d', ['softplay-90']],  // Fabyland Sharjah Central – nowe miejsce z Google 12.12
   ['d968699c-a0a8-48a3-a1e5-3f3369eec873', ['softplay-91']],  // Kids Nation Makani Zakher – nowe miejsce z Google 12.12
-  ['2db1bc9b-874f-4e0a-a7fa-f64544a06b73', ['softplay-92']],  // Orange Hub WTC Mall – nowe miejsce z Google 12.12
+  ['2db1bc9b-874f-4e0a-a7fa-f64544a06b73', ['softplay-90']],  // Orange Hub WTC Mall – nowe miejsce z Google 12.12
   ['d0f21470-33a3-4b69-b0de-1ff1df865f54', ['kids_indoor-50']],  // Orange Hub UAQ – nowe miejsce z Google 12.12
   ['2d7a451c-ee64-4d9f-98b2-5d35b7016f4c', ['arcade-90']],  // Magic Planet City Centre Sharjah – nowe miejsce z Google 12.12
   ['c66cf6fd-4904-43fe-8663-ad059b22b591', ['arcade-91']],  // Sci Fi Land Al Ain – nowe miejsce z Google 12.12

@@ -847,3 +847,36 @@ workshop-50 | pracownia ceramiki: kobieta i mężczyźni toczą naczynia na kole
 japanese_lunch-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) japoński zestaw obiadowy
 korean_bbq-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) koreański grill z boczkiem i przystawkami
 wings-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) skrzydełka kurczaka z sosem
+arabic-2 | muzyk grający na oudzie na stołku, mikrofon, ciepłe światło sceny, dywan
+concert-52 | trio jazzowe (pianino, kontrabas, saksofon) w przytulnym salonie/barze
+desert-32 | piaszczysta pustynia z akacją i białym oryksem w oddali, dzień
+karting_indoor-1 | gokarty na krytym torze z neonowymi bandami, panorama miasta za oknami
+kids_indoor-50 | kryty plac zabaw: kolorowe zjeżdżalnie i basen z piłeczkami, dziecko
+kids_indoor-51 | park trampolin: dzieci skaczące na trampolinach, ciemna hala z neonami
+lm_p_ferrari_world_abu_dhabi-2 | niebieskie zabytkowe Ferrari na ekspozycji w hali muzeum
+lm_p_jebel_hafit-1 | kamienny grobowiec w kształcie ula u stóp skalistych gór (Jebel Hafit)
+lm_p_nhm_ad-31 | szkielety dinozaurów i wieloryba w hali muzeum historii naturalnej
+lm_p_seaworld_yas_island-2 | pingwin królewski na tle lodowej scenerii (zbliżenie)
+bowling-90 | (zdalne Unsplash) kręgielnia, widok wzdłuż torów
+bowling-91 | (zdalne) kręgielnia z neonami, kule na podajniku
+bowling-92 | (zdalne) kolorowe kule do kręgli na stojaku
+bowling-93 | (zdalne) tor kręgielni z kolorową geometryczną ścianą
+climbing-90 | (zdalne) ścianka wspinaczkowa z kolorowymi chwytami
+climbing-91 | (zdalne) ścianka wspinaczkowa z chwytami i liną, ciepłe światło
+climbing-92 | (zdalne) żółta ścianka z chwytami (zbliżenie)
+climbing-93 | (zdalne) mężczyzna wspina się na kolorowej ściance boulderowej
+arcade-90 | (zdalne) rząd automatów do gier w neonach
+arcade-91 | (zdalne) salon gier z automatami w neonach
+arcade-92 | (zdalne) automaty do koszykówki w neonach
+arcade-93 | (zdalne) automat retro z napisem ARCADE
+softplay-90 | (zdalne) kolorowe zjeżdżalnie nad basenem z piłeczkami
+softplay-91 | (zdalne) dmuchana zjeżdżalnia w centrum handlowym
+softplay-92 | (zdalne) sześciokątny tunel ze świetlnymi ramami i szare kule (instalacja, mało czytelne jako plac zabaw)
+paintball-90 | (zdalne) gracz paintballa w masce za przeszkodą z farbą
+karting-90 | (zdalne) rząd gokartów z numerami na torze
+escape-90 | (zdalne) pusty zniszczony salon z fotelem, drewniany sufit
+escape-91 | (zdalne) mosiężna kłódka na drewnianych drzwiach
+escape-92 | (zdalne) niebieskie drewniane drzwi z kłódką
+escape-93 | (zdalne) klucz w zamku ściany, ciemne tło
+horror-90 | (zdalne) długi ciemny korytarz z lampą
+horror-91 | (zdalne) zniszczony ciemny korytarz z gruzem

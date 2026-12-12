@@ -3,6 +3,12 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '37578abc-41cb-47f2-b5d3-6c310d0d7901', // UAE SWAT Challenge – zawody jednostek specjalnych, a dostawało stadion piłkarski (tester A 13.12)
+  '19424f79-d459-449f-a229-597c80bf1cc0', // Creek Harbour Viewing Deck – taras widokowy, a dostawał park rozrywki z kolejką górską (tester A 13.12)
+  '672dc253-62c5-42fb-8739-ecb3c3f1a326', // Teenovation '80s Neon Dance Night – potańcówka nastolatków, a dostawała parę tańczącą salsę (tester A 13.12)
+  '08fa6689-3685-4371-ae8f-819c110c423a', // Improv Drop-in – warsztat improwizacji, a dostawał ludzi z rysunkami i laptopami (tester A 13.12)
+  '3711d73b-79f1-4e91-bfb1-2d77b2703e4a', // Brew & Bond – spotkanie przy kawie, a dostawało rzeźbę w galerii (tester A 13.12)
+  '12e9b768-ab01-4ac7-b509-c07c206ba855', // Sunday Club – spotkanie towarzyskie, a dostawało rzeźbę w galerii (tester A 13.12)
   'f1dc1093-1a99-41be-8453-e055cb542028', // Tamaas Festival (Ibibio Sound Machine, Bombino) – koncert w NYUAD, a dostawał dziedziniec kampusu bez występu (tester A 9.12)
   '69cd86d5-c5fc-4195-9da8-c9d1c8176047', // Guggenheim Abu Dhabi: Art That Connects People and Cultures – sztuka w muzeum, a dostawała tancerzy ludowych na dziedzińcu (tester A 3.12)
   '38f91abf-65c2-417a-ad93-33712cb12a69', // Spartan Kids at Tomorrow Run & Ride – bieg dla dzieci, a dostawał dorosłych na przeszkodach (porządna kontrola 29.11)
