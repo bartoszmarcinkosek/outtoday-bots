@@ -50,6 +50,8 @@ AR_DATE = re.compile(r"يناير|فبراير|مارس|أبريل|ابريل|م
 # (~0,003–0,004 USD za obrazek, ok. 0,40 USD na noc).
 PSTATS: dict = {}  # konto -> [przeczytane plakaty, nowe pozycje z plakatów] – statystyka opłacalności (Bartosz 4.12)
 POSTER_STATS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "ig_poster_stats.csv")
+VENUE_STOP = {"dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "al", "khaimah", "fujairah", "uae", "the", "hotel", "resort", "beach",
+              "restaurant", "bar", "lounge", "club", "and", "by", "at", "spa", "island", "mall", "city", "official", "ae", "dxb", "auh"}
 MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "200"))  # 11.12.2026 (Bartosz „tak, masz to włączyć”): 120 → 200
 # 11.12.2026: hotele wrzucają cały świąteczny program jako karuzelę (10–15 zdjęć) z opisem „Discover our festive calendar”.
 # Gdy opis wygląda na program, czytamy do CAROUSEL_MAX zdjęć karuzeli (wcześniej tylko pierwsze), nawet jeśli opis ma datę.
@@ -207,7 +209,7 @@ def main() -> int:
     db = R.DB(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"].strip())
     today = R.today_uae()
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
-    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
+    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key,venue,official_url", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
                                  "limit": "5000"})
     seen = {p["url"] for p in db.get("bot_pages", {"select": "url", "url": "like.https://www.instagram.com/*", "limit": "20000"})}
     if a.redo:
@@ -329,7 +331,16 @@ def main() -> int:
                 sd = item["start_date"].isoformat()
                 # 1.12.2026 (Bartosz: „OK”): post oficjalnego konta podaje INNĄ datę/godzinę niż karta tego samego wydarzenia →
                 # zgłoszenie do sprawdzenia (audit/content_issues_ig.txt, czyta kontrola 03:07). Bot niczego sam nie zmienia.
-                same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"])]
+                # 12.12.2026 (nocna kontrola: jeden post @nourarjaan dopasowany do 25 kolacji wigilijnych w innych hotelach): porównujemy
+                # tylko z kartą tego samego miejsca – wspólne słowo nazwy miejsca/konta albo link karty do tego konta. Przy >2 kartach – pomijamy.
+                vw = set(R._tokens(" ".join([item.get("venue") or "", src.get("default_venue") or "", src.get("name") or "", u]))) - VENUE_STOP
+                def same_place(e):
+                    if f"instagram.com/{u.lower()}" in (e.get("official_url") or "").lower():
+                        return True
+                    return bool(vw & (set(R._tokens(e.get("venue") or "")) - VENUE_STOP))
+                same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"]) and same_place(e)]
+                if len(same) > 2:
+                    same = []
                 st = str(item.get("start_time") or "")[:5]
                 for e in same:
                     et = str(e.get("start_time") or "")[:5]

@@ -840,6 +840,9 @@ def number_in_quote(n: float, quote: str) -> bool:
     return any(abs(float(x) - float(n)) < 0.01 for x in re.findall(r"\d+(?:\.\d+)?", q))
 
 
+TICKET_PAGE = re.compile(r"platinumlist\.net/[^ ]*event-tickets/|feverup\.com/m/|virginmegastore\.me/[^ ]*/event/|eventbrite\.[a-z.]+/e/|q-tickets\.com/[^ ]*eventdetails/|ticketmaster\.ae/event/", re.I)
+
+
 def bot_key(source_id: str, item: dict) -> str:
     raw = f"{source_id}|{norm(item['title'])}|{item.get('start_date')}|{item.get('start_time')}"
     return hashlib.sha1(raw.encode()).hexdigest()[:20]
@@ -1328,6 +1331,15 @@ def main() -> int:
             (e for e in existing if e["start_date"] == it["start_date"].isoformat() and titles_match(e["title"], it["title"])), None
         ) or next((e for e in existing if same_running(e, it)), None)
         if not match:
+            # 12.12.2026 (nocna kontrola: 18 kart pending z błędną datą, każda z zatwierdzonym bliźniakiem): ta sama strona
+            # konkretnego wydarzenia u sprzedawcy biletów, a inna data → to nie nowe wydarzenie, tylko inna/odczytana źle data.
+            # Nie tworzymy drugiej karty; zgłoszenie do sprawdzenia trafia do raportu.
+            u = (it.get("official_url") or it.get("url") or "").split("?")[0].rstrip("/").lower()
+            twin = next((e for e in existing if u and TICKET_PAGE.search(u) and e.get("status") != "rejected" and
+                         u in {(e.get("official_url") or "").split("?")[0].rstrip("/").lower(), (e.get("url") or "").split("?")[0].rstrip("/").lower()}), None)
+            if twin:
+                report.append(row_for_report(src, it, f"ta sama strona biletów jest już w bazie z datą {twin['start_date']} – nie dodano (DATE?)"))
+                continue
             action = "nowy, zatwierdzony automatycznie" if auto_ok(it, src) else "nowy (pending)"
             if db and not args.dry_run:
                 db.insert("events", to_row(it, src, key, now_iso))
