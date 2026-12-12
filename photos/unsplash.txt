@@ -167,3 +167,36 @@ wings-1 | gE28aTnlqJA | center
 japanese_lunch-1 | beEHbPGjc00 | center
 # 11.12 kontrola 11:07 (część G, obejrzane): deska z sushi nigiri (Festive Sushi Saturday, Emirates Golf Club) – sushi-1 jest wyłączone, sushi-80 ma widok mariny
 sushi_board-1 | 5KS7T3Gs3CA | center
+
+# 12.12.2026: nowe miejsca z Google (kręgle, wspinaczka, salony gier, place zabaw, paintball, nurkowanie, gokarty, escape roomy, aquaparki) – obejrzane na arkuszach, bez twarzy dzieci i napisów
+bowling-90 | UINDyobcGe4 | entropy
+bowling-91 | vqypTnALDyw | entropy
+bowling-92 | dnWP9DkfwHc | entropy
+bowling-93 | eSKaaE5mPk0 | entropy
+climbing-90 | e5Xx0A7Vbng | entropy
+climbing-91 | 4D8bcrI1WJg | entropy
+climbing-92 | Nqq240PifuI | entropy
+climbing-93 | yR04tXTVRZU | entropy
+arcade-90 | UKZdwm4ngiY | entropy
+arcade-91 | MoftIJoXfyI | entropy
+arcade-92 | dwcC-OJ-bRs | entropy
+arcade-93 | QVN5ydW0k1k | entropy
+softplay-90 | ntTjKcGKQGw | entropy
+softplay-91 | HRA9BEd1oPQ | entropy
+softplay-92 | CTAPz14sbbA | entropy
+paintball-90 | XBAMYNiK6cw | entropy
+paintball-91 | B2G8SWmsLLw | entropy
+diving-90 | 9ByCv8zGaCA | entropy
+diving-91 | V1NTzSrnXvw | entropy
+karting-90 | iE93_a5O9hI | entropy
+karting-91 | 9tGXC3M-rZo | entropy
+escape-90 | qC1JcYEOOv8 | entropy
+escape-91 | DcpblPZ6fDA | entropy
+escape-92 | 7Qe9xOLMw3Q | entropy
+escape-93 | 0juktkOTkpU | entropy
+horror-90 | u2fGikDVsk4 | entropy
+horror-91 | x9xULr-0qr0 | entropy
+waterpark-90 | y7-K3YzL36I | entropy
+waterpark-91 | n2nCyn8EeE4 | entropy
+waterpark-92 | oS7pKMEW49Y | entropy
+waterpark-93 | B32YumKoovY | entropy

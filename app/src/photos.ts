@@ -2274,6 +2274,77 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ed81afd1-f7be-4107-9acd-15a824ed5b43', ['off-ed81afd1']],  // Al Ain FC vs Hatta FC – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
   ['ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314', ['off-ee4faa61']],  // Dimanche au Port – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
   ['f45c9e91-5b9c-4e31-93df-f30da3d08123', ['off-f45c9e91']],  // BDP Chalet Sunday Raclette – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['00567a8f-04ad-40ba-936e-14f571f3f64e', ['trampoline-1']],  // Flipped Park Ras Al Khaimah – nowe miejsce z Google 12.12
+  ['8eded69a-5eec-4176-a217-a3dc2e695a10', ['kids_indoor-51']],  // Flipped Abu Dhabi – nowe miejsce z Google 12.12
+  ['9437b695-b01a-43da-be3b-5a9a12ab022c', ['trampoline-1']],  // Flipped Park Sharjah – nowe miejsce z Google 12.12
+  ['124b25b0-e172-4689-9779-00c80d527839', ['kids_indoor-51']],  // Trampo Al Ain – nowe miejsce z Google 12.12
+  ['ca8059f4-82bc-41ba-a739-1dd2bd3413f3', ['trampoline-1']],  // Jump Boxx – nowe miejsce z Google 12.12
+  ['ee98484f-e1fa-4751-acd9-b95f574f758b', ['kids_indoor-51']],  // Sky Zone Ibn Battuta – nowe miejsce z Google 12.12
+  ['500ae51f-a795-40c6-91f8-d6cae6cddead', ['trampoline-1']],  // Street Maniax – nowe miejsce z Google 12.12
+  ['036f58ed-3cad-4f77-b7f1-5dff427511ef', ['softplay-90']],  // Kidz Factory Al Jimi Mall – nowe miejsce z Google 12.12
+  ['4e8f498b-400b-4b83-8914-0f3740c6b97b', ['softplay-91']],  // Kidz Factory Al Hamra Mall – nowe miejsce z Google 12.12
+  ['0cfc3b3e-7a60-46aa-9f38-f28879eecc00', ['softplay-92']],  // Cheeky Lolo – nowe miejsce z Google 12.12
+  ['87349bef-8a01-45a2-abf1-c23be547ef49', ['kids_indoor-50']],  // Cheeky Monkeys Al Ain – nowe miejsce z Google 12.12
+  ['a72edf47-a221-42b5-bbec-52d403c124a8', ['softplay-90']],  // Cheeky Monkeys RAK – nowe miejsce z Google 12.12
+  ['14dd7ccf-8334-4672-b6ae-1c202ffc0134', ['softplay-91']],  // Funix Entertainment – nowe miejsce z Google 12.12
+  ['1ad01516-28ed-4925-8569-024267eaad40', ['softplay-92']],  // Sprinkles Play – nowe miejsce z Google 12.12
+  ['17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6', ['kids_indoor-50']],  // Leo & Loona Dubai – nowe miejsce z Google 12.12
+  ['4ee068b4-f40f-4abd-82a2-8b2150cc23ca', ['softplay-90']],  // Kids HQ – nowe miejsce z Google 12.12
+  ['f60d18e2-b1ae-443d-a044-79ae4fa203ad', ['softplay-91']],  // Oktopus Park – nowe miejsce z Google 12.12
+  ['9e758143-e7f6-4826-833c-31ba70b0e2e2', ['softplay-92']],  // Happynest Playhouse – nowe miejsce z Google 12.12
+  ['fcc206c1-36ea-4691-922e-f7c7295b7437', ['kids_indoor-50']],  // Wheeplay – nowe miejsce z Google 12.12
+  ['e060af36-cdd7-4736-a62f-a1cf0235d92d', ['softplay-90']],  // Fabyland Sharjah Central – nowe miejsce z Google 12.12
+  ['d968699c-a0a8-48a3-a1e5-3f3369eec873', ['softplay-91']],  // Kids Nation Makani Zakher – nowe miejsce z Google 12.12
+  ['2db1bc9b-874f-4e0a-a7fa-f64544a06b73', ['softplay-92']],  // Orange Hub WTC Mall – nowe miejsce z Google 12.12
+  ['d0f21470-33a3-4b69-b0de-1ff1df865f54', ['kids_indoor-50']],  // Orange Hub UAQ – nowe miejsce z Google 12.12
+  ['2d7a451c-ee64-4d9f-98b2-5d35b7016f4c', ['arcade-90']],  // Magic Planet City Centre Sharjah – nowe miejsce z Google 12.12
+  ['c66cf6fd-4904-43fe-8663-ad059b22b591', ['arcade-91']],  // Sci Fi Land Al Ain – nowe miejsce z Google 12.12
+  ['8b836892-5543-4fbb-a97a-98dc899ac7c1', ['arcade-92']],  // Battleworld Al Ain – nowe miejsce z Google 12.12
+  ['a92b6d56-4adc-4727-98cb-d663474eb393', ['arcade-93']],  // Rush Racing eSports – nowe miejsce z Google 12.12
+  ['250c06a7-ca9b-41bd-9408-14d33564288b', ['arcade-90']],  // Hello Park – nowe miejsce z Google 12.12
+  ['6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8', ['arcade-91']],  // Tridom Indoor Theme Park – nowe miejsce z Google 12.12
+  ['cefda1a8-e854-4c59-a703-5f7cb814d7d8', ['arcade-92']],  // Adventureland Sharjah – nowe miejsce z Google 12.12
+  ['03b754fe-35d4-44bb-a69f-59555e7fca66', ['escape-90']],  // LockOut Escape Room Abu Dhabi – nowe miejsce z Google 12.12
+  ['07a042db-62ab-4027-9100-5348dffb0f43', ['escape-91']],  // Quest Escape Rooms – nowe miejsce z Google 12.12
+  ['3fae33f1-bb60-4e6d-8d4a-56e1f560521b', ['escape-92']],  // NoWayOut Escape Rooms – nowe miejsce z Google 12.12
+  ['73d17e98-e6ae-49b9-8b7a-8cc845e320c0', ['escape-93']],  // Phobia Escape Games Dubai – nowe miejsce z Google 12.12
+  ['bead590d-98c5-45e4-bbdb-62d0a5b1aac2', ['escape-90']],  // Findout Escape Rooms – nowe miejsce z Google 12.12
+  ['e24df8df-cea2-4b76-a925-f050ef0bedf4', ['escape-91']],  // Escape Hunt Dubai – nowe miejsce z Google 12.12
+  ['eff637c7-41dc-43b1-b26f-b47e39fbdc42', ['escape-92']],  // Escapology Sharjah – nowe miejsce z Google 12.12
+  ['5f8a93a2-e318-4584-ae55-83abaf6526e9', ['escape-93']],  // Prison Island Abu Dhabi – nowe miejsce z Google 12.12
+  ['90610ecf-6323-4759-a374-674d70ea5a32', ['escape-90']],  // Prison Island Sharjah – nowe miejsce z Google 12.12
+  ['1fde6a8d-490e-4817-a54f-18fbe6fe9591', ['horror-90']],  // Horror Rooms by NoWayOut – nowe miejsce z Google 12.12
+  ['a13edbd7-b203-45a0-ab36-83d0cc32a86f', ['horror-91']],  // Fear Factory Abu Dhabi – nowe miejsce z Google 12.12
+  ['472012cd-8f69-4328-9df2-be5311ebc0a6', ['bowling-90']],  // Switch Bowling – nowe miejsce z Google 12.12
+  ['6ba4ea87-85bf-4cad-b18d-cf2a26013195', ['bowling-91']],  // Tiger Strikes Megaplex – nowe miejsce z Google 12.12
+  ['794dbdc3-2d86-40ee-ba78-4fed50cd8d65', ['bowling-92']],  // Dubai Bowling Centre – nowe miejsce z Google 12.12
+  ['c65947bc-1927-4587-8dec-563199dd6a38', ['bowling-93']],  // Dubai International Bowling Centre – nowe miejsce z Google 12.12
+  ['b68cc5c1-1e00-4781-bccd-1da2802850d3', ['bowling-90']],  // Lane 88 – nowe miejsce z Google 12.12
+  ['9967112a-fa50-4267-aa32-d1ce0c0a7d33', ['bowling-91']],  // Khalifa International Bowling Centre – nowe miejsce z Google 12.12
+  ['8ead27c7-57f8-420c-a1f3-42caa9e23add', ['bowling-92']],  // Strikers Bowling – nowe miejsce z Google 12.12
+  ['f689bf1e-e392-402f-bbf0-3229381faf2c', ['bowling-93']],  // Palma Bowling Club – nowe miejsce z Google 12.12
+  ['7fbfff22-77f0-4634-8edf-c15f8483b531', ['bowling-90']],  // District 73 – nowe miejsce z Google 12.12
+  ['446cf725-6933-4dc9-a332-3628f62fa3b1', ['climbing-90']],  // Boulder Zone – nowe miejsce z Google 12.12
+  ['98b59410-440c-44e9-9c3b-576364e93a78', ['climbing-91']],  // GoClimb Dubai – nowe miejsce z Google 12.12
+  ['e16f6935-43aa-4087-b242-3c4665d97b21', ['climbing-92']],  // Total Ninja Interactive – nowe miejsce z Google 12.12
+  ['e3eca934-9908-485c-b09c-f6a8794b2eb4', ['climbing-93']],  // Adrenark Adventure – nowe miejsce z Google 12.12
+  ['2ff7bac1-3d7e-4500-8230-cb05a0fcba1e', ['karting-90']],  // Karting Town – nowe miejsce z Google 12.12
+  ['9e3abf16-635b-440c-89cf-a8c105feb51c', ['karting_indoor-1']],  // BattleKart Dubai – nowe miejsce z Google 12.12
+  ['f6914ccf-2e2a-4e99-8ccd-62c850b04496', ['karting-91']],  // Emirates Motorplex – nowe miejsce z Google 12.12
+  ['0087c915-48d0-4649-a044-e5fe2a3a523f', ['paintball-90']],  // Sharjah Paintball Park – nowe miejsce z Google 12.12
+  ['47032c64-6b28-4e5c-a369-dab7af6a2c4a', ['paintball-91']],  // Al Forsan International Sports Resort – nowe miejsce z Google 12.12
+  ['ed3a789b-2bb5-486a-a207-916e328f6592', ['golf-50']],  // Sharjah Golf and Shooting Club – nowe miejsce z Google 12.12
+  ['7f9e5b7c-43d4-46a8-aea5-1d1d92f21096', ['waterpark-90']],  // Ajman Water Park – nowe miejsce z Google 12.12
+  ['01135ccb-5dda-4c3b-b63f-edb23fc5b4eb', ['watersports-2']],  // Extreme Water Sports Fujairah – nowe miejsce z Google 12.12
+  ['1f6a31e9-919a-457c-88e8-548fa8b56e42', ['watersports-1']],  // UAQ Marine Club – nowe miejsce z Google 12.12
+  ['e9164037-54df-4ad0-a1a2-5d0ab7741b53', ['watersports-2']],  // Fujairah International Marine Club – nowe miejsce z Google 12.12
+  ['78f67ea4-3b5b-4266-9d45-68005f4ad1a1', ['diving-90']],  // Barracuda Diving Center – nowe miejsce z Google 12.12
+  ['14faf6bf-3a5d-4a50-9bf9-ac001dd179fd', ['lm_p_wadi_shawka-1']],  // Wadi Naqab Trail – nowe miejsce z Google 12.12
+  ['49673f79-ee80-4385-8ea2-61ee1c31ecc3', ['trail_mountain-1']],  // Seven Summit Hiking Trail – nowe miejsce z Google 12.12
+  ['d06853b3-918c-4ea4-b244-a910f98e1322', ['lm_p_wadi_shawka-1']],  // Hidden Oasis Wadi Shehah – nowe miejsce z Google 12.12
+  ['140d60b8-0dcd-4e18-83cf-0616bf273cd1', ['watersports-1']],  // Adventure Sports RAK – nowe miejsce z Google 12.12
+  ['399ca660-8212-4945-8d2e-ded124ecb20a', ['petting-80']],  // UAE Pygmy Zoo – nowe miejsce z Google 12.12
+  ['4d3b37d3-ac89-4ad0-87ba-cca16e193ba6', ['petting-80']],  // Ras Al Khaimah Zoo – nowe miejsce z Google 12.12
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
