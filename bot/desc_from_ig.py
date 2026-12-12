@@ -12,6 +12,13 @@ db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].
 client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"].strip(), max_retries=6)
 ids = json.load(open(os.environ["IDS_FILE"])).get("events", [])
 rows = db.get("events", {"select": "id,title,venue,city,start_date,official_url,url,source_name,description", "id": f"in.({','.join(ids)})"})
+# 13.12.2026: tryb nocny (WEAK_ONLY=1) – tylko karty bez porządnego opisu (pierwszy test 12.12 przekroczył 60 min, bo
+# przepisywał wszystkie 197); limit czasu 40 min, reszta następnej nocy.
+WEAK = re.compile(r"link in (the )?bio|\bdm\b|direct message|see (the )?post|instagram", re.I)
+if os.environ.get("WEAK_ONLY"):
+    rows = [e for e in rows if len((e.get("description") or "").strip()) < 60 or WEAK.search(e.get("description") or "")]
+    print(f"D|do opisu (słabe opisy): {len(rows)}")
+T0 = time.time()
 tok = os.environ["IG_ACCESS_TOKEN"].strip()
 me = IG.ig_user_id(tok)
 code = lambda u: (re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([^/?#]+)", u or "") or [None, None])[1]
@@ -21,6 +28,8 @@ TOOL = {"name": "describe", "description": "Short description of the event.", "i
     "required": ["found", "description"]}}
 cache, done, skip, usage = {}, 0, 0, [0, 0]
 for e in rows:
+    if time.time() - T0 > 40 * 60:
+        print("D|limit czasu 40 min – reszta następnej nocy"); break
     m = re.search(r"@([A-Za-z0-9_.]+)", e.get("source_name") or "")
     user = m.group(1).rstrip(".") if m else None
     want = {code(e.get("official_url")), code(e.get("url"))} - {None}

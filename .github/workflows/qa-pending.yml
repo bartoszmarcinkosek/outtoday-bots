@@ -20,7 +20,7 @@ concurrency:
 jobs:
   qa:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -37,7 +37,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: |
           (cd bot && python pending_pick.py)
-          IDS_FILE=/tmp/pending_pick.json python bot/desc_from_ig.py || true
+          WEAK_ONLY=1 IDS_FILE=/tmp/pending_pick.json python bot/desc_from_ig.py || true
       - name: Lista id jako plik dla kontroli
         run: |
           python - <<'P'
