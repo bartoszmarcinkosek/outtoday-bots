@@ -1,0 +1,4 @@
+{"fix_ids": [
+  {"table": "events", "id": "806fc5a4-941a-4118-b040-f9c955baf915", "set": {"lat": 24.45712, "lng": 54.32903}},
+  {"table": "events", "id": "da5427fa-af68-4b8f-bf77-c96b97da0523", "set": {"lat": 24.52851, "lng": 54.36463}}
+]}
