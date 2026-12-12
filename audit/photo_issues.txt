@@ -225,5 +225,5 @@
 2026-12-11 | event | c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f | Cookie & Gingerbread Decoration | got xmas-52 | AI WEAK: Festive theme fits, but it looks like evening, dark and crowded with adults, not a 13:00 children's baking class
 2026-12-11 | event | 5fcdc956-2162-45c2-a279-6e531247c461 | Wild Festive Season | got xmas-52 | AI WEAK: Festive, but an indoor hotel lobby doesn't suggest the outdoor family safari park event.
 2026-12-12 | event | 45d68cac-4f67-4604-9a99-92dd549b6c38 | The Mermaid Kingdom Weekend Show | got family-4 | AI WEAK: Fits the family theme, but shows a beach picnic rather than a pool show with children.
-2026-12-12 | event | 29266187-33d7-435e-8def-32dd9f634b9b | Santa Arrives on the Beach | got xmas-74 | AI WEAK: Santa is tiny in frame and the scene is a lawn, not the beach the event describes.
-2026-12-12 | event | b18e4ccf-6a75-4dd5-ae8c-203f28de43d2 | Letter to Santa at Yas Mall | got xmas-74 | AI WEAK: Santa is tiny in frame and the outdoor palm garden doesn't match an indoor mall.
+2026-12-12 | event | 29266187-33d7-435e-8def-32dd9f634b9b | Santa Arrives on the Beach | got xmas-74 | AI WEAK: Fits the Santa theme, but shows a lawn rather than the beach, and Santa is tiny in frame.
+2026-12-12 | event | 4119bae7-438f-43a4-82e0-65a44e7ae3a6 | Six-Course New Year's Eve Dinner at Li Jiang | got nye-3 | AI WEAK: Fits New Year's Eve, but shows no dinner or restaurant, and the skyline may read as Dubai rather than Abu Dhabi.
