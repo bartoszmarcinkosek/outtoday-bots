@@ -1,5 +1,4 @@
-sbc1 | https://www.saadiyatbeachclub.ae/memberships-day-passes/
-sbc2 | https://www.saadiyatbeachclub.ae/offers/ladies-offers/
-sbc3 | https://www.saadiyatbeachclub.ae/faqs
-ep | https://www.mandarinoriental.com/cs/abu-dhabi/emirates-palace/explore/day-pass
-wl | https://www.morecravings.com/en/venues/wanderlust
+ws | https://www.theworkshopdubai.com/events-1
+sbc | https://www.saadiyatbeachclub.ae/memberships-day-passes/
+rr | https://www.meetup.com/meetup-group-djikkzgu/events/317751508/
+pj | https://www.marriott.com/en-us/hotels/auhdm-le-royal-meridien-abu-dhabi/dining/pj-oreillys/
