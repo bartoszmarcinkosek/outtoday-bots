@@ -83,3 +83,15 @@ fda35a45-b382-42e9-b0e6-3c72be059431 | events | 2026-12-12
 423f893a-426f-45fa-9589-bbc5f3c8be21 | places | 2026-12-12
 43fd00af-5639-4af8-88ba-afe6e46ade58 | places | 2026-12-12
 b3dfb4d3-b321-490d-8397-b3cbdae1b1cc | places | 2026-12-12
+6779ae41-40a8-463c-9ecc-4c9ae4265259 | events | 2026-12-12
+a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | events | 2026-12-12
+35bdb81e-657b-46eb-b5ec-b43993d0f1ed | events | 2026-12-12
+9b88e902-8bb0-4c9b-b5cc-47fc291f8013 | events | 2026-12-12
+0f9bcfa7-6845-46eb-be78-d555eda60eda | events | 2026-12-12
+3f3e2c8b-7203-46e9-ba95-a5e58682ffb5 | events | 2026-12-12
+d0a8e99e-e348-425e-9e67-7d4bae389e95 | events | 2026-12-12
+b46f7da9-9987-40cc-a683-ea4c2a06e8fd | places | 2026-12-12
+b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | places | 2026-12-12
+c12d510f-db70-4e8e-9ea4-0b1da3bfefd2 | places | 2026-12-12
+cfc63a0e-28a8-46f9-b61c-373349c7fa2c | places | 2026-12-12
+e120652b-48f9-450f-852e-6402f538c80e | places | 2026-12-12
