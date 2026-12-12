@@ -1191,3 +1191,18 @@
 2026-12-13 | deal | f78d52b1-b2eb-4dbd-8ef7-670f35ac0022 | Shamrock Ladies Night | src:date | Card lists a Friday ladies night at PJ O'Reilly's. The page shows no such offer there, only a Tuesday Ladies Night at Stratos. [strona: „Elevate your Tuesday night with 50% off on main courses”] | open
 2026-12-13 | deal | a5867cd8-a3a3-468b-b1a7-d36822d75a04 | Friday Surf & Turf | src:price | Card lists AED 250 per person; page gives AED 300 per person for the Friday Surf & Turf offer, and mentions no beverage add-on. [strona: „Fridays, from 7pm to 10pm AED 300 per person”] | open
 2026-12-13 | deal | a740b9b1-bc0a-48b2-a367-6d42cc3a2fbe | Happy Hour at The Croft | src:price | Card says From AED 39, but the page lists the happy hour starting at AED 44. [strona: „Starting AED 44 Daily, 5pm - 7pm”] | open
+2026-12-13 | event | 3f3e2c8b-7203-46e9-ba95-a5e58682ffb5 | The Laughter Factory – January Comedy Nights | description | Stand-up comedy category is correct, but no other issue; this card is fine. | open
+2026-12-13 | event | 78673eda-543e-4ffe-986f-43886a1d6fcf | The Luxury VIP Sale | title | A shop or mall sale is not a reason to go out, so this card should not be listed. | open
+2026-12-13 | event | 1dacc671-33cd-49b4-908b-fc429b6e80ea | Spicy Connect | is_free | Price text says free to join, but is_free is false. | open
+2026-12-13 | event | 89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0 | Presidential Guard Liwa Trail Run | is_free | Price text reads 0.00 AED, which contradicts is_free being false. | open
+2026-12-13 | event | 0162b6b8-c7dd-45ef-8639-931ab0088566 | Crowd Gigs / Interactive Show by Mohamed Helmy in Dubai | title | Title contains the '/' character. | open
+2026-12-13 | event | 46f0d2ee-0daa-451b-a5ea-6fe9ccdedfe3 | Kundalini Yoga at Kite Beach | city | Kite Beach is in Dubai, not Sharjah. | open
+2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | description | Says no specific dates are given, yet start and end dates 24-25 December are set. | open
+2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | category | An ordinary takeaway turkey product with a price is not a reason to go out. | open
+2026-12-13 | event | ca544eb5-0d33-4908-af29-25302b5c64bd | Meet Cute, Not Romantic (Women Only) | is_free | is_free is false, but price_text says the meetup is free to join. | open
+2026-12-13 | event | 8952ec22-1daf-40e8-8319-79bc0394eef8 | Elf Camp in Winter City | description | Mentions Platinumlist as the source, which is internal listing text rather than user-facing description. | open
+2026-12-13 | place | c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | kid_friendly | Inflatable water park with slides and climbing towers is a children's-style attraction, yet kid_friendly is false. | open
+2026-12-13 | place | a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | is_indoor | Area says 'Dubai Indoor Kartdrome' but is_indoor is false, contradicting the venue name. | open
+2026-12-13 | place | 19424f79-d459-449f-a229-597c80bf1cc0 | Creek Harbour Viewing Deck | is_free | Marked not free, but the description says it is a free public viewing deck. | open
+2026-12-13 | place | 98b59410-440c-44e9-9c3b-576364e93a78 | GoClimb Dubai | kid_friendly | Description says the centre is for kids and adults, but kid_friendly is false. | open
+2026-12-13 | place | 888d0ba6-5a0e-4034-92ac-fb12b9b673d1 | Hamriyah Heritage Village | description | Description says Al Hamriyah is in Dubai, but the card's city and area say Sharjah. | open
