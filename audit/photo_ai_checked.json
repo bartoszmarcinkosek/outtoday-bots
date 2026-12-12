@@ -374,6 +374,11 @@
 "photo": "immersive-1",
 "verdict": "OK"
 },
+"04f104fe-d766-4391-a79d-579aad45f65a": {
+"date": "2026-12-12",
+"photo": "family-4",
+"verdict": "OK"
+},
 "051d601e-acd7-4b08-a93d-faf264733674": {
 "date": "2026-12-06",
 "photo": "brunch-6",
@@ -2197,6 +2202,11 @@
 "1dac0951-d275-4153-a7c2-9811134318de": {
 "date": "2026-12-06",
 "photo": "nye-40",
+"verdict": "OK"
+},
+"1dacc671-33cd-49b4-908b-fc429b6e80ea": {
+"date": "2026-12-12",
+"photo": "food-2",
 "verdict": "OK"
 },
 "1ddbf667-366c-4e3f-99a6-389c6573cfee": {
@@ -5147,6 +5157,11 @@
 "46c7a6e8-86d3-49e2-9d7c-fdbd62326e49": {
 "date": "2026-12-10",
 "photo": "theatre-40",
+"verdict": "OK"
+},
+"46f0d2ee-0daa-451b-a5ea-6fe9ccdedfe3": {
+"date": "2026-12-12",
+"photo": "yoga-1",
 "verdict": "OK"
 },
 "46f389a7-1ca9-4df4-9045-f3229723e998": {
@@ -10054,6 +10069,11 @@
 "photo": "dinner-8",
 "verdict": "OK"
 },
+"8f6cc703-970d-4268-a220-d5fbadfdd159": {
+"date": "2026-12-12",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "8f7789f8-27bb-4d7c-b983-e75cc6036a12": {
 "date": "2026-12-06",
 "photo": "dj-2",
@@ -12425,8 +12445,8 @@
 "verdict": "OK"
 },
 "b3279b16-2801-4429-8fbc-922a4a0c5fef": {
-"date": "2026-12-11",
-"photo": "workshop-80",
+"date": "2026-12-12",
+"photo": "workshop-50",
 "verdict": "OK"
 },
 "b3321c50-15a3-4a6f-a0bf-cc78960a7e00": {
@@ -14931,7 +14951,7 @@
 },
 "d613d980-f403-44a7-b72b-a684bb12c1ec": {
 "date": "2026-12-12",
-"photo": "culture-1",
+"photo": "cinema_indoor-1",
 "verdict": "OK"
 },
 "d66859ca-8c93-49f9-88a0-ffc304bd4632": {
@@ -16509,6 +16529,11 @@
 "photo": "daytrips-1",
 "verdict": "OK"
 },
+"ed973b54-cf7c-49ce-854a-6233eb995461": {
+"date": "2026-12-12",
+"photo": "daytrips-1",
+"verdict": "OK"
+},
 "eda71a19-b9e5-408e-9a45-0b8a1f871e50": {
 "date": "2026-12-09",
 "photo": "dj-60",
@@ -16796,7 +16821,7 @@
 },
 "f222dea8-171a-4cb5-a415-e22a7dcf4020": {
 "date": "2026-12-12",
-"photo": "xmas-6",
+"photo": "lm_p_waterfront_market-1",
 "verdict": "OK"
 },
 "f22fb8df-f973-4006-b1b9-ec1c206c948e": {
@@ -17191,7 +17216,7 @@
 },
 "f6d88a9e-21e3-4768-aab5-3bfee051f20d": {
 "date": "2026-12-12",
-"photo": "workshop-80",
+"photo": "books-2",
 "verdict": "OK"
 },
 "f6e54a8b-47b4-46aa-8bd5-03f41d0a1006": {

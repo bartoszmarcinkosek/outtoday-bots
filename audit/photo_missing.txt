@@ -1,2 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-13 00:49 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-13 00:58 Dubaj – nadpisywane po każdym przebiegu
 PA|event|37578abc-41cb-47f2-b5d3-6c310d0d7901|Dubai|sport|-|UAE SWAT Challenge|Dubai SWAT Training Facility at Al Ruwayyah Training City
+PA|event|a173db98-98fd-459f-ab20-ab0208f8221c|Abu Dhabi|sport|-|Toyota Freestyle Car Show Championship at LIWA|LIWA
+PA|event|ffb2129b-f61c-4224-91c1-caf353821a91|Abu Dhabi|sport|-|Marina Hop 2027|Yas Marina
