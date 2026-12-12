@@ -2340,9 +2340,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e3eca934-9908-485c-b09c-f6a8794b2eb4', ['climbing-93']],  // Adrenark Adventure – nowe miejsce z Google 12.12
   ['2ff7bac1-3d7e-4500-8230-cb05a0fcba1e', ['karting-90']],  // Karting Town – nowe miejsce z Google 12.12
   ['9e3abf16-635b-440c-89cf-a8c105feb51c', ['karting_indoor-1']],  // BattleKart Dubai – nowe miejsce z Google 12.12
-  ['f6914ccf-2e2a-4e99-8ccd-62c850b04496', ['karting-91']],  // Emirates Motorplex – nowe miejsce z Google 12.12
+  ['f6914ccf-2e2a-4e99-8ccd-62c850b04496', ['motorsport-2']],  // Emirates Motorplex – tor wyścigowy (karting-91 ma napisy na kasku)
   ['0087c915-48d0-4649-a044-e5fe2a3a523f', ['paintball-90']],  // Sharjah Paintball Park – nowe miejsce z Google 12.12
-  ['47032c64-6b28-4e5c-a369-dab7af6a2c4a', ['paintball-91']],  // Al Forsan International Sports Resort – nowe miejsce z Google 12.12
+  ['47032c64-6b28-4e5c-a369-dab7af6a2c4a', ['paintball-90']],  // Al Forsan (paintball-91 ma logo na przeszkodzie) International Sports Resort – nowe miejsce z Google 12.12
   ['ed3a789b-2bb5-486a-a207-916e328f6592', ['golf-50']],  // Sharjah Golf and Shooting Club – nowe miejsce z Google 12.12
   ['7f9e5b7c-43d4-46a8-aea5-1d1d92f21096', ['waterpark-90']],  // Ajman Water Park – nowe miejsce z Google 12.12
   ['01135ccb-5dda-4c3b-b63f-edb23fc5b4eb', ['watersports-2']],  // Extreme Water Sports Fujairah – nowe miejsce z Google 12.12
