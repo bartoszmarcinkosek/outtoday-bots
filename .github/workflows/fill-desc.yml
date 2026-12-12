@@ -26,6 +26,10 @@ on:
         description: "Najwyżej tyle kart (ok. 0,004 USD za kartę)"
         type: string
         default: "150"
+      ids_file:
+        description: "Plik z listą id kart (także pending), np. audit/desc-pending-2026-12-12.json"
+        type: string
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -48,6 +52,7 @@ jobs:
           FROM: ${{ github.event.inputs.from || '2026-11-27' }}
           MINLEN: ${{ github.event.inputs.minlen || '40' }}
           LIMIT: ${{ github.event.inputs.limit || '150' }}
+          IDS_FILE: ${{ github.event.inputs.ids_file }}
       - if: (github.event_name == 'schedule' || inputs.nightly)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
