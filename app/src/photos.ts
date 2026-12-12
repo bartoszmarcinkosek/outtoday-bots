@@ -1680,6 +1680,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 12.12.2026 przegląd czekających wydarzeń: zdjęcia dopasowane ręcznie (pula sport/biegi nie pasowała)
+  ['2099c049-c9a3-4fc7-8e8d-99e2ce0a5632', ['cycling-60']],  // Al Salam Championship – Amateur Men (kolarstwo)
+  ['def28199-e2a8-49a7-b6e7-c22d2743612e', ['cycling-2']],  // Al Salam Championship – Elite Men (kolarstwo)
+  ['31c5d1f4-3949-4f6f-b5a2-43200110cfae', ['motorsport-1']],  // NGK Race Weekends – Dubai Autodrome
+  ['95fc3b10-4979-43f2-9fce-d9196186f7bb', ['showjumping-1']],  // FBMA Ladies National Show – skoki
+  ['e8ca65d1-fff9-4351-9363-622bdf3878fb', ['showjumping-1']],  // Al Forsan National Show – skoki
+  ['2a505ecc-8f27-46c9-9d6a-90858449a5e4', ['cinema_indoor-2']],  // Reel Cinemas 24h maraton filmowy – kino, nie bieg
   // tester A 12.12.2026: ogólna pula sport (stadion piłkarski sport-1, kort tenisowy sport-3, piłka 5-osobowa sport-51) przy wyścigach rowerowych, rajdzie pustynnym, bootcampie, smoczych łodziach
   ['339325c9-8bd3-4d05-94d5-042ab0e71726', ['mtb-1']],  // 11th Al Salam Championship – Desert Race (MTB, Al Qudra) – nie stadion
   ['c7a392fa-a501-47e7-b0d4-7b40f87dfb90', ['cycling-60']],  // Al Salam Championship – Women's Race (kolarstwo) – kolarka na czele, nie tenisistka
