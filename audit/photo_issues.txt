@@ -229,3 +229,4 @@
 2026-12-12 | event | b18e4ccf-6a75-4dd5-ae8c-203f28de43d2 | Letter to Santa at Yas Mall | got xmas-74 | AI WEAK: Santa is tiny in frame and the outdoor palm garden doesn't match an indoor mall.
 2026-12-12 | place | 98386ae5-2d7d-46c7-b0c3-6b33dbab0341 | Murjan Splash Park | got parks-62 | AI WEAK: Shows the park lawn, not the water park, slides or pools; a fitting setting but the wrong part of the place.
 2026-12-12 | place | c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | got lm_marina-6 | AI WEAK: Shows the marina skyline and boat, not the inflatable water park on JBR beach.
+2026-12-12 | event | a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | The Meydan Family Brunch | got brunch-62 | AI WEAK: Evening party mood and low light do not suit a daytime family brunch

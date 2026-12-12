@@ -11149,6 +11149,11 @@
 "photo": "market-2",
 "verdict": "OK"
 },
+"a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d": {
+"date": "2026-12-12",
+"photo": "brunch-62",
+"verdict": "WEAK"
+},
 "a0fd6936-904d-4163-ab9a-eee3a970545c": {
 "date": "2026-12-06",
 "photo": "concert-50",
@@ -16807,6 +16812,11 @@
 "f2d06c3b-cde0-42a9-8206-ba5e66a0b1dd": {
 "date": "2026-11-30",
 "photo": "lm_expo_city-30",
+"verdict": "OK"
+},
+"f2ef2e97-e742-4e67-a6a6-3447f49bb279": {
+"date": "2026-12-12",
+"photo": "brunch-51",
 "verdict": "OK"
 },
 "f2f5eeab-e649-4cae-a479-39f498163d0e": {
