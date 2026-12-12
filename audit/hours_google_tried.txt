@@ -195,3 +195,63 @@ f6427c77-4d34-4b56-b3ac-34efcf67f002 | Gooder Skatepark | 2026-12-10
 f89c0c60-0d82-4889-9f66-fc043c0c2d4e | Al Majaz Waterfront | 2026-12-10
 fbf671b3-e434-45cd-9c60-0a80d86b81cc | Shees Rest Area | 2026-12-10
 fd418970-2798-46d7-81a8-6126763a87eb | Shees Park | 2026-12-10
+00567a8f-04ad-40ba-936e-14f571f3f64e | Flipped Park Ras Al Khaimah | 2026-12-12
+0087c915-48d0-4649-a044-e5fe2a3a523f | Sharjah Paintball Park | 2026-12-12
+01135ccb-5dda-4c3b-b63f-edb23fc5b4eb | Extreme Water Sports Fujairah | 2026-12-12
+036f58ed-3cad-4f77-b7f1-5dff427511ef | Kidz Factory Al Jimi Mall | 2026-12-12
+03b754fe-35d4-44bb-a69f-59555e7fca66 | LockOut Escape Room Abu Dhabi | 2026-12-12
+07a042db-62ab-4027-9100-5348dffb0f43 | Quest Escape Rooms | 2026-12-12
+09078754-a3b7-45d4-a962-8061acc41901 | Twiggy by La Cantine | 2026-12-12
+09e4a6ba-100c-4e4b-bd8a-582360004fd9 | Al Muntazah Ladies Park | 2026-12-12
+0a21b4c4-b95e-4458-abd6-bdb349b4dc54 | Dhayah Fort | 2026-12-12
+0c39ff7a-1778-4494-8edc-f2af5b967a19 | Souq Naif | 2026-12-12
+0cfc3b3e-7a60-46aa-9f38-f28879eecc00 | Cheeky Lolo | 2026-12-12
+0f77e92b-9d77-4535-800f-94829d109a40 | Bounce X | 2026-12-12
+10830757-a6bb-46f9-bbac-b5d1c47a5256 | Khor Kalba Fort | 2026-12-12
+109cdc74-cc89-4a7e-b2b9-97cfbebfa162 | Ain Al Madhab Gardens | 2026-12-12
+124b25b0-e172-4689-9779-00c80d527839 | Trampo Al Ain | 2026-12-12
+124e0e93-622f-4591-8d14-7061174c6fc8 | Masdar Park | 2026-12-12
+129eba96-e1cc-4818-acce-4ec8c878b8ee | Ajman Flag Park | 2026-12-12
+140d60b8-0dcd-4e18-83cf-0616bf273cd1 | Adventure Sports RAK | 2026-12-12
+14dd7ccf-8334-4672-b6ae-1c202ffc0134 | Funix Entertainment | 2026-12-12
+14faf6bf-3a5d-4a50-9bf9-ac001dd179fd | Wadi Naqab Trail | 2026-12-12
+1663749d-3f3e-48e2-9c7c-b21a815971df | Fun City Safeer Mall Ajman | 2026-12-12
+176fbcad-aada-4a54-8cea-ecba6ca3e7b8 | Al Jurf Family Park | 2026-12-12
+17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6 | Leo & Loona Dubai | 2026-12-12
+184f7149-e3e9-4cbd-af50-20d1bec7686f | Kuwaiti Souq | 2026-12-12
+19424f79-d459-449f-a229-597c80bf1cc0 | Creek Harbour Viewing Deck | 2026-12-12
+1ad01516-28ed-4925-8569-024267eaad40 | Sprinkles Play | 2026-12-12
+1b69373d-beb0-41c2-bd1f-8c74cd5a877b | Masafi Friday Market | 2026-12-12
+1bcf1a25-26dd-45a2-9509-dc0188ae1e5b | Al Heerah Beach | 2026-12-12
+1eaf3cf4-0c02-4938-aebe-531f1b9b26c0 | Mohammed Bin Salem Mosque | 2026-12-12
+1f6a31e9-919a-457c-88e8-548fa8b56e42 | UAQ Marine Club | 2026-12-12
+1fa58593-fd9d-4c1d-b3f6-36103ca41830 | Al Jazeerah Beach | 2026-12-12
+1fde6a8d-490e-4817-a54f-18fbe6fe9591 | Horror Rooms by NoWayOut | 2026-12-12
+20862435-1062-4212-9a05-d6b8760bce73 | Expo City Dubai | 2026-12-12
+209f2772-a8c0-4396-970e-0781e659d2e1 | Ajman Gold Souq | 2026-12-12
+24b91ad6-73e4-43af-bc71-1a010081312c | Tleib Pottery Studio | 2026-12-12
+250c06a7-ca9b-41bd-9408-14d33564288b | Hello Park | 2026-12-12
+2645f6d8-90ee-4660-b9c1-f0df00c39461 | The Lake Park | 2026-12-12
+2a0afc41-df18-4195-8210-1706a723da48 | Bassata Village | 2026-12-12
+2d7a451c-ee64-4d9f-98b2-5d35b7016f4c | Magic Planet City Centre Sharjah | 2026-12-12
+2db1bc9b-874f-4e0a-a7fa-f64544a06b73 | Orange Hub WTC Mall | 2026-12-12
+2ed21d11-e07b-41ab-aeae-4130a0c22409 | The Zoo Wildlife Park UAQ | 2026-12-12
+2ff7bac1-3d7e-4500-8230-cb05a0fcba1e | Karting Town | 2026-12-12
+337743c6-df51-46e7-90b4-0defd9dbd2f8 | Khaleej Al Arabi Park | 2026-12-12
+371ea379-b30f-4d18-a616-b55d0d760b14 | Al Wadi Park | 2026-12-12
+3791580f-3c8e-4a6c-a4bd-be284e2bb25c | Hindi Lane | 2026-12-12
+38703f9f-aa7a-452c-aa01-5f65dc86c3f4 | Bear Grylls Explorers Camp | 2026-12-12
+390f1d2b-9375-45d7-b7d6-e2de5239eaa7 | Art Tour at Hotel Indigo Dubai Downtown | 2026-12-12
+3948ce64-f089-48ec-b93c-961fa5952455 | Al Hamriyah Beach | 2026-12-12
+399ca660-8212-4945-8d2e-ded124ecb20a | UAE Pygmy Zoo | 2026-12-12
+39d8998d-b06b-43f6-968e-80a258bee51b | Sheikh Zayed Desert Learning Centre | 2026-12-12
+3af3f91f-58dd-4791-a612-2df9891e29b9 | Al Rams Mangroves | 2026-12-12
+3fae33f1-bb60-4e6d-8d4a-56e1f560521b | NoWayOut Escape Rooms | 2026-12-12
+423f893a-426f-45fa-9589-bbc5f3c8be21 | Umm Al Quwain Mangrove Beach | 2026-12-12
+446cf725-6933-4dc9-a332-3628f62fa3b1 | Boulder Zone | 2026-12-12
+47032c64-6b28-4e5c-a369-dab7af6a2c4a | Al Forsan International Sports Resort | 2026-12-12
+472012cd-8f69-4328-9df2-be5311ebc0a6 | Switch Bowling | 2026-12-12
+4962a70c-e776-4ac4-b5d2-aab60f43f1b1 | Qidfa Beach | 2026-12-12
+49673f79-ee80-4385-8ea2-61ee1c31ecc3 | Seven Summit Hiking Trail | 2026-12-12
+4c35e3f3-e11b-414c-b58c-4d8642a30524 | Jebel Hafeet Beehive Tombs | 2026-12-12
+4d3b37d3-ac89-4ad0-87ba-cca16e193ba6 | Ras Al Khaimah Zoo | 2026-12-12
