@@ -1688,6 +1688,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e8ca65d1-fff9-4351-9363-622bdf3878fb', ['showjumping-1']],  // Al Forsan National Show – skoki
   ['2a505ecc-8f27-46c9-9d6a-90858449a5e4', ['cinema_indoor-2']],  // Reel Cinemas 24h maraton filmowy – kino, nie bieg
   ['7355ff06-508d-430f-8e0d-b64f0e403767', ['culture-2']],  // Roudhah Al Mazrouei – wystawa w galerii, nie wycieczka
+  ['0bb28ef5-6950-48ae-9d26-7d80d597481b', ['kids_art-1']],  // Storytelling & Art Making (Manarat) – warsztat plastyczny, nie teatr
+  ['304abfe8-8135-41b3-928d-87d676b69efb', ['dj-41']],  // Tom Higham – DJ przy basenie, nie koncert
   // tester A 12.12.2026: ogólna pula sport (stadion piłkarski sport-1, kort tenisowy sport-3, piłka 5-osobowa sport-51) przy wyścigach rowerowych, rajdzie pustynnym, bootcampie, smoczych łodziach
   ['339325c9-8bd3-4d05-94d5-042ab0e71726', ['mtb-1']],  // 11th Al Salam Championship – Desert Race (MTB, Al Qudra) – nie stadion
   ['c7a392fa-a501-47e7-b0d4-7b40f87dfb90', ['cycling-60']],  // Al Salam Championship – Women's Race (kolarstwo) – kolarka na czele, nie tenisistka
