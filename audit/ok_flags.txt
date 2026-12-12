@@ -280,3 +280,25 @@ PRICE_SAYS_FREE d673c1fb-2d9f-4bb7-a1cf-06aec4504eda  # 11.12: standardowy tekst
 PRICE_SAYS_FREE da9c9103-5de9-43ed-87f7-02dace96cd6e  # 11.12: standardowy tekst Meetup
 PRICE_SAYS_FREE e2fb7d4c-3eec-41ab-ad17-ccafc86c634a  # 11.12: standardowy tekst Meetup
 TIME_MISMATCH 2eec84db-cffa-4637-ba16-3865aac8ae7a  # 11.12: 16-18 to after party
+GEO_OTHER_EMIRATE 07a2b408-68c5-4343-9411-f0698c0a726d  # 12.12: Al Tawyeen to Fudżajra przy granicy z RAK
+GEO_OTHER_EMIRATE 3fb0e436-c677-4741-b1b3-6906ae4f8abb  # 12.12: Al Tuwaiyin, Fudżajra
+GEO_OTHER_EMIRATE 2c676c4d-b757-4b97-b954-5aad174aca6c  # 12.12: Hatta (Dubaj)
+GEO_OTHER_EMIRATE 52cebdee-e2bb-427e-adb8-f4db82a6c9b4  # 12.12: Hatta Dam (Dubaj)
+GEO_OTHER_EMIRATE 9a9855a3-f224-4b2c-bbe6-dc6e98fd1afc  # 12.12: Masfout (Adżman)
+GEO_OTHER_EMIRATE 3a6d2fe7-38a3-4f56-9d2a-e746da3535ed  # 12.12: wschodnie wybrzeże Szardży
+GEO_OTHER_EMIRATE b4195768-be79-40c4-8a52-18c686185475  # 12.12: Masfout (Adżman)
+GEO_OTHER_EMIRATE b74a268b-27bd-4b88-a521-a7cbcf538aa7  # 12.12: Kalba (Szardża)
+GEO_OTHER_EMIRATE dee8396e-2a12-45e7-89d8-767c2fbbbe03  # 12.12: Dibba Al Hisn (Szardża)
+LONG_EVENT a005484c-af78-4080-8971-3e952888672e  # 12.12: sezon pokazów Crazy Horse
+LONG_EVENT f1590884-2318-480a-ab0f-74a8fc89305a  # 12.12: wystawa roczna
+PIN_MISMATCH 3e72aa3b-b3da-4cbe-b5d0-ed0851acd9d9  # 12.12: ogólna nazwa "Saadiyat Island", dwa różne miejsca na wyspie
+PRICE_SAYS_FREE 9631dc80-3487-42c3-b63f-dbeafa5276fa  # 12.12: standardowy tekst Meetup
+CAME_BACK 048a5727-3f19-4873-acc3-0cc7f5eea644  # 12.12: obóz Art Studio z ceną i datami; odrzucony wpis 1-dniowy był gorszą kopią
+CAME_BACK 1230902a-c1ab-4140-993a-34ad58250dce  # 12.12: odrzucony był duplikatem; data 27.12 potwierdzona na Platinumlist
+CAME_BACK b92051f1-fc5f-4452-8857-6f830b52d6db  # 12.12: odrzucony 27.11 jako duplikat
+DATE_MISMATCH 1230902a-c1ab-4140-993a-34ad58250dce  # 12.12: Platinumlist: Sun 27 Dec 20:00, opis poprawiony
+DATE_MISMATCH c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f  # 12.12: cykl 13 i 20.12, drugi termin osobną kartą
+DATE_MISMATCH e6b464a6-809e-4355-95db-a35df5848227  # 12.12: cykl 12 i 19.12, drugi termin osobną kartą
+TIME_MISMATCH 12217407-e18f-45e3-a74c-03dba3de3db7  # 12.12: strona AF nie pokazuje obozu; godzina zostaje (możliwy wcześniejszy odbiór)
+CITY_IN_NAME 59df6883-b92e-40b6-9a7d-8515ba41390c  # 12.12: fort w RAK; obszar i opis poprawione
+CITY_IN_NAME a23c8e20-6894-42e4-b770-0958b83918e6  # 12.12: UAQ to nazwa organizatora; miejsce poprawione
