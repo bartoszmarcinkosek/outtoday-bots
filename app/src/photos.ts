@@ -752,6 +752,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
   // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
   ['sport-3', /tennis/i],
+  ['daytrips-81', /^(?![\s\S]*hatta)/i],  // tester B 13.12: górzyste wybrzeże z morzem nie przy Hatta (góry, bez morza) – Hatta Cultural Nights, Hatta Winter
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
   ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
@@ -947,7 +948,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
-  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
+  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate|listening))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
   // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
   ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|sake|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
@@ -1686,6 +1687,15 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['411b389c-ec2a-43ca-82e8-fc121068898b', ['arabic-2']],  // Emirati Recital Series (oud, kanun)
   ['4316b4a9-accb-4f50-9824-30179851b95c', ['golf_kids-50']],  // CH3 Winter Camp – golf dla dzieci 5–8 (The Els Club)
   ['0f6fb766-1a9e-4604-8532-41697c206fcc', ['dinner-11']],  // Sake Cellar Dinner (BOCA)
+  // tester B 13.12: filmy w Reel/VOX (tytuł bez słowa film/screening) dostawały rzeźbę w galerii; garncarstwo – ceramikę; klub książki – książki; festiwal w Waterfront Market – halę targu
+  ['6d0c10fb-0848-4637-ae27-ac5524f9c7d3', ['cinema_indoor-1']],  // Dune: Part Three
+  ['bdd8b29f-5f88-458f-8751-9502aa48879b', ['cinema_indoor-1']],  // Avengers: Doomsday
+  ['fbcc943e-7d3b-4dd2-a2a5-defcc620fcfb', ['cinema_indoor-1']],  // Home Alone (Big Screen Re-release)
+  ['d613d980-f403-44a7-b72b-a684bb12c1ec', ['cinema_indoor-1']],  // Dune: Part Three Premiere
+  ['79020d42-1bba-476a-a3a2-e0a474e67a52', ['cinema_indoor-1']],  // Marcel le Père Noël et le Petit Livreur de Pizzas
+  ['b3279b16-2801-4429-8fbc-922a4a0c5fef', ['workshop-50']],  // Coil Method Pottery Workshop
+  ['f6d88a9e-21e3-4768-aab5-3bfee051f20d', ['books-2']],  // Read, Reflect, Repeat
+  ['f222dea8-171a-4cb5-a415-e22a7dcf4020', ['lm_p_waterfront_market-1']],  // The Festive Season
   ['78b81524-8a51-4a9c-b11b-f27d8939184e', ['paintball-90']],  // Action Park Dubai – paintball, łucznictwo (nie trawnik w parku)
   // 12.12.2026 przegląd czekających wydarzeń: zdjęcia dopasowane ręcznie (pula sport/biegi nie pasowała)
   ['2099c049-c9a3-4fc7-8e8d-99e2ce0a5632', ['cycling-60']],  // Al Salam Championship – Amateur Men (kolarstwo)

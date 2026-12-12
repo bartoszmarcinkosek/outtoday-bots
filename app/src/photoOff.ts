@@ -3,6 +3,19 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '71b202af-7af1-4881-ae20-1a44e3296ac8', // Korea through Ruby's Eyes – rozmowa o Korei w kawiarni, a dostawała rzeźbę w galerii (tester B 13.12)
+  'ca544eb5-0d33-4908-af29-25302b5c64bd', // (Women Only) Meet Cute, Not Romantic – spotkanie kobiet przy kawie, a dostawało rzeźbę w galerii (tester B 13.12)
+  'f73be18a-013d-4330-a8f5-bb1e03f0c64c', // Sunset Coffee & Gelato: Monday Weekly Meetup – kawa i lody o zachodzie, a dostawało stek z winem (tester B 13.12)
+  'bf5ef5ed-ab0f-44db-9259-a073ff2ac37b', // Alysworlds Game Show Night at Quiz Room Abu Dhabi – teleturniej w Quiz Room (rodziny), a dostawał quiz w pubie z piwem (tester B 13.12)
+  'c4587b91-8cc5-4973-bddf-9752fc99f2df', // TOKYOLISTENING: LISTENING Bayt with chebmoha – słuchanie winyli w małej sali, a dostawało scenę festiwalu z laserami (tester B 13.12)
+  'e36910d8-06eb-43ea-865c-ea564aaf7fcc', // TOKYOLISTENING: What You Carry as Home with aburecordings – słuchanie winyli w małej sali, a dostawało koncert w hali (tester B 13.12)
+  'd4666b93-627b-4bc8-b285-024cda8509e1', // Winter Wonderverse at House of Hype – atrakcja z Grinchem w House of Hype, a dostawała piknik nad morzem (tester B 13.12)
+  'ffb2129b-f61c-4224-91c1-caf353821a91', // Marina Hop 2027 – impreza na jachtach w Yas Marina, a dostawała kort tenisowy (tester B 13.12)
+  'a173db98-98fd-459f-ab20-ab0208f8221c', // Toyota Freestyle Car Show Championship at LIWA – pokazy freestyle aut na pustyni w Liwie, a dostawały wystawę aut w hali (tester B 13.12)
+  'a237fb4f-27f4-4b75-b6dd-4f973118c4aa', // Poorangalude Pooram 2026 – festiwal kerala (procesje Pooram), a dostawał scenę EDM z laserami (tester B 13.12)
+  'c938a236-246a-4614-a865-4de345f1fb92', // AquaFun Dubai – dmuchany park wodny na plaży JBR, a dostawał kanał Mariny (tester B 13.12)
+  'f6914ccf-2e2a-4e99-8ccd-62c850b04496', // Emirates Motorplex – tor motorsportowy, a dostawał ściankę wspinaczkową i trampoliny (tester B 13.12)
+  '7ce21be2-5390-4dc1-8a36-3f63ae39e046', // Meet and meditate – medytacja w studiu jogi, a dostawała ludzi z laptopami (tester B 13.12)
   '37578abc-41cb-47f2-b5d3-6c310d0d7901', // UAE SWAT Challenge – zawody jednostek specjalnych, a dostawało stadion piłkarski (tester A 13.12)
   '19424f79-d459-449f-a229-597c80bf1cc0', // Creek Harbour Viewing Deck – taras widokowy, a dostawał park rozrywki z kolejką górską (tester A 13.12)
   '672dc253-62c5-42fb-8739-ecb3c3f1a326', // Teenovation '80s Neon Dance Night – potańcówka nastolatków, a dostawała parę tańczącą salsę (tester A 13.12)
