@@ -61,8 +61,10 @@ NEVER = {"hotels.yml", "verify.yml", "hours-find.yml", "gpt-images.yml", "time-f
 
 
 def runs(wf: str) -> list[dict]:
-    r = requests.get(f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/runs", headers=H, params={"per_page": 5}, timeout=30)
-    return r.json().get("workflow_runs", []) if r.ok else []
+    r = requests.get(f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/runs", headers=H, params={"per_page": 15}, timeout=30)
+    # 12.12.2026: ręczne próby (dry_run, tytuł z „(próba)”) nie liczą się jako przebieg – 11.12 dwie próby Instagrama
+    # ukryły to, że nocny przebieg nie wystartował.
+    return [x for x in (r.json().get("workflow_runs", []) if r.ok else []) if "próba" not in (x.get("display_title") or "")]
 
 
 def start(wf: str, inputs: dict) -> bool:

@@ -1,4 +1,5 @@
 name: Instagram (official accounts -> pending events)
+run-name: "${{ github.workflow }}${{ inputs.dry_run == true && ' (próba)' || '' }}"
 
 on:
   # CODZIENNIE od 29.11.2026 (decyzja właściciela: „Insta od dziś”, jakość najważniejsza), ~0,11 USD/uruchomienie
