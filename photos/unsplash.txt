@@ -203,3 +203,5 @@ waterpark-93 | B32YumKoovY | entropy
 tactical-1 | k6ibKit38Kk | center
 bjj-1 | Yf1SegAI84o | center
 bowling-1 | DY-b1e5OND8 | center
+# 14.12 kontrola 03:07 (część G, obejrzane): BJJ w kimonach na macie (ACBJJ 24), kule do kręgli przy torze (Sunday Bowling, Brass Monkey), walka taekwondo w ochraniaczach (Fujairah Open Taekwondo)
+taekwondo-1 | DMnjM6coDy0 | left
