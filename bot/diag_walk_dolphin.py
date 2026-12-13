@@ -2,7 +2,7 @@
 import os, requests
 KEY = os.environ.get("GOOGLE_GEOCODE_KEY", "").strip()
 F = "places.displayName,places.formattedAddress,places.location,places.types,places.rating,places.userRatingCount,places.editorialSummary"
-for q in ["Dolphin Park Abu Dhabi", "walking track near Dolphin Park Abu Dhabi", "jogging track Al Nahyan Abu Dhabi",
+for q in [] and ["Dolphin Park Abu Dhabi", "walking track near Dolphin Park Abu Dhabi", "jogging track Al Nahyan Abu Dhabi",
           "cycling track Al Khaleej Al Arabi Street Abu Dhabi", "walking path towards Al Reem Island Abu Dhabi", "Al Reem Island bridge walkway"]:
     j = requests.post("https://places.googleapis.com/v1/places:searchText", timeout=30,
                       headers={"X-Goog-Api-Key": KEY, "X-Goog-FieldMask": F},
@@ -19,7 +19,7 @@ try:
     import run as R
     db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
     for e in db.get("events", {"select": "id,title,start_date,start_time,official_url,url,description", "title": "ilike.*scorpions*"}):
-        print("SC|card", e["id"][:8], e["start_date"], e.get("start_time"), e.get("official_url"), e.get("url"), (e.get("description") or "")[:150])
+        print("SC|card", e["id"], e["start_date"], e.get("start_time"), e.get("official_url"), e.get("url"), (e.get("description") or "")[:150])
         for u in {e.get("official_url"), e.get("url")} - {None}:
             if "instagram" in u: continue
             try:
