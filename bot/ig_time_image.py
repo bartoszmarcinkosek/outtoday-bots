@@ -123,6 +123,11 @@ def main() -> int:
                 elif isinstance(pa, (int, float)) and 0 < pa < 20000 and re.search(r"aed|dhs?\b|درهم|" + re.escape(str(int(pa))), pq, re.I):
                     sset["price_min_aed"] = pa
                     sset["price_text"] = ptx or f"AED {int(pa) if float(pa).is_integer() else pa}"
+            # 13.12.2026: próba (83 posty) – cena z plakatu tylko w 3 kartach, w tym 1 błędna (cena książek zamiast warsztatu).
+            # Dlatego cenę bot tylko PROPONUJE (linia IT|PRICE? do nocnej kontroli), a zapisuje wyłącznie godzinę.
+            if any(k in sset for k in ("price_min_aed", "price_text", "is_free")) and not os.environ.get("IT_PRICE_APPLY"):
+                pr = {k: sset.pop(k) for k in ("price_min_aed", "price_text", "is_free") if k in sset}
+                print(f"IT|PRICE?|{e['id']}|{e['title'][:50]}|{json.dumps(pr, ensure_ascii=False)}|„{pq[:80]}”")
             if sset:
                 fixes.append({"table": "events", "id": e["id"], "set": sset})
                 log.append(f"{t.isoformat()} | {e['id']} | set (Instagram grafika)")
