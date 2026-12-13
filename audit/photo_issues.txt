@@ -258,3 +258,14 @@
 2026-12-13 | place | b3023289-6f64-4bac-9369-524d77c55a27 | Al Aqah Beach | got lm_p_aqah-3 | AI WEAK: Photographer's shadow dominates the foreground and a lounger is cut off; the photo is hazy.
 2026-12-13 | place | dc3730bc-05e3-41fa-963b-2e0841331fa7 | Global Village | got lm_global_village-30 | AI WEAK: Shows a building facade detail, not the open-air park or its pavilions
 2026-12-13 | deal | 22a6f658-104b-413b-bfea-49b846483dd6 | Cocktails by the Pool | got happy_hour-80 | AI WEAK: Drinks fit, but it is an indoor bar, not the poolside setting the card describes.
+2026-12-13 | event | 29266187-33d7-435e-8def-32dd9f634b9b | Santa Arrives on the Beach | got santa-61 | AI: Card is a beach event in Fujairah; photo shows an indoor mall setting with no sea or sand.
+2026-12-13 | event | 46b14b92-368d-4abc-b1ea-d5343d4f30fc | The Young Travellers' Trail: From Desert to Oasis Winter Camp (Week 1) | got kids-1 | AI: Soft-play hall for a museum heritage camp; the card is about a historic museum, not play equipment.
+2026-12-13 | event | 95f33f07-2e7e-49ee-8a59-999b6a955c8b | Trial Class: Improv for Adults | got workshop-81 | AI: Shows an art drawing class, not an improv theatre workshop; a child is also present at an adults-only event.
+2026-12-13 | event | a7a9c498-4041-4e70-a96c-c332940af079 | ACBJJ 24 in Dubai | got lm_p_hamdan_sports-1 | AI: Shows a swimming pool, but the event is a grappling (BJJ) competition.
+2026-12-13 | event | b2f0745b-220d-433e-9634-9e2efcc7c886 | 14th Fujairah Open International Taekwondo Championship 2027 | got sport-51 | AI: Football match photo doesn't match a Taekwondo championship venue or sport.
+2026-12-13 | event | c181726c-11ee-4207-bad3-e8dbd5233273 | ADNOC Al Ain Half Marathon | got sport-1 | AI: Shows a football match, not a half marathon running event
+2026-12-13 | event | f2ef2e97-e742-4e67-a6a6-3447f49bb279 | K-Pop Brunch | got brunch-51 | AI: Night-time scene, but the card is a daytime outdoor brunch.
+2026-12-13 | event | f788ced7-c51f-46f7-8388-d62db1fe4362 | Arabian Saluki Championship 1500m Final Race | got sport-1 | AI: Football stadium picture for a saluki dog racing event, not a sighthound race.
+2026-12-13 | place | 24b91ad6-73e4-43af-bc71-1a010081312c | Tleib Pottery Studio | got lm_saadiyat-30 | AI: Beach scene for an indoor pottery studio; clearly not the venue.
+2026-12-13 | place | f6914ccf-2e2a-4e99-8ccd-62c850b04496 | Emirates Motorplex | got active-1 | AI: Shows an indoor climbing and trampoline park, not a motorsport venue in Umm Al Quwain.
+2026-12-13 | deal | 0fc54a16-6261-409b-b3de-25b1bced7d19 | Sunday Bowling and Happy Hour | got happy_hour-8 | AI: Card is about bowling; photo shows a wine tasting setting, not a bowling venue.

@@ -339,6 +339,11 @@
 "photo": "comedy-3",
 "verdict": "OK"
 },
+"043aeb1e-5130-4ee6-990e-c5adb1aa1e03": {
+"date": "2026-12-13",
+"photo": "lm_p_the_green_planet-1",
+"verdict": "OK"
+},
 "0447da8c-cb5e-4648-a09e-4171374f361b": {
 "date": "2026-12-09",
 "photo": "sport-50",
@@ -1142,6 +1147,11 @@
 "0fc3738c-b014-4f0c-a183-5ade56e55292": {
 "date": "2026-12-10",
 "photo": "food-5",
+"verdict": "BAD"
+},
+"0fc54a16-6261-409b-b3de-25b1bced7d19": {
+"date": "2026-12-13",
+"photo": "happy_hour-8",
 "verdict": "BAD"
 },
 "0fd1b6da-812b-4fce-89e8-b77b66f33c50": {
@@ -2339,6 +2349,11 @@
 "photo": "happy_hour-1",
 "verdict": "OK"
 },
+"1eecc209-8703-40f3-881a-f3ddbf5bc924": {
+"date": "2026-12-13",
+"photo": "brunch-62",
+"verdict": "OK"
+},
 "1f01d403-2c7c-4ced-ba75-799d48a9ee99": {
 "date": "2026-12-06",
 "photo": "santa-40",
@@ -2834,6 +2849,11 @@
 "photo": "lunch-2",
 "verdict": "OK"
 },
+"24b91ad6-73e4-43af-bc71-1a010081312c": {
+"date": "2026-12-13",
+"photo": "lm_saadiyat-30",
+"verdict": "BAD"
+},
 "24d0234d-684f-4b9e-a18a-faae581da9d7": {
 "date": "2026-12-01",
 "photo": "folklore-2",
@@ -3108,6 +3128,11 @@
 "date": "2026-12-13",
 "photo": "concert-7",
 "verdict": "OK"
+},
+"29266187-33d7-435e-8def-32dd9f634b9b": {
+"date": "2026-12-13",
+"photo": "santa-61",
+"verdict": "BAD"
 },
 "293ebbc9-132b-44c3-bcd7-4c11c7c97187": {
 "date": "2026-12-13",
@@ -4771,7 +4796,7 @@
 },
 "3ebd04ae-2a76-4403-8de7-70ef6fb39cf2": {
 "date": "2026-12-13",
-"photo": "family-4",
+"photo": "kids_art-80",
 "verdict": "OK"
 },
 "3ec51386-fb14-40c4-9c72-a4a3514a627b": {
@@ -5358,6 +5383,11 @@
 "date": "2026-12-13",
 "photo": "running-1",
 "verdict": "OK"
+},
+"46b14b92-368d-4abc-b1ea-d5343d4f30fc": {
+"date": "2026-12-13",
+"photo": "kids-1",
+"verdict": "BAD"
 },
 "46b1f3e0-1db8-4b4d-889c-ca6581c759b5": {
 "date": "2026-12-13",
@@ -9711,7 +9741,7 @@
 },
 "84822dd3-3645-4e90-858d-1ca6e2481df8": {
 "date": "2026-12-13",
-"photo": "family-4",
+"photo": "kids_art-80",
 "verdict": "OK"
 },
 "848c12c3-087e-4e1a-b3ef-a7b2d69b2094": {
@@ -10868,6 +10898,11 @@
 "date": "2026-12-10",
 "photo": "dj-2",
 "verdict": "OK"
+},
+"95f33f07-2e7e-49ee-8a59-999b6a955c8b": {
+"date": "2026-12-13",
+"photo": "workshop-81",
+"verdict": "BAD"
 },
 "95fc3b10-4979-43f2-9fce-d9196186f7bb": {
 "date": "2026-12-13",
@@ -12204,6 +12239,11 @@
 "photo": "lm_miracle_garden-35",
 "verdict": "OK"
 },
+"a7a9c498-4041-4e70-a96c-c332940af079": {
+"date": "2026-12-13",
+"photo": "lm_p_hamdan_sports-1",
+"verdict": "BAD"
+},
 "a7b5c133-6d72-4b8f-8d34-62d36c85e53e": {
 "date": "2026-12-12",
 "photo": "dj-1",
@@ -12924,6 +12964,11 @@
 "photo": "ropes-1",
 "verdict": "OK"
 },
+"b2f0745b-220d-433e-9634-9e2efcc7c886": {
+"date": "2026-12-13",
+"photo": "sport-51",
+"verdict": "BAD"
+},
 "b2fec6e3-9173-49cf-a4a8-c94476b9e622": {
 "date": "2026-12-13",
 "photo": "family-50",
@@ -12947,6 +12992,11 @@
 "b34c51a5-7a13-430e-9742-1655ff835ebb": {
 "date": "2026-12-13",
 "photo": "rally-1",
+"verdict": "OK"
+},
+"b35c2a6a-334a-445d-af2a-15a3b4b53a3a": {
+"date": "2026-12-13",
+"photo": "golf_kids-50",
 "verdict": "OK"
 },
 "b3800fe1-7f32-40f4-81a9-21bd6874a729": {
@@ -14093,6 +14143,11 @@
 "date": "2026-11-30",
 "photo": "culture-4",
 "verdict": "OK"
+},
+"c181726c-11ee-4207-bad3-e8dbd5233273": {
+"date": "2026-12-13",
+"photo": "sport-1",
+"verdict": "BAD"
 },
 "c190f815-85ae-4511-9043-186e9588d4dd": {
 "date": "2026-12-13",
@@ -17554,6 +17609,11 @@
 "photo": "festivals-1",
 "verdict": "OK"
 },
+"f2ef2e97-e742-4e67-a6a6-3447f49bb279": {
+"date": "2026-12-13",
+"photo": "brunch-51",
+"verdict": "BAD"
+},
 "f2f5eeab-e649-4cae-a479-39f498163d0e": {
 "date": "2026-12-12",
 "photo": "choir-1",
@@ -17889,6 +17949,11 @@
 "photo": "nightlife-61",
 "verdict": "BAD"
 },
+"f6914ccf-2e2a-4e99-8ccd-62c850b04496": {
+"date": "2026-12-13",
+"photo": "active-1",
+"verdict": "BAD"
+},
 "f696bbad-e3c1-4ea5-819b-8fb4ca6f759a": {
 "date": "2026-12-13",
 "photo": "lm_aura-1",
@@ -17958,6 +18023,11 @@
 "date": "2026-12-06",
 "photo": "lm_p_alserkal_avenue-3",
 "verdict": "WEAK"
+},
+"f788ced7-c51f-46f7-8388-d62db1fe4362": {
+"date": "2026-12-13",
+"photo": "sport-1",
+"verdict": "BAD"
 },
 "f78b59c4-9117-41cb-bd98-9aa8d1b4c15c": {
 "date": "2026-12-13",
