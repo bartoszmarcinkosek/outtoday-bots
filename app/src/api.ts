@@ -149,7 +149,34 @@ function todayUae(): string {
   return new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10); // data w ZEA (UTC+4)
 }
 
-export async function fetchAll(): Promise<AppData> {
+// 13.12.2026: dane z gotowego pliku na CDN (jsDelivr, gałąź „data” repozytorium) – bez kosztu transferu bazy.
+// Plik odświeża co godzinę i po każdej zmianie workflow „Snapshot”. Gdy plik jest niedostępny albo starszy niż 36 godz.,
+// apka czyta bazę jak dotąd (Supabase).
+export const SNAPSHOT_URL = 'https://cdn.jsdelivr.net/gh/bartoszmarcinkosek/outtoday-bots@data/snapshot.json';
+type Raw = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[] };
+
+async function fetchSnapshot(): Promise<Raw | null> {
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 10000);
+    const res = await fetch(SNAPSHOT_URL, { signal: ctl.signal });
+    clearTimeout(t);
+    if (!res.ok) return null;
+    const j = await res.json() as { v?: number; generatedAt?: string } & Partial<Raw>;
+    const age = Date.now() - Date.parse(j.generatedAt ?? '');
+    if (j.v !== 1 || !(age >= -3600_000 && age < 36 * 3600_000)) return null;
+    if (!Array.isArray(j.events) || !Array.isArray(j.places) || !Array.isArray(j.deals)) return null;
+    if (j.events.length < 100 || j.places.length < 100) return null; // pusty/uszkodzony plik – lepiej baza
+    const today = todayUae();
+    const events = j.events.filter((e) => (e.end_date ?? e.start_date) >= today); // jak filtr w zapytaniu do bazy
+    return { events, places: j.places, deals: j.deals };
+  } catch {
+    return null;
+  }
+}
+
+// Surowe dane z bazy (bez bramki) – używa ich też skrypt tworzący plik (scripts/snapshot.ts).
+export async function fetchFromDb(): Promise<Raw> {
   const [events, places, deals] = await Promise.all([
     // tylko eventy, które jeszcze trwają albo dopiero będą (minione nie są potrzebne)
     getTable<EventRow>('events', 'start_date.asc,start_time.asc.nullslast,id.asc', EVENT_COLS,
@@ -157,6 +184,11 @@ export async function fetchAll(): Promise<AppData> {
     getTable<PlaceRow>('places', 'name.asc,id.asc', PLACE_COLS),
     getTable<DealRow>('deals', 'title.asc,id.asc', DEAL_COLS),
   ]);
+  return { events, places, deals };
+}
+
+export async function fetchAll(): Promise<AppData> {
+  const { events, places, deals } = (await fetchSnapshot()) ?? (await fetchFromDb());
   // Bramka kompletności (src/gate.ts): świeże karty z brakami czekają, aż nocne boty je uzupełnią.
   const data: AppData = applyGate({ events, places, deals, fetchedAt: new Date().toISOString() });
   try {
