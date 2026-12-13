@@ -62,6 +62,11 @@ def main():
         rows = sb(kind + "s", {"select": "*", "id": f"eq.{cid}"})
         if rows:
             cards[(kind, cid)] = {k: v for k, v in rows[0].items() if v not in (None, "", []) and k not in ("evidence", "embedding", "raw", "gaps")}
+    # 13.12.2026: CV_UNTIL=RRRR-MM-DD – tylko wydarzenia zaczynające się do tej daty (przegląd zaległości przed premierą).
+    until = os.environ.get("CV_UNTIL", "")
+    if until:
+        cards = {k: c for k, c in cards.items() if k[0] == "event" and (c.get("start_date") or "9999") <= until
+                 and ((c.get("end_date") or c.get("start_date") or "") >= TODAY)}
     with cf.ThreadPoolExecutor(8) as ex:
         pages = dict(zip(cards, ex.map(lambda c: page(c.get("official_url") or c.get("source_url") or c.get("website") or ""), cards.values())))
     client = anthropic.Anthropic()
