@@ -353,3 +353,6 @@
 2026-12-12 | event | b6cc2108-6c5c-4a56-bba9-3b04dbb3682f | Naughty Noodles New Year's Eve Edition at Maiden Shanghai | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-31 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
 2026-12-12 | event | de4fac33-ae83-493e-9338-b01bd310557b | Naughty Noodles Brunch Christmas Special at Maiden Shanghai | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-26 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
 2026-12-12 | event | a6e0c46e-5f24-4044-810a-1cc73868d8b3 | Secret Italiano | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-25 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
+2026-12-13 | event | 6d0c10fb-0848-4637-ae27-ac5524f9c7d3 | Dune: Part Three | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-15 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | open
+2026-12-13 | event | d613d980-f403-44a7-b72b-a684bb12c1ec | Dune: Part Three Premiere | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-14 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | open
+2026-12-13 | event | 968dff4d-c03b-4a09-92d0-b1d535cc3ed3 | Holiday Market at Al Jazeera Al Hamra | src:date | post @aljazeeraalhamra podaje datę 2026-12-13 16:00, karta 2026-12-11 [https://www.instagram.com/p/Dg3BMKeiF4i/] | open
