@@ -1,0 +1,12 @@
+{
+ "note": "13.12.2026: Tom Jones \u2013 duplikat (zostaje fd165cb1)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "7df1052c-3238-43ae-ba4e-cd9e35349d07",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
