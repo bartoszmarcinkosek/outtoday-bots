@@ -1284,3 +1284,13 @@
 2026-12-14 | deal | df5fc1d0-50de-487e-9a23-f855c73e83ec | Hola Chicas | src:date | Page lists a Hola Chicas Ladies' Night on Wednesdays, not Fridays as the card says. [strona: „HOLA CHICAS Wednesdays, from 7:00 pm to midnight”] | open
 2026-12-14 | deal | df5fc1d0-50de-487e-9a23-f855c73e83ec | Hola Chicas | src:venue | Page says Hola Chicas now runs at Canary Beach, while the card lists Canary Club. [strona: „Hola Chicas now takes place at Canary Beach, on the shores of Palm Jumeirah”] | open
 2026-12-14 | deal | 37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4 | Sunday Afterhours Happy Hour | src:time | Card gives Sunday 15:00–20:00, but the page gives Sunday hours of 1 PM–6 PM. [strona: „Sunday Hours: 1 PM – 6 PM”] | open
+2026-12-14 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | city | Zabeel Park is in Dubai, not Sharjah. | open
+2026-12-14 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | is_free | Marked not free, but price_text says free to join on Meetup. | open
+2026-12-14 | event | 8cea8b42-9575-4b4f-b2a5-27190069135b | Kilimanjaro & K2 Trek / Training Hike #1 – Hebs Village 1000 Stairs Challenge | title | Title contains the '/' character. | open
+2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | title | Title contains the '/' character. | open
+2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | city | Departure from Dubai Airport Terminal 2 is in Dubai, not Sharjah. | open
+2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | description | Trip to Uganda with flights is a travel package, not a reason to go out in the UAE. | open
+2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | price_text | Pricing 'until NOV 30th' has already expired as of today. | open
+2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird 15% offer required registration by 6 December, which has already passed. | open
+2026-12-14 | event | d5201009-281e-4128-a4c7-2e6f53ffd733 | Stargazing at Al Quaa ✨ — 9th January (Saturday) | city | Al Quaa is a desert area near Al Ain, not Sharjah; city appears wrong. | open
+2026-12-14 | event | e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9 | Danish Sait Live - A Stand-up Comedy Show | description | Description is cut off mid-sentence after 'a special appearance by Mr.' | open
