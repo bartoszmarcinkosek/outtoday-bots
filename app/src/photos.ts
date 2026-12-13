@@ -1683,6 +1683,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['8e23052b-42ee-4d0c-9c17-26038f08b803', ['lm_khorfakkan_beach-2']],  // Khorfakkan Marine Festival – promenada Chorfakkan, nie scena EDM (tester B 14.12)
   // tester A 14.12: obozy zimowe z basenem z kulkami / piknikiem nad morzem, spektakle dla dzieci z latawcem
   ['043aeb1e-5130-4ee6-990e-c5adb1aa1e03', ['lm_p_the_green_planet-1']],  // Winter Camp: Rainforest Edition – wnętrze Green Planet, nie basen z kulkami
   ['12217407-e18f-45e3-a74c-03dba3de3db7', ['kids_art-80']],  // Winter Camp Alliance Française AD – zajęcia plastyczne

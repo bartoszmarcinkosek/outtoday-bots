@@ -3,6 +3,7 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  'b2fec6e3-9173-49cf-a4a8-c94476b9e622', // Willy Wonka Enchanted Gardens at House of Wisdom – Charlie i fabryka czekolady, a dostawało rodzinę na promenadzie (tester B 14.12)
   '6e378fcf-fd01-46fc-8ecd-611f09b4ce1c', // KidZania Winter Village – warsztaty świąteczne w KidZanii, a dostawała piknik nad morzem (tester A 14.12)
   '71b202af-7af1-4881-ae20-1a44e3296ac8', // Korea through Ruby's Eyes – rozmowa o Korei w kawiarni, a dostawała rzeźbę w galerii (tester B 13.12)
   'ca544eb5-0d33-4908-af29-25302b5c64bd', // (Women Only) Meet Cute, Not Romantic – spotkanie kobiet przy kawie, a dostawało rzeźbę w galerii (tester B 13.12)
