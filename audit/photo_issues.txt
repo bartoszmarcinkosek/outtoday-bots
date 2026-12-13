@@ -235,3 +235,26 @@
 2026-12-13 | event | a33b3934-b1bd-4260-97ec-c6f5b2cb0655 | Christmas Lunch at Club Vista Mare | got xmas-73 | AI WEAK: Dim evening gala look doesn't match a daytime beach-club lunch, and the lighting is murky
 2026-12-13 | event | ba1235ec-bf97-45f7-8717-494eb621739d | The Mystery of the Toilet Monster Kids' Storytime (Winter Edition) | got family-1 | AI WEAK: Outdoor park scene, but the event is an indoor playhouse storytime.
 2026-12-13 | event | e4066a6b-1890-43cd-ab05-ff42f802d224 | Festive Village at Dubai Safari Park | got xmas-52 | AI WEAK: Festive mood fits, but it's an indoor lobby, not the outdoor Safari Park village, and people are silhouetted.
+2026-12-13 | event | 0652d75c-6d59-4400-aa55-309f32f72771 | Kairuk and Carrom Event | got community-1 | AI WEAK: Fits the tabletop-game theme, but shows an indoor cafe, not Al Reef Park, and not Carrom or Kairuk.
+2026-12-13 | event | 609ceee2-f37a-415b-a91c-49b1656f89fc | Winter Spectacular | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a merchandise shop interior, not the park or event venue itself.
+2026-12-13 | event | 7afbaff3-c803-4d51-90d1-47202bf3dc54 | Christmas Brunch Buffet at Josette | got xmas-73 | AI WEAK: Fits the Christmas dining theme but shows an evening party, not a daytime brunch buffet, and is dim
+2026-12-13 | event | c246fdf1-c6e6-4bb8-b0ea-50cc54ad5fe7 | Christmas Day Brunch on the Terrace | got xmas-70 | AI WEAK: Christmas fits, but it shows an indoor lobby, not the outdoor terrace brunch.
+2026-12-13 | event | d13bfc82-989c-4bed-9cce-303dd6a8a5d6 | Santa Cycling Meet-and-Greets at The Beach JBR | got cycling-1 | AI WEAK: Cycling fits, but the desert setting doesn't match a beachfront venue at The Beach JBR.
+2026-12-13 | event | d7b28115-6a1d-4e37-9b57-6ab65f001e90 | Al Fahidi Young Architects camp | got lm_al_fahidi-9 | AI WEAK: Shows a single doorway detail instead of the Al Fahidi neighbourhood or lanes.
+2026-12-13 | event | d8031281-bf45-4036-a0aa-f3b16f4a3da7 | Christmas Day Brunch at SideKicks | got xmas-73 | AI WEAK: Looks like a night gala, not a daytime brunch; little food is visible.
+2026-12-13 | event | e4066a6b-1890-43cd-ab05-ff42f802d224 | Festive Village at Dubai Safari Park | got xmas-52 | AI WEAK: Generic festive picture, but it's an indoor lobby, not an outdoor festive village at a safari park.
+2026-12-13 | event | e976f548-ccbb-4d39-8ea1-fb071f4e7436 | Crystalline Kids: Yoga, Creativity, Nature & Horses in Dubai | got yoga-51 | AI WEAK: Yoga fits, but it shows adults on a rooftop, not kids, horses or a nature setting
+2026-12-13 | place | 0946a6d5-c5ea-4843-ac7e-ec0fa0dd179d | Warner Bros. World Abu Dhabi | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a shop corner rather than the theme park or one of its themed lands.
+2026-12-13 | place | 10af6295-a94d-48c2-8008-dadc47283de4 | RAK Nature's Treasures | got farm-1 | AI WEAK: Fits the nature theme, but shows an outdoor farm rather than this indoor museum.
+2026-12-13 | place | 2a3538a9-f408-41a0-b03e-7665a7eb0e71 | Jet Ski in the Desert - Desert e-jET | got desert-31 | AI WEAK: Mostly bare sand; no lagoon or jet ski, so the activity isn't visible
+2026-12-13 | place | 375fbfce-ebd0-4bf1-93fb-c7c790883122 | Gold Souk | got lm_p_gold_souk-30 | AI WEAK: Shows one shop's display case rather than the souk lane or market itself
+2026-12-13 | place | 3af3f91f-58dd-4791-a612-2df9891e29b9 | Al Rams Mangroves | got parks-60 | AI WEAK: Fits a park, but shows a manicured urban park, not the mangrove wetland the card describes.
+2026-12-13 | place | 4b0c69d2-2b7e-47eb-affd-621b2dc9434f | Bungee at Yas Bay | got lm_yas-3 | AI WEAK: Waterfront setting fits Yas, but it shows a golf course, not a bungee site.
+2026-12-13 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | got lm_al_majaz-1 | AI WEAK: Shows the city and roundabout, not the lakes or boats the card is about.
+2026-12-13 | place | 80c65771-d49f-43e2-bd7f-c019f655678e | Al Sharia Rest Area (Masfut) | got restarea-1 | AI WEAK: Shows mainly a parking lot and road; the ponds, falaj and trees are not visible
+2026-12-13 | place | 98386ae5-2d7d-46c7-b0c3-6b33dbab0341 | Murjan Splash Park | got parks-62 | AI WEAK: Shows Khalifa Park lawn at dusk, not the water park with slides and pools; wrong part of the place.
+2026-12-13 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | got lm_maryah-3 | AI WEAK: Right island, but an outdoor waterfront view rather than the indoor escape-room venue.
+2026-12-13 | place | a2a9a612-23c7-4746-937d-07f60c86e143 | Souq Al Jubail | got market-60 | AI WEAK: Shows produce stall details, not the domed market hall or the fish market.
+2026-12-13 | place | b3023289-6f64-4bac-9369-524d77c55a27 | Al Aqah Beach | got lm_p_aqah-3 | AI WEAK: Photographer's shadow dominates the foreground and a lounger is cut off; the photo is hazy.
+2026-12-13 | place | dc3730bc-05e3-41fa-963b-2e0841331fa7 | Global Village | got lm_global_village-30 | AI WEAK: Shows a building facade detail, not the open-air park or its pavilions
+2026-12-13 | deal | 22a6f658-104b-413b-bfea-49b846483dd6 | Cocktails by the Pool | got happy_hour-80 | AI WEAK: Drinks fit, but it is an indoor bar, not the poolside setting the card describes.
