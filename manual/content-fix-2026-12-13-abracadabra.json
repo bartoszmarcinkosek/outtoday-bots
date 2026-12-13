@@ -1,0 +1,14 @@
+{
+ "note": "13.12.2026: Platinumlist 107897 to teraz Abracadabra (komedia teatru z Zatoki), nie Dukan Al Alab",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "77e818b6-09b6-4956-8ae5-881666c38677",
+   "set": {
+    "title": "Abracadabra",
+    "official_url": "https://dubai.platinumlist.net/event-tickets/107897/abracadabra-at-dubai-opera",
+    "description": "Gulf theatre comedy at Dubai Opera: two struggling theatre groups end up in an abandoned theatre full of surprises. About one hour, no interval."
+   }
+  }
+ ]
+}
