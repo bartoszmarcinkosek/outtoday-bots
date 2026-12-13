@@ -1,0 +1,270 @@
+{
+ "note": "14.12 03:07 kontrola treści: A (zgłoszenia botów sprawdzone na stronach organizatorów / sprzedawców biletów), B (link, duplikaty), D (godziny). Zdjęte duplikaty: Danish Sait (karta 5.01 – strona podaje 19.12, karta 19.12 już jest), Candlelight Fairuz 2.01 (strona: tylko 19.12, karta 19.12 już jest), Villamoré NYE, Bioxal, World Ice Skating Day, Natale Gioia. Ukryte do potwierdzenia u lokalu: Social Sunday (Akira Back – strona restauracji podaje w niedzielę tylko kolację), Sunday Afterhours (Distillery – strona oferty pokazuje inną ofertę), Happy Hour Twenty Three (strona oferty przekierowuje na stronę główną hotelu), Brunch Aqua (brak na stronie i koncie lokalu), Sundown Splash (Al Maya – brak na stronie ofert).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6d7c8de-6f95-4687-9ca3-431a54a8706f",
+   "set": {
+    "price_text": "From AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7aa75308-ac0f-49c7-9e5b-35280db1aa57",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6d0c10fb-0848-4637-ae27-ac5524f9c7d3",
+   "set": {
+    "start_date": "2026-12-17",
+    "description": "Dune: Part Three opens at Reel Cinemas, with advance tickets on sale. Dune: Part One and Part Two are back on screen beforehand, with an exclusive look at the new film."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9ff03c0c-0624-461a-91ca-68158fc19e97",
+   "set": {
+    "start_date": "2027-01-22",
+    "start_time": "17:00",
+    "end_time": "23:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "122d9553-c13f-43ce-8697-41cc4696bc48",
+   "set": {
+    "city": "Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "33740d47-642a-4904-a7fe-fcc5e5ec8361",
+   "set": {
+    "city": "Dubai",
+    "description": "A four-day group trip from Dubai to Uganda's Murchison Falls National Park, with waterfalls, the Nile and wildlife such as rhinos, hippos and chimpanzees. Organised by Trekkup Dubai; departure from Dubai Airport Terminal 2."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5201009-281e-4128-a4c7-2e6f53ffd733",
+   "set": {
+    "city": "Al Ain"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2af49482-f25d-4c51-95fc-23495c049970",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c382314-1bce-49a6-abdc-6ba4e8b108d3",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "22:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9854a01-5716-4062-b9be-47698de4d3d8",
+   "set": {
+    "start_time": "08:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a9d7e54-cde7-42e0-8063-8222042edb40",
+   "set": {
+    "official_url": "https://mamazoniadubai.com/",
+    "end_date": "2027-01-01",
+    "price_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "48998bf3-1060-4164-b8de-e7be6b3aa375",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "set": {
+    "price_text": "From AED 245"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4885dd9-9840-46ab-ab21-eec700034c12",
+   "set": {
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "900cd925-3774-485b-8f05-4a3264a67738",
+   "set": {
+    "price_text": "From AED 170"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7d0bda9d-4088-495a-83d9-cfd3848903ff",
+   "set": {
+    "price_text": "AED 1,499 per person"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ac2649ae-50ae-45a7-b90d-268198854411",
+   "set": {
+    "price_text": "From AED 760 per room per night"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2c0c8888-5470-43c2-9a41-e1843eb8178a",
+   "set": {
+    "price_text": "From AED 9,300"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f68a5d0b-f5d9-41af-8d26-8700359e149c",
+   "set": {
+    "price_text": "From AED 400"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5a555f0e-7ec0-42e0-ae1c-ff406b63bf03",
+   "set": {
+    "price_text": "3-course meal AED 80; 4-course meal AED 99, both including two drinks"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9416c0e8-cb97-4ee8-9fa3-fb704fde1668",
+   "set": {
+    "details": "Three-course French business lunch menu at Reunion, Tuesday to Friday."
+   }
+  },
+  {
+   "table": "events",
+   "id": "12cb698a-adde-45d5-98f0-4c1f821710e4",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/events/the-pyxis-of-prince-al-mughira-at-louvre-abu-dhabi"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3ceccc18-d3cf-446f-b9bd-48a80b1e0d09",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "90109077-0f5d-47f2-a80b-2e586dcb3049",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b0b4404-d851-4e1d-98d7-b556dde5dc04",
+   "set": {
+    "description": "DJ Bioxal plays an afternoon set at Bâoli Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b2a98f08-b300-440f-9796-31faaa5060b4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c96c7f54-3a84-4ee3-b263-ae72695b780f",
+   "set": {
+    "end_time": "15:30",
+    "description": "A day of skating, family fun and community activities at the Zayed Sports City Ice Rink, with Learn to Skate sessions, on-ice games, live demonstrations and a skating showcase."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dec4536e-1c6a-4e07-9a6c-44ae8c1692a3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4e889f7f-0696-4e5e-be73-39e69e3667e9",
+   "set": {
+    "area": "Near Sharjah International Airport, Sharjah"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "bef0d10e-69c6-420a-bdf3-9cc05d66a7b7",
+  "37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4",
+  "f01ad88e-bd43-41df-ac21-6fbd1016f31a",
+  "b742baae-e6f9-47d3-b63e-879b9ef46e97",
+  "affd0f8e-28a0-4a78-b5e9-ee097d9aafbd"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "14291540-8df5-4984-8c7b-347592b4b620",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "cf1aa1b2-37b9-4299-b59e-defb920e37af",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "5a555f0e-7ec0-42e0-ae1c-ff406b63bf03",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "9416c0e8-cb97-4ee8-9fa3-fb704fde1668",
+   "date": "2026-12-14"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "12c77bab-c726-4c95-a97f-99f8367328fd",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "8c382314-1bce-49a6-abdc-6ba4e8b108d3",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "c96c7f54-3a84-4ee3-b263-ae72695b780f",
+   "date": "2026-12-14"
+  }
+ ]
+}

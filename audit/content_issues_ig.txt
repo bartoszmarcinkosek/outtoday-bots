@@ -313,7 +313,7 @@
 2026-12-11 | event | 90133797-9c5a-4ab0-bd33-0804f9987ece | Under The Stars New Year's Eve Dinner at Lexington Grill & Bar | src:time | post @nourarjaan podaje godzinę 19:00, karta 20:00 [https://www.instagram.com/p/DgxWA1uDTbH/] | false
 2026-12-11 | event | a0241629-37ba-4e22-a028-07ca52e4d128 | New Year's Eve Gala Dinner with Sundeep Fernandes & Anand Raman | src:time | post @nourarjaan podaje godzinę 19:00, karta 20:00 [https://www.instagram.com/p/DgxWA1uDTbH/] | false
 2026-12-11 | event | 68e5d25d-624c-4756-8a82-0828afdf739a | Winter Village at Abu Dhabi Mall | src:date | post @bawadimallalain podaje datę 2026-12-11, karta 2026-12-10 [https://www.instagram.com/p/DgwxkDAhtOS/] | open
-2026-12-11 | event | 9ff03c0c-0624-461a-91ca-68158fc19e97 | Saadiyat Nights | src:date | post @saadiyatnights podaje datę 2027-01-30, karta 2027-01-23 [https://www.instagram.com/p/Dgwq1XIA0o5/] | open
+2026-12-11 | event | 9ff03c0c-0624-461a-91ca-68158fc19e97 | Saadiyat Nights | src:date | post @saadiyatnights podaje datę 2027-01-30, karta 2027-01-23 [https://www.instagram.com/p/Dgwq1XIA0o5/] | fixed
 2026-12-11 | event | 968dff4d-c03b-4a09-92d0-b1d535cc3ed3 | Holiday Market at Al Jazeera Al Hamra | src:time | post @aljazeeraalhamra podaje godzinę 16:00, karta 17:00 [https://www.instagram.com/p/DgxmqQQCPT1/] | open
 2026-12-11 | event | c4b9d81b-fae1-46e6-996d-2b6ba13643b1 | Christmas Eve Celebration at Feast | src:time | post @toshidubai2.0 podaje godzinę 18:00, karta 19:00 [https://www.instagram.com/p/DgxcBS2jeev/] | open
 2026-12-11 | event | b4b8c326-c81e-482d-8e4d-5df543e881b3 | The Rage Oasis By Athar | src:date | post @therageuae podaje datę 2026-12-11, karta 2026-12-12 [https://www.instagram.com/reel/DgxbNU7IOsH/] | open
@@ -322,7 +322,7 @@
 2026-12-11 | event | 521393fe-c0fb-4c6c-9393-6c0fb19b33eb | Christmas Afternoon Tea | src:date | post @shangrilaabudhabi podaje datę 2026-12-03 14:00, karta 2026-12-09 [https://www.instagram.com/reel/DgmPds3hrXc/] | open
 2026-12-11 | event | b6aad154-7904-4f44-8b20-e44fd8cda8d0 | Christmas Day festive buffet lunch at PRONTO | src:date | post @asianahotel podaje datę 2026-12-24 12:00, karta 2026-12-25 [https://www.instagram.com/p/DgooLYcCG65/] | open
 2026-12-11 | event | 723231f9-6b68-493d-be0b-9de52ddc11af | New Year's Eve at Gitano Dubai | src:time | post @clay_dubai podaje godzinę 19:00, karta 20:00 [https://www.instagram.com/p/DgwrLZeDf5_/] | open
-2026-12-12 | event | e9854a01-5716-4062-b9be-47698de4d3d8 | Burj2Burj Half Marathon | src:date | post @cocacolaarena podaje datę 2027-01-24, karta 2027-01-23 [https://www.instagram.com/reel/DgzvQ4gt8-3/] | open
+2026-12-12 | event | e9854a01-5716-4062-b9be-47698de4d3d8 | Burj2Burj Half Marathon | src:date | post @cocacolaarena podaje datę 2027-01-24, karta 2027-01-23 [https://www.instagram.com/reel/DgzvQ4gt8-3/] | false
 2026-12-12 | event | 3dfc2abf-42dd-4f75-86a0-a652939686b0 | Home Alone Screening | src:date | post @alserkalavenue podaje datę 2026-12-20, karta 2026-12-10 [https://www.instagram.com/p/DgzdF2bCOlU/] | false
 2026-12-12 | event | 048a5727-3f19-4873-acc3-0cc7f5eea644 | Winter Camp at the Art Studio | src:date | post @manaratalsaadiyat podaje datę 2026-12-21, karta 2026-12-14 [https://www.instagram.com/p/Dgzm9jtM9UI/] | false
 2026-12-12 | event | 3899f70c-6576-4979-82f9-81ad40debd74 | Winter Art Camp | src:date | post @manaratalsaadiyat podaje datę 2026-12-21, karta 2026-12-14 [https://www.instagram.com/p/Dgzm9jtM9UI/] | false
@@ -353,6 +353,6 @@
 2026-12-12 | event | b6cc2108-6c5c-4a56-bba9-3b04dbb3682f | Naughty Noodles New Year's Eve Edition at Maiden Shanghai | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-31 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
 2026-12-12 | event | de4fac33-ae83-493e-9338-b01bd310557b | Naughty Noodles Brunch Christmas Special at Maiden Shanghai | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-26 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
 2026-12-12 | event | a6e0c46e-5f24-4044-810a-1cc73868d8b3 | Secret Italiano | src:date | post @secretpartiesdxb podaje datę 2026-12-12, karta 2026-12-25 [https://www.instagram.com/p/Dgy7d2vDcix/] | open
-2026-12-13 | event | 6d0c10fb-0848-4637-ae27-ac5524f9c7d3 | Dune: Part Three | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-15 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | open
+2026-12-13 | event | 6d0c10fb-0848-4637-ae27-ac5524f9c7d3 | Dune: Part Three | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-15 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | fixed
 2026-12-13 | event | d613d980-f403-44a7-b72b-a684bb12c1ec | Dune: Part Three Premiere | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-14 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | open
 2026-12-13 | event | 968dff4d-c03b-4a09-92d0-b1d535cc3ed3 | Holiday Market at Al Jazeera Al Hamra | src:date | post @aljazeeraalhamra podaje datę 2026-12-13 16:00, karta 2026-12-11 [https://www.instagram.com/p/Dg3BMKeiF4i/] | open

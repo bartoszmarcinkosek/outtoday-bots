@@ -1,0 +1,45 @@
+{
+ "note": "14.12 03:07 część F1: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście): Fairmont Ajman (Kiyi), Jumeirah Mina A'Salam, Yas Marina Circuit, Grosvenor House (Bloom & Brew), Zabeel Park.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ae4027a2-0da1-479a-bef5-b6a15059b244",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "events",
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "set": {
+    "lat": 25.13522,
+    "lng": 55.18581
+   }
+  },
+  {
+   "table": "events",
+   "id": "9288db4a-b2c6-446d-b19c-cd8dbd21ee92",
+   "set": {
+    "lat": 24.47228,
+    "lng": 54.60587
+   }
+  },
+  {
+   "table": "deals",
+   "id": "18833fdb-3b69-488d-a530-bcdff9936f54",
+   "set": {
+    "lat": 25.08565,
+    "lng": 55.14403
+   }
+  },
+  {
+   "table": "events",
+   "id": "122d9553-c13f-43ce-8697-41cc4696bc48",
+   "set": {
+    "lat": 25.2353,
+    "lng": 55.29793
+   }
+  }
+ ]
+}
