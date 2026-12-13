@@ -1,0 +1,14 @@
+{
+ "note": "13.12.2026: Nutcracker (musical dla dzieci) \u2013 link do strony wydarzenia zamiast listy Platinumlist; miejsce z tej strony",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "bd6e90da-7af8-4cd8-91e1-b572f6ff477b",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/110191/shhelkuncik",
+    "venue": "Dubai Performing Arts Academy",
+    "area": "Jumeirah Park"
+   }
+  }
+ ]
+}
