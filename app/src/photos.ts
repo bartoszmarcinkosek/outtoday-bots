@@ -2409,6 +2409,15 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a173db98-98fd-459f-ab20-ab0208f8221c', ['rally-81']],  // Toyota Freestyle Car Show Championship, Liwa – samochód na wydmach o zachodzie (pokazy wieczorne)
   ['ffb2129b-f61c-4224-91c1-caf353821a91', ['lm_yas_marina_circuit-1']],  // Marina Hop 2027, Yas Marina – widok Yas Marina z hotelem nad mariną (strona nie podaje formatu wydarzenia)
   ['a237fb4f-27f4-4b75-b6dd-4f973118c4aa', ['music-2']],  // Poorangalude Pooram 2026, Meydan – duża plenerowa scena festiwalowa o zmierzchu (festiwal kultury Kerali pod gołym niebem)
+  // 14.12 kontrola 03:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – obejrzane na arkuszach
+  ['1eecc209-8703-40f3-881a-f3ddbf5bc924', ['brunch-51']],  // Mama's Boxing Day Brunch (Mama Shelter, Business Bay) – znajomi przy stole w restauracji, bez morza
+  ['a7a9c498-4041-4e70-a96c-c332940af079', ['bjj-1']],  // ACBJJ 24 in Dubai – walka jiu-jitsu w kimonach na macie (Unsplash)
+  ['b2f0745b-220d-433e-9634-9e2efcc7c886', ['taekwondo-1']],  // Fujairah Open Taekwondo Championship – walka taekwondo w ochraniaczach (Unsplash)
+  ['c181726c-11ee-4207-bad3-e8dbd5233273', ['green_run-60']],  // ADNOC Al Ain Half Marathon – biegacze na drodze wśród palm, bez morza i panoramy Dubaju
+  ['f788ced7-c51f-46f7-8388-d62db1fe4362', ['saluki-1']],  // Arabian Saluki Championship – charty saluki w biegu na pustyni
+  ['0fc54a16-6261-409b-b3de-25b1bced7d19', ['bowling-1']],  // Sunday Bowling and Happy Hour (Brass Monkey) – kule przy torze do kręgli (Unsplash)
+  ['122d9553-c13f-43ce-8697-41cc4696bc48', ['running-50']],  // Speed Interval Session (Zabeel Park, 19:30) – wieczorny bieg w mieście; po poprawce miasta na Dubaj karta została bez zdjęcia
+  ['c72326a7-0d21-493e-8490-75f593fe5480', ['fitness-2']],  // HYBRDX (Kite Beach) – trening siłowy na plaży nad morzem zamiast ringu bokserskiego
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
