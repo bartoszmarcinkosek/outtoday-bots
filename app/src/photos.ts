@@ -1681,6 +1681,27 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 13.12.2026 słabe/złe zdjęcia z raportu (AI WEAK/BAD) – dobrane ręcznie, każde obejrzane
+  ['2a0afc41-df18-4195-8210-1706a723da48', ['heritage-51']],  // Bassata Village – wioska, nie park rozrywki
+  ['82f57486-d26d-4c12-8f91-a7fe30b00143', ['boat-1']],  // Ajman Marina – łódź w marinie, nie park rozrywki
+  ['888d0ba6-5a0e-4034-92ac-fb12b9b673d1', ['heritage-51']],  // Hamriyah Heritage Village – fort i dziedziniec
+  ['b5b3476c-8394-470c-9e99-4fbd99d67fc5', ['fishmarket-2']],  // UAQ Fish Market – targ rybny
+  ['d12f3807-4bdb-4299-9fcf-0bebdcb2da8f', ['kids_indoor-1']],  // Orange Wheels Al Mamsha – sala zabaw
+  ['d21c15c0-9125-4bb3-9fd6-acec460130e9', ['dam-1']],  // Fujairah Dam – tama w górach
+  ['f7becb86-d864-4966-9cc3-5747c2ccbd98', ['dj-50']],  // Clay Nikkei After Party – DJ na tarasie
+  ['c407ca9d-ee48-4b9f-a6b8-5ed8d1148289', ['bbq-60']],  // Logs & Embers NYE – grill na plaży
+  ['7f330c0b-faad-4dd5-ac63-89e29f1e6821', ['dinner-1']],  // The Mayfair Affair NYE – kolacja
+  ['ddfc1497-b85c-4266-b66b-06e6777166a3', ['dj-50']],  // Coco NYE – lounge z DJ-em
+  ['17666871-dc12-4ef2-938c-65d7c1869b72', ['cookie_decorating-1']],  // Gingerbread Man Decorating – dekorowanie pierników
+  ['40060982-fc4a-42ec-ab4e-31860b4d8236', ['cookie_decorating-1']],  // Cookie & Gingerbread Decoration
+  ['c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f', ['cookie_decorating-1']],  // Cookie & Gingerbread Decoration
+  ['5fcdc956-2162-45c2-a279-6e531247c461', ['xmas-60']],  // Wild Festive Season (Safari Park) – świąteczna wioska na zewnątrz
+  ['e4066a6b-1890-43cd-ab05-ff42f802d224', ['xmas-60']],  // Festive Village at Dubai Safari Park – wioska na zewnątrz
+  ['29266187-33d7-435e-8def-32dd9f634b9b', ['santa-61']],  // Santa Arrives on the Beach – Mikołaj
+  ['b18e4ccf-6a75-4dd5-ae8c-203f28de43d2', ['santa-61']],  // Letter to Santa at Yas Mall – Mikołaj w środku
+  ['cd579123-869d-4cad-9173-8d929755860c', ['lm_creek-1']],  // Photowalk Al Jaddaf – nad Creekiem, nie kino
+  ['d2d676db-6619-4510-b1bf-d5c70960da89', ['horseriding-1']],  // Winter Equestrian Camp – jazda konna
+  ['ef86b45f-4b64-451e-a85a-edb019eb770f', ['kids_indoor-1']],  // Winter Camp at Reem Mall (Orange Wheels)
   // tester A 13.12: klub książki → książki i kawa (nie mężczyźni w galerii); wyścigi aut na Autodromie → tor (nie bolid F1 nocą); recital oud/kanun → oud (nie skrzypce); obóz golfowy dzieci → golf_kids (nie basen z kulkami); kolacja z sake → kuchnia azjatycka
   ['11fd37a8-a629-4966-8721-a7c896a20795', ['books-2']],  // Al-Bat'a (The Slow) – Milan Kundera, klub książki
   ['31c5d1f4-3949-4f6f-b5a2-43200110cfae', ['lm_p_autodrome-2']],  // NGK Spark Plugs Race Weekends (Dubai Autodrome)

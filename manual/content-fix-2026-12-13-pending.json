@@ -1,0 +1,19 @@
+{
+ "note": "13.12.2026: przegl\u0105d nocny \u2013 wyjazd do Kirgistanu i ceremonia nagr\u00f3d urz\u0119du (nie dla publiczno\u015bci)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c526dab7-b823-4435-8fa9-5e29629fa4d1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "47ef2c15-3d4c-4732-b8ec-6499e61eaaec",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
