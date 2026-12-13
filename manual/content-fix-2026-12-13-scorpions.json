@@ -1,0 +1,35 @@
+{
+ "note": "13.12.2026: Scorpions – jedna karta 23.04.2027 (Live Nation potwierdza datę), 3 duplikaty odrzucone (w tym błędna data 9.05)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "01a05b1d-0f8c-4b14-8d1a-3df5869d7f78",
+   "set": {
+    "official_url": "https://www.livenation.me/event/scorpions-live-in-abu-dhabi-abu-dhabi-tickets-edp1720243",
+    "start_time": null,
+    "description": "Legendary German rock band Scorpions bring their Love, Peace & Rock 'n' Roll Tour 2027 to Etihad Arena on Yas Island."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a027efcf-1564-4c89-84b0-0a00f31e15b6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b246d1a8-cbb0-4ae7-93cc-7d5c30deaa63",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eeba648d-f8e6-4097-97c4-e86c0a27cbc5",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
