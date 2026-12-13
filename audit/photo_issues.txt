@@ -270,3 +270,7 @@
 2026-12-13 | place | 24b91ad6-73e4-43af-bc71-1a010081312c | Tleib Pottery Studio | got lm_saadiyat-30 | AI: Beach scene for an indoor pottery studio; sea or beach is wrong for this venue.
 2026-12-13 | place | f6914ccf-2e2a-4e99-8ccd-62c850b04496 | Emirates Motorplex | got active-1 | AI: A climbing and trampoline hall doesn't match an outdoor motorsport venue with drag racing and motocross.
 2026-12-13 | deal | 0fc54a16-6261-409b-b3de-25b1bced7d19 | Sunday Bowling and Happy Hour | got happy_hour-8 | AI: Shows an evening wine bar, not a bowling venue; card is a daytime Sunday deal from 12:00
+2026-12-13 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | got running-1 | AI: Shows a waterfront skyline, not inland Zabeel Park in Sharjah
+2026-12-13 | event | c72326a7-0d21-493e-8490-75f593fe5480 | HYBRDX | got sport-4 | AI: Shows a boxing ring in an indoor arena, not a hybrid fitness competition at Kite Beach.
+2026-12-13 | event | d7278dc8-f120-4489-94ea-0806d07322d8 | Disney's Frozen Live in Concert in Abu Dhabi | got cinema_indoor-2 | AI: A cinema interior does not match a live concert at Etihad Arena.
+2026-12-13 | event | df49db2f-97ec-4bd3-b6a9-0fc2850e34e1 | Festive Cake Mixing and Drunch | got xmas-73 | AI: Night gala picture for a daytime festive cake mixing and drunch session.

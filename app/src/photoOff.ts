@@ -249,4 +249,8 @@ export const PHOTO_OFF = new Set<string>([
   '24b91ad6-73e4-43af-bc71-1a010081312c', // Tleib Pottery Studio – AI 2026-12-13: Beach scene for an indoor pottery studio; sea or beach is wrong for this venue. (było lm_saadiyat-30)
   'f6914ccf-2e2a-4e99-8ccd-62c850b04496', // Emirates Motorplex – AI 2026-12-13: A climbing and trampoline hall doesn't match an outdoor motorsport venue with drag racing and motocross. (było active-1)
   '0fc54a16-6261-409b-b3de-25b1bced7d19', // Sunday Bowling and Happy Hour – AI 2026-12-13: Shows an evening wine bar, not a bowling venue; card is a daytime Sunday deal from 12:00 (było happy_hour-8)
+  '122d9553-c13f-43ce-8697-41cc4696bc48', // Speed Interval Session (Running) – AI 2026-12-13: Shows a waterfront skyline, not inland Zabeel Park in Sharjah (było running-1)
+  'c72326a7-0d21-493e-8490-75f593fe5480', // HYBRDX – AI 2026-12-13: Shows a boxing ring in an indoor arena, not a hybrid fitness competition at Kite Beach. (było sport-4)
+  'd7278dc8-f120-4489-94ea-0806d07322d8', // Disney's Frozen Live in Concert in Abu Dhabi – AI 2026-12-13: A cinema interior does not match a live concert at Etihad Arena. (było cinema_indoor-2)
+  'df49db2f-97ec-4bd3-b6a9-0fc2850e34e1', // Festive Cake Mixing and Drunch – AI 2026-12-13: Night gala picture for a daytime festive cake mixing and drunch session. (było xmas-73)
 ]);
