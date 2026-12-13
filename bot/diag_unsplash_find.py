@@ -4,7 +4,7 @@ import os
 import requests
 
 k = os.environ.get("UNSPLASH_KEY", "")
-QUERIES = ["brazilian jiu jitsu", "jiu jitsu gi grappling", "taekwondo", "taekwondo kick competition", "bowling alley lanes", "bowling ball pins"]
+QUERIES = ["taekwondo sparring", "taekwondo athletes", "taekwondo match", "martial arts tournament", "karate competition", "taekwondo dobok"]
 for q in QUERIES:
     r = requests.get("https://api.unsplash.com/search/photos", params={"query": q, "per_page": 8, "orientation": "portrait"},
                      headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1"}, timeout=20)
