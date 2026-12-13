@@ -231,3 +231,7 @@
 2026-12-12 | place | c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | got lm_marina-6 | AI WEAK: Shows the marina skyline and boat, not the inflatable water park on JBR beach.
 2026-12-12 | event | a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | The Meydan Family Brunch | got brunch-62 | AI WEAK: Evening party mood and low light do not suit a daytime family brunch
 2026-12-12 | event | ddfc1497-b85c-4266-b66b-06e6777166a3 | New Year Eve at Coco – Tokyo After Dark | got nye-40 | AI WEAK: Fits the New Year fireworks theme, but shows a public waterfront crowd, not the poolside lounge, and the skyline isn't clearly Dubai.
+2026-12-13 | event | 3d185dfe-2e30-4872-828e-5b9079aa63ad | Winter Break Sports Camp | got sport-4 | AI WEAK: Sport fits, but it's a dark evening spectator scene, not a daytime kids' camp.
+2026-12-13 | event | a33b3934-b1bd-4260-97ec-c6f5b2cb0655 | Christmas Lunch at Club Vista Mare | got xmas-73 | AI WEAK: Dim evening gala look doesn't match a daytime beach-club lunch, and the lighting is murky
+2026-12-13 | event | ba1235ec-bf97-45f7-8717-494eb621739d | The Mystery of the Toilet Monster Kids' Storytime (Winter Edition) | got family-1 | AI WEAK: Outdoor park scene, but the event is an indoor playhouse storytime.
+2026-12-13 | event | e4066a6b-1890-43cd-ab05-ff42f802d224 | Festive Village at Dubai Safari Park | got xmas-52 | AI WEAK: Festive mood fits, but it's an indoor lobby, not the outdoor Safari Park village, and people are silhouetted.
