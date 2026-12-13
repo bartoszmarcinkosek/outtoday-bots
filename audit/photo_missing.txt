@@ -1,7 +1,9 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-14 02:51 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-14 03:46 Dubaj – nadpisywane po każdym przebiegu
+PA|event|122d9553-c13f-43ce-8697-41cc4696bc48|Dubai|sport|-|Speed Interval Session (Running)|Zabeel Park Gate 1 entrance
 PA|event|1eecc209-8703-40f3-881a-f3ddbf5bc924|Dubai|food|-|Mama's Boxing Day Brunch|Mama Shelter Dubai
 PA|event|a7a9c498-4041-4e70-a96c-c332940af079|Dubai|sport|-|ACBJJ 24 in Dubai|Hamdan Sports Complex
 PA|event|b2f0745b-220d-433e-9634-9e2efcc7c886|Fujairah|sport|-|14th Fujairah Open International Taekwondo Championship 2027|Zayed Sports Complex, Fujairah, Fujairah Martial Arts Club
 PA|event|c181726c-11ee-4207-bad3-e8dbd5233273|Al Ain|sport|-|ADNOC Al Ain Half Marathon|Al Ain
+PA|event|c72326a7-0d21-493e-8490-75f593fe5480|Dubai|sport|-|HYBRDX|Kite Beach
 PA|event|f788ced7-c51f-46f7-8388-d62db1fe4362|Abu Dhabi|sport|-|Arabian Saluki Championship 1500m Final Race|Al Dhafra
 PA|deal|0fc54a16-6261-409b-b3de-25b1bced7d19|Dubai|happy_hour|-|Sunday Bowling and Happy Hour|Brass Monkey Motor City, Brass Monkey
