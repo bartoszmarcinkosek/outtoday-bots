@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'lm_louvre-13',  // tester A 14.12: zdalne zdjęcie „kartonowe pudło na betonowej podłodze” przy Luwrze
   // 7.12 Aga: food trucki z ludźmi w czapkach i kurtkach – nie klimat ZEA
   'food-6',
   // 7.12 Bartosz: reguła jakości – temat ledwo widać (piasek/niebo/woda), mgła, pod światło, powtórzone ujęcie
@@ -456,7 +457,7 @@ const RULES: [RegExp, string][] = [
   // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
   [/^(?![\s\S]*\bmen'?s\b)(?=[\s\S]*\b(ladies|women'?s?)\b)(?=[\s\S]*(golf|\blinks\b|els club|\bladies (amateur )?open\b))/i, 'golf_ladies'],
   // tester B 6.12: Junior Dubai Desert Classic dostawał dorosłego golfistę (golf-50)
-  [/\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
+  [/\bch3\b[\s\S]*\bcamp\b|\bgolf camp\b|\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
   [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
@@ -639,6 +640,7 @@ const RULES: [RegExp, string][] = [
   // immersyjny spektakl („The Jury Experience: The Deadly Boat Ride”) to nie rejs łódką (tester A 27.11)
   [/jury experience|murder mystery|immersive (theat|show)/i, 'theatre'],
   // chór (One Day Choir 'Unwritten') – nie zespół rockowy (tester A 27.11)
+  [/a christmas carol|scrooge|dickens/i, 'theatre'],  // tester A 14.12: sztuka Dickensa dostawała chór (choir-1)
   [/\bcarols?\b|\b(choir|choral)\b[\s\S]*\b(xmas|christmas|festive)\b|christmas (concert|sing|choir)|festive (concert|choir)|season of wonder/i, 'carols'],
   [/\bchoir\b|choral|madrigal/i, 'choir'],  // tester A 9.12: Madrigal Singers (chór) dostawał gitarzystę  // chór bez świąt: własne zdjęcie albo ikonka
   // Chinese New Year w parku to festiwal z lampionami, nie sylwester z fajerwerkami nad wieżowcami; obiad 1 stycznia to obiad (kontrola 28.11)
@@ -1681,6 +1683,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // tester A 14.12: obozy zimowe z basenem z kulkami / piknikiem nad morzem, spektakle dla dzieci z latawcem
+  ['043aeb1e-5130-4ee6-990e-c5adb1aa1e03', ['lm_p_the_green_planet-1']],  // Winter Camp: Rainforest Edition – wnętrze Green Planet, nie basen z kulkami
+  ['12217407-e18f-45e3-a74c-03dba3de3db7', ['kids_art-80']],  // Winter Camp Alliance Française AD – zajęcia plastyczne
+  ['90672b54-f314-40f4-b067-74342913b76e', ['kids_art-80']],  // Winter Camp (Full Week) Alliance Française AD – zajęcia plastyczne
+  ['84822dd3-3645-4e90-858d-1ca6e2481df8', ['kids_art-80']],  // Creativity and Excellence Camp (RAK) – nie piknik nad morzem
+  ['3ebd04ae-2a76-4403-8de7-70ef6fb39cf2', ['kids_art-80']],  // Wheely's Winter Studio – zajęcia w galeriach, nie piknik
+  ['23a394b3-8e1f-412b-a26f-85cad981cb56', ['theatre-40']],  // Youth Matinées (Abu Dhabi Festival) – spektakle, nie piknik
+  ['ba1235ec-bf97-45f7-8717-494eb621739d', ['theatre-40']],  // Toilet Monster Kids Storytime – spektakl improwizowany, nie latawiec
+  ['065e3409-84a3-4dae-b60e-f122ea30ddd8', ['theatre-2']],  // Al Laila Byerja'u – teatralny musical w ToDA, nie scena EDM z laserami
   // 13.12.2026 słabe/złe zdjęcia z raportu (AI WEAK/BAD) – dobrane ręcznie, każde obejrzane
   ['2a0afc41-df18-4195-8210-1706a723da48', ['heritage-51']],  // Bassata Village – wioska, nie park rozrywki
   ['82f57486-d26d-4c12-8f91-a7fe30b00143', ['boat-1']],  // Ajman Marina – łódź w marinie, nie park rozrywki

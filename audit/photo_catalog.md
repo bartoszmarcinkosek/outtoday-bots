@@ -880,3 +880,16 @@ escape-92 | (zdalne) niebieskie drewniane drzwi z kłódką
 escape-93 | (zdalne) klucz w zamku ściany, ciemne tło
 horror-90 | (zdalne) długi ciemny korytarz z lampą
 horror-91 | (zdalne) zniszczony ciemny korytarz z gruzem
+candy_museum-1 | pastelowe muzeum słodyczy: wielkie lizaki, czerwony żelkowy miś, regały ze słodyczami, rodzina z dziećmi
+diving-80 | nurek pod wodą nad rafą koralową, ławica ryb, błękitna woda
+football_kids-1 | dzieci grają w piłkę nożną na sztucznej murawie, palmy, rodzice pod zadaszeniem
+golf-51 | dwóch golfistów z wózkami na torze golfowym w dzień, palmy
+green_run-60 | biegacze w zielonych koszulkach na alejce w osiedlowym parku, namioty i dmuchańce w tle
+lm_p_al_qurm_kalba-3 | pnie namorzyn w płytkiej wodzie (Al Qurm, Kalba), z bliska
+lm_p_jebel_faya-1 | skaliste góry pustynne w słońcu, bez ludzi (Jebel Faya)
+lm_p_jebel_hafit_desert_park-3 | samotna akacja na kamienistej pustyni pod błękitnym niebem
+lm_p_mohammed_bin_salem_mosque-1 | ruiny starego budynku z gliny i koralowca z łukiem (stare miasto RAK), bez ludzi
+talk-51 | panel dyskusyjny: czworo prelegentów w fotelach z mikrofonami, widownia od tyłu, ciepła sala
+lm_louvre-13 | (zdjęcie zdalne Unsplash, opis z Unsplash) „brązowe kartonowe pudło na szarej betonowej podłodze” – opis nie wskazuje Luwru
+lm_museum_future-11 | (zdjęcie zdalne Unsplash, opis z Unsplash) Museum of the Future w Dubaju
+lm_museum_future-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) duży budynek z wielkim „wężem” na fasadzie

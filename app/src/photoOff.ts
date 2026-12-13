@@ -3,6 +3,7 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '6e378fcf-fd01-46fc-8ecd-611f09b4ce1c', // KidZania Winter Village – warsztaty świąteczne w KidZanii, a dostawała piknik nad morzem (tester A 14.12)
   '71b202af-7af1-4881-ae20-1a44e3296ac8', // Korea through Ruby's Eyes – rozmowa o Korei w kawiarni, a dostawała rzeźbę w galerii (tester B 13.12)
   'ca544eb5-0d33-4908-af29-25302b5c64bd', // (Women Only) Meet Cute, Not Romantic – spotkanie kobiet przy kawie, a dostawało rzeźbę w galerii (tester B 13.12)
   'f73be18a-013d-4330-a8f5-bb1e03f0c64c', // Sunset Coffee & Gelato: Monday Weekly Meetup – kawa i lody o zachodzie, a dostawało stek z winem (tester B 13.12)
