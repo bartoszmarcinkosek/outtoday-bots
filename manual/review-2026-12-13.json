@@ -1,0 +1,50 @@
+{
+ "note": "13.12 przegląd dzienny: readback – Ajman Gold Souq (późniejsza poprawka kontroli treści, pomijam), NYE The Bay: godzina wg posta oficjalnego konta Radisson RAK (19:30). Pending: oferty ukryte przez kontrolę treści bez zmian; zdjęta Jais Viewing Deck (konto z okazjami, zwykła cena wstępu). Samozatwierdzone: zdjęte ogólne spotkania Meetup (Spicy Connect, Meet Cute, Language & Culture Social, Brew & Bond), wewnętrzne zawody klubu w Fujairze, obóz dla dzieci rodzin poległych (niepubliczny), świąteczne menu Belcanto; kategoria Li Jiang Christmas dinner -> food. Sanity: zdjęte ogólne socjale Meetup (Sunday Club, Conversations Over Coffee/That Brew, Random link up, Deep Connections, Sunset Coffee & Gelato, Socializing Atelier M) i kręgi dyskusyjne (Majd al-Dhill, Masnavi); pisownia Liwa i Alliance Française Abu Dhabi.",
+ "reject_deal_ids": [
+  "f0548670-2e71-4551-90d0-58c9643eff5a"
+ ],
+ "reject_event_ids": [
+  "dd999c0f-8a49-46e3-b737-00588daed080",
+  "1dacc671-33cd-49b4-908b-fc429b6e80ea",
+  "319f4196-a0db-442f-85e1-2390cc02b597",
+  "8b934bd1-0fe7-4041-99d2-35e8a7caa890",
+  "ca544eb5-0d33-4908-af29-25302b5c64bd",
+  "06d46c87-9a3c-421f-b7c0-13372f455893",
+  "3711d73b-79f1-4e91-bfb1-2d77b2703e4a",
+  "786647b9-cf00-490d-9970-5348ecd4c524",
+  "12e9b768-ab01-4ac7-b509-c07c206ba855",
+  "2482ac0c-24fc-466b-9f80-1135e389d9cc",
+  "87a06b57-b837-4f9d-8906-b2d0cf3ff356",
+  "9b88e902-8bb0-4c9b-b5cc-47fc291f8013",
+  "eaf8ef1d-335b-4e92-a810-140da6144ee4",
+  "f73be18a-013d-4330-a8f5-bb1e03f0c64c",
+  "88d80a65-88a4-4375-b3e9-285469f22742",
+  "e0242181-241d-4d33-b520-7a331bf6bb84"
+ ],
+ "update_event_ids": [
+  {
+   "id": "992feab5-5c06-495b-b45a-fa13502e917a",
+   "set": {
+    "category": "food"
+   }
+  },
+  {
+   "id": "a173db98-98fd-459f-ab20-ab0208f8221c",
+   "set": {
+    "venue": "Liwa"
+   }
+  },
+  {
+   "id": "b4ba8425-f378-4c05-95e2-15825bfa0082",
+   "set": {
+    "venue": "Alliance Française Abu Dhabi"
+   }
+  },
+  {
+   "id": "06328a68-772a-402c-8728-e46cedb29bf1",
+   "set": {
+    "start_time": "19:30"
+   }
+  }
+ ]
+}

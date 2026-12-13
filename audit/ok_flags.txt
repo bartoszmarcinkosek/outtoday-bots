@@ -302,3 +302,16 @@ DATE_MISMATCH e6b464a6-809e-4355-95db-a35df5848227  # 12.12: cykl 12 i 19.12, dr
 TIME_MISMATCH 12217407-e18f-45e3-a74c-03dba3de3db7  # 12.12: strona AF nie pokazuje obozu; godzina zostaje (możliwy wcześniejszy odbiór)
 CITY_IN_NAME 59df6883-b92e-40b6-9a7d-8515ba41390c  # 12.12: fort w RAK; obszar i opis poprawione
 CITY_IN_NAME a23c8e20-6894-42e4-b770-0958b83918e6  # 12.12: UAQ to nazwa organizatora; miejsce poprawione
+GEO_OTHER_EMIRATE 8f6cc703-970d-4268-a220-d5fbadfdd159  # 13.12: Hatta is a Dubai exclave – pin fine
+GEO_OTHER_EMIRATE ed973b54-cf7c-49ce-854a-6233eb995461  # 13.12: Hatta is a Dubai exclave – pin fine
+LONG_EVENT 1c01f5fc-ee5c-44ed-b7dc-f5bbc8b5c766  # 13.12: exhibition
+LONG_EVENT 22502c9b-6824-4801-a4d0-30c98bd2f91d  # 13.12: exhibition
+OLD_YEAR_IN_TITLE 34179561-2435-43f5-b881-43c6d9290386  # 13.12: honours authors of 2026 publications – date fine
+PRICE_MISMATCH 599eea3c-b49d-41d4-8e34-dadff66e668c  # 13.12: AED 90 is the optional drinks package
+TIME_MISMATCH 41b06514-30b5-4747-a3cf-899c42d3bca9  # 13.12: 18-21 is the opening reception; gallery hours 11-19
+PRICE_SAYS_FREE 10c3ac64-7839-469a-973e-dce82aa6e2f3  # 13.12: Meetup standard text, not free
+PRICE_SAYS_FREE 35bdb81e-657b-46eb-b5ec-b43993d0f1ed  # 13.12: Meetup standard text, not free
+PRICE_SAYS_FREE 4365eb34-9960-4f85-ad44-ec5864afa80b  # 13.12: Meetup standard text, not free
+PRICE_SAYS_FREE 71b202af-7af1-4881-ae20-1a44e3296ac8  # 13.12: Meetup standard text, not free
+PRICE_SAYS_FREE 7ce21be2-5390-4dc1-8a36-3f63ae39e046  # 13.12: Meetup standard text, not free
+PRICE_SAYS_FREE f296796d-8728-4eff-ab8c-470246d8c916  # 13.12: Meetup standard text, not free
