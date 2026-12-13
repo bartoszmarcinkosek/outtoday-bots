@@ -95,3 +95,6 @@ b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | places | 2026-12-12
 c12d510f-db70-4e8e-9ea4-0b1da3bfefd2 | places | 2026-12-12
 cfc63a0e-28a8-46f9-b61c-373349c7fa2c | places | 2026-12-12
 e120652b-48f9-450f-852e-6402f538c80e | places | 2026-12-12
+c5f9ab70-7c19-4d2b-a284-6203eae52c44 | events | 2026-12-13
+7aa75308-ac0f-49c7-9e5b-35280db1aa57 | events | 2026-12-13
+a9e9ccf6-14e1-439b-8ee3-4fa770d2c0df | events | 2026-12-13
