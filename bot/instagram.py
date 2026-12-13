@@ -154,6 +154,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--redo", action="store_true", help="przeczytaj ponownie posty z ostatnich 30 dni")
     ap.add_argument("--only", default="", help="tylko te konta (po przecinku)")
+    ap.add_argument("--active", type=int, default=0, help="tylko N najaktywniejszych kont (przebieg w południe)")
     a = ap.parse_args()
     tok = os.environ["IG_ACCESS_TOKEN"].strip()
     accounts = json.load(open(os.path.join(os.path.dirname(__file__), "..", "sources", "instagram.json")))["accounts"]
@@ -200,6 +201,15 @@ def main() -> int:
         if asleep:
             print(f"[konta uśpione] pomijam dziś {len(asleep)} kont (czytane w poniedziałki): {', '.join(asleep[:40])}{' …' if len(asleep) > 40 else ''}")
             accounts = [x for x in accounts if x["username"] not in set(asleep)]
+    # 13.12.2026 (Bartosz „Tak”): przebieg w południe czyta tylko N najaktywniejszych kont – dwa pełne przebiegi dziennie
+    # (913 kont) przekraczały limit zapytań Instagrama (przebieg 13.12 przerwany po 350 min; ig-time bez limitu).
+    # Najaktywniejsze = najświeższe wydarzenie/oferta z konta, potem najświeższy post. Pełny przebieg zostaje w nocy.
+    if a.active and not a.only:
+        def act_key(x):
+            u = x["username"].lower()
+            return ((last_yield or {}).get(u, ""), (state.get(u) or {}).get("last_post", ""))
+        accounts = sorted(accounts, key=act_key, reverse=True)[: a.active]
+        print(f"[najaktywniejsze] czytam {len(accounts)} kont")
     accounts = accounts[: max(a.limit, 1000)]   # 25.11.2026: kont jest ponad 500 – codzienne zadanie podaje limit 500, a czytać trzeba wszystkie (koszt AI rośnie tylko z nowymi postami)
 
     import anthropic

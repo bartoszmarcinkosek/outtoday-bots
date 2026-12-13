@@ -24,6 +24,10 @@ on:
         description: "Tylko te konta (po przecinku)"
         type: string
         default: ""
+      active:
+        description: "Tylko N najaktywniejszych kont (przebieg w południe: 150; pusto = wszystkie)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -61,6 +65,7 @@ jobs:
           if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
           if [ "$IN_REDO" = "true" ]; then ARGS+=(--redo); fi
           if [ -n "$IN_ONLY" ]; then ARGS+=(--only "$IN_ONLY"); fi
+          if [ -n "${{ inputs.active }}" ]; then ARGS+=(--active "${{ inputs.active }}"); fi
           python bot/instagram.py "${ARGS[@]}"
       - name: Zapis stanu kont (konta uśpione)
         if: ${{ always() && inputs.dry_run != true }}
