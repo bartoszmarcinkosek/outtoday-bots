@@ -255,3 +255,63 @@ fd418970-2798-46d7-81a8-6126763a87eb | Shees Park | 2026-12-10
 49673f79-ee80-4385-8ea2-61ee1c31ecc3 | Seven Summit Hiking Trail | 2026-12-12
 4c35e3f3-e11b-414c-b58c-4d8642a30524 | Jebel Hafeet Beehive Tombs | 2026-12-12
 4d3b37d3-ac89-4ad0-87ba-cca16e193ba6 | Ras Al Khaimah Zoo | 2026-12-12
+4e889f7f-0696-4e5e-be73-39e69e3667e9 | Sharjah National Park | 2026-12-13
+4e8f498b-400b-4b83-8914-0f3740c6b97b | Kidz Factory Al Hamra Mall | 2026-12-13
+4ee068b4-f40f-4abd-82a2-8b2150cc23ca | Kids HQ | 2026-12-13
+4efb4f2f-5c2e-4d95-b76b-f78d1d815f26 | Khorfakkan Beach | 2026-12-13
+4ff51f6b-427b-43ee-8d75-c3dc986b2ca0 | Al Rams Beach | 2026-12-13
+500ae51f-a795-40c6-91f8-d6cae6cddead | Street Maniax | 2026-12-13
+5072e5f2-7947-417d-ac62-facb6d79a1db | Al Amal Park | 2026-12-13
+5352d472-2228-4715-9d1b-a7b78f7cbbfe | miniBOUNCE Springs Souk | 2026-12-13
+564f16da-11cc-46b1-880c-4fc0d8eed6ed | Ghabat Al Regayeb Park | 2026-12-13
+59df6883-b92e-40b6-9a7d-8515ba41390c | Al Mazraa Fort | 2026-12-13
+5c97574f-9043-4e49-8e98-ef28c2a63a2c | Al Uraibi Park | 2026-12-13
+5da7f21a-fb2c-4d7d-855d-41545c2f20c9 | Ajman Chamber Park | 2026-12-13
+5f163a9b-63a5-4961-962e-fb8cffca631f | Piccoli Play Area | 2026-12-13
+5f8a93a2-e318-4584-ae55-83abaf6526e9 | Prison Island Abu Dhabi | 2026-12-13
+635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5 | Brown Bear Magic Cafe & Shop | 2026-12-13
+64e52ec6-7880-4745-89bf-723d6a8779a6 | Jump N Fun Mirdif | 2026-12-13
+669abeb1-02b9-4e8a-bd14-31374f125189 | Bin Sultan Mosque | 2026-12-13
+67dc0b77-0a3e-42bf-bbe1-1e5d8499aa54 | Hamidiya Park | 2026-12-13
+68639982-c1a6-43be-a2fc-dc4be41e4bf3 | Al Labsah Camel Racetrack | 2026-12-13
+6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8 | Tridom Indoor Theme Park | 2026-12-13
+6ba4ea87-85bf-4cad-b18d-cf2a26013195 | Tiger Strikes Megaplex | 2026-12-13
+6cbc99d5-6655-431b-9376-124826d5528e | Kalba Corniche | 2026-12-13
+709fdb38-1644-4d38-ac3f-815ed48ce9dc | Ajman Open Beach | 2026-12-13
+7299424b-dbab-43fd-917a-ed3c45a013d1 | BOUNCE Khalifa City | 2026-12-13
+73d17e98-e6ae-49b9-8b7a-8cc845e320c0 | Phobia Escape Games Dubai | 2026-12-13
+7616215a-5a76-4a4e-b44f-8dad4d63fa0b | Sira Khorfakkan (Shark Island) | 2026-12-13
+76c48ce2-e52b-4172-9c41-8a7f38548d0a | Al Zorah Public Beach | 2026-12-13
+777260ac-730d-47f3-b7cc-97ded031156e | Umm Al Quwain Corniche | 2026-12-13
+7829d0f6-3e63-4bdd-bee7-e5492702fa67 | Al Safya Park | 2026-12-13
+78b81524-8a51-4a9c-b11b-f27d8939184e | Action Park Dubai | 2026-12-13
+78f67ea4-3b5b-4266-9d45-68005f4ad1a1 | Barracuda Diving Center | 2026-12-13
+7b9d5eb7-b579-4cef-a795-7e3f384e16ce | Al Qawasim Corniche | 2026-12-13
+7c9334b0-992c-4624-b2f3-13818e184249 | Formal Park | 2026-12-13
+7d276953-3e82-49d9-aa8f-5a0747eba1bc | Spice Souk | 2026-12-13
+7d51caef-5faf-4bfe-8954-b1e8cd72a1ce | Aamnah Bint Ahmad Al Ghurair Mosque | 2026-12-13
+7f9e5b7c-43d4-46a8-aea5-1d1d92f21096 | Ajman Water Park | 2026-12-13
+7fbfff22-77f0-4634-8edf-c15f8483b531 | District 73 | 2026-12-13
+82f57486-d26d-4c12-8f91-a7fe30b00143 | Ajman Marina | 2026-12-13
+8434f209-0b48-4d2d-8833-fcea51c3b035 | Dubai Islands Beach | 2026-12-13
+87349bef-8a01-45a2-abf1-c23be547ef49 | Cheeky Monkeys Al Ain | 2026-12-13
+888d0ba6-5a0e-4034-92ac-fb12b9b673d1 | Hamriyah Heritage Village | 2026-12-13
+8b836892-5543-4fbb-a97a-98dc899ac7c1 | Battleworld Al Ain | 2026-12-13
+8babf6d0-e4f5-436a-85fd-8c7442c65466 | Al Nahda Pond Park | 2026-12-13
+8cb1b9dd-05ad-4555-8e84-d060b43b2735 | Orange Wheels Circle Mall | 2026-12-13
+8e7affb2-94a9-4505-b3d7-f517cb238cb7 | Heritage Park | 2026-12-13
+8ead27c7-57f8-420c-a1f3-42caa9e23add | Strikers Bowling | 2026-12-13
+8eded69a-5eec-4176-a217-a3dc2e695a10 | Flipped Abu Dhabi | 2026-12-13
+90610ecf-6323-4759-a374-674d70ea5a32 | Prison Island Sharjah | 2026-12-13
+90f428d3-0ae2-4a0f-9a9a-974906ed19bb | Pearls Kingdom | 2026-12-13
+9437b695-b01a-43da-be3b-5a9a12ab022c | Flipped Park Sharjah | 2026-12-13
+97317016-37e9-4510-993a-b380c5dad163 | Abu Hail Park | 2026-12-13
+98386ae5-2d7d-46c7-b0c3-6b33dbab0341 | Murjan Splash Park | 2026-12-13
+98b59410-440c-44e9-9c3b-576364e93a78 | GoClimb Dubai | 2026-12-13
+9967112a-fa50-4267-aa32-d1ce0c0a7d33 | Khalifa International Bowling Centre | 2026-12-13
+9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | 2026-12-13
+9e3abf16-635b-440c-89cf-a8c105feb51c | BattleKart Dubai | 2026-12-13
+9e758143-e7f6-4826-833c-31ba70b0e2e2 | Happynest Playhouse | 2026-12-13
+a13edbd7-b203-45a0-ab36-83d0cc32a86f | Fear Factory Abu Dhabi | 2026-12-13
+a4638b1c-032e-43fc-a22d-5a3f34602e99 | Sufouh Beach | 2026-12-13
+a5092200-1fbb-492f-8a54-e94a30a048d0 | Kshisha Park | 2026-12-13
