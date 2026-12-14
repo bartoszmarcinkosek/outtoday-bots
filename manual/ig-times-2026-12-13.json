@@ -1,0 +1,12 @@
+{
+ "note": "Godziny wydarzeń z grafik postów oficjalnych kont Instagram (bot ig_time_image, cytat w logu)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "6a703339-521c-4b33-b7fe-c2f35e003a5b",
+   "set": {
+    "start_time": "18:20"
+   }
+  }
+ ]
+}

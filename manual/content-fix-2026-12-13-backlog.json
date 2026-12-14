@@ -1,0 +1,352 @@
+{
+ "note": "13.12.2026: zaległe zgłoszenia kontroli treści – wydarzenia do 20.12 (content_verify na stronie źródłowej, przejrzane ręcznie; pominięte: przeliczenie USD→AED, niepotwierdzone miejsce, gorsze nazwy miejsc, wyprzedaż)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "7ba0eaff-e570-4590-82e2-1fc07e3af435",
+   "set": {
+    "description": "An exhibition of sculptures by Lebanese modernist Alfred Basbous (1924–2006), presented by Bassam Freiha Art Foundation with the Alfred Basbous Foundation. It features bronze and stone works."
+   }
+  },
+  {
+   "table": "events",
+   "id": "283edebd-1699-433e-80a3-0661a59b51a5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "798b0580-90a9-41d7-86d3-4be29401cd24",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6d7c8de-6f95-4687-9ca3-431a54a8706f",
+   "set": {
+    "description": "A stand-up comedy show by Danish Sait, titled \"Danish Sait Live,\" held at The New Covent Garden Theatre in Dubai. In this hour-long special, he shares personal stories about his career, love, and life in Bengaluru, with a special appearance by Mr. Nags. The show is in English and restricted to 18+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bd0b91d8-cb4b-4239-8f5b-a7d21d68e7d0",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "fedd61f8-8465-4368-bb85-46b099fbb883",
+   "set": {
+    "description": "The RAK Amateur World Junior Golf Championship is a junior golf tournament held at Al Hamra Golf Club in Ras Al Khaimah from 11 to 13 December 2026. It is listed by the Emirates Golf Federation."
+   }
+  },
+  {
+   "table": "events",
+   "id": "38fd8408-2e55-49ed-ae94-9c93d5193c1c",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "17eaff49-58d9-4d83-a2c0-f85a9af61618",
+   "set": {
+    "description": "A novice track day on the F1 circuit at Yas Marina Circuit in Abu Dhabi. Registration is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4514a006-59dc-4cd6-9eb2-b2561cd7e61f",
+   "set": {
+    "venue": "Hazza bin Zayed Stadium – Sheikh Zayed Festival"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0049c5b9-b9ba-4c1b-b8d2-5b67605ed448",
+   "set": {
+    "description": "A festive food offering at Jones the Grocer, Emirates Golf Club, Dubai, priced at AED 350 per person. Runs until 20 December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3",
+   "set": {
+    "description": "A festive Saturday sushi offer at Emirates Golf Club in Dubai, running 5 to 19 December from 12:00 to 16:00. Priced at AED 169, or AED 99 for members."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2de4f3c8-8a8c-4184-86fb-461e8e825278",
+   "set": {
+    "description": "A festive quiz night at Emirates Golf Club in Dubai, running from 6 to 20 December, 18:00 to 21:00. Priced at AED 180."
+   }
+  },
+  {
+   "table": "events",
+   "id": "45db54a5-aa25-44e8-85e9-d484d0bb207f",
+   "set": {
+    "description": "Festive jazz nights at Jones the Grocer in Emirates Golf Club, Dubai, with two hours of unlimited grape paired with a cheese board. Runs from 4 to 18 December, starting at 7:30pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8509100-3ed8-43e9-b784-15514301012e",
+   "set": {
+    "description": "A festive turkey grazing offer at Jones the Grocer, available throughout December. It is a whole turkey for up to 6 guests, priced at AED 1,199, and needs to be booked 72 hours in advance."
+   }
+  },
+  {
+   "table": "events",
+   "id": "81dc7dd4-1211-4c06-9527-431248fb665a",
+   "set": {
+    "description": "A bedazzling workshop at Bookends Flavours Hub in Abu Dhabi on 13 December 2026. The venue is Bookends, a preloved bookshop."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7fc6267-b2b7-497e-b70e-244ffed8c195",
+   "set": {
+    "description": "Van Gogh to the Simpsons is a paid event at Bookends Preloved Bookshop in Dubai, running from 5:15 to 8:30 pm on 19 December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c127cfa-b061-459f-915d-d1fcbf60a1a9",
+   "set": {
+    "description": "A National Day celebration on Marjan Island in Ras Al Khaimah, running from 27 November to 20 December 2026. It is free to attend and runs from 16:00 to 19:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e75eb918-d96f-4c34-a49a-2ce2baf29317",
+   "set": {
+    "description": "A live festive event at The Grand Lounge, not the main theatre, at Theatre by QE2 in Mina Rashid, Dubai, on 16 December 2026 at 7:30pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "da9c9103-5de9-43ed-87f7-02dace96cd6e",
+   "set": {
+    "is_free": true,
+    "price_text": "Free for all."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0b48c8f8-4910-498b-9fb3-0405bcd00d6c",
+   "set": {
+    "description": "A roasted Christmas turkey with traditional trimmings, prepared by the QE2 chefs and sold for takeaway to enjoy at home. Available from AED 395 from 11 to 27 December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d707755b-12f3-4275-ab54-89daebd8065f",
+   "set": {
+    "description": "The final round of the Dubai GP powerboat racing series takes place over the weekend at Nessnass Beach, with the world's fastest boats racing on Dubai waters. It is the last race of the series."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1fa44cf-7899-46af-92ea-4b154b098172",
+   "set": {
+    "price_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "c96c7f54-3a84-4ee3-b263-ae72695b780f",
+   "set": {
+    "description": "World Ice Skating Day at the Zayed Sports City Ice Rink in Abu Dhabi, starting at 10:00 on 20 December 2026. The fee is AED 199."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d673c1fb-2d9f-4bb7-a1cf-06aec4504eda",
+   "set": {
+    "is_free": true,
+    "description": "A free strength and core workout session organised by Active Fitness Community (AFC)."
+   }
+  },
+  {
+   "table": "events",
+   "id": "45fb20f0-49f7-4f46-829c-477e796804d5",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "45d68cac-4f67-4604-9a99-92dd549b6c38",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ccf27fec-21b9-4b97-911e-9d45f18116a6",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ef8dcbd3-8cc0-4429-ba7b-8cfb685b6693",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "048a5727-3f19-4873-acc3-0cc7f5eea644",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "df98e7ae-3b08-4364-a1ad-9d34e7e64237",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8448bb4-fbc6-44bc-8af3-8b929c863ff2",
+   "set": {
+    "description": "A winter season at LEGOLAND Dubai with festive fun and family adventures, running from 12 December 2026 to 10 January 2027. It is a season of seasonal activities rather than a single scheduled show."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c676c4d-b757-4b97-b954-5aad174aca6c",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f22fb8df-f973-4006-b1b9-ec1c206c948e",
+   "set": {
+    "description": "A guided tour of the current exhibitions at Jameel Arts Centre in Jaddaf Waterfront, Dubai. Tours run at 4:00 pm and entry is free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "554fa09b-4c2a-4208-851d-7647fb47867d",
+   "set": {
+    "description": "Run 2 of the Trellis Hospital Community Run Series 2026-27 takes place at Ripe Market in Dubai on 13 December, starting at 07:00. It is a sport event with a ticket price of 115.50 to 147.00 AED."
+   }
+  },
+  {
+   "table": "events",
+   "id": "313d005a-6b8a-4b9b-b5f8-0f07ef51af6d",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "6236280d-b9c0-4efc-b557-dc76a3de3853",
+   "set": {
+    "description": "The Dubai GP race weekend takes place at Nessnass Beach in Dubai from 11 to 13 December 2026. It includes an official drivers' briefing and draw."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8ac34574-97c4-4f56-8dea-2a38726e5804",
+   "set": {
+    "description": "A takeaway slow-roasted Christmas turkey with traditional trimmings, prepared by the resort's chefs and packed for takeaway. Orders run from 27 November to 27 December 2026 at Anantara Mina Ras Al Khaimah Resort."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8b1c4b20-b9c6-43c3-8e12-d3541a2b18aa",
+   "set": {
+    "price_text": "AED 140 per stand (for 2 people)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "155aa47f-a95e-4747-a41b-f2fcf5f437c5",
+   "set": {
+    "description": "A family winter programme at SeaWorld Yas Island running between 19 and 27 December, with penguin racing, building snowmen, hot cocoa, and an optional overnight stay alongside marine life."
+   }
+  },
+  {
+   "table": "events",
+   "id": "171c5cea-6fe7-43f5-95d5-9c569175a5db",
+   "set": {
+    "description": "SeaWorld Yas Island offers overnight sleepover stays on 19–20 and 26–27 December. Registration is required to book."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d613d980-f403-44a7-b72b-a684bb12c1ec",
+   "set": {
+    "description": "Premiere screening of Dune: Part Three at VOX Cinemas in Yas Mall. Registration opens at 7PM and doors close at 8PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "22c21b4f-cc40-4adb-9a1b-e6f0703ee9fe",
+   "set": {
+    "description": "Bartender Shingo Gokan brings his signature artistry to TAPASAKE Dubai for an evening of cocktails and curated sounds."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8ca65d1-fff9-4351-9363-622bdf3878fb",
+   "set": {
+    "description": "National show jumping competition at Al Forsan Sports Resort in Abu Dhabi, held 12–13 December 2026. Competitor entries are closed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0",
+   "set": {
+    "is_free": true,
+    "description": "A trail run in Liwa, Abu Dhabi, organised under the Presidential Guard Liwa name. It takes place on Friday 18 December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f73be18a-013d-4330-a8f5-bb1e03f0c64c",
+   "set": {
+    "description": "A weekly Monday meetup by Abu Dhabi Expat's Community combining coffee and gelato with a sunset setting at Jlato in Abu Dhabi. Joining on Meetup is free, though venue or activity costs may apply."
+   }
+  },
+  {
+   "table": "events",
+   "id": "12e9b768-ab01-4ac7-b509-c07c206ba855",
+   "set": {
+    "description": "A weekly Sunday social club organised by The FUN-damentals at LDC Kitchen+Coffee in DIFC, Dubai. Join to meet new people on a Sunday evening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4365eb34-9960-4f85-ad44-ec5864afa80b",
+   "set": {
+    "is_free": true,
+    "description": "A relaxed Sunday creative session at Origin 033, The Galleria Mall, Al Maryah Island, Abu Dhabi, starting at 5:00 PM. Participants draw and collaborate in the Words Create Worlds game, with materials provided and no attendance fee."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8952ec22-1daf-40e8-8319-79bc0394eef8",
+   "set": {
+    "description": "A new Elf Camp running at Winter City from 14 to 31 December, with sessions from 15:00 to 19:00."
+   }
+  }
+ ]
+}

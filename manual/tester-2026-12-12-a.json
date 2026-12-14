@@ -1,0 +1,148 @@
+{
+ "note": "Tester A 12.12.2026: 140 kart (58 miejsc bez odznaki + 82 nigdy nieoglądanych wydarzeń/ofert). Odrzucone: wydarzenia w Egipcie/Omanie (Starlight Festival i Anyma pod piramidami w Gizie, Peak Impact w Jabal Al Akhdar), Cedrus Winter (Highlander, Liban – nie RAK), pakiety pobytu (Fairmont Ajman 10% off, Anantara Celebrate and Stay), Turkey To Go (na wynos), The Season Comes Alive (kampania DSF City Walk – drugi raz), Dubai Ice Rink jako wydarzenie (powtarza miejsce), promocje zakupowe centrów (Al Hamra Mall – wydaj 100 AED; Al Jimi Mall – 200 AED; Bawadi Mall – paragon), Dhafer Youssef – 2 dodatkowe karty tego samego koncertu 19.12 (jedna z błędną datą 5.02.2027). Poprawki: JBR Run & Pilates – miasto Dubaj (nie Szardża); tytuły (Can't Pay? Won't Pay!, Geminid, Embroidery, Mirbad, padel); miejsca (Bohemia FIVE Palm bez sprzedawcy biletów, Sharjah Department of Culture zamiast arabskiego napisu). Miejsca: Verified 20 (strony własne potwierdzają miejsce i miasto; Ajman Gold Souq – visit-ajman.ae), obszary uzupełnione; Al Mazraa Fort – Ras Al Khaimah (nie Adżman). Checked by OutToday: Wadi Naqab Trail (OSM 1,9 km), Qidfa Beach (wieś Qidfa 2 km), UAQ Corniche (OSM 1,3 km), Fujairah Corniche (OSM ~1,5 km).",
+ "update_event_ids": [
+  {
+   "id": "045528b9-4575-4a25-98e1-bc98d9e27f08",
+   "set": {
+    "title": "Christmas Embroidery Workshop: New Year Decor"
+   }
+  },
+  {
+   "id": "34179561-2435-43f5-b881-43c6d9290386",
+   "set": {
+    "venue": "Sharjah Department of Culture"
+   }
+  },
+  {
+   "id": "0c9e72d9-2d13-4391-ac82-e8da4a5a9dd3",
+   "set": {
+    "title": "Indoor Padel Game"
+   }
+  },
+  {
+   "id": "03401f66-7e2f-4110-8123-a303db1529c1",
+   "set": {
+    "venue": "Bohemia, FIVE Palm Jumeirah"
+   }
+  },
+  {
+   "id": "53023118-4b7a-490d-97a4-3ae173af0d4e",
+   "set": {
+    "title": "Mirbad Exhibition at Erth Abu Dhabi"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "3fe4548c-cdd3-46c1-8aa9-b88eddda1f8e",
+  "578196ef-ab49-40e6-9fe6-1ba7d6095c61",
+  "414381a7-1d16-45d3-a159-ac39565cc357",
+  "523b4564-3b64-4511-ba0d-9ec6e70a3e45",
+  "0963b2df-f92d-4e48-909c-db4178b99c01",
+  "0102715a-3685-4c6e-9161-223fbec1e9ba",
+  "1243b4b5-51c8-432b-92e3-1bc054275fbb",
+  "24822973-2395-435a-9b25-776046133c96",
+  "36713166-7fe6-454a-a9a1-14e98458be95"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "0087c915-48d0-4649-a044-e5fe2a3a523f",
+   "set": {
+    "area": "Sharjah Golf & Shooting Club",
+    "official_url": "https://golfandshootingshj.com/outdoor-activites/paintball/"
+   }
+  },
+  {
+   "id": "90610ecf-6323-4759-a374-674d70ea5a32",
+   "set": {
+    "area": "City Centre Al Zahia"
+   }
+  },
+  {
+   "id": "2ed21d11-e07b-41ab-aeae-4130a0c22409",
+   "set": {
+    "area": "Kabir, Umm Al Quwain"
+   }
+  },
+  {
+   "id": "8b836892-5543-4fbb-a97a-98dc899ac7c1",
+   "set": {
+    "area": "Al Ain Mall"
+   }
+  },
+  {
+   "id": "ccef48fc-7615-481b-9971-eec09015ddec",
+   "set": {
+    "area": "Al Naeem City Center, Al Dhait North"
+   }
+  },
+  {
+   "id": "f6602545-1d80-438b-b9db-5090dda9e092",
+   "set": {
+    "area": "Al Naeem Twin Tower, Corniche Al Qawasim"
+   }
+  },
+  {
+   "id": "00567a8f-04ad-40ba-936e-14f571f3f64e",
+   "set": {
+    "area": "Manar Mall"
+   }
+  },
+  {
+   "id": "209f2772-a8c0-4396-970e-0781e659d2e1",
+   "set": {
+    "area": "Al Bustan, Ajman",
+    "official_url": "https://visit-ajman.ae/en/destinations/shopping/gold-souq"
+   }
+  },
+  {
+   "id": "59df6883-b92e-40b6-9a7d-8515ba41390c",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "78f67ea4-3b5b-4266-9d45-68005f4ad1a1",
+  "2a0afc41-df18-4195-8210-1706a723da48",
+  "8b836892-5543-4fbb-a97a-98dc899ac7c1",
+  "124b25b0-e172-4689-9779-00c80d527839",
+  "d968699c-a0a8-48a3-a1e5-3f3369eec873",
+  "7f9e5b7c-43d4-46a8-aea5-1d1d92f21096",
+  "9437b695-b01a-43da-be3b-5a9a12ab022c",
+  "cefda1a8-e854-4c59-a703-5f7cb814d7d8",
+  "90610ecf-6323-4759-a374-674d70ea5a32",
+  "ccef48fc-7615-481b-9971-eec09015ddec",
+  "140d60b8-0dcd-4e18-83cf-0616bf273cd1",
+  "4d3b37d3-ac89-4ad0-87ba-cca16e193ba6",
+  "00567a8f-04ad-40ba-936e-14f571f3f64e",
+  "f6602545-1d80-438b-b9db-5090dda9e092",
+  "0087c915-48d0-4649-a044-e5fe2a3a523f",
+  "eff637c7-41dc-43b1-b26f-b47e39fbdc42",
+  "2ed21d11-e07b-41ab-aeae-4130a0c22409",
+  "e9164037-54df-4ad0-a1a2-5d0ab7741b53",
+  "87349bef-8a01-45a2-abf1-c23be547ef49",
+  "209f2772-a8c0-4396-970e-0781e659d2e1"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "14faf6bf-3a5d-4a50-9bf9-ac001dd179fd",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "4962a70c-e776-4ac4-b5d2-aab60f43f1b1",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "777260ac-730d-47f3-b7cc-97ded031156e",
+   "date": "2026-12-12"
+  },
+  {
+   "id": "a9404db8-4230-42c3-b2c6-c8d77dade588",
+   "date": "2026-12-12"
+  }
+ ],
+ "fix_ids": []
+}

@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'lm_louvre-13',  // tester A 14.12: zdalne zdjęcie „kartonowe pudło na betonowej podłodze” przy Luwrze
   // 7.12 Aga: food trucki z ludźmi w czapkach i kurtkach – nie klimat ZEA
   'food-6',
   // 7.12 Bartosz: reguła jakości – temat ledwo widać (piasek/niebo/woda), mgła, pod światło, powtórzone ujęcie
@@ -456,10 +457,12 @@ const RULES: [RegExp, string][] = [
   // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
   [/^(?![\s\S]*\bmen'?s\b)(?=[\s\S]*\b(ladies|women'?s?)\b)(?=[\s\S]*(golf|\blinks\b|els club|\bladies (amateur )?open\b))/i, 'golf_ladies'],
   // tester B 6.12: Junior Dubai Desert Classic dostawał dorosłego golfistę (golf-50)
-  [/\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
+  [/\bch3\b[\s\S]*\bcamp\b|\bgolf camp\b|\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
   [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
+  // tester A 12.12: Crazy Horse Paris (kabaret w Jumeirah Zabeel Saray) dostawał jeźdźców na koniach na pustyni (horse-80) – scena teatralna
+  [/crazy horse/i, 'theatre'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
   [/\b(kids?|children'?s|junior|youth)\b.*\b(fun ?run|run|dash)\b|\bfun run\b.*\b(kids?|children)\b/i, 'kidsrun'],  // 1.12: jest już zdjęcie kidsrun-1 (dzieci na biegu z przeszkodami)
   [/manchester city abu dhabi cup|\b(kids?|children'?s|junior|youth)\b.*\b(football|soccer)\b.*\b(cup|tournament|league|festival)\b|\b(football|soccer) (cup|tournament) for (kids|children)\b/i, 'football_kids'],
@@ -566,13 +569,14 @@ const RULES: [RegExp, string][] = [
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
   [/(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)\b.*(cinema|film|screening|movie)|(cinema|film|screening|movie).*\b(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)/i, 'cinema'],
-  [/comic ?con\b/i, 'comiccon'],  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
+  [/comic ?con\b|(meet ?(&|and) ?greet|cosplay)[\s\S]*animenia/i, 'comiccon'],  // tester A 12.12: spotkania z gośćmi Animenii dostawały scenę EDM z laserami (festivals-3)  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
   [/cinema|film|screening|movie/i, 'cinema_indoor'],
   [/\bjazz\b/i, 'jazz'],
   [/\bdj\b|\btechno\b|afro ?house|amapiano|vini vici|\bedm\b|\brave\b|club night|\bat (bohemia|be beach)\b|artbat|black coffee|ushua[iï]a|upperground|anyma|boris brejcha|sven v[aä]th|nic fanciulli|house rules|music on\b|miguelle|pawsa|blond:ish|camelphat|darque(city)?|shimza|lost frequencies|shimza|mahmut orhan|east end dubs|sonny fodera|indira paganotto|charlotte de witte|luke dean|max dean|joris voorn|josh baker|\bb2b\b|\bat (hive|pacha|b[aâ]oli)\b|pacha icons/i, 'dj'],  // znani DJ-e i kluby DJ (ARTBAT w Ushuaïa, Black Coffee – zespół rockowy/wokalista, tester A 27.11)  // wieczory DJ w beach clubach: nie plaża
   [/arabic music|samra\b|kuwaiti (music|songs?|night)|tarab|\boud\b(?! exhibition| and perfume|.*perfume)|khaleeji|eid concert/i, 'arabic'],
-  [/rock republic|climbing|bouldering/i, 'active'],
-  [/\brock\b|\bmetal\b|\bpunk\b/i, 'rock'],
+  // tester A 12.12: Rock Skills Introduction (Fujairah Adventures, wspinaczka) dostawał metalowego gitarzystę (rock-1)
+  [/rock republic|climbing|bouldering|\brock skills\b/i, 'active'],
+  [/\brock\b(?! skills)|\bmetal\b|\bpunk\b/i, 'rock'],
   [/hunting (&|and) equestrian|hunting exhibition|adihex|aaihex/i, 'expo'],  // targi łowieckie, nie wyścigi konne
   // nauka jazdy konnej (Horse Riding Training Course w Mleiha) – nie wyścigi konne (tester 26.11)
   [/hatta horses|horse (trail|trek)s?\b/i, 'horseriding'], // stajnia z przejażdżkami bez słowa „riding” w nazwie (zgłoszenie 28.11)
@@ -636,6 +640,7 @@ const RULES: [RegExp, string][] = [
   // immersyjny spektakl („The Jury Experience: The Deadly Boat Ride”) to nie rejs łódką (tester A 27.11)
   [/jury experience|murder mystery|immersive (theat|show)/i, 'theatre'],
   // chór (One Day Choir 'Unwritten') – nie zespół rockowy (tester A 27.11)
+  [/a christmas carol|scrooge|dickens/i, 'theatre'],  // tester A 14.12: sztuka Dickensa dostawała chór (choir-1)
   [/\bcarols?\b|\b(choir|choral)\b[\s\S]*\b(xmas|christmas|festive)\b|christmas (concert|sing|choir)|festive (concert|choir)|season of wonder/i, 'carols'],
   [/\bchoir\b|choral|madrigal/i, 'choir'],  // tester A 9.12: Madrigal Singers (chór) dostawał gitarzystę  // chór bez świąt: własne zdjęcie albo ikonka
   // Chinese New Year w parku to festiwal z lampionami, nie sylwester z fajerwerkami nad wieżowcami; obiad 1 stycznia to obiad (kontrola 28.11)
@@ -715,7 +720,7 @@ const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_ki
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
-const CITY_BY_NAME: Record<string, string> = { 'italian-2': 'Dubai', 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
+const CITY_BY_NAME: Record<string, string> = { 'xmas-118': 'Dubai', 'italian-2': 'Dubai', 'zoo-1': 'Dubai', 'aquapark_sea-1': 'Dubai', 'bungee-1': 'Dubai', 'beaches-5': 'Abu Dhabi', 'dinner-35': 'Dubai', 'skydive-1': 'Dubai', 'zipline-1': 'Dubai', 'sailing-2': 'Dubai', 'viewpoint-1': 'Dubai', 'kitesurf-1': 'Dubai', 'kitesurf-2': 'Dubai',
   'staycation-6': 'Dubai', 'sport_ladies-2': 'Dubai', 'cycling-2': 'Dubai', 'italian-1': 'Dubai', 'cinema-3': 'Dubai', 'boatshow-1': 'Dubai', 'community-5': 'Dubai', 'dj-2': 'Dubai', 'brunch-11': 'Dubai', 'golf-53': 'Dubai', 'golf-62': 'Dubai', 'dj-60': 'Dubai', 'dj-50': 'Dubai', 'night_out-40': 'Dubai', 'night_out-52': 'Dubai', 'nye-40': 'Dubai', 'running-50': 'Dubai', 'yoga-51': 'Dubai', 'day_pass-52': 'Dubai', 'f1screen-60': 'Dubai', 'musical_road-60': 'Fujairah', 'street_food_british-60': 'Dubai', 'dibba_coast-60': 'Fujairah', 'beekeeping-60': 'Dubai', 'rooftop_happy_hour-60': 'Dubai', 'xmas_lobby_sea-60': 'Fujairah', 'ragas-60': 'Dubai', 'seafood_night-60': 'Ras Al Khaimah', 'wellness_villa-60': 'Ajman', 'desert_lunch-60': 'Ras Al Khaimah', 'green_run-60': 'Dubai', 'kids_emotions-60': 'Dubai', 'sports_bar-60': 'Dubai', 'winter_camp-60': 'Dubai', 'kids_run-60': 'Fujairah', 'south_asian_buffet-60': 'Dubai', 'creek_boulevard-60': 'Dubai', 'rooftop_cafe-60': 'Dubai', 'rooftop_dining-60': 'Dubai', 'desert_cafe-60': 'Dubai', 'plant_nursery-60': 'Dubai', 'island_trip-60': 'Dubai', 'breakfast-32': 'Dubai', 'breakfast-31': 'Dubai', 'sushi-80': 'Dubai', 'nightlife-80': 'Dubai',  // 4.12 Gemini: golf z panoramą Dubai Marina; GPT partia 2: panorama miasta w tle
   // zdjęcia Julii – miasto z GPS: namorzyny w Umm Al Quwain
   'night_out-7': 'Dubai',  // tester 4.12: lounge z widokiem na Burj Khalifę – dostał Crafty Fox (Abu Zabi) i Socials (RAK)
@@ -735,6 +740,16 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // 14.12 GPT święta w stylu ZEA – tylko gdy karta pasuje do sceny
+  ['xmas-103', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
+  ['xmas-108', /carol|choir|sing/i],
+  ['xmas-112', /workshop|craft|wreath|bauble|ornament|diy|class|making|decorat/i],
+  ['xmas-113', /desert|camp|dune|safari|bedouin/i],
+  ['xmas-115', /movie|cinema|film|screening/i],
+  ['xmas-116', /santa|famil|kids|child|grotto/i],
+  ['xmas-111', /party|night|gala|rooftop|celebrat|ladies|drinks|nye/i],
+  ['xmas-104', /beach|resort|pool|day ?pass/i],
+  ['xmas-117', /\btea\b|afternoon|brunch|dessert|cake|pastr|bakery|caf[eé]|coffee|high tea/i],
   // tester B 10.12: Topgolf nocą z panoramą (golf-62) przy turnieju zawodowym (Hero Dubai Desert Classic) – drugi raz po Abu Dhabi Championship 9.12: reguła zamiast PHOTO_PICK
   ['golf-62', /topgolf|driving range|\brange\b|after ?work|social|night|floodlit/i],
   // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
@@ -749,6 +764,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester A 5.12: kort tenisowy nocą (sport-3) przy DEKA STRONG; jarmark w zimowych płaszczach / nocny jarmark przy przyjeździe Mikołaja na plażę i wieczorze w pubie;
   // targ uliczny z grillem (food-4) przy kolacji z wagyu w hotelowym lobby
   ['sport-3', /tennis/i],
+  ['daytrips-81', /^(?![\s\S]*hatta)/i],  // tester B 13.12: górzyste wybrzeże z morzem nie przy Hatta (góry, bez morza) – Hatta Cultural Nights, Hatta Winter
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
   ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
@@ -944,9 +960,9 @@ const ONLY_IF = new Map<string, RegExp>([
   // 2.12 przegląd całej bazy: arabska orkiestra z oudem tylko przy muzyce arabskiej (dostawały ją Engelbert Humperdinck, The Chainsmokers, Björn Again, Yeng Constantino);
   // wielka scena festiwalowa z laserami nie przy open mic w barze jazzowym ani w speakeasy
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
-  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
+  ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate|listening))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
   // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
-  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
+  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|sake|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -959,7 +975,7 @@ const ONLY_IF = new Map<string, RegExp>([
     const own = F[key].filter(isOwn);
     const generic = own.filter((f) => !ONLY_IF.has(PHOTO_NAMES.get(f) ?? ''));
     // 30.11 (przegląd zdjęć): stoły świąteczne xmas-1/xmas-2 zostają obok własnych choinek – inaczej 99 świątecznych posiłków miało jedno zdjęcie (xmas-31)
-    const keep = key === 'xmas' ? F[key].filter((f) => ['xmas-1', 'xmas-2', 'xmas-6', 'xmas-7', 'xmas-8', 'xmas-9'].includes(PHOTO_NAMES.get(f) ?? '')) : [];
+    const keep = key === 'xmas' ? F[key].filter((f) => ['xmas-1', 'xmas-2', 'xmas-6', 'xmas-7', 'xmas-8', 'xmas-9', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-100', 'xmas-101', 'xmas-103', 'xmas-104', 'xmas-106', 'xmas-107', 'xmas-108', 'xmas-111', 'xmas-112', 'xmas-113', 'xmas-115', 'xmas-116', 'xmas-118'].includes(PHOTO_NAMES.get(f) ?? '')) : [];
     if (generic.length >= 3 && own.length < F[key].length) F[key] = [...own, ...keep];
   }
 }
@@ -983,10 +999,10 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
-const SEA_STRICT = new Set(['happy_hour-61', 'happy_hour-2', 'yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
+const ALCOHOL_FILES = new Set(['xmas-121', 'xmas-122', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-111', 'xmas-114', 'pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const SEA_STRICT = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'happy_hour-2', 'yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
-const SEA_FILES = new Set(['happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
+const SEA_FILES = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -1047,10 +1063,12 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
-  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73'].includes(n)) return false;
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-121', 'xmas-122', 'xmas-123'].includes(n)) return false;
   // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
   // tester A 6.12: bufet w sali balowej (xmas-61) i gala przy okrągłych stołach (xmas-73) przy zapalaniu choinki, jarmarku i sezonie w Global Village – tylko posiłki
   if ((n === 'xmas-70' || n === 'xmas-8' || n === 'xmas-9' || n === 'xmas-61' || n === 'xmas-73') && !meal) return false;
+  // 14.12 GPT (święta w stylu ZEA): stoły i posiłki tylko dla posiłków
+  if (['xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-121', 'xmas-122', 'xmas-123'].includes(n) && !meal) return false;
   return true;
 }
 
@@ -1677,6 +1695,77 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 14.12.2026: zdjęcia z Unsplash (obejrzane) – miejsca czekały ukryte bez pasującego zdjęcia
+  ['05afd3c9-3271-40a9-b1bc-df1003a7d530', ['rollercoaster-90']],  // The Storm Coaster (Dubai Hills Mall) – wagoniki na torze
+  ['ccef48fc-7615-481b-9971-eec09015ddec', ['dinosaurs-90']],  // Dino World (RAK) – model dinozaura w parku
+  ['8e23052b-42ee-4d0c-9c17-26038f08b803', ['lm_khorfakkan_beach-2']],  // Khorfakkan Marine Festival – promenada Chorfakkan, nie scena EDM (tester B 14.12)
+  // tester A 14.12: obozy zimowe z basenem z kulkami / piknikiem nad morzem, spektakle dla dzieci z latawcem
+  ['043aeb1e-5130-4ee6-990e-c5adb1aa1e03', ['lm_p_the_green_planet-1']],  // Winter Camp: Rainforest Edition – wnętrze Green Planet, nie basen z kulkami
+  ['12217407-e18f-45e3-a74c-03dba3de3db7', ['kids_art-80']],  // Winter Camp Alliance Française AD – zajęcia plastyczne
+  ['90672b54-f314-40f4-b067-74342913b76e', ['kids_art-80']],  // Winter Camp (Full Week) Alliance Française AD – zajęcia plastyczne
+  ['84822dd3-3645-4e90-858d-1ca6e2481df8', ['kids_art-80']],  // Creativity and Excellence Camp (RAK) – nie piknik nad morzem
+  ['3ebd04ae-2a76-4403-8de7-70ef6fb39cf2', ['kids_art-80']],  // Wheely's Winter Studio – zajęcia w galeriach, nie piknik
+  ['23a394b3-8e1f-412b-a26f-85cad981cb56', ['theatre-40']],  // Youth Matinées (Abu Dhabi Festival) – spektakle, nie piknik
+  ['ba1235ec-bf97-45f7-8717-494eb621739d', ['theatre-40']],  // Toilet Monster Kids Storytime – spektakl improwizowany, nie latawiec
+  ['065e3409-84a3-4dae-b60e-f122ea30ddd8', ['theatre-2']],  // Al Laila Byerja'u – teatralny musical w ToDA, nie scena EDM z laserami
+  // 13.12.2026 słabe/złe zdjęcia z raportu (AI WEAK/BAD) – dobrane ręcznie, każde obejrzane
+  ['2a0afc41-df18-4195-8210-1706a723da48', ['heritage-51']],  // Bassata Village – wioska, nie park rozrywki
+  ['82f57486-d26d-4c12-8f91-a7fe30b00143', ['boat-1']],  // Ajman Marina – łódź w marinie, nie park rozrywki
+  ['888d0ba6-5a0e-4034-92ac-fb12b9b673d1', ['heritage-51']],  // Hamriyah Heritage Village – fort i dziedziniec
+  ['b5b3476c-8394-470c-9e99-4fbd99d67fc5', ['fishmarket-2']],  // UAQ Fish Market – targ rybny
+  ['d12f3807-4bdb-4299-9fcf-0bebdcb2da8f', ['kids_indoor-1']],  // Orange Wheels Al Mamsha – sala zabaw
+  ['d21c15c0-9125-4bb3-9fd6-acec460130e9', ['dam-1']],  // Fujairah Dam – tama w górach
+  ['f7becb86-d864-4966-9cc3-5747c2ccbd98', ['dj-50']],  // Clay Nikkei After Party – DJ na tarasie
+  ['c407ca9d-ee48-4b9f-a6b8-5ed8d1148289', ['bbq-60']],  // Logs & Embers NYE – grill na plaży
+  ['7f330c0b-faad-4dd5-ac63-89e29f1e6821', ['dinner-1']],  // The Mayfair Affair NYE – kolacja
+  ['ddfc1497-b85c-4266-b66b-06e6777166a3', ['dj-50']],  // Coco NYE – lounge z DJ-em
+  ['17666871-dc12-4ef2-938c-65d7c1869b72', ['cookie_decorating-1']],  // Gingerbread Man Decorating – dekorowanie pierników
+  ['40060982-fc4a-42ec-ab4e-31860b4d8236', ['cookie_decorating-1']],  // Cookie & Gingerbread Decoration
+  ['c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f', ['cookie_decorating-1']],  // Cookie & Gingerbread Decoration
+  ['5fcdc956-2162-45c2-a279-6e531247c461', ['xmas-60']],  // Wild Festive Season (Safari Park) – świąteczna wioska na zewnątrz
+  ['e4066a6b-1890-43cd-ab05-ff42f802d224', ['xmas-60']],  // Festive Village at Dubai Safari Park – wioska na zewnątrz
+  ['29266187-33d7-435e-8def-32dd9f634b9b', ['santa-61']],  // Santa Arrives on the Beach – Mikołaj
+  ['b18e4ccf-6a75-4dd5-ae8c-203f28de43d2', ['santa-61']],  // Letter to Santa at Yas Mall – Mikołaj w środku
+  ['cd579123-869d-4cad-9173-8d929755860c', ['lm_creek-1']],  // Photowalk Al Jaddaf – nad Creekiem, nie kino
+  ['d2d676db-6619-4510-b1bf-d5c70960da89', ['horseriding-1']],  // Winter Equestrian Camp – jazda konna
+  ['ef86b45f-4b64-451e-a85a-edb019eb770f', ['kids_indoor-1']],  // Winter Camp at Reem Mall (Orange Wheels)
+  // tester A 13.12: klub książki → książki i kawa (nie mężczyźni w galerii); wyścigi aut na Autodromie → tor (nie bolid F1 nocą); recital oud/kanun → oud (nie skrzypce); obóz golfowy dzieci → golf_kids (nie basen z kulkami); kolacja z sake → kuchnia azjatycka
+  ['11fd37a8-a629-4966-8721-a7c896a20795', ['books-2']],  // Al-Bat'a (The Slow) – Milan Kundera, klub książki
+  ['31c5d1f4-3949-4f6f-b5a2-43200110cfae', ['lm_p_autodrome-2']],  // NGK Spark Plugs Race Weekends (Dubai Autodrome)
+  ['411b389c-ec2a-43ca-82e8-fc121068898b', ['arabic-2']],  // Emirati Recital Series (oud, kanun)
+  ['4316b4a9-accb-4f50-9824-30179851b95c', ['golf_kids-50']],  // CH3 Winter Camp – golf dla dzieci 5–8 (The Els Club)
+  ['0f6fb766-1a9e-4604-8532-41697c206fcc', ['dinner-11']],  // Sake Cellar Dinner (BOCA)
+  // tester B 13.12: filmy w Reel/VOX (tytuł bez słowa film/screening) dostawały rzeźbę w galerii; garncarstwo – ceramikę; klub książki – książki; festiwal w Waterfront Market – halę targu
+  ['6d0c10fb-0848-4637-ae27-ac5524f9c7d3', ['cinema_indoor-1']],  // Dune: Part Three
+  ['bdd8b29f-5f88-458f-8751-9502aa48879b', ['cinema_indoor-1']],  // Avengers: Doomsday
+  ['fbcc943e-7d3b-4dd2-a2a5-defcc620fcfb', ['cinema_indoor-1']],  // Home Alone (Big Screen Re-release)
+  ['d613d980-f403-44a7-b72b-a684bb12c1ec', ['cinema_indoor-1']],  // Dune: Part Three Premiere
+  ['79020d42-1bba-476a-a3a2-e0a474e67a52', ['cinema_indoor-1']],  // Marcel le Père Noël et le Petit Livreur de Pizzas
+  ['b3279b16-2801-4429-8fbc-922a4a0c5fef', ['workshop-50']],  // Coil Method Pottery Workshop
+  ['f6d88a9e-21e3-4768-aab5-3bfee051f20d', ['books-2']],  // Read, Reflect, Repeat
+  ['f222dea8-171a-4cb5-a415-e22a7dcf4020', ['lm_p_waterfront_market-1']],  // The Festive Season
+  ['78b81524-8a51-4a9c-b11b-f27d8939184e', ['paintball-90']],  // Action Park Dubai – paintball, łucznictwo (nie trawnik w parku)
+  // 12.12.2026 przegląd czekających wydarzeń: zdjęcia dopasowane ręcznie (pula sport/biegi nie pasowała)
+  ['2099c049-c9a3-4fc7-8e8d-99e2ce0a5632', ['cycling-60']],  // Al Salam Championship – Amateur Men (kolarstwo)
+  ['def28199-e2a8-49a7-b6e7-c22d2743612e', ['cycling-2']],  // Al Salam Championship – Elite Men (kolarstwo)
+  ['31c5d1f4-3949-4f6f-b5a2-43200110cfae', ['motorsport-1']],  // NGK Race Weekends – Dubai Autodrome
+  ['95fc3b10-4979-43f2-9fce-d9196186f7bb', ['showjumping-1']],  // FBMA Ladies National Show – skoki
+  ['e8ca65d1-fff9-4351-9363-622bdf3878fb', ['showjumping-1']],  // Al Forsan National Show – skoki
+  ['2a505ecc-8f27-46c9-9d6a-90858449a5e4', ['cinema_indoor-2']],  // Reel Cinemas 24h maraton filmowy – kino, nie bieg
+  ['7355ff06-508d-430f-8e0d-b64f0e403767', ['culture-2']],  // Roudhah Al Mazrouei – wystawa w galerii, nie wycieczka
+  ['0bb28ef5-6950-48ae-9d26-7d80d597481b', ['kids_art-80']],  // Storytelling & Art Making (Manarat) – warsztat plastyczny, nie teatr
+  ['304abfe8-8135-41b3-928d-87d676b69efb', ['dj-41']],  // Tom Higham – DJ przy basenie, nie koncert
+  // tester A 12.12.2026: ogólna pula sport (stadion piłkarski sport-1, kort tenisowy sport-3, piłka 5-osobowa sport-51) przy wyścigach rowerowych, rajdzie pustynnym, bootcampie, smoczych łodziach
+  ['339325c9-8bd3-4d05-94d5-042ab0e71726', ['mtb-1']],  // 11th Al Salam Championship – Desert Race (MTB, Al Qudra) – nie stadion
+  ['c7a392fa-a501-47e7-b0d4-7b40f87dfb90', ['cycling-60']],  // Al Salam Championship – Women's Race (kolarstwo) – kolarka na czele, nie tenisistka
+  ['86c192f2-e168-49db-87d1-90b035957d6b', ['desert-31']],  // Rahal Desert Crossing (Western Region) – wydmy, nie stadion
+  ['583b9917-73a9-4495-aab3-3d64ae48f0da', ['fitness-1']],  // Bootcamp by Lions Sports (Corniche Family Park) – trening grupowy, nie mecz piłki
+  ['e3c1de73-0ab7-4bc1-80dd-1415ecdb8853', ['rowing-1']],  // Dragon Boat Race (DIMC, Jebel Ali Beach) – wioślarze, nie mecz piłki
+  ['07a2b408-68c5-4343-9411-f0698c0a726d', ['active-80']],  // Rock Skills Introduction (Fujairah Adventures) – wspinaczka, nie gitarzysta metalowy
+  ['09bfc6b6-90ce-4512-b45c-009eaee649b6', ['trail_mountain-1']],  // Hiking Skills (Fujairah Adventures) – szlak górski, nie warsztat przy stole
+  ['c04bf2d2-e001-4220-92f9-c8af46615d9f', ['carshow-80']],  // The Collectors Hub at DSF Auto Season (pokaz aut) – nie scena EDM z fajerwerkami
+  ['ef8dcbd3-8cc0-4429-ba7b-8cfb685b6693', ['shelter-80']],  // Christmas Paws & Play (RAK Animal Welfare Centre) – psy ze schroniska, nie scena teatru
+  ['13411461-a172-4f3b-94d8-6e2c41f0b340', ['orchestra-80']],  // Trees – Sam Green x UAE National Orchestra (NYUAD) – orkiestra, nie pusty dziedziniec kampusu
   ['b8bc818c-2943-4314-8909-31498792ef8e', ['festivals-1']],  // Winter Garden by Marjan (rodzinny ogród zimowy) – nie scena EDM z laserami (tester B 10.12)
   // tester A 10.12: wycieczki do Abu Zabi z odbiorem w Dubaju (miasto karty Dubaj – reguła rodzaju odrzuca zdjęcie z Abu Zabi)
   ['a7154d06-ef1e-48b4-8172-1a32e47c3444', ['lm_grand_mosque-14']],  // From Dubai: Full Day Abu Dhabi City Tour – nie górska droga
@@ -2245,6 +2334,106 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ef33b71f-7642-4045-b430-62a1e7685c3a', ['community-1']],  // Mahjong Sessions at Ranches Restaurant – znajomi przy grze stołowej z kawą (zdjęcia mahjonga bez twarzy dziecka nie ma także na Unsplash)
   ['7921bbcc-fa71-4f5a-aeac-b8fa2233f0b5', ['comiccon-1']],  // Fairouz Ai Meet & Greet, Animenia Abu Dhabi – konwent z cosplayem (nie nocny koncert)
   ['d673c1fb-2d9f-4bb7-a1cf-06aec4504eda', ['park_workout-1']],  // Strength & Core Free Workout Session, Al Tawar Park – trening siłowy na trawie w parku (Unsplash)
+  // 11.12.2026 kontrola 11:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – zdjęcia obejrzane
+  ['2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3', ['sushi_board-1']],  // Festive Sushi Saturday (Emirates Golf Club) – deska z sushi nigiri, bez widoku morza (klub w głębi lądu; Unsplash)
+  ['6236280d-b9c0-4efc-b557-dc76a3de3853', ['powerboat-1']],  // Dubai GP Race Weekend (XCAT, Nessnass Beach) – wyścigowe katamarany motorowe przy brzegu
+  ['961bc536-fb05-48a9-8578-f3bb96e82992', ['korean_bbq-1']],  // Christmas Eve Unlimited Samgyupsal at Yuraku – koreański grill z boczkiem i przystawkami (Unsplash)
+  ['fc5bb7e9-90b7-4530-9179-41ab9d19f5c7', ['fun_run_park-60']],  // Race Village and Race Bag Collection (maraton w Abu Zabi, Bainuna Park) – biegacze przy bramie startowej w parku, bez panoramy Dubaju
+  ['c649faf4-dc2f-417d-b516-645328c21e4c', ['japanese_lunch-1']],  // Yuraku Lunch Special (japońska restauracja, Asiana Hotel) – japoński zestaw obiadowy (Unsplash)
+  ['f71f93aa-ca9f-4912-93be-8320f6d2518e', ['wings-1']],  // Wingsday Wednesday (Wingers) – skrzydełka z sosem (Unsplash)
+  ['25358f2a-e039-4b1a-8621-bd3f664ce2b5', ['off-25358f2a']],  // Happy Holiday Camp 2026 – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8', ['off-3a5decff']],  // Flames of Christmas – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['5c40426a-57d2-4b33-bf19-b30d9775541f', ['off-5c40426a']],  // Roots of the Union Winter Camp – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['69498408-7b33-47e7-944b-3499ab6dc6fb', ['off-69498408']],  // Valentine's Day at Taier Al Monal – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['a65c75ba-577a-46a7-be93-e0c751c25988', ['off-a65c75ba']],  // Mafia Game Night – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['d5411d8b-d6ee-49ba-a8b5-8e812418322e', ['off-d5411d8b']],  // Ice Skating Winter Camp – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['ed81afd1-f7be-4107-9acd-15a824ed5b43', ['off-ed81afd1']],  // Al Ain FC vs Hatta FC – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314', ['off-ee4faa61']],  // Dimanche au Port – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['f45c9e91-5b9c-4e31-93df-f30da3d08123', ['off-f45c9e91']],  // BDP Chalet Sunday Raclette – zdjęcie GPT 11.12 (przyspieszenie przed premierą)
+  ['00567a8f-04ad-40ba-936e-14f571f3f64e', ['trampoline-1']],  // Flipped Park Ras Al Khaimah – nowe miejsce z Google 12.12
+  ['8eded69a-5eec-4176-a217-a3dc2e695a10', ['kids_indoor-51']],  // Flipped Abu Dhabi – nowe miejsce z Google 12.12
+  ['9437b695-b01a-43da-be3b-5a9a12ab022c', ['trampoline-1']],  // Flipped Park Sharjah – nowe miejsce z Google 12.12
+  ['124b25b0-e172-4689-9779-00c80d527839', ['kids_indoor-51']],  // Trampo Al Ain – nowe miejsce z Google 12.12
+  ['ca8059f4-82bc-41ba-a739-1dd2bd3413f3', ['trampoline-1']],  // Jump Boxx – nowe miejsce z Google 12.12
+  ['ee98484f-e1fa-4751-acd9-b95f574f758b', ['kids_indoor-51']],  // Sky Zone Ibn Battuta – nowe miejsce z Google 12.12
+  ['500ae51f-a795-40c6-91f8-d6cae6cddead', ['trampoline-1']],  // Street Maniax – nowe miejsce z Google 12.12
+  ['036f58ed-3cad-4f77-b7f1-5dff427511ef', ['softplay-90']],  // Kidz Factory Al Jimi Mall – nowe miejsce z Google 12.12
+  ['4e8f498b-400b-4b83-8914-0f3740c6b97b', ['softplay-91']],  // Kidz Factory Al Hamra Mall – nowe miejsce z Google 12.12
+  ['0cfc3b3e-7a60-46aa-9f38-f28879eecc00', ['softplay-90']],  // Cheeky Lolo – nowe miejsce z Google 12.12
+  ['87349bef-8a01-45a2-abf1-c23be547ef49', ['kids_indoor-50']],  // Cheeky Monkeys Al Ain – nowe miejsce z Google 12.12
+  ['a72edf47-a221-42b5-bbec-52d403c124a8', ['softplay-90']],  // Cheeky Monkeys RAK – nowe miejsce z Google 12.12
+  ['14dd7ccf-8334-4672-b6ae-1c202ffc0134', ['softplay-91']],  // Funix Entertainment – nowe miejsce z Google 12.12
+  ['1ad01516-28ed-4925-8569-024267eaad40', ['softplay-90']],  // Sprinkles Play – nowe miejsce z Google 12.12
+  ['17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6', ['kids_indoor-50']],  // Leo & Loona Dubai – nowe miejsce z Google 12.12
+  ['4ee068b4-f40f-4abd-82a2-8b2150cc23ca', ['softplay-90']],  // Kids HQ – nowe miejsce z Google 12.12
+  ['f60d18e2-b1ae-443d-a044-79ae4fa203ad', ['softplay-91']],  // Oktopus Park – nowe miejsce z Google 12.12
+  ['9e758143-e7f6-4826-833c-31ba70b0e2e2', ['softplay-90']],  // Happynest Playhouse – nowe miejsce z Google 12.12
+  ['fcc206c1-36ea-4691-922e-f7c7295b7437', ['kids_indoor-50']],  // Wheeplay – nowe miejsce z Google 12.12
+  ['e060af36-cdd7-4736-a62f-a1cf0235d92d', ['softplay-90']],  // Fabyland Sharjah Central – nowe miejsce z Google 12.12
+  ['d968699c-a0a8-48a3-a1e5-3f3369eec873', ['softplay-91']],  // Kids Nation Makani Zakher – nowe miejsce z Google 12.12
+  ['2db1bc9b-874f-4e0a-a7fa-f64544a06b73', ['softplay-90']],  // Orange Hub WTC Mall – nowe miejsce z Google 12.12
+  ['d0f21470-33a3-4b69-b0de-1ff1df865f54', ['kids_indoor-50']],  // Orange Hub UAQ – nowe miejsce z Google 12.12
+  ['2d7a451c-ee64-4d9f-98b2-5d35b7016f4c', ['arcade-90']],  // Magic Planet City Centre Sharjah – nowe miejsce z Google 12.12
+  ['c66cf6fd-4904-43fe-8663-ad059b22b591', ['arcade-91']],  // Sci Fi Land Al Ain – nowe miejsce z Google 12.12
+  ['8b836892-5543-4fbb-a97a-98dc899ac7c1', ['arcade-92']],  // Battleworld Al Ain – nowe miejsce z Google 12.12
+  ['a92b6d56-4adc-4727-98cb-d663474eb393', ['arcade-93']],  // Rush Racing eSports – nowe miejsce z Google 12.12
+  ['250c06a7-ca9b-41bd-9408-14d33564288b', ['arcade-90']],  // Hello Park – nowe miejsce z Google 12.12
+  ['6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8', ['arcade-91']],  // Tridom Indoor Theme Park – nowe miejsce z Google 12.12
+  ['cefda1a8-e854-4c59-a703-5f7cb814d7d8', ['arcade-92']],  // Adventureland Sharjah – nowe miejsce z Google 12.12
+  ['03b754fe-35d4-44bb-a69f-59555e7fca66', ['escape-90']],  // LockOut Escape Room Abu Dhabi – nowe miejsce z Google 12.12
+  ['07a042db-62ab-4027-9100-5348dffb0f43', ['escape-91']],  // Quest Escape Rooms – nowe miejsce z Google 12.12
+  ['3fae33f1-bb60-4e6d-8d4a-56e1f560521b', ['escape-92']],  // NoWayOut Escape Rooms – nowe miejsce z Google 12.12
+  ['73d17e98-e6ae-49b9-8b7a-8cc845e320c0', ['escape-93']],  // Phobia Escape Games Dubai – nowe miejsce z Google 12.12
+  ['bead590d-98c5-45e4-bbdb-62d0a5b1aac2', ['escape-90']],  // Findout Escape Rooms – nowe miejsce z Google 12.12
+  ['e24df8df-cea2-4b76-a925-f050ef0bedf4', ['escape-91']],  // Escape Hunt Dubai – nowe miejsce z Google 12.12
+  ['eff637c7-41dc-43b1-b26f-b47e39fbdc42', ['escape-92']],  // Escapology Sharjah – nowe miejsce z Google 12.12
+  ['5f8a93a2-e318-4584-ae55-83abaf6526e9', ['escape-93']],  // Prison Island Abu Dhabi – nowe miejsce z Google 12.12
+  ['90610ecf-6323-4759-a374-674d70ea5a32', ['escape-90']],  // Prison Island Sharjah – nowe miejsce z Google 12.12
+  ['1fde6a8d-490e-4817-a54f-18fbe6fe9591', ['horror-90']],  // Horror Rooms by NoWayOut – nowe miejsce z Google 12.12
+  ['a13edbd7-b203-45a0-ab36-83d0cc32a86f', ['horror-91']],  // Fear Factory Abu Dhabi – nowe miejsce z Google 12.12
+  ['472012cd-8f69-4328-9df2-be5311ebc0a6', ['bowling-90']],  // Switch Bowling – nowe miejsce z Google 12.12
+  ['6ba4ea87-85bf-4cad-b18d-cf2a26013195', ['bowling-91']],  // Tiger Strikes Megaplex – nowe miejsce z Google 12.12
+  ['794dbdc3-2d86-40ee-ba78-4fed50cd8d65', ['bowling-92']],  // Dubai Bowling Centre – nowe miejsce z Google 12.12
+  ['c65947bc-1927-4587-8dec-563199dd6a38', ['bowling-93']],  // Dubai International Bowling Centre – nowe miejsce z Google 12.12
+  ['b68cc5c1-1e00-4781-bccd-1da2802850d3', ['bowling-90']],  // Lane 88 – nowe miejsce z Google 12.12
+  ['9967112a-fa50-4267-aa32-d1ce0c0a7d33', ['bowling-91']],  // Khalifa International Bowling Centre – nowe miejsce z Google 12.12
+  ['8ead27c7-57f8-420c-a1f3-42caa9e23add', ['bowling-92']],  // Strikers Bowling – nowe miejsce z Google 12.12
+  ['f689bf1e-e392-402f-bbf0-3229381faf2c', ['bowling-93']],  // Palma Bowling Club – nowe miejsce z Google 12.12
+  ['7fbfff22-77f0-4634-8edf-c15f8483b531', ['bowling-90']],  // District 73 – nowe miejsce z Google 12.12
+  ['446cf725-6933-4dc9-a332-3628f62fa3b1', ['climbing-90']],  // Boulder Zone – nowe miejsce z Google 12.12
+  ['98b59410-440c-44e9-9c3b-576364e93a78', ['climbing-91']],  // GoClimb Dubai – nowe miejsce z Google 12.12
+  ['e16f6935-43aa-4087-b242-3c4665d97b21', ['climbing-92']],  // Total Ninja Interactive – nowe miejsce z Google 12.12
+  ['e3eca934-9908-485c-b09c-f6a8794b2eb4', ['climbing-93']],  // Adrenark Adventure – nowe miejsce z Google 12.12
+  ['2ff7bac1-3d7e-4500-8230-cb05a0fcba1e', ['karting-90']],  // Karting Town – nowe miejsce z Google 12.12
+  ['9e3abf16-635b-440c-89cf-a8c105feb51c', ['karting_indoor-1']],  // BattleKart Dubai – nowe miejsce z Google 12.12
+  ['f6914ccf-2e2a-4e99-8ccd-62c850b04496', ['motorsport-2']],  // Emirates Motorplex – tor wyścigowy (karting-91 ma napisy na kasku)
+  ['0087c915-48d0-4649-a044-e5fe2a3a523f', ['paintball-90']],  // Sharjah Paintball Park – nowe miejsce z Google 12.12
+  ['47032c64-6b28-4e5c-a369-dab7af6a2c4a', ['paintball-90']],  // Al Forsan (paintball-91 ma logo na przeszkodzie) International Sports Resort – nowe miejsce z Google 12.12
+  ['ed3a789b-2bb5-486a-a207-916e328f6592', ['golf-50']],  // Sharjah Golf and Shooting Club – nowe miejsce z Google 12.12
+  ['7f9e5b7c-43d4-46a8-aea5-1d1d92f21096', ['waterpark-90']],  // Ajman Water Park – nowe miejsce z Google 12.12
+  ['01135ccb-5dda-4c3b-b63f-edb23fc5b4eb', ['watersports-2']],  // Extreme Water Sports Fujairah – nowe miejsce z Google 12.12
+  ['1f6a31e9-919a-457c-88e8-548fa8b56e42', ['watersports-1']],  // UAQ Marine Club – nowe miejsce z Google 12.12
+  ['e9164037-54df-4ad0-a1a2-5d0ab7741b53', ['watersports-2']],  // Fujairah International Marine Club – nowe miejsce z Google 12.12
+  ['78f67ea4-3b5b-4266-9d45-68005f4ad1a1', ['diving-90']],  // Barracuda Diving Center – nowe miejsce z Google 12.12
+  ['14faf6bf-3a5d-4a50-9bf9-ac001dd179fd', ['lm_p_wadi_shawka-1']],  // Wadi Naqab Trail – nowe miejsce z Google 12.12
+  ['49673f79-ee80-4385-8ea2-61ee1c31ecc3', ['trail_mountain-1']],  // Seven Summit Hiking Trail – nowe miejsce z Google 12.12
+  ['d06853b3-918c-4ea4-b244-a910f98e1322', ['lm_p_wadi_shawka-1']],  // Hidden Oasis Wadi Shehah – nowe miejsce z Google 12.12
+  ['140d60b8-0dcd-4e18-83cf-0616bf273cd1', ['watersports-1']],  // Adventure Sports RAK – nowe miejsce z Google 12.12
+  ['399ca660-8212-4945-8d2e-ded124ecb20a', ['petting-80']],  // UAE Pygmy Zoo – nowe miejsce z Google 12.12
+  ['4d3b37d3-ac89-4ad0-87ba-cca16e193ba6', ['petting-80']],  // Ras Al Khaimah Zoo – nowe miejsce z Google 12.12
+  ['37578abc-41cb-47f2-b5d3-6c310d0d7901', ['tactical-1']],  // UAE SWAT Challenge – zespół taktyczny pokonuje ścianę (Unsplash), bez twarzy i logo
+  ['a173db98-98fd-459f-ab20-ab0208f8221c', ['rally-81']],  // Toyota Freestyle Car Show Championship, Liwa – samochód na wydmach o zachodzie (pokazy wieczorne)
+  ['ffb2129b-f61c-4224-91c1-caf353821a91', ['lm_yas_marina_circuit-1']],  // Marina Hop 2027, Yas Marina – widok Yas Marina z hotelem nad mariną (strona nie podaje formatu wydarzenia)
+  ['a237fb4f-27f4-4b75-b6dd-4f973118c4aa', ['music-2']],  // Poorangalude Pooram 2026, Meydan – duża plenerowa scena festiwalowa o zmierzchu (festiwal kultury Kerali pod gołym niebem)
+  // 14.12 kontrola 03:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – obejrzane na arkuszach
+  ['1eecc209-8703-40f3-881a-f3ddbf5bc924', ['brunch-51']],  // Mama's Boxing Day Brunch (Mama Shelter, Business Bay) – znajomi przy stole w restauracji, bez morza
+  ['a7a9c498-4041-4e70-a96c-c332940af079', ['bjj-1']],  // ACBJJ 24 in Dubai – walka jiu-jitsu w kimonach na macie (Unsplash)
+  ['b2f0745b-220d-433e-9634-9e2efcc7c886', ['taekwondo-1']],  // Fujairah Open Taekwondo Championship – walka taekwondo w ochraniaczach (Unsplash)
+  ['c181726c-11ee-4207-bad3-e8dbd5233273', ['green_run-60']],  // ADNOC Al Ain Half Marathon – biegacze na drodze wśród palm, bez morza i panoramy Dubaju
+  ['f788ced7-c51f-46f7-8388-d62db1fe4362', ['saluki-1']],  // Arabian Saluki Championship – charty saluki w biegu na pustyni
+  ['0fc54a16-6261-409b-b3de-25b1bced7d19', ['bowling-1']],  // Sunday Bowling and Happy Hour (Brass Monkey) – kule przy torze do kręgli (Unsplash)
+  ['122d9553-c13f-43ce-8697-41cc4696bc48', ['running-50']],  // Speed Interval Session (Zabeel Park, 19:30) – wieczorny bieg w mieście; po poprawce miasta na Dubaj karta została bez zdjęcia
+  ['c72326a7-0d21-493e-8490-75f593fe5480', ['fitness-2']],  // HYBRDX (Kite Beach) – trening siłowy na plaży nad morzem zamiast ringu bokserskiego
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [

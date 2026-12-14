@@ -1,0 +1,12 @@
+{
+ "note": "13.12.2026: Khaleej Al Arabi Park le\u017cy przy Officers Club (Al Maqta), nie w Al Bateen \u2013 pinezka by\u0142a dobra",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "337743c6-df51-46e7-90b4-0defd9dbd2f8",
+   "set": {
+    "area": "Khor Al Maqta"
+   }
+  }
+ ]
+}

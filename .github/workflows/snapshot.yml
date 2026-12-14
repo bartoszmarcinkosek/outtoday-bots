@@ -1,0 +1,45 @@
+name: Snapshot (plik z danymi dla apki na CDN)
+# 13.12.2026 (Bartosz „Jasne”): apka czyta gotowy plik z CDN jsDelivr zamiast bazy – transfer bazy nie rośnie z liczbą
+# użytkowników. Plik = to samo, co widzi klucz publiczny apki (tylko zatwierdzone karty). Gałąź „data” ma zawsze jeden commit
+# (force push), więc historia repozytorium nie rośnie. Gdy plik się nie odświeży, apka po 36 godz. sama wraca do bazy.
+on:
+  schedule:
+    - cron: "7 * * * *"   # co godzinę (zapas, gdy coś nie wywoła po zmianie)
+  workflow_run:
+    workflows: ["Manual add", "QA after bots (rule 26.11.2026)", "QA pending (sprawdź i zatwierdź czekające)", "Events bot",
+                "Instagram (official accounts -> pending events)", "Photo AI check (nowe karty)", "Quality daily (linki, duplikaty, daty, pinezki, źródła)"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: snapshot
+  cancel-in-progress: false
+jobs:
+  snap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+        working-directory: app
+      - name: Plik z danymi
+        working-directory: app
+        run: npx tsx --require ./scripts/jpg-hook.cjs scripts/snapshot.ts /tmp/snapshot.json
+      - name: Gałąź „data” (jeden commit) + odświeżenie CDN
+        run: |
+          mkdir /tmp/data && cd /tmp/data
+          git init -q -b data
+          cp /tmp/snapshot.json .
+          echo "Plik generowany automatycznie (workflow Snapshot). Nie edytować." > README.md
+          git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
+          git add . && git commit -qm "snapshot $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
+          sleep 5
+          curl -s -m 30 "https://purge.jsdelivr.net/gh/${{ github.repository }}@data/snapshot.json" | head -c 300; echo
+          curl -s -m 30 -o /dev/null -w "CDN|status %{http_code} | %{size_download} B\n" "https://cdn.jsdelivr.net/gh/${{ github.repository }}@data/snapshot.json"

@@ -1,0 +1,128 @@
+{
+ "note": "Tester A 14.12.2026: 140 kart (nowe z 12–13.12, wydarzenia w najbliższych 7 dniach) + odznaki miejsc",
+ "update_event_ids": [
+  {
+   "id": "3ebd04ae-2a76-4403-8de7-70ef6fb39cf2",
+   "set": {
+    "venue": "Reem Mall, Al Wahda Mall & Al Raha Mall"
+   }
+  },
+  {
+   "id": "dcba6311-e3bc-4150-9d40-bf8d81b72bb6",
+   "set": {
+    "title": "Winter Family Adventure at SeaWorld Yas Island"
+   }
+  },
+  {
+   "id": "fe4af716-770a-48f3-a357-86ba4177e3e8",
+   "set": {
+    "venue": "Tong Thai, JW Marriott Marquis Hotel Dubai",
+    "description": "New Year's Eve dinner at Tong Thai, the Thai restaurant at JW Marriott Marquis Hotel Dubai, with a minimum spend of AED 300 per person."
+   }
+  },
+  {
+   "id": "527b06db-8493-4efd-963d-017338cf345b",
+   "set": {
+    "description": "New Year's Eve dinner at McGettigan's Souk Madinat Jumeirah with free-flowing drinks packages and live entertainment to ring in 2027."
+   }
+  },
+  {
+   "id": "3d185dfe-2e30-4872-828e-5b9079aa63ad",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "7b0a5185-37c0-43ac-9d7b-8a8c2fd7b690",
+   "set": {
+    "venue": "JazzBar, Radisson Blu Hotel & Resort Abu Dhabi Corniche"
+   }
+  },
+  {
+   "id": "e4066a6b-1890-43cd-ab05-ff42f802d224",
+   "set": {
+    "description": "A festive village at Dubai Safari Park from 19 to 27 December, with seasonal activities for families alongside the park visit."
+   }
+  },
+  {
+   "id": "15256381-9af8-4bca-9e60-85410880ab42",
+   "set": {
+    "description": "New Year's Eve celebration at Fi'lia, the Italian restaurant at SLS Dubai, running to midnight with front-row views of the Burj Khalifa fireworks."
+   }
+  },
+  {
+   "id": "65822157-3cf6-4b09-bad7-1b1c049cc4bd",
+   "set": {
+    "description": "Free nightly fireworks over Festival Bay at Dubai Festival City Mall at 9pm, from 4 to 23 December."
+   }
+  },
+  {
+   "id": "6e6c18a5-9386-47bd-baf9-1ac3a075fe27",
+   "set": {
+    "description": "Christmas Eve dinner at DoubleTree by Hilton Marjan Island in Ras Al Khaimah, from 7pm to 10:30pm, AED 329 per person."
+   }
+  },
+  {
+   "id": "57ed706a-fc3e-4e36-a6d6-c2e20819d15d",
+   "set": {
+    "start_date": "2026-12-11",
+    "end_date": "2027-01-02",
+    "venue": "Moreeb Dune, Liwa",
+    "description": "LIWA International Festival at Moreeb Dune in Liwa, with desert motorsport, dune challenges and family experiences, from 11 December 2026 to 2 January 2027."
+   }
+  },
+  {
+   "id": "6e378fcf-fd01-46fc-8ecd-611f09b4ce1c",
+   "set": {
+    "description": "KidZania's Winter Village at The Dubai Mall (7 December – 10 January): hands-on festive workshops for kids such as gift wrapping, spice blending, festive mail sorting and card making for the Magic Wish Tree."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "3b219727-1d26-4da5-9401-e22fc0f65213",
+  "52da2b3b-30d8-433d-abaf-b2a6e0579edc",
+  "ced0c99f-c98c-4fd0-9c97-a9dd6fe86529",
+  "6b4ab9ae-a522-4583-b1fb-6309a5ce406b",
+  "ae41b4d5-41e0-40c6-befb-15b6a5fd89f0",
+  "be82ae2c-4ea5-4aa6-966d-fce6bae23784",
+  "182706e7-77f4-4713-a0f6-8a4925ab841a",
+  "08a74549-127a-40fd-8bdc-d6169f2beafe",
+  "727ecd4e-fa00-4d35-a7db-64eda012697c",
+  "7041d794-8af2-4533-883d-b62d0205b06e",
+  "33b0540c-0f6c-4e28-bad9-706c0805d597"
+ ],
+ "update_place_ids": [
+  {
+   "id": "4e889f7f-0696-4e5e-be73-39e69e3667e9",
+   "set": {
+    "area": "Al Dhaid Road, Sharjah"
+   }
+  },
+  {
+   "id": "7829d0f6-3e63-4bdd-bee7-e5492702fa67",
+   "set": {
+    "area": "Al Majaz, Sharjah"
+   }
+  },
+  {
+   "id": "176fbcad-aada-4a54-8cea-ecba6ca3e7b8",
+   "set": {
+    "area": "Al Jurf, Ajman"
+   }
+  }
+ ],
+ "checked_place_ids": [
+  {
+   "id": "4e889f7f-0696-4e5e-be73-39e69e3667e9",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "7829d0f6-3e63-4bdd-bee7-e5492702fa67",
+   "date": "2026-12-14"
+  },
+  {
+   "id": "176fbcad-aada-4a54-8cea-ecba6ca3e7b8",
+   "date": "2026-12-14"
+  }
+ ]
+}

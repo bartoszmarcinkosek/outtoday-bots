@@ -1,0 +1,240 @@
+{
+ "note": "Tester A 13.12.2026 (połowa a): 140 kart – 60 miejsc bez odznaki (obszary ze stron lokali, Verified tam, gdzie strona lokalu potwierdza miejsce; Checked dla parków miejskich bez własnej strony – OSM + pinezka w promieniu 1 km), poprawki tytułów i miejsc wydarzeń.",
+ "update_event_ids": [
+  {
+   "id": "1c01f5fc-ee5c-44ed-b7dc-f5bbc8b5c766",
+   "set": {
+    "venue": "Bassam Freiha Art Foundation, Saadiyat Cultural District"
+   }
+  },
+  {
+   "id": "223c3602-9b47-4448-af68-10d79ffe8049",
+   "set": {
+    "title": "23rd Sharjah Arabic Poetry Festival"
+   }
+  },
+  {
+   "id": "23ec71ee-174b-41cb-8796-1453b2b1f699",
+   "set": {
+    "title": "21st Sharjah Nabati Poetry Festival"
+   }
+  },
+  {
+   "id": "0f9bcfa7-6845-46eb-be78-d555eda60eda",
+   "set": {
+    "title": "Proposal – Arabic Stand-Up Comedy by Abdulla Sbieh"
+   }
+  },
+  {
+   "id": "3f3e2c8b-7203-46e9-ba95-a5e58682ffb5",
+   "set": {
+    "title": "The Laughter Factory – January Comedy Nights"
+   }
+  },
+  {
+   "id": "59b56405-9dc2-4be8-b397-44f8fd7806cc",
+   "set": {
+    "venue": "Al Barsha Pond Park, Al Barsha"
+   }
+  },
+  {
+   "id": "2a505ecc-8f27-46c9-9d6a-90858449a5e4",
+   "set": {
+    "category": "culture"
+   }
+  },
+  {
+   "id": "31c5d1f4-3949-4f6f-b5a2-43200110cfae",
+   "set": {
+    "venue": "Dubai Autodrome, Motor City"
+   }
+  },
+  {
+   "id": "4373c1f9-b24f-47bf-9650-cdbf282760e2",
+   "set": {
+    "venue": "Dubai Design District (d3)"
+   }
+  },
+  {
+   "id": "3fe55c6f-1514-4418-b945-5f6779c94bdb",
+   "set": {
+    "title": "Dunes Warrior – Christmas Celebration & Meditation"
+   }
+  },
+  {
+   "id": "2b185c60-b28e-49c1-86ae-bb2c33db93b4",
+   "set": {
+    "title": "Guided Trip into Wadi Wurayah"
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "888d0ba6-5a0e-4034-92ac-fb12b9b673d1",
+   "set": {
+    "city": "Sharjah",
+    "area": "Al Hamriyah, Sharjah"
+   }
+  },
+  {
+   "id": "7c9334b0-992c-4624-b2f3-13818e184249",
+   "set": {
+    "area": "Al Danah, next to Lake Park"
+   }
+  },
+  {
+   "id": "9967112a-fa50-4267-aa32-d1ce0c0a7d33",
+   "set": {
+    "area": "Zayed Sports City"
+   }
+  },
+  {
+   "id": "250c06a7-ca9b-41bd-9408-14d33564288b",
+   "set": {
+    "area": "Dubai Festival City Mall"
+   }
+  },
+  {
+   "id": "17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6",
+   "set": {
+    "area": "Dubai Festival City Mall"
+   }
+  },
+  {
+   "id": "0f77e92b-9d77-4535-800f-94829d109a40",
+   "set": {
+    "area": "Dubai Festival City Mall"
+   }
+  },
+  {
+   "id": "5f8a93a2-e318-4584-ae55-83abaf6526e9",
+   "set": {
+    "area": "Abu Dhabi Mall, Tourist Club Area"
+   }
+  },
+  {
+   "id": "8eded69a-5eec-4176-a217-a3dc2e695a10",
+   "set": {
+    "area": "Deerfields Mall, Al Bahya"
+   }
+  },
+  {
+   "id": "1ad01516-28ed-4925-8569-024267eaad40",
+   "set": {
+    "area": "Al Murad Mall, Al Nuaimiya"
+   }
+  },
+  {
+   "id": "98b59410-440c-44e9-9c3b-576364e93a78",
+   "set": {
+    "area": "Junction Mall, Dubai Investments Park 1"
+   }
+  },
+  {
+   "id": "500ae51f-a795-40c6-91f8-d6cae6cddead",
+   "set": {
+    "area": "Al Quoz Industrial Area 3"
+   }
+  },
+  {
+   "id": "4ee068b4-f40f-4abd-82a2-8b2150cc23ca",
+   "set": {
+    "area": "Umm Suqeim Street, Al Barsha 2"
+   }
+  },
+  {
+   "id": "1fde6a8d-490e-4817-a54f-18fbe6fe9591",
+   "set": {
+    "area": "Indigo Sky, Sheikh Zayed Road (Umm Al Sheif)"
+   }
+  },
+  {
+   "id": "3fae33f1-bb60-4e6d-8d4a-56e1f560521b",
+   "set": {
+    "area": "HDS Business Centre, Cluster M, JLT"
+   }
+  },
+  {
+   "id": "73d17e98-e6ae-49b9-8b7a-8cc845e320c0",
+   "set": {
+    "area": "X1 Tower and Red Diamond, JLT"
+   }
+  },
+  {
+   "id": "472012cd-8f69-4328-9df2-be5311ebc0a6",
+   "set": {
+    "area": "Ibn Battuta Mall"
+   }
+  },
+  {
+   "id": "24b91ad6-73e4-43af-bc71-1a010081312c",
+   "set": {
+    "area": "Saadiyat Island"
+   }
+  },
+  {
+   "id": "2ff7bac1-3d7e-4500-8230-cb05a0fcba1e",
+   "set": {
+    "area": "Sharjah Golf & Shooting Club, near Sharjah Airport"
+   }
+  },
+  {
+   "id": "1f6a31e9-919a-457c-88e8-548fa8b56e42",
+   "set": {
+    "area": "Corniche Road, Umm Al Quwain"
+   }
+  },
+  {
+   "id": "07a042db-62ab-4027-9100-5348dffb0f43",
+   "set": {
+    "city": "Dubai",
+    "area": "City of Arabia, Dubailand"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "250c06a7-ca9b-41bd-9408-14d33564288b",
+  "17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6",
+  "0f77e92b-9d77-4535-800f-94829d109a40",
+  "5352d472-2228-4715-9d1b-a7b78f7cbbfe",
+  "7299424b-dbab-43fd-917a-ed3c45a013d1",
+  "5f8a93a2-e318-4584-ae55-83abaf6526e9",
+  "8eded69a-5eec-4176-a217-a3dc2e695a10",
+  "1ad01516-28ed-4925-8569-024267eaad40",
+  "98b59410-440c-44e9-9c3b-576364e93a78",
+  "500ae51f-a795-40c6-91f8-d6cae6cddead",
+  "4ee068b4-f40f-4abd-82a2-8b2150cc23ca",
+  "1fde6a8d-490e-4817-a54f-18fbe6fe9591",
+  "3fae33f1-bb60-4e6d-8d4a-56e1f560521b",
+  "73d17e98-e6ae-49b9-8b7a-8cc845e320c0",
+  "472012cd-8f69-4328-9df2-be5311ebc0a6",
+  "24b91ad6-73e4-43af-bc71-1a010081312c",
+  "98386ae5-2d7d-46c7-b0c3-6b33dbab0341",
+  "2ff7bac1-3d7e-4500-8230-cb05a0fcba1e",
+  "1f6a31e9-919a-457c-88e8-548fa8b56e42",
+  "9967112a-fa50-4267-aa32-d1ce0c0a7d33"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "8e7affb2-94a9-4505-b3d7-f517cb238cb7",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "7c9334b0-992c-4624-b2f3-13818e184249",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "8babf6d0-e4f5-436a-85fd-8c7442c65466",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "97317016-37e9-4510-993a-b380c5dad163",
+   "date": "2026-12-13"
+  }
+ ],
+ "fix_ids": []
+}

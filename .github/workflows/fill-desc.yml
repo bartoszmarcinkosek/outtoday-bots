@@ -26,6 +26,10 @@ on:
         description: "Najwyżej tyle kart (ok. 0,004 USD za kartę)"
         type: string
         default: "150"
+      ids_file:
+        description: "Plik z listą id kart (także pending), np. audit/desc-pending-2026-12-12.json"
+        type: string
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -48,6 +52,7 @@ jobs:
           FROM: ${{ github.event.inputs.from || '2026-11-27' }}
           MINLEN: ${{ github.event.inputs.minlen || '40' }}
           LIMIT: ${{ github.event.inputs.limit || '150' }}
+          IDS_FILE: ${{ github.event.inputs.ids_file }}
       - if: (github.event_name == 'schedule' || inputs.nightly)
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -57,9 +62,12 @@ jobs:
           MINLEN: "40"
         run: |
           touch audit/desc_tried.txt
-          FROM=$(TZ=Asia/Dubai date +%F) TABLE=events LIMIT=10 python bot/fill_desc.py || true
-          TABLE=deals LIMIT=5 python bot/fill_desc.py || true
-          TABLE=places LIMIT=5 python bot/fill_desc.py || true
+          # Bartosz 11.12.2026: 40 wydarzeń i 15 ofert na noc – na stałe („tak” 19:19).
+          # Progi jak w raporcie jakości i bramce apki (src/gate.ts): wydarzenia i miejsca 60 znaków, oferty 30.
+          EV=40; DL=15
+          FROM=$(TZ=Asia/Dubai date +%F) TABLE=events LIMIT=$EV MINLEN=60 python bot/fill_desc.py || true
+          TABLE=deals LIMIT=$DL MINLEN=30 python bot/fill_desc.py || true
+          TABLE=places LIMIT=5 MINLEN=60 python bot/fill_desc.py || true
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
           git add audit/desc_tried.txt
           git diff --cached --quiet || git commit -qm "Opisy nocne: lista sprawdzonych kart"

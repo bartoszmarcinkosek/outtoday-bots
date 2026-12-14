@@ -61,7 +61,9 @@ def main() -> int:
             gaps = [g for g, f in (("start_time", "start_time"), ("venue", "venue"), ("price", "price_text")) if not row.get(f)]
             if row.get("is_free"):
                 gaps = [g for g in gaps if g != "price"]
-            st = "approved" if e.get("status") == "approved" else "pending"
+            # 12.12.2026 (Bartosz: „taka zasada jest nie od dziś”): nowa karta z pliku ZAWSZE wchodzi ukryta (pending),
+            # także gdy plik mówi "approved". Do apki wypuszcza ją dopiero approve_*_ids – po obejrzeniu zdjęcia i otwarciu linku.
+            st = "pending"
             if st == "approved":
                 row["verified_at"] = now
             row.update({"status": st, "bot_key": key, "gaps": gaps, "last_seen_at": now,
@@ -77,7 +79,7 @@ def main() -> int:
             row = {k: d[k] for k in ("title", "details", "venue", "area", "city", "days_of_week", "start_time", "end_time",
                                      "price_text", "valid_until", "official_url", "deal_type", "ladies_only", "kid_friendly",
                                      "pet_friendly") if k in d and d[k] not in (None, "")}
-            row.update({"status": "approved" if d.get("status") == "approved" else "pending",
+            row.update({"status": "pending",  # 12.12.2026: zawsze ukryte do sprawdzenia zdjęcia i linku (approve_deal_ids)
                         "source_name": d.get("source_name") or "Zrzut ekranu"})
             db.insert("deals", row)
             added += 1
@@ -87,8 +89,8 @@ def main() -> int:
                 skipped += 1
                 continue
             row = {k: pl[k] for k in ("name", "description", "category", "area", "city", "hours_text", "price_text",
-                                      "is_free", "official_url", "kid_friendly", "is_indoor") if k in pl and pl[k] not in (None, "")}
-            row.update({"status": "approved" if pl.get("status") == "approved" else "pending",
+                                      "is_free", "official_url", "kid_friendly", "is_indoor", "lat", "lng") if k in pl and pl[k] not in (None, "")}
+            row.update({"status": "pending",  # 12.12.2026: zawsze ukryte do sprawdzenia zdjęcia i linku (approve_place_ids)
                         "source_name": pl.get("source_name") or "Zrzut ekranu"})
             db.insert("places", row)
             added += 1
@@ -163,6 +165,14 @@ def main() -> int:
                     if row["status"] == "pending":
                         db.update(tbl, {"id": pid}, {"status": "approved"})
                         print(f"✓ {tbl} zatwierdzone: {row[nm]}")
+        # "restore_place_ids" / "restore_event_ids" (12.12.2026): przywraca pozycje ukryte tymczasowo przez "rejected"
+        # (np. nowe miejsca ukryte do czasu dobrania zdjęć). Działa tylko na status rejected → approved.
+        for tbl, key, nm in (("places", "restore_place_ids", "name"), ("events", "restore_event_ids", "title")):
+            for pid in data.get(key, []):
+                for row in db.get(tbl, {"select": f"id,{nm},status", "id": f"eq.{pid}"}):
+                    if row["status"] in ("rejected", "pending"):
+                        db.update(tbl, {"id": pid}, {"status": "approved"})
+                        print(f"✓ {tbl} przywrócone: {row[nm]}")
         # "approve_deal_ids": ["uuid" lub {"id": ..., "set": {...}}] – zatwierdza oczekujące oferty (opcjonalnie z poprawką).
         for r in data.get("approve_deal_ids", []):
             did, fix = (r, {}) if isinstance(r, str) else (r["id"], r.get("set") or {})

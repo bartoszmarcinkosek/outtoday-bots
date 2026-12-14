@@ -1,0 +1,95 @@
+{
+ "note": "Tester B 14.12.2026: 140 kart (najdawniej oglądane) – tytuły ucięte, opisy z podpisu IG, programy świąteczne galerii",
+ "update_event_ids": [
+  {
+   "id": "77c54b00-f6e4-4069-8ef5-f2eda0d8a04d",
+   "set": {
+    "title": "Christmas Lunch at Darzelli, Mövenpick Resort Marjan Island"
+   }
+  },
+  {
+   "id": "5563fc78-2a8a-4f8b-bfec-e0e9d24b4dbf",
+   "set": {
+    "title": "Christmas Dinner at Saffar Kitchen Collective, InterContinental Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "set": {
+    "title": "ABBA Reunion – A Christmas Special"
+   }
+  },
+  {
+   "id": "7a77f99e-705c-4473-a855-369ce6aead31",
+   "set": {
+    "venue": "Al Habtoor Polo Resort (29 Jan) & Marriott Hotel Dubai Production City (30 Jan)"
+   }
+  },
+  {
+   "id": "9288db4a-b2c6-446d-b19c-cd8dbd21ee92",
+   "set": {
+    "venue": "Yas Marina Circuit, Yas Island"
+   }
+  },
+  {
+   "id": "f0221636-4b64-44eb-a9aa-297101cc1a82",
+   "set": {
+    "venue": "Al Qarayen 5 Park"
+   }
+  },
+  {
+   "id": "3f8eaedb-3aab-4075-a7c5-0194f2fc0f65",
+   "set": {
+    "description": "Christmas Eve buffet dinner at Mina's Kitchen, The Westin Dubai Mina Seyahi, from 7pm to 11pm, with price tiers by drinks package and a separate rate for children aged 6 to 12."
+   }
+  },
+  {
+   "id": "51919f00-7e5e-4f85-9169-cd4f14c922df",
+   "set": {
+    "description": "Bubbalicious Boxing Day brunch at Mina's Kitchen, The Westin Dubai Mina Seyahi, from 1pm to 4pm, with drinks packages from soft to Champagne and a children's rate."
+   }
+  },
+  {
+   "id": "9aacb98e-1857-4841-9f8d-164a24b5ace4",
+   "set": {
+    "description": "Christmas Day dinner at Cargo on Pier 7 in Dubai Marina, 8pm to 11pm, with a festive menu, free-flowing drinks, live DJ sets, Christmas crackers and marina views."
+   }
+  },
+  {
+   "id": "fcdfc898-dedb-4217-ab9f-3357d416208b",
+   "set": {
+    "description": "Christmas Day dinner at Fi'lia, the Italian restaurant at SLS Dubai, with festive Italian dishes, running to midnight."
+   }
+  },
+  {
+   "id": "af78a142-5c5d-4ced-9c4c-5771b2e4c1cc",
+   "set": {
+    "description": "Christmas Day brunch at Tapasake, the poolside Japanese restaurant at One&Only One Za'abeel, 12:30pm to 4pm, with soft, house and Champagne packages from AED 525."
+   }
+  },
+  {
+   "id": "ee83a333-c7b5-46fc-8ecf-56b88637da1e",
+   "set": {
+    "description": "American-style Boxing Day brunch at CLAW BBQ, Hilton Dubai Palm Jumeirah, with BBQ favourites and sharing platters; soft, house and premium drinks packages from AED 199."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "adb1593c-fedf-4b2a-8386-6976fc55e656",
+  "c5f9ab70-7c19-4d2b-a284-6203eae52c44",
+  "e71896ac-5455-44d5-8e42-90dafd51eeec",
+  "fe17bae0-9f14-4d8a-91dd-e9ebc942f3c1",
+  "57ed706a-fc3e-4e36-a6d6-c2e20819d15d"
+ ],
+ "update_place_ids": [
+  {
+   "id": "5bd63aea-eae8-495b-b144-5db837e3cc29",
+   "set": {
+    "area": "Al Ain city centre"
+   }
+  }
+ ],
+ "reject_places": [
+  "1bcf1a25-26dd-45a2-9509-dc0188ae1e5b"
+ ]
+}

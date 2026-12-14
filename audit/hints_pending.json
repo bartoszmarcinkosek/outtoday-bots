@@ -47,5 +47,52 @@
   "source_name": "sevenrooms.com",
   "note": "wskazówka z konta z okazjami; dowód ze strony: Paradiso Brunch: Boxing Day Edition AED550 per person Bottomless house drinks & a 3 course set menu | 4.12: strona pokazuje 'Starting from AED350', bez godziny – nie zatwierdzono",
   "price_text": "AED550 per person"
+ },
+ {
+  "title": "Christmas Day Brunch at Manava at Manava & The World Eatery",
+  "category": "food",
+  "start_date": "2026-12-25",
+  "city": "Dubai",
+  "venue": "Manava, Sofitel Dubai The Palm",
+  "official_url": "https://giftvouchers.sofiteldubaithepalm.com/collections/daycation",
+  "kid_friendly": true,
+  "is_free": false,
+  "description": "A festive family buffet with holiday dishes and carving stations, plus a dedicated children's corner. Live entertainment and a celebratory atmosphere set the scene at this Palm Jumeirah resort restaurant.",
+  "status": "pending",
+  "source_name": "giftvouchers.sofiteldubaithepalm.com",
+  "note": "wskazówka z konta z okazjami; dowód ze strony: Christmas Day Brunch Manava 25 DECEMBER 2026 ... AED 165 for children aged 6–11 years",
+  "price_text": "AED 165 for children aged 6–11 years"
+ },
+ {
+  "title": "Cavo Presents New Year's Eve 2026: The Ultimate Countdown Experience",
+  "category": "concert",
+  "start_date": "2026-12-31",
+  "city": "Dubai",
+  "venue": "Cavo, Ramee Dream Hotel (6th Floor, Downtown Business Bay, Dubai)",
+  "official_url": "https://dubai.platinumlist.net/event-tickets/nye-cavo",
+  "kid_friendly": false,
+  "is_free": false,
+  "description": "Cavo's New Year's Eve party on the 6th floor of Ramee Dream Hotel brings Vessbroz's Persian house sound, mixed with global electronic house and Middle Eastern-inspired music, with supporting DJs Bazz Key, Qtee Rue, Taina and Hellfox. Guests can countdown to 2027 with skyline views, a luxury party atmosphere, and dancing until sunrise. Party wear and business casual are expected, and table bookings are recommended.",
+  "status": "pending",
+  "source_name": "dubai.platinumlist.net",
+  "note": "wskazówka z konta z okazjami; dowód ze strony: Thu 31 Dec Doors:22:00 Start:22:00 Cavo From: 150 AED",
+  "end_date": "2027-01-01",
+  "start_time": "22:00",
+  "end_time": "04:00",
+  "price_text": "From 150 AED (tiers listed: 150 AED, 200 AED with 2 house drinks, 300 AED with 3 house drinks, 500 AED with 5 house drinks)"
+ },
+ {
+  "title": "Ye Live in Abu Dhabi with Yas Island Hotel Stay at Zayed Sports City Stadium",
+  "category": "concert",
+  "start_date": "2027-01-02",
+  "city": "Dubai",
+  "venue": "Zayed Sports City Stadium, Abu Dhabi (Yas Island hotel package)",
+  "official_url": "https://www.yasisland.com/en/packages-and-offers/kanye-west-concert-abu-dhabi",
+  "kid_friendly": false,
+  "is_free": false,
+  "description": "Ye performs a one-night stadium show with a 360-degree stage, immersive visuals, lasers and fireworks. The package pairs a stay at a participating Yas Island or Yas Neighbour hotel with Golden Circle Standing or Category 4 concert tickets. Guests under 12 are not admitted, and ages 12 to 15 must sit in seated areas with an adult aged 21 or over.",
+  "status": "pending",
+  "source_name": "yasisland.com",
+  "note": "wskazówka z konta z okazjami; dowód ze strony: This offer is valid to purchase from 8th Dec 2026 to 28th Dec 2026 and is subject to availability"
  }
 ]

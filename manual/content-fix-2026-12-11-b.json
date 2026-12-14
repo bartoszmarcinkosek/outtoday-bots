@@ -1,0 +1,12 @@
+{
+ "note": "11.12 11:07 (część D): Sharmoofers live – strona rejestracji Visit Dubai: koncert o 21:00 (wejście od 19:30).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "abc93290-78c4-4e2f-a671-09e48df7c035",
+   "set": {
+    "start_time": "21:00"
+   }
+  }
+ ]
+}

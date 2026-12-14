@@ -50,7 +50,14 @@ AR_DATE = re.compile(r"يناير|فبراير|مارس|أبريل|ابريل|م
 # (~0,003–0,004 USD za obrazek, ok. 0,40 USD na noc).
 PSTATS: dict = {}  # konto -> [przeczytane plakaty, nowe pozycje z plakatów] – statystyka opłacalności (Bartosz 4.12)
 POSTER_STATS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "ig_poster_stats.csv")
-MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "120"))
+VENUE_STOP = {"dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "al", "khaimah", "fujairah", "uae", "the", "hotel", "resort", "beach",
+              "restaurant", "bar", "lounge", "club", "and", "by", "at", "spa", "island", "mall", "city", "official", "ae", "dxb", "auh"}
+MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "200"))  # 11.12.2026 (Bartosz „tak, masz to włączyć”): 120 → 200
+# 11.12.2026: hotele wrzucają cały świąteczny program jako karuzelę (10–15 zdjęć) z opisem „Discover our festive calendar”.
+# Gdy opis wygląda na program, czytamy do CAROUSEL_MAX zdjęć karuzeli (wcześniej tylko pierwsze), nawet jeśli opis ma datę.
+CAROUSEL_MAX = int(os.environ.get("IG_CAROUSEL_MAX", "8"))
+CAL_HINT = re.compile(r"calendar|programme|program\b|schedule|line-?up|festive|what'?s on|happenings|season|agenda|"
+                      r"swipe|events? (this|for|at)|برنامج|جدول|فعاليات", re.I)
 POSTER_PROMPT = ("Transcribe ALL text visible on this Instagram image exactly as written, line by line (titles, dates, times, "
                  "venue, prices, phone numbers). For every Arabic line, write the Arabic text and then an English translation "
                  "in square brackets, keeping numbers and dates exact. Do not add anything that is not on the image. "
@@ -68,6 +75,13 @@ def poster_url(p: dict) -> str | None:
             if ch.get("media_type") == "IMAGE" and ch.get("media_url"):
                 return ch["media_url"]
     return None
+
+
+def carousel_urls(p: dict, n: int) -> list:
+    if p.get("media_type") != "CAROUSEL_ALBUM":
+        return []
+    return [ch["media_url"] for ch in ((p.get("children") or {}).get("data") or [])
+            if ch.get("media_type") == "IMAGE" and ch.get("media_url")][:n]
 
 
 def read_poster(client, url: str, usage: dict) -> str:
@@ -111,27 +125,52 @@ def ig_user_id(tok: str) -> str:
 
 
 _waited: dict = {}
+_usage = {"calls": 0, "max": 0}
+
+
+def _pace(resp) -> None:
+    """14.12.2026: tempo według nagłówka X-App-Usage (procent limitu aplikacji: liczba zapytań, czas CPU, czas łączny).
+    Zamiast uderzać w limit i czekać po 20 min (2 noce przerwane po 350 min), bot zwalnia, zanim limit się skończy."""
+    try:
+        u = json.loads(resp.headers.get("x-app-usage") or "{}")
+    except ValueError:
+        u = {}
+    m = max([int(v) for v in u.values() if isinstance(v, (int, float))] or [0])
+    _usage["calls"] += 1
+    _usage["max"] = m
+    if _usage["calls"] % 25 == 0:
+        print(f"[limit Instagrama] zużycie {u} po {_usage['calls']} zapytaniach", flush=True)
+    if m >= 90:
+        time.sleep(300)
+    elif m >= 75:
+        time.sleep(60)
+    elif m >= 50:
+        time.sleep(12)
 
 
 def recent_posts(tok: str, ig: str, username: str) -> tuple[dict | None, str]:
     fields = (f"business_discovery.username({username})"
               f"{{username,name,followers_count,media.limit({POSTS_PER_ACCOUNT}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}")
-    for attempt in range(3):
-        try:
-            r = requests.get(f"{G}/{ig}", params={"fields": fields, "access_token": tok}, timeout=40).json()
-            break
-        except requests.RequestException as e:
-            time.sleep(5 * (attempt + 1))
-            r = {"error": {"message": str(e)}}
-    if "error" in r:
+    for tries in range(4):
+        r = {"error": {"message": "brak odpowiedzi"}}
+        for attempt in range(3):
+            try:
+                resp = requests.get(f"{G}/{ig}", params={"fields": fields, "access_token": tok}, timeout=40)
+                _pace(resp)
+                r = resp.json()
+                break
+            except (requests.RequestException, ValueError) as e:
+                time.sleep(5 * (attempt + 1))
+                r = {"error": {"message": str(e)}}
+        if "error" not in r:
+            return r.get("business_discovery"), ""
         msg = r["error"].get("message", "błąd")
-        if "request limit" in msg and not _waited.get(username):
-            _waited[username] = True
-            print(f"[limit Instagrama] czekam 20 min przy @{username}", flush=True)
-            time.sleep(20 * 60)
-            return recent_posts(tok, ig, username)
-        return None, msg[:160]
-    return r.get("business_discovery"), ""
+        if "request limit" not in msg:
+            return None, msg[:160]
+        # limit mimo tempa: krótsze, powtarzane czekanie (10 min, do 3 razy), zamiast jednego 20-min i pominięcia konta
+        print(f"[limit Instagrama] czekam 10 min przy @{username} (próba {tries + 1})", flush=True)
+        time.sleep(600)
+    return None, msg[:160]
 
 
 def main() -> int:
@@ -140,6 +179,7 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--redo", action="store_true", help="przeczytaj ponownie posty z ostatnich 30 dni")
     ap.add_argument("--only", default="", help="tylko te konta (po przecinku)")
+    ap.add_argument("--active", type=int, default=0, help="tylko N najaktywniejszych kont (przebieg w południe)")
     a = ap.parse_args()
     tok = os.environ["IG_ACCESS_TOKEN"].strip()
     accounts = json.load(open(os.path.join(os.path.dirname(__file__), "..", "sources", "instagram.json")))["accounts"]
@@ -186,6 +226,22 @@ def main() -> int:
         if asleep:
             print(f"[konta uśpione] pomijam dziś {len(asleep)} kont (czytane w poniedziałki): {', '.join(asleep[:40])}{' …' if len(asleep) > 40 else ''}")
             accounts = [x for x in accounts if x["username"] not in set(asleep)]
+    # 13.12.2026 (Bartosz „Tak”): przebieg w południe czyta tylko N najaktywniejszych kont – dwa pełne przebiegi dziennie
+    # (913 kont) przekraczały limit zapytań Instagrama (przebieg 13.12 przerwany po 350 min; ig-time bez limitu).
+    # Najaktywniejsze = najświeższe wydarzenie/oferta z konta, potem najświeższy post. Pełny przebieg zostaje w nocy.
+    if a.active and not a.only:
+        def act_key(x):
+            u = x["username"].lower()
+            return ((last_yield or {}).get(u, ""), (state.get(u) or {}).get("last_post", ""))
+        accounts = sorted(accounts, key=act_key, reverse=True)[: a.active]
+        print(f"[najaktywniejsze] czytam {len(accounts)} kont")
+    # 14.12.2026: nocny pełny przebieg (913 kont) dwie noce z rzędu przerwany po 350 min – limit Instagrama to ok. 200
+    # zapytań na godzinę. Noc czyta połowę kont (na zmianę: parzyste/nieparzyste dni), każde konto co 2 dni;
+    # 150 najaktywniejszych i tak czyta przebieg w południe. IG_HALF=0 wyłącza podział.
+    elif not a.only and os.environ.get("IG_HALF", "1") != "0":
+        day = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().toordinal() % 2
+        accounts = [x for x in accounts if int(hashlib.md5(x["username"].lower().encode()).hexdigest(), 16) % 2 == day]
+        print(f"[połowa nocna] czytam {len(accounts)} kont (część {day})")
     accounts = accounts[: max(a.limit, 1000)]   # 25.11.2026: kont jest ponad 500 – codzienne zadanie podaje limit 500, a czytać trzeba wszystkie (koszt AI rośnie tylko z nowymi postami)
 
     import anthropic
@@ -195,7 +251,7 @@ def main() -> int:
     db = R.DB(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"].strip())
     today = R.today_uae()
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
-    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
+    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key,venue,official_url", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
                                  "limit": "5000"})
     seen = {p["url"] for p in db.get("bot_pages", {"select": "url", "url": "like.https://www.instagram.com/*", "limit": "20000"})}
     if a.redo:
@@ -236,7 +292,22 @@ def main() -> int:
             seen.add(url)
             poster_used = False
             _pst = PSTATS.setdefault(u, [0, 0])
-            if not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
+            slides = carousel_urls(p, CAROUSEL_MAX) if CAL_HINT.search(cap) else []
+            carousel_used = False
+            if len(slides) > 1 and usage.get("posters", 0) < MAX_POSTERS:
+                parts = []
+                for i, img in enumerate(slides, 1):
+                    if usage.get("posters", 0) >= MAX_POSTERS:
+                        break
+                    t = read_poster(client, img, usage)
+                    _pst[0] += 1
+                    if t:
+                        parts.append(f"Slide {i}:\n{t}")
+                if parts:
+                    poster_used = carousel_used = True
+                    print(f"   [karuzela] @{u} {url}: {len(parts)} z {len(slides)} zdjęć przeczytane")
+                    cap = (cap + "\n\nText on the post's images (carousel, each slide may be a separate event):\n" + "\n\n".join(parts)).strip()
+            elif not (DATE_HINT.search(cap) or AR_DATE.search(cap)) and not RECUR.search(cap) and usage.get("posters", 0) < MAX_POSTERS:
                 img = poster_url(p)
                 ptxt = read_poster(client, img, usage) if img else ""
                 if img:
@@ -248,7 +319,8 @@ def main() -> int:
             if len(cap) < 40:
                 continue
             text = f"Instagram post by @{u} ({name}), posted on {posted.isoformat()}.\n\n{cap}"
-            is_offer = bool(OFFER_HINT.search(cap)) and (bool(RECUR.search(cap)) or not DATE_HINT.search(cap))
+            # karuzela z programem = lista wydarzeń z datami, nie stała oferta (11.12.2026)
+            is_offer = not carousel_used and bool(OFFER_HINT.search(cap)) and (bool(RECUR.search(cap)) or not DATE_HINT.search(cap))
             if is_offer:
                 page_norm = R.norm(text)
                 venue_name = acc.get("venue") or name
@@ -301,7 +373,16 @@ def main() -> int:
                 sd = item["start_date"].isoformat()
                 # 1.12.2026 (Bartosz: „OK”): post oficjalnego konta podaje INNĄ datę/godzinę niż karta tego samego wydarzenia →
                 # zgłoszenie do sprawdzenia (audit/content_issues_ig.txt, czyta kontrola 03:07). Bot niczego sam nie zmienia.
-                same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"])]
+                # 12.12.2026 (nocna kontrola: jeden post @nourarjaan dopasowany do 25 kolacji wigilijnych w innych hotelach): porównujemy
+                # tylko z kartą tego samego miejsca – wspólne słowo nazwy miejsca/konta albo link karty do tego konta. Przy >2 kartach – pomijamy.
+                vw = set(R._tokens(" ".join([item.get("venue") or "", src.get("default_venue") or "", src.get("name") or "", u]))) - VENUE_STOP
+                def same_place(e):
+                    if f"instagram.com/{u.lower()}" in (e.get("official_url") or "").lower():
+                        return True
+                    return bool(vw & (set(R._tokens(e.get("venue") or "")) - VENUE_STOP))
+                same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"]) and same_place(e)]
+                if len(same) > 2:
+                    same = []
                 st = str(item.get("start_time") or "")[:5]
                 for e in same:
                     et = str(e.get("start_time") or "")[:5]

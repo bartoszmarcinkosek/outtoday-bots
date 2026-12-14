@@ -1,0 +1,26 @@
+{
+ "note": "12.12.2026: przegl\u0105d czekaj\u0105cych \u2013 3 karty odrzucone (Oman, poker, brak szczeg\u00f3\u0142\u00f3w)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "38043302-e0dc-4bf4-937f-cf857a21b58c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbe2e3f6-bee1-43c8-ab23-00914ce99209",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7075cdc1-e705-4758-8626-879e308f612b",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

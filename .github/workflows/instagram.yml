@@ -1,4 +1,5 @@
 name: Instagram (official accounts -> pending events)
+run-name: "${{ github.workflow }}${{ inputs.dry_run == true && ' (próba)' || '' }}"
 
 on:
   # CODZIENNIE od 29.11.2026 (decyzja właściciela: „Insta od dziś”, jakość najważniejsza), ~0,11 USD/uruchomienie
@@ -21,6 +22,10 @@ on:
         default: false
       only:
         description: "Tylko te konta (po przecinku)"
+        type: string
+        default: ""
+      active:
+        description: "Tylko N najaktywniejszych kont (przebieg w południe: 150; pusto = wszystkie)"
         type: string
         default: ""
 
@@ -60,6 +65,11 @@ jobs:
           if [ "$IN_DRY" = "true" ]; then ARGS+=(--dry-run); fi
           if [ "$IN_REDO" = "true" ]; then ARGS+=(--redo); fi
           if [ -n "$IN_ONLY" ]; then ARGS+=(--only "$IN_ONLY"); fi
+          # 13.12.2026: przebieg dzienny (start 06–14 UTC = 10–18 Dubaj, zadanie „Instagram w południe”) sam czyta tylko
+          # 150 najaktywniejszych kont; nocny (Cloudflare 00:17 Dubaj) czyta wszystkie. Ręcznie: pole „active”.
+          ACT="${{ inputs.active }}"; H=$(date -u +%H)
+          if [ -z "$ACT" ] && [ -z "$IN_ONLY" ] && [ "$IN_DRY" != "true" ] && [ "$H" -ge 6 ] && [ "$H" -le 14 ]; then ACT=150; fi
+          if [ -n "$ACT" ]; then ARGS+=(--active "$ACT"); fi
           python bot/instagram.py "${ARGS[@]}"
       - name: Zapis stanu kont (konta uśpione)
         if: ${{ always() && inputs.dry_run != true }}

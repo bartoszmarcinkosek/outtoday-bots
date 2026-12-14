@@ -1,0 +1,4 @@
+{"note": "Tester B 12.12.2026 – poprawka po QA: Trellis Hospital community run 3 to ta sama impreza co 'Community Run at The Ripe Market' 10.01.2027 (c0a60172) – odrzucona; Indoor Padel Game – tytuł jak w poprzednich terminach cyklu (cotygodniowa gra).",
+ "update_event_ids": [{"id": "0c9e72d9-2d13-4391-ac82-e8da4a5a9dd3", "set": {"title": "Indoor Padel Game at Nad Al Hammar Park"}}],
+ "reject_event_ids": ["7b2c3e3b-fc69-44f6-83b8-a8370249e416"],
+ "update_deal_ids": [], "reject_deal_ids": [], "update_place_ids": [], "reject_places": [], "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []}

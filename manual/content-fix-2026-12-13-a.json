@@ -1,0 +1,330 @@
+{
+ "note": "13.12 03:07 kontrola treści: A (zgłoszenia botów sprawdzone na stronach organizatorów/sprzedawców biletów), B (duplikaty), D (godziny). Zdjęte: odwołany meetup Alysworlds (strona: This event was canceled), 11 duplikatów z quality_report + drugi wpis Juno w Bâoli.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "bf5ef5ed-ab0f-44db-9259-a073ff2ac37b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0f9bcfa7-6845-46eb-be78-d555eda60eda",
+   "set": {
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-24",
+    "start_time": "21:30",
+    "venue": "Emirates Theatre"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4316b4a9-accb-4f50-9824-30179851b95c",
+   "set": {
+    "end_date": "2026-12-30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "466a01f8-bad4-43bb-b176-b63a2a352a56",
+   "set": {
+    "end_date": "2027-01-01"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6da8340d-feab-4fd2-8ee5-d101b7311398",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "edf5dabc-4fa9-4a11-aadc-ed5b18b8cf45",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8604215-14ea-4e67-b8e0-c5c89932f971",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1bff828-ec84-4677-903d-dd146ee6e37e",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3f4c4b7-596f-492c-a15c-12244b9133cf",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a606a7a-7072-41d5-9d2b-5c9f18deb0e4",
+   "set": {
+    "description": "A festive poolside celebration on Christmas Day at Al Maya Island & Resort, with food, drinks and an island setting. Children below 6 dine free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f57ebfb8-fe79-4df1-a270-66d4350da8c1",
+   "set": {
+    "price_text": "Free entry; evening concerts ticketed separately",
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "46f0d2ee-0daa-451b-a5ea-6fe9ccdedfe3",
+   "set": {
+    "city": "Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "906da0c4-6e8c-4d63-b36d-0a20d51808a3",
+   "set": {
+    "venue": "Al Heera Beach, Khorfakkan Beach or Al Majaz Waterfront"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6ab53cee-5770-4a28-90ae-2d6912dff2bf",
+   "set": {
+    "official_url": "https://www.theworkshopdubai.com/events-1"
+   }
+  },
+  {
+   "table": "events",
+   "id": "df09441a-4289-4729-a369-647b42a8e8d1",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0",
+   "set": {
+    "start_time": "14:20"
+   }
+  },
+  {
+   "table": "places",
+   "id": "888d0ba6-5a0e-4034-92ac-fb12b9b673d1",
+   "set": {
+    "description": "Restored heritage village in Al Hamriyah, Sharjah, showing traditional coral-stone houses and old neighbourhood life."
+   }
+  },
+  {
+   "table": "places",
+   "id": "66abb49d-fe05-45e5-a392-a3b162b37810",
+   "set": {
+    "hours_text": "Daily 09:00–20:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "46587602-910e-4c3f-b44b-28de4cf4a668",
+   "set": {
+    "hours_text": "Mon–Fri 12:00–02:00; Sat–Sun 10:00–02:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5cd5c02e-8654-4641-8aff-11720ced978e",
+   "set": {
+    "price_text": "Starting AED 44",
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a740b9b1-bc0a-48b2-a367-6d42cc3a2fbe",
+   "set": {
+    "price_text": "From AED 44"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "bd7ee7f1-b427-4d57-9bce-91d700a59c40",
+   "set": {
+    "price_text": "AED 99 per person"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a5867cd8-a3a3-468b-b1a7-d36822d75a04",
+   "set": {
+    "price_text": "AED 300 per person"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6bfc823e-bc97-486a-a503-fee8429f4eda",
+   "set": {
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8df247a9-6372-48eb-b1d3-1499c44b3914",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b413b64-3cee-44d4-aced-8568d23d9261",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7d24d139-855e-48a5-abbe-a41a2ef2ee36",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f1590884-2318-480a-ab0f-74a8fc89305a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf83a129-a051-4b25-951b-9c9db8d24091",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e72aa3b-b3da-4cbe-b5d0-ed0851acd9d9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a21c70bc-c06e-4438-9ab0-99190ec3d836",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e26e8bb7-cc86-472c-970a-c9d91285b8b1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d36c559f-c10b-488e-833e-31e073328507",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ac5e25b0-3b17-4d75-bad0-73530746289c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59c2c474-8d2e-48bd-843f-7f62aae29485",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "17afd182-7e99-490f-80cd-5e63bc4f5ab4",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "5cd5c02e-8654-4641-8aff-11720ced978e",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "a740b9b1-bc0a-48b2-a367-6d42cc3a2fbe",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "bd7ee7f1-b427-4d57-9bce-91d700a59c40",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "a5867cd8-a3a3-468b-b1a7-d36822d75a04",
+   "date": "2026-12-13"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "6da8340d-feab-4fd2-8ee5-d101b7311398",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "edf5dabc-4fa9-4a11-aadc-ed5b18b8cf45",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "e8604215-14ea-4e67-b8e0-c5c89932f971",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "b1bff828-ec84-4677-903d-dd146ee6e37e",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "f3f4c4b7-596f-492c-a15c-12244b9133cf",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "0f9bcfa7-6845-46eb-be78-d555eda60eda",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "df09441a-4289-4729-a369-647b42a8e8d1",
+   "date": "2026-12-13"
+  },
+  {
+   "id": "89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0",
+   "date": "2026-12-13"
+  }
+ ]
+}

@@ -27,6 +27,23 @@ FIELDS = {"places": "places.displayName,places.formattedAddress,places.location,
 for r in db.get("places", {"select": "id,city,name,lat,hours_text,category", "status": "eq.approved", "lat": "not.is.null", "limit": "3000"}):
     if not (r.get("hours_text") or "").strip() and r["city"] in G.CITY and r.get("category") not in ("daytrips",):
         items.append(("places", r["id"], r["city"], r["name"]))
+# 11.12.2026: tryb ręczny – audit/pf_queries.txt („id | tabela | miasto | zapytanie”), 3 wyniki na zapytanie, bez reszty.
+QF = os.path.join(os.path.dirname(__file__), "..", "audit", "pf_queries.txt")
+if os.environ.get("PF_MANUAL") == "1" and os.path.exists(QF):
+    for l in open(QF, encoding="utf-8"):
+        if l.strip() and not l.startswith("#"):
+            i, t, city, q = [x.strip() for x in l.split("|", 3)]
+            c = G.CITY.get(city) or G.CITY["Dubai"]
+            j = requests.post("https://places.googleapis.com/v1/places:searchText", timeout=30,
+                              headers={"X-Goog-Api-Key": KEY, "X-Goog-FieldMask": "places.displayName,places.formattedAddress,places.location,places.businessStatus"},
+                              json={"textQuery": q, "maxResultCount": 3, "regionCode": "AE",
+                                    "locationBias": {"circle": {"center": {"latitude": c[0], "longitude": c[1]}, "radius": 50000}}}).json()
+            for p in (j.get("places") or [])[:3] or [None]:
+                if not p:
+                    print(f"PQ|{i}|{q}|BRAK {json.dumps(j.get('error', ''))[:200]}"); continue
+                print("|".join(["PQ", i, q, p.get("displayName", {}).get("text", ""), p.get("formattedAddress", "").replace("|", "/"),
+                                f"{p['location']['latitude']:.6f}", f"{p['location']['longitude']:.6f}", p.get("businessStatus", "")]))
+    sys.exit(0)
 seen = {}
 n = 0
 errs = 0

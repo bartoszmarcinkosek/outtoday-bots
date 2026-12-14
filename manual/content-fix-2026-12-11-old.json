@@ -1,0 +1,108 @@
+{
+ "note": "11.12.2026: stare przypadki z raportu jakości – 11 pinezek (Google Places, sprawdzone ręcznie; Al Ain Racecourse jak 10.12), Kairuk & Carrom 17:00–22:00 (strona dmt.gov.ae po arabsku), Golden Sands City Getaway zdjęta (strona oferty 404, brak na liście ofert)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "8a7091f2-e76c-4529-9179-98575bed4f2c",
+   "set": {
+    "lat": 25.674762,
+    "lng": 55.926629
+   }
+  },
+  {
+   "table": "places",
+   "id": "5ed3c9ff-c04f-4e42-b1a6-04159bdb1911",
+   "set": {
+    "lat": 25.322514,
+    "lng": 55.376222
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b47256a-798b-4c61-b9c8-d158176abd28",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3e060a2-c1a9-4f51-8d75-924d8dd9047c",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b574965-d286-4251-a151-2fb2d513a9d7",
+   "set": {
+    "lat": 25.090685,
+    "lng": 55.126437
+   }
+  },
+  {
+   "table": "events",
+   "id": "c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f",
+   "set": {
+    "lat": 24.456371,
+    "lng": 54.344279
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c091c11-4b49-4634-8f7b-9b2b5d2463ad",
+   "set": {
+    "lat": 25.878377,
+    "lng": 56.024837
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c0a7119-7cf1-4d63-9637-43f81b254ba6",
+   "set": {
+    "lat": 25.288873,
+    "lng": 56.365427
+   }
+  },
+  {
+   "table": "events",
+   "id": "fda92eab-dfb0-4e41-ba33-4e59c125a60b",
+   "set": {
+    "lat": 24.738473,
+    "lng": 55.789113
+   }
+  },
+  {
+   "table": "places",
+   "id": "af6a20cd-bb08-432f-ae0e-9ade4bc49454",
+   "set": {
+    "lat": 25.267214,
+    "lng": 55.303253
+   }
+  },
+  {
+   "table": "events",
+   "id": "b58401cb-872b-419e-85ae-c60840f918b6",
+   "set": {
+    "lat": 24.238504,
+    "lng": 55.737776
+   }
+  },
+  {
+   "table": "events",
+   "id": "0652d75c-6d59-4400-aa55-309f32f72771",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3993a849-9067-4cec-a279-c30ec09e9ee2",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

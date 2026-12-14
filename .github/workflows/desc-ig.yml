@@ -1,0 +1,25 @@
+name: Opisy z podpisów Instagrama
+# 12.12.2026: karty z linkiem tylko do posta IG dostają opis z podpisu posta (bot/desc_from_ig.py).
+on:
+  workflow_dispatch:
+    inputs:
+      ids_file:
+        required: true
+permissions:
+  contents: read
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python bot/desc_from_ig.py
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IDS_FILE: ${{ inputs.ids_file }}

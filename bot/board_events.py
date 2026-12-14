@@ -37,7 +37,7 @@ TOOL = {"name": "event", "description": "Card for an event in an app about going
     "required": ["keep", "title", "category", "start_date", "venue", "city", "description", "kid_friendly"]}}
 
 
-SELLER = {"dubaiopera.com": "Dubai Opera", "platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster", "feverup": "Fever"}
+SELLER = {"dubaiopera.com": "Dubai Opera", "platinumlist": "Platinumlist", "q-tickets": "Q-Tickets", "district.ae": "District", "ticketmaster": "Ticketmaster", "feverup": "Fever", "eventbrite": "Eventbrite"}
 
 
 def main() -> int:

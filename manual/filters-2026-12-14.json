@@ -1,0 +1,79 @@
+{
+ "note": "Test filtrow 14.12: rodzinne poza Kids; Meetup tylko zapis darmowy",
+ "update_event_ids": [
+  {
+   "id": "0283b0a3-fe72-4af6-b68a-5eaef99d1ba5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "04f104fe-d766-4391-a79d-579aad45f65a",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "171c5cea-6fe7-43f5-95d5-9c569175a5db",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "40060982-fc4a-42ec-ab4e-31860b4d8236",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "515d63df-6645-4881-bb6d-51cc65dda705",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "aa3921c4-70f5-4ad0-854b-4125d33968bb",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "c7049dc0-31aa-4457-8186-9afbba9c29bb",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "d2c10837-25eb-48ea-b629-fb9a5e734667",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "ee8471b4-5573-4943-8343-728543019ec4",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "set": {
+    "price_text": "Free to join on Meetup; venue or activity costs may apply"
+   }
+  },
+  {
+   "id": "da9c9103-5de9-43ed-87f7-02dace96cd6e",
+   "set": {
+    "price_text": "Free to join on Meetup; venue or activity costs may apply"
+   }
+  }
+ ],
+ "update_deal_ids": [],
+ "update_place_ids": []
+}

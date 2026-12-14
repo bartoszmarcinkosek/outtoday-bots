@@ -25,7 +25,15 @@ elif TABLE == "deals":
     ev = [dict(r, start_date="", description=r.get("details")) for r in db.get("deals", {"select": "id,title,venue,city,official_url,details", "status": "eq.approved", "limit": "8000"})]
 else:
     ev = [dict(r, title=r["name"], venue=r["name"], start_date="") for r in db.get("places", {"select": "id,name,city,official_url,description", "status": "eq.approved", "limit": "8000"})]
-short = [e for e in ev if len((e.get("description") or "").strip()) < MINLEN]
+# 12.12.2026 (Bartosz „Rób co trzeba”): IDS_FILE = lista kart czekających (pending), które kontrola zatrzymała za opis
+# (brak, za krótki albo „link in bio”) – opis piszemy od nowa także dla pending; potem QA pending je sprawdza.
+IDS_FILE = os.environ.get("IDS_FILE", "")
+FORCE = set()
+if IDS_FILE:
+    import json as _j
+    FORCE = set(_j.load(open(IDS_FILE)).get(TABLE, []))
+    ev = db.get(TABLE, {"select": "id,title,venue,city,start_date,end_date,official_url,url,description", "id": f"in.({','.join(FORCE)})"}) if FORCE else []
+short = [e for e in ev if e["id"] in FORCE or len((e.get("description") or "").strip()) < MINLEN]
 short.sort(key=lambda e: e.get("start_date") or "")  # najbliższe wydarzenia najpierw (LIMIT obcina resztę)
 # 10.12.2026 (Bartosz „tak”, ok. 2,4 USD/mies.): tryb nocny – TRIED=audit/desc_tried.txt pamięta karty już sprawdzone,
 # żeby co noc nie płacić drugi raz za te same karty bez faktów na stronie; bierze tylko nowe.
@@ -62,7 +70,7 @@ with R.Browser() as br:
         usage["in"] += r.usage.input_tokens; usage["out"] += r.usage.output_tokens
         d = next((b.input for b in r.content if b.type == "tool_use"), {})
         desc = clean_desc((d.get("description") or "").strip())  # bez cen, biletów, godzin i dat; całe zdania
-        old = (e.get("description") or "").strip()
+        old = "" if e["id"] in FORCE else (e.get("description") or "").strip()
         if len(desc) <= len(old) + 15:
             skip += 1; print("L|- nic nowego", e["title"][:50]); continue
         if not d.get("found") or len(desc) < 30 or re.search(r"\b(page|listing|post|website|ticketing)\b", desc, re.I):

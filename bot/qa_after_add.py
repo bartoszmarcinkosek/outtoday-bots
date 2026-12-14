@@ -157,7 +157,7 @@ STATUS = {x["id"]: x["status"] for x in events + deals + places}
 _nd = os.path.join(os.path.dirname(__file__), "..", "audit", "qa_not_dupes.txt")
 NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd) else []) if len(l.split()) >= 2 and not l.startswith("#")}
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
-FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb)\b"
+FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
@@ -266,6 +266,10 @@ for e in {x["id"]: x for x in events}.values():
     # nazwa konta Instagram zamiast nazwy artysty („arodes_ofc Race Weekend”, „mestiza.music”, „Camelphatmusic”) – tester A 29.11.2026
     if re.search(r"(?<![\w.])[a-z][a-z0-9]*[._][a-z0-9._]*[a-z]\b|\b[A-Za-z]{3,}(music|official|ofc)\b", e["title"]) and not re.search(r"\bvol\.|\bst\.|\bno\.|\bft\.|\bfeat\.", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "nazwa konta Instagram w tytule – wpisz nazwę artysty/wydarzenia")
+    # promocja zakupowa centrum handlowego: atrakcja tylko za paragon / wydanie X AED w sklepach (Al Hamra Mall Festive Wonder, Al Jimi Mall Winter Carnival,
+    # Bawadi Mall Winter Village – tester A 12.12.2026) – to kampania sprzedażowa, nie wyjście
+    if re.search(r"\bspend(s|ing)? (aed|dhs?) ?\d+ (or more )?(at|in) (any )?(retail|store|shop|the mall)|shoppers spending|purchase receipt|present (a|your) (purchase )?receipt", e.get("description") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "atrakcja centrum handlowego tylko za zakupy (paragon / wydaj X AED) – kampania sprzedażowa, nie wydarzenie; odrzuć")
     # jedzenie na wynos / produkt, pakiet, godziny otwarcia – to nie wyjście (Turkey Takeaway, Extended Park Hours – tester A 29.11.2026)
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")

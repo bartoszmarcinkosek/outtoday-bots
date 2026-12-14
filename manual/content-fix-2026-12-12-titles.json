@@ -1,0 +1,68 @@
+{
+ "note": "12.12.2026: tytuły z separatorem „|” → „ – ” (kontrola jakości)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "df09441a-4289-4729-a369-647b42a8e8d1",
+   "set": {
+    "title": "Night School 2027 – The Making of Modern Kuwait: Land, Empire and their Afterlives, by Asseel Al-Ragam"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba502743-f762-47e5-8dec-d75c8129ccf3",
+   "set": {
+    "title": "ERAN & CHARMEINE – House Rules"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9389754f-cafe-4d36-803d-5ad722faba3d",
+   "set": {
+    "title": "Wadi Bih - The Lost Village – Beginners 3/10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "07e6f191-2081-42fc-938f-85baf2c486de",
+   "set": {
+    "title": "SLAWN – Made You Look"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7355ff06-508d-430f-8e0d-b64f0e403767",
+   "set": {
+    "title": "Roudhah Al Mazrouei – The Mountain is the Sun's Nest"
+   }
+  },
+  {
+   "table": "events",
+   "id": "db9ff852-9cc6-4bd5-a86f-83f12c106c5f",
+   "set": {
+    "title": "Scents of Nature – A Candle-Making Workshop at Terra"
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b06514-30b5-4747-a3cf-899c42d3bca9",
+   "set": {
+    "title": "Shooq AlShawi – Knowing and Knowing"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "set": {
+    "title": "Dubai Asian Meetup · Make Friends, Feel at Home – Lounge Asia"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fe55c6f-1514-4418-b945-5f6779c94bdb",
+   "set": {
+    "title": "Join Dunes Warrior – Christmas Celebration & Meditation"
+   }
+  }
+ ]
+}

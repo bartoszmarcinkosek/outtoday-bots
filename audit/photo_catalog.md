@@ -833,3 +833,63 @@ lm_yas_marina_circuit-1 | prawdziwe zdjęcie: tor Yas Marina nocą, smugi świat
 mtb-1 | rowerzysta MTB na suchym szlaku wśród akacji, wydmy w tle
 parks-51 | staw w parku z fontanną, rowerki wodne, palmy
 shelter-80 | psy ze schroniska głaskane przez wolontariusza pod zadaszeniem
+active-80 | kobieta wspina się na ściance wspinaczkowej w hali, kolorowe chwyty, uprząż
+attractions-60 | park rozrywki w dzień: kolejka górska z pętlą i diabelski młyn, palmy, rodziny w strojach emirackich
+comiccon-1 | konwent: dwóch cosplayerów w zbrojach sci-fi w hali, scena z ekranami, fani z telefonami
+horse-80 | kobieta i mężczyzna jadą konno po wydmach o zachodzie (przejażdżka konna, nie kabaret)
+lm_p_mamzar-2 | prawdziwe zdjęcie: plaża Al Mamzar z palmami, biały piasek, spokojne morze, dzień
+museums-80 | sala muzeum z gablotami starych map i manuskryptów, zwiedzający w kanadurze i abai
+parks-50 | alejka w zielonym parku z palmami, trawnik, spacerowicze, dzień
+parks-62 | piknik na trawie w parku o zmierzchu: rodziny na kocach, girlandy lampek, palmy
+rock-2 | gitarzysta rockowy (łysy mężczyzna) przy mikrofonie, czerwone światła sceny
+triathlon-80 | kolarze triathlonu na drodze nadmorskiej pod górami (wschodnie wybrzeże / RAK)
+workshop-50 | pracownia ceramiki: kobieta i mężczyźni toczą naczynia na kole garncarskim
+japanese_lunch-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) japoński zestaw obiadowy
+korean_bbq-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) koreański grill z boczkiem i przystawkami
+wings-1 | (zdjęcie zdalne Unsplash, opis z photos.ts) skrzydełka kurczaka z sosem
+arabic-2 | muzyk grający na oudzie na stołku, mikrofon, ciepłe światło sceny, dywan
+concert-52 | trio jazzowe (pianino, kontrabas, saksofon) w przytulnym salonie/barze
+desert-32 | piaszczysta pustynia z akacją i białym oryksem w oddali, dzień
+karting_indoor-1 | gokarty na krytym torze z neonowymi bandami, panorama miasta za oknami
+kids_indoor-50 | kryty plac zabaw: kolorowe zjeżdżalnie i basen z piłeczkami, dziecko
+kids_indoor-51 | park trampolin: dzieci skaczące na trampolinach, ciemna hala z neonami
+lm_p_ferrari_world_abu_dhabi-2 | niebieskie zabytkowe Ferrari na ekspozycji w hali muzeum
+lm_p_jebel_hafit-1 | kamienny grobowiec w kształcie ula u stóp skalistych gór (Jebel Hafit)
+lm_p_nhm_ad-31 | szkielety dinozaurów i wieloryba w hali muzeum historii naturalnej
+lm_p_seaworld_yas_island-2 | pingwin królewski na tle lodowej scenerii (zbliżenie)
+bowling-90 | (zdalne Unsplash) kręgielnia, widok wzdłuż torów
+bowling-91 | (zdalne) kręgielnia z neonami, kule na podajniku
+bowling-92 | (zdalne) kolorowe kule do kręgli na stojaku
+bowling-93 | (zdalne) tor kręgielni z kolorową geometryczną ścianą
+climbing-90 | (zdalne) ścianka wspinaczkowa z kolorowymi chwytami
+climbing-91 | (zdalne) ścianka wspinaczkowa z chwytami i liną, ciepłe światło
+climbing-92 | (zdalne) żółta ścianka z chwytami (zbliżenie)
+climbing-93 | (zdalne) mężczyzna wspina się na kolorowej ściance boulderowej
+arcade-90 | (zdalne) rząd automatów do gier w neonach
+arcade-91 | (zdalne) salon gier z automatami w neonach
+arcade-92 | (zdalne) automaty do koszykówki w neonach
+arcade-93 | (zdalne) automat retro z napisem ARCADE
+softplay-90 | (zdalne) kolorowe zjeżdżalnie nad basenem z piłeczkami
+softplay-91 | (zdalne) dmuchana zjeżdżalnia w centrum handlowym
+softplay-92 | (zdalne) sześciokątny tunel ze świetlnymi ramami i szare kule (instalacja, mało czytelne jako plac zabaw)
+paintball-90 | (zdalne) gracz paintballa w masce za przeszkodą z farbą
+karting-90 | (zdalne) rząd gokartów z numerami na torze
+escape-90 | (zdalne) pusty zniszczony salon z fotelem, drewniany sufit
+escape-91 | (zdalne) mosiężna kłódka na drewnianych drzwiach
+escape-92 | (zdalne) niebieskie drewniane drzwi z kłódką
+escape-93 | (zdalne) klucz w zamku ściany, ciemne tło
+horror-90 | (zdalne) długi ciemny korytarz z lampą
+horror-91 | (zdalne) zniszczony ciemny korytarz z gruzem
+candy_museum-1 | pastelowe muzeum słodyczy: wielkie lizaki, czerwony żelkowy miś, regały ze słodyczami, rodzina z dziećmi
+diving-80 | nurek pod wodą nad rafą koralową, ławica ryb, błękitna woda
+football_kids-1 | dzieci grają w piłkę nożną na sztucznej murawie, palmy, rodzice pod zadaszeniem
+golf-51 | dwóch golfistów z wózkami na torze golfowym w dzień, palmy
+green_run-60 | biegacze w zielonych koszulkach na alejce w osiedlowym parku, namioty i dmuchańce w tle
+lm_p_al_qurm_kalba-3 | pnie namorzyn w płytkiej wodzie (Al Qurm, Kalba), z bliska
+lm_p_jebel_faya-1 | skaliste góry pustynne w słońcu, bez ludzi (Jebel Faya)
+lm_p_jebel_hafit_desert_park-3 | samotna akacja na kamienistej pustyni pod błękitnym niebem
+lm_p_mohammed_bin_salem_mosque-1 | ruiny starego budynku z gliny i koralowca z łukiem (stare miasto RAK), bez ludzi
+talk-51 | panel dyskusyjny: czworo prelegentów w fotelach z mikrofonami, widownia od tyłu, ciepła sala
+lm_louvre-13 | (zdjęcie zdalne Unsplash, opis z Unsplash) „brązowe kartonowe pudło na szarej betonowej podłodze” – opis nie wskazuje Luwru
+lm_museum_future-11 | (zdjęcie zdalne Unsplash, opis z Unsplash) Museum of the Future w Dubaju
+lm_museum_future-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) duży budynek z wielkim „wężem” na fasadzie

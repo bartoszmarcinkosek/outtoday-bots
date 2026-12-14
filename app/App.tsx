@@ -348,7 +348,12 @@ function Main({ fresh }: { fresh: boolean }) {
       }
       setOnboard(firstRun);
       setProfileReady(true);
-      load();
+      // 13.12.2026: limit transferu bazy (Supabase) – świeże dane z pamięci (< 2 godz.) nie są pobierane drugi raz;
+      // pociągnięcie listy w dół zawsze odświeża. Nowe karty i tak przybywają głównie w nocy.
+      const age = cached?.fetchedAt ? Date.now() - Date.parse(cached.fetchedAt) : Infinity;
+      if (!(age >= 0 && age < 2 * 60 * 60 * 1000)) load();
+      else fetch('https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/main/data/popular.json')
+        .then((r) => (r.ok ? r.json() : {})).then((p) => setPopularity(p)).catch(() => undefined);
       // 1.12.2026: przy pierwszym uruchomieniu nie pytamy o lokalizację od razu – tylko gdy ktoś stuknie „Near me”.
       if (!firstRun) {
         const c = await askLocation();

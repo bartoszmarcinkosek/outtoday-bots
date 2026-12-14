@@ -161,3 +161,8 @@ al_ain_equestrian_festival | Al Ain | Al Ain Equestrian Festival – Abu Dhabi M
 al_ain_rotana_offers | Al Ain | Al Ain Rotana offers | https://rotana.com/rotanahotelandresorts/unitedarabemirates/alain/alainrotana/offers
 danat_al_ain_offers | Al Ain | Danat Al Ain Resort offers | https://www.danathotels.com/alain/danatalainresort
 fever_alwadi | Ras Al Khaimah | Fever – Candlelight at Al Wadi Desert | https://feverup.com/m/501661
+# 14.12.2026 – nowi kandydaci (cotygodniowy przegląd; źródeł jest ponad 250, więc tylko urzędowe/organizatorzy z małych emiratów)
+fujairah_equestrian_champs | Fujairah | Fujairah Equestrian Championships (komitet organizacyjny, rząd Fudżajry) | https://eqstrnchamps.fujairah.ae/
+# 14.12: 200, ale lista ładowana skryptem (bez dat w HTML) – nie dodane; eahs_calendar | Abu Dhabi | Emirates Arabian Horse Society – season calendar (pokazy w Ajmanie, Fudżajrze, Szardży, Abu Zabi) | https://eahs.ae/calendar
+art_uaq | Umm Al Quwain | ART UAQ (festiwal sztuki na żywo, Casa Mikoko) | https://www.artuaq.com/
+# JUŻ JEST (źródło visit_ajman) visit_ajman_upcoming | Ajman | Visit Ajman – upcoming events | https://visit-ajman.ae/en/activities/upcoming-events

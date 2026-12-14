@@ -7,10 +7,17 @@ Dubai Social Chess Club (Meetup)
 Dubai World Trade Centre events
 Eid Al Etihad (official)
 Eid Al Etihad 2026 posters (WhatsApp)
+Emirates Golf Federation tournaments
 Emirates Racing Authority season calendar
 Eventbrite
 Expo Centre Sharjah
 Fever / Candlelight (Dubai)
+Highlander Adventure
+Live Nation Middle East
+Louvre Abu Dhabi
+Meetup Dubai – games
+Meetup Dubai – outdoor activities
+Meetup Dubai – social activities
 Meetup – book clubs Dubai
 Meetup – make friends Abu Dhabi
 Meetup – make friends Dubai
@@ -21,15 +28,19 @@ NYU Abu Dhabi Public Programs
 OutToday hotel bot (search result, to verify)
 Ras Al Khaimah Chamber poster (WhatsApp)
 Reem Mall
+Rixos Bab Al Bahr – festive season
 The Arts Center at NYU Abu Dhabi
 The Dubai Mall
 The National
+Theatre by QE2
 UAE Equestrian & Racing Federation – show jumping calendar
 Yalla Abu Dhabi
 Yas Bay Waterfront
 ig:abu_dhabi_uncovered
+ig:abudhabifestival
 ig:adhousemovement
 ig:airmaniax
+ig:ajman.tourism
 ig:albandarrotana
 ig:baoli.dubai
 ig:carltondowntowndxb
@@ -41,11 +52,16 @@ ig:gitex_global
 ig:iicabudhab
 ig:ilios.abudhabi
 ig:livenationme
+ig:motnfestival
+ig:palazzoversacedubai
+ig:qasralhosn
+ig:qe2dubai
 ig:rak_guide_tour
 ig:reelcinemas
 ig:reemmall
 ig:reformdubai
 ig:sharjahart
+ig:soledxb
 ig:thebeachdubai
 ig:thegalleriauae
 ig:thelaughterfactory
@@ -53,4 +69,5 @@ ig:timessquaredxb
 ig:topgolfdubai
 ig:virginmegastoreme
 ig:whiteabudhabi
+ig:ymcofficial
 ig:znmuae

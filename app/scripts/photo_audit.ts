@@ -32,6 +32,9 @@ const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' 
   const days = Number(process.env.DAYS || 0);   // DAYS=2 → linie PA tylko dla pozycji dodanych w ostatnich 2 dniach (PC zawsze z całej bazy)
   const since = days ? new Date(Date.now() - days * 86400000).toISOString() : '';
   const count: Record<string, number> = {};
+  // 12.12.2026: karty czekające zatwierdzone przez nocny przegląd (stare created_at) też idą do kontroli zdjęć
+  let PASSED = new Set<string>();
+  try { PASSED = new Set(require('fs').readFileSync('../audit/pending_passed.txt', 'utf8').split('\n').map((s: string) => s.trim()).filter(Boolean)); } catch { /* brak pliku */ }
   const clean = (s: unknown) => String(s ?? '').replace(/[|\n]/g, ' ').slice(0, 70);
   for (const i of items) {
     const p = photoFor(i) as unknown as string | null;
@@ -40,7 +43,7 @@ const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' 
     const row: any = i.event ?? i.deal ?? i.place ?? {};
     // PP|rodzaj|id|cała pula zdjęć karty (do kontroli: każde z nich może się pokazać)
     if (process.env.POOL) console.log(`PP|${i.kind}|${row.id}|${photoPoolFor(i).map((f) => nameOf(f)).join(',')}`);
-    if (!since || String(row.created_at ?? '') >= since) console.log(`PA|${i.kind}|${row.id}|${clean(row.city)}|${clean(i.catKey)}|${name}|${clean((i as any).rawTitle ?? i.title)}|${clean(i.where)}`);
+    if (!since || String(row.created_at ?? '') >= since || PASSED.has(String(row.id))) console.log(`PA|${i.kind}|${row.id}|${clean(row.city)}|${clean(i.catKey)}|${name}|${clean((i as any).rawTitle ?? i.title)}|${clean(i.where)}`);
   }
   for (const [k, n] of Object.entries(count).sort((a, b) => b[1] - a[1])) console.log(`PC|${k}|${n}`);
   // Tester: wybór kart do obejrzenia (PT|...) – pomija id obejrzane w ostatnich 7 dniach (audit/tester_seen.json).

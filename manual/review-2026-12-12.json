@@ -1,0 +1,107 @@
+{
+ "note": "12.12 przegląd dzienny: readback (Al Mazraa Fort – późniejsza poprawka, pomijam), oczekujące oferty to ukryte przez kontrolę treści (bez zmian), samozatwierdzone: zdjęte transmisja online RAK NYE, miniony warsztat Matt Ryder (28.11), ogólny cykl wykładów MOTF, ogólne programy muzeów Szardży; poprawki: The Bay NYE (miejsce), Holiday Table (cena/godziny ze strony Anantara), Banan Beach NYE (tytuł), kategorie stand-up/kabaret, pisownia Liwa/Skafos, Yuraku lunch dni, Elvis TODA opis.",
+ "reject_event_ids": [
+  "fda35a45-b382-42e9-b0e6-3c72be059431",
+  "cc92e05c-0d06-4a24-bdd0-7d1788b291ab",
+  "48998bf3-1060-4164-b8de-e7be6b3aa375",
+  "1715fbe5-765e-4419-9fd5-dd3fc1e9dec5"
+ ],
+ "update_event_ids": [
+  {
+   "id": "06328a68-772a-402c-8728-e46cedb29bf1",
+   "set": {
+    "venue": "The Bay, Al Hamra Golf Club",
+    "city": "Ras Al Khaimah",
+    "start_time": "20:00",
+    "end_time": "00:00"
+   }
+  },
+  {
+   "id": "12c77bab-c726-4c95-a97f-99f8367328fd",
+   "set": {
+    "title": "Christmas Tasting Menu at Beach House",
+    "venue": "Beach House, Anantara Mina Ras Al Khaimah Resort",
+    "start_time": "18:00",
+    "end_time": "23:00",
+    "price_text": "AED 595 per person (five-course menu); AED 695 with house beverages",
+    "price_min_aed": 595,
+    "description": "A five-course festive dinner at the resort's Beach House on 24 and 25 December. Children aged 5–11 pay half price and under-5s eat free; advance reservation is required."
+   }
+  },
+  {
+   "id": "627678d5-8a6c-4425-9391-7fc43f811279",
+   "set": {
+    "title": "New Year's Eve 2027 at Banan Beach",
+    "description": "New Year's Eve celebration at Banan Beach on Marjan Island, with tickets booked through the beach club."
+   }
+  },
+  {
+   "id": "a005484c-af78-4080-8971-3e952888672e",
+   "set": {
+    "category": "music"
+   }
+  },
+  {
+   "id": "8c382314-1bce-49a6-abdc-6ba4e8b108d3",
+   "set": {
+    "category": "music"
+   }
+  },
+  {
+   "id": "313d005a-6b8a-4b9b-b5f8-0f07ef51af6d",
+   "set": {
+    "venue": "Liwa"
+   }
+  },
+  {
+   "id": "a11443e9-f8a6-467b-910f-7fc3f8071e8d",
+   "set": {
+    "venue": "Skafos, Canopy by Hilton Dubai Al Seef"
+   }
+  },
+  {
+   "id": "a23c8e20-6894-42e4-b770-0958b83918e6",
+   "set": {
+    "venue": "thepetshop Megastore, Dubai Investment Park"
+   }
+  },
+  {
+   "id": "64859ab4-5e60-4207-bb06-73f17ba85f27",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "id": "1230902a-c1ab-4140-993a-34ad58250dce",
+   "set": {
+    "description": "Elvis classics, opera, Italian favourites and Christmas songs performed live with 360° projections at the Theatre of Digital Art. The show lasts about 60 minutes and is for ages 13 and over."
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "c649faf4-dc2f-417d-b516-645328c21e4c",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "details": "A set lunch at Yuraku for 79 dirhams per person: Monday to Thursday 12pm–5pm, Friday to Sunday 12pm–3pm."
+   }
+  }
+ ],
+ "update_place_ids": [
+  {
+   "id": "59df6883-b92e-40b6-9a7d-8515ba41390c",
+   "set": {
+    "area": "Ras Al Khaimah",
+    "description": "Historic fort in Ras Al Khaimah, one of the emirate's heritage sites, with traditional architecture."
+   }
+  }
+ ]
+}

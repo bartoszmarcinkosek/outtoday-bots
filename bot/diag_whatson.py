@@ -31,6 +31,20 @@ for f in ("venues.json", "hotels.json"):
         if u.startswith("http") and host and host not in known and u not in seen:
             seen.add(u)
             todo.append(s)
+# 11.12.2026 (Bartosz: „What's on hoteli i lokali – szukać więcej”): też strony z kart w bazie (miejsca i oferty), strona główna domeny.
+if os.environ.get("WO_DB") == "1":
+    db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+    hosts = {urlparse(x["url"]).netloc.lower().replace("www.", "") for x in todo}
+    SKIP = re.compile(r"instagram|facebook|platinumlist|feverup|eventbrite|tripadvisor|google|booking\.com|timeout|whatson|gov\.ae|linktr|wa\.me|tiktok|youtube", re.I)
+    for t, nm in (("places", "name"), ("deals", "venue")):
+        for r in db.get(t, {"select": f"city,{nm},official_url", "status": "eq.approved", "limit": "5000"}):
+            u = (r.get("official_url") or "").strip()
+            h = urlparse(u).netloc.lower().replace("www.", "")
+            if not u.startswith("http") or not h or h in known or h in hosts or SKIP.search(h):
+                continue
+            hosts.add(h)
+            todo.append({"url": f"{urlparse(u).scheme}://{urlparse(u).netloc}/", "city": r.get("city"), "name": r.get(nm) or h})
+    todo = [x for x in todo if x.get("_db") or True]
 print(f"WO|INFO|do sprawdzenia {len(todo)} (już czytane domeny: {len(known)})")
 found = 0
 for s in todo[:LIMIT]:

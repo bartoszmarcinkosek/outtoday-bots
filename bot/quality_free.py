@@ -21,6 +21,8 @@ BOX = {"Dubai": (24.60, 25.45, 54.85, 56.20), "Abu Dhabi": (22.50, 25.30, 51.40,
 
 
 def out(code, table, r, detail):
+    if code in ("NO_PIN", "SHORT_DESC", "NO_HOURS"):
+        detail = ("NEW " if is_new(r) else "OLD ") + str(detail)
     print("QF|" + "|".join(str(x).replace("|", "/")[:120] for x in (code, table, r["id"], r.get("city") or "", r.get("title") or r.get("name") or "", detail)))
 
 
@@ -36,15 +38,38 @@ def pin(table, r):
 
 
 SUM = {"NO_PIN": 0, "SHORT_DESC": 0, "NO_HOURS": 0}
+# 11.12.2026 (Bartosz: „dlaczego codziennie tyle błędów?”): podział na NOWE (karta dodana w ostatnich 30 h) i STARE,
+# żeby było widać, czy stara lista maleje. Kod w linii QF dostaje dopisek „NEW”, gdy karta jest nowa.
+NEW = {"NO_PIN": 0, "SHORT_DESC": 0, "NO_HOURS": 0}
+CUT = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=30)).isoformat()
+
+
+def is_new(r):
+    return (r.get("created_at") or "") >= CUT
+
+
+def bump(code, r):
+    SUM[code] += 1
+    if is_new(r):
+        NEW[code] += 1
+
+
+# 11.12.2026: karty, które z natury nie mają jednego punktu na mapie (wycieczki z odbiorem z hotelu, festiwale w wielu
+# miejscach, pustynia) – sprawdzone ręcznie, nie liczą się jako brak. Plik: audit/nopin_ok.txt („id  # powód”).
+try:
+    NOPIN_OK = {l.split()[0] for l in open(os.path.join(os.path.dirname(__file__), "..", "audit", "nopin_ok.txt"), encoding="utf-8")
+                if l.strip() and not l.startswith("#")}
+except OSError:
+    NOPIN_OK = set()
 
 
 def gaps(table, r, text, minlen):
     """Braki, które da się uzupełnić: pinezka i opis."""
-    if r.get("lat") is None or r.get("lng") is None:
-        SUM["NO_PIN"] += 1
+    if (r.get("lat") is None or r.get("lng") is None) and r["id"] not in NOPIN_OK:
+        bump("NO_PIN", r)
         out("NO_PIN", table, r, r.get("venue") or r.get("area") or "")
     if len((text or "").strip()) < minlen:
-        SUM["SHORT_DESC"] += 1
+        bump("SHORT_DESC", r)
         out("SHORT_DESC", table, r, f"{len((text or '').strip())} znaków: {(text or '').strip()[:70]}")
 
 
@@ -52,7 +77,7 @@ import re  # noqa: E402
 # 9.12.2026 (Bartosz „4 ok”): cotygodniowy brunch / ladies' night zapisany jako wydarzenie na miesiące pokazuje się w apce codziennie –
 # takie karty przenosimy do ofert (deals z dniem tygodnia). QF|WEEKLY = kandydat do przeniesienia.
 WEEKLY = re.compile(r"\bevery\s+(?:mon|tues|wednes|thurs|fri|satur|sun)day|\bweekly\b|\bbrunch\b|ladies'? ?(?:night|day)|happy hour|\bbusiness lunch", re.I)
-ev = db.get("events", {"select": "id,title,city,start_date,end_date,lat,lng,venue,description", "status": "eq.approved", "limit": "20000"})
+ev = db.get("events", {"select": "id,title,city,start_date,end_date,lat,lng,venue,description,created_at", "status": "eq.approved", "limit": "20000"})
 for e in ev:
     end = e.get("end_date") or e["start_date"]
     if end < T and e.get("end_date"):
@@ -68,21 +93,22 @@ for e in ev:
     if e.get("end_date") and (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days > 21 \
             and WEEKLY.search(f"{e.get('title') or ''} {e.get('description') or ''}"):
         out("WEEKLY", "events", e, f"{e['start_date']} .. {e['end_date']} – cotygodniowe? przenieść do ofert")
-for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng,venue,details", "status": "eq.approved", "limit": "20000"}):
+for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng,venue,details,created_at", "status": "eq.approved", "limit": "20000"}):
     if d.get("valid_until") and d["valid_until"] < T:
         out("EXPIRED", "deals", d, d["valid_until"])
     pin("deals", d)
     gaps("deals", d, d.get("details"), 30)
-for p in db.get("places", {"select": "id,name,city,lat,lng,area,description,hours_text,category", "status": "eq.approved", "limit": "20000"}):
+for p in db.get("places", {"select": "id,name,city,lat,lng,area,description,hours_text,category,created_at", "status": "eq.approved", "limit": "20000"}):
     pin("places", p)
     gaps("places", p, p.get("description"), 60)
     if not (p.get("hours_text") or "").strip() and p.get("category") not in ("beaches", "daytrips"):
-        SUM["NO_HOURS"] += 1
+        bump("NO_HOURS", p)
         out("NO_HOURS", "places", p, p.get("category") or "")
-print("QF|SUM|" + "|".join(f"{k}={v}" for k, v in SUM.items()))
+print("QF|SUM|" + "|".join(f"{k}={v} (nowe {NEW[k]}, stare {v - NEW[k]})" for k, v in SUM.items()))
 try:
     with open(os.path.join(os.path.dirname(__file__), "..", "audit", "quality_trend.txt"), "a", encoding="utf-8") as f:
-        f.write(f"{T} | bez pinezki {SUM['NO_PIN']} | krótki opis {SUM['SHORT_DESC']} | miejsca bez godzin {SUM['NO_HOURS']}\n")
+        f.write(f"{T} | bez pinezki {SUM['NO_PIN']} (stare {SUM['NO_PIN'] - NEW['NO_PIN']}) | krótki opis {SUM['SHORT_DESC']} (stare {SUM['SHORT_DESC'] - NEW['SHORT_DESC']})"
+                f" | miejsca bez godzin {SUM['NO_HOURS']} (stare {SUM['NO_HOURS'] - NEW['NO_HOURS']})\n")
 except OSError as e:
     print(f"QF|WARN|trend: {e}")
 print("QF|DONE")

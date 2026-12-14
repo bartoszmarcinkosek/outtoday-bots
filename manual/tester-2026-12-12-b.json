@@ -1,0 +1,57 @@
+{
+ "note": "Tester B 12.12.2026: 140 kart (95 nigdy nieoglądanych wydarzeń/ofert + 45 najdawniej oglądanych z 30.11–1.12). Odrzucone i poprawione pozycje tej połowy – powody jak w tester-2026-12-12-a (za granicą, pakiety pobytu, promocje zakupowe centrów, duplikat koncertu, wydarzenie powtarzające miejsce). Zdjęcia: reguły i PHOTO_PICK w photos.ts (MTB/kolarstwo/rajd zamiast stadionu i tenisa, Crazy Horse → teatr, Animenia → konwent, schronisko, pokaz aut, wspinaczka).",
+ "update_event_ids": [
+  {
+   "id": "9f45d858-2275-4f63-b37e-98a7b63d592f",
+   "set": {
+    "city": "Dubai",
+    "venue": "Beach lawn, JBR"
+   }
+  },
+  {
+   "id": "edf5dabc-4fa9-4a11-aadc-ed5b18b8cf45",
+   "set": {
+    "title": "Can't Pay? Won't Pay! (Hindi play)"
+   }
+  },
+  {
+   "id": "9631dc80-3487-42c3-b63f-dbeafa5276fa",
+   "set": {
+    "title": "Geminid Meteor Shower Stargazing Night"
+   }
+  },
+  {
+   "id": "e3c1de73-0ab7-4bc1-80dd-1415ecdb8853",
+   "set": {
+    "title": "Dragon Boat Race"
+   }
+  },
+  {
+   "id": "7b2c3e3b-fc69-44f6-83b8-a8370249e416",
+   "set": {
+    "title": "Trellis Hospital Community Run 3 (The Ripe Market)"
+   }
+  },
+  {
+   "id": "aaa4ce43-8a00-4252-b0cf-9c99483b3c78",
+   "set": {
+    "venue": "thepetshop Megastore, Dubai Investment Park"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "7daf2fc9-cba3-43c0-8b85-d102a7ed2972",
+  "78777e25-b394-4eb5-b968-37194a186c7c",
+  "7e5fd217-5529-4d63-9027-b8ee23b7eac3",
+  "8ac34574-97c4-4f56-8dea-2a38726e5804",
+  "ea4ebc61-eef6-4efb-9f0e-d0e4689e691a",
+  "aa84b67d-9058-441d-961a-b1fd08dd726c"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

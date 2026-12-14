@@ -41,6 +41,21 @@ def fetch(u):
 with cf.ThreadPoolExecutor(8) as ex:
     pages = {u: (st, fin, txt) for u, st, fin, txt in ex.map(fetch, urls)}
 words = lambda s: [w for w in re.findall(r"[a-z0-9]{3,}", R.norm(s)) if w not in STOP]
+try:
+    LINK_OK = {l.split()[0] for l in open(os.path.join(os.path.dirname(__file__), "..", "audit", "link_ok.txt"), encoding="utf-8")
+               if l.strip() and not l.startswith("#")}
+except OSError:
+    LINK_OK = set()
+
+
+def arabic(txt):
+    """Strona głównie po arabsku: ponad 40% liter to arabskie."""
+    t = re.sub(r"<[^>]+>", " ", txt or "")
+    ar = len(re.findall(r"[\u0600-\u06FF]", t))
+    lat = len(re.findall(r"[A-Za-z]", t))
+    return ar > 200 and ar > 0.4 * (ar + lat)
+
+
 def judge(table, title, venue, u, st, fin, txt):
     code = detail = ""
     p0, p1 = urlparse(u), urlparse(fin)
@@ -116,6 +131,11 @@ for table, r, title, venue in items:
             print("LB|" + "|".join(str(x).replace("|", "/")[:160] for x in (code2, table, r["id"], r.get("city") or "", title[:70], u, detail2)))
             continue
         code, detail = code2, f"{detail2} (browser)"
+    # 11.12.2026: NO_MATCH na stronie po arabsku (angielskie słowa tytułu nie mogą się zgadzać) albo para sprawdzona
+    # ręcznie (audit/link_ok.txt, „id  # powód”) – to nie błąd. Strona 404 dalej jest zgłaszana.
+    if code == "NO_MATCH" and (r["id"] in LINK_OK or arabic(pages.get(u, (0, "", ""))[2]) or arabic(browser.get(u, (0, "", ""))[2])):
+        cnt["ok_reviewed"] += 1
+        continue
     if code:
         cnt[code] += 1
         print("LK|" + "|".join(str(x).replace("|", "/")[:160] for x in (code, table, r["id"], r.get("city") or "", title[:70], u, detail)))

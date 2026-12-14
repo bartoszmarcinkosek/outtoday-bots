@@ -161,3 +161,76 @@ park_workout-1 | q2aVGeMc374 | center
 quad_bike-1 | NJxFMByGd0Y | center
 # 11.12 kontrola 03:07: herbata turecka z baklawą (obejrzane), oferta Çay at Kiyi – Fairmont Ajman
 turkish_tea-1 | KWfCXzUMWIU | center
+# 11.12 kontrola 11:07 (część G, obejrzane): koreański grill z boczkiem i przystawkami (Samgyupsal w Yuraku), skrzydełka z sosem (Wingsday Wednesday), japoński zestaw obiadowy (Yuraku Lunch Special)
+korean_bbq-1 | Ez_M1H9iUvg | center
+wings-1 | gE28aTnlqJA | center
+japanese_lunch-1 | beEHbPGjc00 | center
+# 11.12 kontrola 11:07 (część G, obejrzane): deska z sushi nigiri (Festive Sushi Saturday, Emirates Golf Club) – sushi-1 jest wyłączone, sushi-80 ma widok mariny
+sushi_board-1 | 5KS7T3Gs3CA | center
+
+# 12.12.2026: nowe miejsca z Google (kręgle, wspinaczka, salony gier, place zabaw, paintball, nurkowanie, gokarty, escape roomy, aquaparki) – obejrzane na arkuszach, bez twarzy dzieci i napisów
+bowling-90 | UINDyobcGe4 | entropy
+bowling-91 | vqypTnALDyw | entropy
+bowling-92 | dnWP9DkfwHc | entropy
+bowling-93 | eSKaaE5mPk0 | entropy
+climbing-90 | e5Xx0A7Vbng | entropy
+climbing-91 | 4D8bcrI1WJg | entropy
+climbing-92 | Nqq240PifuI | entropy
+climbing-93 | yR04tXTVRZU | entropy
+arcade-90 | UKZdwm4ngiY | entropy
+arcade-91 | MoftIJoXfyI | entropy
+arcade-92 | dwcC-OJ-bRs | entropy
+arcade-93 | QVN5ydW0k1k | entropy
+softplay-90 | ntTjKcGKQGw | entropy
+softplay-91 | HRA9BEd1oPQ | entropy
+softplay-92 | CTAPz14sbbA | entropy
+paintball-90 | XBAMYNiK6cw | entropy
+paintball-91 | B2G8SWmsLLw | entropy
+diving-90 | 9ByCv8zGaCA | entropy
+diving-91 | V1NTzSrnXvw | entropy
+karting-90 | iE93_a5O9hI | entropy
+karting-91 | 9tGXC3M-rZo | entropy
+escape-90 | qC1JcYEOOv8 | entropy
+escape-91 | DcpblPZ6fDA | entropy
+escape-92 | 7Qe9xOLMw3Q | entropy
+escape-93 | 0juktkOTkpU | entropy
+horror-90 | u2fGikDVsk4 | entropy
+horror-91 | x9xULr-0qr0 | entropy
+waterpark-90 | y7-K3YzL36I | entropy
+waterpark-91 | n2nCyn8EeE4 | entropy
+waterpark-92 | oS7pKMEW49Y | entropy
+waterpark-93 | B32YumKoovY | entropy
+tactical-1 | k6ibKit38Kk | center
+bjj-1 | Yf1SegAI84o | center
+bowling-1 | DY-b1e5OND8 | center
+# 14.12 kontrola 03:07 (część G, obejrzane): BJJ w kimonach na macie (ACBJJ 24), kule do kręgli przy torze (Sunday Bowling, Brass Monkey), walka taekwondo w ochraniaczach (Fujairah Open Taekwondo)
+taekwondo-1 | DMnjM6coDy0 | left
+# 14.12 (obejrzane): więcej różnych zdjęć – ladies night (ladies_night-2 było na 41 kartach), kino (2 zdjęcia na 53 kartach),
+# kolejka górska (The Storm Coaster, Dubai Hills Mall), dinozaury (Dino World, RAK). Odrzucone: odkryte plecy, logo na kubku.
+ladies_night-90 | O1zo5a8WE4c | center
+ladies_night-91 | 1esuDbaaUKY | center
+ladies_night-92 | DWbIFuTx5xU | center
+ladies_night-93 | Qws5JMGzdRs | center
+ladies_night-94 | Rmt2aYaZZNY | center
+ladies_night-95 | Wz7Y61rqWwk | center
+cinema_indoor-90 | 3OJHargMpX8 | center
+cinema_indoor-91 | IFOmcCYRwYI | center
+cinema_indoor-92 | L70rE9UChmI | center
+cinema_indoor-93 | i9QI5bXDXmc | center
+rollercoaster-90 | 6Tl5Kl7JEQg | center
+dinosaurs-90 | n7CTNnHTszA | center
+# 14.12 (obejrzane): więcej zdjęć świątecznych (xmas-1/73/61/2 były na 31–35 kartach). Odrzucone: napis „Welcome”, europejski plac.
+xmas-90 | CfE4Rs3GDwk | center
+xmas-91 | qw65Ps1IaSI | center
+xmas-92 | 3w958Ow8pi8 | center
+xmas-93 | m09q7jtiLCA | center
+xmas-94 | a1CJ9CV15cM | center
+xmas-95 | xj1RwF35sfU | center
+xmas-96 | 3DrCZblTGoQ | center
+xmas-97 | 9e5dfq_v6Sw | center
+xmas-98 | DhUs9HevbWs | center
+xmas-99 | Uir_RByaF6U | center
+xmas-120 | fmEgx4QalQU | center
+xmas-121 | 7BpuzmcxlHU | center
+xmas-122 | Xg04RQGEhl0 | center
+xmas-123 | IKGYHwbWhPQ | center

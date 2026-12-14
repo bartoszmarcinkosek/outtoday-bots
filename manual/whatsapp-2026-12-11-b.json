@@ -1,0 +1,94 @@
+{
+ "note": "11.12.2026: druga paczka WhatsApp (Abu Zabi) – 6 brakujących; reszta minione albo już w bazie. Retro NYE Gala (Rixos) – QA błędnie uznało za duplikat galę InterContinental/Ritz → przywrócone.",
+ "events": [
+  {
+   "title": "Winter Camp at the Art Studio",
+   "category": "classes",
+   "start_date": "2026-12-14",
+   "end_date": "2026-12-25",
+   "venue": "Art Studio, Manarat Al Saadiyat",
+   "city": "Abu Dhabi",
+   "price_text": "AED 450 per week or AED 150 per day",
+   "description": "Winter art camp for children aged 6–14 at the Manarat Al Saadiyat Art Studio with painting, drawing, sculpture and mixed media. Week 1: 14–18 December, week 2: 21–25 December.",
+   "official_url": "https://gqr.sh/GWCU",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  },
+  {
+   "title": "Become an Art Detective – Family Studio",
+   "category": "family",
+   "start_date": "2026-12-13",
+   "start_time": "16:00",
+   "end_time": "17:30",
+   "venue": "Bassam Freiha Art Foundation, Saadiyat Cultural District",
+   "city": "Abu Dhabi",
+   "price_text": "Free (registration: inbox@fia-institute.org)",
+   "is_free": true,
+   "description": "Guided gallery session for People of Determination and their families: all ages, no art skills needed, step-free access and quiet space.",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  },
+  {
+   "title": "Christmas Market at Hidd Al Saadiyat",
+   "category": "market",
+   "start_date": "2026-12-12",
+   "start_time": "16:00",
+   "end_time": "21:00",
+   "venue": "Al Seef Garden 1, Hidd Al Saadiyat",
+   "city": "Abu Dhabi",
+   "description": "Community Christmas market at Hidd Al Saadiyat with local businesses showcasing their products, in Al Seef Garden 1.",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  },
+  {
+   "title": "Christmas Market at Qaryat Al Hidd",
+   "category": "market",
+   "start_date": "2026-12-13",
+   "start_time": "16:00",
+   "end_time": "21:00",
+   "venue": "Promenade Area between SR2 and SR3, Qaryat Al Hidd, Saadiyat",
+   "city": "Abu Dhabi",
+   "description": "Community Christmas market on the Qaryat Al Hidd promenade on Saadiyat Island with local businesses and festive products.",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  },
+  {
+   "title": "The Festival 2026 at Masdar City",
+   "category": "festivals",
+   "start_date": "2026-12-11",
+   "end_date": "2026-12-13",
+   "start_time": "17:00",
+   "end_time": "23:00",
+   "venue": "Masdar Park, Masdar City",
+   "city": "Abu Dhabi",
+   "price_text": "Free with online registration",
+   "is_free": true,
+   "description": "Three-day community festival at Masdar Park in Masdar City, open daily from 5 PM to 11 PM; free entry with registration (QR pass at the gate).",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  },
+  {
+   "title": "On Community Hub – Race Day at Fahid Island",
+   "category": "sport",
+   "start_date": "2026-12-12",
+   "start_time": "08:00",
+   "end_time": "17:00",
+   "venue": "Fahid Island",
+   "city": "Abu Dhabi",
+   "price_text": "Free with registration",
+   "is_free": true,
+   "description": "Final day of On's running community hub on Fahid Island: shakeout run, strength session, cold plunge, breathwork, yoga and an after-party with DJ, drinks and food.",
+   "status": "approved",
+   "source_name": "WhatsApp (poster)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "fea721d0-bb36-4c1e-b5d9-634f6d0efd1a",
+   "set": {
+    "status": "approved"
+   }
+  }
+ ]
+}

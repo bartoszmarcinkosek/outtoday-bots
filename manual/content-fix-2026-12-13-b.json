@@ -1,0 +1,48 @@
+{
+ "note": "13.12 11:07 kontrola treści: D (godziny) i F (pinezki). Laughter Factory: karta z datą 13.12 i linkiem do listy poprawiona wg strony sprzedawcy biletów (trasa 15–23.01, różne godziny w różnych hotelach – bez jednej godziny); karta Abu Zabi = tylko 17.01, 19:00, The Club. Festiwale poezji SDC: daty końca ze strony. Nouakchott Arabic Poetry Festival: strona SDC podaje miejsce Mauretania – zdjęte.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "b678d60f-022a-4409-869f-8072cde136a0",
+   "set": {
+    "title": "The Laughter Factory – January Comedy Nights",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-23",
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "The Laughter Factory's January stand-up tour, headlined by Emmanuel Sonubi and Kate Barron, plays Grand Millennium Barsha Heights, Jumeirah Golf Estates, Studio One Hotel, Radisson DAMAC Hills and Dukes The Palm. Strictly 21+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f3e2c8b-7203-46e9-ba95-a5e58682ffb5",
+   "set": {
+    "start_date": "2027-01-17",
+    "end_date": "2027-01-17",
+    "start_time": "19:00",
+    "venue": "The Club, Mina Saadiyat",
+    "description": "The Laughter Factory's January stand-up tour stops at The Club in Abu Dhabi, with Emmanuel Sonubi and Kate Barron headlining. Strictly 21+."
+   }
+  },
+  {
+   "table": "events",
+   "id": "223c3602-9b47-4448-af68-10d79ffe8049",
+   "set": {
+    "end_date": "2027-01-10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "23ec71ee-174b-41cb-8796-1453b2b1f699",
+   "set": {
+    "end_date": "2027-01-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "370f407c-f70f-4a30-b069-119e97adbc8f",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
