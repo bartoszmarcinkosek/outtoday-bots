@@ -1,0 +1,79 @@
+{
+ "note": "14.12.2026: 58 nowych miejsc z Google – nazwa, miejsce, opis i zdjęcie obejrzane (23 zdjęcia dobrane ręcznie w PHOTO_PICK), linki sprawdzone (Namaa Pottery 402, Al Qusais dm.gov.ae 404 – usunięte; 403/406 = blokada botów). JA Shooting Club zostaje pending (brak pasującego zdjęcia).",
+ "approve_place_ids": [
+  "542087bc-30b1-495e-840a-263ba0f8ee24",
+  "97d5a3df-d242-4105-93e6-ca3222caf2a9",
+  "7c3f7405-a6e4-4336-90ba-7b291431e540",
+  "e74f0b3a-1423-4aaf-b080-6bed0e3becb5",
+  "edc08914-9d61-4a44-9199-a6959d0c0ce9",
+  "e6304e9c-f000-4214-b517-9e917135bda6",
+  "711a33f1-9f10-4fbd-8e25-c70ac7da6761",
+  "f9bf76f8-2009-4686-b37d-9fd23b13a0e9",
+  "7c16d372-4ef5-46d7-a6d9-6a1bbb665a05",
+  "f7f75857-1095-4133-8787-02828f39e290",
+  "1f1277cd-7de2-4c6f-a09d-e042a86eb363",
+  "bcaed5a7-6760-467f-9ecd-c62ee763c61c",
+  "1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412",
+  "c298b8f8-d740-4326-acdb-182d3700cde1",
+  "5eacbbe5-e870-4f43-8e7f-c8c95f0d665b",
+  "81c9db50-1931-40dd-8214-954ca97b4d74",
+  "a18558c9-4fa7-4dfc-b2e8-26efe539f33b",
+  "bc09c7bc-99bd-44e1-865f-493ab5fd6112",
+  "2d2d933e-3f5e-48dc-b095-0fb95699d3fc",
+  "5ece4218-b969-48f7-bd12-775329225536",
+  "e0cfb497-1c4e-48d1-838a-5ab6a0cca41d",
+  "9764d2cc-c6d9-4dec-ba33-3c3645dd773f",
+  "4ba09a3c-e322-4277-af86-629b076d3f3e",
+  "25598ce2-747d-40f2-bcdd-6e2c972f912e",
+  "12a8a0bf-f967-4aa9-b834-5f916d689abb",
+  "143c78fd-28af-463a-93e8-c29d96ae7361",
+  "7c4a1100-c0dd-43ef-8bf7-b587b87c80c7",
+  "80c94285-019b-415f-95e8-be077825a9b8",
+  "c5ccf692-2432-401f-98de-4995c0a1ec60",
+  "627ead3a-2b48-4d7e-8c65-24a0ec5c7778",
+  "63ba8acf-16cc-4d38-87e4-393c088932fb",
+  "024df9cf-155e-4039-b7bf-1f3dc737f813",
+  "d4d15cbc-4657-4929-a1a2-5f39f051e2e0",
+  "25754f45-2a0b-4f5d-8910-8df08b26f181",
+  "767638f2-ff60-44b4-9f1e-2aff6794bb2f",
+  "0d8dde93-538a-4ea6-a2c7-0b49b3a1e236",
+  "9b8812e2-30da-4ec2-8a6c-6848ed8f5c9a",
+  "f06c5bac-7f05-4886-9789-c6c9af6c83ed",
+  "2713ecf4-01bc-4fd4-b95b-42ee93156d48",
+  "e813ee5e-fb77-4ef4-94a2-f9dd6b189a21",
+  "3921f48f-b68c-4df6-b4ca-c9af4ca66d5e",
+  "3e1780fe-1c01-43af-871e-b5d250af3110",
+  "143c0e0e-331b-4f73-8c0d-26da1770614c",
+  "c36e20ec-ecb3-452f-9fa6-1e4eb381a298",
+  "46ef1ca7-d03b-40f1-b104-e87d322f0192",
+  "a3a705d9-1645-479f-8ab5-c57e78a05a33",
+  "52af4ac5-0054-464f-b0f4-c3519101bc4f",
+  "3439b23f-143e-4b7a-81f1-2c558fefb467",
+  "52be4feb-db82-44d9-84c9-53fdb07c1af0",
+  "e6c35a82-bbc8-4dc9-8374-95b18b99b85e",
+  "c4720d7d-304a-4d2d-be61-5ed7c61fac20",
+  "a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2",
+  "951e7798-85e8-47ef-a633-bde2907fc5ec",
+  "12381409-f241-4f68-9bc1-97b26ca9a1dc",
+  "b91cb043-1d64-43e0-9d2c-b14f5a6f3c6d",
+  "6f9093b9-7c33-4c4e-8199-1a116b1cadd9",
+  "b716f4b9-1ff2-41f7-b699-eef1581e92b9",
+  "e4b35bb0-4024-4d2e-8ca4-63f0b279e6e5"
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "5ece4218-b969-48f7-bd12-775329225536",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "12a8a0bf-f967-4aa9-b834-5f916d689abb",
+   "set": {
+    "official_url": null
+   }
+  }
+ ]
+}
