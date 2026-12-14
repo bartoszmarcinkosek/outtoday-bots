@@ -1,0 +1,75 @@
+{
+ "note": "14.12.2026: krótkie opisy z danych karty (tytuł, miejsce, data) dla kart czekających; Hala Al Majaz – duplikat (zostaje 46c7a6e8). Pominięte (zostają pending): New Year Miracles (link do innego spektaklu, brak miejsca), Business Stars (niejasne), Asian Youth Archery (niepewne miejsce).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "8d216be2-ebce-4a8d-a814-64c79ee0cbd9",
+   "set": {
+    "description": "Free drone shows over The Beach, JBR as part of Dubai Shopping Festival, with shows at 8pm and 10pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6d152d4e-7f98-434d-acf7-7c8a3898cfaa",
+   "set": {
+    "description": "Rahat Fateh Ali Khan brings his Once Upon a Time World Tour to Coca-Cola Arena for a night of qawwali and his best-known songs."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9b1d0248-36b9-4551-9dc7-ac146581cca2",
+   "set": {
+    "description": "Indian singer Hariharan performs live in concert at Dubai World Trade Centre."
+   }
+  },
+  {
+   "table": "events",
+   "id": "866ce760-e2b0-4275-9ad3-686c41fa5a1e",
+   "set": {
+    "description": "Gardening workshop for children at the Dubai Safari Park Education Centre in the African Village."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc99827a-eef9-4b94-bf08-e7d3b1b6d3d9",
+   "set": {
+    "description": "Family workshop on sustainable living at the Dubai Safari Park Education Centre in the African Village."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3dafd72-ae05-42b6-8a65-1f167668ea8f",
+   "set": {
+    "description": "Family day at Dubai Safari Park about animal enrichment, held near the Komodo Cave in the Asian Village."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5f07221-48ba-4f66-801d-43857e6f9d7a",
+   "set": {
+    "description": "Festive gingerbread house decorating at Giornotte, The Ritz-Carlton Abu Dhabi, Grand Canal."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d698e52-3661-4c28-bd67-047d0a142734",
+   "set": {
+    "description": "Equestrian shows by a Russian team, part of the Equestrian Seasons programme at Sheikh Zayed Festival in Al Wathba."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e573d9a7-6e70-4000-a4c9-73ebb3541cdb",
+   "set": {
+    "description": "LEGO-themed hunt for kids at Virgin Megastore, starting at 4pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f661c190-5962-4e89-9dea-b554b5f074c0",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
