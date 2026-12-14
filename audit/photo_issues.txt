@@ -274,3 +274,4 @@
 2026-12-13 | event | c72326a7-0d21-493e-8490-75f593fe5480 | HYBRDX | got sport-4 | AI: Shows a boxing ring in an indoor arena, not a hybrid fitness competition at Kite Beach.
 2026-12-13 | event | d7278dc8-f120-4489-94ea-0806d07322d8 | Disney's Frozen Live in Concert in Abu Dhabi | got cinema_indoor-2 | AI: A cinema interior does not match a live concert at Etihad Arena.
 2026-12-13 | event | df49db2f-97ec-4bd3-b6a9-0fc2850e34e1 | Festive Cake Mixing and Drunch | got xmas-73 | AI: Night gala picture for a daytime festive cake mixing and drunch session.
+2026-12-14 | event | 967db789-e2dc-4ae3-b171-afa2b3af84fe | Wednesday Night Improv: Maestro | got workshop-80 | AI: Shows an office-style design meeting, not an improv theatre night or performance.

@@ -253,4 +253,5 @@ export const PHOTO_OFF = new Set<string>([
   'c72326a7-0d21-493e-8490-75f593fe5480', // HYBRDX – AI 2026-12-13: Shows a boxing ring in an indoor arena, not a hybrid fitness competition at Kite Beach. (było sport-4)
   'd7278dc8-f120-4489-94ea-0806d07322d8', // Disney's Frozen Live in Concert in Abu Dhabi – AI 2026-12-13: A cinema interior does not match a live concert at Etihad Arena. (było cinema_indoor-2)
   'df49db2f-97ec-4bd3-b6a9-0fc2850e34e1', // Festive Cake Mixing and Drunch – AI 2026-12-13: Night gala picture for a daytime festive cake mixing and drunch session. (było xmas-73)
+  '967db789-e2dc-4ae3-b171-afa2b3af84fe', // Wednesday Night Improv: Maestro – AI 2026-12-14: Shows an office-style design meeting, not an improv theatre night or performance. (było workshop-80)
 ]);
