@@ -900,11 +900,45 @@ for sub in ("", "e", "ar", os.path.join("ar", "e")):
                 open(fp, "w", encoding="utf-8").write(h.replace("</head>", FONT_CSS + "\n</head>", 1))
 
 urls = ["", "weekend.html"] + city_pages + [nm for _, _, nm in topic_pages] + [f"{l}/{n}".replace("/index.html", "/") for l in I18N.LANGS for n in sorted(ml_names)] + [f"{l}/e/{n}" for l in I18N.LANGS for n in sorted(keep)] + [f"e/{n}" for n in sorted(keep)]
+# 14.12.2026: prawdziwa data zmiany (lastmod) – dzisiejsza tylko dla stron nowych albo zmienionych od ostatniego commita;
+# reszta zachowuje datę z poprzedniej mapy. Do tego mapa podzielona na mniejsze pliki + indeks (Search Console: „Nie udało się pobrać”).
+import subprocess
+_old_lm = {}
+try:
+    for m in re.finditer(r"<loc>([^<]+)</loc><lastmod>([^<]+)</lastmod>", open(os.path.join(OUT, "sitemap.xml"), encoding="utf-8").read()):
+        _old_lm[m.group(1)] = m.group(2)
+except OSError:
+    pass
+try:
+    _chg = subprocess.run(["git", "-C", OUT, "status", "--porcelain", "--untracked-files=all"], capture_output=True, text=True, check=True).stdout
+    _changed = {ln[3:].strip().strip('"') for ln in _chg.splitlines()}
+except Exception:
+    _changed = None  # brak gita – wszystkie z dzisiejszą datą
+
+def _lastmod(u):
+    loc = f"{SITE}/{u}"
+    f = "index.html" if u == "" else (u + "index.html" if u.endswith("/") else u)
+    if _changed is None or f in _changed or loc not in _old_lm:
+        return today
+    return _old_lm[loc]
+
+def _urlset(us):
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{_lastmod(u)}</lastmod></url>\n" for u in us) + "</urlset>\n")
+
 with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as fh:
-    fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-             + "".join(f"<url><loc>{SITE}/{u}</loc><lastmod>{today}</lastmod></url>\n" for u in urls) + "</urlset>\n")
+    fh.write(_urlset(urls))
+_parts = {"sitemap-pages.xml": [u for u in urls if not re.match(r"(\w+/)?e/", u)],
+          "sitemap-events.xml": [u for u in urls if u.startswith("e/")],
+          "sitemap-ar-events.xml": [u for u in urls if re.match(r"\w+/e/", u)]}
+for fn, us in _parts.items():
+    with open(os.path.join(OUT, fn), "w", encoding="utf-8") as fh:
+        fh.write(_urlset(us))
+with open(os.path.join(OUT, "sitemap_index.xml"), "w", encoding="utf-8") as fh:
+    fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+             + "".join(f"<sitemap><loc>{SITE}/{fn}</loc><lastmod>{today}</lastmod></sitemap>\n" for fn in _parts) + "</sitemapindex>\n")
 with open(os.path.join(OUT, "robots.txt"), "w", encoding="utf-8") as fh:
-    fh.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n")
+    fh.write(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap_index.xml\nSitemap: {SITE}/sitemap.xml\n")
 
 OG_MARK = os.path.join(OUT, "img", "og-v3.txt")  # zmiana wyglądu podglądu → wszystkie obrazki od nowa
 # usuń strony wpisów, które już się skończyły albo zostały wycofane
