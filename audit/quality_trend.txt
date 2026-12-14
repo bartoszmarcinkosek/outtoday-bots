@@ -4,3 +4,4 @@
 2026-12-12 | bez pinezki 25 (stare 12) | krótki opis 70 (stare 55) | miejsca bez godzin 110 (stare 59)
 2026-12-13 | bez pinezki 61 (stare 39) | krótki opis 39 (stare 39) | miejsca bez godzin 193 (stare 109)
 2026-12-14 | bez pinezki 63 (stare 49) | krótki opis 40 (stare 38) | miejsca bez godzin 114 (stare 114)
+2026-12-15 | bez pinezki 64 (stare 35) | krótki opis 39 (stare 36) | miejsca bez godzin 175 (stare 116)
