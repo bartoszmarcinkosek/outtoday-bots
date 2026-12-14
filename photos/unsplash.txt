@@ -219,3 +219,10 @@ cinema_indoor-92 | L70rE9UChmI | center
 cinema_indoor-93 | i9QI5bXDXmc | center
 rollercoaster-90 | 6Tl5Kl7JEQg | center
 dinosaurs-90 | n7CTNnHTszA | center
+# 14.12 (obejrzane): więcej zdjęć świątecznych (xmas-1/73/61/2 były na 31–35 kartach). Odrzucone: napis „Welcome”, europejski plac.
+xmas-90 | CfE4Rs3GDwk | center
+xmas-91 | qw65Ps1IaSI | center
+xmas-92 | 3w958Ow8pi8 | center
+xmas-93 | m09q7jtiLCA | center
+xmas-94 | a1CJ9CV15cM | center
+xmas-95 | xj1RwF35sfU | center
