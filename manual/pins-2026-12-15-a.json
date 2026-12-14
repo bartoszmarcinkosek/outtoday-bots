@@ -1,0 +1,85 @@
+{
+ "note": "15.12 03:07 część F1: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście): Hazza bin Zayed Stadium, DoubleTree by Hilton Fujairah City, Sharjah Ladies Club (lodowisko), Festival City Mall, Al Barsha Pond Park (3 karty), Fairmont Dubai, Electric Pawn Shop, Mall of UAQ.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "19eacf90-3029-4621-8a52-229c3f80970c",
+   "set": {
+    "lat": 24.24499,
+    "lng": 55.71702
+   }
+  },
+  {
+   "table": "events",
+   "id": "2afa3ae5-bd77-4927-8956-4186d476602e",
+   "set": {
+    "lat": 25.12017,
+    "lng": 56.32491
+   }
+  },
+  {
+   "table": "events",
+   "id": "45c8f407-84df-4b2c-8d00-e7f63056c1fe",
+   "set": {
+    "lat": 25.37806,
+    "lng": 55.39636
+   }
+  },
+  {
+   "table": "events",
+   "id": "59f9dcf3-c022-48cf-9935-a22510ef2b12",
+   "set": {
+    "lat": 25.22187,
+    "lng": 55.35259
+   }
+  },
+  {
+   "table": "events",
+   "id": "66f83146-3d62-4a4f-9400-6fd72d0f8566",
+   "set": {
+    "lat": 25.10125,
+    "lng": 55.20282
+   }
+  },
+  {
+   "table": "events",
+   "id": "763e3d33-06ef-4397-9237-5e259c6ac839",
+   "set": {
+    "lat": 25.10125,
+    "lng": 55.20282
+   }
+  },
+  {
+   "table": "events",
+   "id": "9af9c3cf-aad8-4aa2-b424-be45a74b3a72",
+   "set": {
+    "lat": 25.10125,
+    "lng": 55.20282
+   }
+  },
+  {
+   "table": "events",
+   "id": "950ee700-58d7-4909-953d-93630c5a0cb3",
+   "set": {
+    "lat": 25.2265,
+    "lng": 55.28415
+   }
+  },
+  {
+   "table": "events",
+   "id": "b57c3f5f-b840-48db-9051-277c191336e9",
+   "set": {
+    "lat": 25.23029,
+    "lng": 55.28714
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce117df9-095f-4f85-aceb-9151bdf01f2d",
+   "set": {
+    "lat": 25.52087,
+    "lng": 55.54405
+   }
+  }
+ ]
+}

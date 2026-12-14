@@ -1,0 +1,171 @@
+{
+ "note": "15.12 03:07 kontrola treści: A (zgłoszenia botów sprawdzone na stronach organizatorów / sprzedawców biletów), B (linki, duplikaty), D (godziny). Zdjęte duplikaty ze złą datą: Danish Sait 18.12, Frozen 18.12, Comedy Line Up 29.12 (karty z dobrą datą już są); duplikaty z raportu: Shimza, Winter Garden by Marjan, Al Dawahi, RAK Heritage Days. Zdjęte wydarzenia poza ZEA: Mount Hotham (Australia), 2x Piramidy w Gizie. Winter Art Camp: karta mieszała Picasso Artists (Dubaj) z obozem Sharjah Art Foundation – ujednolicona wg strony SAF. Amazing Sundays (Nikki Beach): link prowadził do sobotniego brunchu – poprawiony na stronę Amazing Sundays. South Asian Night zdjęta (404, brak na stronie ofert hotelu). Ukryta do potwierdzenia: Ladies Night Retox (brak na stronach hotelu Donatello).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "3899f70c-6576-4979-82f9-81ad40debd74",
+   "set": {
+    "title": "Winter Art Camp 2026",
+    "venue": "Al Shuwaiheen Studios, Arts Square",
+    "area": "Arts Square",
+    "city": "Sharjah",
+    "end_date": "2026-12-26",
+    "start_time": "16:00",
+    "end_time": "18:00",
+    "is_free": true,
+    "price_text": "Free",
+    "kid_friendly": true,
+    "description": "Sharjah Art Foundation's winter break camp for ages 3 to 17, with painting, photography and mixed-media activities indoors and outdoors, in Arabic and English. Materials are provided; ages 3 to 5 can join single sessions.",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2f398d5-f457-4371-9e5c-d2720930daa9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d7278dc8-f120-4489-94ea-0806d07322d8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a042980-8c5d-4f39-bec8-b9dd0c7ec8d4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ecd712f7-6c6b-47a9-b48c-9beb88c9c4d0",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c4805ab4-8490-4129-8194-e574442c0c13",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "18979c80-85d5-43aa-a80d-34ddd0306cb9",
+   "set": {
+    "price_text": "AED 145"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45b4b3cd-88dd-4262-aa40-7df68fa148b9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fe4548c-cdd3-46c1-8aa9-b88eddda1f8e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7daf2fc9-cba3-43c0-8b85-d102a7ed2972",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45c8f407-84df-4b2c-8d00-e7f63056c1fe",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "97dd0a5a-cca2-41da-b224-c56ae0d747f2",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "27135285-08c8-48c3-9136-13c56337724a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "91195a86-00ba-48b0-9b51-b6fe2358792e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f0221636-4b64-44eb-a9aa-297101cc1a82",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8328e606-d77d-4814-b189-018e6296d175",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c53ed688-bdfd-4138-b6ab-42784743cb22",
+   "set": {
+    "official_url": "https://www.meetup.com/dubai-laughter-club/events/"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eb5f664e-a322-4ce0-993a-d2cbb72122b4",
+   "set": {
+    "official_url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-al-naseem/exclusive-offers"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "051d601e-acd7-4b08-a93d-faf264733674",
+   "set": {
+    "official_url": "https://nikkibeach.com/dubai/happenings/amazing-sundays/",
+    "price_text": "AED 350 soft beverages; AED 450 house beverages; AED 175 per child (6-11)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f0befb82-ba8a-47a1-95a9-2bb053807816",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8",
+   "set": {
+    "official_url": "https://www.tridomarabia.com/en-ae"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "7efdac6f-4130-417a-865e-0c9e68fed9b8"
+ ]
+}
