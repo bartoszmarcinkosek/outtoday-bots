@@ -821,18 +821,18 @@ function Main({ fresh }: { fresh: boolean }) {
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
           <Pressable onPress={() => setShowAbout(true)} hitSlop={6} accessibilityLabel="About OutToday" style={{ flexDirection: 'row', alignItems: 'center', flex: 1 }}>
             <Text style={styles.brand}>OutToday</Text>
-            <Ionicons name="information-circle-outline" size={20} color={colors.muted} style={{ marginLeft: 6, marginTop: 4 }} />
+            <Ionicons name="information-circle-outline" size={18} color={colors.muted} style={{ marginLeft: 6, marginTop: 4 }} />
           </Pressable>
           {inviteOpen() && (
             <Pressable onPress={() => shareApp('header')} hitSlop={10} style={styles.headBtn} accessibilityRole="button" accessibilityLabel="Tell a friend about OutToday">
-              <Ionicons name="share-social-outline" size={30} color={colors.text} />
+              <Ionicons name="share-social-outline" size={26} color={colors.text} />
             </Pressable>
           )}
           <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
-            <Ionicons name="add-circle-outline" size={32} color={colors.text} />
+            <Ionicons name="add-circle-outline" size={28} color={colors.text} />
           </Pressable>
           <Pressable onPress={() => setShowSearch(true)} hitSlop={10} style={styles.headBtn} accessibilityRole="button" accessibilityLabel="Search">
-            <Ionicons name="search" size={31} color={colors.text} />
+            <Ionicons name="search" size={27} color={colors.text} />
           </Pressable>
         </View>
         <View style={{ flexDirection: 'row', alignItems: 'center' }}>
@@ -1597,8 +1597,8 @@ function GridHome(props: { mode: 'places' | 'deals' | 'events'; local: Item[]; c
   const W = (Dimensions.get('window').width - 12 * 2 - 10) / 2;
   const Tile = (t: { label: string; sub: string; photo: number | null; color: string; icon: IconName; wide?: boolean; onPress: () => void }) => (
     <Pressable onPress={t.onPress} accessibilityRole="button" accessibilityLabel={t.label}
-      style={[styles.gTile, { width: t.wide ? W * 2 + 10 : W, height: t.wide ? 128 : W * 1.22, backgroundColor: t.color }]}>
-      {t.photo != null && <Image source={photoSource(t.photo, true)} style={{ position: 'absolute', top: 0, left: 0, width: t.wide ? W * 2 + 10 : W, height: t.wide ? 128 : W * 1.22 }} resizeMode="cover" />}
+      style={[styles.gTile, { width: t.wide ? W * 2 + 10 : W, height: t.wide ? 190 : W * 1.22, backgroundColor: t.color }]}>
+      {t.photo != null && <Image source={photoSource(t.photo, true)} style={{ position: 'absolute', top: 0, left: 0, width: t.wide ? W * 2 + 10 : W, height: t.wide ? 190 : W * 1.22 }} resizeMode="cover" />}
       <View style={[styles.gShade, { backgroundColor: t.color }]} />
       <View style={styles.gText}>
         <View style={{ flex: 1 }}>
@@ -1659,8 +1659,8 @@ const styles = StyleSheet.create({
   backRow: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 12, paddingTop: 2, paddingBottom: 6 },
   backTxt: { color: colors.text, fontSize: 19, fontFamily: fonts.head, marginLeft: 4 },
   screen: { flex: 1, backgroundColor: colors.bg },
-  header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 12, paddingBottom: 12 }, // 14.12 Bartosz: górny pasek większy
-  brand: { color: colors.text, fontSize: 31, fontFamily: fonts.head },
+  header: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingTop: 6, paddingBottom: 10 },
+  brand: { color: colors.text, fontSize: 27, fontFamily: fonts.head },
   // 2.12 (Bartosz): lokalizacja większa i bardziej widoczna – przycisk w ramce
   where: { flexDirection: 'row', alignItems: 'center', alignSelf: 'flex-start', maxWidth: '100%', marginTop: 8, paddingVertical: 8, paddingHorizontal: 12, borderRadius: 20, backgroundColor: colors.chip, borderWidth: 1.5, borderColor: colors.outline },
   whereText: { color: colors.text, fontSize: 18, fontWeight: '800', marginHorizontal: 6, flexShrink: 1 },
