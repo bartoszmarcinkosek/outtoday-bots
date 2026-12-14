@@ -1,0 +1,82 @@
+{
+ "note": "Godziny startu znalezione przez bot time_finder (strona organizatora/miejsca/sprzedawcy biletów, godzina sprawdzona na stronie)",
+ "update_event_ids": [
+  {
+   "id": "5bdd1026-6e2d-48fb-bb57-4345ac862bd9",
+   "set": {
+    "start_time": "15:00"
+   }
+  },
+  {
+   "id": "c816c8dd-07b9-42e8-96a5-9e9c758a80d5",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "id": "e60c7944-f476-4569-b265-d2540e3de320",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "id": "62d28016-59bd-40a0-b95b-e93558719de3",
+   "set": {
+    "start_time": "22:00"
+   }
+  },
+  {
+   "id": "b34c51a5-7a13-430e-9742-1655ff835ebb",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "id": "fbdf0868-2d68-4fd4-91cd-3359a9c46621",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "03:00"
+   }
+  },
+  {
+   "id": "d98b9c91-66d1-4aab-97e9-7bbb64d42b96",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "6c408b76-1ce5-4171-82b7-63cf8df7e71d",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "84528b0d-c88c-448e-922a-43336521873a",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "221f2aa8-6e1d-4589-b4fc-cb4416b5e2b5",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "id": "aa1db280-ee52-4390-8b32-cf615005f189",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:30"
+   }
+  },
+  {
+   "id": "225c93c8-6a98-49f2-8a40-91e08fd85ab7",
+   "set": {
+    "start_time": "20:00"
+   }
+  }
+ ]
+}
