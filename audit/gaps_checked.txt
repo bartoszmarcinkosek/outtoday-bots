@@ -315,3 +315,8 @@
 2026-12-14 | 4e889f7f-0696-4e5e-be73-39e69e3667e9 | pin none (PIN_FAR: pinezka dobra, poprawione area)
 2026-12-14 | 34aca54f-c515-4856-bf54-7702a552ab2e | desc none (tylko link do Instagrama)
 2026-12-14 | e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9 | desc none (duplikat – karta zdjęta)
+2026-12-14 | e774c794-c48d-4c8d-8d50-d0684ad08f45 | pin none (tylko dzielnica)
+2026-12-14 | eed4a778-735c-4ab2-b541-978fbca9f4a5 | pin none (karta bez miejsca)
+2026-12-14 | f788ced7-c51f-46f7-8388-d62db1fe4362 | pin none (tylko region Al Dhafra)
+2026-12-14 | f812e211-b54b-474d-83f4-66bc4c19f8ef | pin none (OSM nie zna budynku NYUAD Institute)
+2026-12-14 | 0fc54a16-6261-409b-b3de-25b1bced7d19 | pin none (OSM zna tylko inny oddział – City Walk)
