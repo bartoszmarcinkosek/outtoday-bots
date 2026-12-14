@@ -315,3 +315,8 @@ PRICE_SAYS_FREE 4365eb34-9960-4f85-ad44-ec5864afa80b  # 13.12: Meetup standard t
 PRICE_SAYS_FREE 71b202af-7af1-4881-ae20-1a44e3296ac8  # 13.12: Meetup standard text, not free
 PRICE_SAYS_FREE 7ce21be2-5390-4dc1-8a36-3f63ae39e046  # 13.12: Meetup standard text, not free
 PRICE_SAYS_FREE f296796d-8728-4eff-ab8c-470246d8c916  # 13.12: Meetup standard text, not free
+CAME_BACK 01a05b1d-0f8c-4b14-8d1a-3df5869d7f78  # 14.12: odrzucone były duplikatami Scorpions, ta karta potwierdzona (Live Nation)
+CAME_BACK 545a5594-812d-4910-9312-e17dabdc52b2  # 14.12: tester 14.12 zdjął słabszą kopię Attiko
+CAME_BACK 6d0c10fb-0848-4637-ae27-ac5524f9c7d3  # 14.12: premiera Dune w Reel Cinemas poprawiona przez kontrolę treści 14.12
+CAME_BACK 8ba58057-6fb0-4e17-962b-8409ec4a112e  # 14.12: odrzucona była duplikatem KINO
+CAME_BACK eed4a778-735c-4ab2-b541-978fbca9f4a5  # 14.12: tester 14.12 zdjął duplikat UAE Cup

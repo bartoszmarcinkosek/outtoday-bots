@@ -1,0 +1,78 @@
+{
+ "note": "14.12 przegląd dzienny: readback – NYE The Bay (Radisson RAK) godzina 19:30 ponownie (bot nadpisał na 19:00); Sharjah National Park area – późniejsza poprawka kontroli treści, pomijam. Pending: oferty ukryte przez kontrolę treści bez zmian. Samozatwierdzone: zdjęte festiwalowe herbatki z konta z okazjami @dubaidailydeals (brak oficjalnego źródła), pojedyncze dzieła Almurabbaa Arts Festival, Motor Show Khorfakkan (konto blogera), obóz zimowy RAK Chess (zapisy), promocja jedzenia Murphy's, koktajl z karty Waldorf RAK; Al Ain vs Al Sadd – stadion Hazza bin Zayed (QNA). Sanity: Winter Camp Reem Mall (wrócił obóz odrzucony 2.12), pisownia Jumeirah Mina Al Salam i Dubai Polo & Equestrian Club, zła pinezka Al Quaa.",
+ "reject_event_ids": [
+  "422e8cca-a9fd-4a25-8d95-fd8e2adddd59",
+  "3169098c-5f8a-4ed2-ba44-3e80c13adf04",
+  "319ec769-bf84-4d07-bae3-f3733441cb91",
+  "e77fa3cf-5c8f-4667-bde9-0706e78ba8e3",
+  "8b0c7b78-0708-451a-a9a1-7ba9b9ad9c01",
+  "75306594-fc4a-41ac-96c4-cca6d0edae1c",
+  "1d75b846-62a2-4007-b7c7-1cccb330394d",
+  "a1311a61-3192-4346-910d-57e362d6ca68",
+  "f8544891-15da-4b40-b637-b20fed82fd87",
+  "5d4cdbac-36c0-40cb-9a17-23fafc343908",
+  "c829ca4b-df18-41e9-93f2-b5aaeab4be6d",
+  "8fd2585a-cad1-49ff-b417-80bf77cd7a31",
+  "f756a4e2-704d-4558-935e-cb665009efe1",
+  "8dfe013e-3581-454c-bec7-7acf61ac0a72",
+  "958b8d8a-e35a-4e9d-a037-9f06584415ef",
+  "231ecc9c-02cf-4875-a6a0-5d7f3e2030d9",
+  "205108ac-285f-45a8-b148-898bead8af9d",
+  "66d30026-a22e-41ad-abc9-7d7c2c48bfa0",
+  "49b2fc0d-9bb7-42d5-ae36-1efdd38eeb48",
+  "e903503e-6f72-48d0-a9f9-612e425c2355",
+  "e774c794-c48d-4c8d-8d50-d0684ad08f45",
+  "665d8802-8331-4431-af0c-20c734d67a29",
+  "19b80089-cd8b-4e2d-aeac-f8cb9372e505",
+  "d1471055-6b23-4af7-8cd4-670dd7cf0345",
+  "84822dd3-3645-4e90-858d-1ca6e2481df8",
+  "4f13321a-d8c1-4edb-baba-438821e40f02",
+  "ef86b45f-4b64-451e-a85a-edb019eb770f"
+ ],
+ "reject_deal_ids": [
+  "c2ef3854-4b0d-4e15-ae1a-8a405e2c89df"
+ ],
+ "update_event_ids": [
+  {
+   "id": "06328a68-772a-402c-8728-e46cedb29bf1",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "id": "b4b5f510-eba6-4c14-aec1-a2b4b42084af",
+   "set": {
+    "title": "Al Ain vs Al Sadd (Qatar-UAE Super Shield)",
+    "venue": "Hazza bin Zayed Stadium"
+   }
+  },
+  {
+   "id": "d5201009-281e-4128-a4c7-2e6f53ffd733",
+   "set": {
+    "title": "Stargazing at Al Quaa"
+   }
+  },
+  {
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "set": {
+    "venue": "Jumeirah Mina Al Salam, Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "8c95ff10-665e-4d60-98cb-171cc36ae5f1",
+   "set": {
+    "venue": "Dubai Polo & Equestrian Club"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "d5201009-281e-4128-a4c7-2e6f53ffd733",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}
