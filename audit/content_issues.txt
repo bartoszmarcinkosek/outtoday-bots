@@ -1294,3 +1294,47 @@
 2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird 15% offer required registration by 6 December, which has already passed. | open
 2026-12-14 | event | d5201009-281e-4128-a4c7-2e6f53ffd733 | Stargazing at Al Quaa ✨ — 9th January (Saturday) | city | Al Quaa is a desert area near Al Ain, not Sharjah; city appears wrong. | fixed
 2026-12-14 | event | e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9 | Danish Sait Live - A Stand-up Comedy Show | description | Description is cut off mid-sentence after 'a special appearance by Mr.' | open
+2026-12-15 | event | d7429683-e826-4746-8b3f-4b936fca0d55 | Ajman Arabian Horse Beauty Championship 2027 | venue | Venue is just the city name, and the description says the venue is not yet announced, so the listing is unfinished. | open
+2026-12-15 | event | dda36239-c5f6-4e93-a63f-bcedfab72f20 | Heritage Days Day Three Programme (Invitation Holders) | description | Invitation-only event, so most readers cannot attend; not a general reason to go out. | open
+2026-12-15 | event | 62591395-e960-4715-a036-549ecc659131 | Kseni Ritz at Monkey Bar | description | Mentions RSVP numbers on a poster, which is unclear and irrelevant for a public listing of the DJ night. | open
+2026-12-15 | event | f52ed232-185e-4584-95df-8ed850409ac7 | Yune at Monkey Bar | description | Describes a poster lineup entry, not the event itself; reads as an internal data note. | open
+2026-12-15 | event | f5d7a3e3-6926-4a87-80c9-f69a137a351f | Greg at Monkey Bar | description | Refers to a lineup poster and other sets, not a real description of the DJ night. | open
+2026-12-15 | event | f8ca832d-147f-4782-9b43-360b4d2c42f2 | Somalie at Monkey Bar | description | Refers to a lineup poster and other sets, not a real description of the DJ night. | open
+2026-12-15 | event | c4fee4f9-793d-4461-8edc-82d1cffb12e8 | Soraya Sikander: Solo Exhibition | description | Refers to 'the post' as a source, which is meta text unsuitable for an app listing. | open
+2026-12-15 | event | b0139e7e-6abe-4300-990d-513fcb49ed6e | New Year's Eve Countdown at Ibn AlBahr | description | Vague location ("Dubai or Abu Dhabi") and includes promotional caption text about other Christmas events. | open
+2026-12-15 | event | 62d28016-59bd-40a0-b95b-e93558719de3 | Juno at Bâoli Dubai | start_time | Description says the page gives no start time, but the card sets start_time to 22:00. | open
+2026-12-15 | event | c7049dc0-31aa-4457-8186-9afbba9c29bb | Storytelling with Amal | description | Meta note about the source post instead of an editorial description; kid_friendly true is unsupported. | open
+2026-12-15 | event | e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca | Bani Yas Community Football Tournament | description | Card is mainly a player registration call via Instagram bio, not a reason for a general visitor to go out. | open
+2026-12-15 | event | 54f9ab91-ad77-477a-81a1-c7930dd7e462 | New Year's Eve Celebration at Sheikh Zayed Festival | description | Sentence 'to ring in.' is dangling and garbled, reading as cut off or incomplete. | open
+2026-12-15 | event | 967db789-e2dc-4ae3-b171-afa2b3af84fe | Wednesday Night Improv: Maestro | category | Improv comedy night filed under 'classes'; comedy shows belong in 'music' per the category rule. | open
+2026-12-15 | event | bfbb4365-dfee-4c2f-a3d1-1d85ccecb827 | New Year's Eve at TODA | description | Describes TODA as a corporate events venue; never describes the New Year's Eve event itself. | open
+2026-12-15 | event | db4af7cd-feb0-41b9-a7dd-51af6f1d0ba4 | Ushna Christmas Festive Dining Set Menu | description | Contains leftover caption text about a separate Abu Dhabi branch, unrelated to this Dubai listing. | open
+2026-12-15 | event | 8d216be2-ebce-4a8d-a814-64c79ee0cbd9 | DSF Drone Show | end_time | End time 22:00 conflicts with the description's 10pm show, which would run past 22:00. | open
+2026-12-15 | event | 8d216be2-ebce-4a8d-a814-64c79ee0cbd9 | DSF Drone Show | venue | Venue hedges between The Beach and Bluewaters, reading like unresolved placeholder text. | open
+2026-12-15 | event | c816c8dd-07b9-42e8-96a5-9e9c758a80d5 | URBN Thursday Nights at Be Beach | description | Placeholder text: 'Details are to be announced' gives no real event information. | open
+2026-12-15 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | is_free | is_free is false, but price_text says 'Free to join on Meetup'; the two contradict each other. | open
+2026-12-15 | event | a173db98-98fd-459f-ab20-ab0208f8221c | Toyota Freestyle Car Show Championship at LIWA | description | Says more rounds follow the second round, yet lists three date blocks including 21–22 December; the schedule is confusing. | open
+2026-12-15 | event | 59b56405-9dc2-4be8-b397-44f8fd7806cc | Souq Al Freej (Al Barsha Pond Park) | description | Refers to 'the same mix... listed for this stop', which reads as copied text about another listing and is not a clear description. | open
+2026-12-15 | event | 3822d197-30c4-42dd-ac9a-4ff4c3d659f5 | Barrio Fiesta Dubai 2027 | kid_friendly | Description advertises a family picnic and community performances, so kid_friendly false looks wrong. | open
+2026-12-15 | event | 1607ae36-2253-49ef-8f94-1cf10f12721c | Ras Al Khaimah New Year's Eve festival (RAKNYE) | is_free | Marked not free, but price_text and description say the festival is free from 4 PM. | open
+2026-12-15 | event | ecdc4153-3697-48f9-a6bd-1b430d41e175 | Mother of the Nation Festival (MOTN) 2026-27 Season | kid_friendly | Family festival with free under-10 admission every Monday is marked not kid-friendly. | open
+2026-12-15 | deal | f78d52b1-b2eb-4dbd-8ef7-670f35ac0022 | Shamrock Ladies Night | days_of_week | Set to Friday (4), but the details say the night is held every Thursday. | open
+2026-12-15 | deal | a025ae3b-b2a0-4c8d-8f31-70592a911737 | Al Qasr Brunch | kid_friendly | Details say all ages welcome and the price lists a children's rate, but kid_friendly is false. | open
+2026-12-15 | place | 4e889f7f-0696-4e5e-be73-39e69e3667e9 | Sharjah National Park | is_free | Free status is unclear, but this judgment needs the source page, so no issue here. | open
+2026-12-15 | place | a18558c9-4fa7-4dfc-b2e8-26efe539f33b | Skate Park at The Blocks | is_free | Marked not free, but the description says the skate park is free. | open
+2026-12-15 | place | 627ead3a-2b48-4d7e-8c65-24a0ec5c7778 | Friday Market Musaffah | description | A weekly bazaar selling plants, household goods and clothes reads as an ordinary shop or market visit, not a reason to go out. | open
+2026-12-15 | place | f06c5bac-7f05-4886-9789-c6c9af6c83ed | Masaar Skate Park | is_free | Marked not free, but the description says it is free to use. | open
+2026-12-15 | deal | 613ab812-b742-4c85-9263-ea6dcf561ddb | Afternoon Tea & Delights at Café 302 | deal_type | Afternoon tea (15:00-18:00) is filed as lunch; the category does not match the offer. | open
+2026-12-15 | deal | ad3bcc3e-eb31-47c8-a84d-00d424042d13 | Cocktail of the Day | start_time | An 08:00 start for a bar happy hour running to 01:00 looks like a wrong time; likely an evening start. | open
+2026-12-15 | deal | 7ccfdbde-3e5d-43c5-bae2-ef8a4926d797 | Anise Saturday Family Brunch | kid_friendly | Described as a family buffet brunch with entertainment, yet kid_friendly is false. | open
+2026-12-15 | deal | d42faec5-ee76-4143-ae2e-c7a62cd3cfc0 | Afternoon Tea at La Farine | deal_type | Afternoon tea is filed as lunch; the category does not fit this offer. | open
+2026-12-15 | deal | ec586754-eca0-4c0c-8235-69264e7fb514 | Happy Hour | start_time | Not an issue; placeholder check passed. | open
+2026-12-15 | deal | 6dcce764-3e47-4053-a346-bbe1c2157474 | Day pass: Rosewood Abu Dhabi | kid_friendly | Details offer free kids access and a kids club, but kid_friendly is false. | open
+2026-12-15 | deal | 894fa971-1439-4468-8971-580a641ec3a1 | Pizza & Brew | start_time | Start time 15:00 conflicts with details: weekends start at 12NN, while 15:00 applies only to weekdays. | open
+2026-12-15 | deal | e11a06f5-c69d-4088-90bf-cf0a66d7a7f5 | Sunday Apéro | details | Details say two hours, but start and end times (16:00 to 20:00) span four hours. | open
+2026-12-15 | deal | 1d6b1174-2ffe-4436-bbd3-c4400089cce2 | Irish Sunday Roast | days_of_week | Title says Sunday Roast, but the deal also runs on Saturday. | open
+2026-12-15 | deal | 1326bdb3-939d-4a9f-815e-dc25b223bc61 | Late Night Brunch | price_text | Contains the "/" character as a separator, which is not clean display text. | open
+2026-12-15 | deal | 5bf0e530-c9dc-4fc6-9b55-e328e7b115b6 | Sundown Society Brunch | end_time | Details say a three-hour sitting, but 17:00 to 23:00 is six hours. | open
+2026-12-15 | deal | 3eda6ee5-c2f3-48b4-945b-3cb50b09e395 | Ladies Night Special at Black Goose | end_time | Details say the offer lasts two hours, but 20:00 to 23:00 is three hours. | open
+2026-12-15 | deal | de9ad05a-be0e-4fb4-bec8-9aacbd33e41c | Unlimited Pizza and Beer | end_time | Details describe a two-hour package, but 15:00 to 19:00 is four hours. | open
+2026-12-15 | deal | 587ca82b-9c48-4428-939d-41340910965e | Wings Wednesday | deal_type | Described as an all-day wings offer, not a time-limited happy hour; deal_type looks wrong. | open
