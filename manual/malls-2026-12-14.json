@@ -1,0 +1,26 @@
+{
+ "note": "14.12.2026: strony wydarzeń centrów handlowych (Ibn Battuta, MoE, Festival City, Yas Mall, Dubai Mall – te już były w bazie). Nowe: The Galleria Al Maryah Island. Dane ze strony mallu.",
+ "events": [
+  {
+   "title": "Winter Wonderland at The Galleria Al Maryah Island",
+   "category": "family",
+   "start_date": "2026-12-07",
+   "end_date": "2026-12-26",
+   "start_time": "10:00",
+   "end_time": "22:00",
+   "venue": "The Galleria Al Maryah Island",
+   "area": "Al Maryah Island",
+   "city": "Abu Dhabi",
+   "is_free": true,
+   "price_text": "Free",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "Free festive village at The Galleria with an eight-metre tree, games, workshops, puppet shows and giveaways. Meet Santa until 24 December.",
+   "official_url": "https://www.thegalleria.ae/en/event/winter-wonderland-2026",
+   "lat": 24.5016,
+   "lng": 54.3877,
+   "status": "pending",
+   "source_name": "The Galleria (strona mallu)"
+  }
+ ]
+}
