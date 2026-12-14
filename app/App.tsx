@@ -27,7 +27,7 @@ import { CityStats, Onboarding } from './src/onboarding';
 import { notifyAsk, notifyAsked, notifyAvailable, onNotificationTap, syncReminders, syncWeekend } from './src/notify';
 import { deepLinkId, newBanner, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
-import { INVITE_KEY, inviteContent, shouldOfferInvite } from './src/invite';
+import { INVITE_KEY, inviteContent, inviteOpen, shouldOfferInvite } from './src/invite';
 import { AboutSheet } from './src/about';
 import { BigButton, CalendarSheet, DetailSheet, LocationSheet } from './src/sheets';
 import { cat, colors, dealStyle, fonts } from './src/theme';
@@ -446,7 +446,7 @@ function Main({ fresh }: { fresh: boolean }) {
   };
   const toggleFav = (key: string) => {
     learnFrom(all.find((i) => i.key === key), favs.includes(key) ? -SIGNAL.fav : SIGNAL.fav);
-    if (shouldOfferInvite(favs.length, favs.includes(key) ? favs.length - 1 : favs.length + 1, false)) offerInvite();
+    if (inviteOpen() && shouldOfferInvite(favs.length, favs.includes(key) ? favs.length - 1 : favs.length + 1, false)) offerInvite();
     setFavs((prev) => {
       const adding = !prev.includes(key);
       const it = adding ? all.find((i) => i.key === key) : undefined;
@@ -823,9 +823,11 @@ function Main({ fresh }: { fresh: boolean }) {
             <Text style={styles.brand}>OutToday</Text>
             <Ionicons name="information-circle-outline" size={18} color={colors.muted} style={{ marginLeft: 6, marginTop: 4 }} />
           </Pressable>
-          <Pressable onPress={() => shareApp('header')} hitSlop={10} style={styles.headBtn} accessibilityRole="button" accessibilityLabel="Tell a friend about OutToday">
-            <Ionicons name="share-social-outline" size={26} color={colors.text} />
-          </Pressable>
+          {inviteOpen() && (
+            <Pressable onPress={() => shareApp('header')} hitSlop={10} style={styles.headBtn} accessibilityRole="button" accessibilityLabel="Tell a friend about OutToday">
+              <Ionicons name="share-social-outline" size={26} color={colors.text} />
+            </Pressable>
+          )}
           <Pressable onPress={() => setShowSuggest(true)} hitSlop={10} style={styles.headBtn} accessibilityLabel="Suggest an event">
             <Ionicons name="add-circle-outline" size={28} color={colors.text} />
           </Pressable>
