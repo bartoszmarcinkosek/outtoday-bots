@@ -263,4 +263,12 @@ export const PHOTO_OFF = new Set<string>([
   'dc895a44-c843-45fe-89cc-676b5f84ddff', // Mums' Mahjong Morning – AI 2026-12-14: Mums-only event shows a man, and the game pictured is not mahjong. (było community-1)
   '54f9ab91-ad77-477a-81a1-c7930dd7e462', // New Year's Eve Celebration at Sheikh Zayed Festival – AI 2026-12-14: Shows a beach and sea waterfront, but the venue is inland in Al Wathba desert (było nye-4)
   'ce117df9-095f-4f85-aceb-9151bdf01f2d', // Future Champions Karate Performance – AI 2026-12-14: Shows an outdoor sunset seafront, not a karate showcase at an indoor mall, and at the wrong time of day. (było family-50)
+  '066538ed-01a3-48fe-ad47-242de52a3491', // The First Group Wedding Ceremony for University of Sharjah Graduates 2 – AI 2026-12-14: Shows a casual board game gathering, not a group wedding ceremony at a university. (było community-1)
+  '0c3a275e-337f-4f6b-ad4d-acdc4309b204', // HIGHLANDER Kamnik Savinja Alps – AI 2026-12-14: Card is a mountain hiking event in Slovenia, not a football stadium. (było sport-1)
+  '45c8f407-84df-4b2c-8d00-e7f63056c1fe', // End of Year Skating Night – AI 2026-12-14: Card is an indoor ice skating rink in Sharjah; photo shows an outdoor beach picnic. (było family-4)
+  '53173f2d-507b-4471-857c-583783db41e6', // Latin Jazz (Ladies) – AI 2026-12-14: Shows male jazz musicians performing, not a women's dance class; men on a ladies-only item. (było jazz-1)
+  '6f89d234-72bc-4e20-a313-a80bce43db62', // Julian Alps Adventure – AI 2026-12-14: Football stadium picture for a mountain adventure in the Julian Alps (było sport-1)
+  '7811a04a-f623-4637-b7f8-df9a39a4f9ad', // 14th Sharjah International Open Para Athletics Meeting 2027 – AI 2026-12-14: Shows padel at night, but the card is a daytime para athletics track meeting. (było sport-50)
+  'a2d5605c-1bb2-4239-ab63-49a1f4b8ba72', // UN Chamber Music Society Concert – AI 2026-12-14: A large pop/rock arena show doesn't match a small chamber music recital. (było concert-7)
+  'f580c249-942d-4e2d-8392-7e700bd93bc8', // Weekly Adoption and Foster Event in Dubai – AI 2026-12-14: Card is about meeting rescue dogs and puppies for adoption; photo shows a board game gathering with no pets. (było community-1)
 ]);
