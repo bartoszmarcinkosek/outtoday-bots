@@ -2535,6 +2535,28 @@
    "trusted": true,
    "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
    "default_venue": "Tashkeel"
+  },
+  {
+   "id": "fujairah_equestrian_champs",
+   "name": "Fujairah Equestrian Championships (organising committee)",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://eqstrnchamps.fujairah.ae/"
+   ],
+   "trusted": true,
+   "note": "14.12.2026: oficjalna strona komitetu organizacyjnego (rząd Fudżajry) – pokazy koni arabskich, ujeżdżenie, skoki; cotygodniowy przegląd małych emiratów"
+  },
+  {
+   "id": "art_uaq",
+   "name": "ART UAQ (live art festival, Casa Mikoko)",
+   "city": "Umm Al Quwain",
+   "single_venue": false,
+   "urls": [
+    "https://www.artuaq.com/"
+   ],
+   "trusted": true,
+   "note": "14.12.2026: strona organizatora corocznego festiwalu sztuki w Umm Al Quwain; cotygodniowy przegląd małych emiratów"
   }
  ]
 }
