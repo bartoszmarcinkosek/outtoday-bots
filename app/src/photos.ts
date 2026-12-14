@@ -1683,6 +1683,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 14.12.2026: zdjęcia z Unsplash (obejrzane) – miejsca czekały ukryte bez pasującego zdjęcia
+  ['05afd3c9-3271-40a9-b1bc-df1003a7d530', ['rollercoaster-90']],  // The Storm Coaster (Dubai Hills Mall) – wagoniki na torze
+  ['ccef48fc-7615-481b-9971-eec09015ddec', ['dinosaurs-90']],  // Dino World (RAK) – model dinozaura w parku
   ['8e23052b-42ee-4d0c-9c17-26038f08b803', ['lm_khorfakkan_beach-2']],  // Khorfakkan Marine Festival – promenada Chorfakkan, nie scena EDM (tester B 14.12)
   // tester A 14.12: obozy zimowe z basenem z kulkami / piknikiem nad morzem, spektakle dla dzieci z latawcem
   ['043aeb1e-5130-4ee6-990e-c5adb1aa1e03', ['lm_p_the_green_planet-1']],  // Winter Camp: Rainforest Edition – wnętrze Green Planet, nie basen z kulkami
