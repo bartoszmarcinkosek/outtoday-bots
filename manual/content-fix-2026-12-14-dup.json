@@ -1,0 +1,61 @@
+{
+ "note": "14.12.2026: duplikaty z diag_dupes3 (najszersze sito + AI), każdą parę sprawdzone; zostaje karta z godziną / pełniejszym miejscem. Sounds of Memory (dup 04cd2ca5); Abu Dhabi GP 2027 (dup 9288db4a); Yvonne at JazzBar (dup c5372e9d); Fi'lia Christmas Brunch (dup 21a5a1eb); Blondish at Surf Club (dup 8f7789f8); Jason Derulo at URBN (dup feb76073, ma godzinę); Zuma RAK NYE (dup 0d8e3341); RAKNYE Festival (dup 1607ae36)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "249baa79-46e3-47c9-9ed3-1567d256774e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "69f1d4af-6d0a-42bb-9a2d-8787182984d9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b0a5185-37c0-43ac-9d7b-8a8c2fd7b690",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6fd27f04-17af-42c7-83bb-786464539e79",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fe49d967-5f31-42b1-8bfd-d02d7db8994f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e60c7944-f476-4569-b265-d2540e3de320",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "977f5964-ec5f-46a0-a353-18d822aaf1cb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5107557b-dd50-417b-ba63-ffc98f6d6d19",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
