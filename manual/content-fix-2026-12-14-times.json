@@ -1,0 +1,160 @@
+{
+ "note": "14.12: godziny i ceny z postów na Instagramie (diag_notime_ig, bez AI, każda sprawdzona ręcznie); duplikat Athr × The Rage Oasis (zostaje Athar × The Rage Oasis). Wpisy z postów wieloobiektowych (Saadiyat Rotana, FIVE, Serenata, Tong Thai) pominięte – godzina dotyczy innego lokalu.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "b3bda62f-d788-4863-ba85-f31bec2f7937",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0686576c-ad94-493b-b26a-2e34cdcd3e04",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ebadf8b1-696b-4f3b-81e4-2f76d47fce2a",
+   "set": {
+    "start_time": "08:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa541171-07ac-4084-a8a0-3592b1610b30",
+   "set": {
+    "start_time": "11:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8bf7bf45-ce66-4803-b6bc-35589a8ea949",
+   "set": {
+    "start_time": "11:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aac3a7ad-dcb0-48e8-9830-8b315a73ce24",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6919a7f0-53c8-47db-b520-cf72bdd5303c",
+   "set": {
+    "start_time": "10:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a173db98-98fd-459f-ab20-ab0208f8221c",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddab6b42-364b-454c-a213-7eea8a98c3c0",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c4fee4f9-793d-4461-8edc-82d1cffb12e8",
+   "set": {
+    "start_time": "10:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4419e1a6-26fd-4d6a-a014-26e0e12aa9dc",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7754fca0-8cad-4cb4-879f-09c98178faf8",
+   "set": {
+    "start_time": "12:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "085318b3-07e4-441f-be2f-0fb31f01e5a5",
+   "set": {
+    "start_time": "12:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "559eb3a5-414e-4095-a865-0e3b7f049a01",
+   "set": {
+    "start_time": "12:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a07e44d6-b187-4462-88a6-bcb9c04caac7",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59b56405-9dc2-4be8-b397-44f8fd7806cc",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d508474c-d720-4998-a906-066c4148d9f0",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9309c22a-257f-4989-8773-3f345c29dec6",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da49adf3-47fc-464e-bfa8-bcee87f3a4fe",
+   "set": {
+    "price_text": "AED 165 per adult, AED 83 per child (6–11)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "be1af85d-a735-49a7-9222-f137fe2cc125",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
