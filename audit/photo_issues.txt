@@ -275,9 +275,8 @@
 2026-12-13 | event | d7278dc8-f120-4489-94ea-0806d07322d8 | Disney's Frozen Live in Concert in Abu Dhabi | got cinema_indoor-2 | AI: A cinema interior does not match a live concert at Etihad Arena.
 2026-12-13 | event | df49db2f-97ec-4bd3-b6a9-0fc2850e34e1 | Festive Cake Mixing and Drunch | got xmas-73 | AI: Night gala picture for a daytime festive cake mixing and drunch session.
 2026-12-14 | event | 967db789-e2dc-4ae3-b171-afa2b3af84fe | Wednesday Night Improv: Maestro | got workshop-80 | AI: Shows an office-style design meeting, not an improv theatre night or performance.
-2026-12-14 | event | 40b53028-f613-4249-8ccd-eb99f8be228e | Walkathon at Al Rahbah Square | got sport-4 | AI: A boxing ring and crowd don't match an outdoor community walkathon at a square.
-2026-12-14 | event | 50fd7c8d-e01e-4b1e-9cf0-cd074a488859 | Christmas Day Brunch at Toad in the Hole | got xmas-9 | AI: Shows a beachfront sunset, but the venue is a golf-themed sports bar, and the event is a 13:00 brunch.
-2026-12-14 | place | 4ba09a3c-e322-4277-af86-629b076d3f3e | HUOM. Culinary Canvas | got workshop-81 | AI: Shows an art or drawing class, not a hands-on cooking studio with a kitchen.
-2026-12-14 | place | 9764d2cc-c6d9-4dec-ba33-3c3645dd773f | Maison Terraē | got workshop-80 | AI: Shows a design or office meeting, not a ceramics studio or pottery workshop.
-2026-12-14 | place | e0cfb497-1c4e-48d1-838a-5ab6a0cca41d | The Mud House Studio | got workshop-81 | AI: Shows drawing or painting class, not a pottery studio with wheels or clay.
-2026-12-14 | place | f7f75857-1095-4133-8787-02828f39e290 | Children City | got kids_indoor-1 | AI: Shows a children's play area, not a science learning centre with galleries and a planetarium.
+2026-12-14 | place | 4ba09a3c-e322-4277-af86-629b076d3f3e | HUOM. Culinary Canvas | got workshop-81 | AI: Shows an art or drawing class, not a hands-on cooking studio.
+2026-12-14 | place | 9764d2cc-c6d9-4dec-ba33-3c3645dd773f | Maison Terraē | got workshop-80 | AI: Shows a design or fashion office, not a ceramics studio with pottery or wheel-throwing.
+2026-12-14 | place | f7f75857-1095-4133-8787-02828f39e290 | Children City | got kids_indoor-1 | AI: Shows a soft-play hall, not a science learning centre with galleries and planetarium.
+2026-12-14 | event | 40b53028-f613-4249-8ccd-eb99f8be228e | Walkathon at Al Rahbah Square | got sport-4 | AI: Shows a boxing event, not an outdoor community walkathon at a square.
+2026-12-14 | event | e573d9a7-6e70-4000-a4c9-73ebb3541cdb | LEGO Fest Hunt | got family-4 | AI: Outdoor beach picnic scene, not an indoor LEGO hunt at a Dubai megastore.
