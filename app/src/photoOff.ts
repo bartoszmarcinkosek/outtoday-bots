@@ -261,6 +261,6 @@ export const PHOTO_OFF = new Set<string>([
   'e573d9a7-6e70-4000-a4c9-73ebb3541cdb', // LEGO Fest Hunt – AI 2026-12-14: Outdoor beach picnic scene, not an indoor LEGO hunt at a Dubai megastore. (było family-4)
   'a851aa85-49b1-47f2-bd44-9c2ed6e7e397', // Ladies Who Tech – AI 2026-12-14: Event is for women in tech, but a man is central in the photo. (było community-3)
   'dc895a44-c843-45fe-89cc-676b5f84ddff', // Mums' Mahjong Morning – AI 2026-12-14: Mums-only event shows a man, and the game pictured is not mahjong. (było community-1)
-  '54f9ab91-ad77-477a-81a1-c7930dd7e462', // New Year's Eve Celebration at Sheikh Zayed Festival – AI 2026-12-14: Beach and sea setting for an inland festival venue in Al Wathba. (było nye-4)
-  'ce117df9-095f-4f85-aceb-9151bdf01f2d', // Future Champions Karate Performance – AI 2026-12-14: Shows a sunset beach walk, not a karate showcase at a mall, and the time is wrong for an 11:00 event. (było family-50)
+  '54f9ab91-ad77-477a-81a1-c7930dd7e462', // New Year's Eve Celebration at Sheikh Zayed Festival – AI 2026-12-14: Shows a beach and sea waterfront, but the venue is inland in Al Wathba desert (było nye-4)
+  'ce117df9-095f-4f85-aceb-9151bdf01f2d', // Future Champions Karate Performance – AI 2026-12-14: Shows an outdoor sunset seafront, not a karate showcase at an indoor mall, and at the wrong time of day. (było family-50)
 ]);
