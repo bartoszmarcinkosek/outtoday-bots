@@ -125,27 +125,52 @@ def ig_user_id(tok: str) -> str:
 
 
 _waited: dict = {}
+_usage = {"calls": 0, "max": 0}
+
+
+def _pace(resp) -> None:
+    """14.12.2026: tempo według nagłówka X-App-Usage (procent limitu aplikacji: liczba zapytań, czas CPU, czas łączny).
+    Zamiast uderzać w limit i czekać po 20 min (2 noce przerwane po 350 min), bot zwalnia, zanim limit się skończy."""
+    try:
+        u = json.loads(resp.headers.get("x-app-usage") or "{}")
+    except ValueError:
+        u = {}
+    m = max([int(v) for v in u.values() if isinstance(v, (int, float))] or [0])
+    _usage["calls"] += 1
+    _usage["max"] = m
+    if _usage["calls"] % 25 == 0:
+        print(f"[limit Instagrama] zużycie {u} po {_usage['calls']} zapytaniach", flush=True)
+    if m >= 90:
+        time.sleep(300)
+    elif m >= 75:
+        time.sleep(60)
+    elif m >= 50:
+        time.sleep(12)
 
 
 def recent_posts(tok: str, ig: str, username: str) -> tuple[dict | None, str]:
     fields = (f"business_discovery.username({username})"
               f"{{username,name,followers_count,media.limit({POSTS_PER_ACCOUNT}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}")
-    for attempt in range(3):
-        try:
-            r = requests.get(f"{G}/{ig}", params={"fields": fields, "access_token": tok}, timeout=40).json()
-            break
-        except requests.RequestException as e:
-            time.sleep(5 * (attempt + 1))
-            r = {"error": {"message": str(e)}}
-    if "error" in r:
+    for tries in range(4):
+        r = {"error": {"message": "brak odpowiedzi"}}
+        for attempt in range(3):
+            try:
+                resp = requests.get(f"{G}/{ig}", params={"fields": fields, "access_token": tok}, timeout=40)
+                _pace(resp)
+                r = resp.json()
+                break
+            except (requests.RequestException, ValueError) as e:
+                time.sleep(5 * (attempt + 1))
+                r = {"error": {"message": str(e)}}
+        if "error" not in r:
+            return r.get("business_discovery"), ""
         msg = r["error"].get("message", "błąd")
-        if "request limit" in msg and not _waited.get(username):
-            _waited[username] = True
-            print(f"[limit Instagrama] czekam 20 min przy @{username}", flush=True)
-            time.sleep(20 * 60)
-            return recent_posts(tok, ig, username)
-        return None, msg[:160]
-    return r.get("business_discovery"), ""
+        if "request limit" not in msg:
+            return None, msg[:160]
+        # limit mimo tempa: krótsze, powtarzane czekanie (10 min, do 3 razy), zamiast jednego 20-min i pominięcia konta
+        print(f"[limit Instagrama] czekam 10 min przy @{username} (próba {tries + 1})", flush=True)
+        time.sleep(600)
+    return None, msg[:160]
 
 
 def main() -> int:
