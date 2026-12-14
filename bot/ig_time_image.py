@@ -21,7 +21,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(__file__))
 import cachefix  # noqa: F401,E402  (budżet miesięczny + zapis kosztu)
 import run as R  # noqa: E402
-from instagram import G, ig_user_id  # noqa: E402
+from instagram import G, ig_user_id, _pace  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 DAYS = int(os.environ.get("DAYS") or 30)
@@ -75,9 +75,12 @@ def main() -> int:
     client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"].strip(), max_retries=4)
     fixes, log = [], []
     for h, es in sorted(by.items(), key=lambda kv: min(x["start_date"] for x in kv[1])):
-        r = requests.get(f"{G}/{ig}", params={"fields": f"business_discovery.username({h}){{media.limit(80){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}",
-                                               "access_token": tok}, timeout=60).json()
-        time.sleep(1)
+        # 14.12.2026: było media.limit(80) z children – jedno zapytanie zużywało dużo limitu czasu/CPU aplikacji i limit kończył
+        # się po ~50 kontach. Teraz 25 postów (karty są z ostatnich tygodni) i tempo według X-App-Usage (instagram._pace).
+        resp = requests.get(f"{G}/{ig}", params={"fields": f"business_discovery.username({h}){{media.limit(25){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}",
+                                                  "access_token": tok}, timeout=60)
+        _pace(resp)
+        r = resp.json()
         if "error" in r:
             print(f"IT|ERR|@{h}|{r['error'].get('message', '')[:90]}")
             if "request limit" in r["error"].get("message", ""):
