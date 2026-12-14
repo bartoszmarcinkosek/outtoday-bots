@@ -1695,6 +1695,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b29c3e68-5d49-4f38-8267-8cd2533662fb', ['xmas-101']], // 14.12 Galleria Winter Wonderland
+  ['59f9dcf3-c022-48cf-9935-a22510ef2b12', ['dinosaurs-90']], // 14.12 Dinosaurs Immersive Odyssey
+  ['66f83146-3d62-4a4f-9400-6fd72d0f8566', ['talk-51']], // 14.12 Being Raise Ready
+  ['22d52562-aa62-4dea-855a-bb4a8592ac3a', ['xmas-103']], // 14.12 Symphony of Healers market
+  ['90896003-e9b8-43f6-b2b0-c6d81afdf9d2', ['karting_indoor-1']], // 14.12 No Grip DXB
+  ['56a52ac7-a4a1-44a6-bbde-06213c6520b5', ['arcade-90']], // 14.12 PAC-MAN Live
+  ['b7544932-4d70-4398-a1f1-62a1bfef54e5', ['arcade-92']], // 14.12 Quiz Room Dubai
+  ['396aeff5-fc2a-4125-b620-ed816f91e59c', ['escape-91']], // 14.12 Brain Game Dubai
+  ['09c8188c-807c-435d-b7ac-a34261df1f3e', ['arcade-91']], // 14.12 3D Blacklight Minigolf
   ['40b53028-f613-4249-8ccd-eb99f8be228e', ['fun_run_park-60']], // 14.12 Walkathon (był ring bokserski)
   ['f3dafd72-ae05-42b6-8a65-1f167668ea8f', ['zoo-1']], // 14.12 Animal Enrichment Family Day, Dubai Safari
   ['e573d9a7-6e70-4000-a4c9-73ebb3541cdb', ['kids_indoor-50']], // 14.12 LEGO Fest Hunt
