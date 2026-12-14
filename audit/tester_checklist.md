@@ -205,3 +205,7 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-14 | Ucięte tytuły/miejsca (nawias bez końca, „Jumeirah Be”, „(30 J”); opisy zaczynające się od „It is…/Also includes…/The caption…” | Darzelli, Saffar Kitchen Collective, ABBA Reunion, Schalk Bezuidenhout, Tapasake, Mina's Kitchen | poprawione ręcznie
 2026-12-14 | Produkt (tort Yule Log), wystrój i warsztaty świąteczne w galeriach (Dubai Mall Winter Wonderland, Ibn Battuta) | Yule Log Cake (Raffles), Winter Wonderland at Dubai Mall | odrzucone (jak programy galerii 6.12/10.12)
 2026-12-14 | Dwa miejsca dla tej samej plaży (Al Heerah / Al Heera Beach, Szardża) | Al Heerah Beach (bez odznaki) | odrzucona słabsza
+2026-12-15 | Plenerowy festiwal sylwestrowy ze zdjęciem gali w sali balowej (nye-50) | NYE at Sheikh Zayed Festival, RAKNYE (Jais Festival Ground) | photos.ts ONLY_IF nye-50 bez festival/jais/fireworks/park
+2026-12-15 | Karta z PHOTO_FALLBACK, którego klucz ma tylko zdjęcia z ONLY_IF, spadała do ostatniej siatki kategorii (regaty → kort padla, sport-50) | UAE Modern Sailing Championship Heat 1/2 | PHOTO_PICK sailing-2; przy kluczu z ONLY_IF w PHOTO_FALLBACK sprawdź, co karta naprawdę dostaje w PA
+2026-12-15 | Post o wynajmie sali na imprezy firmowe zamieniony w „NYE at TODA”; plakat z line-upem baru jako osobna karta na każdego DJ-a (3 karty 19.12) | NYE at TODA, Monkey Bar 19.12 | odrzucone / połączone
+2026-12-15 | Abracadabra (Platinumlist 107897 → Dukan Al Alab) dodana ponownie po odrzuceniu 27.11 | Dubai Opera 18–19.12 | odrzucone (drugi raz)

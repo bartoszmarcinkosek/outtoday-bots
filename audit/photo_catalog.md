@@ -893,3 +893,36 @@ talk-51 | panel dyskusyjny: czworo prelegentów w fotelach z mikrofonami, widown
 lm_louvre-13 | (zdjęcie zdalne Unsplash, opis z Unsplash) „brązowe kartonowe pudło na szarej betonowej podłodze” – opis nie wskazuje Luwru
 lm_museum_future-11 | (zdjęcie zdalne Unsplash, opis z Unsplash) Museum of the Future w Dubaju
 lm_museum_future-3 | (zdjęcie zdalne Unsplash, opis z Unsplash) duży budynek z wielkim „wężem” na fasadzie
+rollercoaster-90 | (zdalne) pętla kolejki górskiej z wagonikami pełnymi ludzi, niebo
+diving-91 | (zdalne) nurek swobodny schodzi w błękitnej wodzie nad rafą, promienie słońca
+fishmarket-2 | hala targu rybnego nad wodą: ryby na ladach, sprzedawcy, łodzie dhow w tle
+diving-90 | (zdalne) rafa koralowa z czerwonymi koralami i ławicą pomarańczowych rybek
+waterpark-91 | (zdalne) wieża zjeżdżalni wodnych nad basenem, kąpiący się
+desert-33 | obóz na pustyni nocą: podświetlone namioty-tipi na piasku, granatowe niebo
+skatepark-80 | skater w betonowej misce skateparku o zachodzie, palmy
+horse_stable-1 | siwy koń arabski prowadzony przez mężczyznę w kandurze przed stajnią z łukami
+running-50 | nocny bieg: biegacze z czołówkami i świecącymi opaskami na promenadzie, wieżowce w tle
+xmas-103 | świąteczny jarmark pod palmami o zmierzchu: drewniane stragany z lampkami, spacerowicze
+fun_run_park-60 | tłum uczestników (też kobieta w abai, dzieci) idzie do dmuchanej bramy startu w parku o świcie
+lm_p_the_green_planet-3 | wnętrze The Green Planet: tropikalna roślinność, kręcone drzewo, szklany dach
+xmas-114 | świąteczny stół z indykiem, piwem, winem i crackersami, ręce gości (posiłek)
+dinosaurs-90 | (zdalne) model tyranozaura wśród skał i zieleni
+ladies_night-93 | (zdalne) kobieta z drinkiem na imprezie w sali ze światłami
+xmas-105 | bufet świąteczny w hotelu: indyk, puddingi, kieliszki szampana, choinka, kucharz (posiłek)
+xmas-101 | wielka choinka w atrium centrum handlowego ze szklanym dachem, klienci (też w abai i kandurze)
+xmas-122 | (zdalne) nakryty stół w ciemnej restauracji, rozmyta choinka w tle (posiłek)
+xmas-97 | (zdalne) lukrowane pierniczki świąteczne z góry
+kitesurf-80 | kitesurferzy na turkusowych falach, kolorowe latawce na niebie
+camel-81 | karawana wielbłądów z jeźdźcami na wydmach o zachodzie słońca
+lm_p_spice_souk-32 | prawdziwe zdjęcie: worki i beczki z przyprawami przed sklepem w Spice Souk
+lm_p_emirates_park_zoo-2 | prawdziwe zdjęcie: słoń przy kamiennym murze wybiegu, błękitne niebo
+lm_burj_khalifa-31 | Burj Khalifa nocą podświetlony na niebiesko, fontanny i wieżowce
+lm_p_souq_al_kabeer-2 | prawdziwe zdjęcie: zadaszona drewnianą konstrukcją uliczka Souq Al Kabeer, kafle, sklepy
+museums-81 | sala muzeum historii naturalnej: szkielety mamuta i dinozaurów, zwiedzający
+xmas-109 | długi stół wigilijny ze świecami, złotymi talerzami i choinką w eleganckiej sali (posiłek)
+sport-50 | kort padla nocą pod lampami, czworo graczy (padel, nie tenis)
+lm_p_dhayah_fort-1 | prawdziwe zdjęcie: gliniany mur fortu Dhayah z blankami, skaliste góry, błękitne niebo
+bee_garden-80 | pszczelarz w białym kombinezonie trzyma ramkę z plastrem, ule, palmy
+lm_jebel_jais-31 | prawdziwe zdjęcie: czerwona pinezka z napisem JEBEL JAIS przy balustradzie punktu widokowego, góry
+lm_p_wadi_shawka-1 | prawdziwe zdjęcie: wąski skalisty kanion wadi Shawka z wodą w dole
+tethered_balloon-40 | biały balon na uwięzi nad wybrzeżem o zachodzie, turkusowa woda i plaża

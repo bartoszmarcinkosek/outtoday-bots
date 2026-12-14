@@ -755,7 +755,7 @@ const ONLY_IF = new Map<string, RegExp>([
   // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
   ['brunch-62', /^(?![\s\S]*(after ?party|\bdj\b))/i],
   // tester A 10.12: gala w sali balowej (nye-50) przy imprezie sylwestrowej na plaży wyspy (Maya NYE Beach Party); fajerwerki nad plażą (nye-4) przy gali w hotelu w mieście
-  ['nye-50', /^(?![\s\S]*(beach|island|yacht|boat))/i],
+  ['nye-50', /^(?![\s\S]*(beach|island|yacht|boat|festival|jais|fireworks|park\b))/i],  // tester A 15.12: gala w sali balowej przy plenerowych festiwalach sylwestrowych (Sheikh Zayed Festival, RAKNYE)
   ['nye-4', /^(?![\s\S]*gala dinner)/i],
   // tester A 10.12: gala z czerwonymi obrusami w sali balowej (xmas-73) przy kolacji na plaży (Cielo, Five Luxe JBR) i lunchu na dachu (Luchador)
   ['xmas-73', /^(?![\s\S]*(beach|rooftop|terrace|seaside|\bpool|\bjbr\b|fiesta))/i],
@@ -962,7 +962,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['concert-8', /arab|tarab|\boud\b|khaleeji|emirati|kuwaiti|haifa|elissa|fairuz|kalthoum|abdel halim|jasmine|kawkab|al sharq|kulthum|dopa world|kfoury|al majed|jassmi|macias|zikr/i],
   ...['concert-1', 'concert-2', 'concert-6', 'concert-7'].map((n) => [n, /^(?![\s\S]*(open mic|speakeasy|jazz ?bar|bingo|acoustic|intimate|listening))/i] as [string, RegExp]),  // tester A 9.12: Bongo's Bingo i kameralny akustyczny Mike Massy dostawali scenę festiwalu z laserami
   // tester A 9.12: arabskie meze (food-1/2) przy kolacji świątecznej we dwoje, azjatyckim menu w Mekong i brunchu z rosé
-  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|sake|mekong|ros[ée]\b|riviera|italian|candlelit|for two))/i] as [string, RegExp]),
+  ...['food-1', 'food-2'].map((n) => [n, /^(?![\s\S]*(christmas|xmas|festive|boxing day|mistletoe|asian|thai|chinese|japanese|sushi|sake|mekong|ros[ée]\b|riviera|italian|candlelit|for two|new year|nye|alpine|slope))/i] as [string, RegExp]),
   ['sailing-1', /dhow|traditional/i],
   ['sailing-2', /sail ?gp|sail grand prix|catamaran|\bf50\b/i],
 ]);
@@ -1695,6 +1695,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['df208256-9d8c-4504-919c-126c41a6b390', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 2 – regaty, a dostawało kort padla (tester A 15.12)
+  ['ef42c37a-6822-4b69-b296-12930a2e4207', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 1 – jw. (tester A 15.12)
+  ['55b130e3-9ff3-4ba0-8c9a-71684bfb2dc3', ['xmas-97']],  // Gingerbread Creations (Zest, Al Ain Rotana) – pierniki, a dostawało stół z indykiem i piwem (tester A 15.12)
+  ['2afa3ae5-bd77-4927-8956-4186d476602e', ['xmas-9']],  // Festive BBQ & Movie Night (DoubleTree Fujairah) – BBQ i film pod gwiazdami, a dostawało salę kinową (tester A 15.12)
+  ['484cb442-7841-46ca-a246-5219aaad3e99', ['comedy-40']],  // Papa Don't Preach ft. Atul Khatri – stand-up, a dostawało wokalistę na scenie (tester A 15.12)
+  ['967db789-e2dc-4ae3-b171-afa2b3af84fe', ['comedy-3']],  // Wednesday Night Improv: Maestro (Courtyard Playhouse) – impro komediowe, a dostawało warsztat przy stole (tester A 15.12)
   ['b29c3e68-5d49-4f38-8267-8cd2533662fb', ['xmas-101']], // 14.12 Galleria Winter Wonderland
   ['59f9dcf3-c022-48cf-9935-a22510ef2b12', ['dinosaurs-90']], // 14.12 Dinosaurs Immersive Odyssey
   ['66f83146-3d62-4a4f-9400-6fd72d0f8566', ['talk-51']], // 14.12 Being Raise Ready

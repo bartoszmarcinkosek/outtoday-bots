@@ -1,0 +1,141 @@
+{
+ "note": "Tester A 15.12.2026: 140 kart (60 miejsc bez odznaki + nowe z 2 dni + wydarzenia na 7 dni). Odrzucone: drugi termin wędrówki Wadi Wurayah (połączone 19–26.12), części RAK Heritage Days (dzień 4, dzień tylko dla zaproszonych), 2 dodatkowe karty tego samego wieczoru w Monkey Bar (19.12), program świąteczny The Galleria Al Maryah (jak programy galerii 6.12/10.12), menu ISHQ (Platinumlist), Abracadabra (link prowadzi do innej sztuki – Dukan Al Alab, jak 27.11), NYE at TODA (post o imprezach firmowych). Tytuły: surowy tekst strony (Shimza), data w tytule (Festive BBQ), urwany i z kilkoma spacjami (Kilimanjaro). Miejsca uzupełnione: Papa Don't Preach (Emirates Theatre), impro w Courtyard Playhouse, Tristar Fujairah, Candlelight w Al Nojoom Ballroom (Shangri-La). Verified: 20 miejsc + Al Quoz Pond Park (strona Dubai Municipality).",
+ "update_event_ids": [
+  {
+   "id": "21a3d28b-6caa-4da1-bd7e-ae94b09e2ccc",
+   "set": {
+    "title": "Hike Wadi Wurayah",
+    "end_date": "2026-12-26",
+    "description": "A guided hike in Wadi Wurayah National Park with Fujairah Holidays on 19 and 26 December. Booking via WhatsApp or phone."
+   }
+  },
+  {
+   "id": "27135285-08c8-48c3-9136-13c56337724a",
+   "set": {
+    "title": "Shimza at Bohemia Beach Club"
+   }
+  },
+  {
+   "id": "2afa3ae5-bd77-4927-8956-4186d476602e",
+   "set": {
+    "title": "Festive BBQ & Movie Night"
+   }
+  },
+  {
+   "id": "f5d7a3e3-6926-4a87-80c9-f69a137a351f",
+   "set": {
+    "title": "Greg, Kareem & Yune at Monkey Bar",
+    "description": "DJ night at Monkey Bar Dubai on 19 December with sets by Greg, Kareem and Yune, from the venue's December lineup."
+   }
+  },
+  {
+   "id": "967db789-e2dc-4ae3-b171-afa2b3af84fe",
+   "set": {
+    "venue": "The Courtyard Playhouse, Al Quoz",
+    "category": "music"
+   }
+  },
+  {
+   "id": "db4af7cd-feb0-41b9-a7dd-51af6f1d0ba4",
+   "set": {
+    "description": "A three-course festive set menu at Ushna, the Indian restaurant in Souk Madinat Jumeirah, served on Christmas Eve and Christmas Day for AED 195 per person."
+   }
+  },
+  {
+   "id": "8cea8b42-9575-4b4f-b2a5-27190069135b",
+   "set": {
+    "title": "Kilimanjaro & K2 Trek – Training Hike #1: Hebs Village 1000 Stairs Challenge"
+   }
+  },
+  {
+   "id": "c8bea190-842a-409c-bf9e-b3da266f4a50",
+   "set": {
+    "title": "Evanescence – Abu Dhabi Grand Prix After-Race Concert"
+   }
+  },
+  {
+   "id": "484cb442-7841-46ca-a246-5219aaad3e99",
+   "set": {
+    "venue": "Emirates Theatre, Dubai",
+    "start_time": "20:00",
+    "price_text": "From AED 125",
+    "price_min_aed": 125,
+    "description": "Indian stand-up comedian Atul Khatri performs his new solo show \"Papa Don't Preach\" at Emirates Theatre on 1 May 2027."
+   }
+  },
+  {
+   "id": "b9b1c77b-2ddf-4a13-97be-461372c8701b",
+   "set": {
+    "venue": "Fujairah city streets",
+    "start_time": "07:00",
+    "price_text": "AED 35",
+    "price_min_aed": 35
+   }
+  },
+  {
+   "id": "7e401750-817c-43f2-b9f8-dc431954f577",
+   "set": {
+    "venue": "Al Nojoom Ballroom, Shangri-La Dubai, Sheikh Zayed Road"
+   }
+  },
+  {
+   "id": "9b18e923-9827-4878-9058-66826431da2c",
+   "set": {
+    "venue": "Al Nojoom Ballroom, Shangri-La Dubai, Sheikh Zayed Road"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "0a27c4b7-4236-4b92-8149-d1db95ac0225",
+  "313d6138-2693-4703-8996-f2fe783d8050",
+  "dda36239-c5f6-4e93-a63f-bcedfab72f20",
+  "99aebdce-a3bf-4f51-860b-1dd8a90e257d",
+  "f52ed232-185e-4584-95df-8ed850409ac7",
+  "b29c3e68-5d49-4f38-8267-8cd2533662fb",
+  "be91cb9e-bba5-4595-9ddd-4be4407d6b1b",
+  "77e818b6-09b6-4956-8ae5-881666c38677",
+  "bfbb4365-dfee-4c2f-a3d1-1d85ccecb827"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "7c16d372-4ef5-46d7-a6d9-6a1bbb665a05",
+   "set": {
+    "official_url": "https://www.sharjah.ac.ae/ssah"
+   }
+  },
+  {
+   "id": "143c78fd-28af-463a-93e8-c29d96ae7361",
+   "set": {
+    "official_url": "https://www.dm.gov.ae/uma_attractions/al-quoz-pond-park/"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "05afd3c9-3271-40a9-b1bc-df1003a7d530",
+  "97d5a3df-d242-4105-93e6-ca3222caf2a9",
+  "7c3f7405-a6e4-4336-90ba-7b291431e540",
+  "711a33f1-9f10-4fbd-8e25-c70ac7da6761",
+  "7c16d372-4ef5-46d7-a6d9-6a1bbb665a05",
+  "1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412",
+  "81c9db50-1931-40dd-8214-954ca97b4d74",
+  "2d2d933e-3f5e-48dc-b095-0fb95699d3fc",
+  "9764d2cc-c6d9-4dec-ba33-3c3645dd773f",
+  "4ba09a3c-e322-4277-af86-629b076d3f3e",
+  "80c94285-019b-415f-95e8-be077825a9b8",
+  "63ba8acf-16cc-4d38-87e4-393c088932fb",
+  "024df9cf-155e-4039-b7bf-1f3dc737f813",
+  "25754f45-2a0b-4f5d-8910-8df08b26f181",
+  "767638f2-ff60-44b4-9f1e-2aff6794bb2f",
+  "3921f48f-b68c-4df6-b4ca-c9af4ca66d5e",
+  "143c0e0e-331b-4f73-8c0d-26da1770614c",
+  "46ef1ca7-d03b-40f1-b104-e87d322f0192",
+  "52af4ac5-0054-464f-b0f4-c3519101bc4f",
+  "7c4a1100-c0dd-43ef-8bf7-b587b87c80c7",
+  "143c78fd-28af-463a-93e8-c29d96ae7361"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
