@@ -1,0 +1,19 @@
+{
+ "note": "14.12.2026: 5 atrakcji z Fever – opis, miejsce, zdjęcie obejrzane (PHOTO_PICK, OTA). No Grip: link do Fever (strona nogripdxb.com nie odpowiada).",
+ "approve_place_ids": [
+  "90896003-e9b8-43f6-b2b0-c6d81afdf9d2",
+  "56a52ac7-a4a1-44a6-bbde-06213c6520b5",
+  "b7544932-4d70-4398-a1f1-62a1bfef54e5",
+  "396aeff5-fc2a-4125-b620-ed816f91e59c",
+  "09c8188c-807c-435d-b7ac-a34261df1f3e"
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "90896003-e9b8-43f6-b2b0-c6d81afdf9d2",
+   "set": {
+    "official_url": "https://feverup.com/m/598014"
+   }
+  }
+ ]
+}
