@@ -254,4 +254,7 @@ export const PHOTO_OFF = new Set<string>([
   'd7278dc8-f120-4489-94ea-0806d07322d8', // Disney's Frozen Live in Concert in Abu Dhabi – AI 2026-12-13: A cinema interior does not match a live concert at Etihad Arena. (było cinema_indoor-2)
   'df49db2f-97ec-4bd3-b6a9-0fc2850e34e1', // Festive Cake Mixing and Drunch – AI 2026-12-13: Night gala picture for a daytime festive cake mixing and drunch session. (było xmas-73)
   '967db789-e2dc-4ae3-b171-afa2b3af84fe', // Wednesday Night Improv: Maestro – AI 2026-12-14: Shows an office-style design meeting, not an improv theatre night or performance. (było workshop-80)
+  '4ba09a3c-e322-4277-af86-629b076d3f3e', // HUOM. Culinary Canvas – AI 2026-12-14: Shows an art or drawing class, not a hands-on cooking studio. (było workshop-81)
+  '9764d2cc-c6d9-4dec-ba33-3c3645dd773f', // Maison Terraē – AI 2026-12-14: Shows a design or fashion office, not a ceramics studio with pottery or wheel-throwing. (było workshop-80)
+  'f7f75857-1095-4133-8787-02828f39e290', // Children City – AI 2026-12-14: Shows a soft-play hall, not a science learning centre with galleries and planetarium. (było kids_indoor-1)
 ]);

@@ -275,3 +275,6 @@
 2026-12-13 | event | d7278dc8-f120-4489-94ea-0806d07322d8 | Disney's Frozen Live in Concert in Abu Dhabi | got cinema_indoor-2 | AI: A cinema interior does not match a live concert at Etihad Arena.
 2026-12-13 | event | df49db2f-97ec-4bd3-b6a9-0fc2850e34e1 | Festive Cake Mixing and Drunch | got xmas-73 | AI: Night gala picture for a daytime festive cake mixing and drunch session.
 2026-12-14 | event | 967db789-e2dc-4ae3-b171-afa2b3af84fe | Wednesday Night Improv: Maestro | got workshop-80 | AI: Shows an office-style design meeting, not an improv theatre night or performance.
+2026-12-14 | place | 4ba09a3c-e322-4277-af86-629b076d3f3e | HUOM. Culinary Canvas | got workshop-81 | AI: Shows an art or drawing class, not a hands-on cooking studio.
+2026-12-14 | place | 9764d2cc-c6d9-4dec-ba33-3c3645dd773f | Maison Terraē | got workshop-80 | AI: Shows a design or fashion office, not a ceramics studio with pottery or wheel-throwing.
+2026-12-14 | place | f7f75857-1095-4133-8787-02828f39e290 | Children City | got kids_indoor-1 | AI: Shows a soft-play hall, not a science learning centre with galleries and planetarium.
