@@ -1695,6 +1695,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['40b53028-f613-4249-8ccd-eb99f8be228e', ['fun_run_park-60']], // 14.12 Walkathon (był ring bokserski)
+  ['f3dafd72-ae05-42b6-8a65-1f167668ea8f', ['zoo-1']], // 14.12 Animal Enrichment Family Day, Dubai Safari
+  ['e573d9a7-6e70-4000-a4c9-73ebb3541cdb', ['kids_indoor-50']], // 14.12 LEGO Fest Hunt
   ['edc08914-9d61-4a44-9199-a6959d0c0ce9', ['diving-80']], // 14.12 Ocean Dive Center
   ['e6304e9c-f000-4214-b517-9e917135bda6', ['diving-90']], // 14.12 Al Mahara Diving Center
   ['c298b8f8-d740-4326-acdb-182d3700cde1', ['diving-91']], // 14.12 Bermuda Diving Center
