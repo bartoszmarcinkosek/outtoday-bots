@@ -292,3 +292,9 @@
 2026-12-14 | event | 7811a04a-f623-4637-b7f8-df9a39a4f9ad | 14th Sharjah International Open Para Athletics Meeting 2027 | got sport-50 | AI: Shows padel at night, but the card is a daytime para athletics track meeting.
 2026-12-14 | event | a2d5605c-1bb2-4239-ab63-49a1f4b8ba72 | UN Chamber Music Society Concert | got concert-7 | AI: A large pop/rock arena show doesn't match a small chamber music recital.
 2026-12-14 | event | f580c249-942d-4e2d-8392-7e700bd93bc8 | Weekly Adoption and Foster Event in Dubai | got community-1 | AI: Card is about meeting rescue dogs and puppies for adoption; photo shows a board game gathering with no pets.
+2026-12-14 | event | 87ec4430-aea7-4da7-9f70-9b1bf5d23c44 | Mushrif Park Run 2: 16km/10km/5km/3km | got running-1 | AI WEAK: Shows a waterfront corniche, not the inland Mushrif Park setting of the run
+2026-12-14 | event | 1a8c63a5-01d2-4142-bef6-2b472a6a353f | 11th Al Salam Championship - Arqoub Al Sidayrah | got sport-4 | AI: Shows a boxing ring, but the event is an outdoor cycling stage.
+2026-12-14 | event | 1d8c90a4-d922-4c12-a6e8-663e1ff2fe38 | Dubai Racing Carnival: Festive Friday | got xmas-118 | AI: Shows a night rooftop pool party, not a daytime sport event at a racecourse.
+2026-12-14 | event | 50a673ca-5696-44e5-879a-105245096aff | NMC Silal Family Farm Run | got sport-4 | AI: Boxing ring at night is not a family farm run in Al Ain morning.
+2026-12-14 | event | 627302d2-b800-4911-a585-041ef97ccb39 | Arab Hope Makers 2027 | got workshop-81 | AI: An art workshop room doesn't match an awards event at the Coca-Cola Arena.
+2026-12-14 | event | 85f8a061-41ec-48b7-ac25-b739c17058dd | Mushrif Park Run 1: 16km/10km/5km/3km | got running-1 | AI: Mushrif Park is inland, but the photo shows sea and a sunset waterfront

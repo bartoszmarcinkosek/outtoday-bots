@@ -271,4 +271,9 @@ export const PHOTO_OFF = new Set<string>([
   '7811a04a-f623-4637-b7f8-df9a39a4f9ad', // 14th Sharjah International Open Para Athletics Meeting 2027 – AI 2026-12-14: Shows padel at night, but the card is a daytime para athletics track meeting. (było sport-50)
   'a2d5605c-1bb2-4239-ab63-49a1f4b8ba72', // UN Chamber Music Society Concert – AI 2026-12-14: A large pop/rock arena show doesn't match a small chamber music recital. (było concert-7)
   'f580c249-942d-4e2d-8392-7e700bd93bc8', // Weekly Adoption and Foster Event in Dubai – AI 2026-12-14: Card is about meeting rescue dogs and puppies for adoption; photo shows a board game gathering with no pets. (było community-1)
+  '1a8c63a5-01d2-4142-bef6-2b472a6a353f', // 11th Al Salam Championship - Arqoub Al Sidayrah – AI 2026-12-14: Shows a boxing ring, but the event is an outdoor cycling stage. (było sport-4)
+  '1d8c90a4-d922-4c12-a6e8-663e1ff2fe38', // Dubai Racing Carnival: Festive Friday – AI 2026-12-14: Shows a night rooftop pool party, not a daytime sport event at a racecourse. (było xmas-118)
+  '50a673ca-5696-44e5-879a-105245096aff', // NMC Silal Family Farm Run – AI 2026-12-14: Boxing ring at night is not a family farm run in Al Ain morning. (było sport-4)
+  '627302d2-b800-4911-a585-041ef97ccb39', // Arab Hope Makers 2027 – AI 2026-12-14: An art workshop room doesn't match an awards event at the Coca-Cola Arena. (było workshop-81)
+  '85f8a061-41ec-48b7-ac25-b739c17058dd', // Mushrif Park Run 1: 16km/10km/5km/3km – AI 2026-12-14: Mushrif Park is inland, but the photo shows sea and a sunset waterfront (było running-1)
 ]);
