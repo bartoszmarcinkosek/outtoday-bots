@@ -1,0 +1,49 @@
+{
+ "note": "Tester B 15.12.2026: 140 kart (wydarzenia na 7 dni, oferty day pass, miejsca najdawniej oglądane). Odrzucone: LEGO Fest Hunt w Virgin Megastore (promocja sklepu, jak Mini Mix Party 27.11), The Hour of the Frost w Rixos The Palm (wyprzedane). RAKNYE: darmowy festiwal, rejestracja zamknięta – cena poprawiona (było WIELKIMI LITERAMI, is_free=false). Tytuły: urwany (NYUAD Securing Twin Systems), ogólny (Pool & Beach Day → Drift). Miejsca: NYUAD Institute, Saadiyat Nights. Opis Ibn AlBahr bez surowego tekstu podpisu.",
+ "update_event_ids": [
+  {
+   "id": "1607ae36-2253-49ef-8f94-1cf10f12721c",
+   "set": {
+    "price_text": "Free (registration required – registration now closed)",
+    "is_free": true
+   }
+  },
+  {
+   "id": "76bcfff4-f054-4ee9-a5c2-1dd23e974600",
+   "set": {
+    "title": "Securing Twin Systems: Cybersecurity of Digital Twins in the Built Environment",
+    "venue": "NYUAD Institute Building, Saadiyat Island"
+   }
+  },
+  {
+   "id": "b0139e7e-6abe-4300-990d-513fcb49ed6e",
+   "set": {
+    "description": "A New Year's Eve countdown at Ibn AlBahr with live entertainment to welcome 2027."
+   }
+  },
+  {
+   "id": "fd165cb1-1507-497f-9fbb-566d4cebf8f1",
+   "set": {
+    "venue": "Saadiyat Nights, Saadiyat Island"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "e573d9a7-6e70-4000-a4c9-73ebb3541cdb",
+  "eb61c118-42a8-42e3-90ef-5619d068a6bc"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "2f8cb370-5f79-4b48-b18d-a3f656653988",
+   "set": {
+    "title": "Drift Beach Club Day Pass"
+   }
+  }
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
