@@ -282,3 +282,5 @@
 2026-12-14 | event | e573d9a7-6e70-4000-a4c9-73ebb3541cdb | LEGO Fest Hunt | got family-4 | AI: Outdoor beach picnic scene, not an indoor LEGO hunt at a Dubai megastore.
 2026-12-14 | event | a851aa85-49b1-47f2-bd44-9c2ed6e7e397 | Ladies Who Tech | got community-3 | AI: Event is for women in tech, but a man is central in the photo.
 2026-12-14 | event | dc895a44-c843-45fe-89cc-676b5f84ddff | Mums' Mahjong Morning | got community-1 | AI: Mums-only event shows a man, and the game pictured is not mahjong.
+2026-12-14 | event | 54f9ab91-ad77-477a-81a1-c7930dd7e462 | New Year's Eve Celebration at Sheikh Zayed Festival | got nye-4 | AI: Beach and sea setting for an inland festival venue in Al Wathba.
+2026-12-14 | event | ce117df9-095f-4f85-aceb-9151bdf01f2d | Future Champions Karate Performance | got family-50 | AI: Shows a sunset beach walk, not a karate showcase at a mall, and the time is wrong for an 11:00 event.

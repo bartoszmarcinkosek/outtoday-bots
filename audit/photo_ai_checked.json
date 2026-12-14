@@ -2674,6 +2674,11 @@
 "photo": "lm_madinat-32",
 "verdict": "OK"
 },
+"21a3d28b-6caa-4da1-bd7e-ae94b09e2ccc": {
+"date": "2026-12-14",
+"photo": "lm_p_wadi_wurayah_national_park-1",
+"verdict": "OK"
+},
 "21a5a1eb-e5e2-4bd6-9fab-28eaf5b4f502": {
 "date": "2026-12-13",
 "photo": "xmas-8",
@@ -3387,6 +3392,11 @@
 "2af49482-f25d-4c51-95fc-23495c049970": {
 "date": "2026-12-13",
 "photo": "xmas-2",
+"verdict": "OK"
+},
+"2afa3ae5-bd77-4927-8956-4186d476602e": {
+"date": "2026-12-14",
+"photo": "xmas-9",
 "verdict": "OK"
 },
 "2b00c7b3-d20e-4574-9361-9076394139a9": {
@@ -5651,7 +5661,7 @@
 },
 "484cb442-7841-46ca-a246-5219aaad3e99": {
 "date": "2026-12-14",
-"photo": "concert-2",
+"photo": "comedy-40",
 "verdict": "OK"
 },
 "48517e63-191a-4657-8b82-ec906468ad9d": {
@@ -6501,8 +6511,8 @@
 },
 "54f9ab91-ad77-477a-81a1-c7930dd7e462": {
 "date": "2026-12-14",
-"photo": "nye-50",
-"verdict": "OK"
+"photo": "nye-4",
+"verdict": "BAD"
 },
 "5529d565-3fd7-4c96-9f78-9d659d9a11ad": {
 "date": "2026-12-13",
@@ -9939,6 +9949,11 @@
 "photo": "afternoon_tea-51",
 "verdict": "OK"
 },
+"8328e606-d77d-4814-b189-018e6296d175": {
+"date": "2026-12-14",
+"photo": "lm_rak_museum-1",
+"verdict": "OK"
+},
 "833210a7-de38-4f17-95fd-8ecdee747585": {
 "date": "2026-12-13",
 "photo": "creek_boulevard-60",
@@ -10952,6 +10967,11 @@
 "9117a1eb-a823-468e-a2d5-20c10129cd7a": {
 "date": "2026-12-13",
 "photo": "lm_saadiyat-31",
+"verdict": "OK"
+},
+"91195a86-00ba-48b0-9b51-b6fe2358792e": {
+"date": "2026-12-14",
+"photo": "market-2",
 "verdict": "OK"
 },
 "913e3d94-9c46-47b0-8b10-2af2307e9fac": {
@@ -15523,6 +15543,11 @@
 "date": "2026-12-13",
 "photo": "culture-1",
 "verdict": "OK"
+},
+"ce117df9-095f-4f85-aceb-9151bdf01f2d": {
+"date": "2026-12-14",
+"photo": "family-50",
+"verdict": "BAD"
 },
 "ce193a33-da5d-4157-aad5-a9a474abc004": {
 "date": "2026-12-13",
