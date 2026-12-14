@@ -280,3 +280,5 @@
 2026-12-14 | place | f7f75857-1095-4133-8787-02828f39e290 | Children City | got kids_indoor-1 | AI: Shows a soft-play hall, not a science learning centre with galleries and planetarium.
 2026-12-14 | event | 40b53028-f613-4249-8ccd-eb99f8be228e | Walkathon at Al Rahbah Square | got sport-4 | AI: Shows a boxing event, not an outdoor community walkathon at a square.
 2026-12-14 | event | e573d9a7-6e70-4000-a4c9-73ebb3541cdb | LEGO Fest Hunt | got family-4 | AI: Outdoor beach picnic scene, not an indoor LEGO hunt at a Dubai megastore.
+2026-12-14 | event | a851aa85-49b1-47f2-bd44-9c2ed6e7e397 | Ladies Who Tech | got community-3 | AI: Event is for women in tech, but a man is central in the photo.
+2026-12-14 | event | dc895a44-c843-45fe-89cc-676b5f84ddff | Mums' Mahjong Morning | got community-1 | AI: Mums-only event shows a man, and the game pictured is not mahjong.

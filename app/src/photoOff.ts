@@ -259,4 +259,6 @@ export const PHOTO_OFF = new Set<string>([
   'f7f75857-1095-4133-8787-02828f39e290', // Children City – AI 2026-12-14: Shows a soft-play hall, not a science learning centre with galleries and planetarium. (było kids_indoor-1)
   '40b53028-f613-4249-8ccd-eb99f8be228e', // Walkathon at Al Rahbah Square – AI 2026-12-14: Shows a boxing event, not an outdoor community walkathon at a square. (było sport-4)
   'e573d9a7-6e70-4000-a4c9-73ebb3541cdb', // LEGO Fest Hunt – AI 2026-12-14: Outdoor beach picnic scene, not an indoor LEGO hunt at a Dubai megastore. (było family-4)
+  'a851aa85-49b1-47f2-bd44-9c2ed6e7e397', // Ladies Who Tech – AI 2026-12-14: Event is for women in tech, but a man is central in the photo. (było community-3)
+  'dc895a44-c843-45fe-89cc-676b5f84ddff', // Mums' Mahjong Morning – AI 2026-12-14: Mums-only event shows a man, and the game pictured is not mahjong. (było community-1)
 ]);
