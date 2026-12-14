@@ -205,3 +205,17 @@ bjj-1 | Yf1SegAI84o | center
 bowling-1 | DY-b1e5OND8 | center
 # 14.12 kontrola 03:07 (część G, obejrzane): BJJ w kimonach na macie (ACBJJ 24), kule do kręgli przy torze (Sunday Bowling, Brass Monkey), walka taekwondo w ochraniaczach (Fujairah Open Taekwondo)
 taekwondo-1 | DMnjM6coDy0 | left
+# 14.12 (obejrzane): więcej różnych zdjęć – ladies night (ladies_night-2 było na 41 kartach), kino (2 zdjęcia na 53 kartach),
+# kolejka górska (The Storm Coaster, Dubai Hills Mall), dinozaury (Dino World, RAK). Odrzucone: odkryte plecy, logo na kubku.
+ladies_night-90 | O1zo5a8WE4c | center
+ladies_night-91 | 1esuDbaaUKY | center
+ladies_night-92 | DWbIFuTx5xU | center
+ladies_night-93 | Qws5JMGzdRs | center
+ladies_night-94 | Rmt2aYaZZNY | center
+ladies_night-95 | Wz7Y61rqWwk | center
+cinema_indoor-90 | 3OJHargMpX8 | center
+cinema_indoor-91 | IFOmcCYRwYI | center
+cinema_indoor-92 | L70rE9UChmI | center
+cinema_indoor-93 | i9QI5bXDXmc | center
+rollercoaster-90 | 6Tl5Kl7JEQg | center
+dinosaurs-90 | n7CTNnHTszA | center
