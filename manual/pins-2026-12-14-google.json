@@ -1,0 +1,133 @@
+{
+ "note": "14.12: pinezki z Google Places (diag_places_find), każde dopasowanie sprawdzone ręcznie – 14 wydarzeń, 2 miejsca. Odrzucone: biura organizatorów wycieczek, inne lokale o podobnej nazwie (Hebs Village, Féminité, House of Pianos, Liwa desert, The Institute, Findout Escape Rooms), ogólne regiony (Al Dhafra, Sharjah Museums).",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "4f238160-ee73-48e1-904e-01fc63761756",
+   "set": {
+    "lat": 25.371019,
+    "lng": 56.349105
+   }
+  },
+  {
+   "table": "places",
+   "id": "6a7d5800-bea0-4879-a2dc-0dcbb1e0d255",
+   "set": {
+    "lat": 25.015072,
+    "lng": 56.360483
+   }
+  },
+  {
+   "table": "events",
+   "id": "09bfc6b6-90ce-4512-b45c-009eaee649b6",
+   "set": {
+    "lat": 25.558319,
+    "lng": 56.075905
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "set": {
+    "lat": 22.972652,
+    "lng": 53.767923
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fe55c6f-1514-4418-b945-5f6779c94bdb",
+   "set": {
+    "lat": 24.374927,
+    "lng": 55.197745
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b2b41b-d3d5-4541-b11d-b944a0750e04",
+   "set": {
+    "lat": 25.222194,
+    "lng": 55.353354
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d9586a6-d7dd-4a53-beab-1a1765cd4b34",
+   "set": {
+    "lat": 24.467467,
+    "lng": 54.329857
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e20d579-8718-4338-b1aa-48632cd5e32c",
+   "set": {
+    "lat": 25.178149,
+    "lng": 55.268213
+   }
+  },
+  {
+   "table": "events",
+   "id": "69441ecc-5854-47bf-8644-e7bb08325861",
+   "set": {
+    "lat": 25.067636,
+    "lng": 55.143636
+   }
+  },
+  {
+   "table": "events",
+   "id": "ac6dc233-20b2-46c3-8dad-85bc101ebc15",
+   "set": {
+    "lat": 25.357582,
+    "lng": 55.385527
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "set": {
+    "lat": 25.117772,
+    "lng": 55.110166
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5201009-281e-4128-a4c7-2e6f53ffd733",
+   "set": {
+    "lat": 23.605474,
+    "lng": 54.750439
+   }
+  },
+  {
+   "table": "events",
+   "id": "eff77c72-87e7-49c0-b2cf-ffb5040049a3",
+   "set": {
+    "lat": 25.142409,
+    "lng": 55.225153
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8048e43-19dc-4277-a94b-59ae4061dadc",
+   "set": {
+    "lat": 24.960903,
+    "lng": 55.150698
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa541171-07ac-4084-a8a0-3592b1610b30",
+   "set": {
+    "lat": 25.186674,
+    "lng": 55.301973
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb564ded-b0a7-4fb4-a7a0-6fbac638451f",
+   "set": {
+    "lat": 24.467467,
+    "lng": 54.329857
+   }
+  }
+ ]
+}
