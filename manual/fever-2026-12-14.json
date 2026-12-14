@@ -1,0 +1,96 @@
+{
+ "note": "14.12.2026: Fever Dubaj/Abu Zabi (robots.txt pozwala). Większość już w bazie (Candlelight, Crazy Horse, Dopamine Land, Chaos Karts, Museum of Candy, Quiz Room AD, Jury Experience, Ghibli). Nowe: 5 atrakcji + Dinosaurs. Pominięte: karty podarunkowe, wycieczki (są w Day Trips), wydarzenia za granicą (Giza, El Gouna), Game Space (lotnisko).",
+ "places": [
+  {
+   "name": "No Grip DXB",
+   "category": "active",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "lat": 25.1637841,
+   "lng": 55.2383416,
+   "kid_friendly": false,
+   "is_indoor": true,
+   "description": "Two-level indoor drift-karting arena in Al Quoz – karts built to slide sideways around a polished concrete track.",
+   "official_url": "https://www.nogripdxb.com/",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  },
+  {
+   "name": "PAC-MAN Live Experience",
+   "category": "attractions",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "lat": 25.140972,
+   "lng": 55.2244295,
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "Life-size PAC-MAN maze at Active Games in Al Quoz – dodge ghosts and collect power pellets in an interactive projection game.",
+   "official_url": "https://feverup.com/m/298751",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  },
+  {
+   "name": "Quiz Room Dubai",
+   "category": "attractions",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "lat": 25.1214361,
+   "lng": 55.2187514,
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "TV-style game show in a private room for groups of 3+, with buzzers, music rounds and jokers.",
+   "official_url": "https://feverup.com/m/405895",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  },
+  {
+   "name": "Brain Game Dubai",
+   "category": "active",
+   "area": "Jumeirah 1",
+   "city": "Dubai",
+   "lat": 25.2394346,
+   "lng": 55.2704167,
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "Themed escape rooms and a board-game café on the rooftop of Jumeirah Terrace building.",
+   "official_url": "https://feverup.com/m/522768",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  },
+  {
+   "name": "3D Blacklight Minigolf Dubai",
+   "category": "kids",
+   "area": "JBR",
+   "city": "Dubai",
+   "lat": 25.0779072,
+   "lng": 55.135526,
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "18-hole indoor minigolf in three blacklight rooms, played with 3D glasses. Open 11:30–23:30.",
+   "official_url": "https://feverup.com/m/107454",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  }
+ ],
+ "events": [
+  {
+   "title": "Dinosaurs: The Immersive Odyssey",
+   "category": "family",
+   "start_date": "2026-12-14",
+   "end_date": "2026-12-31",
+   "venue": "Dubai Festival City Mall",
+   "area": "Festival City",
+   "city": "Dubai",
+   "lat": 25.221951,
+   "lng": 55.352794,
+   "is_free": false,
+   "price_text": "From AED 79",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "description": "Immersive dinosaur exhibition at Dubai Festival City Mall with VR, life-size dinosaurs and interactive displays for all ages.",
+   "official_url": "https://feverup.com/m/502500",
+   "status": "pending",
+   "source_name": "Fever (strona sprzedawcy)"
+  }
+ ]
+}
