@@ -2473,7 +2473,8 @@ const CITY_TILE: Record<string, Record<string, string>> = {
     parks: 'lm_p_khalifa_park-2', kids: 'lm_p_seaworld_yas_island-2', markets: 'lm_p_mina_market-2', daytrips: 'lm_p_al_wathba_fossil_dunes-1' },
 };
 // 7.12: kafelki w Deals – zdjęcia bez ludzi i bez panoramy konkretnego miasta (pasują do każdego emiratu)
-const DEAL_TILE: Record<string, string> = { ladies_night: 'ladies_night-2', happy_hour: 'happy_hour-2' };
+// 14.12: stałe zdjęcia kafelków (wcześniej brunch brał zdjęcie karty – wieżowce)
+const DEAL_TILE: Record<string, string> = { ladies_night: 'ladies_night-2', happy_hour: 'happy_hour-2', brunch: 'brunch-1', day_pass: 'day_pass-4', night_out: 'night_out-2', quiz: 'quiz-1', breakfast: 'breakfast-1', lunch: 'lunch-4', dinner: 'dinner-1', staycation: 'staycation-1' };
 export function dealTilePhoto(key: string): number | null {
   const nm = DEAL_TILE[key];
   return nm ? typeFiles(nm)[0] ?? null : null;
