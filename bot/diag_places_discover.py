@@ -24,6 +24,14 @@ CATS = {"museums": ["museum", "heritage fort"], "parks": ["public park", "nature
 if os.environ.get("PD_EXTRA") == "1":
     CATS = {"museums": ["art gallery", "heritage village"], "active": ["bowling alley", "indoor climbing gym", "go karting track", "escape room", "kayak tour"],
             "kids": ["trampoline park", "indoor playground"], "parks": ["botanical garden", "hiking trail"], "attractions": ["aquarium", "observation deck", "camel farm"]}
+# 14.12.2026 (Bartosz: „do 19.12 jak najwięcej sprawdzonych kart”): trzecia lista (PD_EXTRA=2).
+if os.environ.get("PD_EXTRA") == "2":
+    CATS = {"attractions": ["theme park", "water park", "zoo wildlife park", "ice rink", "planetarium science centre"],
+            "active": ["zipline", "horse riding stable", "dive centre", "skate park", "paintball", "archery range", "laser tag"],
+            "kids": ["soft play area", "kids edutainment centre"],
+            "studios": ["pottery studio class", "cooking class studio", "painting workshop studio"],
+            "markets": ["farmers market", "flea market", "fish market"],
+            "parks": ["beach park", "lake park", "camping site"]}
 FM = ("places.displayName,places.formattedAddress,places.location,places.businessStatus,places.userRatingCount,places.rating,"
       "places.websiteUri,places.primaryType,places.editorialSummary")
 seen = set()
