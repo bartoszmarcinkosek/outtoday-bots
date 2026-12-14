@@ -1695,6 +1695,29 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['edc08914-9d61-4a44-9199-a6959d0c0ce9', ['diving-80']], // 14.12 Ocean Dive Center
+  ['e6304e9c-f000-4214-b517-9e917135bda6', ['diving-90']], // 14.12 Al Mahara Diving Center
+  ['c298b8f8-d740-4326-acdb-182d3700cde1', ['diving-91']], // 14.12 Bermuda Diving Center
+  ['5eacbbe5-e870-4f43-8e7f-c8c95f0d665b', ['diving-90']], // 14.12 Okaydive
+  ['81c9db50-1931-40dd-8214-954ca97b4d74', ['diving-80']], // 14.12 Al Boom Diving
+  ['52af4ac5-0054-464f-b0f4-c3519101bc4f', ['diving-91']], // 14.12 Al Jazeera Diving & Swimming Center
+  ['bc09c7bc-99bd-44e1-865f-493ab5fd6112', ['paintball-90']], // 14.12 Pursuit Games Paintball
+  ['2d2d933e-3f5e-48dc-b095-0fb95699d3fc', ['arcade-90']], // 14.12 Xstrike
+  ['46ef1ca7-d03b-40f1-b104-e87d322f0192', ['karting-1']], // 14.12 RAK Track
+  ['a3a705d9-1645-479f-8ab5-c57e78a05a33', ['arcade-91']], // 14.12 Battleworld RAK
+  ['7c4a1100-c0dd-43ef-8bf7-b587b87c80c7', ['watersports-2']], // 14.12 Jet Ski Abu Dhabi – Waves Marine
+  ['3439b23f-143e-4b7a-81f1-2c558fefb467', ['watersports-1']], // 14.12 Al Hamra Watersports
+  ['a18558c9-4fa7-4dfc-b2e8-26efe539f33b', ['skatepark-80']], // 14.12 Skate Park at The Blocks
+  ['f06c5bac-7f05-4886-9789-c6c9af6c83ed', ['skatepark-80']], // 14.12 Masaar Skate Park
+  ['d4d15cbc-4657-4929-a1a2-5f39f051e2e0', ['ice_rink-1']], // 14.12 Skate Gate
+  ['711a33f1-9f10-4fbd-8e25-c70ac7da6761', ['waterpark-91']], // 14.12 Jungle Bay Waterpark
+  ['b716f4b9-1ff2-41f7-b699-eef1581e92b9', ['horse_stable-1']], // 14.12 Kaber Stables
+  ['97d5a3df-d242-4105-93e6-ca3222caf2a9', ['desert-33']], // 14.12 Al Sadeem Observatory
+  ['e813ee5e-fb77-4ef4-94a2-f9dd6b189a21', ['arcade-90']], // 14.12 Magic Planet City Centre Ajman
+  ['e6c35a82-bbc8-4dc9-8374-95b18b99b85e', ['beaches-6']], // 14.12 Longbeach Campground
+  ['a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2', ['dam-1']], // 14.12 Wadi Al Hayl Dam
+  ['52be4feb-db82-44d9-84c9-53fdb07c1af0', ['fishmarket-2']], // 14.12 Al Maerid Fish Market
+  ['c4720d7d-304a-4d2d-be61-5ed7c61fac20', ['fishmarket-60']], // 14.12 Fujairah Fish Market
   // 14.12.2026: zdjęcia z Unsplash (obejrzane) – miejsca czekały ukryte bez pasującego zdjęcia
   ['05afd3c9-3271-40a9-b1bc-df1003a7d530', ['rollercoaster-90']],  // The Storm Coaster (Dubai Hills Mall) – wagoniki na torze
   ['ccef48fc-7615-481b-9971-eec09015ddec', ['dinosaurs-90']],  // Dino World (RAK) – model dinozaura w parku
