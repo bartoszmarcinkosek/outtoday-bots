@@ -210,6 +210,13 @@ def main() -> int:
             return ((last_yield or {}).get(u, ""), (state.get(u) or {}).get("last_post", ""))
         accounts = sorted(accounts, key=act_key, reverse=True)[: a.active]
         print(f"[najaktywniejsze] czytam {len(accounts)} kont")
+    # 14.12.2026: nocny pełny przebieg (913 kont) dwie noce z rzędu przerwany po 350 min – limit Instagrama to ok. 200
+    # zapytań na godzinę. Noc czyta połowę kont (na zmianę: parzyste/nieparzyste dni), każde konto co 2 dni;
+    # 150 najaktywniejszych i tak czyta przebieg w południe. IG_HALF=0 wyłącza podział.
+    elif not a.only and os.environ.get("IG_HALF", "1") != "0":
+        day = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().toordinal() % 2
+        accounts = [x for x in accounts if int(hashlib.md5(x["username"].lower().encode()).hexdigest(), 16) % 2 == day]
+        print(f"[połowa nocna] czytam {len(accounts)} kont (część {day})")
     accounts = accounts[: max(a.limit, 1000)]   # 25.11.2026: kont jest ponad 500 – codzienne zadanie podaje limit 500, a czytać trzeba wszystkie (koszt AI rośnie tylko z nowymi postami)
 
     import anthropic
