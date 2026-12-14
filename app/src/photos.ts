@@ -749,6 +749,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['xmas-116', /santa|famil|kids|child|grotto/i],
   ['xmas-111', /party|night|gala|rooftop|celebrat|ladies|drinks|nye/i],
   ['xmas-104', /beach|resort|pool|day ?pass/i],
+  ['xmas-117', /\btea\b|afternoon|brunch|dessert|cake|pastr|bakery|caf[eé]|coffee|high tea/i],
   // tester B 10.12: Topgolf nocą z panoramą (golf-62) przy turnieju zawodowym (Hero Dubai Desert Classic) – drugi raz po Abu Dhabi Championship 9.12: reguła zamiast PHOTO_PICK
   ['golf-62', /topgolf|driving range|\brange\b|after ?work|social|night|floodlit/i],
   // tester A 10.12: muzyk z gitarą przy stołach (brunch-62) przy after party z DJ-em (Mama's Brunch After Party)
@@ -998,7 +999,7 @@ const NIGHT = new Set(['nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'l
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['xmas-102', 'xmas-105', 'xmas-109', 'xmas-111', 'xmas-114', 'pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const ALCOHOL_FILES = new Set(['xmas-121', 'xmas-122', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-111', 'xmas-114', 'pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
 const SEA_STRICT = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'happy_hour-2', 'yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
 const SEA_FILES = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
@@ -1062,12 +1063,12 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
-  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117'].includes(n)) return false;
+  if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-121', 'xmas-122', 'xmas-123'].includes(n)) return false;
   // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
   // tester A 6.12: bufet w sali balowej (xmas-61) i gala przy okrągłych stołach (xmas-73) przy zapalaniu choinki, jarmarku i sezonie w Global Village – tylko posiłki
   if ((n === 'xmas-70' || n === 'xmas-8' || n === 'xmas-9' || n === 'xmas-61' || n === 'xmas-73') && !meal) return false;
   // 14.12 GPT (święta w stylu ZEA): stoły i posiłki tylko dla posiłków
-  if (['xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117'].includes(n) && !meal) return false;
+  if (['xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-121', 'xmas-122', 'xmas-123'].includes(n) && !meal) return false;
   return true;
 }
 
