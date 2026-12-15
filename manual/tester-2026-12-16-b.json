@@ -1,0 +1,308 @@
+{
+ "note": "Tester B 16.12.2026: 140 kart (wydarzenia na 7 dni + najdawniej oglądane). Odrzucone: Secret Parties Mega Brunch (to samo co Christmas Day MEGA Brunch w Tête-à-Tête – wpis organizatora), drugi Muay Thai X 3.01, program świąteczny Wafi City (jak 14.12), ISHQ (menu degustacyjne restauracji, nie wydarzenie). Wadi Al Modaynah: Ras Al Khaimah, nie Dubaj (OSM). Ceny z premieronline „105.00 (AED)” → „AED 105” (27 kart; reguła w run.py). The Dubai Balloon: strona organizatora – przerwa w lotach bez daty powrotu. The Mangrove Beach UAQ: to samo miejsce co Umm Al Quwain Mangrove Beach (druga karta). Al Sarooj Park: link poprawiony po bramce jakości (404).",
+ "update_event_ids": [
+  {
+   "id": "92e6631b-6d1b-454a-8e3f-d928e2a56afc",
+   "set": {
+    "venue": "JazzBar, Radisson Blu Hotel & Resort, Abu Dhabi Corniche"
+   }
+  },
+  {
+   "id": "aa45dc32-3d75-4736-97dd-9b94280f08b1",
+   "set": {
+    "venue": "Garage, W Abu Dhabi – Yas Island"
+   }
+  },
+  {
+   "id": "bbd378ca-a468-412c-a11b-9c1e1e26f7fe",
+   "set": {
+    "venue": "Pappas Taverna, W Abu Dhabi – Yas Island"
+   }
+  },
+  {
+   "id": "f9a61b7e-3b63-4307-8140-3a00a76ad24b",
+   "set": {
+    "venue": "Brooklyn Chop House, W Abu Dhabi – Yas Island"
+   }
+  },
+  {
+   "id": "ac794fbc-b35c-4ddc-bdb2-3a0367772136",
+   "set": {
+    "title": "Hike Wadi Wurayah"
+   }
+  },
+  {
+   "id": "cd9ad4be-dcd6-4458-b0c1-399f710b89f6",
+   "set": {
+    "venue": "Soho Garden, Meydan Grandstand",
+    "description": "An intimate 360° music night at Soho Garden with the DJs playing in the middle of the crowd, from 10 PM till late. Free entry for ladies and couples; door policy applies."
+   }
+  },
+  {
+   "id": "d5e0c9dd-a645-457f-89d9-e98d781b718c",
+   "set": {
+    "city": "Ras Al Khaimah",
+    "venue": "Wadi Al Modaynah Dam, near Shawka"
+   }
+  },
+  {
+   "id": "eac60ec3-cf26-4773-bd6f-9ec43e179b59",
+   "set": {
+    "venue": "Waves & Sharkeys, Fujairah Rotana Resort & Spa",
+    "title": "Christmas Eve Four-Course Dinner at Waves & Sharkeys"
+   }
+  },
+  {
+   "id": "b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76",
+   "set": {
+    "category": "community"
+   }
+  },
+  {
+   "id": "0fb81e2d-6000-40aa-a388-2e50edac4b95",
+   "set": {
+    "venue": "Location shared on registration (Teenovation app)",
+    "start_time": "18:00",
+    "end_time": "21:00",
+    "description": "An annual Christmas dinner from Teenovation, the Dubai teen club, with unlimited sushi and noodles and a Secret Santa gift exchange. Open to members and guests; bring a wrapped, gender-neutral gift. The exact location is sent after registration."
+   }
+  },
+  {
+   "id": "02db2891-3655-46bf-a477-fd51570fe1c6",
+   "set": {
+    "description": "A Friday night party at Surf Club Dubai with hip-hop, R&B and Afrobeats from five DJs, including S.O.N.Y.A., DJ Crown Prince and Savage Fasho."
+   }
+  },
+  {
+   "id": "a083cac4-3cd7-4aa7-a6f7-2db9b97b25de",
+   "set": {
+    "description": "Buffalo Wings & Rings shows the Premier League match between Arsenal and Manchester United on all its screens, at the JLT, DIFC and Town Square branches."
+   }
+  },
+  {
+   "id": "bbded16b-a5ac-40cc-a5a5-35810d611240",
+   "set": {
+    "description": "A Hollywood-themed New Year's Eve party at carine to see in 2027."
+   }
+  },
+  {
+   "id": "c246fdf1-c6e6-4bb8-b0ea-50cc54ad5fe7",
+   "set": {
+    "description": "A Christmas Day brunch served on the terrace at Emirates Golf Club."
+   }
+  },
+  {
+   "id": "932cf005-aca4-424e-9cee-069d4b76b009",
+   "set": {
+    "description": "The richest day of the UAE racing season at Meydan: international thoroughbred and Purebred Arabian races, ending with the Dubai World Cup."
+   }
+  },
+  {
+   "id": "9785246b-cdc6-41c1-a2fe-e321236d199d",
+   "set": {
+    "price_text": "Kids' 1 km free; other distances up to AED 36.23"
+   }
+  },
+  {
+   "id": "07e2b683-8557-40c2-99f5-65fcc904673d",
+   "set": {
+    "price_text": "AED 1050"
+   }
+  },
+  {
+   "id": "1a8c63a5-01d2-4142-bef6-2b472a6a353f",
+   "set": {
+    "price_text": "AED 105"
+   }
+  },
+  {
+   "id": "1fd178c4-ab6e-4afe-8d98-b1dcb01ce4e6",
+   "set": {
+    "price_text": "AED 100–150"
+   }
+  },
+  {
+   "id": "2099c049-c9a3-4fc7-8e8d-99e2ce0a5632",
+   "set": {
+    "price_text": "AED 105"
+   }
+  },
+  {
+   "id": "339325c9-8bd3-4d05-94d5-042ab0e71726",
+   "set": {
+    "price_text": "AED 52.50"
+   }
+  },
+  {
+   "id": "3c9f71a3-536f-4235-be8c-309046030bd6",
+   "set": {
+    "price_text": "AED 175–249.99"
+   }
+  },
+  {
+   "id": "4f5bcb94-a031-462c-ab5c-0f736fec07fa",
+   "set": {
+    "price_text": "AED 176–728"
+   }
+  },
+  {
+   "id": "52cebdee-e2bb-427e-adb8-f4db82a6c9b4",
+   "set": {
+    "price_text": "AED 50"
+   }
+  },
+  {
+   "id": "5c9939b9-a595-491e-892f-948f7a1165ed",
+   "set": {
+    "price_text": "AED 100–150"
+   }
+  },
+  {
+   "id": "7e92a125-2cea-484c-973d-8dc1af550885",
+   "set": {
+    "price_text": "AED 75"
+   }
+  },
+  {
+   "id": "85f8a061-41ec-48b7-ac25-b739c17058dd",
+   "set": {
+    "price_text": "AED 50"
+   }
+  },
+  {
+   "id": "86c192f2-e168-49db-87d1-90b035957d6b",
+   "set": {
+    "price_text": "AED 1890"
+   }
+  },
+  {
+   "id": "9a9855a3-f224-4b2c-bbe6-dc6e98fd1afc",
+   "set": {
+    "price_text": "AED 150–299"
+   }
+  },
+  {
+   "id": "a8028dfa-85b1-4636-aa86-de2b82e84615",
+   "set": {
+    "price_text": "AED 50"
+   }
+  },
+  {
+   "id": "b8157439-f47c-497d-b06e-26c382646e2a",
+   "set": {
+    "price_text": "AED 150–350"
+   }
+  },
+  {
+   "id": "b8d7ec13-865f-4b33-881f-33e3b03b31c4",
+   "set": {
+    "price_text": "AED 50"
+   }
+  },
+  {
+   "id": "bf5e18e7-6699-4bf4-8046-cb035f06f182",
+   "set": {
+    "price_text": "AED 157.50–236.25"
+   }
+  },
+  {
+   "id": "c7a392fa-a501-47e7-b0d4-7b40f87dfb90",
+   "set": {
+    "price_text": "AED 105"
+   }
+  },
+  {
+   "id": "cc9bbfd0-2bb4-426d-a0b9-48a2b3a033b7",
+   "set": {
+    "price_text": "AED 125–175"
+   }
+  },
+  {
+   "id": "d3749133-62ef-4725-8279-6f90910adc35",
+   "set": {
+    "price_text": "AED 20–45"
+   }
+  },
+  {
+   "id": "d68e06eb-e2d9-492e-959e-0f0a929424b2",
+   "set": {
+    "price_text": "AED 160–275"
+   }
+  },
+  {
+   "id": "d9db1125-7804-4307-9add-d6cba3f2cb98",
+   "set": {
+    "price_text": "AED 52.50"
+   }
+  },
+  {
+   "id": "def28199-e2a8-49a7-b6e7-c22d2743612e",
+   "set": {
+    "price_text": "AED 105"
+   }
+  },
+  {
+   "id": "e08642c6-9c42-428f-bf04-fc71f11255f5",
+   "set": {
+    "price_text": "AED 160–295"
+   }
+  },
+  {
+   "id": "ef9e5356-f6be-4730-b28c-b6a2384690bc",
+   "set": {
+    "price_text": "AED 35"
+   }
+  },
+  {
+   "id": "f8048e43-19dc-4277-a94b-59ae4061dadc",
+   "set": {
+    "price_text": "AED 100–150"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "d9501469-bd5b-49d2-a2bc-3932353c09da",
+  "efbc341a-741c-4b87-9c1e-ee6e6b51603d",
+  "6d165d96-02d6-4416-a4ea-f9fa27e3f0c9",
+  "18f6bf53-c3ed-4043-9c1a-be7db8fd8e9f"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "951e7798-85e8-47ef-a633-bde2907fc5ec",
+   "set": {
+    "official_url": "https://dmt.gov.ae/en/aam/About-Al-Ain-Municipality/Corporate-Social-Responsibility/Al-Sarooj-park"
+   }
+  },
+  {
+   "id": "423f893a-426f-45fa-9589-bbc5f3c8be21",
+   "set": {
+    "hours_text": "Open 24 hours",
+    "price_text": "AED 40 per car"
+   }
+  },
+  {
+   "id": "1607f729-cfd4-4c8f-ae41-d107a51e2faa",
+   "set": {
+    "hours_text": "Temporarily closed – reopening planned for the first quarter of 2027"
+   }
+  },
+  {
+   "id": "8a46d8f0-4864-49e1-a706-a21dc9c87b11",
+   "set": {
+    "hours_text": "Temporarily not flying – no reopening date yet; check the official site",
+    "official_url": "https://thedubaiballoon.com/"
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "951e7798-85e8-47ef-a633-bde2907fc5ec"
+ ],
+ "reject_places": [
+  "e4b35bb0-4024-4d2e-8ca4-63f0b279e6e5"
+ ],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

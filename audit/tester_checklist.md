@@ -225,3 +225,6 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-16 | Mężczyzna na zdjęciu Ladies' Night | ladies_night-92 (12 kart) | DISABLED
 2026-12-16 | Miejsce „W Lounge” przy restauracjach hotelu W; dwa lokale w polu miejsca | Brooklyn Chop House, Pappas Taverna, Garage (W Abu Dhabi – Yas Island); Unplugged (Soho Garden, nie Soho Beach) | poprawione z postów / stron
 2026-12-16 | Strony urzędów turystyki do odznak Verified: tourism.fujairah.ae/destinations/<miejsce>, visit-ajman.ae/en/destinations, visitalain.ae/en/experiences, dmt.gov.ae/en/aam (parki Al Ain), dm.gov.ae/projects (parki, targi) | Awhala Fort, Ajman Marina, Zakher Lake, Pond Parks | szukaj tam najpierw
+2026-12-16 | Atrakcja zawieszona przez organizatora, a karta podaje zwykłe godziny | The Dubai Balloon (przerwa w lotach, komunikat na thedubaiballoon.com) | hours_text „Temporarily not flying…”; raz w miesiącu sprawdź listę zamkniętych atrakcji (dubaitripguide.com/dubai-closures jako wskazówka, potwierdzenie u organizatora)
+2026-12-16 | Wydarzenie bez miejsca, ale organizator podaje je dopiero po zapisie | Teenovation Secret Santa Dinner | „Location shared on registration”, godziny z posta (diag_igposts)
+2026-12-16 | Ta sama impreza jako ogólny post i jako karta lokalu | Secret Parties Mega Brunch = Christmas Day MEGA Brunch (Tête-à-Tête) | ogólna odrzucona
