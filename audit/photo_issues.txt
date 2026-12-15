@@ -338,3 +338,4 @@
 2026-12-15 | event | 9bc841dc-87f5-46f5-954b-ce5d1a586216 | Galette des Rois at BOTA | got food-1 | AI: Shows Middle Eastern food, but the card is for a French Galette des Rois pastry.
 2026-12-15 | event | a84a9935-83c7-4db5-946f-d0124fb5dcae | Elf | got culture-1 | AI: Card is a film screening at a cinema, but the photo shows an art gallery.
 2026-12-15 | event | c5b81fcd-3cca-4966-b97d-2270170a70ae | Home Alone | got culture-1 | AI: Art gallery viewing, not a film screening at a hotel cinema.
+2026-12-15 | deal | 5cdf46da-66b6-402c-bf46-d4a8b341bf64 | Boxing Day Roast and Drinks | got day_pass_dubai-2 | AI: Beach scene for a pub roast and drinks deal, not an indoor pub

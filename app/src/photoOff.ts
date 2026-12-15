@@ -316,4 +316,5 @@ export const PHOTO_OFF = new Set<string>([
   '9bc841dc-87f5-46f5-954b-ce5d1a586216', // Galette des Rois at BOTA – AI 2026-12-15: Shows Middle Eastern food, but the card is for a French Galette des Rois pastry. (było food-1)
   'a84a9935-83c7-4db5-946f-d0124fb5dcae', // Elf – AI 2026-12-15: Card is a film screening at a cinema, but the photo shows an art gallery. (było culture-1)
   'c5b81fcd-3cca-4966-b97d-2270170a70ae', // Home Alone – AI 2026-12-15: Art gallery viewing, not a film screening at a hotel cinema. (było culture-1)
+  '5cdf46da-66b6-402c-bf46-d4a8b341bf64', // Boxing Day Roast and Drinks – AI 2026-12-15: Beach scene for a pub roast and drinks deal, not an indoor pub (było day_pass_dubai-2)
 ]);
