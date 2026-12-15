@@ -13,3 +13,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-15;impreza po północy liczona jako dwa dni;Platinumlist (coverage bot);27 kart;data końca poprawiona;QA: AUTOFIX „koniec po północy”
 2026-12-15;notatki robocze w opisie (the post, link in bio);Instagram;20 kart;opis poprawiony;brak – propozycja: zakaz tych zwrotów w opisie bota Instagrama
 2026-12-15;wydarzenie cotygodniowe widoczne codziennie;różne;14 kart;data startu przesunięta na najbliższy właściwy dzień;brak – propozycja dla Bartosza (automat przesuwający datę)
+2026-12-15;brak godziny wydarzenia;dubai-fleamarket.com (bot wydarzeń);f74b2a8d;godzina 16:00–22:00 ze strony organizatora;brak – pojedynczy przypadek (strona podaje godzinę jako „Market timings”)

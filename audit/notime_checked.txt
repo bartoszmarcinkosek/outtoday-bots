@@ -1118,3 +1118,5 @@
 2026-12-15 | d7429683-e826-4746-8b3f-4b936fca0d55 | not stated
 2026-12-15 | 0ca9e4cc-f238-4beb-b5f1-fbbc4182d064 | not stated (dwa spektakle dziennie)
 2026-12-15 | 97dd0a5a-cca2-41da-b224-c56ae0d747f2 | set (Platinumlist)
+2026-12-15 | f74b2a8d-997e-4087-9cb3-901c8c63a49f | set
+2026-12-15 | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | unreadable (visitdubai nie odpowiada botowi; turniej 6-dniowy, kilka meczów)

@@ -1,0 +1,6 @@
+{
+ "note": "15.12 11:07 część D: godzina ze strony organizatora (dubai-fleamarket.com: Market timings 04:00PM – 10:00PM).",
+ "fix_ids": [
+  {"table": "events", "id": "f74b2a8d-997e-4087-9cb3-901c8c63a49f", "set": {"start_time": "16:00", "end_time": "22:00"}}
+ ]
+}
