@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-15 06:34 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-15 07:59 Dubaj – nadpisywane po każdym przebiegu
 PA|event|1a8c63a5-01d2-4142-bef6-2b472a6a353f|Abu Dhabi|sport|-|11th Al Salam Championship - Arqoub Al Sidayrah|Arqoub Al Sidayrah
 PA|event|1d8c90a4-d922-4c12-a6e8-663e1ff2fe38|Dubai|sport|-|Dubai Racing Carnival: Festive Friday|Meydan Racecourse
 PA|event|7811a04a-f623-4637-b7f8-df9a39a4f9ad|Sharjah|sport|-|14th Sharjah International Open Para Athletics Meeting 2027|Mondo Track, Al Thiqah Club for Disabled
