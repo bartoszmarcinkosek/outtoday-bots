@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'ladies_night-92',  // tester 16.12: mężczyzna na pierwszym planie – była na 12 kartach „Ladies' Night”
   'lm_louvre-13',  // tester A 14.12: zdalne zdjęcie „kartonowe pudło na betonowej podłodze” przy Luwrze
   // 7.12 Aga: food trucki z ludźmi w czapkach i kurtkach – nie klimat ZEA
   'food-6',
@@ -566,7 +567,7 @@ const RULES: [RegExp, string][] = [
   [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
   [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
-  [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|rugby|sports bar)/i, 'sportscreen'],
+  [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|\bvs\.?\s|rugby|sports bar)|premier league screening/i, 'sportscreen'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
   [/(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)\b.*(cinema|film|screening|movie)|(cinema|film|screening|movie).*\b(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)/i, 'cinema'],
   [/comic ?con\b|(meet ?(&|and) ?greet|cosplay)[\s\S]*animenia/i, 'comiccon'],  // tester A 12.12: spotkania z gośćmi Animenii dostawały scenę EDM z laserami (festivals-3)  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
@@ -581,7 +582,7 @@ const RULES: [RegExp, string][] = [
   // nauka jazdy konnej (Horse Riding Training Course w Mleiha) – nie wyścigi konne (tester 26.11)
   [/hatta horses|horse (trail|trek)s?\b/i, 'horseriding'], // stajnia z przejażdżkami bez słowa „riding” w nazwie (zgłoszenie 28.11)
   [/horse ?riding (lesson|course|training|class|session|experience)|riding (lesson|school|course)|horse ?back rid|horse riding\b(?!.*(race|cup|championship))/i, 'horseriding'],
-  [/horse|equestrian|racecourse|endurance ride|show jumping|polo\b/i, 'horse'],
+  [/horse|equestrian|racecourse|endurance ride|show jumping|polo\b|dubai world cup|racing carnival/i, 'horse'],
   // kontrola 29.11: trasa MTB to nie bieg górski, „Adventure Pass” (rafting / park linowy) to nie basen z leżakami – ikonka
   [/mountain bik|\bmtb\b/i, 'mtb'],
   [/adventure pass/i, 'adventure_pass'],
@@ -768,7 +769,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['daytrips-81', /^(?![\s\S]*hatta)/i],  // tester B 13.12: górzyste wybrzeże z morzem nie przy Hatta (góry, bez morza) – Hatta Cultural Nights, Hatta Winter
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
-  ['sport-1', /football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby/i],
+  ['sport-1', /^(?![\s\S]*(meydan|racecourse))[\s\S]*(football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby)/i],
   // tester A 9.12: drugi wpis 'horse-1' niżej (nie polo) nadpisywał ten w Mapie – warunki połączone
   ['horse-1', /^(?![\s\S]*\bpolo\b)[\s\S]*(rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes)/i],
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
@@ -1220,7 +1221,7 @@ function pool(item: Item): number[] {
   // wyjątek: event muzyczny bez rodzaju dostaje ogólne zdjęcie sceny koncertowej (gdy już jest)
   // stand-up bez słowa „comedy” w tytule (Sergey Orlov, „Fe Eid Amina”): rodzaj z opisu, nie scena koncertowa (tester A 27.11)
   if (!keys && item.kind === 'event' && PHOTO_FILES.comedy && /^(music|comedy|nightlife)$/.test(item.catKey ?? '')
-    && /\b(comedy|stand[- ]?up|comedian)\b/i.test(item.description ?? '') && !/\bplay\b|theat(re|er)/i.test(item.description ?? '')) keys = ['comedy'];
+    && /\b(comedy|stand[- ]?up|comedian)\b/i.test(item.description ?? '') && (/comedy show|stand[- ]?up|comedian/i.test(item.description ?? '') || !/\bplay\b|theat(re|er)/i.test(item.description ?? ''))) keys = ['comedy'];  // tester 16.12: stand-up w „Covent Garden Theatre” (Gaurav Kapoor) dostawał scenę festiwalu
   // 29.11: event bez rodzaju w tytule, ale z jasnym rodzajem w tytule+opisie – zdjęcie tego rodzaju zamiast ikonki
   if (!keys && item.kind === 'event') {
     const td = `${item.rawTitle ?? item.title} ${item.description ?? ''}`;
@@ -1697,6 +1698,25 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['236158db-f014-4ed1-badb-2c23f108f841', ['concert-51']],  // Rockstar Anirudh XV – koncert, a dostawało salę kinową (tester 16.12)
+  ['40fbda4c-f963-4402-8465-757c39b869c6', ['comedy-60']],  // Gaurav Kapoor: BUNTY – stand-up, a dostawało scenę festiwalu (tester 16.12)
+  ['932cf005-aca4-424e-9cee-069d4b76b009', ['horse-1']],  // Dubai World Cup – wyścigi konne, a dostawało stadion piłkarski (tester 16.12)
+  ['927ed06f-9fe6-4ab0-b112-f97b53961632', ['waterpark-50']],  // Winter Splash at Dubai Hills – park wodny, a dostawało latawiec w parku (tester 16.12)
+  ['1a3c7692-61d3-4b3d-8dfc-4137975913af', ['lm_p_emirates_park_zoo-1']],  // Zoo Holidays – zoo, a dostawało scenę EDM z fajerwerkami (tester 16.12)
+  ['45d68cac-4f67-4604-9a99-92dd549b6c38', ['day_pass-40']],  // The Mermaid Kingdom (basen hotelowy) – a dostawało piknik z latawcem (tester 16.12)
+  ['bdead47a-10ed-4e90-9dbf-f9fd75f02f5c', ['shelter-80']],  // Pet Lovers' Gathering – psy, a dostawało rodzinę na promenadzie (tester 16.12)
+  ['cea8ad54-7cc6-469d-aba1-651070b1d805', ['lm_p_mohammed_bin_rashid_library-30']],  // Beyond the Book – zajęcia w bibliotece (tester 16.12)
+  ['fd2e8e8b-07b3-4132-96d4-2a8a505dbc75', ['lm_p_mohammed_bin_rashid_library-30']],  // Hallucito! – zajęcia w bibliotece, a dostawało latawiec (tester 16.12)
+  ['b78661d8-897d-424b-a2ce-27ec41d8a859', ['facepaint-2']],  // Splat Party (Kidz Factory) – malowanie dzieci, a dostawało basen hotelowy (tester 16.12)
+  ['50819bfe-e28e-4574-b3e2-e84df0f22800', ['theatre-1']],  // Magic Phil – występ dla dzieci, a dostawało scenę z laserami (tester 16.12)
+  ['b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76', ['boardgames-1']],  // Mafia Game Night – gra towarzyska, a dostawało scenę EDM (tester 16.12)
+  ['ecaac10d-7bfa-4fbb-a0df-c525c9c85337', ['folklore-1']],  // Emirates Villages Games – dziedzictwo, a dostawało ring bokserski (tester 16.12)
+  ['db233e5b-9500-4d5a-bae9-27e6d6f07ac2', ['food-5']],  // Wine Tasting – wino do kolacji, a dostawało arabskie meze (tester 16.12)
+  ['a2a7db85-7aec-438d-bb75-dc3434070742', ['trail_mountain-1']],  // Shimal Hidden Village – góry RAK, a dostawało wydmy (tester 16.12)
+  ['64438162-1ec9-4ff9-b20e-a5be911a35bc', ['lm_ain_dubai-20']],  // Winter Wonderblue – Bluewaters, a dostawało scenę EDM z fajerwerkami (tester 16.12)
+  ['38fd0cb1-1e3f-48c3-abd4-72cacd8bd2e3', ['dj-60']],  // AWAKEN at Kyma Beach – DJ w dzień, a dostawało nocną scenę z laserami (tester 16.12)
+  ['3f4b5987-e280-479e-9a93-50770d621f77', ['sportscreen-80']],  // Premier League screenings w pubie – ekran, nie stadion (tester 16.12)
+  ['b2a6d2f8-5050-4100-9711-57766a5c0d5b', ['sportscreen-80']],  // jw. Liverpool vs Tottenham (tester 16.12)
   // 15.12.2026 (wtorek, czego brakuje): nowe karty, zdjęcia obejrzane przed zatwierdzeniem
   ['42bd96e9-178c-4c4b-b8f3-8728f1f46e8f', ['nye-2']],  // New Year's Eve Gala Dinner at Kanpai – stół przy oknie z fajerwerkami (AI: nye-40 = Hongkong)
   ['96c757b8-10d1-4bc7-bcd6-c7a675235f16', ['fireworks-1']],  // New Year's Eve at JLT Park – plenerowe fajerwerki (AI: nye-40 = Hongkong)
@@ -1758,7 +1778,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['3d3c36fd-796c-44b6-9a67-a052cdda143e', ['orchestra-80']],  // Festival Academy: Intensives, Open Rehearsals and Masterclas – próby i kursy mistrzowskie, a dostawały stół warsztatowy (było workshop-80)
   ['76580aef-c77a-4b0f-8357-1d1420ac0ae0', ['cookie_decorating-1']],  // Gingerbread Cookie Workshop – pierniki, a dostawała choinka w mallu (było xmas-101)
   ['8c80173d-73f8-4d31-87e6-1b3c6f623b0b', ['orchestra_xmas-60']],  // Kids & Classics: Christmas Edition – świąteczna klasyka, a dostawała ciemna choinka (było xmas-95)
-  ['091ae217-0adc-4420-a683-60f3f319b295', ['football-1']],  // Premier League screening: Brentford vs Newcastle – mecz, a dostawało kino (było cinema_indoor-93)
+  ['091ae217-0adc-4420-a683-60f3f319b295', ['sportscreen-80']],  // Premier League screening: Brentford vs Newcastle – mecz, a dostawało kino (było cinema_indoor-93)
   ['2c676c4d-b757-4b97-b954-5aad174aca6c', ['running-50']],  // Glow Run - DSF X Hatta Wadi Hub – nocny bieg (było running-2)
   ['f8048e43-19dc-4277-a94b-59ae4061dadc', ['running-50']],  // SKECHERS Xmas Night Run at Winter City: 10k/5k/3k/1k – nocny bieg, a dostawał dzień (było running-2)
   ['8188a04d-4db0-42f2-a89d-6b14a46123bd', ['xmas-120']],  // Festive Season at Souk Madinat Jumeirah – ciemne zdjęcie z czerwoną taśmą na pierwszym planie (było xmas-34)

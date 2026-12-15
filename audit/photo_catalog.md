@@ -926,3 +926,22 @@ bee_garden-80 | pszczelarz w białym kombinezonie trzyma ramkę z plastrem, ule,
 lm_jebel_jais-31 | prawdziwe zdjęcie: czerwona pinezka z napisem JEBEL JAIS przy balustradzie punktu widokowego, góry
 lm_p_wadi_shawka-1 | prawdziwe zdjęcie: wąski skalisty kanion wadi Shawka z wodą w dole
 tethered_balloon-40 | biały balon na uwięzi nad wybrzeżem o zachodzie, turkusowa woda i plaża
+cactus-1 | (zdalne) szklarnia z rzędami kaktusów w doniczkach
+camel-3 | wielbłąd na piaszczystej drodze wśród drzew, dzień
+cinema-50 | kino plenerowe nocą na trawie: ekran, widzowie na pufach
+cinema_indoor-90 | (zdalne) ciemna sala kinowa, biały ekran, widzowie od tyłu
+cinema_indoor-91 | (zdalne) szara sala kinowa z listwami światła, puste fotele
+cinema_indoor-92 | (zdalne) wiązka światła projektora nad czerwonymi fotelami
+cinema_indoor-93 | (zdalne) czerwona sala kinowa, kilka foteli, ekran
+ladies_night-92 | (zdalne, wyłączone 16.12) para przy stoliku wieczorem, mężczyzna na pierwszym planie, wieżowce
+lm_louvre-12 | (zdalne) Luwr Abu Zabi z zewnątrz: kopuła nad wodą, dzień
+lm_louvre-8 | Luwr Abu Zabi: plac pod ażurową kopułą, plamy światła
+sushi_board-1 | (zdalne) sushi nigiri na drewnianej desce, sos sojowy
+xmas-106 | pierniki, kakao z pianką i bombki na stole
+xmas-107 | domek z piernika i choinka w hotelowym lobby, goście
+xmas-121 | (zdalne) toast czerwonym winem przy świątecznym stole z kurczakiem, choinka (posiłek)
+xmas-123 | (zdalne) elegancki stół świąteczny pod zwisającymi lampkami (posiłek)
+xmas-90 | (zdalne) choinka w ciemnym holu, odbicie w podłodze
+xmas-91 | (zdalne) wielka choinka nocą z girlandami świateł
+xmas-95 | (zdalne) choinka ze światełkami nocą na dworze
+xmas-99 | (zdalne) zbliżenie czerwonych i złotych bombek na choince

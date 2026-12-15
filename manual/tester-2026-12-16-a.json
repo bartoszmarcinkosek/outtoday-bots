@@ -1,0 +1,261 @@
+{
+ "note": "Tester A 16.12.2026: 60 miejsc bez odznaki (urzędy turystyki i gminy: Fudżajra, Adżman, Al Ain, Dubaj) + nowe karty z 2 dni. Odrzucone: 4 biegi próbne koni w Jebel Ali jako osobne karty, tort Bûche de Noël (produkt), Art @ Embassies (tylko na zaproszenie, za granicą), drugie karty tych samych wydarzeń (Festive Friday w Meydan, ILT20 Qualifier 1 bez miejsca, Elf The Musical, adopcja psów), program świąteczny Reef Mall. Plaża Al Sufouh: zamknięta dla publiczności od grudnia 2023 (stan potwierdzony 1.12.2026).",
+ "update_event_ids": [
+  {
+   "id": "038c9a09-4594-4536-b4db-d5a4dc5f8854",
+   "set": {
+    "title": "The Bausa Live at Bohemia",
+    "description": "The Norwegian trio behind the hit \"Magnetic\" play house music on the open-air dancefloor at Bohemia Beach Club, the first Bohemia Presents night of 2027. From 7 PM till late."
+   }
+  },
+  {
+   "id": "0a17fa27-0ee0-483e-9c73-69040dc90401",
+   "set": {
+    "venue": "Brooklyn Chop House, W Abu Dhabi – Yas Island"
+   }
+  },
+  {
+   "id": "40fbda4c-f963-4402-8465-757c39b869c6",
+   "set": {
+    "title": "Gaurav Kapoor: BUNTY Reloaded",
+    "venue": "New Covent Garden Theatre, Mall of the Emirates",
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "id": "38fd0cb1-1e3f-48c3-abd4-72cacd8bd2e3",
+   "set": {
+    "description": "DJ BESH. is joined by Rhum G and Benda Haloy for AWAKEN, a day of house music by the sea at Kyma Beach on Palm West Beach, running until sunset."
+   }
+  },
+  {
+   "id": "3da22a49-32d0-4536-8e1f-05016d167b39",
+   "set": {
+    "venue": "DXB Winter Festival, South Gate Entrance, Dubai Festival City Mall"
+   }
+  },
+  {
+   "id": "45c8f407-84df-4b2c-8d00-e7f63056c1fe",
+   "set": {
+    "venue": "Ice Skating Rink, Sharjah Ladies Club"
+   }
+  },
+  {
+   "id": "45d68cac-4f67-4604-9a99-92dd549b6c38",
+   "set": {
+    "start_date": "2026-12-18",
+    "description": "Mermaid show for children at the main and kids' pool of Mövenpick Resort Al Marjan Island, on Friday 18 and Friday 25 December at 4 PM."
+   }
+  },
+  {
+   "id": "50819bfe-e28e-4574-b3e2-e84df0f22800",
+   "set": {
+    "category": "family",
+    "kid_friendly": true,
+    "title": "Magic Phil at Public Art Abu Dhabi Biennial",
+    "description": "Children's entertainer Magic Phil performs a half-hour family show on the Main Stage at Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "520f5d02-09a4-42fc-8ffc-75ab799dd181",
+   "set": {
+    "title": "Community Run at The Ripe Market",
+    "description": "Community run at The Ripe Market, Dubai Police Academy, on 14 March 2027, part of the Trellis Hospital series.",
+    "price_text": "AED 115.50–147"
+   }
+  },
+  {
+   "id": "6738ae28-b691-4be2-8f90-a255a18e3073",
+   "set": {
+    "description": "Festive dinner outdoors at Glo, the terrace venue of Rosewood Abu Dhabi, served on the evenings of 21 to 27 December."
+   }
+  },
+  {
+   "id": "7811a04a-f623-4637-b7f8-df9a39a4f9ad",
+   "set": {
+    "description": "International para athletics meeting on the Mondo Track at Al Thiqah Club for Disabled in Sharjah, with athletes chasing qualifying standards for the World Championships in Tashkent and the LA28 Paralympics."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "0d0d660c-6dc2-4356-b897-0b1290924ecd",
+  "4eb73d10-1b54-4cd1-bd2f-aa0b932806fd",
+  "8ba8498e-1079-49b6-9499-06a58fbf4996",
+  "a5bfef31-f97b-4eae-afef-79bf4cf15d80",
+  "08e2bfa6-9d9d-41c7-851f-6efa920194ee",
+  "2b95b7ee-4a27-4a6e-99f2-53721cbb15a5",
+  "57f2917b-ec2b-4fcb-b3d9-88062c43914a",
+  "6b30e8e1-d8f7-4755-8e06-64d37f198527",
+  "4c65d58e-4c0e-4436-baf1-079e66b77bf0",
+  "4654046f-862b-42b5-b99f-01cab30652c4",
+  "4c09822d-9372-4b54-9e2e-fef096cdca06"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "a6580709-89e2-479d-9ac0-8b74c71aa195",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/awhala-fort",
+    "hours_text": "Daily 08:00–18:00"
+   }
+  },
+  {
+   "id": "4c35e3f3-e11b-414c-b58c-4d8642a30524",
+   "set": {
+    "official_url": "https://visitalain.ae/en/experiences/history/jebel-hafit-tombs"
+   }
+  },
+  {
+   "id": "82f57486-d26d-4c12-8f91-a7fe30b00143",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/marina/",
+    "area": "End of Ajman Corniche"
+   }
+  },
+  {
+   "id": "3e1780fe-1c01-43af-871e-b5d250af3110",
+   "set": {
+    "official_url": "https://visit-ajman.ae/en/destinations/ajman-city/equestrian-club/"
+   }
+  },
+  {
+   "id": "12381409-f241-4f68-9bc1-97b26ca9a1dc",
+   "set": {
+    "official_url": "https://visitalain.ae/en/experiences/adventure/hili-fun-city",
+    "area": "Hili Fun City, Hili"
+   }
+  },
+  {
+   "id": "b1c97961-338d-4257-a93d-ef7e2a9c3362",
+   "set": {
+    "official_url": "https://dmt.gov.ae/en/aam/Media-Centre/News/Develops-Service-Facilities-at-Zakher-Lake"
+   }
+  },
+  {
+   "id": "951e7798-85e8-47ef-a633-bde2907fc5ec",
+   "set": {
+    "official_url": "https://dmt.gov.ae/en/aam/Corporate-Social-Responsibility/Al-Sarooj-park",
+    "area": "Khalid bin Sultan Street, Al Sarooj"
+   }
+  },
+  {
+   "id": "0c39ff7a-1778-4494-8edc-f2af5b967a19",
+   "set": {
+    "official_url": "https://www.dm.gov.ae/projects/naif-market/"
+   }
+  },
+  {
+   "id": "12a8a0bf-f967-4aa9-b834-5f916d689abb",
+   "set": {
+    "official_url": "https://www.dm.gov.ae/projects/pond-parks/",
+    "area": "Al Twar 4, Al Qusais"
+   }
+  },
+  {
+   "id": "25598ce2-747d-40f2-bcdd-6e2c972f912e",
+   "set": {
+    "official_url": "https://www.dm.gov.ae/projects/pond-parks/"
+   }
+  },
+  {
+   "id": "09e4a6ba-100c-4e4b-bd8a-582360004fd9",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/parks",
+    "area": "Opposite the Gold Market, Fujairah City"
+   }
+  },
+  {
+   "id": "d4d15cbc-4657-4929-a1a2-5f39f051e2e0",
+   "set": {
+    "area": "Al Shaab Village, Al Hazannah"
+   }
+  },
+  {
+   "id": "39d8998d-b06b-43f6-968e-80a258bee51b",
+   "set": {
+    "official_url": "https://visitabudhabi.ae/en/things-to-do/nature-and-wildlife/wildlife/sheikh-zayed-desert-learning-centre"
+   }
+  },
+  {
+   "id": "c5ccf692-2432-401f-98de-4995c0a1ec60",
+   "set": {
+    "area": "My Town Centre, Mohamed Bin Zayed City"
+   }
+  },
+  {
+   "id": "f689bf1e-e392-402f-bbf0-3229381faf2c",
+   "set": {
+    "area": "Palma Beach Resort & Spa"
+   }
+  },
+  {
+   "id": "399ca660-8212-4945-8d2e-ded124ecb20a",
+   "set": {
+    "area": "Al Saja'a livestock market",
+    "hours_text": "Daily 10:00–22:00, Friday 14:00–23:00",
+    "price_text": "AED 20 adults, AED 15 children"
+   }
+  },
+  {
+   "id": "c4720d7d-304a-4d2d-be61-5ed7c61fac20",
+   "set": {
+    "area": "Al Gurfa, Fujairah City"
+   }
+  },
+  {
+   "id": "e4b35bb0-4024-4d2e-8ca4-63f0b279e6e5",
+   "set": {
+    "hours_text": "Open 24 hours",
+    "price_text": "AED 40 per car"
+   }
+  }
+ ],
+ "reject_places": [
+  "a4638b1c-032e-43fc-a22d-5a3f34602e99"
+ ],
+ "verified_place_ids": [
+  "a6580709-89e2-479d-9ac0-8b74c71aa195",
+  "4c35e3f3-e11b-414c-b58c-4d8642a30524",
+  "82f57486-d26d-4c12-8f91-a7fe30b00143",
+  "3e1780fe-1c01-43af-871e-b5d250af3110",
+  "12381409-f241-4f68-9bc1-97b26ca9a1dc",
+  "b1c97961-338d-4257-a93d-ef7e2a9c3362",
+  "951e7798-85e8-47ef-a633-bde2907fc5ec",
+  "0c39ff7a-1778-4494-8edc-f2af5b967a19",
+  "12a8a0bf-f967-4aa9-b834-5f916d689abb",
+  "25598ce2-747d-40f2-bcdd-6e2c972f912e",
+  "09e4a6ba-100c-4e4b-bd8a-582360004fd9",
+  "d4d15cbc-4657-4929-a1a2-5f39f051e2e0",
+  "39d8998d-b06b-43f6-968e-80a258bee51b",
+  "c5ccf692-2432-401f-98de-4995c0a1ec60",
+  "f689bf1e-e392-402f-bbf0-3229381faf2c",
+  "9b8812e2-30da-4ec2-8a6c-6848ed8f5c9a",
+  "542087bc-30b1-495e-840a-263ba0f8ee24",
+  "47032c64-6b28-4e5c-a369-dab7af6a2c4a",
+  "8434f209-0b48-4d2d-8833-fcea51c3b035"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "82b036c6-5506-4f9f-b2ed-e6baf924e722",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "399ca660-8212-4945-8d2e-ded124ecb20a",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "c4720d7d-304a-4d2d-be61-5ed7c61fac20",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "e4b35bb0-4024-4d2e-8ca4-63f0b279e6e5",
+   "date": "2026-12-16"
+  },
+  {
+   "id": "c9e9ac6f-4aab-4a5d-9a7d-111d62b73fcd",
+   "date": "2026-12-16"
+  }
+ ],
+ "fix_ids": []
+}

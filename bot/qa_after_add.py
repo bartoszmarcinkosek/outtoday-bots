@@ -330,6 +330,15 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\bspend(s|ing)? (aed|dhs?) ?\d+ (or more )?(at|in) (any )?(retail|store|shop|the mall)|shoppers spending|purchase receipt|present (a|your) (purchase )?receipt", e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "atrakcja centrum handlowego tylko za zakupy (paragon / wydaj X AED) – kampania sprzedażowa, nie wydarzenie; odrzuć")
     # jedzenie na wynos / produkt, pakiet, godziny otwarcia – to nie wyjście (Turkey Takeaway, Extended Park Hours – tester A 29.11.2026)
+    # próbne biegi koni (kalendarz ERA) jako osobna karta na każdy bieg (tester 16.12.2026: „Trial 3 - Thoroughbred (Open)”)
+    if re.search(r"^trial \d+\b.*(thoroughbred|arabian)", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "próbny bieg koni – nie wydarzenie dla widzów; odrzuć (dzień wyścigów to jedna karta)")
+    # tylko na zaproszenie / tort jako wydarzenie (tester 16.12.2026: Art @ Embassies, Signature Christmas Bûche de Noël)
+    if re.search(r"\b(by invit(e|ation) only|invitation[- ]only)\b", f"{e['title']} {e.get('description') or ''}", re.I) or re.search(r"b[ûu]che de no[ëe]l|yule log", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko na zaproszenie albo produkt (ciasto) – nie powód do wyjścia; odrzuć")
+    # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
+    if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
+        out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
     # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,

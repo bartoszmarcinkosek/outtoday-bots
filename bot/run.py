@@ -967,6 +967,10 @@ class DB:
         for k in ("title", "name"):
             if isinstance(row.get(k), str) and re.search(r"\S\s{2,}\S|^\s|\s$", row[k]):
                 row = {**row, k: re.sub(r"(?<=\S)\s{2,}(?=\S)", " – ", row[k]).strip()}
+        # cena z premieronline „105.00 (AED)” / „100.00 - 150.00 (AED)” → „AED 105” / „AED 100–150” (tester 16.12.2026, 28 kart)
+        m = re.fullmatch(r"\s*([\d.,]+?)(?:\.00)?(?:\s*-\s*([\d.,]+?)(?:\.00)?)?\s*\(AED\)\s*", row.get("price_text") or "") if isinstance(row.get("price_text"), str) else None
+        if m:
+            row = {**row, "price_text": f"AED {m[1]}" + (f"–{m[2]}" if m[2] else "")}
         if self.guard and table in ("events", "deals") and row.get("status") == "approved" \
                 and src_key(row.get("source_name")) in self.probation():
             row = {**row, "status": "pending"}
