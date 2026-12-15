@@ -14,6 +14,6 @@ for line in [l.strip() for l in open("audit/ig_check.txt", encoding="utf-8") if 
     for m in (b.get("media") or {}).get("data", []):
         c = (m.get("caption") or "").replace("\n", " ")
         if kw.lower() in c.lower():
-            hits += 1; print(f"IGP|{place}|{handle}|{m['timestamp'][:10]}|{m['permalink']}|{c[:400]}", flush=True)
+            hits += 1; print(f"IGP|{place}|{handle}|{m['timestamp'][:10]}|{m['permalink']}|{c[:1200]}", flush=True)
     if not hits: print(f"IGP|{place}|{handle}|no posts with '{kw}'|bio: {(b.get('biography') or '')[:120]}", flush=True)
     time.sleep(1)
