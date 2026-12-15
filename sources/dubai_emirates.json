@@ -1024,6 +1024,7 @@
     "https://www.uaeproleague.ae/en/fixtures"
    ],
    "trusted": true,
+   "hint": "Title format: '<home team> FC vs <away team> FC'. Take the city from the stadium, not from the default city: Al Ain = Al Ain, Sharjah/Kalba/Khorfakkan = Sharjah, Ajman = Ajman, Al Wahda/Al Jazira/Baniyas/Al Dhafra home games = Abu Dhabi, others = Dubai.",
    "note": "Dodane 15.12.2026 (czego brakuje): mecze były tylko z Platinumlist, z opóźnieniem. Miasto brać ze stadionu, nie z tego wpisu."
   },
   {
@@ -1036,6 +1037,7 @@
    ],
    "default_venue": "Coca-Cola Arena, City Walk",
    "trusted": true,
+   "hint": "Return ONLY home games, i.e. rows where 'Dubai' is the FIRST team named. Skip every away game (Dubai named second) and every game without a confirmed time (TBD). Title format: 'Dubai Basketball vs <opponent>'.",
    "note": "Dodane 15.12.2026 (czego brakuje): Coca-Cola Arena nie podaje dat meczów EuroLeague. Tylko mecze domowe (Dubai wymieniony pierwszy)."
   },
   {

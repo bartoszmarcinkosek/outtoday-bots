@@ -602,7 +602,9 @@ def call_model(client, text: str, links: list[tuple[str, str]], source: dict, pa
         else "Return every event on this page."
     )
     msg = (
-        ctx + f"SOURCE: {source['name']}\nPAGE URL: {page_url}\n\n{task}\n\n"
+        ctx + f"SOURCE: {source['name']}\n"
+        + (f"SOURCE RULE: {source['hint']}\n" if source.get("hint") else "")  # 15.12.2026: reguła jednego źródła (np. tylko mecze domowe)
+        + f"PAGE URL: {page_url}\n\n{task}\n\n"
         f"=== PAGE TEXT ===\n{text[:MAX_TEXT]}\n=== END PAGE TEXT ===\n\n"
         f"=== LINKS ===\n{links_txt}\n=== END LINKS ==="
         + (f"\n\n=== EXTERNAL LINKS (organisers) ===\n{ext_txt}\n=== END EXTERNAL LINKS ===" if ext_txt else "")
