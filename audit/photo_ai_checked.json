@@ -784,6 +784,11 @@
 "photo": "festivals-1",
 "verdict": "OK"
 },
+"091ae217-0adc-4420-a683-60f3f319b295": {
+"date": "2026-12-15",
+"photo": "football-1",
+"verdict": "BAD"
+},
 "093e15d4-4a3c-4efb-8a09-01e17497b535": {
 "date": "2026-12-13",
 "photo": "watersports-2",
@@ -5464,6 +5469,11 @@
 "photo": "family-50",
 "verdict": "OK"
 },
+"441e7e8c-6af1-4d34-95d7-b974ccbfba84": {
+"date": "2026-12-15",
+"photo": "horseriding-1",
+"verdict": "BAD"
+},
 "4420ab76-c2f4-42fc-98f3-e11b5f318919": {
 "date": "2026-12-13",
 "photo": "candy_museum-1",
@@ -5721,7 +5731,7 @@
 },
 "47ef85a4-66d9-4244-ad6a-3c93abaf33e3": {
 "date": "2026-12-15",
-"photo": "music-1",
+"photo": "music-5",
 "verdict": "OK"
 },
 "482f6ab8-95c9-4bc2-a9a4-2b32cad97fb9": {
@@ -15210,8 +15220,8 @@
 "verdict": "OK"
 },
 "c5e5af7b-3751-44c9-852a-e910420091c1": {
-"date": "2026-12-14",
-"photo": "lm_expo_city-30",
+"date": "2026-12-15",
+"photo": "xmas-6",
 "verdict": "OK"
 },
 "c5f9ab70-7c19-4d2b-a284-6203eae52c44": {

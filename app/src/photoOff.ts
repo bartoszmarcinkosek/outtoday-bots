@@ -283,4 +283,6 @@ export const PHOTO_OFF = new Set<string>([
   'b2a6d2f8-5050-4100-9711-57766a5c0d5b', // Premier League screening: Liverpool vs Tottenham Hotspur – AI 2026-12-15: Shows a cinema hall, not a pub screening a live football match. (było cinema_indoor-1)
   'c24bf253-7497-40dd-9ff9-6ffaf71e9fa3', // FEI Endurance World Championship 2026 – AI 2026-12-15: Shows a padel match, not an endurance horse riding championship. (było sport-50)
   'ecfbcb0c-5339-43d3-adb3-2caec3226c65', // Las Migas at Public Art Abu Dhabi Biennial – AI 2026-12-15: Shows an art exhibition, not a live music concert on an outdoor stage. (było artfair-1)
+  '091ae217-0adc-4420-a683-60f3f319b295', // Premier League screening: Brentford vs Newcastle – AI 2026-12-15: Card is a 16:30 daytime screening, but the photo shows a clearly night stadium. (było football-1)
+  '441e7e8c-6af1-4d34-95d7-b974ccbfba84', // AHPC Festive League – AI 2026-12-15: Shows desert horse trekking, not a polo tournament on green lawns. (było horseriding-1)
 ]);
