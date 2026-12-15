@@ -1,0 +1,207 @@
+{
+ "note": "15.12 przegląd dzienny: samozatwierdzone – zdjęte wyjazdy i wydarzenia za granicą (Słowenia x2, Nowy Jork, Gruzja), Ramadan at Bluewaters z datami z 2026, promocja, wesele zbiorowe, ogólne spotkanie i oczywiste duplikaty; poprawione opisy z notatkami roboczymi, pisownia miejsc, flagi darmowe. NYE The Bay: cena 750 pochodziła z innego lokalu (Praia, FIVE Palm).",
+ "reject_event_ids": [
+  "0c3a275e-337f-4f6b-ad4d-acdc4309b204",
+  "6f89d234-72bc-4e20-a313-a80bce43db62",
+  "a2d5605c-1bb2-4239-ab63-49a1f4b8ba72",
+  "2817115d-118d-402b-9a33-df0e8982059b",
+  "066538ed-01a3-48fe-ad47-242de52a3491",
+  "52700865-d977-4c7b-a0c7-a809fe216200",
+  "d4ebe34b-48ec-470c-9a06-a573ede62114",
+  "82d5d764-47a6-42b7-9ce2-e9b03bdfe4e6",
+  "92b9f034-60fd-4e85-9ab0-904dd766082c",
+  "594fd378-a6e2-43b6-aed8-752938de8fa8",
+  "19eacf90-3029-4621-8a52-229c3f80970c",
+  "c0d03982-1131-4d11-8b72-43d97685b2e4",
+  "07393cad-806a-4ac9-9e10-03f7b443edea",
+  "70e79ef5-cebe-43bc-9026-2ea9adc6d594",
+  "52bccd7a-e54d-4b84-8d46-c72610f6806a"
+ ],
+ "update_event_ids": [
+  {
+   "id": "06328a68-772a-402c-8728-e46cedb29bf1",
+   "set": {
+    "title": "New Year's Eve at The Bay, Al Hamra Golf Club",
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "f580c249-942d-4e2d-8392-7e700bd93bc8",
+   "set": {
+    "venue": "The Petshop Megastore, Dubai Investments Park (DIP)",
+    "price_text": "Adoption fee AED 1,900",
+    "description": "Meet rescue dogs and puppies from Stray Dogs Center UAQ that are looking for temporary foster or permanent homes. The team brings a different group of dogs to the store every Saturday."
+   }
+  },
+  {
+   "id": "484cb442-7841-46ca-a246-5219aaad3e99",
+   "set": {
+    "venue": "Emirates Theatre Dubai"
+   }
+  },
+  {
+   "id": "637913d5-a55a-4863-8462-9b3a58eb49f7",
+   "set": {
+    "venue": "Hazza bin Zayed Stadium"
+   }
+  },
+  {
+   "id": "dbf97943-bcc3-4bfb-a60f-5001df556e76",
+   "set": {
+    "venue": "Space42 Arena"
+   }
+  },
+  {
+   "id": "828ec935-7700-4244-a4a5-54c2e7294577",
+   "set": {
+    "is_free": true,
+    "venue": "The Yard, Alserkal Avenue"
+   }
+  },
+  {
+   "id": "eff77c72-87e7-49c0-b2cf-ffb5040049a3",
+   "set": {
+    "is_free": true,
+    "start_time": "18:00"
+   }
+  },
+  {
+   "id": "627302d2-b800-4911-a585-041ef97ccb39",
+   "set": {
+    "category": "music",
+    "start_time": "16:00",
+    "description": "A night of Arabic music with Hussain Al Jassmi and Tamer Ashour at the Arab Hope Makers 2027 ceremony. Doors open at 4 PM and there is no entry after 5:15 PM."
+   }
+  },
+  {
+   "id": "11090920-cfb7-4a01-9230-ce5f60203c13",
+   "set": {
+    "venue": "Ajman Heritage District",
+    "description": "A food festival at the Ajman Heritage District with dishes and products from local restaurants, cafés, food businesses and home-based producers, celebrating local cuisine and the emirate's heritage."
+   }
+  },
+  {
+   "id": "55b130e3-9ff3-4ba0-8c9a-71684bfb2dc3",
+   "set": {
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "description": "A festive gingerbread-making session at Zest, the all-day dining restaurant at Al Ain Rotana."
+   }
+  },
+  {
+   "id": "df49db2f-97ec-4bd3-b6a9-0fc2850e34e1",
+   "set": {
+    "description": "A festive cake mixing and drunch session at Zest, the all-day dining restaurant at Al Ain Rotana."
+   }
+  },
+  {
+   "id": "441e7e8c-6af1-4d34-95d7-b974ccbfba84",
+   "set": {
+    "description": "Festive-season polo tournament on the green lawns of Al Habtoor Polo Club, open to all spectators, with fast-paced matches over six days."
+   }
+  },
+  {
+   "id": "1d8c90a4-d922-4c12-a6e8-663e1ff2fe38",
+   "set": {
+    "description": "A festive race meeting at Meydan Racecourse, part of the 2026–2027 Dubai Racing Carnival, with leading racing groups sharing top billing on the day."
+   }
+  },
+  {
+   "id": "a0a77d13-3016-4657-b58c-3f1be57a6093",
+   "set": {
+    "description": "Downtown Dubai's New Year's Eve with a one-night-only Cirque du Soleil performance, then a midnight show of fireworks, drones, the Dubai Fountain and projections on Burj Khalifa. Burj Park has ticketed experiences with Cirque du Soleil and Blue Man Group acts."
+   }
+  },
+  {
+   "id": "967db789-e2dc-4ae3-b171-afa2b3af84fe",
+   "set": {
+    "description": "An improv night called Maestro at The Courtyard Playhouse in Al Quoz, part of the theatre's Wednesday improv evenings."
+   }
+  },
+  {
+   "id": "f74b2a8d-997e-4087-9cb3-901c8c63a49f",
+   "set": {
+    "venue": "Zabeel Park (Gates 1 & 2)",
+    "price_text": "Park entry AED 5",
+    "description": "The Dubai Flea Market returns to Zabeel Park for a day of stalls and bargain hunting by Gates 1 and 2."
+   }
+  },
+  {
+   "id": "c5e5af7b-3751-44c9-852a-e910420091c1",
+   "set": {
+    "description": "Children aged 7–13 become Santa's helpers at Winter City: they welcome guests, help younger visitors write letters to Santa, join the tree-lighting ceremony and see what happens behind the scenes."
+   }
+  },
+  {
+   "id": "9785246b-cdc6-41c1-a2fe-e321236d199d",
+   "set": {
+    "price_text": "Free (kids' 1 km) to AED 36.23",
+    "description": "Third edition of a community run on the running track at ISD Sports City, with a 1 km kids' run, a 1 km open run and a 5 km. Finishers get a medal, T-shirt and goody bag, followed by a corporate relay, Zumba and a DJ."
+   }
+  },
+  {
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "set": {
+    "description": "A tribute concert to Michael Jackson performed by candlelight at Jumeirah Mina Al Salam in Madinat Jumeirah."
+   }
+  },
+  {
+   "id": "895713f8-7632-43c9-abb0-8a44fb2f32ac",
+   "set": {
+    "description": "A Comedy Lab stand-up night at Easy Tiger in Abu Dhabi, hosted by Mad Cat Comedy. Booking ahead is advised."
+   }
+  },
+  {
+   "id": "c4805ab4-8490-4129-8194-e574442c0c13",
+   "set": {
+    "description": "A recurring meetup for creatives and artists run by the Hardwired Collective, held at a coffee shop in Sharjah."
+   }
+  },
+  {
+   "id": "54f9ab91-ad77-477a-81a1-c7930dd7e462",
+   "set": {
+    "description": "New Year's Eve at Sheikh Zayed Festival in Al Wathba with 70 minutes of fireworks, 7,000 drones, 700,000 eco-friendly balloons and an attempt at seven Guinness World Records, along with entertainment and prize draws."
+   }
+  },
+  {
+   "id": "658e5d73-36cb-472a-bd45-21c95abb58f4",
+   "set": {
+    "description": "Winter programme by Sandooq Al Watan with a wide range of activities for different interests at the Ministry of Culture's cultural centres."
+   }
+  },
+  {
+   "id": "21a3d28b-6caa-4da1-bd7e-ae94b09e2ccc",
+   "set": {
+    "end_date": null,
+    "description": "A guided hike in Wadi Wurayah National Park with Fujairah Holidays. Booking via WhatsApp or phone."
+   }
+  },
+  {
+   "id": "b4349622-bcce-4862-ae33-3790ed254b08",
+   "set": {
+    "description": "A four-course festive dinner with live entertainment at Porterhouse Bar & Grill on Christmas Eve."
+   }
+  },
+  {
+   "id": "c8878f23-05af-48f5-8ccf-ed40194b47f7",
+   "set": {
+    "description": "A Christmas Eve evening brunch at Moana with seafood, sushi and seasonal favourites, plus live entertainment."
+   }
+  }
+ ],
+ "events": [
+  {
+   "title": "Hike Wadi Wurayah (26 December)",
+   "category": "nature",
+   "start_date": "2026-12-26",
+   "venue": "Wadi Wurayah National Park",
+   "city": "Fujairah",
+   "description": "A guided hike in Wadi Wurayah National Park with Fujairah Holidays. Booking via WhatsApp or phone.",
+   "is_free": false,
+   "official_url": "https://www.instagram.com/p/Dg6uOu5Nxt0/",
+   "status": "approved",
+   "source_name": "Fujairah Holidays (Instagram)"
+  }
+ ]
+}

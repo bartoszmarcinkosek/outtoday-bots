@@ -320,3 +320,16 @@ CAME_BACK 545a5594-812d-4910-9312-e17dabdc52b2  # 14.12: tester 14.12 zdjął s�
 CAME_BACK 6d0c10fb-0848-4637-ae27-ac5524f9c7d3  # 14.12: premiera Dune w Reel Cinemas poprawiona przez kontrolę treści 14.12
 CAME_BACK 8ba58057-6fb0-4e17-962b-8409ec4a112e  # 14.12: odrzucona była duplikatem KINO
 CAME_BACK eed4a778-735c-4ab2-b541-978fbca9f4a5  # 14.12: tester 14.12 zdjął duplikat UAE Cup
+CAME_BACK 1607ae36-2253-49ef-8f94-1cf10f12721c  # 15.12: zostaje ta karta RAKNYE, druga kopia (70e79ef5) zdjęta
+CAME_BACK 21a5a1eb-e5e2-4bd6-9fab-28eaf5b4f502  # 15.12: lunch w Fi'lia to inny posiłek niż odrzucony brunch
+CAME_BACK fcdfc898-dedb-4217-ab9f-3357d416208b  # 15.12: kolacja w Fi'lia, osobne wydarzenie
+CAME_BACK c5372e9d-e624-496e-b75c-c0af5fcc198e  # 15.12: konkretny termin 19.12; odrzucony był duplikatem
+CAME_BACK c8bea190-842a-409c-bf9e-b3da266f4a50  # 15.12: data 9.12.2027 potwierdzona przez @yasalamae; odrzucony był duplikatem
+CAME_BACK c96c7f54-3a84-4ee3-b263-ae72695b780f  # 15.12: kontrola treści 14.12 zostawiła tę kartę, zdjęła duplikat
+CAME_BACK fd165cb1-1507-497f-9fbb-566d4cebf8f1  # 15.12: karta z linkiem Live Nation, odrzucona była duplikatem
+CITY_IN_NAME 9b6726a7-2de2-48b6-85b7-053b662f7eb4  # 15.12: Al Ain Palace Hotel stoi w Abu Zabi
+PIN_SHARED 314be897-3d1f-407e-89c0-b2edaf8d7f15  # 15.12: wszystkie karty są w Dubai Festival City Mall
+PRICE_MISMATCH eeb048d3-154b-4b2a-aeb4-938c7821ca10  # 15.12: AED 35 goście, AED 25 członkowie
+PRICE_SAYS_FREE 122d9553-c13f-43ce-8697-41cc4696bc48  # 15.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 13e770ad-cf4d-49b5-942b-c55427b9981e  # 15.12: standardowy tekst Meetup
+PRICE_SAYS_FREE 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726  # 15.12: standardowy tekst Meetup
