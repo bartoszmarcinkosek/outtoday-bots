@@ -601,6 +601,7 @@ const RULES: [RegExp, string][] = [
   [/yoga|pilates|meditat(e|ion\b|ing)|breathwork|sound bath|sound healing/i, 'yoga'],
   [/bootcamp|hiit|workout|fitness|crossfit|strength training|circuit training|\bdeka\b|hyrox/i, 'fitness'],  // tester 5.12: DEKA STRONG dostawał kort tenisowy
   [/cricket|\bt10\b|\bt20\b|ilt20|knight riders|dubai capitals|desert vipers|gulf giants|mi emirates|sharjah warriorz/i, 'cricket'],
+  [/\bbasketball vs\b/i, 'basketball'],  // 15.12: „Dubai Basketball vs FC Bayern Munich” dostawał stadion piłkarski (FC)
   [/football|soccer|super cup|\bfc\b|pro league|manchester city|arsenal/i, 'football'],  // tester A 9.12: Arsenal Fan Zone dostawał ring bokserski
   [/golf/i, 'golf'],
   [/badminton/i, 'badminton'],  // 1.12: ikonka do zdjęcia 458
@@ -827,6 +828,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['golf-41', /topgolf|driving range|\brange\b|night golf|floodlit/i],
   ['desert-51', /safari|dune|4x4|bashing|desert drive/i],
   ['kids_indoor-51', /trampoline|bounce|jump/i],
+  ['cinema-51', /^(?![\s\S]*(outdoor|open.?air|rooftop|under the stars|drive.?in|\bbeach\b|\bgarden\b|\bpark\b))/i],  // 15.12: sala kinowa przy kinie plenerowym (JLT Park)
   ['cinema-50', /outdoor|open.?air|rooftop|under the stars|drive.?in|beach|garden|park/i],
   ['market-51', /night|food|street food|evening|hawker/i],
   ['xmas-51', /dinner|lunch|brunch|feast|turkey|roast|menu/i],
@@ -1695,6 +1697,19 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  // 15.12.2026 (wtorek, czego brakuje): nowe karty, zdjęcia obejrzane przed zatwierdzeniem
+  ['426559e8-10c6-4dd5-a2a1-843cdc0a3e8a', ['basketball-1']],  // Dubai Basketball vs FC Bayern Munich – „FC” dawało stadion piłkarski
+  ['79af3e8f-6f04-44ac-87eb-f6de05d374c6', ['basketball-1']],  // Dubai Basketball vs Fenerbahce Beko Istanbul – „vs” dawało stadion piłkarski
+  ['918912e3-e6b6-441f-b3c7-f5061917921c', ['basketball-1']],  // Dubai Basketball vs Maccabi Rapyd Tel Aviv – „vs” dawało stadion piłkarski
+  ['5ec04c66-dc97-4e7d-9441-c5487fb938aa', ['cinema-50']],  // Cinema Under the Stars: Detective Pikachu – kino plenerowe, a dostawało salę kinową
+  ['d62e6fe6-4c1c-4ff5-ba46-90b8f25560ee', ['cinema-50']],  // Cinema Under the Stars: A Christmas Carol – kino plenerowe, a dostawało salę kinową
+  ['45f0c797-54f5-4460-bdd3-9a8c3d8b8b04', ['festivals-1']],  // New Year's Eve BBQ Dinner at Al Marmoom Oasis – obóz na pustyni z fajerwerkami, nie sala balowa
+  ['8e42898f-470c-4bd2-8f92-9523eb3f16df', ['fireworks-1']],  // New Year's Eve at Global Village: Seven Countdowns – plenerowe fajerwerki, nie sala balowa
+  ['441574c6-b8f8-4e81-bf6a-f464581b40c0', ['festivals-1']],  // Manama Spring Festival – festyn rodzinny, nie scena z laserami
+  ['97b1ed68-f050-4f6b-acaf-6c7a6465617d', ['market-2']],  // etisalat Market Outside the Box (MOTB) – targ plenerowy, nie scena z laserami
+  ['2c92d62a-60fa-44d2-a8de-707809669d89', ['dinner-10']],  // Christmas Eve at AKA Sushi – japońskie menu, nie indyk
+  ['956b952f-6509-44ca-ab4b-cfd4e04184fb', ['dinner-10']],  // Christmas Day at AKA Sushi – japońskie menu, nie indyk
+  ['4011658a-70ad-43fd-936f-b9b1a9dc5134', ['theatre-1']],  // Christmas Eve with Joe Labero – Illusion Show – pokaz iluzji na scenie, nie choinka
   // 15.12.2026 przegląd przed premierą: arkusze Home (7 dni) i Places – złe albo powtarzające się zdjęcia, nowe obejrzane
   ['555c9d9a-5a98-415f-b494-b486c9b7cb92', ['lm_louvre-8']],  // Spices and Wonders: Sailing the Indian Ocean – wystawa w Luwrze, a dostawała deski na morzu (było watersports-2)
   ['3d185dfe-2e30-4872-828e-5b9079aa63ad', ['football_kids-1']],  // Winter Break Sports Camp – obóz sportowy, a dostawał ring bokserski (było sport-4)
