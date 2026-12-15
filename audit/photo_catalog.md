@@ -945,3 +945,7 @@ xmas-90 | (zdalne) choinka w ciemnym holu, odbicie w podłodze
 xmas-91 | (zdalne) wielka choinka nocą z girlandami świateł
 xmas-95 | (zdalne) choinka ze światełkami nocą na dworze
 xmas-99 | (zdalne) zbliżenie czerwonych i złotych bombek na choince
+ladies_night-90 | (zdalne) kobieta z krótkimi włosami pije żółty koktajl przy barze, barman w tle
+ladies_night-91 | (zdalne, wyłączone 16.12) czarno-białe: kobieta z martini, odkryte ramiona
+ladies_night-94 | (zdalne) koktajle na ciemnym barze, sylwetka kobiety
+ladies_night-95 | (zdalne) kobiety wznoszą toast kolorowymi koktajlami przy stole

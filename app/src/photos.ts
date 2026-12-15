@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'ladies_night-91',  // tester 16.12: zasada skromnego ubioru (7.12) – odkryte ramiona i nogi
   'ladies_night-92',  // tester 16.12: mężczyzna na pierwszym planie – była na 12 kartach „Ladies' Night”
   'lm_louvre-13',  // tester A 14.12: zdalne zdjęcie „kartonowe pudło na betonowej podłodze” przy Luwrze
   // 7.12 Aga: food trucki z ludźmi w czapkach i kurtkach – nie klimat ZEA
@@ -1702,14 +1703,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['40fbda4c-f963-4402-8465-757c39b869c6', ['comedy-60']],  // Gaurav Kapoor: BUNTY – stand-up, a dostawało scenę festiwalu (tester 16.12)
   ['932cf005-aca4-424e-9cee-069d4b76b009', ['horse-1']],  // Dubai World Cup – wyścigi konne, a dostawało stadion piłkarski (tester 16.12)
   ['927ed06f-9fe6-4ab0-b112-f97b53961632', ['waterpark-50']],  // Winter Splash at Dubai Hills – park wodny, a dostawało latawiec w parku (tester 16.12)
-  ['1a3c7692-61d3-4b3d-8dfc-4137975913af', ['lm_p_emirates_park_zoo-1']],  // Zoo Holidays – zoo, a dostawało scenę EDM z fajerwerkami (tester 16.12)
+  ['1a3c7692-61d3-4b3d-8dfc-4137975913af', ['petting-80']],  // Zoo Holidays – zoo, a dostawało scenę EDM z fajerwerkami (tester 16.12)
   ['45d68cac-4f67-4604-9a99-92dd549b6c38', ['day_pass-40']],  // The Mermaid Kingdom (basen hotelowy) – a dostawało piknik z latawcem (tester 16.12)
   ['bdead47a-10ed-4e90-9dbf-f9fd75f02f5c', ['shelter-80']],  // Pet Lovers' Gathering – psy, a dostawało rodzinę na promenadzie (tester 16.12)
   ['cea8ad54-7cc6-469d-aba1-651070b1d805', ['lm_p_mohammed_bin_rashid_library-30']],  // Beyond the Book – zajęcia w bibliotece (tester 16.12)
   ['fd2e8e8b-07b3-4132-96d4-2a8a505dbc75', ['lm_p_mohammed_bin_rashid_library-30']],  // Hallucito! – zajęcia w bibliotece, a dostawało latawiec (tester 16.12)
   ['b78661d8-897d-424b-a2ce-27ec41d8a859', ['facepaint-2']],  // Splat Party (Kidz Factory) – malowanie dzieci, a dostawało basen hotelowy (tester 16.12)
   ['50819bfe-e28e-4574-b3e2-e84df0f22800', ['theatre-1']],  // Magic Phil – występ dla dzieci, a dostawało scenę z laserami (tester 16.12)
-  ['b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76', ['boardgames-1']],  // Mafia Game Night – gra towarzyska, a dostawało scenę EDM (tester 16.12)
   ['ecaac10d-7bfa-4fbb-a0df-c525c9c85337', ['folklore-1']],  // Emirates Villages Games – dziedzictwo, a dostawało ring bokserski (tester 16.12)
   ['db233e5b-9500-4d5a-bae9-27e6d6f07ac2', ['food-5']],  // Wine Tasting – wino do kolacji, a dostawało arabskie meze (tester 16.12)
   ['a2a7db85-7aec-438d-bb75-dc3434070742', ['trail_mountain-1']],  // Shimal Hidden Village – góry RAK, a dostawało wydmy (tester 16.12)
