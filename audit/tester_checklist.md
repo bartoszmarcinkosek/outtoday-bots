@@ -209,3 +209,11 @@ Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
 2026-12-15 | Karta z PHOTO_FALLBACK, którego klucz ma tylko zdjęcia z ONLY_IF, spadała do ostatniej siatki kategorii (regaty → kort padla, sport-50) | UAE Modern Sailing Championship Heat 1/2 | PHOTO_PICK sailing-2; przy kluczu z ONLY_IF w PHOTO_FALLBACK sprawdź, co karta naprawdę dostaje w PA
 2026-12-15 | Post o wynajmie sali na imprezy firmowe zamieniony w „NYE at TODA”; plakat z line-upem baru jako osobna karta na każdego DJ-a (3 karty 19.12) | NYE at TODA, Monkey Bar 19.12 | odrzucone / połączone
 2026-12-15 | Abracadabra (Platinumlist 107897 → Dukan Al Alab) dodana ponownie po odrzuceniu 27.11 | Dubai Opera 18–19.12 | odrzucone (drugi raz)
+2026-12-15 | Godzina o 4 h za wcześnie (czas UTC bez strefy w danych strony – prawdopodobna przyczyna) | Laylat Kawkab Al Sharq, Omar Al Abdallat (Al Majaz Amphitheatre): 17:00 zamiast 21:00 | poprawione; bot/run.py _naive_utc
+2026-12-15 | Dwa pojedyncze wieczory jako jedna karta od–do, widoczna codziennie | Candlelight: Adele (2.01 i 20.02), Coldplay vs. Imagine Dragons (22.01 i 27.03), Christmas Classics; House of Bâoli (27.12 i 10.01) | data końca = data wieczoru, drugi termin w opisie; przy koncertach z zakresem dat sprawdzaj „Also on”
+2026-12-15 | Ogólna karta sylwestrowa z miejscem wziętym z ostatniego akapitu strony | New Year's Eve Celebrations (Mleiha) = fajerwerki w 4 miejscach Szardży | tytuł, miejsce i opis poprawione
+2026-12-15 | Wpisowe zawodników jako cena biletu | FBMA Ladies National Show (AED 200) | „Rider entry from AED 200”
+2026-12-15 | Karty zatwierdzane przez approve_event_ids omijały bramkę jakości („checked 0”) | wszystkie pliki manual/ od 12.12 | qa_after_add.py: approve_event_ids też są sprawdzane (FAIL wypisany, bez cofania)
+2026-12-15 | Fałszywe duplikaty: wspólne tylko słowa sylwestrowe/świąteczne, różne lokale | New Year's Eve Gala Dinner at Kanpai i 7 innych gal | qa_after_add.py _season_only
+2026-12-15 | Koszykówka ze stadionem piłkarskim („FC”, „vs”); kino plenerowe z salą kinową | Dubai Basketball vs FC Bayern Munich; Cinema Under the Stars (JLT Park) | photos.ts RULES „basketball vs”, ONLY_IF cinema-51 bez plenerowych
+2026-12-15 | Al Manama (Ajman) wzięta za Manamę w Bahrajnie | Manama Spring Festival | qa_after_add.py FOREIGN_RE: manama bez „Ajman”

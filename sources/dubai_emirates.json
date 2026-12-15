@@ -1046,7 +1046,8 @@
    "city": "Dubai",
    "single_venue": false,
    "urls": [
-    "https://jlt.ae/calendar"
+    "https://jlt.ae/calendar",
+    "https://jlt.ae/calendar/cinema-under-the-stars"
    ],
    "default_venue": "Jumeirah Lake Towers",
    "trusted": true,

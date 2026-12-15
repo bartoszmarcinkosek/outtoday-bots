@@ -51,3 +51,6 @@
 2026-12-12 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
 2026-12-12 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-12-12 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
+2026-12-15 | Global Village (globalvillage.ae) | TimeoutError na /en, /en/whats-on, /en/newyeareve | sobota
+2026-12-15 | Visit Dubai dubai-events-calendar | lista wydarzeń ładowana skryptem, bot widzi tylko kilka wyróżnionych (brakowało Mohamed Chaker, Bessan Ismail, MOTB) | sobota
+2026-12-15 | platinumlist_dxb / coverage | strony „Experiences” bez daty w nagłówku (data w „Timing and schedule: 31 December (Thursday)”) – 11 pozycji z coverage_missing nie weszło | sobota

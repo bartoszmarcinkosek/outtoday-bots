@@ -214,7 +214,7 @@ STATUS = {x["id"]: x["status"] for x in events + deals + places}
 _nd = os.path.join(os.path.dirname(__file__), "..", "audit", "qa_not_dupes.txt")
 NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd) else []) if len(l.split()) >= 2 and not l.startswith("#")}
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
-FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah)\b"
+FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”

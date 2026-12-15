@@ -1,0 +1,11 @@
+{
+ "note": "15.12.2026: Al Manama to miasto w Ajmanie, nie Manama w Bahrajnie – miejsce dopisane.",
+ "update_event_ids": [
+  {
+   "id": "441574c6-b8f8-4e81-bf6a-f464581b40c0",
+   "set": {
+    "venue": "Al Manama, Ajman"
+   }
+  }
+ ]
+}
