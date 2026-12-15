@@ -1,5 +1,2 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-16 03:46 Dubaj – nadpisywane po każdym przebiegu
-PA|event|041370a1-1774-4896-a109-f6487b7aea85|Dubai|classes|-|Art Of Perfumery Workshop|The Workshop Dubai
-PA|event|219fa3ba-3a18-4090-b456-02d456c003ec|Dubai|sport|-|PDC Dubai Darts Masters|Coca-Cola Arena
-PA|event|6353d08d-00ef-4552-a834-a638bc48dd12|Abu Dhabi|sport|-|Join Fitness Bootcamp – Break Your Routine, Feel Stronger – First Sess|Corniche Family Park
-PA|event|80cbe86e-766a-41b0-8edc-8d46059e8ba3|Dubai|sport|-|Walk & Talk: Weekly Stroll & Social|Dubai – meeting point shared in the organiser's WhatsApp group
+# Karty bez zdjęcia (ikonka), stan 2026-12-16 03:51 Dubaj – nadpisywane po każdym przebiegu
+PA|deal|5cdf46da-66b6-402c-bf46-d4a8b341bf64|Dubai|day_pass|-|Boxing Day Roast and Drinks|The Underground Pub, Dubai Updates   Things To Do   Experiences 🇦🇪
