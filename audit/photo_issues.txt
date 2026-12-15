@@ -307,3 +307,8 @@
 2026-12-15 | event | ecfbcb0c-5339-43d3-adb3-2caec3226c65 | Las Migas at Public Art Abu Dhabi Biennial | got artfair-1 | AI: Shows an art exhibition, not a live music concert on an outdoor stage.
 2026-12-15 | event | 091ae217-0adc-4420-a683-60f3f319b295 | Premier League screening: Brentford vs Newcastle | got football-1 | AI: Card is a 16:30 daytime screening, but the photo shows a clearly night stadium.
 2026-12-15 | event | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | AHPC Festive League | got horseriding-1 | AI: Shows desert horse trekking, not a polo tournament on green lawns.
+2026-12-15 | event | 42bd96e9-178c-4c4b-b8f3-8728f1f46e8f | New Year's Eve Gala Dinner at Kanpai | got nye-40 | AI: Skyline looks like another city (possibly Hong Kong), not Downtown Dubai
+2026-12-15 | event | 67b87025-ef3f-4d6d-b4ef-7e9fb0e6ee3d | Al Jazira FC vs Al Dhafra FC | got football-1 | AI: Night photo for a 16:50 afternoon kickoff, which is daytime.
+2026-12-15 | event | 96c757b8-10d1-4bc7-bcd6-c7a675235f16 | New Year's Eve at JLT Park | got nye-40 | AI: Skyline looks like Hong Kong harbour, not JLT Park in Dubai
+2026-12-15 | event | d1075d48-89c5-4244-9156-5bfa91949f48 | Hatta FC vs United FC | got football-1 | AI: Card starts at 16:50 (daytime), but the photo is clearly a night match under floodlights.
+2026-12-15 | event | ff2b0206-ce36-4198-bb15-3bc5fa40df37 | Kalba FC vs Baniyas FC | got football-1 | AI: Night floodlit match shown for a 16:50 afternoon kickoff.

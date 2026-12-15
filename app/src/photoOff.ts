@@ -285,4 +285,9 @@ export const PHOTO_OFF = new Set<string>([
   'ecfbcb0c-5339-43d3-adb3-2caec3226c65', // Las Migas at Public Art Abu Dhabi Biennial – AI 2026-12-15: Shows an art exhibition, not a live music concert on an outdoor stage. (było artfair-1)
   '091ae217-0adc-4420-a683-60f3f319b295', // Premier League screening: Brentford vs Newcastle – AI 2026-12-15: Card is a 16:30 daytime screening, but the photo shows a clearly night stadium. (było football-1)
   '441e7e8c-6af1-4d34-95d7-b974ccbfba84', // AHPC Festive League – AI 2026-12-15: Shows desert horse trekking, not a polo tournament on green lawns. (było horseriding-1)
+  '42bd96e9-178c-4c4b-b8f3-8728f1f46e8f', // New Year's Eve Gala Dinner at Kanpai – AI 2026-12-15: Skyline looks like another city (possibly Hong Kong), not Downtown Dubai (było nye-40)
+  '67b87025-ef3f-4d6d-b4ef-7e9fb0e6ee3d', // Al Jazira FC vs Al Dhafra FC – AI 2026-12-15: Night photo for a 16:50 afternoon kickoff, which is daytime. (było football-1)
+  '96c757b8-10d1-4bc7-bcd6-c7a675235f16', // New Year's Eve at JLT Park – AI 2026-12-15: Skyline looks like Hong Kong harbour, not JLT Park in Dubai (było nye-40)
+  'd1075d48-89c5-4244-9156-5bfa91949f48', // Hatta FC vs United FC – AI 2026-12-15: Card starts at 16:50 (daytime), but the photo is clearly a night match under floodlights. (było football-1)
+  'ff2b0206-ce36-4198-bb15-3bc5fa40df37', // Kalba FC vs Baniyas FC – AI 2026-12-15: Night floodlit match shown for a 16:50 afternoon kickoff. (było football-1)
 ]);
