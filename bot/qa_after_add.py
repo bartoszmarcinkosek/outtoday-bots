@@ -135,6 +135,19 @@ for x in events + deals:
         db.update("events" if x in events else "deals", {"id": x["id"]}, {"title": nt})
         print(f"QA|AUTOFIX|{x['id']}|tytuł: {x['title'][:60]} → {nt[:60]}")
         x["title"] = nt
+# 15.12.2026 (przegląd przed premierą): impreza „22:00–04:00” z datą końca dzień później (tak podaje Platinumlist) pokazywała się
+# w apce także następnego dnia („Thu 31 Dec to Fri 1 Jan” – 27 kart). Data końca = data startu; godzina po północy zostaje.
+_ids = [e["id"] for e in events if e.get("end_date") and e.get("start_date") and e["end_date"] != e["start_date"]]
+for _k in range(0, len(_ids), 100):
+    for r in db.get("events", {"select": "id,title,start_date,end_date,start_time,end_time", "id": f"in.({','.join(_ids[_k:_k + 100])})"}):
+        if not (r.get("start_time") and r.get("end_time")) or r["start_time"] < "17:00" or r["end_time"] >= "07:00":
+            continue
+        if (dt.date.fromisoformat(r["end_date"]) - dt.date.fromisoformat(r["start_date"])).days == 1:
+            db.update("events", {"id": r["id"]}, {"end_date": r["start_date"]})
+            print(f"QA|AUTOFIX|{r['id']}|koniec po północy: {r['title'][:60]} {r['end_date']} → {r['start_date']}")
+            for e in events:
+                if e["id"] == r["id"]:
+                    e["end_date"] = r["start_date"]
 failed = set()
 _out = out
 

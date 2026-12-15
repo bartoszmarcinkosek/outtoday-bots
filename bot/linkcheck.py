@@ -56,6 +56,11 @@ def arabic(txt):
     return ar > 200 and ar > 0.4 * (ar + lat)
 
 
+# 15.12.2026 (przegląd przed premierą): Chicago i koncert QE2 wisiały w apce jako pewne, choć Platinumlist miał „Event cancelled”;
+# Paul Chowdhry i Elissa – „Sold out”. Napis stoi tuż pod „Share event” (nie w regulaminie na dole strony).
+SOLD = re.compile(r"Share event.{0,160}?\b(Event cancell?ed|Sold out)\b", re.I)
+
+
 def judge(table, title, venue, u, st, fin, txt):
     code = detail = ""
     p0, p1 = urlparse(u), urlparse(fin)
@@ -71,6 +76,8 @@ def judge(table, title, venue, u, st, fin, txt):
         code, detail = "BLOCKED_OR_ERROR", "waiting room"   # kolejka biletowni (Platinumlist) – strona istnieje
     elif len(p0.path.strip("/")) > 3 and len(p1.path.strip("/")) <= 3 and p0.netloc.split(".")[-2:] == p1.netloc.split(".")[-2:]:
         code, detail = "REDIRECT_HOME", fin
+    elif "platinumlist" in p1.netloc and (bad := SOLD.search(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)))):
+        code, detail = ("CANCELLED" if "cancel" in bad.group(1).lower() else "SOLD_OUT"), bad.group(1)
     else:
         body = R.norm(re.sub(r"<[^>]+>", " ", txt))
         tw, vw = words(title), words(venue.split(",")[0])

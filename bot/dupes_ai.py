@@ -33,16 +33,28 @@ def main():
             else:
                 todo.append((k, l))
     client = anthropic.Anthropic() if todo else None
-    for i in range(0, len(todo), 20):
-        b = todo[i:i + 20]
+    # 15.12.2026 (przegląd przed premierą): paczka 20 par, w której model pisał rozważania zamiast JSON-a, kończyła się ValueError
+    # i te same pary (właśnie prawdziwe duplikaty, 86 par) wracały co noc nieocenione. Teraz: paczki po 10, więcej miejsca
+    # na odpowiedź, a gdy paczka padnie – ocena mniejszych kawałków, na końcu pojedynczo.
+    def ask(b):
+        r = client.messages.create(model=MODEL, max_tokens=2500, system=RULES, messages=[{"role": "user", "content": "\n".join(f"{n + 1}. {re.sub(r' #[0-9a-f-]{36}', '', l)}" for n, (_, l) in enumerate(b))}])
+        t = "".join(getattr(x, "text", "") or "" for x in r.content if getattr(x, "type", "") == "text")
+        m = re.findall(r'\{\s*"dup"\s*:\s*\[[^\]]*\]\s*\}', t)
+        return {int(x) for x in json.loads(m[-1])["dup"]}  # ostatni JSON w odpowiedzi
+
+    queue = [todo[i:i + 10] for i in range(0, len(todo), 10)]
+    while queue:
+        b = queue.pop(0)
         try:
-            r = client.messages.create(model=MODEL, max_tokens=800, system=RULES, messages=[{"role": "user", "content": "\n".join(f"{n + 1}. {re.sub(r' #[0-9a-f-]{36}', '', l)}" for n, (_, l) in enumerate(b))}])
-            t = "".join(getattr(x, "text", "") or "" for x in r.content if getattr(x, "type", "") == "text")
-            dup = set(json.JSONDecoder().raw_decode(t[t.index("{"):])[0].get("dup") or [])
+            dup = ask(b)
         except SystemExit:
             raise
         except Exception as e:
-            print(f"DUP|ERR|{type(e).__name__}")
+            if len(b) > 1:
+                h = len(b) // 2
+                queue[:0] = [b[:h], b[h:]]
+            else:
+                print(f"DUP|ERR|{type(e).__name__}|{b[0][0]}")
             continue
         for n, (k, l) in enumerate(b):
             state[k] = (n + 1) in dup

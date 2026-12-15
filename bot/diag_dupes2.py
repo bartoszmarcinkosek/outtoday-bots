@@ -71,6 +71,31 @@ for city, rows in by_city.items():
             n += 1
             print(f"D1|{city}|{sa[0]}..{sa[1]} {a.get('start_time') or ''} {a['title'][:50]} @{(a.get('venue') or '')[:25]} #{a['id']}"
                   f" <> {sb[0]}..{sb[1]} {b.get('start_time') or ''} {b['title'][:50]} @{(b.get('venue') or '')[:25]} #{b['id']}")
+# 15.12.2026 (przegląd przed premierą): trzecie sito – ok. 35 duplikatów świątecznych przeszło, bo tytuły miały tylko słowa ogólne
+# („Christmas Eve Dinner at Cascades” / „Christmas Eve buffet at Cascades”) albo nazwa miejsca była w tytule.
+# Ten sam lokal (pierwsza część nazwy, bez słów ogólnych) + ten sam dzień startu + ta sama godzina (albo jedna pusta), albo identyczny zakres dat.
+PLACE_GEN = GEN | set("hotel resort restaurant cafe lounge spa island palm jumeirah marina downtown city centre center yas saadiyat marjan mina residences village foundation cultural".split())
+def vkey(e):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", R.norm((e.get("venue") or "").split(",")[0])) if w not in PLACE_GEN and not w.isdigit()}
+printed = set()
+for city, rows in by_city.items():
+    for i, a in enumerate(rows):
+        ka = vkey(a)
+        if not ka:
+            continue
+        for b in rows[i+1:i+400]:
+            kb = vkey(b)
+            if not kb or not (ka <= kb or kb <= ka):
+                continue
+            same_day = a["start_date"] == b["start_date"] and (a["start_time"] == b["start_time"] or not a["start_time"] or not b["start_time"])
+            sa, sb = span(a), span(b)
+            if not (same_day or (sa == sb and sa[0] != sa[1])):
+                continue
+            if R.titles_match(ct(a), ct(b)) or ((rare(a["title"]) - rare(a.get("venue") or "")) & (rare(b["title"]) - rare(b.get("venue") or ""))):
+                continue  # wypisane wyżej
+            n += 1
+            print(f"D1|{city}|{sa[0]}..{sa[1]} {a.get('start_time') or ''} {a['title'][:50]} @{(a.get('venue') or '')[:40]} #{a['id']}"
+                  f" <> {sb[0]}..{sb[1]} {b.get('start_time') or ''} {b['title'][:50]} @{(b.get('venue') or '')[:40]} #{b['id']}")
 dl = db.get("deals", {"select": "id,title,venue,city,deal_type,days_of_week,start_time", "status": "eq.approved", "limit": "5000"})
 by_v = {}
 for d in dl: by_v.setdefault((d["city"], R.norm((d.get("venue") or "").split(",")[0])), []).append(d)

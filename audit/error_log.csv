@@ -7,3 +7,9 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-15;fałszywe zgłoszenia IG (cudze konto);bot Instagrama;43 linie;false;instagram.py: tylko konto lokalu i to samo miasto
 2026-12-15;duplikat ze złą datą;bot wydarzeń;Danish Sait, Frozen, Comedy Line Up;zdjęte;brak – sprawdzić, czy wraca (część I)
 2026-12-15;karta miesza dwa wydarzenia;bot wydarzeń;Winter Art Camp;ujednolicona;brak – pojedynczy przypadek
+2026-12-15;odwołane / wyprzedane wydarzenie w apce;Platinumlist / Coca-Cola Arena;Chicago, QE2 Christmas Concert (+ ten sam wpis z Theatre by QE2), Paul Chowdhry, Elissa;zdjęte;linkcheck: LK|CANCELLED i LK|SOLD_OUT z napisu na stronie Platinumlist
+2026-12-15;duplikat (inny tytuł, to samo miejsce i godzina);Instagram + strony;ok. 60 par (przegląd przed premierą);zdjęte;diag_dupes2: trzecie sito (lokal + dzień + godzina); dupes_ai: paczki po 10 i ocena pojedynczo po błędzie (86 par wisiało nieocenionych)
+2026-12-15;duplikat ze złą datą;Instagram;Rahat Fateh Ali Khan 16.12 (arena: 26.12), Masfout Trail Run 31.01 (strona: 24.01);zdjęte;brak – pojedyncze przypadki
+2026-12-15;impreza po północy liczona jako dwa dni;Platinumlist (coverage bot);27 kart;data końca poprawiona;QA: AUTOFIX „koniec po północy”
+2026-12-15;notatki robocze w opisie (the post, link in bio);Instagram;20 kart;opis poprawiony;brak – propozycja: zakaz tych zwrotów w opisie bota Instagrama
+2026-12-15;wydarzenie cotygodniowe widoczne codziennie;różne;14 kart;data startu przesunięta na najbliższy właściwy dzień;brak – propozycja dla Bartosza (automat przesuwający datę)

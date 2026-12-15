@@ -1,0 +1,314 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "d3befedd-e9ee-4885-bd6b-3b58b909fee2",
+   "set": {
+    "end_date": "2026-12-15"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ef8b9eb6-692e-4774-90e2-aeab741c59fa",
+   "set": {
+    "end_date": "2026-12-18"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e6bcc330-2661-41ed-b752-57b5fc50127f",
+   "set": {
+    "end_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d08f18b-da68-460c-9425-3293df93e2c0",
+   "set": {
+    "end_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "752c921a-7e4b-4f8e-8a73-f0586162ea2b",
+   "set": {
+    "end_date": "2026-12-22"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4885dd9-9840-46ab-ab21-eec700034c12",
+   "set": {
+    "end_date": "2026-12-26"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb0f3d53-4cb0-42b4-ae41-f06bc5043c83",
+   "set": {
+    "end_date": "2026-12-29"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e35690b-98d6-4599-b958-68f57752e688",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8633096-7cc7-4c58-b1ca-464765571c2b",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b809406-c274-4e92-b5d3-9272ab1eb94b",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4a1ac7a-ce49-4086-a296-0892239cd35e",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c407ca9d-ee48-4b9f-a6b8-5ed8d1148289",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1dac0951-d275-4153-a7c2-9811134318de",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3cbe607d-0fcb-4d61-be7b-31cd927d0250",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3d3421fc-5362-4609-aee2-eba59cd4e8a2",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "466a01f8-bad4-43bb-b176-b63a2a352a56",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59301fee-c8f3-442c-a997-1cc789e4b462",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a9d7e54-cde7-42e0-8063-8222042edb40",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "abb2cd9f-21c6-455c-85ca-51ee560fc300",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b449237f-a83e-48c6-a75b-4de43faa2c2f",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddfc1497-b85c-4266-b66b-06e6777166a3",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f86ef5e2-ea2a-4386-a8be-75f85312d587",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c95ff10-665e-4d60-98cb-171cc36ae5f1",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8815575-87fd-40c9-b96d-27d372ece11a",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f44279ea-9024-4faa-b180-eee34c897130",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3af6e2b2-6437-437d-a53c-d84b223101cf",
+   "set": {
+    "end_date": "2027-01-23"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5469b1e-d86b-418e-a69e-747d1c28450d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "50113f46-697d-4e7d-a51b-34c859389db7",
+   "set": {
+    "start_date": "2026-12-17",
+    "end_date": "2027-01-03"
+   }
+  },
+  {
+   "table": "events",
+   "id": "432e14ae-087b-40f3-acb1-fe87a7d59745",
+   "set": {
+    "end_date": "2027-01-24",
+    "price_text": "From AED 1,600"
+   }
+  },
+  {
+   "table": "events",
+   "id": "877d7b78-b10e-4bd4-9f43-201b1639b8bd",
+   "set": {
+    "start_date": "2026-12-17"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8bc818c-2943-4314-8909-31498792ef8e",
+   "set": {
+    "start_date": "2026-12-18"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c127cfa-b061-459f-915d-d1fcbf60a1a9",
+   "set": {
+    "start_date": "2026-12-18"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45d68cac-4f67-4604-9a99-92dd549b6c38",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5430c46d-786b-4640-831b-99d6be625050",
+   "set": {
+    "start_date": "2026-12-18"
+   }
+  },
+  {
+   "table": "events",
+   "id": "906da0c4-6e8c-4d63-b36d-0a20d51808a3",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2efcf006-69c2-4040-b72d-510271a2a208",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "set": {
+    "start_date": "2026-12-20"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b154db25-adae-476f-82b0-c55d499b08fb",
+   "set": {
+    "start_date": "2026-12-20"
+   }
+  },
+  {
+   "table": "events",
+   "id": "73341530-bcb8-4297-998d-fc1540b9aeca",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  },
+  {
+   "table": "events",
+   "id": "049b65cf-92a8-4ff8-848d-63adfee590c2",
+   "set": {
+    "start_date": "2026-12-20"
+   }
+  },
+  {
+   "table": "events",
+   "id": "92d65815-3d1f-4376-b8da-2b644b6b8dac",
+   "set": {
+    "start_date": "2026-12-19"
+   }
+  }
+ ]
+}
