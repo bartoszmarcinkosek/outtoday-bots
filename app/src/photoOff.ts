@@ -277,4 +277,10 @@ export const PHOTO_OFF = new Set<string>([
   '627302d2-b800-4911-a585-041ef97ccb39', // Arab Hope Makers 2027 – AI 2026-12-14: An art workshop room doesn't match an awards event at the Coca-Cola Arena. (było workshop-81)
   '85f8a061-41ec-48b7-ac25-b739c17058dd', // Mushrif Park Run 1: 16km/10km/5km/3km – AI 2026-12-14: Mushrif Park is inland, but the photo shows sea and a sunset waterfront (było running-1)
   'cb218264-f8f0-4c13-aac4-66b96b1725dc', // Experimental Printmaking Lab: Textures and Shapes – AI 2026-12-15: Shows watercolour painting, not the experimental printmaking lab described on the card. (było painting-51)
+  '3f4b5987-e280-479e-9a93-50770d621f77', // Premier League screenings: Man City vs Hull, Leeds vs Fulham, Bournemo – AI 2026-12-15: Shows a cinema hall, but the card is a pub football screening with matchday atmosphere (było cinema_indoor-2)
+  '50819bfe-e28e-4574-b3e2-e84df0f22800', // Magic Phil at Public Art Abu Dhabi Biennial – AI 2026-12-15: Shows an art exhibition, not a live music performance on a stage. (było artfair-1)
+  'ade7c5d2-e799-450f-af19-d6c4c083f783', // Autostrad at Public Art Abu Dhabi Biennial – AI 2026-12-15: Shows an art gallery viewing, not a live concert on an evening stage. (było artfair-1)
+  'b2a6d2f8-5050-4100-9711-57766a5c0d5b', // Premier League screening: Liverpool vs Tottenham Hotspur – AI 2026-12-15: Shows a cinema hall, not a pub screening a live football match. (było cinema_indoor-1)
+  'c24bf253-7497-40dd-9ff9-6ffaf71e9fa3', // FEI Endurance World Championship 2026 – AI 2026-12-15: Shows a padel match, not an endurance horse riding championship. (było sport-50)
+  'ecfbcb0c-5339-43d3-adb3-2caec3226c65', // Las Migas at Public Art Abu Dhabi Biennial – AI 2026-12-15: Shows an art exhibition, not a live music concert on an outdoor stage. (było artfair-1)
 ]);
