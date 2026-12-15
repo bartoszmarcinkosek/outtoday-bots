@@ -230,6 +230,18 @@ NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd)
 FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
+_GENERIC = set("christmas festive holiday brunch dinner lunch breakfast supper buffet evening morning afternoon weekend saturday sunday friday thursday wednesday tuesday monday december january february special edition presents present official tickets ticket concert comedy standup stand-up screening cinema outdoor family children ladies workshop session masterclass festival market exhibition celebration countdown party gala tribute candlelight classics classic orchestra theatre musical experience immersive championship tournament league series season night nights sunset sunrise rooftop garden beach pool lounge restaurant hotel resort island dubai sharjah ajman fujairah emirates arabian international national shopping winter summer annual weekly monthly members member community social meetup club centre center arena stadium opera gallery museum village square avenue tower towers".split())
+
+
+def _vhead(v):
+    return re.sub(r"[^a-z0-9]+", " ", (v or "").split(",")[0].lower()).strip()
+
+
+def _twords(t, v):
+    vw = set(re.findall(r"[a-z]{3,}", (v or "").lower()))
+    return {w for w in re.findall(r"[a-z]{6,}", (t or "").lower()) if w not in _GENERIC and w not in vw}
+
+
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
 SESSION_RE = re.compile(r"\s*(\(\s*\d{1,2}(\s*[–-]\s*\d{1,2})?\s*[a-z]{3,9}\.?\s*\)|\(\s*[a-z]{3,9}\s+\d{1,2}(\s*[–-]\s*\d{1,2})?\s*\)|\b\d{1,2}/\d{1,2}(/\d{2,4})?|[–-]\s*\d{1,2}\s+[a-z]{3,9}|\(?\b(day|show|session|part)\s*\d\)?|\s[–-]\s?\d{1,2}|(?<=[a-z])[–-]\s\d{1,2})\s*$", re.I)
 for e in {x["id"]: x for x in events}.values():
@@ -251,13 +263,23 @@ for e in {x["id"]: x for x in events}.values():
     if e.get("city") not in CITIES:
         out("FAIL", "event", e["id"], e["title"], f"miasto spoza listy: {e.get('city')}")
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
-    near = db.get("events", {"select": "id,title,start_date,end_date,venue", "status": "eq.approved", "city": f"eq.{e['city']}",
+    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
     for o in near:
         # ten sam dzień startu + podobny tytuł = duplikat; inny dzień to zwykle osobny punkt programu festiwalu
         if o["id"] != e["id"] and o["start_date"] == e["start_date"] and R.titles_match(o["title"], e["title"]) \
                 and frozenset((o["id"], e["id"])) not in NOT_DUPES and not _season_only(o, e):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat: {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 16.12.2026 (kontrola jakości, część I): duplikat z INNYM tytułem wchodził do apki i dopiero nocą łapał go diag_dupes2
+        # („Vagabond – Prospa” ze strony klubu i „Prospa at Surf Club” z Instagrama; „Ludovico Einaudi & UAE National Orchestra” i
+        # „Ludovico Einaudi Live at Etihad Arena”). Nowa karta czeka, gdy: to samo miejsce, ten sam jeden dzień, ta sama godzina
+        # (albo jedna karta bez godziny) i wspólne nietypowe słowo tytułu (6+ liter, spoza nazwy miejsca i spoza słów ogólnych).
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and _vhead(o.get("venue")) and _vhead(o.get("venue")) == _vhead(e.get("venue"))
+              and (o.get("end_date") or o["start_date"]) == o["start_date"] and ed == sd
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and (_twords(o["title"], o.get("venue")) & _twords(e["title"], e.get("venue")))
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
     if e.get("official_url") and re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I):

@@ -30,3 +30,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-16;błędna pinezka z geokodera;geokoder (OSM/Google);02c64c07, d5e0c9dd;pinezka usunięta;sources/pin_blocked.json (2 nazwy)
 2026-12-16;opis nie zgadza się z polami (oferta);strony lokali;496b2ee1, ad662f50;opis oferty poprawiony;brak – pojedyncze przypadki
 2026-12-16;fałszywe zgłoszenia bota treści (pakiet krótszy niż okno godzin, koniec po północy, ladies_only przy wydarzeniu);bot treści (content_ai_check);ok. 12 linii;false;content_ai_check.py: dopisane do „Do NOT report”
+2026-12-16;duplikat (inny tytuł, to samo miejsce i dzień) – poprawka reguły;bramka QA;–;–;QA: nowa karta czeka, gdy to samo miejsce + ten sam dzień + ta sama godzina (albo brak) + wspólne nietypowe słowo tytułu; pary sprawdzone ręcznie → audit/qa_not_dupes.txt
