@@ -1,0 +1,60 @@
+{
+ "note": "15.12.2026: 6 pinezek z Google (dokładne dopasowanie: SAF Al Shuwaiheen, Ripe Market Academy Park ×2, Al Madam Art Centre, MOTN, Zabeel Park Gate 2); reszta to regiony/inne lokale – pominięte. Manchester City Challenge (Yas Mall) ukryte: strona 404, możliwe zamknięcie (decyzja Bartosza 15.12).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "3899f70c-6576-4979-82f9-81ad40debd74",
+   "set": {
+    "lat": 25.360533,
+    "lng": 55.385718
+   }
+  },
+  {
+   "table": "events",
+   "id": "520f5d02-09a4-42fc-8ffc-75ab799dd181",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "d7e7b2f8-8426-4eba-a412-bd67cfb000c7",
+   "set": {
+    "lat": 24.972712,
+    "lng": 55.777946
+   }
+  },
+  {
+   "table": "events",
+   "id": "ecdc4153-3697-48f9-a6bd-1b430d41e175",
+   "set": {
+    "lat": 24.467467,
+    "lng": 54.329857
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3b98cf4-ea2b-45de-a7f4-18e3e59ea5fd",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "f74b2a8d-997e-4087-9cb3-901c8c63a49f",
+   "set": {
+    "lat": 25.237737,
+    "lng": 55.295686
+   }
+  },
+  {
+   "table": "places",
+   "id": "7edfb67b-cfda-4ca4-9589-51317356ee6c",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}
