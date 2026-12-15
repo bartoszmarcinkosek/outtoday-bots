@@ -1,0 +1,9 @@
+data;rodzaj;źródło;id;co poprawiono;reguła
+2026-12-15;duplikat (ten sam tytuł);bot wydarzeń / Instagram;kilka (Ski Dubai, Cookie & Gingerbread, Roots Before Petals, Paws & Play);zdjęte;QA: duplikat o tym samym tytule → AUTOREJECT
+2026-12-15;wydarzenie poza ZEA;Fever / Highlander;Mount Hotham, Kamnik, Giza ×2;zdjęte;QA: kraj także w tytule/obszarze + SURE_REJECT
+2026-12-15;nie wydarzenie (zakupy, produkt, pobyt, otwarcie, praca);Instagram;Qatar Perfumes, Hampers, Staycation JAZ, Topgolf opening, Student Employment;zdjęte;SURE_REJECT (zakupy, produkt, pakiet pobytu, otwarcie lokalu)
+2026-12-15;wyprzedane;Platinumlist;Chowdhry;zdjęte;SURE_REJECT (wyprzedane)
+2026-12-15;separator „|” w tytule;Instagram / hotele;3 karty;tytuł poprawiony;QA: AUTOFIX
+2026-12-15;fałszywe zgłoszenia IG (cudze konto);bot Instagrama;43 linie;false;instagram.py: tylko konto lokalu i to samo miasto
+2026-12-15;duplikat ze złą datą;bot wydarzeń;Danish Sait, Frozen, Comedy Line Up;zdjęte;brak – sprawdzić, czy wraca (część I)
+2026-12-15;karta miesza dwa wydarzenia;bot wydarzeń;Winter Art Camp;ujednolicona;brak – pojedynczy przypadek
