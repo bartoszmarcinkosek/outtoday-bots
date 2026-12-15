@@ -1,0 +1,11 @@
+{
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "7edfb67b-cfda-4ca4-9589-51317356ee6c",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}

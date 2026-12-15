@@ -134,8 +134,8 @@ def main() -> int:
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in (
                 "title", "name", "venue", "area", "city", "category", "deal_type", "price_text", "is_free", "kid_friendly", "ladies_only",
                 "start_date", "end_date", "start_time", "end_time", "days_of_week", "description", "details", "hours_text", "valid_until", "official_url", "url")}
-            if (r.get("set") or {}).get("status") == "rejected":
-                fix["status"] = "rejected"
+            if (r.get("set") or {}).get("status") in ("rejected", "pending"):  # 15.12.2026: "pending" (ukryj do potwierdzenia) było po cichu pomijane
+                fix["status"] = r["set"]["status"]
             # pinezka (30.11.2026): lat/lng po sprawdzeniu w mapach; null = usuń złą pinezkę (apka szuka wtedy po nazwie)
             st = r.get("set") or {}
             if "lat" in st and "lng" in st:
