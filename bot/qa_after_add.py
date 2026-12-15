@@ -128,14 +128,37 @@ GATE_IDS = {i for ids in GATE.values() for i in ids}
 for x in events + deals + places:
     if x["id"] in GATE_IDS:
         x["status"] = "approved"
+# 15.12.2026 (Bartosz: „za dużo błędów, co by było, gdybym nie zapytał”): proste poprawki od razu, bez odsyłania do kolejki.
+for x in events + deals:
+    if x["id"] in GATE_IDS and x.get("title") and re.search(r"\s[|\\]\s", x["title"]):
+        nt = re.sub(r"\s+[|\\]\s+", " – ", x["title"]).strip()
+        db.update("events" if x in events else "deals", {"id": x["id"]}, {"title": nt})
+        print(f"QA|AUTOFIX|{x['id']}|tytuł: {x['title'][:60]} → {nt[:60]}")
+        x["title"] = nt
 failed = set()
 _out = out
+
+
+# 15.12.2026: powody, przy których karta na pewno nie wejdzie – nowa karta (bramka) od razu odrzucona zamiast czekać w kolejce.
+SURE_REJECT = re.compile(r"wyprzedane|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|minęło|już minął", re.I)
+autorej = set()
+
+
+def _nt(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())
 
 
 def out(level, kind, ident, title, msg):  # noqa: F811 – przy FIX zatwierdzona pozycja z FAIL wraca do pending
     _out(level, kind, ident, title, msg)
     if level == "FAIL":
         failed.add(ident)
+        if ident in GATE_IDS and ident not in autorej:
+            m = re.search(r"możliwy duplikat: \S+ '([^']*)'", msg)
+            sure = bool(SURE_REJECT.search(msg)) or bool(m and _nt(m.group(1))[:40] == _nt(title)[:40])
+            if sure:
+                autorej.add(ident)
+                db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident, "status": "pending"}, {"status": "rejected"})
+                print(f"QA|AUTOREJECT|{kind}|{ident}|{title[:60]}|{msg[:80]}")
     if level == "FAIL" and FIX and ident not in fixed and STATUS.get(ident) == "approved":
         fixed.append(ident)
         db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident}, {"status": "pending"})
