@@ -33,7 +33,7 @@ with R.Browser() as br:
         if r.get("lat") is None: nopin += 1
         u = r.get("official_url")
         if not u:
-            errs.append("brak linku")
+            if tb != "places": errs.append("brak linku")  # plaża czy punkt widokowy bez własnej strony to nie błąd
         else:
             allowed, why = R.robots_allows(u)
             if not allowed:
