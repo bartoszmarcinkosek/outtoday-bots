@@ -352,6 +352,18 @@ def _ld_when(s: str):
         return None, None
 
 
+def _naive_utc(s: str, shown) -> bool:
+    """True, gdy czas z JSON-LD nie ma strefy i jest równo 4 h przed godziną pokazaną na stronie (czyli zapisany w UTC)."""
+    if len(s) <= 10 or not shown:
+        return False
+    try:
+        d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        h, m = (int(x) for x in str(shown).split(":")[:2])
+    except Exception:
+        return False
+    return d.tzinfo is None and (d.hour * 60 + d.minute + 240) % 1440 == h * 60 + m
+
+
 def apply_structured(item: dict, structured: list | None) -> str | None:
     """Poprawia datę/godzinę wpisu według danych strukturalnych strony. Zwraca opis zmiany albo None."""
     hits = [x for x in (structured or []) if titles_match(x["name"], item["title"])]
@@ -367,6 +379,10 @@ def apply_structured(item: dict, structured: list | None) -> str | None:
         item["start_date"] = d
         if item.get("end_date"):
             item["end_date"] = item["end_date"] + shift
+    # 15.12.2026 (Al Majaz Amphitheatre: strona 21:00, w danych 17:00 bez strefy = UTC): dane bez strefy, które są dokładnie
+    # 4 h wcześniejsze niż godzina odczytana z widocznego tekstu, to UTC – zostaje godzina ze strony.
+    if hm and _naive_utc(hits[0]["start"], item.get("start_time")):
+        hm = None
     if d == item["start_date"] and hm and item.get("start_time") != hm:
         ch.append(f"godzina {item.get('start_time')} -> {hm}")
         item["start_time"] = hm
