@@ -1,0 +1,946 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "01f8404e-dee1-4b15-ae0b-0504c4b547bc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0558dacf-fc6e-4dc3-a560-0bb772df3e7f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "521393fe-c0fb-4c6c-9393-6c0fb19b33eb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "283edebd-1699-433e-80a3-0661a59b51a5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e75eb918-d96f-4c34-a49a-2ce2baf29317",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d13bfc82-989c-4bed-9cce-303dd6a8a5d6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "482f6ab8-95c9-4bc2-a9a4-2b32cad97fb9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1334cb65-70af-4066-8b9a-1495f22b144f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8952ec22-1daf-40e8-8319-79bc0394eef8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b2fec6e3-9173-49cf-a4a8-c94476b9e622",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9309c22a-257f-4989-8773-3f345c29dec6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "21a3d28b-6caa-4da1-bd7e-ae94b09e2ccc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "06243fb9-0423-4d50-9ab6-ebeaba9109be",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "501bb6a1-1d3c-4671-afa7-f73008c24abf",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9edbcda7-c467-48a8-a198-b01a718a45f1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b605ef9-6e0e-4671-bd71-c4ea4ebd0c46",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "38f8905d-86cf-44b0-aa46-abd95b2279b2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6429b72a-8474-4064-b2a9-e2256ea01047",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d98b9c91-66d1-4aab-97e9-7bbb64d42b96",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9b1d0248-36b9-4551-9dc7-ac146581cca2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2474d1b5-35ad-44bf-8d2e-72bc8c6f2d04",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f30d6376-30e5-4f26-b915-11c172aaf9be",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e208c6f-7cda-4c1b-b930-6d6f46185599",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2faed6ef-b82d-44bb-9569-d929cc56f989",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8d216be2-ebce-4a8d-a814-64c79ee0cbd9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "807d5052-a342-4e83-9dc8-0924d69508b7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dcba6311-e3bc-4150-9d40-bf8d81b72bb6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "171c5cea-6fe7-43f5-95d5-9c569175a5db",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6919a7f0-53c8-47db-b520-cf72bdd5303c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d9586a6-d7dd-4a53-beab-1a1765cd4b34",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ecdc4153-3697-48f9-a6bd-1b430d41e175",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b18e4ccf-6a75-4dd5-ae8c-203f28de43d2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d58c0aed-e51a-4d77-8b83-89e48e6f0dda",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e4066a6b-1890-43cd-ab05-ff42f802d224",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c816c8dd-07b9-42e8-96a5-9e9c758a80d5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eed4a778-735c-4ab2-b541-978fbca9f4a5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "be72c091-5519-4ca7-925e-98b4ba328e26",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2d9c4ed-14b9-45a4-8dd5-7128af4edd63",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f136877c-80f2-4450-b7cc-b4c476392e7d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6d152d4e-7f98-434d-acf7-7c8a3898cfaa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "78d66e90-c9e9-4e7a-9fd7-56838e3eab82",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cfa28498-a783-4188-96b4-bd37fc6505cd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "77c54b00-f6e4-4069-8ef5-f2eda0d8a04d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7e34fde-6e2d-400d-a3d7-7b2f2095c9b2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a8b3e2ac-0f44-4257-b8e6-f8dbea70ed61",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2e0f09d2-af06-4ef6-81ae-542de9c76ec9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0e99b522-fbd6-438a-bc3e-5ea64152181f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7afbaff3-c803-4d51-90d1-47202bf3dc54",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "28c9a4de-2d08-4ecd-ad63-fd3c77e5e97b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "63898411-9bc9-49c2-9234-f2c085d656ed",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7c803e0-5d70-478b-b1db-bad10ee5ed43",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4eac614-00b3-4d11-ae65-e5a471272212",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff1cff93-e776-4dae-8b53-8f3cfd0e8d0a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "73a15943-d5c8-4c8c-bd18-4ada6585ff1c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7f730e9e-f3b8-413f-b667-996e9c9a390d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "874eaedf-ef79-44d7-bcc6-3f93670da1ce",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8ba58057-6fb0-4e17-962b-8409ec4a112e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7f2e74b-c7fb-4f46-a61b-5abfb1e19766",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d04c3243-924d-446b-b806-42d93f2f001a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3b98cf4-ea2b-45de-a7f4-18e3e59ea5fd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "02364afe-f92e-441f-b6a1-78ee4fdd78b7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3eea7803-b7bf-4b4b-aac6-a31c24c09f62",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0a77d13-3016-4657-b58c-3f1be57a6093",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "913e3d94-9c46-47b0-8b10-2af2307e9fac",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c1c39881-411b-48b1-b324-3edebdc742f0",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c9359f9-3f72-4b3f-90a8-56c11bc1b86f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1582501d-4016-492b-9503-397e63939f5e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5529d565-3fd7-4c96-9f78-9d659d9a11ad",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "485e17ea-9b1d-418c-a9a1-48fd93bcd13a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f55fb0e6-dd34-4d79-abfd-d4cf1fdeec44",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5d1b7ba3-d423-410d-921e-9e238681e875",
+   "set": {
+    "start_date": "2026-12-24"
+   }
+  },
+  {
+   "table": "events",
+   "id": "01c8f000-ff34-4a82-95f3-63b6137f6935",
+   "set": {
+    "start_date": "2026-12-24"
+   }
+  },
+  {
+   "table": "events",
+   "id": "60a85450-4c77-4d1e-a22c-85b56148d37b",
+   "set": {
+    "start_date": "2026-12-26"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba945b73-e185-4bee-a031-b1d0460289d3",
+   "set": {
+    "title": "Politically Incorrect Comedy at The Clavichord"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce60d57f-533d-48e9-b4b5-ac58f99be789",
+   "set": {
+    "title": "Joke Hub at Canopy by Hilton Al Seef"
+   }
+  },
+  {
+   "table": "events",
+   "id": "92d65815-3d1f-4376-b8da-2b644b6b8dac",
+   "set": {
+    "description": "Santa cycles around The Beach JBR handing out sweet treats, with surprise stops at restaurants for meet-and-greets and photos. Runs on 19, 20, 24 and 25 December, 4:30 to 7:30 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c127cfa-b061-459f-915d-d1fcbf60a1a9",
+   "set": {
+    "description": "National Day celebrations at the entrance to Al Marjan Island in Ras Al Khaimah, 4 to 7 pm every weekend (Friday to Sunday) until 20 December. Free to attend."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a8cc566-3b11-431d-9012-e2b58d587030",
+   "set": {
+    "description": "Italian tenor Vittorio Grigolo performs Frank Sinatra's best-loved classics at Dubai Opera, backed by a symphony orchestra and a jazz orchestra."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d63517a-9ae2-4a6c-9df5-05362e079d4c",
+   "set": {
+    "title": "Hariharan Live – The Mehfil Studio",
+    "venue": "Sheikh Rashid Hall, Dubai World Trade Centre",
+    "description": "Indian singer Hariharan performs live at Dubai World Trade Centre, with his Bollywood hits and timeless ghazals."
+   }
+  },
+  {
+   "table": "events",
+   "id": "da0f07b0-3505-4579-a487-3fcb4b398eb9",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aac3a7ad-dcb0-48e8-9830-8b315a73ce24",
+   "set": {
+    "title": "Karen Madi: Something's Off",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4b8c326-c81e-482d-8e4d-5df543e881b3",
+   "set": {
+    "start_date": "2026-12-11",
+    "price_text": "From AED 50",
+    "description": "THE RAGE and Athar bring The Rage Oasis to the Liwa dunes until 2 January, open daily from 10 am to midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7dd2f84-befd-4b24-b392-5a33368bf5d2",
+   "set": {
+    "title": "Mother of the Nation Festival (MOTN)",
+    "description": "The 10th edition of the Mother of the Nation Festival on the Abu Dhabi Corniche: rides, live music and shows, food from around the world and shopping, daily 4 pm to 11:30 pm. Kids under 10 get in free every Monday."
+   }
+  },
+  {
+   "table": "events",
+   "id": "29029d25-fb77-4403-a29b-798e063fb527",
+   "set": {
+    "title": "Meeting of Cleopatra and the Queen of Sheba (French theatre)",
+    "price_text": "AED 150 (AED 130 early bird before 11 January)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c676c4d-b757-4b97-b954-5aad174aca6c",
+   "set": {
+    "is_free": true,
+    "price_text": "Free (registration)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "313d005a-6b8a-4b9b-b5f8-0f07ef51af6d",
+   "set": {
+    "is_free": true,
+    "price_text": "Free (registration)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0",
+   "set": {
+    "is_free": true,
+    "price_text": "Free (registration)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f2a4cdcc-cc7f-4b3b-afde-6b3afce527a0",
+   "set": {
+    "price_text": "Adults (13+) AED 10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "735f6a95-d377-4b3d-9a4f-4aa45d0ec32c",
+   "set": {
+    "price_text": "AED 65"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c9e47d1-ad22-4cb5-a782-f811efad05a7",
+   "set": {
+    "price_text": "Starting from AED 275"
+   }
+  },
+  {
+   "table": "events",
+   "id": "006458f2-ada1-4eca-831e-a6626ef39067",
+   "set": {
+    "price_text": "AED 116"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86d59fb9-eafd-40f8-98a1-61334cd73e93",
+   "set": {
+    "price_text": "AED 119"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e6c18a5-9386-47bd-baf9-1ac3a075fe27",
+   "set": {
+    "price_text": "AED 329"
+   }
+  },
+  {
+   "table": "events",
+   "id": "236f10a5-b15e-48f4-a826-0fc9de2adc97",
+   "set": {
+    "price_text": "AED 475"
+   }
+  },
+  {
+   "table": "events",
+   "id": "60f6ac88-c1f1-4f26-ab8e-8a9b6214d7d8",
+   "set": {
+    "price_text": "From AED 279"
+   }
+  },
+  {
+   "table": "events",
+   "id": "74b4b938-f5f5-4aab-a0e4-56887aa7de61",
+   "set": {
+    "price_text": "Packages from AED 99"
+   }
+  },
+  {
+   "table": "events",
+   "id": "91ae9039-2980-4517-b86a-02c654a94e1c",
+   "set": {
+    "price_text": "Starting from AED 259 per guest"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6843545-746c-4d56-9904-facb7415b167",
+   "set": {
+    "price_text": "Starting from AED 259 per guest"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b2a5efc6-3e0e-4b08-87cd-241e36e36aaa",
+   "set": {
+    "price_text": "Starting from AED 249 per guest"
+   }
+  },
+  {
+   "table": "events",
+   "id": "11d3148a-5ce6-44b7-9eed-b2913c2fbc85",
+   "set": {
+    "price_text": "Starting from AED 499 per guest"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7e478f2-e388-456b-82a5-3b4965560a8d",
+   "set": {
+    "price_text": "Packages starting from AED 199"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cbad09b3-c38f-43ef-aef3-dc67b9c5d58d",
+   "set": {
+    "price_text": "Starting from AED 600 per night; minimum 1 night"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e2d0de6b-018c-43af-bcd4-dbf218fe93c5",
+   "set": {
+    "price_text": "Children (2–12 years): AED 5; Adults (13+ years): AED 10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "36f32b6b-d309-4f95-825d-9add21319c4e",
+   "set": {
+    "price_text": "Children (2–12 years): AED 5; Adults (13+ years): AED 10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b795e9c-ea91-4b8e-a632-a21a20c62031",
+   "set": {
+    "price_text": "Children (2–12 years): AED 15; Adults (13+ years): AED 25"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a7cc70ca-8e7a-4eaf-a73b-f32e767bb97b",
+   "set": {
+    "price_text": "Children (under 2 years): Free; Children (2–12 years): AED 5; Adults (13+ years): AED 10"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7b6d6c60-93cf-4759-8f8d-97b6be176478",
+   "set": {
+    "price_text": "Children (under 2 years): Free; Children (2–12 years): AED 5; Adults (13+ years): AED 10"
+   }
+  },
+  {
+   "table": "places",
+   "id": "94e5b648-14a0-4ca9-9bc3-1a9326901e07",
+   "set": {
+    "price_text": "Children (2–12 years): AED 5; Adults (13+ years): AED 10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5f5c5bf0-0773-48f3-ab28-7abfd14857c6",
+   "set": {
+    "title": "Santa's Grotto at Air Maniax"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bc338683-79ba-4383-b849-2426f1bacb65",
+   "set": {
+    "title": "Guided Trips into Wadi Wurayah"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5372e9d-e624-496e-b75c-c0af5fcc198e",
+   "set": {
+    "title": "Special Saturday Nights at JazzBar with Yvonne and the Band"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca",
+   "set": {
+    "venue": "Bani Yas Sports Club",
+    "description": "Abu Dhabi City Municipality's community football tournament for players aged 16 and above, with competitive matches over four days. Registration is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "40b53028-f613-4249-8ccd-eb99f8be228e",
+   "set": {
+    "venue": "Al Rahbah Square"
+   }
+  },
+  {
+   "table": "events",
+   "id": "35eb6532-27ab-47ad-abe4-edd5957234bd",
+   "set": {
+    "description": "Guided storytelling tours through the galleries of Louvre Abu Dhabi, running until 28 December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c4fee4f9-793d-4461-8edc-82d1cffb12e8",
+   "set": {
+    "description": "A new solo exhibition by Soraya Sikander opened at Etihad Modern Art Gallery and is on view daily from 10 AM to 9 PM. The exhibition runs 11–17 December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "08fa6689-3685-4371-ae8f-819c110c423a",
+   "set": {
+    "description": "An improv drop-in workshop session at The Courtyard Playhouse. Sign-up is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "47ef85a4-66d9-4244-ad6a-3c93abaf33e3",
+   "set": {
+    "description": "Live acoustic set by MATT at Urban Bar Deli inside the DAMAC Hills 2 Hotel. Table reservations are available by phone."
+   }
+  },
+  {
+   "table": "events",
+   "id": "62591395-e960-4715-a036-549ecc659131",
+   "set": {
+    "description": "DJ night at Monkey Bar Dubai on 17 December, part of the venue's December lineup. RSVP is recommended."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a65c75ba-577a-46a7-be93-e0c751c25988",
+   "set": {
+    "description": "A women's community evening of the Mafia party game, with secret roles and alliances. Newcomers are guided through every round."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c7049dc0-31aa-4457-8186-9afbba9c29bb",
+   "set": {
+    "description": "A storytelling session with Amal in Abu Dhabi on 23 December at 4 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc55239c-76eb-4cfe-8520-d62309224c9a",
+   "set": {
+    "description": "A Christmas Eve evening with live DJ entertainment and Christmas carols in the lobby, combined with festive flavours and family moments. Advance booking is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8c6f0a-7916-462a-863d-859273608d95",
+   "set": {
+    "description": "Santa is set to visit JAZ Miramar Al Aqah on December 24th, following the Christmas Tree Lighting at the Fountain held the evening before. Families are welcome to join the celebrations at the resort."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a5e8a9cb-35da-483b-b06f-24bc8eaf30d9",
+   "set": {
+    "description": "Reel Cinemas invites audiences to watch the Bollywood film King on December 24."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48517e63-191a-4657-8b82-ec906468ad9d",
+   "set": {
+    "description": "A Christmas brunch where dogs dine free. Advance booking is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf757605-e815-451e-b684-8861293bd8cd",
+   "set": {
+    "description": "A festive Christmas afternoon brunch with food, drinks, live DJs and entertainment, where kids eat free. Booking is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4edfa65f-2979-4715-bda9-b51fb11e36d1",
+   "set": {
+    "description": "A Christmas Day brunch at Café Nikki, part of the Festive in Paradise holiday lineup at Nikki Beach Dubai. Served from 1:30 to 4:30 pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "03401f66-7e2f-4110-8123-a303db1529c1",
+   "set": {
+    "description": "Electronic music night with Lost Frequencies at Bohemia, The Penthouse at FIVE Palm Jumeirah. Tickets are sold through Virgin Megastore Tickets."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8af23f-4f14-4f15-a86a-1e79a7e9d553",
+   "set": {
+    "description": "A New Year's Eve disco party with a retro glam dress code, a three-course menu and free-flow beverages in packages. Advance booking is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f537c892-897a-4be5-9fa4-fbd42d40afad",
+   "set": {
+    "description": "A New Year's Eve dining option at LPM Abu Dhabi, served à la carte."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f78b59c4-9117-41cb-bd98-9aa8d1b4c15c",
+   "set": {
+    "description": "Aloha Under the Stars is a tropical New Year's Eve gala at Fujairah Rotana Resort & Spa, featuring island rhythms, fire performers and a countdown by the sea."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c72326a7-0d21-493e-8490-75f593fe5480",
+   "set": {
+    "description": "HYBRDX is described as Dubai's new international hybrid fitness competition, held at Kite Beach over three days in January. Tickets are sold online."
+   }
+  },
+  {
+   "table": "events",
+   "id": "79f99451-725f-4f68-b25e-52731b0e6721",
+   "set": {
+    "description": "Janet Jackson performs live at Saadiyat Nights on 30 January, bringing her catalogue of classic hits to the stage. Tickets are sold online."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce26fb89-b144-4fe0-98a2-e9d782945103",
+   "set": {
+    "description": "The full ADNOC Abu Dhabi Marathon returns on Saturday 18 December 2027, with registrations now open."
+   }
+  }
+ ]
+}
