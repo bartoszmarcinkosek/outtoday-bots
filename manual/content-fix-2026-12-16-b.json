@@ -1,0 +1,19 @@
+{
+ "_note": "Kontrola treści 16.12.2026 03:07 – część I: notatki robocze w opisach",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "6353d08d-00ef-4552-a834-a638bc48dd12",
+   "set": {
+    "description": "An outdoor fitness bootcamp run by Lions Sports Center at Corniche Family Park. The first session is free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76",
+   "set": {
+    "description": "A women-only evening of Mafia, the secret-role party game, hosted by the féminité community. Newcomers are guided through every round."
+   }
+  }
+ ]
+}

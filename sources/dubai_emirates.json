@@ -1621,7 +1621,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--sharjah/health-and-wellbeing/)."
+   "disabled": true,
+   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--sharjah/health-and-wellbeing/). 16.12.2026 wyłączone: nowy adres to ogólna lista Meetup (nie Szardża) – dawała karty z Dubaju jako Szardża."
   },
   {
    "id": "meetup_rasalkhaimah_social",

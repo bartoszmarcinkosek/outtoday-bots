@@ -16,3 +16,17 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-15;brak godziny wydarzenia;dubai-fleamarket.com (bot wydarzeń);f74b2a8d;godzina 16:00–22:00 ze strony organizatora;brak – pojedynczy przypadek (strona podaje godzinę jako „Market timings”)
 2026-12-15;godzina o 4 h za wcześnie;Al Majaz Amphitheatre (bot wydarzeń);9eaa9360, 69fc3aab;21:00 ze strony;run.py _naive_utc
 2026-12-15;zakres dat zamiast jednego wieczoru;Fever / Bâoli;2b1eadee, a936a7c2, c592ee13, a823527b;jeden termin na kartę;wpis w tester_checklist
+2026-12-16;złe miasto (miasto źródła zamiast adresu);Meetup Sharjah (bot wydarzeń), uaeerf.ae;f92b8ff6, 80cbe86e, 2271b7c7, 5ee50d08, efd802e0, fce69b3b, edb4e4cd;miasto poprawione na Dubaj / Ras Al Khaimah, miejsce uzupełnione;run.py: address_city (emirat na końcu adresu wygrywa) + zdanie w poleceniu bota + źródło meetup_sharjah_fitness wyłączone ("disabled": true, obsługa dodana)
+2026-12-16;duplikat (inny tytuł, to samo miejsce i dzień);Instagram + strony (Surf Club, Liwa, Sky Views, Etihad Arena, Fujairah Holidays);e9fb6994, ddab6b42, fbdf0868, 60d5c40c, 882914bb, ac794fbc;zdjęte (została karta pełniejsza / z linkiem do strony);jest od 15.12 (diag_dupes2 trzecie sito) – wykrywa w nocy, już po wejściu do apki; patrz „wróciło mimo reguły”
+2026-12-16;wydarzenie poza ZEA;Meetup (Trekkup);33740d47;zdjęte (wyjazd do Ugandy);QA: FOREIGN_RE + uganda, rwanda, slovenia, alps, georgia trip, sri lanka, maldives, zanzibar, socotra, kazbegi, kyrgyzstan, kazakhstan, uzbekistan
+2026-12-16;wyprzedane / brak biletów;Fever, Premier Online, sevenrooms;9b18e923, 50a673ca, 168d2ae2;zdjęte;linkcheck: Fever „no tickets available at the moment” → LK|SOLD_OUT (Platinumlist już był)
+2026-12-16;martwy link – wydarzenie zniknęło ze strony;Al Ain Museum, Jameel Arts Centre;4392e957, 062f23f0;zdjęte;brak – łapie nocny linkcheck (LK|NOT_FOUND)
+2026-12-16;zły link (strona innego hotelu / strona-lista / stary adres);bot wydarzeń, Fever, Hopasports;4bb5391f, aeff2c7a, c0a60172, 65b48f61, 59f9dcf3;link poprawiony;brak – pojedyncze przypadki, łapie nocny linkcheck
+2026-12-16;oferta po terminie;actionflight.ae (bot ofert);03cbe2cd, bd83ea46;zdjęte;brak – łapie nocny QF|EXPIRED
+2026-12-16;pobyt z noclegiem jako oferta;alainadventure.com;8e484e19;zdjęte;brak – pojedynczy przypadek (reguła „pakiet pobytu” jest dla wydarzeń)
+2026-12-16;notatki robocze w opisie (the page gives…, link in the organiser's bio, tickets are sold via, according to the title);bot wydarzeń, Instagram, Meetup;62d28016, 074c8d22, 8db1400d, 2bcf8e5d, 6353d08d, b0cf1e9c, a6b1e820, d5e0c9dd;opis poprawiony;QA: AUTOFIX „notatka robocza usunięta z opisu” + ten sam wzorzec jako FAIL, gdy po usunięciu zostaje < 60 znaków
+2026-12-16;zła data startu (seria zaczyna się później);Platinumlist;c5e5af7b, 2c4b020c;data startu wg strony biletów;brak – łapie nocne porównanie ze źródłem (src:date)
+2026-12-16;zła / brakująca godzina;różne;8db1400d, 4bb5391f, 967db789, 4d63517a, edb4e4cd, 3b59a557, 86c192f2, def28199, 8e099aae;godzina ze strony organizatora / sprzedawcy biletów;brak – część D co przebieg
+2026-12-16;błędna pinezka z geokodera;geokoder (OSM/Google);02c64c07, d5e0c9dd;pinezka usunięta;sources/pin_blocked.json (2 nazwy)
+2026-12-16;opis nie zgadza się z polami (oferta);strony lokali;496b2ee1, ad662f50;opis oferty poprawiony;brak – pojedyncze przypadki
+2026-12-16;fałszywe zgłoszenia bota treści (pakiet krótszy niż okno godzin, koniec po północy, ladies_only przy wydarzeniu);bot treści (content_ai_check);ok. 12 linii;false;content_ai_check.py: dopisane do „Do NOT report”

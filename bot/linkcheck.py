@@ -79,6 +79,8 @@ def judge(table, title, venue, u, st, fin, txt):
     elif "platinumlist" in p1.netloc and (bad := SOLD.search(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)))):
         w0 = bad.group(1).lower()
         code, detail = ("CANCELLED" if "cancel" in w0 else "POSTPONED" if "postp" in w0 else "ENDED" if "ended" in w0 else "SOLD_OUT"), bad.group(1)
+    elif "feverup.com" in p1.netloc and "/m/" in p1.path and re.search(r"no tickets (are )?(currently )?available at the moment", re.sub(r"<[^>]+>", " ", txt), re.I):
+        code, detail = "SOLD_OUT", "Fever: no tickets available"   # 16.12.2026: Candlelight Christmas Classics wisiał w apce bez biletów
     else:
         body = R.norm(re.sub(r"<[^>]+>", " ", txt))
         tw, vw = words(title), words(venue.split(",")[0])

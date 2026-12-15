@@ -153,6 +153,19 @@ for _k in range(0, len(_ids), 100):
             for e in events:
                 if e["id"] == r["id"]:
                     e["end_date"] = r["start_date"]
+# 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
+# „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
+# ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
+NOTE_PAT = r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|states|mentions|does not|doesn['’]t|has no)\b|\baccording to the (title|page|listing|post|caption)\b|\blisted under [\w\s]{1,30} on the page\b|\blink in (the |our |their |the organi[sz]er['’]?s? )?bio\b|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)"
+NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
+for x in events + deals:
+    _f = "description" if x in events else "details"
+    if x["id"] in GATE_IDS and x.get(_f) and re.search(NOTE_PAT, x[_f], re.I):
+        _n = re.sub(r"\s{2,}", " ", NOTE_SENT.sub("", x[_f])).strip()
+        if len(_n) >= 60 and not re.search(NOTE_PAT, _n, re.I):
+            db.update("events" if x in events else "deals", {"id": x["id"]}, {_f: _n})
+            print(f"QA|AUTOFIX|{x['id']}|notatka robocza usunięta z opisu: {(x.get('title') or '')[:60]}")
+            x[_f] = _n
 failed = set()
 _out = out
 
@@ -214,7 +227,7 @@ STATUS = {x["id"]: x["status"] for x in events + deals + places}
 _nd = os.path.join(os.path.dirname(__file__), "..", "audit", "qa_not_dupes.txt")
 NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd) else []) if len(l.split()) >= 2 and not l.startswith("#")}
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
-FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah)\b"
+FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
@@ -370,7 +383,7 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"brak prawdziwego miejsca: '{e.get('venue')}' – wpisz lokal ze strony biletów")
     # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026;
     # „An event at Nahel Park listed on the Al Ain City Municipality events page” – tester A 7.12.2026)
-    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I):
+    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I) or re.search(NOTE_PAT, e.get("description") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")
     # tester A 9.12: atrakcje hotelu tylko dla gości hotelu (Rixos Bab Al Bahr: Wigilia, Boże Narodzenie, sylwester dla dzieci) – nie powód do wyjścia dla ogółu
     if re.search(r"\b(exclusively|only) for (in-?house|hotel|resort) guests\b|\b(in-?house|hotel|resort) guests only\b|\bfor in-?house guests\b", f"{e.get('title') or ''} {e.get('description') or ''}", re.I):

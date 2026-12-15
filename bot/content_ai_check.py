@@ -34,7 +34,7 @@ You get cards as JSON. For each card decide whether a careful human editor would
 - title problems: ALL CAPS, past year for a future date, raw website text, meaningless code, the character "|";
 - description/details: cut mid-sentence, placeholder text ("to confirm", "book online", "TBA"), promises that sound invented, text about a different item;
 - alcohol offer in Sharjah; a deal with neither price nor time; an expired valid_until.
-Do NOT report: missing optional fields, style preferences, things you cannot judge without the source page.
+Do NOT report: missing optional fields, style preferences, things you cannot judge without the source page; a package shorter than the time window (e.g. "two hours of drinks" offered any time between 16:00 and 20:00 is correct); an end time after midnight with end_date equal to start_date (parties are filed on the day they start); different weekday and weekend hours explained in the text; events have no ladies_only field; "NYE 2027" in a title for 31 December 2026.
 Reply with JSON only: {{"issues": [{{"id": "<card id>", "field": "<field>", "problem": "<max 20 words>"}}]}} — an empty list when all cards are fine."""
 
 

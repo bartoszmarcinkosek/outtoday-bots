@@ -536,12 +536,25 @@ ABSOLUTE RULES
 - Prices: only AED amounts written on the page. "Free" only if the page says so.
 - detail_url must be copied exactly from the LINKS list.
 - Default venue for this source (use ONLY when the page clearly describes events at this one place and names no other venue): {default_venue}
-- Default city: {city}
+- Default city: {city}. Use it only when the page names no city for the event. When the page writes a city next to the venue or address (e.g. "Abu Hail · Dubai", "Al Marjan Island, Ras Al Khaimah"), use that city.
 
 ENTRY RULE (apply before saving)
 Save only things that are a real reason to go out at a specific time: concerts, shows, performances, talks, screenings, workshops, festivals, exhibitions with dates, sports events, markets with dates.
 Put into "rejected" (with reason): permanent collections or regular opening hours with no dates, generic infrastructure (paths, promenades, bridges, parks as such), events outside the UAE (e.g. a partner museum abroad), news articles and press releases about programmes, open calls / competitions / applications, trade-only or B2B shows, summits and conferences for professionals (keep consumer shows open to the public), online-only events, members-only or private events, school-only performances (school matinees for school groups), job ads, news articles, newsletters, shop products, gift cards, memberships, past events.
 """
+
+
+# 16.12.2026 (kontrola jakości, część I): 6 kart z Meetup miało miasto źródła („Sharjah”), choć adres kończył się na „…, Dubai”.
+# Gdy adres kończy się nazwą emiratu (po przecinku / „·”, ewentualnie z „United Arab Emirates”), ta nazwa wygrywa z miastem źródła.
+_ADDR_CITY = re.compile(r"(?:^|[,·]\s*)(Dubai|Abu Dhabi|Sharjah|Ajman|Fujairah|Al Ain|Ras Al Khaimah?|Umm Al Quwain)(?:,?\s+(?:United Arab Emirates|UAE))?\s*$", re.I)
+
+
+def address_city(venue, city):
+    m = _ADDR_CITY.search((venue or "").strip())
+    if not m:
+        return city
+    found = {"ras al khaima": "Ras Al Khaimah"}.get(m.group(1).lower(), next((c for c in CITIES if c.lower() == m.group(1).lower()), None))
+    return found if found in CITIES else city
 
 
 class CollectOnly(Exception):
@@ -706,7 +719,7 @@ def check_item(raw: dict, page_norm: str, link_urls: set[str], source: dict, pag
     item = {
         "title": title,
         "category": raw.get("category") if raw.get("category") in EVENT_CATEGORIES else "culture",
-        "city": raw.get("city") if raw.get("city") in CITIES else source.get("city", "Abu Dhabi"),
+        "city": address_city(raw.get("venue"), raw.get("city") if raw.get("city") in CITIES else source.get("city", "Abu Dhabi")),
         "description": None if copied_text(raw.get("description"), page_norm) else raw.get("description"),
         "kid_friendly": bool(raw.get("kid_friendly")),
         "registration_required": bool(raw.get("registration_required")),
@@ -1183,6 +1196,8 @@ def main() -> int:
             d = json.load(f)
             if isinstance(d, dict) and isinstance(d.get("sources"), list):  # hotels.json / instagram.json mają inny format
                 sources += d["sources"]
+    # 16.12.2026 (kontrola jakości, część I): źródło z "disabled": true jest pomijane (np. strona-lista, która daje karty z innego miasta)
+    sources = [s for s in sources if not s.get("disabled")]
     sources_all = list(sources)
     only = {s.strip() for s in args.only.split(",") if s.strip()}
     if only:
