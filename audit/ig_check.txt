@@ -1,17 +1,8 @@
-cargo | cargodubai | brunch
-reel | reelcinemas | dune
-aqua | rosewoodabudhabi | brunch
-paradiso | paradisoabudhabi | brunch
-ibn | ibnalbahr.ae | brunch
-akira | akirabackdubai | ladies
-akira2 | akirabackdubai | sunday
-akira3 | akirabackdubai | six
-wander | jwmarriottmarquisdubai | wanderlust
-feast | sheratongranddubai | seafood
-hinky | alainrotana | brunch
-murphy | alghazalgolfclub | ladies
-t23 | twentythreedubai | happy
-canary | canaryclubdubai | chicas
-mamazonia | mamazoniadubai | new year
-sbc | saadiyatbeachclub | pass
-almaya | almayaisland | splash
+teen | teenovation.uae | secret santa
+secret | secretpartiesdxb | mega brunch
+soho | sohogardendxb | unplugged
+rotana | jumeirarotana | tree
+phil | publicartabudhabi | phil
+bohemia | bohemiabyfive | bausa
+mermaid | movenpickmarjan | mermaid
+brooklyn | brooklynchophouseabudhabi | christmas
