@@ -226,6 +226,8 @@ for e in {x["id"]: x for x in events}.values():
         sd = dt.date.fromisoformat(e["start_date"]); ed = dt.date.fromisoformat(e["end_date"]) if e.get("end_date") else sd
     except Exception:
         out("FAIL", "event", e["id"], e["title"], "zła data"); continue
+    if ed < today and os.environ.get("QA_SKIP_PAST"):  # pełna kontrola bazy (diag_qa_all): minionych apka nie pokazuje
+        continue
     if ed < today:
         out("FAIL", "event", e["id"], e["title"], f"wydarzenie już minęło ({e['start_date']}–{e.get('end_date')})")
     if ed < sd:
