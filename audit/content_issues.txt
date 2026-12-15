@@ -1371,3 +1371,4 @@
 2026-12-15 | event | 11090920-cfb7-4a01-9230-ce5f60203c13 | Ajman Food Festival | description | Text is a call for businesses to register or take part, not a reason for visitors to go out. | open
 2026-12-15 | event | a0a77d13-3016-4657-b58c-3f1be57a6093 | New Year's Eve with Cirque du Soleil | description | Description says the listing gives no date, venue or price, contradicting the filled fields and reading as listing-page text. | open
 2026-12-15 | event | 9785246b-cdc6-41c1-a2fe-e321236d199d | Run for Your Life 2027 - Powered by Kcal | description | "A new date listed" is listing-page commentary, not a reason to attend the run. | open
+2026-12-15 | event | ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e | Christmas Porcelain Workshop with Hajar Alblooshi | sample | brak linku | open
