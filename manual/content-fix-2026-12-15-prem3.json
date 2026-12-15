@@ -1,0 +1,20 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "074c8d22-5597-4421-a94d-238fabdf71d7",
+   "set": {
+    "start_date": "2027-11-27",
+    "end_date": "2027-11-27",
+    "start_time": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "042bca64-f15d-4545-8de2-4019de247533",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
