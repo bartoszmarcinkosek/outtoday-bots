@@ -251,7 +251,7 @@ def main() -> int:
     db = R.DB(os.environ["SUPABASE_URL"], os.environ["SUPABASE_SECRET_KEY"].strip())
     today = R.today_uae()
     now_iso = dt.datetime.now(dt.timezone.utc).isoformat()
-    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key,venue,official_url", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
+    existing = db.get("events", {"select": "id,title,start_date,start_time,status,bot_key,venue,official_url,city", "start_date": f"gte.{(today - dt.timedelta(days=7)).isoformat()}",
                                  "limit": "5000"})
     seen = {p["url"] for p in db.get("bot_pages", {"select": "url", "url": "like.https://www.instagram.com/*", "limit": "20000"})}
     if a.redo:
