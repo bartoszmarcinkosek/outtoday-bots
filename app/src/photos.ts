@@ -1699,6 +1699,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['041370a1-1774-4896-a109-f6487b7aea85', ['workshop-51']],  // Art Of Perfumery Workshop – warsztat perfum; słoiki, olejki i składniki zapachowe (kontrola 16.12)
+  ['219fa3ba-3a18-4090-b456-02d456c003ec', ['darts-1']],  // PDC Dubai Darts Masters – turniej darta w hali (kontrola 16.12)
+  ['6353d08d-00ef-4552-a834-a638bc48dd12', ['fitness-1']],  // Fitness Bootcamp, Corniche Family Park – trening grupowy na trawie przy wybrzeżu (kontrola 16.12)
+  ['80cbe86e-766a-41b0-8edc-8d46059e8ba3', ['parks-61']],  // Walk & Talk: Weekly Stroll & Social – wieczorny spacer towarzyski w Dubaju; promenada ze spacerującymi, bez panoramy (kontrola 16.12)
   ['236158db-f014-4ed1-badb-2c23f108f841', ['concert-51']],  // Rockstar Anirudh XV – koncert, a dostawało salę kinową (tester 16.12)
   ['40fbda4c-f963-4402-8465-757c39b869c6', ['comedy-60']],  // Gaurav Kapoor: BUNTY – stand-up, a dostawało scenę festiwalu (tester 16.12)
   ['932cf005-aca4-424e-9cee-069d4b76b009', ['horse-1']],  // Dubai World Cup – wyścigi konne, a dostawało stadion piłkarski (tester 16.12)
