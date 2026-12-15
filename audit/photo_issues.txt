@@ -326,3 +326,15 @@
 2026-12-15 | event | fd2e8e8b-07b3-4132-96d4-2a8a505dbc75 | Hallucito! (Winter Camp Session) | got kids-4 | AI: Soft-play hall is a children's play area, not a library camp session.
 2026-12-15 | event | 0a17fa27-0ee0-483e-9c73-69040dc90401 | New York, New Year Eve Set Menu at Brooklyn Chop House | got nye-4 | AI: Shows a fireworks beach scene, not a restaurant or food setting for a dinner menu.
 2026-12-15 | event | 80cbe86e-766a-41b0-8edc-8d46059e8ba3 | Walk & Talk: Weekly Stroll & Social | got talk-1 | AI: Shows an indoor lecture, not a group walk or outdoor social stroll.
+2026-12-15 | event | 03784c57-4e51-4f16-8ed2-679fbdc9ac8e | New Year's Eve Concert with Hussain Al Jassmi and Adam | got nye-1 | AI: Raised champagne-style glasses suggest alcohol, which is not allowed on a Sharjah card
+2026-12-15 | event | 041370a1-1774-4896-a109-f6487b7aea85 | Art Of Perfumery Workshop | got workshop-81 | AI: Shows an art or drawing class, not a perfumery workshop; no perfume materials visible.
+2026-12-15 | event | 219fa3ba-3a18-4090-b456-02d456c003ec | PDC Dubai Darts Masters | got sport-51 | AI: Football pitch shown for a darts event at Coca-Cola Arena
+2026-12-15 | event | 35c7a397-2b80-48f6-9b36-def9eb02b965 | Winter Camp 2026 (7 to 12 years): Pots of Imagination | got kids-1 | AI: Card is a clay pot-making workshop; soft-play play area does not match.
+2026-12-15 | event | 3bf86a8c-bbfd-492b-81cc-1eead6fa1d74 | Winter Camp 2026 (4 to 6 years): Pots of Imagination | got kids-4 | AI: Soft-play area doesn't match a clay pottery workshop for kids.
+2026-12-15 | event | 599d77ab-e1dc-4e6f-9ae8-30f50ec3136a | Al Ain Falconer Programme | got family-50 | AI: Shows a seaside promenade, but the card is an inland Al Ain falconry programme.
+2026-12-15 | event | 6353d08d-00ef-4552-a834-a638bc48dd12 | Join Fitness Bootcamp – Break Your Routine, Feel Stronger – First Sess | got sport-3 | AI: Shows a tennis match, not a fitness bootcamp in a family park.
+2026-12-15 | event | 7f2c9d1f-8c1f-42e8-a4a2-a875c6782fff | Spirited Away | got culture-2 | AI: Shows an art installation, not a film screening or cinema.
+2026-12-15 | event | 93a704d1-b9c5-4a92-8536-ddd87a3e1f1d | New Year's Eve 2027 Dinner at Majdolin | got nye-3 | AI: Skyline looks like Dubai, not Sharjah, where the dinner is held
+2026-12-15 | event | 9bc841dc-87f5-46f5-954b-ce5d1a586216 | Galette des Rois at BOTA | got food-1 | AI: Shows Middle Eastern food, but the card is for a French Galette des Rois pastry.
+2026-12-15 | event | a84a9935-83c7-4db5-946f-d0124fb5dcae | Elf | got culture-1 | AI: Card is a film screening at a cinema, but the photo shows an art gallery.
+2026-12-15 | event | c5b81fcd-3cca-4966-b97d-2270170a70ae | Home Alone | got culture-1 | AI: Art gallery viewing, not a film screening at a hotel cinema.

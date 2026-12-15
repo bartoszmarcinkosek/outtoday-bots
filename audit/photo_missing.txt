@@ -1,2 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-16 01:14 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-16 03:03 Dubaj – nadpisywane po każdym przebiegu
 PA|event|50a673ca-5696-44e5-879a-105245096aff|Al Ain|sport|-|NMC Silal Family Farm Run|Silal Farm
+PA|event|80cbe86e-766a-41b0-8edc-8d46059e8ba3|Sharjah|sport|-|Walk & Talk: Weekly Stroll & Social|Dubai Dubai, Dubai United Arab Emirates
