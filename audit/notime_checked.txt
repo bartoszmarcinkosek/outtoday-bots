@@ -1120,3 +1120,27 @@
 2026-12-15 | 97dd0a5a-cca2-41da-b224-c56ae0d747f2 | set (Platinumlist)
 2026-12-15 | f74b2a8d-997e-4087-9cb3-901c8c63a49f | set
 2026-12-15 | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | unreadable (visitdubai nie odpowiada botowi; turniej 6-dniowy, kilka meczów)
+2026-12-16 | 0cb7c761-654d-4c94-ae44-36aeb4336a35 | not stated
+2026-12-16 | 36f32b6b-d309-4f95-825d-9add21319c4e | not stated
+2026-12-16 | 967db789-e2dc-4ae3-b171-afa2b3af84fe | set (strona teatru, 20:00–22:00)
+2026-12-16 | f7ca64d9-4c30-4c00-9eb0-b6f22f3ff4a6 | not stated
+2026-12-16 | 4d63517a-9ae2-4a6c-9df5-05362e079d4c | set (sprzedawca biletów district.in, 20:30)
+2026-12-16 | eba12564-03cc-41d0-b0e5-1307313f1f5d | not stated
+2026-12-16 | a6563311-9fa0-497c-af15-b31c71311fe1 | not stated
+2026-12-16 | c9142a2f-d43e-4abd-a712-91214f0412e9 | not stated
+2026-12-16 | dc99827a-eef9-4b94-bf08-e7d3b1b6d3d9 | not stated
+2026-12-16 | edb4e4cd-853b-4496-8338-3dc499e62bca | set
+2026-12-16 | 5fbb9785-7f09-4010-8ac2-1ab03062228c | not stated
+2026-12-16 | 3b59a557-6830-4219-b97f-e100ce067ad6 | set (Platinumlist, kolacja od 19:00)
+2026-12-16 | 8f13461f-6090-47be-a6ca-9bc3ac5627fc | not stated
+2026-12-16 | 1d25b967-3837-42d9-a4ea-06103516a933 | unreadable (403)
+2026-12-16 | 560e58e6-efd9-4835-965a-b8694ef55d85 | not stated
+2026-12-16 | 96e65fb1-6ec8-406e-870a-0d68bd842f72 | not stated
+2026-12-16 | c8d7582a-43ac-4ff7-bbd7-84d209dd2ae7 | not stated
+2026-12-16 | d1fcd50c-4c19-4f89-a205-5cebc2262ae4 | not stated
+2026-12-16 | 9bc841dc-87f5-46f5-954b-ce5d1a586216 | not stated
+2026-12-16 | 6c3119ff-9ea1-4443-b61e-fc3bb7086370 | not stated
+2026-12-16 | 86c192f2-e168-49db-87d1-90b035957d6b | set
+2026-12-16 | ab010786-ca07-46b8-80d3-72a844b7b626 | unreadable (403)
+2026-12-16 | def28199-e2a8-49a7-b6e7-c22d2743612e | set
+2026-12-16 | 8e099aae-3c77-4be7-bfc3-f4317522db1d | set (Platinumlist, przy okazji części A)

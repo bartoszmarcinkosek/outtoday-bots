@@ -355,3 +355,30 @@
 2026-12-15 | ecd712f7-6c6b-47a9-b48c-9beb88c9c4d0 | pin none (OSM zna tylko pralnię o nazwie Al Shuwaiheen)
 2026-12-15 | ecdc4153-3697-48f9-a6bd-1b430d41e175 | pin none (festiwal w kilku miastach, brak jednego miejsca)
 2026-12-15 | f580c249-942d-4e2d-8392-7e700bd93bc8 | pin set (karta ma już pinezkę z porannego pliku Google – jak inne karty tego sklepu)
+2026-12-16 | 02c64c07-4c73-444d-bd42-32d016ce370b | pin removed (cztery miejsca naraz, punkt na pustyni)
+2026-12-16 | 97b1ed68-f050-4f6b-acaf-6c7a6465617d | pin none (granica dzielnic, Nad Al Sheba – pinezka zostaje)
+2026-12-16 | d5e0c9dd-a645-457f-89d9-e98d781b718c | pin removed (punkt w Dubaju)
+2026-12-16 | 0a17fa27-0ee0-483e-9c73-69040dc90401 | pin set
+2026-12-16 | f9a61b7e-3b63-4307-8140-3a00a76ad24b | pin set
+2026-12-16 | aa45dc32-3d75-4736-97dd-9b94280f08b1 | pin set
+2026-12-16 | bbd378ca-a468-412c-a11b-9c1e1e26f7fe | pin set
+2026-12-16 | 5236f81c-1cdc-43f8-b616-992bc81823b3 | pin set
+2026-12-16 | 5d73e40e-8e7c-449c-8d36-1f33a8e4ee23 | pin set
+2026-12-16 | f95db7f5-147f-4975-82ec-7e02e269f2f8 | pin set
+2026-12-16 | 3da22a49-32d0-4536-8e1f-05016d167b39 | pin set
+2026-12-16 | a6b1e820-fb3f-4343-9bca-3685a583c26f | pin set
+2026-12-16 | efd802e0-4c81-4e81-8e4b-eeeb0f535ba5 | pin set
+2026-12-16 | fce69b3b-9be5-4e9f-b0df-59bdb027d2b6 | pin set (współrzędne ze strony)
+2026-12-16 | 2271b7c7-8a8d-4d7c-bf1e-90968700018a | pin set
+2026-12-16 | 0fb81e2d-6000-40aa-a388-2e50edac4b95 | pin none (adres po rejestracji)
+2026-12-16 | 5ee50d08-40ea-4ca9-b0b9-ce7a9a32cd13 | pin none
+2026-12-16 | 80cbe86e-766a-41b0-8edc-8d46059e8ba3 | pin none (Meetup bez adresu)
+2026-12-16 | f92b8ff6-bc1c-4bc7-be25-70e8d9d9c31d | pin none (Meetup bez adresu)
+2026-12-16 | 927ed06f-9fe6-4ab0-b112-f97b53961632 | pin none (OSM zna tylko oddział Al Safa)
+2026-12-16 | a083cac4-3cd7-4aa7-a6f7-2db9b97b25de | pin none (trzy oddziały)
+2026-12-16 | b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76 | pin none
+2026-12-16 | ecaac10d-7bfa-4fbb-a0df-c525c9c85337 | pin none (sama miejscowość)
+2026-12-16 | b78661d8-897d-424b-a2ce-27ec41d8a859 | pin none
+2026-12-16 | a8acce0f-e06b-445e-bb0b-4d93183730ae | desc none (karta ma już pełny opis)
+2026-12-16 | f92b8ff6-bc1c-4bc7-be25-70e8d9d9c31d | desc none (karta ma już pełny opis)
+2026-12-16 | e9fb6994-55a2-44e5-92f9-55d6039d59fb | desc none (karta zdjęta – duplikat)

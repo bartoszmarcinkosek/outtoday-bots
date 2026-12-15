@@ -1,0 +1,337 @@
+{
+ "_note": "Kontrola treści 16.12.2026 03:07 – części A, B, D",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "451a3815-cbc8-404a-8754-5a01a4ea06a6",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "62d28016-59bd-40a0-b95b-e93558719de3",
+   "set": {
+    "description": "DJ, songwriter and producer Juno plays a deep and melodic house set at Bâoli Dubai on J1 Beach."
+   }
+  },
+  {
+   "table": "events",
+   "id": "074c8d22-5597-4421-a94d-238fabdf71d7",
+   "set": {
+    "start_time": "19:00",
+    "description": "Diljit Dosanjh brings his AURA World Tour to Etihad Live on Yas Island. The show was moved from New Year's Eve 2026, and tickets bought for the original night stay valid."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3",
+   "set": {
+    "description": "Two hours of unlimited sushi by the pool at BOTA Café, Emirates Golf Club, with 25% off house beverages and music through the afternoon."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/108444/new-years-eve-gala-dinner-at-jumeirah-beach-hotel",
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "496b2ee1-1d40-4947-84a9-71efff5e79dc",
+   "set": {
+    "details": "Happy hour from Sunday to Friday with selected drinks 50% off and tapas 10% off."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ad662f50-ccbc-4caa-8c1a-d8083a53e6f6",
+   "set": {
+    "details": "Three-course set menu with a choice of drinks package: three soft drinks, three house drinks or five house drinks. Available daily."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8e484e19-6937-4084-94a2-7e6777894d10",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "edb4e4cd-853b-4496-8338-3dc499e62bca",
+   "set": {
+    "city": "Dubai",
+    "start_time": "09:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f92b8ff6-bc1c-4bc7-be25-70e8d9d9c31d",
+   "set": {
+    "city": "Dubai",
+    "venue": "Dubai – meeting point shared in the organiser's WhatsApp group",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "80cbe86e-766a-41b0-8edc-8d46059e8ba3",
+   "set": {
+    "city": "Dubai",
+    "venue": "Dubai – meeting point shared in the organiser's WhatsApp group",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2271b7c7-8a8d-4d7c-bf1e-90968700018a",
+   "set": {
+    "city": "Dubai",
+    "venue": "Pearl Wisdom School, Abu Hail",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5ee50d08-40ea-4ca9-b0b9-ce7a9a32cd13",
+   "set": {
+    "city": "Dubai",
+    "venue": "Sunset Beach, Jumeirah 3 (behind Sunset Mall)",
+    "end_time": "17:45"
+   }
+  },
+  {
+   "table": "events",
+   "id": "efd802e0-4c81-4e81-8e4b-eeeb0f535ba5",
+   "set": {
+    "city": "Dubai",
+    "venue": "Starbucks at Spinneys, Al Safa 2"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fce69b3b-9be5-4e9f-b0df-59bdb027d2b6",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5e5af7b-3751-44c9-852a-e910420091c1",
+   "set": {
+    "start_date": "2026-12-16"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aeff2c7a-f475-4659-b16c-62b680b43e0d",
+   "set": {
+    "official_url": "https://feverup.com/m/726954"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e099aae-3c77-4be7-bfc3-f4317522db1d",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c4b020c-88e1-4c41-a92e-304d10f5fdc2",
+   "set": {
+    "start_date": "2026-12-18"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9b18e923-9827-4878-9058-66826431da2c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db1400d-91ed-4270-bc30-adb7f138cd75",
+   "set": {
+    "start_time": "22:00",
+    "description": "Russian stand-up comedian Sergey Orlov brings his 2026 programme \"Star\" to Jafza One Convention Centre. There are two shows on the night; the early one is sold out, so tickets are for the late show."
+   }
+  },
+  {
+   "table": "events",
+   "id": "33740d47-642a-4904-a7fe-fcc5e5ec8361",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9fb6994-55a2-44e5-92f9-55d6039d59fb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddab6b42-364b-454c-a213-7eea8a98c3c0",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a173db98-98fd-459f-ab20-ab0208f8221c",
+   "set": {
+    "title": "Freestyle Car Show at Liwa International Festival",
+    "description": "Freestyle car shows at the Liwa International Festival in Al Dhafra, with Toyota, Nissan and saloon cars performing stunts and precision driving in the arena on selected evenings."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbdf0868-2d68-4fd4-91cd-3359a9c46621",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "60d5c40c-efa5-4d78-8694-0f6c7683e2e5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "882914bb-7361-4b5d-be7a-fd9576b0441d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fd5c5e00-a5fd-4370-ba4d-cf283d756401",
+   "set": {
+    "title": "NYE 2027 with Dinner at Sky Views Observatory"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ac794fbc-b35c-4ddc-bdb2-3a0367772136",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "03cbe2cd-469a-4e23-a5a6-88cfd3f5c9a9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "bd83ea46-7f81-4992-8aa3-c7c1351a63e9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "168d2ae2-c77f-46ad-afa0-1a1d81dc78d7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4392e957-19ea-45c6-8c5a-b96b47a4e499",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "062f23f0-486a-4e8f-91a9-da637b699511",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "set": {
+    "official_url": "https://www.hopasports.com/event/community-run-at-the-ripe-market-3"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "set": {
+    "official_url": "https://www.hopasports.com/event/community-run-at-the-ripe-market-4"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59f9dcf3-c022-48cf-9935-a22510ef2b12",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/dinosaurs-the-immersive-odyssey",
+    "price_text": "From AED 59"
+   }
+  },
+  {
+   "table": "events",
+   "id": "50a673ca-5696-44e5-879a-105245096aff",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "967db789-e2dc-4ae3-b171-afa2b3af84fe",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d63517a-9ae2-4a6c-9df5-05362e079d4c",
+   "set": {
+    "start_time": "20:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3b59a557-6830-4219-b97f-e100ce067ad6",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86c192f2-e168-49db-87d1-90b035957d6b",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "def28199-e2a8-49a7-b6e7-c22d2743612e",
+   "set": {
+    "start_time": "13:00"
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "_note": "Kontrola treści 16.12.2026 03:07 – część F1 (OSM / współrzędne ze strony); 2 błędne pinezki usunięte",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0a17fa27-0ee0-483e-9c73-69040dc90401",
+   "set": {
+    "lat": 24.467411,
+    "lng": 54.606074
+   }
+  },
+  {
+   "table": "events",
+   "id": "f9a61b7e-3b63-4307-8140-3a00a76ad24b",
+   "set": {
+    "lat": 24.467411,
+    "lng": 54.606074
+   }
+  },
+  {
+   "table": "events",
+   "id": "aa45dc32-3d75-4736-97dd-9b94280f08b1",
+   "set": {
+    "lat": 24.467411,
+    "lng": 54.606074
+   }
+  },
+  {
+   "table": "events",
+   "id": "bbd378ca-a468-412c-a11b-9c1e1e26f7fe",
+   "set": {
+    "lat": 24.467411,
+    "lng": 54.606074
+   }
+  },
+  {
+   "table": "events",
+   "id": "5236f81c-1cdc-43f8-b616-992bc81823b3",
+   "set": {
+    "lat": 25.125489,
+    "lng": 55.15429
+   }
+  },
+  {
+   "table": "events",
+   "id": "5d73e40e-8e7c-449c-8d36-1f33a8e4ee23",
+   "set": {
+    "lat": 25.08888,
+    "lng": 55.191398
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f95db7f5-147f-4975-82ec-7e02e269f2f8",
+   "set": {
+    "lat": 25.256069,
+    "lng": 55.312122
+   }
+  },
+  {
+   "table": "events",
+   "id": "3da22a49-32d0-4536-8e1f-05016d167b39",
+   "set": {
+    "lat": 25.221868,
+    "lng": 55.352589
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6b1e820-fb3f-4343-9bca-3685a583c26f",
+   "set": {
+    "lat": 25.178187,
+    "lng": 55.267848
+   }
+  },
+  {
+   "table": "events",
+   "id": "efd802e0-4c81-4e81-8e4b-eeeb0f535ba5",
+   "set": {
+    "lat": 25.168142,
+    "lng": 55.228046
+   }
+  },
+  {
+   "table": "events",
+   "id": "fce69b3b-9be5-4e9f-b0df-59bdb027d2b6",
+   "set": {
+    "lat": 25.66911,
+    "lng": 55.74083
+   }
+  },
+  {
+   "table": "events",
+   "id": "2271b7c7-8a8d-4d7c-bf1e-90968700018a",
+   "set": {
+    "lat": 25.27768,
+    "lng": 55.344941
+   }
+  },
+  {
+   "table": "events",
+   "id": "02c64c07-4c73-444d-bd42-32d016ce370b",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5e0c9dd-a645-457f-89d9-e98d781b718c",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}

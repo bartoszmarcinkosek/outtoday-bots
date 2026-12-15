@@ -356,7 +356,7 @@
 2026-12-13 | event | 6d0c10fb-0848-4637-ae27-ac5524f9c7d3 | Dune: Part Three | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-15 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | fixed
 2026-12-13 | event | d613d980-f403-44a7-b72b-a684bb12c1ec | Dune: Part Three Premiere | src:date | post @reelcinemas podaje datę 2026-12-17, karta 2026-12-14 [https://www.instagram.com/reel/Dg2JXHyBIXi/] | false
 2026-12-13 | event | 968dff4d-c03b-4a09-92d0-b1d535cc3ed3 | Holiday Market at Al Jazeera Al Hamra | src:date | post @aljazeeraalhamra podaje datę 2026-12-13 16:00, karta 2026-12-11 [https://www.instagram.com/p/Dg3BMKeiF4i/] | false
-2026-12-14 | event | da49adf3-47fc-464e-bfa8-bcee87f3a4fe | Christmas Eve Dinner at JAZ Miramar Al Aqah | src:date | post @jazmiramaralaqah podaje datę 2026-12-23, karta 2026-12-24 [https://www.instagram.com/p/Dg7m1hZmye6/] | open
-2026-12-15 | event | 9233787c-b442-4634-a17a-2dcf486c6236 | Tokyo Disco: The Countdown | src:time | post @claplondon podaje godzinę 20:00, karta 21:00 [https://www.instagram.com/reel/Dg7Z0hlhGlT/] | open
-2026-12-15 | event | 2c4b020c-88e1-4c41-a92e-304d10f5fdc2 | Elf The Musical | src:date | post @dubai_calendar podaje datę 2026-12-18, karta 2026-12-12 [https://www.instagram.com/reel/Dg7E1lEsKoU/] | open
-2026-12-15 | event | 50113f46-697d-4e7d-a51b-34c859389db7 | Pluma Circus Show | src:date | post @dxbwinterfestival podaje datę 2026-12-15 20:40, karta 2026-12-17 [https://www.instagram.com/p/Dg9zGk_N8zn/] | open
+2026-12-14 | event | da49adf3-47fc-464e-bfa8-bcee87f3a4fe | Christmas Eve Dinner at JAZ Miramar Al Aqah | src:date | post @jazmiramaralaqah podaje datę 2026-12-23, karta 2026-12-24 [https://www.instagram.com/p/Dg7m1hZmye6/] | unsure
+2026-12-15 | event | 9233787c-b442-4634-a17a-2dcf486c6236 | Tokyo Disco: The Countdown | src:time | post @claplondon podaje godzinę 20:00, karta 21:00 [https://www.instagram.com/reel/Dg7Z0hlhGlT/] | false
+2026-12-15 | event | 2c4b020c-88e1-4c41-a92e-304d10f5fdc2 | Elf The Musical | src:date | post @dubai_calendar podaje datę 2026-12-18, karta 2026-12-12 [https://www.instagram.com/reel/Dg7E1lEsKoU/] | fixed
+2026-12-15 | event | 50113f46-697d-4e7d-a51b-34c859389db7 | Pluma Circus Show | src:date | post @dxbwinterfestival podaje datę 2026-12-15 20:40, karta 2026-12-17 [https://www.instagram.com/p/Dg9zGk_N8zn/] | false
