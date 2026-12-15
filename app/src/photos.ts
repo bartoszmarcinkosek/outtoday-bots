@@ -1698,6 +1698,11 @@ function photoPoolStrict(item: Item): number[] {
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
   // 15.12.2026 (wtorek, czego brakuje): nowe karty, zdjęcia obejrzane przed zatwierdzeniem
+  ['42bd96e9-178c-4c4b-b8f3-8728f1f46e8f', ['nye-2']],  // New Year's Eve Gala Dinner at Kanpai – stół przy oknie z fajerwerkami (AI: nye-40 = Hongkong)
+  ['96c757b8-10d1-4bc7-bcd6-c7a675235f16', ['fireworks-1']],  // New Year's Eve at JLT Park – plenerowe fajerwerki (AI: nye-40 = Hongkong)
+  ['67b87025-ef3f-4d6d-b4ef-7e9fb0e6ee3d', ['football-1']],  // Al Jazira FC vs Al Dhafra FC – 16:50, zachód 17:35: druga połowa przy światłach
+  ['d1075d48-89c5-4244-9156-5bfa91949f48', ['football-1']],  // Hatta FC vs United FC – jw.
+  ['ff2b0206-ce36-4198-bb15-3bc5fa40df37', ['football-1']],  // Kalba FC vs Baniyas FC – jw.
   ['426559e8-10c6-4dd5-a2a1-843cdc0a3e8a', ['basketball-1']],  // Dubai Basketball vs FC Bayern Munich – „FC” dawało stadion piłkarski
   ['79af3e8f-6f04-44ac-87eb-f6de05d374c6', ['basketball-1']],  // Dubai Basketball vs Fenerbahce Beko Istanbul – „vs” dawało stadion piłkarski
   ['918912e3-e6b6-441f-b3c7-f5061917921c', ['basketball-1']],  // Dubai Basketball vs Maccabi Rapyd Tel Aviv – „vs” dawało stadion piłkarski

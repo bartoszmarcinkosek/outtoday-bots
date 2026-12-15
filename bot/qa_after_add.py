@@ -183,6 +183,22 @@ def out(level, kind, ident, title, msg):  # noqa: F811 – przy FIX zatwierdzona
         print(f"QA|FIXED|{kind}|{ident}|wraca do pending")
 
 
+# 15.12.2026: „New Year's Eve Gala Dinner at Kanpai” i „… at Beach by FIVE” – wspólne są tylko słowa sylwestrowe/świąteczne,
+# lokale są różne → to nie duplikat (13 fałszywych alarmów na 24 karty).
+SEASON_RE = re.compile(r"new year|\bnye\b|christmas|xmas|festive", re.I)
+SEASON_W = set("new year years year's eve nye christmas xmas day boxing festive season celebration celebrations gala dinner lunch brunch party "
+               "edition night live music concert fireworks countdown show special at in the a an and of with on by for from to s dubai abu dhabi uae "
+               "sharjah ajman fujairah al ain ras khaimah hotel resort restaurant 2026 2027 view views beach".split())
+
+
+def _season_only(a, b):
+    """True, gdy podobieństwo tytułów bierze się tylko ze słów świątecznych, a miejsca są wyraźnie różne."""
+    if not (SEASON_RE.search(a.get("title") or "") and SEASON_RE.search(b.get("title") or "") and a.get("venue") and b.get("venue")):
+        return False
+    w = lambda s: set(re.findall(r"[^\W_]+", (s or "").lower())) - SEASON_W
+    return not (w(a["title"]) & w(b["title"])) and not (w(a["venue"]) & w(b["venue"]))
+
+
 _cache = {}
 
 
@@ -225,7 +241,7 @@ for e in {x["id"]: x for x in events}.values():
     for o in near:
         # ten sam dzień startu + podobny tytuł = duplikat; inny dzień to zwykle osobny punkt programu festiwalu
         if o["id"] != e["id"] and o["start_date"] == e["start_date"] and R.titles_match(o["title"], e["title"]) \
-                and frozenset((o["id"], e["id"])) not in NOT_DUPES:
+                and frozenset((o["id"], e["id"])) not in NOT_DUPES and not _season_only(o, e):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat: {o['id']} '{o['title'][:50]}' {o['start_date']}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
