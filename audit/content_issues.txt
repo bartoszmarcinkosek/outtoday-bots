@@ -1353,3 +1353,21 @@
 2026-12-15 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:time | Card lists 12:00-16:00, but the page gives 1PM-4PM. [strona: „Every Saturday • 1PM - 4PM”] | false
 2026-12-15 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:price | Card lists AED 450 house beverages, but the page gives AED 500 for in-house beverages. [strona: „AED 500 package with in house beverages”] | fixed
 2026-12-15 | event | 18979c80-85d5-43aa-a80d-34ddd0306cb9 | Carols by Candlelight Under the Tree at Winter City | src:price | Card says 'Price from: 60 AED', but the page lists a single event price of 145. [strona: „Price • ê 145 Al Wasl Plaza English”] | fixed
+2026-12-15 | event | 828ec935-7700-4244-a4a5-54c2e7294577 | Tarabband with NOON & Friends | is_free | is_free is false but price_text says Free. | open
+2026-12-15 | event | eff77c72-87e7-49c0-b2cf-ffb5040049a3 | Home Alone and Home Alone 2 Screening | is_free | is_free is false but price_text says Free. | open
+2026-12-15 | event | ce26fb89-b144-4fe0-98a2-e9d782945103 | ADNOC Abu Dhabi Marathon 2027 | description | A 55% off, 72-hour discount is unrelated to a marathon event and reads like a shop promotion. | open
+2026-12-15 | event | 2817115d-118d-402b-9a33-df0e8982059b | Georgia Trip | title | "Georgia Trip" is a trip to Georgia, outside the UAE, so it is not a reason to go out in the UAE. | open
+2026-12-15 | event | 56c582da-6cdc-4c7b-be1d-4032c15da8ae | The Middle East Car and Bike Week 2027 in Dubai | category | An automotive show is an exhibition, not a sport; category 'sport' looks wrong. | open
+2026-12-15 | event | 1607ae36-2253-49ef-8f94-1cf10f12721c | Ras Al Khaimah New Year's Eve festival (RAKNYE) | description | Not an issue; placeholder check passed. | open
+2026-12-15 | event | 6f89d234-72bc-4e20-a313-a80bce43db62 | Julian Alps Adventure | city | Event is in Slovenia's Julian Alps, outside the UAE, yet filed under Ras Al Khaimah. | open
+2026-12-15 | event | a2d5605c-1bb2-4239-ab63-49a1f4b8ba72 | UN Chamber Music Society Concert | venue | Venue Carnegie Hall's Weill Recital Hall is in New York, outside the UAE, but card is filed under Abu Dhabi. | open
+2026-12-15 | event | 82d5d764-47a6-42b7-9ce2-e9b03bdfe4e6 | Coffee Meets Conversations and New Friends | is_free | Marked not free, but price_text says free to join on Meetup. | open
+2026-12-15 | event | 8db1400d-91ed-4270-bc30-adb7f138cd75 | Sergey Orlov at Jafza One Convention Centre | start_time | Start time 18:00 contradicts the stated shows at 19:00 and 22:00. | open
+2026-12-15 | event | c5e5af7b-3751-44c9-852a-e910420091c1 | Elf Camp in Winter City | description | Text 'listed as new on the page' is a leftover website artifact, not event information. | open
+2026-12-15 | event | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | AHPC Festive League | description | Describes the source page rather than the event; says no venue is given, yet the venue field is filled. | open
+2026-12-15 | event | 07393cad-806a-4ac9-9e10-03f7b443edea | Cant’ Pay? Won’t Pay! | description | Describes the listing page and raw 'Buy tickets' website text; gives no real event details. | open
+2026-12-15 | event | 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726 | Words Create Worlds FREEHAND Abu Dhabi | is_free | Price text says free to join on Meetup, but is_free is false. | open
+2026-12-15 | event | 1d8c90a4-d922-4c12-a6e8-663e1ff2fe38 | Dubai Racing Carnival: Festive Friday | description | Description says the page gives no venue or price, yet venue and prices are filled in. | open
+2026-12-15 | event | 11090920-cfb7-4a01-9230-ce5f60203c13 | Ajman Food Festival | description | Text is a call for businesses to register or take part, not a reason for visitors to go out. | open
+2026-12-15 | event | a0a77d13-3016-4657-b58c-3f1be57a6093 | New Year's Eve with Cirque du Soleil | description | Description says the listing gives no date, venue or price, contradicting the filled fields and reading as listing-page text. | open
+2026-12-15 | event | 9785246b-cdc6-41c1-a2fe-e321236d199d | Run for Your Life 2027 - Powered by Kcal | description | "A new date listed" is listing-page commentary, not a reason to attend the run. | open
