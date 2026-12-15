@@ -1,86 +1,70 @@
-"""Tylko odczyt: przegląd jakości – duplikaty (ten sam tytuł + data + miasto) i tytuły ALL CAPS
-w eventach, ofertach i miejscach (pending + approved). Nic nie zmienia."""
-import os, re, sys, json
-from collections import defaultdict
+"""Tylko odczyt, bez AI (Bartosz 15.12.2026: codzienna ocena jakości w liczbach + ocena źródeł).
+1) Losuje 50 kart z apki (20 wydarzeń z 14 dni, 15 ofert, 15 miejsc; losowanie zależy od daty) i sprawdza każdą jak użytkownik:
+   link otwiera się i mówi o tej karcie, data nie minęła, jest opis, tytuł bez śmieci; osobno braki: godzina, pinezka.
+   QS|data|sprawdzone|bez błędu|z błędem|niepewne|bez godziny (wydarzenia)|bez pinezki
+   QB|tabela|id|tytuł|błąd        QU|tabela|id|tytuł|niepewne (link zablokowany albo strona nie wspomina karty)
+2) Źródła z ostatnich 14 dni: SR|źródło|przyjęte|odrzucone|% odrzuconych  (min. 4 ocenione, od najgorszych, 12 linii)"""
+import collections, datetime as dt, os, random, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R
-
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-WATCH = ["7s", "jam jar", "desert safari", "atif aslam", "twerk", "iifa", "kino"]
-
-
-def caps(t):
-    w = [x for x in re.findall(r"[A-Za-z]{3,}", t or "")]
-    return len(w) >= 2 and sum(x.isupper() for x in w) / len(w) >= 0.6
-
-
-def out(tag, r):
-    print(f"Q|{tag}|" + json.dumps(r, ensure_ascii=False)[:500])
-
-
-ev = db.get("events", {"select": "id,title,venue,city,start_date,end_date,start_time,price_text,status,source_name,official_url,url,description",
-                       "status": "in.(pending,approved)", "start_date": "gte.2026-11-20", "limit": "8000"})
-de = db.get("deals", {"select": "id,title,venue,city,status,deal_type,days_of_week,price_text,official_url",
-                      "status": "in.(pending,approved)", "limit": "8000"})
-pl = db.get("places", {"select": "id,name,city,area,status,official_url", "status": "in.(pending,approved)", "limit": "8000"})
-print(f"Q|count|events {len(ev)} deals {len(de)} places {len(pl)}")
-
-g = defaultdict(list)
-for e in ev:
-    g[(R.norm(e["title"]), e["start_date"], (e.get("city") or "").lower())].append(e)
-for k, v in g.items():
-    if len(v) > 1:
-        print("Q|DUP-EV ----")
-        for e in v:
-            out("DUP-EV", {x: e.get(x) for x in ("id", "title", "venue", "start_date", "start_time", "price_text", "status", "source_name", "official_url")} | {"desc": bool(e.get("description"))})
-g = defaultdict(list)
-for d in de:
-    g[(R.norm(d["title"]), R.norm(d.get("venue")))].append(d)
-for k, v in g.items():
-    if len(v) > 1:
-        print("Q|DUP-DEAL ----")
-        for d in v:
-            out("DUP-DEAL", d)
-g = defaultdict(list)
-for p in pl:
-    g[(R.norm(p["name"]), (p.get("city") or "").lower())].append(p)
-for k, v in g.items():
-    if len(v) > 1:
-        print("Q|DUP-PL ----")
-        for p in v:
-            out("DUP-PL", p)
-
-for e in ev:
-    if caps(e["title"]):
-        out("CAPS-EV", {"id": e["id"], "title": e["title"], "start_date": e["start_date"], "status": e["status"]})
-for d in de:
-    if caps(d["title"]):
-        out("CAPS-DEAL", {"id": d["id"], "title": d["title"], "venue": d.get("venue")})
-for p in pl:
-    if caps(p["name"]):
-        out("CAPS-PL", {"id": p["id"], "name": p["name"]})
-
-for row, tab in [(e, "ev") for e in ev] + [(d, "deal") for d in de]:
-    t = (row.get("title") or "").lower() + " " + (row.get("venue") or "").lower()
-    if any(w in t for w in WATCH):
-        out("WATCH-" + tab, {k: row.get(k) for k in ("id", "title", "venue", "start_date", "status", "source_name", "deal_type")})
-
-# Podobne (nie identyczne) duplikaty eventów: to samo miasto, nakładające się daty, podobne tytuły.
-def toks(t):
-    return {w for w in R.norm(t).split() if len(w) > 2 and not w.isdigit() and w not in {"the", "and", "with", "live", "presents", "abu", "dhabi", "dubai"}}
-seen = set()
-for i, a in enumerate(ev):
-    ta, ea = toks(a["title"]), a.get("end_date") or a["start_date"]
-    for b in ev[i + 1:]:
-        if (a.get("city") or "") != (b.get("city") or ""):
-            continue
-        eb = b.get("end_date") or b["start_date"]
-        if a["start_date"] > eb or b["start_date"] > ea:
-            continue
-        tb = toks(b["title"])
-        if not ta or not tb:
-            continue
-        j = len(ta & tb) / len(ta | tb)
-        if j >= 0.5 and R.norm(a["title"]) != R.norm(b["title"]):
-            out("NEAR-EV", {"j": round(j, 2), "a": [a["id"], a["title"], a.get("venue"), a["start_date"], a["status"]],
-                            "b": [b["id"], b["title"], b.get("venue"), b["start_date"], b["status"]]})
+t = R.today_uae(); ts = t.isoformat()
+rnd = random.Random(ts)
+ev = db.get("events", {"select": "id,title,venue,city,start_date,end_date,start_time,description,official_url,lat", "status": "eq.approved",
+                       "start_date": f"lte.{t + dt.timedelta(days=14)}", "or": f"(end_date.gte.{ts},and(end_date.is.null,start_date.gte.{ts}))", "limit": "20000"})
+de = db.get("deals", {"select": "id,title,venue,city,valid_until,details,official_url,lat,start_time,price_text", "status": "eq.approved", "limit": "20000"})
+de = [d for d in de if not d.get("valid_until") or d["valid_until"] >= ts]
+pl = db.get("places", {"select": "id,name,area,city,description,official_url,lat", "status": "eq.approved", "limit": "20000"})
+pick = [("events", r) for r in rnd.sample(ev, min(20, len(ev)))] + [("deals", r) for r in rnd.sample(de, min(15, len(de)))] \
+     + [("places", r) for r in rnd.sample(pl, min(15, len(pl)))]
+STOP = set("the and with for from at in on of a an by to new year eve night day brunch dinner lunch live dubai abu dhabi sharjah ajman festival edition".split())
+def words(s):
+    return [w for w in re.findall(r"[a-z0-9']{4,}", (s or "").lower()) if w not in STOP]
+ok = bad = unsure = notime = nopin = 0
+with R.Browser() as br:
+    for tb, r in pick:
+        title = (r.get("title") or r.get("name") or "").replace("|", "/")
+        errs, uns = [], []
+        if re.search(r"\s\|\s|\s{2,}|link in bio|^\s*$", title, re.I): errs.append("tytuł ze śmieciami")
+        if tb == "events" and (r.get("end_date") or r["start_date"]) < ts: errs.append("wydarzenie minęło")
+        desc = r.get("description") or r.get("details") or ""
+        if len(desc.strip()) < 40 and not (tb == "deals" and (r.get("price_text") or r.get("start_time"))): errs.append("brak opisu")
+        if tb == "events" and not r.get("start_time"): notime += 1
+        if r.get("lat") is None: nopin += 1
+        u = r.get("official_url")
+        if not u:
+            errs.append("brak linku")
+        else:
+            allowed, why = R.robots_allows(u)
+            if not allowed:
+                uns.append("link: " + why)
+            else:
+                try:
+                    p = br.fetch(u); st = p.get("status") or 0
+                    txt = (p.get("full_text") or p.get("text") or "").lower()
+                    if st in (404, 410): errs.append(f"martwy link ({st})")
+                    elif st >= 400 or st <= 0 or len(txt) < 200: uns.append(f"link nie do odczytania ({st})")
+                    elif not re.search(r"instagram\.com|facebook\.com", u):
+                        ws = words(title) + words(r.get("venue") or r.get("area"))
+                        if ws and not any(w in txt for w in ws): uns.append("strona nie wspomina karty")
+                except Exception as e:
+                    uns.append(f"link: błąd {type(e).__name__}")
+        if errs:
+            bad += 1; print(f"QB|{tb}|{r['id']}|{title[:70]}|{'; '.join(errs)}")
+        elif uns:
+            unsure += 1; print(f"QU|{tb}|{r['id']}|{title[:70]}|{'; '.join(uns)}|{u}")
+        else:
+            ok += 1
+print(f"QS|{ts}|{len(pick)}|{ok}|{bad}|{unsure}|{notime}|{nopin}")
+try:
+    since = (t - dt.timedelta(days=14)).isoformat()
+    sc = collections.defaultdict(collections.Counter)
+    for tb in ("events", "deals"):
+        for r in db.get(tb, {"select": "source_name,status", "status": "in.(approved,rejected)", "created_at": f"gte.{since}", "limit": "60000"}):
+            sc[R.src_key(r.get("source_name"))][r["status"]] += 1
+    rows = [(c["rejected"] / (c["approved"] + c["rejected"]), k, c) for k, c in sc.items() if k and c["approved"] + c["rejected"] >= 4]
+    for sh, k, c in sorted(rows, key=lambda x: (-x[0], -x[2]["rejected"]))[:12]:
+        print(f"SR|{k}|{c['approved']}|{c['rejected']}|{round(sh * 100)}%")
+    print(f"SZ|źródeł ocenionych {len(rows)}|z co najmniej 40% odrzuconych {sum(1 for x in rows if x[0] >= 0.4)}")
+except Exception as e:
+    print(f"SZ|nie udało się policzyć źródeł ({type(e).__name__}: {str(e)[:120]})")

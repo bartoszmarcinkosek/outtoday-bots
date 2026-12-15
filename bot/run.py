@@ -924,6 +924,19 @@ class DB:
                     judged = c["approved"] + c["rejected"]
                     if k and judged >= PROBATION_MIN and c["rejected"] / judged >= PROBATION_SHARE:
                         self._prob.add(k)
+                try:  # 15.12.2026 (Bartosz: błędy nie mogą się powtarzać): liczy się też samo ostatnie 14 dni (min. 4 ocenione) –
+                    # duże źródło z dobrą historią, które zaczęło dawać śmieci, też traci automatyczne zatwierdzanie
+                    since = (today_uae() - dt.timedelta(days=14)).isoformat()
+                    rc = collections.defaultdict(collections.Counter)
+                    for t in ("events", "deals"):
+                        for r in self.get(t, {"select": "source_name,status", "status": "in.(approved,rejected)", "created_at": f"gte.{since}", "limit": "60000"}):
+                            rc[src_key(r.get("source_name"))][r["status"]] += 1
+                    for k, c in rc.items():
+                        judged = c["approved"] + c["rejected"]
+                        if k and judged >= 4 and c["rejected"] / judged >= PROBATION_SHARE:
+                            self._prob.add(k)
+                except Exception as e:
+                    print(f"[ocena źródeł] ostatnie 14 dni: nie udało się policzyć ({e})")
                 if self._prob:
                     print(f"[ocena źródeł] bez automatycznego zatwierdzania: {len(self._prob)} źródeł")
             except Exception as e:  # ocena nie może zatrzymać bota

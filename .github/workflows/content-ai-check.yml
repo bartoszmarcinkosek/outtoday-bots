@@ -36,6 +36,12 @@ jobs:
           MAX_ITEMS: ${{ inputs.max || '3000' }}
           RECHECK: ${{ github.event.schedule == '10 19 * * *' && '200' || inputs.recheck || '0' }}  # nocny przebieg: 200 kart wg ryzyka (zamiast nocnych kontroli 1 i 2)
         run: pip install -q anthropic requests && python bot/content_ai_check.py
+      - name: Zgłoszenia użytkowników z apki → content_issues (bez AI)
+        continue-on-error: true
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+        run: python bot/reports_to_issues.py
       - run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
           git add audit/content_ai_checked.json audit/content_issues.txt 2>/dev/null || true
