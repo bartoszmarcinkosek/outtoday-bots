@@ -358,3 +358,4 @@
 2026-12-13 | event | 968dff4d-c03b-4a09-92d0-b1d535cc3ed3 | Holiday Market at Al Jazeera Al Hamra | src:date | post @aljazeeraalhamra podaje datę 2026-12-13 16:00, karta 2026-12-11 [https://www.instagram.com/p/Dg3BMKeiF4i/] | false
 2026-12-14 | event | da49adf3-47fc-464e-bfa8-bcee87f3a4fe | Christmas Eve Dinner at JAZ Miramar Al Aqah | src:date | post @jazmiramaralaqah podaje datę 2026-12-23, karta 2026-12-24 [https://www.instagram.com/p/Dg7m1hZmye6/] | open
 2026-12-15 | event | 9233787c-b442-4634-a17a-2dcf486c6236 | Tokyo Disco: The Countdown | src:time | post @claplondon podaje godzinę 20:00, karta 21:00 [https://www.instagram.com/reel/Dg7Z0hlhGlT/] | open
+2026-12-15 | event | 2c4b020c-88e1-4c41-a92e-304d10f5fdc2 | Elf The Musical | src:date | post @dubai_calendar podaje datę 2026-12-18, karta 2026-12-12 [https://www.instagram.com/reel/Dg7E1lEsKoU/] | open
