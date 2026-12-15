@@ -303,4 +303,5 @@ export const PHOTO_OFF = new Set<string>([
   'cea8ad54-7cc6-469d-aba1-651070b1d805', // Beyond the Book (Winter Camp Session) – AI 2026-12-15: A soft-play play area doesn't match a library book-making camp. (było kids-1)
   'fd2e8e8b-07b3-4132-96d4-2a8a505dbc75', // Hallucito! (Winter Camp Session) – AI 2026-12-15: Soft-play hall is a children's play area, not a library camp session. (było kids-4)
   '0a17fa27-0ee0-483e-9c73-69040dc90401', // New York, New Year Eve Set Menu at Brooklyn Chop House – AI 2026-12-15: Shows a fireworks beach scene, not a restaurant or food setting for a dinner menu. (było nye-4)
+  '80cbe86e-766a-41b0-8edc-8d46059e8ba3', // Walk & Talk: Weekly Stroll & Social – AI 2026-12-15: Shows an indoor lecture, not a group walk or outdoor social stroll. (było talk-1)
 ]);
