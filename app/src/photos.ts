@@ -1695,6 +1695,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['ed973b54-cf7c-49ce-854a-6233eb995461', ['lm_p_hatta-1']], // 15.12 Hatta Winter – zapora Hatta zamiast daytrips-1 (słabe)
   ['df208256-9d8c-4504-919c-126c41a6b390', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 2 – regaty, a dostawało kort padla (tester A 15.12)
   ['ef42c37a-6822-4b69-b296-12930a2e4207', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 1 – jw. (tester A 15.12)
   ['55b130e3-9ff3-4ba0-8c9a-71684bfb2dc3', ['xmas-97']],  // Gingerbread Creations (Zest, Al Ain Rotana) – pierniki, a dostawało stół z indykiem i piwem (tester A 15.12)

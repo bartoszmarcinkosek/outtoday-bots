@@ -1,0 +1,13 @@
+{
+ "note": "15.12.2026: f6b0aa00 to Hatta Festival nad Leem Lake (11.12–3.01, Brand Dubai), nie cały sezon Hatta Winter (ed973b54, 2.12–3.01) – nazwa i opis wg WAM/Khaleej Times.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "f6b0aa00-c414-4001-8e9b-7a32aab3e1c8",
+   "set": {
+    "title": "Hatta Festival at Leem Lake",
+    "description": "Family festival by Brand Dubai on the shores of Leem Lake in Hatta, part of #HattaWinter: activities and workshops for all ages, performances on the main stage and nightly light and drone shows."
+   }
+  }
+ ]
+}
