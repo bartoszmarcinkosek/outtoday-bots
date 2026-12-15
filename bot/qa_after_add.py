@@ -219,7 +219,7 @@ for e in {x["id"]: x for x in events}.values():
                 break
     # wydarzenie za granicą (Highlander: Mount Macedon w Australii, Ehmej w Libanie, wpisane jako Ras Al Khaimah – tester 26.11.2026)
     _txt = f"{e['title']} {e.get('venue') or ''}"
-    if re.search(FOREIGN_RE, e.get("venue") or "", re.I) or (re.search(GLOBAL_ORG_RE, e.get("official_url") or "", re.I)
+    if re.search(FOREIGN_RE, f"{e['title']} | {e.get('venue') or ''} | {e.get('area') or ''}", re.I) or (re.search(GLOBAL_ORG_RE, e.get("official_url") or "", re.I)
                                              and not re.search(UAE_RE, f"{_txt} {e.get('description') or ''}", re.I)):
         out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (miejsce za granicą albo globalny organizator bez miejsca w ZEA)")
     # ten sam spektakl rozbity na osobne karty dla każdego terminu („… 29/1”, „… 30/1”; „Peter Pan (9–10 Dec)” i „(11–12 Dec)”)
