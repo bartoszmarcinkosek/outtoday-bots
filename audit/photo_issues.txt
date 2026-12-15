@@ -312,3 +312,15 @@
 2026-12-15 | event | 96c757b8-10d1-4bc7-bcd6-c7a675235f16 | New Year's Eve at JLT Park | got nye-40 | AI: Skyline looks like Hong Kong harbour, not JLT Park in Dubai
 2026-12-15 | event | d1075d48-89c5-4244-9156-5bfa91949f48 | Hatta FC vs United FC | got football-1 | AI: Card starts at 16:50 (daytime), but the photo is clearly a night match under floodlights.
 2026-12-15 | event | ff2b0206-ce36-4198-bb15-3bc5fa40df37 | Kalba FC vs Baniyas FC | got football-1 | AI: Night floodlit match shown for a 16:50 afternoon kickoff.
+2026-12-15 | event | 0d0d660c-6dc2-4356-b897-0b1290924ecd | Trial 3 - Thoroughbred (Open) | got sport-51 | AI: Shows a night football match, not a morning thoroughbred horse race at Jebel Ali.
+2026-12-15 | event | 38fd0cb1-1e3f-48c3-abd4-72cacd8bd2e3 | AWAKEN: BESH. with Rhum G & Benda Haloy | got concert-50 | AI: Daytime beach event starting 13:00 shown with a night concert picture
+2026-12-15 | event | 4654046f-862b-42b5-b99f-01cab30652c4 | Dog Adoption Event at The Petshop Megastore | got community-3 | AI: Shows a café meetup with no dogs, not a dog adoption event.
+2026-12-15 | event | 4eb73d10-1b54-4cd1-bd2f-aa0b932806fd | Trial 4 - Purebred Arabian (Maiden) | got sport-51 | AI: Card is a horse race trial at Jebel Ali Racecourse, not a football match.
+2026-12-15 | event | 8ba8498e-1079-49b6-9499-06a58fbf4996 | Trial 2 - Purebred Arabian (Open) | got sport-51 | AI: Shows football at night; the card is a morning horse racing trial on dirt.
+2026-12-15 | event | 927ed06f-9fe6-4ab0-b112-f97b53961632 | Winter Splash at Dubai Hills | got family-1 | AI: Card is a waterpark with slides and pools; photo shows a kite-flying park scene.
+2026-12-15 | event | 932cf005-aca4-424e-9cee-069d4b76b009 | Dubai World Cup | got sport-1 | AI: Shows a football match, not horse racing at Meydan Racecourse.
+2026-12-15 | event | a5bfef31-f97b-4eae-afef-79bf4cf15d80 | Trial 1 - Thoroughbred (Open) | got sport-4 | AI: Shows a boxing ring, not a thoroughbred horse race at a racecourse.
+2026-12-15 | event | b0cf1e9c-6f48-4ffb-bda9-1a9ee451fb76 | Mafia Game Night | got community-1 | AI: Women-only Mafia night, but the photo shows a man and a different game
+2026-12-15 | event | bbd378ca-a468-412c-a11b-9c1e1e26f7fe | New Year's Eve Mediterranean Set Menu at Pappas Taverna | got nye-4 | AI: A fireworks celebration doesn't match a Mediterranean food set menu at a restaurant.
+2026-12-15 | event | cea8ad54-7cc6-469d-aba1-651070b1d805 | Beyond the Book (Winter Camp Session) | got kids-1 | AI: A soft-play play area doesn't match a library book-making camp.
+2026-12-15 | event | fd2e8e8b-07b3-4132-96d4-2a8a505dbc75 | Hallucito! (Winter Camp Session) | got kids-4 | AI: Soft-play hall is a children's play area, not a library camp session.
