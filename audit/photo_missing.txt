@@ -1,5 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-15 21:22 Dubaj – nadpisywane po każdym przebiegu
-PA|event|0d0d660c-6dc2-4356-b897-0b1290924ecd|Dubai|sport|-|Trial 3 - Thoroughbred (Open)|Jebel Ali Racecourse
-PA|event|4eb73d10-1b54-4cd1-bd2f-aa0b932806fd|Dubai|sport|-|Trial 4 - Purebred Arabian (Maiden)|Jebel Ali Racecourse
-PA|event|8ba8498e-1079-49b6-9499-06a58fbf4996|Dubai|sport|-|Trial 2 - Purebred Arabian (Open)|Jebel Ali Racecourse
-PA|event|a5bfef31-f97b-4eae-afef-79bf4cf15d80|Dubai|sport|-|Trial 1 - Thoroughbred (Open)|Jebel Ali Racecourse
+# Karty bez zdjęcia (ikonka), stan 2026-12-16 01:04 Dubaj – nadpisywane po każdym przebiegu

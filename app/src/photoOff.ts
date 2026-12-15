@@ -302,4 +302,5 @@ export const PHOTO_OFF = new Set<string>([
   'bbd378ca-a468-412c-a11b-9c1e1e26f7fe', // New Year's Eve Mediterranean Set Menu at Pappas Taverna – AI 2026-12-15: A fireworks celebration doesn't match a Mediterranean food set menu at a restaurant. (było nye-4)
   'cea8ad54-7cc6-469d-aba1-651070b1d805', // Beyond the Book (Winter Camp Session) – AI 2026-12-15: A soft-play play area doesn't match a library book-making camp. (było kids-1)
   'fd2e8e8b-07b3-4132-96d4-2a8a505dbc75', // Hallucito! (Winter Camp Session) – AI 2026-12-15: Soft-play hall is a children's play area, not a library camp session. (było kids-4)
+  '0a17fa27-0ee0-483e-9c73-69040dc90401', // New York, New Year Eve Set Menu at Brooklyn Chop House – AI 2026-12-15: Shows a fireworks beach scene, not a restaurant or food setting for a dinner menu. (było nye-4)
 ]);
