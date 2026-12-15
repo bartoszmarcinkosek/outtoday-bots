@@ -15320,8 +15320,8 @@
 "verdict": "OK"
 },
 "c8878f23-05af-48f5-8ccf-ed40194b47f7": {
-"date": "2026-12-14",
-"photo": "brunch-50",
+"date": "2026-12-15",
+"photo": "xmas-73",
 "verdict": "OK"
 },
 "c89675fb-ab4a-46a0-8663-43064a6d6bed": {
@@ -15508,6 +15508,11 @@
 "date": "2026-12-13",
 "photo": "day_pass-1",
 "verdict": "OK"
+},
+"cb218264-f8f0-4c13-aac4-66b96b1725dc": {
+"date": "2026-12-15",
+"photo": "painting-51",
+"verdict": "BAD"
 },
 "cb23a700-966c-4982-af1f-559f301e92d3": {
 "date": "2026-12-13",
@@ -16499,6 +16504,11 @@
 "photo": "choir-1",
 "verdict": "OK"
 },
+"d7e7b2f8-8426-4eba-a412-bd67cfb000c7": {
+"date": "2026-12-15",
+"photo": "workshop-80",
+"verdict": "OK"
+},
 "d8031281-bf45-4036-a0aa-f3b16f4a3da7": {
 "date": "2026-12-13",
 "photo": "xmas-73",
@@ -17292,6 +17302,11 @@
 "e3100c42-d78f-408b-973c-ad760aca68bd": {
 "date": "2026-12-13",
 "photo": "ladies_night-2",
+"verdict": "OK"
+},
+"e318e8c8-fc61-4e37-838e-eb836fa50609": {
+"date": "2026-12-15",
+"photo": "workshop-80",
 "verdict": "OK"
 },
 "e31d3c8d-a061-425f-b77a-b747c47073bf": {

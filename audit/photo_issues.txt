@@ -298,3 +298,4 @@
 2026-12-14 | event | 50a673ca-5696-44e5-879a-105245096aff | NMC Silal Family Farm Run | got sport-4 | AI: Boxing ring at night is not a family farm run in Al Ain morning.
 2026-12-14 | event | 627302d2-b800-4911-a585-041ef97ccb39 | Arab Hope Makers 2027 | got workshop-81 | AI: An art workshop room doesn't match an awards event at the Coca-Cola Arena.
 2026-12-14 | event | 85f8a061-41ec-48b7-ac25-b739c17058dd | Mushrif Park Run 1: 16km/10km/5km/3km | got running-1 | AI: Mushrif Park is inland, but the photo shows sea and a sunset waterfront
+2026-12-15 | event | cb218264-f8f0-4c13-aac4-66b96b1725dc | Experimental Printmaking Lab: Textures and Shapes | got painting-51 | AI: Shows watercolour painting, not the experimental printmaking lab described on the card.

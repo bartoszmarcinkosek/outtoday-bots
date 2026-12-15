@@ -276,4 +276,5 @@ export const PHOTO_OFF = new Set<string>([
   '50a673ca-5696-44e5-879a-105245096aff', // NMC Silal Family Farm Run – AI 2026-12-14: Boxing ring at night is not a family farm run in Al Ain morning. (było sport-4)
   '627302d2-b800-4911-a585-041ef97ccb39', // Arab Hope Makers 2027 – AI 2026-12-14: An art workshop room doesn't match an awards event at the Coca-Cola Arena. (było workshop-81)
   '85f8a061-41ec-48b7-ac25-b739c17058dd', // Mushrif Park Run 1: 16km/10km/5km/3km – AI 2026-12-14: Mushrif Park is inland, but the photo shows sea and a sunset waterfront (było running-1)
+  'cb218264-f8f0-4c13-aac4-66b96b1725dc', // Experimental Printmaking Lab: Textures and Shapes – AI 2026-12-15: Shows watercolour painting, not the experimental printmaking lab described on the card. (było painting-51)
 ]);
