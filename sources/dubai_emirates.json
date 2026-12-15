@@ -1016,6 +1016,29 @@
    "note": "Platforma Rządu Dubaju dla społeczności mieszkańców (sport, kultura, hobby). Dodane 25.11.2026."
   },
   {
+   "id": "uae_pro_league",
+   "name": "UAE Pro League (official fixtures)",
+   "city": "Dubai",
+   "single_venue": false,
+   "urls": [
+    "https://www.uaeproleague.ae/en/fixtures"
+   ],
+   "trusted": true,
+   "note": "Dodane 15.12.2026 (czego brakuje): mecze były tylko z Platinumlist, z opóźnieniem. Miasto brać ze stadionu, nie z tego wpisu."
+  },
+  {
+   "id": "dubai_basketball",
+   "name": "Dubai Basketball (official schedule)",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.dubaibasketball.com/schedule"
+   ],
+   "default_venue": "Coca-Cola Arena, City Walk",
+   "trusted": true,
+   "note": "Dodane 15.12.2026 (czego brakuje): Coca-Cola Arena nie podaje dat meczów EuroLeague. Tylko mecze domowe (Dubai wymieniony pierwszy)."
+  },
+  {
    "id": "jlt_whats_on",
    "name": "JLT (DMCC) what's on",
    "city": "Dubai",

@@ -1,0 +1,172 @@
+{
+ "note": "15.12.2026 (wtorek): pełna kontrola (CHECK) + 30 dni (77 wydarzeń otwartych na stronach organizatorów/biletów). Godziny Al Majaz były o 4 h za wcześnie (dane strony w UTC); Candlelight i House of Bâoli z zakresem dat pokazywały się codziennie – jedna karta = jeden wieczór; Sylwester w Szardży miał złe miejsce (Mleiha). Duplikaty: Roger Sanchez = Sur La Croisette (Bâoli, 31.12); Restaurant Village Festival = RAK Eats (Manar Mall). Nutcracker 5.01: strona biletów pokazuje tylko zakończony termin 12.12 – ukryte.",
+ "reject_event_ids": [
+  "1288f25e-358c-47e2-8399-41689b28d323",
+  "0c0480c5-ae1e-47d0-bd34-415ebf271778"
+ ],
+ "hide_event_ids": [
+  "bd6e90da-7af8-4cd8-91e1-b572f6ff477b"
+ ],
+ "update_event_ids": [
+  {
+   "id": "b3b61c6a-f149-4ce5-bc0a-0b1e42014e36",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "id": "c56fcbae-d3e6-411a-9ff6-e1167a96b7a7",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "id": "69fc3aab-0036-4669-989f-ced50c354339",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "9eaa9360-3d8d-4a2d-b056-0045fc9dd31a",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "price_text": "Sold out"
+   }
+  },
+  {
+   "id": "2b1eadee-a377-4243-862e-8ff673087a38",
+   "set": {
+    "start_time": "19:00",
+    "end_date": "2027-01-02",
+    "description": "Adele's songs played live by a string ensemble in a candlelit hall at Jumeirah Mina Al Salam. A second evening follows on 20 February 2027."
+   }
+  },
+  {
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "id": "c592ee13-cc7e-416a-8369-d0d44a543333",
+   "set": {
+    "start_date": "2026-12-20",
+    "end_date": "2026-12-20",
+    "start_time": "19:00",
+    "price_text": "From AED 360 (sessions at 7pm and 9pm)"
+   }
+  },
+  {
+   "id": "a936a7c2-313e-4474-b1ec-c3230b20f563",
+   "set": {
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-22",
+    "start_time": "19:00",
+    "price_text": "From AED 240",
+    "description": "Songs by Coldplay and Imagine Dragons arranged for strings and played by candlelight at Emirates Palace. A second evening follows on 27 March 2027."
+   }
+  },
+  {
+   "id": "a823527b-7dc7-4a32-90b8-927c0a623a8d",
+   "set": {
+    "title": "House of Bâoli – Festive Edition",
+    "category": "food",
+    "end_date": "2026-12-27",
+    "description": "Bâoli's festive Sunday brunch at J1 Beach, with a sharing-style menu and live entertainment from 2pm."
+   }
+  },
+  {
+   "id": "303a7418-8ea3-47bf-af64-ee4ff14d0ee8",
+   "set": {
+    "title": "Sur La Croisette: New Year's Eve with Roger Sanchez at Bâoli",
+    "official_url": "https://baoli-restaurant.com/roger-sanchez-dj-baoli-dubai.php",
+    "description": "A Cannes-themed New Year's Eve at Bâoli Dubai with dinner from 8pm and fireworks. Roger Sanchez plays from 10pm."
+   }
+  },
+  {
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "set": {
+    "title": "Majid Al Mohandis & Hamad Al Ameri – New Year's Eve at Liwa Village",
+    "end_date": "2026-12-31",
+    "start_time": "21:45",
+    "end_time": "00:30",
+    "price_text": "From AED 195",
+    "description": "New Year's Eve concert in the desert at Liwa Village: Hamad Al Ameri sings from 9.45pm and Majid Al Mohandis from 11pm, with a countdown at midnight. The ticket includes entry to Liwa Village; gates open at 9pm."
+   }
+  },
+  {
+   "id": "fd5c5e00-a5fd-4370-ba4d-cf283d756401",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "1607ae36-2253-49ef-8f94-1cf10f12721c",
+   "set": {
+    "end_time": "03:00"
+   }
+  },
+  {
+   "id": "03401f66-7e2f-4110-8123-a303db1529c1",
+   "set": {
+    "venue": "The Penthouse, FIVE Palm Jumeirah"
+   }
+  },
+  {
+   "id": "735f6a95-d377-4b3d-9a4f-4aa45d0ec32c",
+   "set": {
+    "start_date": "2026-12-20"
+   }
+  },
+  {
+   "id": "95fc3b10-4979-43f2-9fce-d9196186f7bb",
+   "set": {
+    "price_text": "Rider entry from AED 200",
+    "description": "Women riders from across the UAE compete over three classes and a grand prix in this one-day national show jumping event."
+   }
+  },
+  {
+   "id": "223c3602-9b47-4448-af68-10d79ffe8049",
+   "set": {
+    "venue": "Sharjah, Khor Fakkan and Kalba (venues to be announced)",
+    "description": "The 23rd edition of the Sharjah Department of Culture's festival of Arabic poetry, with events in Sharjah, Khor Fakkan and Kalba."
+   }
+  },
+  {
+   "id": "02c64c07-4c73-444d-bd42-32d016ce370b",
+   "set": {
+    "title": "Sharjah New Year's Eve Fireworks",
+    "venue": "Al Majaz Waterfront, Al Heera Beach, Khorfakkan Beach and Kalba Beach",
+    "end_date": "2026-12-31",
+    "start_time": "20:30",
+    "description": "Midnight fireworks at four waterfronts across Sharjah. Before them, from 8.30pm, there are fire and LED shows at Al Heera and Khorfakkan beaches and live violin and saxophone at Al Majaz; Kalba has a flyboard show at 9pm and 10.30pm."
+   }
+  },
+  {
+   "id": "eba12564-03cc-41d0-b0e5-1307313f1f5d",
+   "set": {
+    "end_date": "2026-12-20",
+    "venue": "Khalid Lagoon, Al Majaz Waterfront"
+   }
+  },
+  {
+   "id": "60d5c40c-efa5-4d78-8694-0f6c7683e2e5",
+   "set": {
+    "description": "Prospa headline the last Saturday of the month at Surf Club Dubai, part of the beach club's December line-up of guest DJs."
+   }
+  },
+  {
+   "id": "c8c6006b-eaa9-4954-b891-c4c65478114f",
+   "set": {
+    "end_date": "2026-12-31"
+   }
+  }
+ ]
+}
