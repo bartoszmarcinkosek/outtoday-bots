@@ -86,11 +86,16 @@ def changed(table, cols):
 
 files = [f for f in os.environ.get("FILES", "").split() if f.startswith("manual/") and f.endswith(".json") and os.path.exists(f)]
 ev_ids, dl_ids, pl_ids = set(), set(), set()
+NOFIX = set()  # zatwierdzone ręcznie: błąd tylko wypisujemy
 new_ev, new_dl, new_pl = [], [], []
 for path in files:
     d = json.load(open(path, encoding="utf-8"))
     new_ev += d.get("events", []); new_dl += d.get("deals", []); new_pl += d.get("places", [])
     ev_ids |= {u["id"] for u in d.get("update_event_ids", [])}
+    # 15.12.2026: od 12.12 nowe karty z pliku wchodzą jako pending, a do apki wypuszcza je approve_event_ids – i wtedy kontrola ich
+    # nie widziała („checked 0”). Teraz zatwierdzane też są sprawdzane; FAIL jest wypisany, ale nie cofa (approve = także fałszywy alarm).
+    _ap = {(u if isinstance(u, str) else u["id"]) for u in d.get("approve_event_ids", [])} - ev_ids
+    ev_ids |= _ap; NOFIX |= _ap
     dl_ids |= {u["id"] for u in d.get("update_deal_ids", [])}
     pl_ids |= {u["id"] for u in d.get("update_place_ids", [])}
     rejected = set(d.get("reject_event_ids", [])) | set(d.get("reject_deal_ids", [])) | set(d.get("reject_places", []))
@@ -172,7 +177,7 @@ def out(level, kind, ident, title, msg):  # noqa: F811 – przy FIX zatwierdzona
                 autorej.add(ident)
                 db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident, "status": "pending"}, {"status": "rejected"})
                 print(f"QA|AUTOREJECT|{kind}|{ident}|{title[:60]}|{msg[:80]}")
-    if level == "FAIL" and FIX and ident not in fixed and STATUS.get(ident) == "approved":
+    if level == "FAIL" and FIX and ident not in fixed and ident not in NOFIX and STATUS.get(ident) == "approved":
         fixed.append(ident)
         db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident}, {"status": "pending"})
         print(f"QA|FIXED|{kind}|{ident}|wraca do pending")
