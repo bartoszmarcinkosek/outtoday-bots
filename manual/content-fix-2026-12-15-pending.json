@@ -1,0 +1,153 @@
+{
+ "note": "15.12.2026: ręczny przegląd kart odesłanych przez nocną kontrolę: 18 zdjętych (duplikaty, nie-wydarzenia, poza ZEA), 3 tytuły poprawione. Zostają pending do sprawdzenia: konkursy CSI (Al Forsan), Ski Dubai Winter Camp, Atelier M, Emirates Villages, Roots of the Union wk2, Retro NYE Gala (brak linku), Marina Mall z kontem IG w tytule, 6 bez opisu. Christmas Hampers (produkt); Chowdhry (wyprzedane); Banan Beach NYE (dup 627678d5); Bunker Christmas Brunch (dup 33df6099); Winter Wonderland Ski Dubai (dup 11cc5a3d); Advent Calendar Ski Dubai (dup 11cc5a3d); Karma RAK Christmas (dup e4cb70cf); Qatar Perfumes (targi zakupowe); Far and Away GITANO (dup 723231f9); La Perle Live Show (= miejsce La Perle); Topgolf Yas otwarcie (nie wydarzenie); Cookie & Gingerbread (dup c22e4757); Student Employment Program (nie wydarzenie); Roots Before Petals (dup 11e4ceec); Christmas Staycation JAZ (oferta pobytu); Mount Hotham (Australia); Highlander Kamnik (Słowenia); Christmas Paws & Play (dup ef8dcbd3)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c4b020fb-bcf5-4f16-9db6-6a6ecb7757be",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "581a54df-7bc8-4cd0-8f57-300cf03072e2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5d96cfe8-a5f2-4b0f-be3f-14873b9395a8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1d7a1c7-002d-4651-910a-19b4a73381af",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb7f5181-71ce-40f8-8a07-b2bfa335fb08",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bd7f59fc-0258-4ea6-ad68-e182a3c9a995",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b7c6de9-e3df-4f2b-89ee-70c7dd3d6457",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aeba7009-382b-4201-a372-825e4eb7e36f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b50cdb30-def9-427f-88c3-cfd2c3501498",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e0be98da-357b-4193-beac-ceb554ab6e3a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c655c3e7-cc27-4f96-a157-0f5839a1b9d5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65104849-f916-4ac7-b683-98d0bc016818",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7f43ae32-1640-45ff-adfd-833bf6ffd0a5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c3b39f8-928d-45d8-9ade-dc7a42bcab66",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "63cdb3ae-f03e-4523-b2aa-eab5d7da66a4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45b4b3cd-88dd-4262-aa40-7df68fa148b9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0c3a275e-337f-4f6b-ad4d-acdc4309b204",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1f0ee74-5fc0-4b7e-abe1-0b5c1a805fce",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "92e6631b-6d1b-454a-8e3f-d928e2a56afc",
+   "set": {
+    "title": "A Toast to Midnight – Welcome 2027"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6ca7d29-04bb-428e-a764-a0986196a0aa",
+   "set": {
+    "title": "Swan Lake Reimagined – New Year's Eve at S Bar",
+    "venue": "S Bar, SLS Dubai Hotel & Residences"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eac60ec3-cf26-4773-bd6f-9ec43e179b59",
+   "set": {
+    "title": "Christmas Eve Four-Course Dinner at Waves – Sharkeys"
+   }
+  }
+ ]
+}
