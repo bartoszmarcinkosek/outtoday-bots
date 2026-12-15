@@ -377,8 +377,13 @@ def main() -> int:
                 # tylko z kartą tego samego miejsca – wspólne słowo nazwy miejsca/konta albo link karty do tego konta. Przy >2 kartach – pomijamy.
                 vw = set(R._tokens(" ".join([item.get("venue") or "", src.get("default_venue") or "", src.get("name") or "", u]))) - VENUE_STOP
                 def same_place(e):
-                    if f"instagram.com/{u.lower()}" in (e.get("official_url") or "").lower():
+                    eu = (e.get("official_url") or "").lower()
+                    if f"instagram.com/{u.lower()}" in eu:
                         return True
+                    # 15.12.2026 (nocna kontrola: 43 fałszywe zgłoszenia – @topgolfdubai przy kartach Topgolf w Abu Zabi, hotele z innych miast):
+                    # karta z linkiem do INNEGO konta albo z innego miasta to nie ten lokal.
+                    if "instagram.com/" in eu or (e.get("city") and acc.get("city") and e["city"] != acc["city"]):
+                        return False
                     return bool(vw & (set(R._tokens(e.get("venue") or "")) - VENUE_STOP))
                 same = [e for e in existing if e.get("id") and e.get("status") == "approved" and R.titles_match(e["title"], item["title"]) and same_place(e)]
                 if len(same) > 2:
