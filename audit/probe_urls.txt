@@ -1,5 +1,32 @@
-# 15.12.2026: przegląd przed premierą – czy Chicago się odbywa, data Burj2Burj, odwołany koncert QE2
-Dubai | chicago_pl | https://dubai.platinumlist.net/event-tickets/chicago-musical-event-live-in-dubai
-Dubai | chicago_cca | https://coca-cola-arena.com/theater/1894/chicago-the-musical
-Dubai | burj2burj | https://www.burj2burj.com/half-marathon
-Dubai | qe2 | https://www.theatrebyqe2.com/whats-on
+Dubai | cca_sports | https://coca-cola-arena.com/sports
+Dubai | cca_all | https://coca-cola-arena.com/
+Dubai | jlt | https://jlt.ae/whats-on
+Dubai | jlt_cinema | https://jlt.ae/whats-on/cinema-under-the-stars-2025
+Dubai | proleague | https://www.uaeproleague.ae/en/fixtures
+Dubai | gv_nye | https://www.globalvillage.ae/en/whats-on
+Dubai | glxy | https://thingstodo.ae/event/glxy-cup-ice-hockey-dubai/
+Dubai | kizomba | https://thingstodo.ae/event/dubai-kizomba-fusion/
+Abu Dhabi | prescup | https://thingstodo.ae/event/presidents-cup-showjumping/
+Dubai | zabeel_nye | https://thingstodo.ae/event/under-the-stars-new-years-eve-in-dubai/
+Dubai | aquathlon | https://www.hopasports.com/en/events
+Dubai | premier | https://www.premieronline.com/
+Dubai | chaker | https://www.visitdubai.com/dubai-shopping-festival-2027/mohamed-chaker-registration
+Dubai | bessan | https://www.visitdubai.com/dubai-shopping-festival-2027/bessan-ismail-registration
+Dubai | dsfnights | https://www.visitdubai.com/festivals-and-events/dubai-events-calendar/dsf-nights-dfcm
+Dubai | motb | https://www.visitdubai.com/festivals-and-events/dubai-shopping-festival/motb
+Dubai | nye_marmoom | https://dubai.platinumlist.net/event-tickets/new-year-eve-celebration-premium-bbq-dinner-at-al-marmoom
+Dubai | nye_nh | https://dubai.platinumlist.net/event-tickets/around-the-world-in-one-night-new-years-eve-at-nh-collection-dubai
+Dubai | nye_cielo | https://dubai.platinumlist.net/event-tickets/cielo-beachside-new-years-eve
+Dubai | nye_paradiso | https://dubai.platinumlist.net/event-tickets/a-surreal-new-years-eve-at-paradiso
+Dubai | nye_ronin | https://dubai.platinumlist.net/event-tickets/new-years-eve-at-ronin
+Dubai | nye_bisou | https://dubai.platinumlist.net/event-tickets/bisou-bisou-new-years-eve-edition
+Dubai | nye_kanpai | https://dubai.platinumlist.net/event-tickets/nye-gala-dinner-at-kanpai
+Dubai | labero_xmas | https://dubai.platinumlist.net/event-tickets/christmas-eve-with-joe-labero-illusion-show-at-paramount-hotel-dubai
+Dubai | xmas_aka | https://dubai.platinumlist.net/event-tickets/109947/christmas-day-at-aka-sushi-restaurant-at-mileo-the-palm
+Dubai | xmas_papagalos | https://dubai.platinumlist.net/event-tickets/109942/christmas-day-at-papagalos-restaurant-at-mileo-the-palm
+Dubai | xmaseve_aka | https://dubai.platinumlist.net/event-tickets/110638/christmas-eve-at-aka-sushi-restaurant-at-mileo-the-palm
+Sharjah | khorfakkan_amph | https://khorfakkanamphitheatre.ae/en/events
+Ajman | manama | https://www.wam.ae/en/article/c3p591f-masfout-festival-opens-manama-spring-launches
+Abu Dhabi | adha | https://www.adha.gov.ae/en/events
+Dubai | wtc_dance | https://www.dwtc.com/en/events/
+Abu Dhabi | motn | https://motn.ae/
