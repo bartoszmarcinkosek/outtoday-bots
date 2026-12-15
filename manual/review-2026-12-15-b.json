@@ -1,0 +1,100 @@
+{
+ "note": "15.12 przegląd dzienny, część b (po przebiegu Instagrama): CLAP London zdjęty (Londyn), trzy mecze o 19:00 w Rose & Crown w jednej karcie, godziny koncertów biennale i wieczoru w bibliotece z postów, oferta grudniowa Yas Kartzone + Yas Verse zatwierdzona.",
+ "reject_event_ids": [
+  "a20853ba-ccc1-4eba-b5a2-9b846446d11c",
+  "62a45211-6e42-45a5-8252-7d344803471d",
+  "d75196b4-b241-4a88-99c0-cb5c5512172c"
+ ],
+ "update_event_ids": [
+  {
+   "id": "50819bfe-e28e-4574-b3e2-e84df0f22800",
+   "set": {
+    "title": "Magic Phil at Public Art Abu Dhabi Biennial",
+    "start_time": "18:30",
+    "end_time": "19:00",
+    "description": "A live performance by Magic Phil on the Main Stage at Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "77048ef4-1a3f-4d9d-885e-b7dc99bf2bae",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "20:30",
+    "description": "A live set by DJ Paul K at Performance Point in Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "ecfbcb0c-5339-43d3-adb3-2caec3226c65",
+   "set": {
+    "title": "Las Migas at Public Art Abu Dhabi Biennial",
+    "start_time": "19:30",
+    "end_time": "20:30",
+    "description": "A live concert by Las Migas on the Main Stage at Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "67b1a988-7d02-4865-8aa0-9583c16ff322",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "20:30",
+    "description": "A live concert by Edenojie on the Main Stage at Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "ade7c5d2-e799-450f-af19-d6c4c083f783",
+   "set": {
+    "title": "Autostrad at Public Art Abu Dhabi Biennial",
+    "start_time": "19:30",
+    "end_time": "20:30",
+    "description": "A live concert by Autostrad on the Main Stage at Souq Al Mina, part of the Public Art Abu Dhabi Biennial's public programme."
+   }
+  },
+  {
+   "id": "5e1793c5-7644-45a7-8e8d-9295eb893706",
+   "set": {
+    "title": "Arabic Coffee Seminar and Maqam Al-Dhad Evening",
+    "start_time": "20:00",
+    "description": "An evening for World Arabic Language Day: an interactive seminar with language advisor Salem Ibrahim Alahmad at 8 PM, then the Maqam Al-Dhad performance with singer Jahida Wehbe and musicians at 8:30 PM."
+   }
+  },
+  {
+   "id": "c24bf253-7497-40dd-9ff9-6ffaf71e9fa3",
+   "set": {
+    "description": "The world championship in endurance riding at Butheeb Village in Abu Dhabi, with horses from 56 countries."
+   }
+  },
+  {
+   "id": "3f4b5987-e280-479e-9a93-50770d621f77",
+   "set": {
+    "title": "Premier League screenings: Man City vs Hull, Leeds vs Fulham, Bournemouth vs Coventry",
+    "description": "Three Premier League matches with a 7 PM kick-off, shown at The Rose & Crown in Business Bay with British pub favourites and a matchday atmosphere."
+   }
+  },
+  {
+   "id": "b2a6d2f8-5050-4100-9711-57766a5c0d5b",
+   "set": {
+    "title": "Premier League screening: Liverpool vs Tottenham Hotspur",
+    "description": "Premier League match shown live at The Rose & Crown in Business Bay, with British pub favourites and a matchday atmosphere."
+   }
+  },
+  {
+   "id": "091ae217-0adc-4420-a683-60f3f319b295",
+   "set": {
+    "title": "Premier League screening: Brentford vs Newcastle",
+    "description": "Premier League match shown live at The Rose & Crown in Business Bay, with British pub favourites and a matchday atmosphere."
+   }
+  }
+ ],
+ "approve_deal_ids": [
+  "61c5d5fe-6c9e-46ef-b7af-5c841d62bb06"
+ ],
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "61c5d5fe-6c9e-46ef-b7af-5c841d62bb06",
+   "set": {
+    "valid_until": "2026-12-31"
+   }
+  }
+ ]
+}
