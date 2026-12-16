@@ -1,11 +1,3 @@
-zorah1 | https://www.alzorahbeachresort.com/festive
-zorah2 | https://www.alzorahbeachresort.com/offers
-byblos | https://elitebybloshotel.com/offers-events/
-laugh | https://www.meetup.com/dubai-laughter-club/events/
-palmery | https://www.jumeirah.com/en/stay/dubai/jumeirah-al-naseem/dining/al-naseem-palmery
-palmery2 | https://www.jumeirah.com/en/stay/dubai/jumeirah-al-naseem/exclusive-offers
-mcity | https://www.yasmall.ae/en/entertainment/manchester-city
-waves | https://uae-wavesclub.com/
-waves2 | https://uae-wavesclub.com/about-us/
-vagabond | https://dubai.platinumlist.net/event-tickets/110318/vagabond-presents-notre-dame-at-surf-club-dubai
-retox | https://donatellodubai.com/dining/
+goat | https://www.peakssports.com/races/goat-ultra-trail-race-2027/details
+races | https://www.peakssports.com/races
+home | https://www.peakssports.com/
