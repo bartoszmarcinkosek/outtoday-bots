@@ -1459,3 +1459,11 @@
 2026-12-16 | place | 1607f729-cfd4-4c8f-ae41-d107a51e2faa | Museum of the Future | hours_text | Museum is temporarily closed with reopening only planned for 2027, so it is not a reason to go out now. | open
 2026-12-16 | place | 8a46d8f0-4864-49e1-a706-a21dc9c87b11 | The Dubai Balloon | hours_text | Balloon is temporarily not flying with no reopening date, so it is not a reason to go out now. | open
 2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | official_url | Link prowadzi do McGettigan's Souk Madinat, a karta to Creek Kitchen (Marriott Marquis Dubai Creek) – sprawdzić link i cenę AED 116. | unsure
+2026-12-16 | event | c3943445-c416-4314-b2f8-7a5ab4cfd3ee | Christmas Madness Brunch | start_date | Description says it is the last Saturday of the brunch, but 19 December is not the last Saturday of December 2026; 26 December is. | open
+2026-12-16 | event | 7656dd1d-7b34-4f12-ba93-d043b1b4b98e | Mount Mirbad Extended Event | description | Describes a poster and an illegible post rather than the event itself; reads as an editor's note, not event copy. | open
+2026-12-16 | event | 35a5ff8a-ad7d-48fa-ba81-131c6de1176f | DYC Book Club @JLT | is_free | Set to false, but price_text says free to join on Meetup, with only venue or activity costs possibly applying. | open
+2026-12-16 | event | 58c0ff22-2013-45c6-b6db-7625a0960ca0 | Cielo Christmas Eve Dinner | start_date | Title and description say Christmas Eve, but the start date is 25 December, which is Christmas Day. | open
+2026-12-16 | event | a2199fe9-0f6e-48b8-b31e-85bde08f03d1 | Monday Indoor Basketball | is_free | is_free is false, but price_text says it is free to join on Meetup. | open
+2026-12-16 | event | 546607ec-853e-4843-a93c-64abe61be808 | Rally Social Ride 🚴 No-Drop Group Cycling | title | Title contains an emoji, which is not appropriate for the listing title. | open
+2026-12-16 | event | 546607ec-853e-4843-a93c-64abe61be808 | Rally Social Ride 🚴 No-Drop Group Cycling | venue | Venue reads 'Dubai Dubai, Dubai United Arab Emirates', a duplicated raw address string rather than a venue name. | open
+2026-12-16 | event | f92b8ff6-bc1c-4bc7-be25-70e8d9d9c31d | Rally Social Ride 🚴 No-Drop Group Cycling | end_time | Start and end times give 90 minutes, but the description says the ride lasts about one hour. | open
