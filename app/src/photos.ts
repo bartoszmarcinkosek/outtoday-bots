@@ -1699,6 +1699,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c3943445-c416-4314-b2f8-7a5ab4cfd3ee', ['xmas-114']],  // Christmas Madness Brunch, McGettigan's JLT – świąteczny brunch w pubie; stół z indykiem, piwem i crackerami, bez nocnej gali (kontrola 16.12, 11:07)
   ['041370a1-1774-4896-a109-f6487b7aea85', ['workshop-51']],  // Art Of Perfumery Workshop – warsztat perfum; słoiki, olejki i składniki zapachowe (kontrola 16.12)
   ['219fa3ba-3a18-4090-b456-02d456c003ec', ['darts-1']],  // PDC Dubai Darts Masters – turniej darta w hali (kontrola 16.12)
   ['6353d08d-00ef-4552-a834-a638bc48dd12', ['fitness-1']],  // Fitness Bootcamp, Corniche Family Park – trening grupowy na trawie przy wybrzeżu (kontrola 16.12)
