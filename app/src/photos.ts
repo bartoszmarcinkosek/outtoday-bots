@@ -2111,7 +2111,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['423f893a-426f-45fa-9589-bbc5f3c8be21', ['mangrove-60']],  // Umm Al Quwain Mangrove Beach – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['9f2ddb76-215e-4d83-875e-19ea07130526', ['wetland-60', 'mangrove-60']],  // Al Zorah Nature Reserve – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['9dd7def3-ea5b-45fb-bff9-669289909f3d', ['mangrove-61']],  // Al Zorah Mangrove Kayaking – GPT 4.12 (szare zdjęcia trawy wyłączone)
-  ['d1192884-64d2-485c-bfe0-3dda198924b6', ['wetland-60']],  // Ras Al Khor Wildlife Sanctuary – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['13b64412-c7e8-4e62-8e3c-1ac78bff423a', ['desert_reserve-60']],  // Al Marmoom Desert Conservation Reserve – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['39867cb3-4d3e-4a6a-8c5d-558e320a7f27', ['coastal_park-60']],  // Al Gurm Corniche Park – GPT 4.12 (szare zdjęcia trawy wyłączone)
   ['c3bfa8b6-c61a-4124-88e2-26b2d4c9d5f7', ['mangrove-60', 'mangrove-1']],  // Eastern Mangroves boardwalk – kajaki w namorzynach (4.12 Julka: zdjęcie do zmiany, szara woda)
