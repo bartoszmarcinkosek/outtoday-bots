@@ -18,6 +18,7 @@ export type EventRow = {
   is_free: boolean;
   kid_friendly?: boolean;
   price_min_aed?: number | null;
+  days_of_week?: number[] | null; // 16.12.2026: wydarzenie cotygodniowe – tylko te dni tygodnia (0 = niedziela); puste = codziennie od startu do końca
   pet_friendly?: boolean;
   ladies_only?: boolean;
   official_url?: string | null;
@@ -115,7 +116,7 @@ async function getTable<T>(table: string, order: string, select: string, extra =
   return out;
 }
 
-const EVENT_COLS = 'id,title,description,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,price_min_aed,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,registration_required,url,source_name,source_url,verified_at';
+const EVENT_COLS = 'id,title,description,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,price_min_aed,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,registration_required,url,source_name,source_url,verified_at,days_of_week';
 const PLACE_COLS = 'id,name,description,category,area,city,hours_text,hours,price_text,is_free,kid_friendly,is_indoor,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,url,source_name,verified_at,checked_at';
 const DEAL_COLS = 'id,deal_type,title,details,venue,area,city,days_of_week,start_time,end_time,price_text,valid_until,kid_friendly,pet_friendly,ladies_only,official_url,lat,lng,phone,created_at,updated_at,url,source_name,verified_at';
 

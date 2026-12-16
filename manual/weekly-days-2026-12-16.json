@@ -1,0 +1,114 @@
+{
+ "note": "16.12.2026 (Bartosz: prawdziwa naprawa wydarzeń cotygodniowych): dni tygodnia (0 = niedziela) dla kart, których opis albo strona organizatora podaje stały dzień. Apka pokazuje je tylko w te dni.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0686576c-ad94-493b-b26a-2e34cdcd3e04",
+   "set": {
+    "days_of_week": [
+     4
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "877d7b78-b10e-4bd4-9f43-201b1639b8bd",
+   "set": {
+    "days_of_week": [
+     4,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "73341530-bcb8-4297-998d-fc1540b9aeca",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "049b65cf-92a8-4ff8-848d-63adfee590c2",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "2efcf006-69c2-4040-b72d-510271a2a208",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "906da0c4-6e8c-4d63-b36d-0a20d51808a3",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "5430c46d-786b-4640-831b-99d6be625050",
+   "set": {
+    "days_of_week": [
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c80173d-73f8-4d31-87e6-1b3c6f623b0b",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "45d68cac-4f67-4604-9a99-92dd549b6c38",
+   "set": {
+    "days_of_week": [
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "b154db25-adae-476f-82b0-c55d499b08fb",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  }
+ ]
+}

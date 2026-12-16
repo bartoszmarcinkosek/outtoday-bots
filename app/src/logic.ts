@@ -177,7 +177,9 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
   const today = todayIso(now);
   const out: Item[] = [];
 
-  for (const e of data.events) {
+  for (const e0 of data.events) {
+    const e = weeklyNext(e0, now);
+    if (!e) continue;
     // Dzielnica: adres → pinezka → nazwa źródła (np. "WH 3" u źródła "Alserkal Avenue") → „Other areas”.
     const { city: itemCity, zone } = placeFor(e.city, geoOf(e), [e.venue, e.area], [e.source_name]);
     const price = e.is_free ? 0 : e.price_min_aed ?? parsePrice(e.price_text);
@@ -274,6 +276,27 @@ export function dealEndedToday(d: DealRow, now: Date = new Date()): boolean {
 }
 // Czy na dziś to już koniec: jednodniowy event po godzinie końca (albo 3 h po starcie, gdy końca nie ma),
 // a także wielodniowy (wystawa, festiwal) po dzisiejszej godzinie zamknięcia.
+// 16.12.2026 (Bartosz: prawdziwa naprawa zamiast przesuwania daty): wydarzenie cotygodniowe (days_of_week, 0 = niedziela)
+// pokazujemy jako jednodniowe w najbliższym pasującym dniu – nie codziennie między datą startu i końca.
+export function weeklyNext(e: EventRow, now: Date = new Date()): EventRow | null {
+  const days = e.days_of_week ?? [];
+  if (!days.length) return e;
+  const today = todayIso(now);
+  const last = e.end_date ?? e.start_date;
+  let d = e.start_date > today ? e.start_date : today;
+  for (let k = 0; k < 8; k++) {
+    if (d > last) return null;
+    if (days.includes(new Date(`${d}T12:00:00Z`).getUTCDay())) {
+      const one = { ...e, start_date: d, end_date: d };
+      if (!(d === today && eventOverToday(one, now))) return one;
+    }
+    const x = new Date(`${d}T12:00:00Z`);
+    x.setUTCDate(x.getUTCDate() + 1);
+    d = x.toISOString().slice(0, 10);
+  }
+  return null;
+}
+
 export function eventOverToday(e: EventRow, now: Date = new Date()): boolean {
   const today = todayIso(now);
   const end = e.end_date ?? e.start_date;
