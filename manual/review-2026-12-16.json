@@ -1,0 +1,269 @@
+{
+ "note": "16.12 przegląd dzienny: godziny seansów Cinema Akil i dwóch wydarzeń w Coca-Cola Arena wg strony areny (nocny bot je nadpisał), zdjęte zapisy/mecze amatorskie/spotkania bez miejsca, Winterland w Al Qana scalony w jedną kartę, Underground Pub wg strony hotelu, pinezki.",
+ "reject_event_ids": [
+  "4a511ce6-fff8-4ab4-97cc-156e67d4d706",
+  "6118d942-d99a-4c6d-aafa-99f3589d01b6",
+  "599d77ab-e1dc-4e6f-9ae8-30f50ec3136a",
+  "17ab190d-4b80-4f37-b913-eb3043fa86e6",
+  "0033f063-52da-4477-9805-7b0e0b808c9f",
+  "9afa5722-22bb-4ee2-ad31-2bdfda3aa880",
+  "9b26b957-bb74-4eb1-b4cc-6c97d2f0c74e",
+  "a2e4b2e0-6e6f-4ca9-9347-0a3ca8358e5c",
+  "c4805ab4-8490-4129-8194-e574442c0c13",
+  "80cbe86e-766a-41b0-8edc-8d46059e8ba3",
+  "b729d79b-c536-4451-8c4f-e6d7a36ea381",
+  "e5730668-1914-4031-8241-0e0269ccaa25",
+  "acca0fb3-607f-4f9e-9864-b8c54e84d88b",
+  "c8cfa569-00ff-4a54-93ec-be1aa3ee8b20"
+ ],
+ "reject_deal_ids": [
+  "3099ec03-b92a-4eae-b5c6-9292ba445828",
+  "b742baae-e6f9-47d3-b63e-879b9ef46e97",
+  "5cdf46da-66b6-402c-bf46-d4a8b341bf64"
+ ],
+ "update_event_ids": [
+  {
+   "id": "b3b61c6a-f149-4ce5-bc0a-0b1e42014e36",
+   "set": {
+    "start_time": "19:30",
+    "price_text": "From AED 15",
+    "price_min_aed": 15
+   }
+  },
+  {
+   "id": "c56fcbae-d3e6-411a-9ff6-e1167a96b7a7",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "id": "a84a9935-83c7-4db5-946f-d0124fb5dcae",
+   "set": {
+    "start_time": "21:15",
+    "venue": "25hours Hotel, Cinema Akil"
+   }
+  },
+  {
+   "id": "c5b81fcd-3cca-4966-b97d-2270170a70ae",
+   "set": {
+    "start_time": "19:00",
+    "venue": "25hours Hotel, Cinema Akil"
+   }
+  },
+  {
+   "id": "f9e5e0b6-eb1b-4db5-aad6-780c56742ff1",
+   "set": {
+    "start_time": "19:00",
+    "venue": "25hours Hotel, Cinema Akil"
+   }
+  },
+  {
+   "id": "7f2c9d1f-8c1f-42e8-a4a2-a875c6782fff",
+   "set": {
+    "start_time": "20:00",
+    "venue": "25hours Hotel, Cinema Akil"
+   }
+  },
+  {
+   "id": "859ca3e7-8bb2-46b4-a7c4-e2504d58d33e",
+   "set": {
+    "title": "Winterland at Al Qana",
+    "description": "Al Qana's Winterland season on the waterfront, with a snow zone, balloon bending, face painting and interactive games for children, running daily through the last days of December."
+   }
+  },
+  {
+   "id": "05a670c0-49b3-4c20-b04a-19a262d594a5",
+   "set": {
+    "venue": "Al Hamriyah Heritage Village",
+    "start_time": "16:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "id": "c3943445-c416-4314-b2f8-7a5ab4cfd3ee",
+   "set": {
+    "venue": "McGettigan's JLT",
+    "start_date": "2026-12-19",
+    "end_date": null,
+    "description": "The last Saturday of McGettigan's JLT Christmas Madness Brunch: four hours of festive food, free-flowing drinks and live music."
+   }
+  },
+  {
+   "id": "35a5ff8a-ad7d-48fa-ba81-131c6de1176f",
+   "set": {
+    "venue": "Common Grounds, Almas Tower, JLT",
+    "end_time": "16:00",
+    "description": "A weekly book club in a JLT café: an hour of quiet reading with any book you like, then a group discussion where everyone shares what they took from theirs."
+   }
+  },
+  {
+   "id": "81087e6e-2b81-42e1-a0d4-07f62253a6cc",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "end_time": "21:30",
+    "description": "An open-air dance showcase by Universal Dance & Music Arts at The Park Market in Umm Al Emarat Park, with performances, dance battles and prize giveaways. Everyone can watch or join in."
+   }
+  },
+  {
+   "id": "3a8e460c-58cf-45b7-b036-56afa3d2d95d",
+   "set": {
+    "end_time": "19:00",
+    "description": "Intermediate salsa class for levels 2 and 3 with partner-work combinations, musicality and body movement, run by Salsa Vibez Abu Dhabi. Booking is required."
+   }
+  },
+  {
+   "id": "23f21ca4-c0f2-4479-a633-9d3830b59ccc",
+   "set": {
+    "end_time": "19:00",
+    "description": "A weekly afrobeats dance class for women, a lively workout built on African-inspired moves. The first class is a free try-out; pre-registration is required."
+   }
+  },
+  {
+   "id": "123214a8-8d85-46f0-a65b-32aa75964a5f",
+   "set": {
+    "end_time": "22:00",
+    "description": "A weekly indoor badminton session on Reem Island with the Abu Dhabi Badminton Group. Players confirm their spot with the organiser in advance."
+   }
+  },
+  {
+   "id": "a2199fe9-0f6e-48b8-b31e-85bde08f03d1",
+   "set": {
+    "end_time": "21:30",
+    "description": "Weekly indoor basketball games on Reem Island with the Abu Dhabi Basketball Group. Players confirm their spot with the organiser in advance."
+   }
+  },
+  {
+   "id": "e2ded422-1635-4191-a08b-7a65ad50f258",
+   "set": {
+    "description": "Surf Club Dubai's weekly Friday night of R&B, hip-hop and Afrobeats on West Beach, Palm Jumeirah, with a different line-up of DJs each week."
+   }
+  },
+  {
+   "id": "f25e9c83-9402-4457-b851-e9277948e8e6",
+   "set": {
+    "title": "Arabic book club: In Praise of Shadows by Junichiro Tanizaki",
+    "venue": "Café Bateel, Dubai Marina"
+   }
+  },
+  {
+   "id": "11fd37a8-a629-4966-8721-a7c896a20795",
+   "set": {
+    "title": "Arabic book club: Slowness by Milan Kundera",
+    "venue": "Café Bateel, Dubai Marina"
+   }
+  },
+  {
+   "id": "9aacb98e-1857-4841-9f8d-164a24b5ace4",
+   "set": {
+    "venue": "Cargo (Pier 7, Dubai Marina)"
+   }
+  },
+  {
+   "id": "8a9c1119-481d-4bac-8c50-9be5f3916e2d",
+   "set": {
+    "venue": "Cargo (Pier 7, Dubai Marina)"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "ad662f50-ccbc-4caa-8c1a-d8083a53e6f6",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "id": "cd37fb41-603e-4d60-859f-f2356adceb95",
+   "set": {
+    "title": "Happy Hour at The Underground Pub",
+    "venue": "The Underground Pub, Habtoor Grand Resort, JBR",
+    "official_url": "https://www.habtoorgranddining.com/restaurant/hotels/hotel-information/travel/dxbhg/theundergroundpub",
+    "details": "Daily happy hour from noon to 8 pm at the British-style pub in Habtoor Grand Resort, JBR."
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a84a9935-83c7-4db5-946f-d0124fb5dcae",
+   "set": {
+    "lat": 25.219484,
+    "lng": 55.283981
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5b81fcd-3cca-4966-b97d-2270170a70ae",
+   "set": {
+    "lat": 25.219484,
+    "lng": 55.283981
+   }
+  },
+  {
+   "table": "events",
+   "id": "f9e5e0b6-eb1b-4db5-aad6-780c56742ff1",
+   "set": {
+    "lat": 25.219484,
+    "lng": 55.283981
+   }
+  },
+  {
+   "table": "events",
+   "id": "7f2c9d1f-8c1f-42e8-a4a2-a875c6782fff",
+   "set": {
+    "lat": 25.219484,
+    "lng": 55.283981
+   }
+  },
+  {
+   "table": "events",
+   "id": "05a670c0-49b3-4c20-b04a-19a262d594a5",
+   "set": {
+    "lat": 25.473611,
+    "lng": 55.518046
+   }
+  },
+  {
+   "table": "events",
+   "id": "c3943445-c416-4314-b2f8-7a5ab4cfd3ee",
+   "set": {
+    "lat": 25.06757,
+    "lng": 55.14211
+   }
+  },
+  {
+   "table": "events",
+   "id": "edb4e4cd-853b-4496-8338-3dc499e62bca",
+   "set": {
+    "lat": 24.821423,
+    "lng": 55.24162
+   }
+  }
+ ],
+ "events": [
+  {
+   "title": "Boxing Day Roast at The Underground Pub",
+   "category": "food",
+   "start_date": "2026-12-26",
+   "start_time": "13:00",
+   "end_time": "18:00",
+   "venue": "The Underground Pub, Habtoor Grand Resort, JBR",
+   "city": "Dubai",
+   "description": "An English roast set menu with house beverages and live entertainment on Boxing Day afternoon at the hotel's British-style pub. Book at least 48 hours ahead.",
+   "price_text": "AED 250 per person with house beverages; AED 100 per child (6–12)",
+   "is_free": false,
+   "official_url": "https://www.habtoorgranddining.com/restaurant/hotels/hotel-information/travel/dxbhg/festive",
+   "status": "approved",
+   "source_name": "Habtoor Grand Resort"
+  }
+ ]
+}

@@ -333,3 +333,18 @@ PRICE_MISMATCH eeb048d3-154b-4b2a-aeb4-938c7821ca10  # 15.12: AED 35 goście, AE
 PRICE_SAYS_FREE 122d9553-c13f-43ce-8697-41cc4696bc48  # 15.12: standardowy tekst Meetup
 PRICE_SAYS_FREE 13e770ad-cf4d-49b5-942b-c55427b9981e  # 15.12: standardowy tekst Meetup
 PRICE_SAYS_FREE 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726  # 15.12: standardowy tekst Meetup
+CAME_BACK 554aa809-f029-478b-95c1-8093a6376a9d  # 16.12: przeniesione z wydarzeń do ofert; odrzucony był duplikatem
+CAME_BACK 038c9a09-4594-4536-b4db-d5a4dc5f8854  # 16.12: karta z oficjalną stroną FIVE; odrzucony był duplikatem
+CAME_BACK 303a7418-8ea3-47bf-af64-ee4ff14d0ee8  # 16.12: karta z linkiem Bâoli; odrzucony był duplikatem
+CAME_BACK 3f4b5987-e280-479e-9a93-50770d621f77  # 16.12: trzy mecze w jednej karcie; odrzucony był duplikatem
+CAME_BACK 520f5d02-09a4-42fc-8ffc-75ab799dd181  # 16.12: jedna karta na 14.03; odrzucony był starszą kopią
+CAME_BACK 627678d5-8a6c-4425-9391-7fc43f811279  # 16.12: odrzucony był duplikatem tej karty
+CAME_BACK 723231f9-6b68-493d-be0b-9de52ddc11af  # 16.12: jedyna karta sylwestra w Gitano; odrzucony był duplikatem
+CAME_BACK 8a9c1119-481d-4bac-8c50-9be5f3916e2d  # 16.12: jedyny brunch 25.12 w Cargo; odrzucony był starszą kopią
+CAME_BACK 950ee700-58d7-4909-953d-93630c5a0cb3  # 16.12: nowsza karta z godziną i ceną; odrzucony był starszą kopią
+CAME_BACK 9aacb98e-1857-4841-9f8d-164a24b5ace4  # 16.12: kolacja, nie brunch – osobne wydarzenie
+CAME_BACK e4cb70cf-047b-4d38-9d50-aee7faeae556  # 16.12: odrzucony był duplikatem tej karty
+CAME_BACK fd5c5e00-a5fd-4370-ba4d-cf283d756401  # 16.12: odrzucony był duplikatem (kontrola 16.12)
+DATE_MISMATCH 2b1eadee-a377-4243-862e-8ff673087a38  # 16.12: drugi termin 20.02 podany w opisie
+DATE_MISMATCH a936a7c2-313e-4474-b1ec-c3230b20f563  # 16.12: drugi termin 27.03 potwierdzony na Fever
+DATE_MISMATCH 3bf86a8c-bbfd-492b-81cc-1eead6fa1d74  # 16.12: „4 to 6 years” to wiek, nie data
