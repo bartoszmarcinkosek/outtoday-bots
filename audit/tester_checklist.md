@@ -1,5 +1,6 @@
 # Lista kontrolna nocnego testera kart (rośnie z każdym nowym rodzajem błędu)
 Format: data | rodzaj błędu | przykład | jak naprawione (reguła / plik)
+TEMPO (decyzja Bartosza 16.12.2026): zostaje 280 kart na noc, pełny cykl ok. 10 dni przy ok. 2900 kartach (zamiast 7 dni). Nie proponować ponownie zwiększenia, dopóki cykl nie przekroczy 14 dni.
 
 2026-11-26 | Free pokazuje płatne: Meetup („Free” = darmowy zapis) | Heels & Chair, padel, badminton | bot/run.py: Meetup nigdy is_free; price_min_aed czyszczone
 2026-11-26 | Free pokazuje płatne: spektakl w galerii z wolnym wstępem | The Game's Afoot (The Junction, Alserkal) | bot/run.py free_entry_applies tylko wystawy
