@@ -1,0 +1,103 @@
+{
+ "note": "Luki z kontroli pokrycia 16.12 (środowe zadanie). Każda oferta potwierdzona na stronie hotelu 16.12.2026.",
+ "deals": [
+  {
+   "title": "Happy Hour at Paco's",
+   "deal_type": "happy_hour",
+   "venue": "Paco's, Radisson Blu Hotel & Resort, Al Ain",
+   "city": "Al Ain",
+   "official_url": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-al-ain/dining/pacos",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "15:00",
+   "end_time": "23:00",
+   "price_text": "Drinks from AED 25",
+   "details": "Discounted drinks at the Mexican bar every day from opening until 11 pm. Doors open at 3 pm Sunday to Wednesday and at 1 pm Thursday to Saturday.",
+   "source_name": "radissonhotels.com",
+   "status": "approved"
+  },
+  {
+   "title": "Little Pizzaioli: Family Pizza Masterclass",
+   "deal_type": "dinner",
+   "venue": "Gioia, Fairmont Ajman",
+   "area": "Al Nakhil",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/LITTLE-PIZZAIOLI.html",
+   "days_of_week": [
+    5
+   ],
+   "start_time": "17:00",
+   "end_time": "20:00",
+   "price_text": "AED 180 per adult · AED 120 per child",
+   "details": "Hands-on pizza making with Gioia's chefs every Friday. Ingredients and tools are included, and children get a chef's hat, an apron and a certificate. Book in advance.",
+   "kid_friendly": true,
+   "source_name": "fairmont.com",
+   "status": "approved"
+  },
+  {
+   "title": "Romantic Dinner at the Beach",
+   "deal_type": "dinner",
+   "venue": "Beach, Fairmont Ajman",
+   "area": "Al Nakhil",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/Romantic-Dinner-at-the-Beach.html",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "Packages: AED 1,500 with wine · AED 1,800 with sparkling wine · AED 2,500 with Champagne",
+   "details": "Private table set up on the beach with a four-course menu from Gioia or Kiyi and a bottle of wine, sparkling wine or Champagne, depending on the package. Book in advance.",
+   "source_name": "fairmont.com",
+   "status": "approved"
+  },
+  {
+   "title": "Festive Afternoon Tea at Anantara Mina",
+   "deal_type": "lunch",
+   "venue": "Lobby Lounge, Anantara Mina Ras Al Khaimah Resort",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/festive-celebrations/festive-afternoon-tea",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "14:30",
+   "end_time": "18:30",
+   "price_text": "AED 440 for two · AED 550 for two with a glass of Prosecco",
+   "details": "Holiday-themed sweet and savoury treats with tea or coffee, served in the Lobby Lounge until 25 December. Book in advance.",
+   "valid_until": "2026-12-25",
+   "source_name": "anantara.com",
+   "status": "approved"
+  },
+  {
+   "title": "Wine and Dine at Bar Muda",
+   "deal_type": "happy_hour",
+   "venue": "Bar Muda, Fujairah Rotana Resort & Spa",
+   "area": "Al Aqah",
+   "city": "Fujairah",
+   "official_url": "https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/fujairah/fujairahrotanaresortandspa/diningout/barmuda",
+   "price_text": "Free cheese platter with any wine bottle above AED 170",
+   "details": "Order a bottle of wine priced above AED 170 and the bar adds a house cheese platter at no extra cost.",
+   "valid_until": "2026-12-31",
+   "source_name": "rotana.com",
+   "status": "approved"
+  }
+ ]
+}
