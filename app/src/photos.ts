@@ -2669,6 +2669,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0fc54a16-6261-409b-b3de-25b1bced7d19', ['bowling-1']],  // Sunday Bowling and Happy Hour (Brass Monkey) – kule przy torze do kręgli (Unsplash)
   ['122d9553-c13f-43ce-8697-41cc4696bc48', ['running-50']],  // Speed Interval Session (Zabeel Park, 19:30) – wieczorny bieg w mieście; po poprawce miasta na Dubaj karta została bez zdjęcia
   ['c72326a7-0d21-493e-8490-75f593fe5480', ['fitness-2']],  // HYBRDX (Kite Beach) – trening siłowy na plaży nad morzem zamiast ringu bokserskiego
+  ['52675d70-c8e0-4f87-bdc2-58768e006367', ['sport-4']],  // ACBJJ 24 – zawody w hali, a dostawały basen Hamdan Sports Complex (tester A 17.12)
+  ['864bd08c-59be-40bf-ae91-e9e47e21e2a7', ['jazz-1']],  // A Musical Christmas Eve (JazzBar) – zespół na żywo, a dostawał scenę teatru (tester A 17.12)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [

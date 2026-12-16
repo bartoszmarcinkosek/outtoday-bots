@@ -1,0 +1,200 @@
+{
+ "note": "Tester A 17.12.2026: 140 kart (nowe z 2 dni + wydarzenia na 7 dni). Odrzucone: drugie karty z tej samej strony Meetup (joga Sunset Beach, vision board, Rally Social Ride, Dance at the Park); bezimienne karty ze strony Theatre by QE2 (= A Christmas Carol i ABBA Reunion 27.12) i druga karta panto; pojedyncze seanse This Could Be Anywhere (program w karcie festiwalu); LEGO Make & Take tylko dla posiadaczy rocznych karnetów; pojedynczy bieg Ertijaal Dubai Dash (= Festive Friday w Meydan); RAK Night Market (Period 2) (= karta 8–10.01); Galette des Rois (ciasto); 90s Show 18.12 (wyprzedane na Platinumlist); Voice of Love (= karta sylwestra w Liwa Village). Ceny: Q-Tickets „Admission: 5+” to wiek, nie cena.",
+ "update_event_ids": [
+  {
+   "id": "041370a1-1774-4896-a109-f6487b7aea85",
+   "set": {
+    "price_text": "AED 367.50, all materials included"
+   }
+  },
+  {
+   "id": "09e4dd79-939f-4802-a9e6-7b0578de47aa",
+   "set": {
+    "title": "MBZUAI Global AI Leadership Program",
+    "venue": "Mohamed bin Zayed University of Artificial Intelligence, Masdar City",
+    "category": "classes"
+   }
+  },
+  {
+   "id": "123214a8-8d85-46f0-a65b-32aa75964a5f",
+   "set": {
+    "venue": "Nord Anglia International School, Al Reem Island"
+   }
+  },
+  {
+   "id": "a2199fe9-0f6e-48b8-b31e-85bde08f03d1",
+   "set": {
+    "venue": "Nord Anglia International School, Al Reem Island"
+   }
+  },
+  {
+   "id": "2292c3fb-db9f-4dc7-a64f-1d196f5480bf",
+   "set": {
+    "venue": "The Petshop Megastore",
+    "title": "Puppy Adoption: Meet Parker at The Petshop Megastore",
+    "description": "Stray Dogs Center brings Parker, a playful 2.5-month-old puppy, to The Petshop Megastore to meet people who could adopt or foster him. If you can't come, you can apply online with the shelter."
+   }
+  },
+  {
+   "id": "259294fd-b169-42ed-b747-973ceb66d609",
+   "set": {
+    "start_time": "21:00",
+    "venue": "25hours Hotel Dubai One Central (Cinema Akil screening)",
+    "description": "The classic Christmas comedy Home Alone, screened by Cinema Akil at 25hours Hotel at 9 PM. Tickets are sold on the Cinema Akil website."
+   }
+  },
+  {
+   "id": "f9e5e0b6-eb1b-4db5-aad6-780c56742ff1",
+   "set": {
+    "venue": "25hours Hotel Dubai One Central (Cinema Akil screening)"
+   }
+  },
+  {
+   "id": "7f2c9d1f-8c1f-42e8-a4a2-a875c6782fff",
+   "set": {
+    "venue": "25hours Hotel Dubai One Central (Cinema Akil screening)"
+   }
+  },
+  {
+   "id": "2b160a56-1f9f-4104-a402-fce5fb5220e9",
+   "set": {
+    "venue": "Shang Palace, Shangri-La Abu Dhabi"
+   }
+  },
+  {
+   "id": "44776a8f-2e37-4bb1-a1d8-b1af8de2a11e",
+   "set": {
+    "title": "Festive Season at Umm Al Emarat Park – 18 December",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-18",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "kid_friendly": true,
+    "description": "The first festive evening at Umm Al Emarat Park and its Park Market: creative workshops, Christmas carols, dancing with Santa and activities for the whole family, from 4 PM to 10 PM. Also on 19 and 25 December."
+   }
+  },
+  {
+   "id": "9120cf60-c580-443e-8ec8-7fa2aaec6be6",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "id": "8c4c2bf0-12fb-47aa-bc84-528a166fca8c",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "id": "52675d70-c8e0-4f87-bdc2-58768e006367",
+   "set": {
+    "description": "Jiu-jitsu fighters compete in the ACBJJ 24 championship at Hamdan Sports Complex in Dubai. Tickets are on sale for spectators."
+   }
+  },
+  {
+   "id": "7656dd1d-7b34-4f12-ba93-d043b1b4b98e",
+   "set": {
+    "title": "Mount Mirbad – Winter Pop-Up Market at Erth",
+    "venue": "Erth Abu Dhabi",
+    "category": "market",
+    "description": "Mirbad's ski-themed winter pop-up at Erth Abu Dhabi, with local brands and snacks among snowy-mountain sets. Extended by popular demand, 17 December is the last day."
+   }
+  },
+  {
+   "id": "72095547-fac4-4278-84cf-a4f9b347a872",
+   "set": {
+    "title": "BŌTA Boxing Day by the Pool",
+    "venue": "BŌTA Café, Emirates Golf Club",
+    "price_text": "AED 169 (members AED 99)"
+   }
+  },
+  {
+   "id": "839c070d-c0cc-43ac-b834-e6e2f91a542c",
+   "set": {
+    "title": "Bohemia Presents: Dimitri Vegas",
+    "venue": "Bohemia Beach Club, FIVE Palm Jumeirah",
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "id": "93a704d1-b9c5-4a92-8536-ddd87a3e1f1d",
+   "set": {
+    "title": "New Year's Eve Dinner at Majdolin"
+   }
+  },
+  {
+   "id": "995b0bbe-2d7d-43fa-b27f-d8cf9d2836df",
+   "set": {
+    "description": "Learn to make a bracelet with talli, the traditional Emirati braiding craft, at the Workshop Space in Souq Al Mina. The workshop runs on two days."
+   }
+  },
+  {
+   "id": "a5075f83-6e1c-40db-b5e3-c731e5f626cd",
+   "set": {
+    "venue": "Khorfakkan Amphitheatre outdoor plaza"
+   }
+  },
+  {
+   "id": "abcacfac-c03b-4536-8a21-b773adc5d41e",
+   "set": {
+    "venue": "Cinema Akil, Alserkal Avenue",
+    "description": "Three days of films on land, memory and the climate, by Ishara Art Foundation with Cinema Akil. Friday 18 December has a screening and talk with directors Rahul Aijaz and Premjish Achari at 9:45 PM. Saturday 19 December: All That Perishes at the Edge of Land (5:30 PM), We Began by Measuring Distance (6 PM), Ojhal: Cloaked in Red Dust (6:30 PM), a talk with directors Hira Nabi and Sharbendu De (7 PM) and Indus Echoes (8 PM). Tickets on the Cinema Akil website."
+   }
+  },
+  {
+   "id": "17028a27-0656-4317-a5db-4a0706a1cb67",
+   "set": {
+    "price_text": null,
+    "description": "Mentalist Anandhu presents an interactive live show blending storytelling, psychology and audience participation. He reveals secrets and predicts crowd choices in a mind-reading journey. Ages 5 and over; doors open at 3 PM.",
+    "price_min_aed": null
+   }
+  },
+  {
+   "id": "e5ed1c46-ee2e-474e-947f-aa34c2fb16f7",
+   "set": {
+    "title": "MOC27 – Motor, Outdoor & Camping Festival",
+    "price_text": "From AED 50",
+    "description": "A four-day motor, outdoor and camping festival at The Sevens Stadium in Dubai: vehicles and camping gear to explore and buy, outdoor skills to learn and motorsport to watch."
+   }
+  },
+  {
+   "id": "2163e35b-a470-412f-af52-b67302c545f6",
+   "set": {
+    "title": "A Christmas Carol (family panto)",
+    "kid_friendly": true,
+    "price_text": "From AED 79",
+    "start_time": "11:00",
+    "description": "h2 Productions' funny family panto of Charles Dickens's A Christmas Carol aboard the QE2: Bob Cratchit leads a tour of Victorian London as Scrooge meets the ghosts of Christmas Past, Present and Yet to Come. Shows at 11 AM and 3 PM, with a 7 PM show on 26 December; pick your date on the ticket page. Ages 3+."
+   }
+  },
+  {
+   "id": "485b0467-19c2-45b7-8357-475a4624d27a",
+   "set": {
+    "is_free": false
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "19b930f7-2826-421e-84c2-230d0d4c5c20",
+  "7146d164-98d7-48d7-be1a-84aed8ee9ab9",
+  "546607ec-853e-4843-a93c-64abe61be808",
+  "da9c9103-5de9-43ed-87f7-02dace96cd6e",
+  "a9cb3341-a63a-4b7d-8318-0340b34dc047",
+  "4f918070-4f56-407a-bcce-9a3012da4930",
+  "33bbeb33-1f42-42eb-9990-77a2267c5717",
+  "218065e6-700f-4813-bfc1-2b3057aa6926",
+  "9b4a2c26-e399-4b11-9134-747a15085210",
+  "bafe8364-153b-4527-88f5-59504e66bfe0",
+  "e1fecbc8-e89f-49de-b8ca-24c7412fc85d",
+  "eec6ce62-9294-410f-8ec4-4e12fc9adefd",
+  "dbb502bf-00c6-43fb-9ea5-917579a96970",
+  "e60ac86c-7822-4296-9f65-e5470b9b0d24",
+  "eb87d426-4981-4f76-a58c-c94e660cce59",
+  "fbdfa755-2d44-4399-b4fc-7baefba1a415",
+  "9bc841dc-87f5-46f5-954b-ce5d1a586216",
+  "76693f08-3eef-4731-9207-9577dbcbb7ec",
+  "b2f1fedb-1efa-4dd1-b7cc-aaefd3d60b63"
+ ]
+}

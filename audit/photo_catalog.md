@@ -949,3 +949,27 @@ ladies_night-90 | (zdalne) kobieta z krótkimi włosami pije żółty koktajl pr
 ladies_night-91 | (zdalne, wyłączone 16.12) czarno-białe: kobieta z martini, odkryte ramiona
 ladies_night-94 | (zdalne) koktajle na ciemnym barze, sylwetka kobiety
 ladies_night-95 | (zdalne) kobiety wznoszą toast kolorowymi koktajlami przy stole
+breakfast-82 | hotelowy bufet śniadaniowy w dzień: pieczywo, owoce, kucharz, wysokie okna, wieżowce w oddali
+brunch-53 | azjatycki stół: dim sum w bambusie, sushi, makaron, pałeczki
+exhibition-52 | immersyjna wystawa sztuki cyfrowej: kolorowe projekcje kwiatów na ścianach i podłodze, sylwetki
+facepaint-40 | stoisko malowania twarzy w parku w dzień: farby, pędzle, wzory motyla i tygrysa
+japanese_lunch-70 | znajomi przy stole z sushi i koktajlami na tarasie w dzień (mężczyzna i kobiety – nie dla pań)
+kids_heritage-70 | dzieci przy stole na warsztatach w wiosce dziedzictwa, gliniana wieża fortu w tle
+lm_jazeera_hamra-2 | prawdziwe zdjęcie: stary dom z wieżą wiatrową w Al Jazeera Al Hamra, dzień
+lm_p_al_ain_zoo-1 | żyrafa na wybiegu pod skalistą górą (Al Ain Zoo)
+lm_p_al_hamra_golf-1 | pole golfowe Al Hamra nad laguną, domy w tle
+lm_p_al_seef-6 | Al Seef o zmierzchu: wieża wiatrowa, dom w stylu dawnym, meleksy
+lm_p_khalifa_park-2 | fontanna w Khalifa Park o zachodzie
+lm_p_qasr_al_hosn_fort_museum-1 | Qasr Al Hosn: biały fort, wieżowce w tle, dzień
+lm_p_sharjah_calligraphy_museum-1 | sala muzeum kaligrafii: gabloty i obrazki na ścianach
+lm_p_sheikh_zayed_mosque_fujairah-1 | meczet Sheikh Zayed w Fudżajrze z góry o zmierzchu, góry w tle
+lm_p_zabeel_park-2 | Zabeel Park: alejka, palmy i trawnik w dzień
+lm_yas_marina_circuit-13 | (zdalne) tor Yas Marina: czerwone auta przy boksach, wieża z hotelem
+running-51 | dwoje biegaczy na górskiej ścieżce w skalistych górach (bieg trailowy)
+waterpark-93 | (zdalne) zjeżdżalnia wodna, plusk w basenie
+waxmuseum-1 | muzeum figur woskowych: kobieta robi selfie z figurą mężczyzny w garniturze
+xmas-102 | świąteczna kolacja z indykiem na tarasie nad morzem o zachodzie (posiłek)
+xmas_bbq-70 | świąteczny grill na plaży o zachodzie: kucharz w czapce Mikołaja, góry w tle, sangria (posiłek)
+xmas-120 | (zdalne) złote bombki na choince, zbliżenie
+xmas-93 | (zdalne) kobieta z zakupami idzie pod świątecznymi lampkami, z góry (centrum handlowe)
+xmas-94 | (zdalne) wielka choinka z girlandami świateł nocą na placu

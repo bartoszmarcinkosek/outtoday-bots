@@ -105,9 +105,9 @@ for path in files:
     ev_ids -= rejected; dl_ids -= rejected; pl_ids -= rejected
 
 # wiersze z bazy: poprawiane po id, nowe po tytule
-events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
+events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
 for e in new_ev:
-    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description",
+    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text",
                "title": f"eq.{e['title']}", "start_date": f"eq.{e['start_date']}"})]
 deals = db.get("deals", {"select": "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until", "id": f"in.({','.join(dl_ids)})"}) if dl_ids else []
 for e in new_dl:
@@ -116,7 +116,7 @@ places = db.get("places", {"select": "id,name,city,official_url,status,category,
 for p in new_pl:
     places += db.get("places", {"select": "id,name,city,official_url,status,category,description", "name": f"eq.{p['name']}"})
 
-EV_COLS = "id,title,city,venue,start_date,end_date,official_url,status,category,description"
+EV_COLS = "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text"
 if SINCE:
     events, deals, places = changed("events", EV_COLS), changed("deals", "id,title,city,venue,price_text,start_time,official_url,status,source_name,details"), \
         changed("places", "id,name,city,official_url,status,category,description")
@@ -331,11 +331,19 @@ for e in {x["id"]: x for x in events}.values():
             return re.sub(r"[^a-z0-9]", "", t)
         _vk = lambda v: re.sub(r"[^a-z]", "", (v or "").lower().split(",")[0].split("·")[0])[:12]
         if e["city"] not in _CITY_EV:
-            _CITY_EV[e["city"]] = db.get("events", {"select": "id,title,start_date,end_date,venue", "status": "eq.approved", "city": f"eq.{e['city']}", "limit": "3000"})
+            _CITY_EV[e["city"]] = db.get("events", {"select": "id,title,start_date,end_date,venue,official_url", "status": "eq.approved", "city": f"eq.{e['city']}", "limit": "3000"})
         # „Riverdance 2027 at Etihad Arena in Abu Dhabi” = „Riverdance” (pełna kontrola 1.12.2026): końcówka „at <to samo miejsce>” nie zmienia eventu
         def _cut_at(t, v):
             m = re.search(r"\s(?:at|@)\s+(.+)$", t, re.I)
             return t[:m.start()] if m and _vk(v) and _vk(m.group(1))[:8] == _vk(v)[:8] else t
+        # ta sama strona wydarzenia (Meetup / Platinumlist z numerem) i ten sam dzień = druga karta tego samego (joga Sunset Beach, vision board,
+        # Rally Social Ride, Dance at the Park, sylwester w Liwa Village – tester A 17.12.2026); parametry „?recId=…” w linku ukrywały to wcześniej
+        _ek = lambda u: (re.search(r"meetup\.com/.+/events/(\d{6,})", u or "") or re.search(r"platinumlist\.net/(?:\w\w/)?event-tickets/(\d{5,})", u or ""))
+        if _ek(e.get("official_url")):
+            for o in _CITY_EV[e["city"]]:
+                if o["id"] != e["id"] and o["start_date"] == e["start_date"] and _ek(o.get("official_url")) and _ek(o["official_url"]).group(0).split("/")[-1] == _ek(e["official_url"]).group(0).split("/")[-1] and frozenset((o["id"], e["id"])) not in NOT_DUPES:
+                    out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"ta sama strona wydarzenia i ten sam dzień co {o['id']} '{o['title'][:40]}' – druga karta tego samego, odrzuć słabszą")
+                    break
         for o in _CITY_EV[e["city"]]:
             if o["id"] == e["id"] or o["start_date"] == e["start_date"] or _vk(o.get("venue")) != _vk(e.get("venue")) or frozenset((o["id"], e["id"])) in NOT_DUPES:
                 continue
@@ -382,6 +390,14 @@ for e in {x["id"]: x for x in events}.values():
     # tylko na zaproszenie / tort jako wydarzenie (tester 16.12.2026: Art @ Embassies, Signature Christmas Bûche de Noël)
     if re.search(r"\b(by invit(e|ation) only|invitation[- ]only)\b", f"{e['title']} {e.get('description') or ''}", re.I) or re.search(r"b[ûu]che de no[ëe]l|yule log", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko na zaproszenie albo produkt (ciasto) – nie powód do wyjścia; odrzuć")
+    # tester A 17.12.2026: karta bez nazwy przedstawienia (strona Theatre by QE2 pokazuje same daty), tylko dla posiadaczy rocznych karnetów,
+    # wiek wzięty za cenę (Q-Tickets „Admission: 5+” → „From AED 5”), ciasto Galette des Rois
+    if re.search(r"^(theatre )?show(,| on) \d{1,2}\b", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tytuł bez nazwy przedstawienia (sama data) – wpisz nazwę ze strony biletów albo odrzuć")
+    if re.search(r"\bannual pass[- ]?(members|holders)\b", f"{e['title']} {e.get('description') or ''}", re.I) or re.search(r"\bgalette des rois\b", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko dla posiadaczy rocznych karnetów albo produkt (ciasto) – nie wyjście dla każdego; odrzuć")
+    if "q-tickets" in (e.get("official_url") or "") and re.fullmatch(r"\s*(from )?(aed )?([1-9]|1\d|21)(\.0+)?( aed)?\s*", e.get("price_text") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"cena '{e.get('price_text')}' z Q-Tickets to raczej wiek („Admission: 5+”) – sprawdź")
     # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
     if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
