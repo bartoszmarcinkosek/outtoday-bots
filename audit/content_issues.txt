@@ -747,7 +747,7 @@
 2026-12-10 | event | 4247a4dc-1d98-495c-8f74-5af6fc4fe09d | The Star Ballerina Soirée – New Year's Eve at The Infinity Rooftop | category | A champagne rooftop NYE party with bottle service is nightlife, not food. | open
 2026-12-10 | event | 7ba0eaff-e570-4590-82e2-1fc07e3af435 | Alfred Basbous: Sculpting the Line | description | Description is cut mid-sentence: 'published in.' ends without a date or completion. | fixed
 2026-12-10 | event | 283edebd-1699-433e-80a3-0661a59b51a5 | Dubai Singers present: The QE2 Christmas Concert | kid_friendly | Description calls it a family, all-ages show with sing-alongs, but kid_friendly is false. | fixed
-2026-12-10 | event | 024fcaba-2079-488e-b5d9-db48d8f63f0f | The Irish Village Garhoud Christmas Day Lunch Buffet 2026 | kid_friendly | Description lists kids' activities (bouncy castle, petting zoo), yet kid_friendly is false. | open
+2026-12-10 | event | 024fcaba-2079-488e-b5d9-db48d8f63f0f | The Irish Village Garhoud Christmas Day Lunch Buffet 2026 | kid_friendly | Description lists kids' activities (bouncy castle, petting zoo), yet kid_friendly is false. | fixed
 2026-12-10 | event | a093b9bf-f430-478e-ac6e-996ecf477410 | The Grand Finale Gala - NYE at fluid, Th8 Palm Dubai | category | A NYE beach party with DJ sets and fireworks is filed as food; festivals or nightlife fits better. | open
 2026-12-10 | event | b5675f62-acb6-4df3-be1a-e6c95e847a75 | New Year's Eve Countdown Buffet | city | Nour Arjaan by Rotana is in Dubai, not Fujairah. | false
 2026-12-10 | event | 96e65fb1-6ec8-406e-870a-0d68bd842f72 | Ajman Saray NYE Party with Live Band, DJ & Dancers | category | NYE gala with live band, DJ and dancers fits nightlife or music better than food. | open
@@ -767,7 +767,7 @@
 2026-12-10 | event | 6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66 | Dubai Burger Championship 2027 | kid_friendly | Marked not kid-friendly, but the description advertises a Kids & Family Fun Zone. | open
 2026-12-10 | event | d3fee161-8434-4c34-87b6-c8d8773e5f5e | New Years Eve | description | Refers to the source page's missing details instead of describing the event for readers. | open
 2026-12-10 | event | eda71a19-b9e5-408e-9a45-0b8a1f871e50 | Anjunadeep at Bohemia | price_text | Price lacks currency; other cards state AED, so this figure is ambiguous. | false
-2026-12-10 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | kid_friendly | Description mentions a children's package for ages 6–12, but kid_friendly is false. | open
+2026-12-10 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | kid_friendly | Description mentions a children's package for ages 6–12, but kid_friendly is false. | fixed
 2026-12-10 | event | 4b0b4404-d851-4e1d-98d7-b556dde5dc04 | Bioxal at Bâoli Dubai | description | Meta note about the source page ('No ticket price is listed on the page') is not user-facing text. | open
 2026-12-10 | event | a823527b-7dc7-4a32-90b8-927c0a623a8d | House of Baoli - Festive Edition | description | Describes the source page rather than the event; no real programme details given. | open
 2026-12-10 | event | c0a60172-2f64-4b36-a936-32f74e37506a | Community Run at The Ripe Market | description | Garbled text: "9th edition26 to May" is broken and unreadable. | open
@@ -949,7 +949,7 @@
 2026-12-12 | event | 07a2b408-68c5-4343-9411-f0698c0a726d | Rock Skills Introduction | description | Describes the source page ("No price or booking details are given on the page") rather than the event itself. | open
 2026-12-12 | event | 09bfc6b6-90ce-4512-b45c-009eaee649b6 | Hiking Skills | description | Says "The page gives no price or further details", which is source-page meta text, not event information. | open
 2026-12-12 | event | 12217407-e18f-45e3-a74c-03dba3de3db7 | Winter Camp (ages 4 to 10) | start_time | Start time 08:00 contradicts the description, which says the camp runs from 9am to 4pm. | unsure
-2026-12-12 | event | 497d640a-df9a-4565-95db-ed81fdc4f107 | Joe Labero: An Evening of Magic and Illusion | category | A magic and illusion show is filed under music; it does not fit that category. | open
+2026-12-12 | event | 497d640a-df9a-4565-95db-ed81fdc4f107 | Joe Labero: An Evening of Magic and Illusion | category | A magic and illusion show is filed under music; it does not fit that category. | fixed
 2026-12-12 | event | 119f4063-9c7b-40fb-84a6-c24f580fa23a | Sharjah Marmalade Carnival for Aquatic Life (Karnaval Murabba Al Sharqa lil Ahyaa al Maeya) | description | Description is a note about the source page ('The page gives no further details') rather than reader-facing text. | open
 2026-12-12 | event | 1715fbe5-765e-4419-9fd5-dd3fc1e9dec5 | Special Museum Programmes in Sharjah Museums in December | description | Description lists no actual programmes and says 'the page does not list' them, so it gives no reason to go. | false
 2026-12-12 | event | 30b872f6-7ddc-413d-967a-a0e2498ab57c | Fujairah Adventure Park Kids Camp | description | Description is a note about missing information on the page, not usable text for readers. | open
@@ -965,11 +965,11 @@
 2026-12-12 | event | 1243b4b5-51c8-432b-92e3-1bc054275fbb | Dhafer Youssef at Abu Dhabi Festival 2026 | title | Title says Abu Dhabi Festival 2026, but the event date is February 2027, which contradicts it. | open
 2026-12-12 | event | 9631dc80-3487-42c3-b63f-dbeafa5276fa | Geminid Meteor Shower Night / Stars above, Souls around | is_free | is_free is false, but price_text says the event is free to join on Meetup. | false
 2026-12-12 | event | 45d68cac-4f67-4604-9a99-92dd549b6c38 | The Mermaid Kingdom Weekend Show | kid_friendly | Mermaid show for children is clearly a children's item but marked kid_friendly false. | fixed
-2026-12-12 | event | aa3921c4-70f5-4ad0-854b-4125d33968bb | Coral Crown Creation | kid_friendly | Children's craft session at the Kids Club is clearly kid-focused but marked kid_friendly false. | open
-2026-12-12 | event | 04f104fe-d766-4391-a79d-579aad45f65a | Tales from the Mermaid Kingdom | kid_friendly | Storytelling for children is clearly a children's item but marked kid_friendly false. | open
-2026-12-12 | event | 515d63df-6645-4881-bb6d-51cc65dda705 | Cinema Beneath the Stars | kid_friendly | Outdoor family movie night is clearly a children's item but marked kid_friendly false. | open
-2026-12-12 | event | c1966c60-a14b-4e24-ae12-4d218ae9528b | Christmas Day Brunch at The Bay | kid_friendly | Description promotes kids' activities and a visit from Santa, but kid_friendly is false. | open
-2026-12-12 | event | 980efda1-d21f-4fa7-8132-1569df3f7161 | Christmas at Banan Beach | kid_friendly | Description is a children's baking class, but kid_friendly is false. | open
+2026-12-12 | event | aa3921c4-70f5-4ad0-854b-4125d33968bb | Coral Crown Creation | kid_friendly | Children's craft session at the Kids Club is clearly kid-focused but marked kid_friendly false. | fixed
+2026-12-12 | event | 04f104fe-d766-4391-a79d-579aad45f65a | Tales from the Mermaid Kingdom | kid_friendly | Storytelling for children is clearly a children's item but marked kid_friendly false. | fixed
+2026-12-12 | event | 515d63df-6645-4881-bb6d-51cc65dda705 | Cinema Beneath the Stars | kid_friendly | Outdoor family movie night is clearly a children's item but marked kid_friendly false. | fixed
+2026-12-12 | event | c1966c60-a14b-4e24-ae12-4d218ae9528b | Christmas Day Brunch at The Bay | kid_friendly | Description promotes kids' activities and a visit from Santa, but kid_friendly is false. | fixed
+2026-12-12 | event | 980efda1-d21f-4fa7-8132-1569df3f7161 | Christmas at Banan Beach | kid_friendly | Description is a children's baking class, but kid_friendly is false. | false
 2026-12-12 | event | e6b464a6-809e-4355-95db-a35df5848227 | Santa Claus is Coming Home | kid_friendly | Santa visits giving gifts to children, but kid_friendly is false. | open
 2026-12-12 | event | ccf27fec-21b9-4b97-911e-9d45f18116a6 | Santa Claus is Coming Home | kid_friendly | Santa visiting children with gifts is clearly a children's item, but kid_friendly is false. | fixed
 2026-12-12 | event | c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f | Cookie & Gingerbread Decoration | kid_friendly | A cookie and gingerbread decorating class where children decorate treats is clearly kid-focused, but kid_friendly is false. | fixed
@@ -987,12 +987,12 @@
 2026-12-12 | event | 414381a7-1d16-45d3-a159-ac39565cc357 | Celebrate and Stay: Festive Getaway | description | Says 'No specific dates are given on the page', which is source-page meta text, not reader-facing copy. | open
 2026-12-12 | event | d673c1fb-2d9f-4bb7-a1cf-06aec4504eda | Strength & Core Free Workout Session | is_free | Marked not free, but the title says Free and price_text says Free to join. | fixed
 2026-12-12 | event | d673c1fb-2d9f-4bb7-a1cf-06aec4504eda | Strength & Core Free Workout Session | description | Mentions a Sharjah Meetup page, which conflicts with the Dubai city and is not event detail. | fixed
-2026-12-12 | event | 7f51886c-34af-449a-bc0d-797b3f32ef54 | Christmas Eve Dinner at Sofra | description | Refers to what 'the page says' instead of describing the event, which reads as raw source text. | open
-2026-12-12 | event | 52304011-b621-49c5-8bba-9207b28c5bc3 | Christmas Day Unlimited Samgyupsal at Yuraku | description | Mentions a separate 3 PM to 11 PM buffet option, which describes a different offer from this card's 12–3 PM samgyupsal. | open
+2026-12-12 | event | 7f51886c-34af-449a-bc0d-797b3f32ef54 | Christmas Eve Dinner at Sofra | description | Refers to what 'the page says' instead of describing the event, which reads as raw source text. | fixed
+2026-12-12 | event | 52304011-b621-49c5-8bba-9207b28c5bc3 | Christmas Day Unlimited Samgyupsal at Yuraku | description | Mentions a separate 3 PM to 11 PM buffet option, which describes a different offer from this card's 12–3 PM samgyupsal. | fixed
 2026-12-12 | event | 6236280d-b9c0-4efc-b557-dc76a3de3853 | Dubai GP Race Weekend | description | Meta text about 'the post' instead of describing the event; 'final battle' is vague. | fixed
 2026-12-12 | event | 03401f66-7e2f-4110-8123-a303db1529c1 | Lost Frequencies Live at Bohemia | venue | Venue includes ticket vendor name 'Virgin Megastore Tickets', which is not a venue. | open
 2026-12-12 | event | 03401f66-7e2f-4110-8123-a303db1529c1 | Lost Frequencies Live at Bohemia | description | Promotional meta text ('The post promises...') rather than event information. | open
-2026-12-12 | event | 12c77bab-c726-4c95-a97f-99f8367328fd | The Holiday Table | description | States 'The page gives no date or time', contradicting the filled date and time fields. | open
+2026-12-12 | event | 12c77bab-c726-4c95-a97f-99f8367328fd | The Holiday Table | description | States 'The page gives no date or time', contradicting the filled date and time fields. | fixed
 2026-12-12 | event | 1fd178c4-ab6e-4afe-8d98-b1dcb01ce4e6 | SKECHERS Expo Night Run: 21.1km/10km/5km/3km | description | Meta text 'listed with a new date' instead of event description. | open
 2026-12-12 | event | 4f5bcb94-a031-462c-ab5c-0f736fec07fa | OCEANMAN Dubai | description | Meta text 'listed with a new date' instead of event description. | open
 2026-12-12 | event | 8ac34574-97c4-4f56-8dea-2a38726e5804 | Turkey To Go | description | A takeaway turkey food order, not an event or a reason to go out. | fixed
@@ -1094,7 +1094,7 @@
 2026-12-13 | event | 155aa47f-a95e-4747-a41b-f2fcf5f437c5 | Family Winter Adventures at SeaWorld | description | Contains editorial meta-commentary about how the listing was assembled, not event copy. | fixed
 2026-12-13 | event | 171c5cea-6fe7-43f5-95d5-9c569175a5db | SeaWorld Yas Island Sleepover | description | Refers to the source post and bio link and says the post lacks prices; unusable as event copy. | fixed
 2026-12-13 | event | 171c5cea-6fe7-43f5-95d5-9c569175a5db | SeaWorld Yas Island Sleepover | kid_friendly | Family-category SeaWorld sleepover marked not kid-friendly, though it is a family programme with a sister listing marked kid-friendly. | unsure
-2026-12-13 | event | 29266187-33d7-435e-8def-32dd9f634b9b | Santa Arrives on the Beach | description | Refers to what 'the page calls' the event, which is source-page commentary rather than event description. | open
+2026-12-13 | event | 29266187-33d7-435e-8def-32dd9f634b9b | Santa Arrives on the Beach | description | Refers to what 'the page calls' the event, which is source-page commentary rather than event description. | fixed
 2026-12-13 | event | 4316b4a9-accb-4f50-9824-30179851b95c | CH3 Winter Camp – Junior Development Program (Ages 5-8) | end_date | Description says sessions also run 21-23 and 28-30 December, but the dates cover only 14-18 December. | fixed
 2026-12-13 | event | b2f0745b-220d-433e-9634-9e2efcc7c886 | 14th Fujairah Open International Taekwondo Championship 2027 | description | Text is about competitor registration and deadline; not a reason for the public to go out. | open
 2026-12-13 | event | d613d980-f403-44a7-b72b-a684bb12c1ec | Dune: Part Three Premiere | description | Mainly an Instagram contest giving away two tickets; not a public reason to go out. | fixed
@@ -1104,7 +1104,7 @@
 2026-12-13 | event | 95fc3b10-4979-43f2-9fce-d9196186f7bb | FBMA Ladies National Show | description | Contains placeholder text: "status pending" instead of real event status or details. | open
 2026-12-13 | event | 06d46c87-9a3c-421f-b7c0-13372f455893 | Language & Culture Social: Where languages meet friendships | venue | Garbled venue name "Dubai Dubai, Dubai United Arab Emirates" reads like raw address text, not a real venue. | open
 2026-12-13 | event | 3c9f71a3-536f-4235-be8c-309046030bd6 | Ras Al Khaimah Triathlon 2027 | description | Describes the listing source (Premier Online) rather than giving reader-facing event information. | open
-2026-12-13 | event | cc55239c-76eb-4cfe-8520-d62309224c9a | Christmas Eve Celebration at Yalumba Dubai | description | Booking instruction 'via the link in the Instagram bio' is an unreliable placeholder-style instruction, not a usable booking method. | open
+2026-12-13 | event | cc55239c-76eb-4cfe-8520-d62309224c9a | Christmas Eve Celebration at Yalumba Dubai | description | Booking instruction 'via the link in the Instagram bio' is an unreliable placeholder-style instruction, not a usable booking method. | fixed
 2026-12-13 | event | 9b88e902-8bb0-4c9b-b5cc-47fc291f8013 | Random link up | is_free | is_free is false, but price_text says free to join on Meetup. | unsure
 2026-12-13 | event | 3f3e2c8b-7203-46e9-ba95-a5e58682ffb5 | The Laughter Factory Returns in January with World-Class Comedy in Dubai & Abu Dhabi | category | Stand-up comedy show filed under "music"; it belongs in a comedy/entertainment category. | open
 2026-12-13 | event | e8ca65d1-fff9-4351-9363-622bdf3878fb | Al Forsan National Show | description | "Open for entries" reads as competitor registration rather than a reason for the public to attend. | fixed
@@ -1113,14 +1113,14 @@
 2026-12-13 | event | 1a606a7a-7072-41d5-9d2b-5c9f18deb0e4 | Christmas Bites & Drinks | start_time | Start time 10:00 conflicts with the described elegant dinner buffet. | fixed
 2026-12-13 | event | 40f10bed-d44a-42a2-aeb2-4b8b543ed161 | Guggenheim Abu Dhabi Opening Weekend Finale | category | A museum opening is filed under festivals; culture fits better. | unsure
 2026-12-13 | event | 40f10bed-d44a-42a2-aeb2-4b8b543ed161 | Guggenheim Abu Dhabi Opening Weekend Finale | description | Describes a past official opening ceremony rather than something to attend; not a clear reason to go out. | false
-2026-12-13 | event | a5e8a9cb-35da-483b-b06f-24bc8eaf30d9 | King (screening) | description | Describes an Instagram promotional post rather than real screening information; weak reason to go out. | open
-2026-12-13 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Kid-friendly is true on a beer-focused brunch with unlimited alcohol at a beer cafe. | open
+2026-12-13 | event | a5e8a9cb-35da-483b-b06f-24bc8eaf30d9 | King (screening) | description | Describes an Instagram promotional post rather than real screening information; weak reason to go out. | fixed
+2026-12-13 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Kid-friendly is true on a beer-focused brunch with unlimited alcohol at a beer cafe. | false
 2026-12-13 | event | 87a06b57-b837-4f9d-8906-b2d0cf3ff356 | Conversations That Brew: Social Coffee Night | is_free | Price text says free to join, but is_free is false. | unsure
 2026-12-13 | event | e36910d8-06eb-43ea-865c-ea564aaf7fcc | TOKYOLISTENING: What You Carry as Home with aburecordings | title | Series name is in ALL CAPS, unlike the rest of the title. | false
 2026-12-13 | event | 627678d5-8a6c-4425-9391-7fc43f811279 | New Year's Eve 2027 at Banan Beach | title | Title says New Year's Eve 2027, but the start date is 31 December 2026. | open
 2026-12-13 | event | f296796d-8728-4eff-ab8c-470246d8c916 | Padel Social Game (Racket & Balls Included) | is_free | Price text says free to join, but is_free is false. | unsure
 2026-12-13 | event | f296796d-8728-4eff-ab8c-470246d8c916 | Padel Social Game (Racket & Balls Included) | venue | Venue reads 'Dubai Dubai, Dubai United Arab Emirates', which is garbled and duplicated. | open
-2026-12-13 | event | 79b0bc2c-bf3b-43c2-a4b8-c1b02934fd86 | Christmas Eve Festive Buffet | description | Description is cut off mid-sentence after 'starting.' | open
+2026-12-13 | event | 79b0bc2c-bf3b-43c2-a4b8-c1b02934fd86 | Christmas Eve Festive Buffet | description | Description is cut off mid-sentence after 'starting.' | fixed
 2026-12-13 | event | a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | The Meydan Family Brunch | kid_friendly | Family brunch for all ages is marked kid_friendly false, contradicting its family framing. | fixed
 2026-12-13 | event | c2d5098c-e536-450e-a6bd-a9bde322d75f | Gulf Photo Plus Pop-up at Focal Point | description | A product pop-up where visitors browse and buy items is a shop sale, not a reason to go out. | false
 2026-12-13 | event | 2c676c4d-b757-4b97-b954-5aad174aca6c | Glow Run - DSF X Hatta Wadi Hub | is_free | Price text says 0.00 AED (free), but is_free is false. | fixed
@@ -1154,16 +1154,16 @@
 2026-12-13 | event | c8d7582a-43ac-4ff7-bbd7-84d209dd2ae7 | New Year's Eve Gala Dinner at The Lawn, Address Beach Resort Fujairah | description | Meta text about the hotel not publishing a start time reads like a placeholder, not user-facing copy. | open
 2026-12-13 | event | d790e1e7-8fc8-4ddf-8d38-bf44f0ce1361 | New Year's Eve at Turtle Bay | description | Promises 10% off for bookings by 10 December, which expired three days ago. | open
 2026-12-13 | event | 7b413b64-3cee-44d4-aced-8568d23d9261 | Vagabond at Surf Club | description | "Link in bio" is social-media placeholder text, not a usable booking instruction. | open
-2026-12-13 | event | 48517e63-191a-4657-8b82-ec906468ad9d | Furry Christmas Brunch | description | "Via the link in the venue's bio" is placeholder booking text, not a usable instruction. | open
-2026-12-13 | event | 5051cc36-2e42-4d5e-8f8e-da48240c7cb5 | Christmas Table Brunch at VeraVersilia | kid_friendly | Marked false, but the text offers children under 6 dining free, a child-oriented offer. | open
+2026-12-13 | event | 48517e63-191a-4657-8b82-ec906468ad9d | Furry Christmas Brunch | description | "Via the link in the venue's bio" is placeholder booking text, not a usable instruction. | fixed
+2026-12-13 | event | 5051cc36-2e42-4d5e-8f8e-da48240c7cb5 | Christmas Table Brunch at VeraVersilia | kid_friendly | Marked false, but the text offers children under 6 dining free, a child-oriented offer. | fixed
 2026-12-13 | event | 466a01f8-bad4-43bb-b176-b63a2a352a56 | New Year's Eve at Réunion | end_date | End date 2026-12-31 with end time 01:00 is before the 20:00 start; should be 2027-01-01. | fixed
-2026-12-13 | event | b86ad078-c75e-4893-ba66-6afb443ba06f | Brunch di Natale | kid_friendly | Marked false, but the price_text lists a children's price (5 to 12) and under-5s free. | open
-2026-12-13 | event | bf757605-e815-451e-b684-8861293bd8cd | Christmas Brunch at Tiki's Rooftop | description | "Booking is required via the link in bio" is raw social media text with no usable link or booking info. | open
+2026-12-13 | event | b86ad078-c75e-4893-ba66-6afb443ba06f | Brunch di Natale | kid_friendly | Marked false, but the price_text lists a children's price (5 to 12) and under-5s free. | fixed
+2026-12-13 | event | bf757605-e815-451e-b684-8861293bd8cd | Christmas Brunch at Tiki's Rooftop | description | "Booking is required via the link in bio" is raw social media text with no usable link or booking info. | fixed
 2026-12-13 | event | f78b59c4-9117-41cb-bd98-9aa8d1b4c15c | Aloha Under the Stars | description | Refers to a resort Instagram post, which is source-page meta text rather than a user-facing description. | open
-2026-12-13 | event | 271aa2b7-7856-4a54-816b-9178e25296e7 | Christmas Eve at Bab Al Bahr with DJ, Ajman Saray | kid_friendly | Price offers half price for kids aged 6–12, yet kid_friendly is false. | open
-2026-12-13 | event | a3f1b707-5ef2-40da-9125-9331d5e65366 | Christmas Eve Set Menu Dinner at Basilico | kid_friendly | Description says adult and child pricing is listed, implying children are welcome, but kid_friendly is false. | open
+2026-12-13 | event | 271aa2b7-7856-4a54-816b-9178e25296e7 | Christmas Eve at Bab Al Bahr with DJ, Ajman Saray | kid_friendly | Price offers half price for kids aged 6–12, yet kid_friendly is false. | fixed
+2026-12-13 | event | a3f1b707-5ef2-40da-9125-9331d5e65366 | Christmas Eve Set Menu Dinner at Basilico | kid_friendly | Description says adult and child pricing is listed, implying children are welcome, but kid_friendly is false. | fixed
 2026-12-13 | event | 46b04352-3f86-4fdb-928d-1ee94573a50b | Ras Al Khaimah Half Marathon 2027 | description | Description reads as a registration notice rather than a reason to attend the race itself. | open
-2026-12-13 | event | bce4d136-986f-463b-8d8d-f869cb892d0f | Christmas Eve Buffet at Ewaan, Palace Beach Resort Fujairah | kid_friendly | Buffet includes a 'house' drinks package, which likely means alcohol, so kid_friendly true looks wrong. | open
+2026-12-13 | event | bce4d136-986f-463b-8d8d-f869cb892d0f | Christmas Eve Buffet at Ewaan, Palace Beach Resort Fujairah | kid_friendly | Buffet includes a 'house' drinks package, which likely means alcohol, so kid_friendly true looks wrong. | false
 2026-12-13 | event | 498f2532-67e0-4fba-9414-69d186e9c315 | Abu Dhabi Championship 2027 | description | Description only mentions registration of interest, not a reason to go out or attend the tournament. | open
 2026-12-13 | event | 50d48013-3301-4a9b-beac-b00d1c33a36b | Christmas Tree Lighting at Nour Arjaan | city | Nour Arjaan by Rotana is a Dubai hotel, not in Fujairah. | false
 2026-12-13 | event | 51919f00-7e5e-4f85-9169-cd4f14c922df | Boxing Day by Bubbalicious at Mina's Kitchen | description | Description just repeats the title and venue in brackets; it gives no real information about the event. | open
@@ -1206,7 +1206,7 @@
 2026-12-13 | place | 19424f79-d459-449f-a229-597c80bf1cc0 | Creek Harbour Viewing Deck | is_free | Marked not free, but the description says it is a free public viewing deck. | open
 2026-12-13 | place | 98b59410-440c-44e9-9c3b-576364e93a78 | GoClimb Dubai | kid_friendly | Description says the centre is for kids and adults, but kid_friendly is false. | open
 2026-12-13 | place | 888d0ba6-5a0e-4034-92ac-fb12b9b673d1 | Hamriyah Heritage Village | description | Description says Al Hamriyah is in Dubai, but the card's city and area say Sharjah. | fixed
-2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird deadline of 6 December has already passed as of today, 14 December. | open
+2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird deadline of 6 December has already passed as of today, 14 December. | fixed
 2026-12-14 | event | 40fd11b9-0ce8-47ea-af88-58915dc571ab | Veglione di Capodanno (New Year's Eve Gala) | description | Sentence about the venue's Christmas Day event being fully booked refers to a different item. | open
 2026-12-14 | event | 38f8905d-86cf-44b0-aa46-abd95b2279b2 | Meet Mr. & Mrs. Santa | description | Text describes the social media post rather than the event, e.g. 'one of three reasons to visit'. | open
 2026-12-14 | event | 6429b72a-8474-4064-b2a9-e2256ea01047 | Decorate Festive Gingerbread | description | Meta text about the post and missing details; 'listed among the festive season offerings' is not user-facing. | open
@@ -1214,31 +1214,31 @@
 2026-12-14 | event | adb1593c-fedf-4b2a-8386-6976fc55e656 | Yule Log Cake | category | A Yule Log Cake is a product purchase, not a reason to go out. | open
 2026-12-14 | event | 9288db4a-b2c6-446d-b19c-cd8dbd21ee92 | Abu Dhabi GP 2027 with F1 Sprint | description | Text is about registration for presale access, not a reason to go out. | open
 2026-12-14 | event | 6a288c1a-d91e-4670-b704-fabd0b39965a | Mount Mirbad | description | Only a save-the-date announcement with no programme or activities, so it gives no real reason to go. | open
-2026-12-14 | event | 6e6c18a5-9386-47bd-baf9-1ac3a075fe27 | Christmas Eve Dinner at DoubleTree by Hilton Marjan Island | description | Describes a roundup of Christmas deals across several RAK hotels, not this specific DoubleTree dinner. | open
+2026-12-14 | event | 6e6c18a5-9386-47bd-baf9-1ac3a075fe27 | Christmas Eve Dinner at DoubleTree by Hilton Marjan Island | description | Describes a roundup of Christmas deals across several RAK hotels, not this specific DoubleTree dinner. | fixed
 2026-12-14 | event | 2af49482-f25d-4c51-95fc-23495c049970 | Secret Jungle Brunch - Christmas Day Edition at Mama Zonia | start_time | Start time 12:30 contradicts the description, which says the brunch runs from 13:00 to 16:30. | fixed
 2026-12-14 | event | 171c5cea-6fe7-43f5-95d5-9c569175a5db | SeaWorld Yas Island Sleepover | kid_friendly | A family SeaWorld sleepover is a children's item, but kid_friendly is false. | open
 2026-12-14 | event | 6a9d7e54-cde7-42e0-8063-8222042edb40 | Mama Zonia New Year's Eve: Born Wild | end_date | End date is 31 December but end time 00:30 falls after midnight, so it should be 1 January. | fixed
-2026-12-14 | event | fcdfc898-dedb-4217-ab9f-3357d416208b | Christmas Dinner at Fi'lia | description | Text refers to 'the caption' rather than describing the dinner; reads as copied meta-text, not editorial copy. | open
+2026-12-14 | event | fcdfc898-dedb-4217-ab9f-3357d416208b | Christmas Dinner at Fi'lia | description | Text refers to 'the caption' rather than describing the dinner; reads as copied meta-text, not editorial copy. | fixed
 2026-12-14 | event | 15256381-9af8-4bca-9e60-85410880ab42 | New Year's Eve at Fi'lia | description | Ends with a meta sentence about other SLS venues, not part of this event's text. | open
-2026-12-14 | event | 9aacb98e-1857-4841-9f8d-164a24b5ace4 | Christmas Day Dinner at Cargo | description | "Two sittings run, one and one" is garbled and does not say when the sittings are. | open
-2026-12-14 | event | 3d3c36fd-796c-44b6-9a67-a052cdda143e | Festival Academy: Intensives, Open Rehearsals and Masterclasses | description | "The page lists it under its youth programme" is source-page commentary, not event information. | open
+2026-12-14 | event | 9aacb98e-1857-4841-9f8d-164a24b5ace4 | Christmas Day Dinner at Cargo | description | "Two sittings run, one and one" is garbled and does not say when the sittings are. | fixed
+2026-12-14 | event | 3d3c36fd-796c-44b6-9a67-a052cdda143e | Festival Academy: Intensives, Open Rehearsals and Masterclasses | description | "The page lists it under its youth programme" is source-page commentary, not event information. | fixed
 2026-12-14 | event | 4514a006-59dc-4cd6-9eb2-b2561cd7e61f | AD Ports Group Gran Fondo Abu Dhabi 2026 | city | Hazza bin Zayed Stadium is in Al Ain, which is its own city, not Abu Dhabi. | false
-2026-12-14 | event | b35c2a6a-334a-445d-af2a-15a3b4b53a3a | CH3 Winter Camp – Junior Development Program (Ages 9-13) | title | Title says ages 9-13, but the description says children aged 5 to 13. | open
+2026-12-14 | event | b35c2a6a-334a-445d-af2a-15a3b4b53a3a | CH3 Winter Camp – Junior Development Program (Ages 9-13) | title | Title says ages 9-13, but the description says children aged 5 to 13. | false
 2026-12-14 | event | f788ced7-c51f-46f7-8388-d62db1fe4362 | Arabian Saluki Championship 1500m Final Race | description | Description refers to 'the page' and its announcement, which is meta text rather than event information. | open
 2026-12-14 | event | b7e34fde-6e2d-400d-a3d7-7b2f2095c9b2 | Christmas Lunch at Levant & Nar (Noho Bar & Grill) | title | Title names Levant & Nar, but venue and description name Noho Bar & Grill, so the item is inconsistently labelled. | open
 2026-12-14 | event | 236f10a5-b15e-48f4-a826-0fc9de2adc97 | Christmas Brunch at Islanders (DoubleTree by Hilton Marjan Island) | end_time | Card lists end time 16:00, but the description says the brunch runs 1PM to 4PM. | false
 2026-12-14 | event | 89b6f62d-a783-4588-a406-ccc430b3df09 | Christmas Set Menu at Serenata (Pacific Towers Marjan Island) | price_text | Special set menu has neither a price nor any start or end time, so it is not usable as a deal. | false
 2026-12-14 | event | 08a74549-127a-40fd-8bdc-d6169f2beafe | For The Win Burger at MOTN Festival | category | A single festival burger on a menu is an ordinary menu item, not a reason to go out. | open
 2026-12-14 | event | e4066a6b-1890-43cd-ab05-ff42f802d224 | Festive Village at Dubai Safari Park | description | Description covers only a Buy 2 Get 2 Safari Bundle ticket offer, not the Festive Village event itself. | open
-2026-12-14 | event | 65822157-3cf6-4b09-bad7-1b1c049cc4bd | Nightly Fireworks at Festival Bay | description | Description is a caption about a roundup of three spots, not about this fireworks event. | open
-2026-12-14 | event | 3d185dfe-2e30-4872-828e-5b9079aa63ad | Winter Break Sports Camp | kid_friendly | A winter sports camp is a children's item, but kid_friendly is false. | open
+2026-12-14 | event | 65822157-3cf6-4b09-bad7-1b1c049cc4bd | Nightly Fireworks at Festival Bay | description | Description is a caption about a roundup of three spots, not about this fireworks event. | fixed
+2026-12-14 | event | 3d185dfe-2e30-4872-828e-5b9079aa63ad | Winter Break Sports Camp | kid_friendly | A winter sports camp is a children's item, but kid_friendly is false. | fixed
 2026-12-14 | event | 7041d794-8af2-4533-883d-b62d0205b06e | Festive Gift Market at Wafi City | kid_friendly | Description lists Santa meet-and-greets, storytelling and arts and crafts for children, but kid_friendly is false. | open
 2026-12-14 | event | 73a15943-d5c8-4c8c-bd18-4ada6585ff1c | Christmas Day Brunch at Above Eleven | kid_friendly | Marked kid-friendly, but it is a bottomless-drinks brunch with a DJ and live band, an alcohol-led item. | open
 2026-12-14 | event | fe4af716-770a-48f3-a357-86ba4177e3e8 | New Year's Eve at Tong Thai | description | Text is raw caption wording describing other offers, not this New Year's Eve dinner at Tong Thai. | open
-2026-12-14 | event | a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | The Meydan Family Brunch | kid_friendly | Marked not kid-friendly, but the description calls it a family brunch with entertainment for all ages. | open
+2026-12-14 | event | a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d | The Meydan Family Brunch | kid_friendly | Marked not kid-friendly, but the description calls it a family brunch with entertainment for all ages. | fixed
 2026-12-14 | event | ced0c99f-c98c-4fd0-9c97-a9dd6fe86529 | Bollywood Action Film Release (Shah Rukh Khan) | venue | Venue says Play DXB, but the description says the film opens at Reel Cinemas. | open
 2026-12-14 | event | 527b06db-8493-4efd-963d-017338cf345b | New Year's Eve at McGettigan's Souk Madinat | description | The sentence 'The page describes it as one of Dubai's views' is meaningless and reads like scraped or misplaced text. | open
-2026-12-14 | event | 15416674-b813-4045-a875-79dca54fecc4 | Grand Christmas Eve Dinner at Bistro 1550 | description | Describes a Christmas Day brunch, but the event is dated only 24 December (end_date 2026-12-24). | open
+2026-12-14 | event | 15416674-b813-4045-a875-79dca54fecc4 | Grand Christmas Eve Dinner at Bistro 1550 | description | Describes a Christmas Day brunch, but the event is dated only 24 December (end_date 2026-12-24). | fixed
 2026-12-14 | event | 52da2b3b-30d8-433d-abaf-b2a6e0579edc | Cold Moon Supermoon Viewing | description | Garbled text: 'the final supermoon of,' is missing the year, so the sentence is cut off. | open
 2026-12-14 | place | a4638b1c-032e-43fc-a22d-5a3f34602e99 | Sufouh Beach | is_free | A public beach is free to enter, but the card says is_free is false. | open
 2026-12-14 | place | 78b81524-8a51-4a9c-b11b-f27d8939184e | Action Park Dubai | is_indoor | Description calls it an indoor action park, but is_indoor is false. | open
@@ -1249,7 +1249,7 @@
 2026-12-14 | place | 8b836892-5543-4fbb-a97a-98dc899ac7c1 | Battleworld Al Ain | category | Filed under kids, but the description says it is for teens and adults. | open
 2026-12-14 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | title | Name is in ALL CAPS, which is inconsistent with the other titles. | open
 2026-12-14 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | is_indoor | Escape rooms in The Galleria mall are indoor venues, but the card says is_indoor is false. | open
-2026-12-14 | event | f79dace6-f3bc-44ad-8fb4-7b0f8b733de5 | Christmas Day Brunch at NUMA in Dubai | description | Contains a garbled character in the venue name, "NUMÂ", which should read "NUMA". | open
+2026-12-14 | event | f79dace6-f3bc-44ad-8fb4-7b0f8b733de5 | Christmas Day Brunch at NUMA in Dubai | description | Contains a garbled character in the venue name, "NUMÂ", which should read "NUMA". | false
 2026-12-14 | event | fb63fb09-350f-48e5-9f54-8c424b1d7a68 | Step of Life Marathon | city | Al Mamzer Beach is in Sharjah, not Dubai. | false
 2026-12-14 | event | 4b7b1083-c107-40ee-bf61-a05d87842112 | Mubadala Abu Dhabi Open 2027 | description | Refers to 'the page' as a source; reads like scraper text, not a user-facing description. | open
 2026-12-14 | event | 02364afe-f92e-441f-b6a1-78ee4fdd78b7 | Community Run at The Ripe Market | start_date | Start date 2027-03-14 conflicts with the description saying the series runs from October 2026. | false
@@ -1286,35 +1286,35 @@
 2026-12-14 | deal | 37dc41e6-20f5-4a7a-9b05-fb979fcbfcd4 | Sunday Afterhours Happy Hour | src:time | Card gives Sunday 15:00–20:00, but the page gives Sunday hours of 1 PM–6 PM. [strona: „Sunday Hours: 1 PM – 6 PM”] | fixed
 2026-12-14 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | city | Zabeel Park is in Dubai, not Sharjah. | fixed
 2026-12-14 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | is_free | Marked not free, but price_text says free to join on Meetup. | open
-2026-12-14 | event | 8cea8b42-9575-4b4f-b2a5-27190069135b | Kilimanjaro & K2 Trek / Training Hike #1 – Hebs Village 1000 Stairs Challenge | title | Title contains the '/' character. | open
+2026-12-14 | event | 8cea8b42-9575-4b4f-b2a5-27190069135b | Kilimanjaro & K2 Trek / Training Hike #1 – Hebs Village 1000 Stairs Challenge | title | Title contains the '/' character. | fixed
 2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | title | Title contains the '/' character. | open
 2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | city | Departure from Dubai Airport Terminal 2 is in Dubai, not Sharjah. | fixed
 2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | description | Trip to Uganda with flights is a travel package, not a reason to go out in the UAE. | open
 2026-12-14 | event | 33740d47-642a-4904-a7fe-fcc5e5ec8361 | Jungle Bells! / Green Christmas in Uganda | price_text | Pricing 'until NOV 30th' has already expired as of today. | fixed
-2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird 15% offer required registration by 6 December, which has already passed. | open
+2026-12-14 | event | 3ebd04ae-2a76-4403-8de7-70ef6fb39cf2 | Wheely's Winter Studio | description | Early Bird 15% offer required registration by 6 December, which has already passed. | fixed
 2026-12-14 | event | d5201009-281e-4128-a4c7-2e6f53ffd733 | Stargazing at Al Quaa ✨ — 9th January (Saturday) | city | Al Quaa is a desert area near Al Ain, not Sharjah; city appears wrong. | fixed
 2026-12-14 | event | e9da38c7-3e6d-4248-b2f5-5b0f184bd3a9 | Danish Sait Live - A Stand-up Comedy Show | description | Description is cut off mid-sentence after 'a special appearance by Mr.' | open
 2026-12-15 | event | d7429683-e826-4746-8b3f-4b936fca0d55 | Ajman Arabian Horse Beauty Championship 2027 | venue | Venue is just the city name, and the description says the venue is not yet announced, so the listing is unfinished. | open
 2026-12-15 | event | dda36239-c5f6-4e93-a63f-bcedfab72f20 | Heritage Days Day Three Programme (Invitation Holders) | description | Invitation-only event, so most readers cannot attend; not a general reason to go out. | open
 2026-12-15 | event | 62591395-e960-4715-a036-549ecc659131 | Kseni Ritz at Monkey Bar | description | Mentions RSVP numbers on a poster, which is unclear and irrelevant for a public listing of the DJ night. | open
 2026-12-15 | event | f52ed232-185e-4584-95df-8ed850409ac7 | Yune at Monkey Bar | description | Describes a poster lineup entry, not the event itself; reads as an internal data note. | open
-2026-12-15 | event | f5d7a3e3-6926-4a87-80c9-f69a137a351f | Greg at Monkey Bar | description | Refers to a lineup poster and other sets, not a real description of the DJ night. | open
+2026-12-15 | event | f5d7a3e3-6926-4a87-80c9-f69a137a351f | Greg at Monkey Bar | description | Refers to a lineup poster and other sets, not a real description of the DJ night. | fixed
 2026-12-15 | event | f8ca832d-147f-4782-9b43-360b4d2c42f2 | Somalie at Monkey Bar | description | Refers to a lineup poster and other sets, not a real description of the DJ night. | open
 2026-12-15 | event | c4fee4f9-793d-4461-8edc-82d1cffb12e8 | Soraya Sikander: Solo Exhibition | description | Refers to 'the post' as a source, which is meta text unsuitable for an app listing. | open
 2026-12-15 | event | b0139e7e-6abe-4300-990d-513fcb49ed6e | New Year's Eve Countdown at Ibn AlBahr | description | Vague location ("Dubai or Abu Dhabi") and includes promotional caption text about other Christmas events. | open
 2026-12-15 | event | 62d28016-59bd-40a0-b95b-e93558719de3 | Juno at Bâoli Dubai | start_time | Description says the page gives no start time, but the card sets start_time to 22:00. | fixed
-2026-12-15 | event | c7049dc0-31aa-4457-8186-9afbba9c29bb | Storytelling with Amal | description | Meta note about the source post instead of an editorial description; kid_friendly true is unsupported. | open
+2026-12-15 | event | c7049dc0-31aa-4457-8186-9afbba9c29bb | Storytelling with Amal | description | Meta note about the source post instead of an editorial description; kid_friendly true is unsupported. | fixed
 2026-12-15 | event | e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca | Bani Yas Community Football Tournament | description | Card is mainly a player registration call via Instagram bio, not a reason for a general visitor to go out. | open
 2026-12-15 | event | 54f9ab91-ad77-477a-81a1-c7930dd7e462 | New Year's Eve Celebration at Sheikh Zayed Festival | description | Sentence 'to ring in.' is dangling and garbled, reading as cut off or incomplete. | open
 2026-12-15 | event | 967db789-e2dc-4ae3-b171-afa2b3af84fe | Wednesday Night Improv: Maestro | category | Improv comedy night filed under 'classes'; comedy shows belong in 'music' per the category rule. | open
 2026-12-15 | event | bfbb4365-dfee-4c2f-a3d1-1d85ccecb827 | New Year's Eve at TODA | description | Describes TODA as a corporate events venue; never describes the New Year's Eve event itself. | open
-2026-12-15 | event | db4af7cd-feb0-41b9-a7dd-51af6f1d0ba4 | Ushna Christmas Festive Dining Set Menu | description | Contains leftover caption text about a separate Abu Dhabi branch, unrelated to this Dubai listing. | open
+2026-12-15 | event | db4af7cd-feb0-41b9-a7dd-51af6f1d0ba4 | Ushna Christmas Festive Dining Set Menu | description | Contains leftover caption text about a separate Abu Dhabi branch, unrelated to this Dubai listing. | fixed
 2026-12-15 | event | 8d216be2-ebce-4a8d-a814-64c79ee0cbd9 | DSF Drone Show | end_time | End time 22:00 conflicts with the description's 10pm show, which would run past 22:00. | fixed
 2026-12-15 | event | 8d216be2-ebce-4a8d-a814-64c79ee0cbd9 | DSF Drone Show | venue | Venue hedges between The Beach and Bluewaters, reading like unresolved placeholder text. | open
 2026-12-15 | event | c816c8dd-07b9-42e8-96a5-9e9c758a80d5 | URBN Thursday Nights at Be Beach | description | Placeholder text: 'Details are to be announced' gives no real event information. | open
 2026-12-15 | event | 122d9553-c13f-43ce-8697-41cc4696bc48 | Speed Interval Session (Running) | is_free | is_free is false, but price_text says 'Free to join on Meetup'; the two contradict each other. | open
-2026-12-15 | event | a173db98-98fd-459f-ab20-ab0208f8221c | Toyota Freestyle Car Show Championship at LIWA | description | Says more rounds follow the second round, yet lists three date blocks including 21–22 December; the schedule is confusing. | open
-2026-12-15 | event | 59b56405-9dc2-4be8-b397-44f8fd7806cc | Souq Al Freej (Al Barsha Pond Park) | description | Refers to 'the same mix... listed for this stop', which reads as copied text about another listing and is not a clear description. | open
+2026-12-15 | event | a173db98-98fd-459f-ab20-ab0208f8221c | Toyota Freestyle Car Show Championship at LIWA | description | Says more rounds follow the second round, yet lists three date blocks including 21–22 December; the schedule is confusing. | fixed
+2026-12-15 | event | 59b56405-9dc2-4be8-b397-44f8fd7806cc | Souq Al Freej (Al Barsha Pond Park) | description | Refers to 'the same mix... listed for this stop', which reads as copied text about another listing and is not a clear description. | fixed
 2026-12-15 | event | 3822d197-30c4-42dd-ac9a-4ff4c3d659f5 | Barrio Fiesta Dubai 2027 | kid_friendly | Description advertises a family picnic and community performances, so kid_friendly false looks wrong. | open
 2026-12-15 | event | 1607ae36-2253-49ef-8f94-1cf10f12721c | Ras Al Khaimah New Year's Eve festival (RAKNYE) | is_free | Marked not free, but price_text and description say the festival is free from 4 PM. | open
 2026-12-15 | event | ecdc4153-3697-48f9-a6bd-1b430d41e175 | Mother of the Nation Festival (MOTN) 2026-27 Season | kid_friendly | Family festival with free under-10 admission every Monday is marked not kid-friendly. | open
@@ -1353,8 +1353,8 @@
 2026-12-15 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:time | Card lists 12:00-16:00, but the page gives 1PM-4PM. [strona: „Every Saturday • 1PM - 4PM”] | false
 2026-12-15 | deal | 051d601e-acd7-4b08-a93d-faf264733674 | Amazing Sundays Brunch | src:price | Card lists AED 450 house beverages, but the page gives AED 500 for in-house beverages. [strona: „AED 500 package with in house beverages”] | fixed
 2026-12-15 | event | 18979c80-85d5-43aa-a80d-34ddd0306cb9 | Carols by Candlelight Under the Tree at Winter City | src:price | Card says 'Price from: 60 AED', but the page lists a single event price of 145. [strona: „Price • ê 145 Al Wasl Plaza English”] | fixed
-2026-12-15 | event | 828ec935-7700-4244-a4a5-54c2e7294577 | Tarabband with NOON & Friends | is_free | is_free is false but price_text says Free. | open
-2026-12-15 | event | eff77c72-87e7-49c0-b2cf-ffb5040049a3 | Home Alone and Home Alone 2 Screening | is_free | is_free is false but price_text says Free. | open
+2026-12-15 | event | 828ec935-7700-4244-a4a5-54c2e7294577 | Tarabband with NOON & Friends | is_free | is_free is false but price_text says Free. | fixed
+2026-12-15 | event | eff77c72-87e7-49c0-b2cf-ffb5040049a3 | Home Alone and Home Alone 2 Screening | is_free | is_free is false but price_text says Free. | fixed
 2026-12-15 | event | ce26fb89-b144-4fe0-98a2-e9d782945103 | ADNOC Abu Dhabi Marathon 2027 | description | A 55% off, 72-hour discount is unrelated to a marathon event and reads like a shop promotion. | open
 2026-12-15 | event | 2817115d-118d-402b-9a33-df0e8982059b | Georgia Trip | title | "Georgia Trip" is a trip to Georgia, outside the UAE, so it is not a reason to go out in the UAE. | open
 2026-12-15 | event | 56c582da-6cdc-4c7b-be1d-4032c15da8ae | The Middle East Car and Bike Week 2027 in Dubai | category | An automotive show is an exhibition, not a sport; category 'sport' looks wrong. | open
@@ -1363,42 +1363,42 @@
 2026-12-15 | event | a2d5605c-1bb2-4239-ab63-49a1f4b8ba72 | UN Chamber Music Society Concert | venue | Venue Carnegie Hall's Weill Recital Hall is in New York, outside the UAE, but card is filed under Abu Dhabi. | open
 2026-12-15 | event | 82d5d764-47a6-42b7-9ce2-e9b03bdfe4e6 | Coffee Meets Conversations and New Friends | is_free | Marked not free, but price_text says free to join on Meetup. | open
 2026-12-15 | event | 8db1400d-91ed-4270-bc30-adb7f138cd75 | Sergey Orlov at Jafza One Convention Centre | start_time | Start time 18:00 contradicts the stated shows at 19:00 and 22:00. | fixed
-2026-12-15 | event | c5e5af7b-3751-44c9-852a-e910420091c1 | Elf Camp in Winter City | description | Text 'listed as new on the page' is a leftover website artifact, not event information. | open
-2026-12-15 | event | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | AHPC Festive League | description | Describes the source page rather than the event; says no venue is given, yet the venue field is filled. | open
+2026-12-15 | event | c5e5af7b-3751-44c9-852a-e910420091c1 | Elf Camp in Winter City | description | Text 'listed as new on the page' is a leftover website artifact, not event information. | fixed
+2026-12-15 | event | 441e7e8c-6af1-4d34-95d7-b974ccbfba84 | AHPC Festive League | description | Describes the source page rather than the event; says no venue is given, yet the venue field is filled. | fixed
 2026-12-15 | event | 07393cad-806a-4ac9-9e10-03f7b443edea | Cant’ Pay? Won’t Pay! | description | Describes the listing page and raw 'Buy tickets' website text; gives no real event details. | open
-2026-12-15 | event | 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726 | Words Create Worlds FREEHAND Abu Dhabi | is_free | Price text says free to join on Meetup, but is_free is false. | open
+2026-12-15 | event | 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726 | Words Create Worlds FREEHAND Abu Dhabi | is_free | Price text says free to join on Meetup, but is_free is false. | fixed
 2026-12-15 | event | 1d8c90a4-d922-4c12-a6e8-663e1ff2fe38 | Dubai Racing Carnival: Festive Friday | description | Description says the page gives no venue or price, yet venue and prices are filled in. | open
-2026-12-15 | event | 11090920-cfb7-4a01-9230-ce5f60203c13 | Ajman Food Festival | description | Text is a call for businesses to register or take part, not a reason for visitors to go out. | open
+2026-12-15 | event | 11090920-cfb7-4a01-9230-ce5f60203c13 | Ajman Food Festival | description | Text is a call for businesses to register or take part, not a reason for visitors to go out. | fixed
 2026-12-15 | event | a0a77d13-3016-4657-b58c-3f1be57a6093 | New Year's Eve with Cirque du Soleil | description | Description says the listing gives no date, venue or price, contradicting the filled fields and reading as listing-page text. | open
 2026-12-15 | event | 9785246b-cdc6-41c1-a2fe-e321236d199d | Run for Your Life 2027 - Powered by Kcal | description | "A new date listed" is listing-page commentary, not a reason to attend the run. | open
-2026-12-15 | event | ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e | Christmas Porcelain Workshop with Hajar Alblooshi | sample | brak linku | open
+2026-12-15 | event | ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e | Christmas Porcelain Workshop with Hajar Alblooshi | sample | brak linku | unsure
 2026-12-16 | event | c3d33171-7a7a-4463-ba03-bd0267661e00 | SNEAKY | title | Title is written in ALL CAPS; should use normal capitalisation. | open
 2026-12-16 | event | 074c8d22-5597-4421-a94d-238fabdf71d7 | Diljit Dosanjh | start_date | Description calls this a New Year's Eve show, but the date is 27 November 2027, not 31 December. | fixed
-2026-12-16 | event | 24ef4d17-b196-47c8-af7c-4f15c160d43d | Ladies' Night: Noël Edition at Le Chalet | venue | Title says Le Chalet, venue says Bar du Port, and the description places it at Yas Marina. Venue is inconsistent. | open
+2026-12-16 | event | 24ef4d17-b196-47c8-af7c-4f15c160d43d | Ladies' Night: Noël Edition at Le Chalet | venue | Title says Le Chalet, venue says Bar du Port, and the description places it at Yas Marina. Venue is inconsistent. | false
 2026-12-16 | event | 29029d25-fb77-4403-a29b-798e063fb527 | Meeting of Cleopatra and the Queen of Sheba (French theatre) | price_text | Early bird AED 130 price is not mentioned in the description, which lists only AED 150 and AED 140 for members. | false
 2026-12-16 | event | 92e6631b-6d1b-454a-8e3f-d928e2a56afc | A Toast to Midnight – Welcome 2027 | venue | Venue name is repeated and messy: 'JazzBar' and 'Jazz Bar' appear twice in one string. | open
 2026-12-16 | event | f537c892-897a-4be5-9fa4-fbd42d40afad | Le Carousel de Minuit (New Year's Eve) | description | Ordinary à la carte New Year's Eve dining with nothing special described; not a clear reason to go out. | open
 2026-12-16 | event | 2bcf8e5d-a008-459d-94d4-6e9e1fae1bc3 | Festive Sushi Saturday | start_date | Description says the offer runs 5 to 19 December, but the card's start and end dates are both 19 December. | fixed
-2026-12-16 | event | 5ec04c66-dc97-4e7d-9441-c5487fb938aa | Cinema Under the Stars: Detective Pikachu | is_free | Marked free, but the description states a paid beanbag option at AED 30. | open
+2026-12-16 | event | 5ec04c66-dc97-4e7d-9441-c5487fb938aa | Cinema Under the Stars: Detective Pikachu | is_free | Marked free, but the description states a paid beanbag option at AED 30. | false
 2026-12-16 | event | a936a7c2-313e-4474-b1ec-c3230b20f563 | Candlelight: Coldplay vs. Imagine Dragons | end_date | Description says a second evening follows on 27 March 2027, but the card lists only 22 January 2027. | false
 2026-12-16 | event | e5cc8d8a-850d-41c1-8168-bfd9ee7e56ca | Bani Yas Community Football Tournament | description | Mainly a player registration for a tournament, not a reason for the public to go out. | open
-2026-12-16 | event | f6b0aa00-c414-4001-8e9b-7a32aab3e1c8 | Hatta Festival at Leem Lake | kid_friendly | Described as a family festival with activities for all ages, yet kid_friendly is false. | open
+2026-12-16 | event | f6b0aa00-c414-4001-8e9b-7a32aab3e1c8 | Hatta Festival at Leem Lake | kid_friendly | Described as a family festival with activities for all ages, yet kid_friendly is false. | fixed
 2026-12-16 | event | 02db2891-3655-46bf-a477-fd51570fe1c6 | Family Affair | description | Text reads like a social media post with raw handles and refers to 'the post', not the event. | open
 2026-12-16 | event | 08e2bfa6-9d9d-41c7-851f-6efa920194ee | Signature Christmas Bûche de Noël | category | A cake sold as a product for purchase, not a reason to go out or an event. | open
-2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | kid_friendly | Description offers a children's package for ages 6–12, but kid_friendly is false. | open
+2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | kid_friendly | Description offers a children's package for ages 6–12, but kid_friendly is false. | fixed
 2026-12-16 | event | 4edfa65f-2979-4715-bda9-b51fb11e36d1 | Christmas Day Brunch at Café Nikki | end_time | end_time is 16:30, but the description says the brunch runs until 4:30 pm, which is 16:30; the start time 13:30 matches, so this looks correct. Check whether the description and end_time actually agree. | false
 2026-12-16 | event | 3cbe607d-0fcb-4d61-be7b-31cd927d0250 | New Year's Eve Gala at Soul St. | end_date | End time 00:30 is after midnight, so end date should be 2027-01-01, not 2026-12-31 (end appears before start). | false
 2026-12-16 | event | 223c3602-9b47-4448-af68-10d79ffe8049 | 23rd Sharjah Arabic Poetry Festival | venue | Placeholder text "venues to be announced" in the venue field. | open
 2026-12-16 | event | ba945b73-e185-4bee-a031-b1d0460289d3 | Politically Incorrect Comedy at The Clavichord | description | Contains raw website button text "Book Your Spot" and refers to another listing (MadCat), not this event. | open
-2026-12-16 | event | 6738ae28-b691-4be2-8f90-a255a18e3073 | Christmas Under the Stars at Glo | description | Meta commentary about the caption instead of event details; gives no real reason to visit. | open
+2026-12-16 | event | 6738ae28-b691-4be2-8f90-a255a18e3073 | Christmas Under the Stars at Glo | description | Meta commentary about the caption instead of event details; gives no real reason to visit. | fixed
 2026-12-16 | event | 45d68cac-4f67-4604-9a99-92dd549b6c38 | The Mermaid Kingdom Weekend Show | start_date | Description lists show dates 11, 18 and 25 December, but start date 2026-12-19 excludes 18 and 11. | false
 2026-12-16 | event | 1dac0951-d275-4153-a7c2-9811134318de | New Year's Eve at M Studio – A Creek-Side Countdown | description | "Entertainment by Dubai Creek in Deira" is garbled; Dubai Creek is a waterway, not an entertainment provider. | open
 2026-12-16 | event | 0a17fa27-0ee0-483e-9c73-69040dc90401 | New York, New Year Eve Set Menu at Brooklyn Chop House | venue | Title names Brooklyn Chop House but the venue is W Lounge, so the venue contradicts the title. | open
 2026-12-16 | event | cd9ad4be-dcd6-4458-b0c1-399f710b89f6 | Unplugged | description | Lineup lists raw social media handles and a website-style name (dadgar.ae) instead of readable artist names. | open
-2026-12-16 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Marked kid-friendly, but it is a beer-cafe brunch with unlimited alcohol; the bar/alcohol item should not be kid-friendly. | open
+2026-12-16 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Marked kid-friendly, but it is a beer-cafe brunch with unlimited alcohol; the bar/alcohol item should not be kid-friendly. | false
 2026-12-16 | event | 4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f | New Year's Eve Gala Dinner at Jumeirah Beach Hotel | end_time | End time 02:00 is set on the same end_date as the 19:00 start; it should fall on 1 January 2027. | false
-2026-12-16 | event | 5d1b7ba3-d423-410d-921e-9e238681e875 | MINT Market at Arabian Ranches 2 Souk | description | Says the market runs throughout December, but start and end dates cover only 24 to 27 December. | open
-2026-12-16 | event | b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c | Proper Sunday Roast at TH8 Palm | category | A standard Sunday roast brunch at a regular price with a drink is an ordinary menu item, not a reason to go out. | open
+2026-12-16 | event | 5d1b7ba3-d423-410d-921e-9e238681e875 | MINT Market at Arabian Ranches 2 Souk | description | Says the market runs throughout December, but start and end dates cover only 24 to 27 December. | false
+2026-12-16 | event | b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c | Proper Sunday Roast at TH8 Palm | category | A standard Sunday roast brunch at a regular price with a drink is an ordinary menu item, not a reason to go out. | false
 2026-12-16 | event | 038c9a09-4594-4536-b4db-d5a4dc5f8854 | The Bausa Live in Dubai – Bohemia Presents on 2 January | description | Contains listing-metadata sentence about when the listing was dated, not event information; should be removed. | open
 2026-12-16 | event | 2b95b7ee-4a27-4a6e-99f2-53721cbb15a5 | Art @ Embassies: Intercultural Dialogue | start_date | Description says the page gives no specific date, yet start and end dates are filled in. | fixed
 2026-12-16 | event | 2b95b7ee-4a27-4a6e-99f2-53721cbb15a5 | Art @ Embassies: Intercultural Dialogue | description | Listed as invite only, so it is not a public reason to go out. | open
@@ -1433,28 +1433,29 @@
 2026-12-16 | event | 2c4b020c-88e1-4c41-a92e-304d10f5fdc2 | Elf The Musical | src:date | Card start date 12 Dec conflicts with the page's listed run starting 18 Dec; the end date 20 Dec matches. [strona: „Fri 18 Dec - Sun 20 Dec”] | fixed
 2026-12-16 | event | 9b18e923-9827-4878-9058-66826431da2c | Candlelight: Christmas Classics | src:time | Card lists 17:00 at Al Nojoom Ballroom on 19 Dec; page lists the 19 Dec Al Nojoom show at 9:00 PM. [strona: „Candlelight: Tribute to Fairuz Al Nojoom Ballroom 9:00 PM”] | fixed
 2026-12-16 | event | 9b18e923-9827-4878-9058-66826431da2c | Candlelight: Christmas Classics | src:price | Card price is AED 200; the page's 19 Dec Al Nojoom listing shows AED150.00. [strona: „Al Nojoom Ballroom 9:00 PM From AED150.00”] | fixed
-2026-12-16 | event | c3943445-c416-4314-b2f8-7a5ab4cfd3ee | Christmas Madness Brunch | description | Description places the brunch at McGettigan's JLT, but the venue field says Dubai Production City. | open
+2026-12-16 | event | c3943445-c416-4314-b2f8-7a5ab4cfd3ee | Christmas Madness Brunch | description | Description places the brunch at McGettigan's JLT, but the venue field says Dubai Production City. | fixed
 2026-12-16 | event | 2af49482-f25d-4c51-95fc-23495c049970 | Secret Jungle Brunch - Christmas Day Edition at Mama Zonia | start_time | Start time is 12:30, but the description says the brunch runs from 13:00 to 16:30. | open
-2026-12-16 | event | 35a5ff8a-ad7d-48fa-ba81-131c6de1176f | DYC Book Club @JLT | is_free | is_free is false, but price_text says it is free to join on Meetup. | open
+2026-12-16 | event | 35a5ff8a-ad7d-48fa-ba81-131c6de1176f | DYC Book Club @JLT | is_free | is_free is false, but price_text says it is free to join on Meetup. | false
 2026-12-16 | event | 839c070d-c0cc-43ac-b834-e6e2f91a542c | Bohemia Presents Dimitri Vegas | price_text | "STARTING FROM 125" gives no currency and is in all caps, unlike the other price fields. | open
 2026-12-16 | event | 0e8f05b7-c097-4ef8-8f43-f73b5550fc4e | Anirudh Live in Concert | description | Raw social-media text ("link in the account's bio") instead of a usable description; the card promotes registration only. | open
 2026-12-16 | event | 07e2b683-8557-40c2-99f5-65fcc904673d | THEEB8 - Run. Ski. Row. Repeat. | description | Says "listed under fitness", which is listing metadata, not event content, and conflicts with the sport category. | open
 2026-12-16 | event | 1fd178c4-ab6e-4afe-8d98-b1dcb01ce4e6 | SKECHERS Expo Night Run: 21.1km/10km/5km/3km | description | "Listed with a new date" is an internal listing note, not reader-facing event description. | open
 2026-12-16 | event | 4f5bcb94-a031-462c-ab5c-0f736fec07fa | OCEANMAN Dubai | description | "Listed with a new date" is an internal listing note, not reader-facing event description. | open
 2026-12-16 | event | fbdfa755-2d44-4399-b4fc-7baefba1a415 | RAK Night Market (Period 2) | description | Describes a thank-you social post rather than the event itself, and gives no real event information. | open
-2026-12-16 | event | a2199fe9-0f6e-48b8-b31e-85bde08f03d1 | Monday Indoor Basketball | is_free | Price text says free to join, but is_free is false. The two contradict each other. | open
-2026-12-16 | event | a2199fe9-0f6e-48b8-b31e-85bde08f03d1 | Monday Indoor Basketball | description | Placeholder text tells readers to check a description that is not shown. Not usable as a real description. | open
+2026-12-16 | event | a2199fe9-0f6e-48b8-b31e-85bde08f03d1 | Monday Indoor Basketball | is_free | Price text says free to join, but is_free is false. The two contradict each other. | false
+2026-12-16 | event | a2199fe9-0f6e-48b8-b31e-85bde08f03d1 | Monday Indoor Basketball | description | Placeholder text tells readers to check a description that is not shown. Not usable as a real description. | fixed
 2026-12-16 | event | 6118d942-d99a-4c6d-aafa-99f3589d01b6 | Abu Dhabi Falconer Programme | description | Refers to registering children for 'the run', which is not mentioned elsewhere. Reads as registration text for a falconry programme. | open
 2026-12-16 | event | 038c9a09-4594-4536-b4db-d5a4dc5f8854 | The Bausa Live at Bohemia | price_text | Contains the '/' character as a raw separator; should be reworded for display. | open
 2026-12-16 | event | 17ab190d-4b80-4f37-b913-eb3043fa86e6 | Al Dhafra Falconer Programme | city | Al Dhafra is a region of Abu Dhabi emirate, not Ras Al Khaimah; the city does not match the programme. | open
 2026-12-16 | event | 6353d08d-00ef-4552-a834-a638bc48dd12 | Join Fitness Bootcamp – Break Your Routine, Feel Stronger – First Session FREE | is_free | Title and price_text say the first session is free, but is_free is false. | open
-2026-12-16 | event | 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726 | Words Create Worlds FREEHAND Abu Dhabi | description | Description is meta text ('listed as Words Create Worlds') rather than describing the session or its content. | open
+2026-12-16 | event | 1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726 | Words Create Worlds FREEHAND Abu Dhabi | description | Description is meta text ('listed as Words Create Worlds') rather than describing the session or its content. | fixed
 2026-12-16 | event | 546607ec-853e-4843-a93c-64abe61be808 | Rally Social Ride 🚴 No-Drop Group Cycling | venue | Venue text is malformed and duplicated: "Dubai Dubai, Dubai United Arab Emirates". | open
 2026-12-16 | event | 123214a8-8d85-46f0-a65b-32aa75964a5f | Friday Indoor Badminton | description | Description only says to check the description for details, so it gives no actual information. | open
 2026-12-16 | event | 9bc841dc-87f5-46f5-954b-ce5d1a586216 | Galette des Rois at BOTA | title | A seasonal pastry on a price list at AED 120 reads as an ordinary product, not a reason to go out. | open
 2026-12-16 | event | 81087e6e-2b81-42e1-a0d4-07f62253a6cc | Dance at the Park (Showcase) | description | Says the listing gives no venue, but the venue field names Umm Al Emarat Park. Also reads as listing metadata, not a reason to go out. | open
 2026-12-16 | event | 3a8e460c-58cf-45b7-b036-56afa3d2d95d | Salsa Level 2 & 3 Classes | description | Says no venue is listed, but the venue field gives Cobra Fitness Abu Dhabi. | open
-2026-12-16 | event | 23f21ca4-c0f2-4479-a633-9d3830b59ccc | AFROBEATS Dance Class (Ladies) | description | Says the listing gives no venue, but the venue field gives Universal Dance & Music Arts. | open
+2026-12-16 | event | 23f21ca4-c0f2-4479-a633-9d3830b59ccc | AFROBEATS Dance Class (Ladies) | description | Says the listing gives no venue, but the venue field gives Universal Dance & Music Arts. | fixed
 2026-12-16 | place | f689bf1e-e392-402f-bbf0-3229381faf2c | Palma Bowling Club | kid_friendly | Set to false, but the description says it is good for families and birthday parties, with arcade games. | open
 2026-12-16 | place | 1607f729-cfd4-4c8f-ae41-d107a51e2faa | Museum of the Future | hours_text | Museum is temporarily closed with reopening only planned for 2027, so it is not a reason to go out now. | open
 2026-12-16 | place | 8a46d8f0-4864-49e1-a706-a21dc9c87b11 | The Dubai Balloon | hours_text | Balloon is temporarily not flying with no reopening date, so it is not a reason to go out now. | open
+2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | official_url | Link prowadzi do McGettigan's Souk Madinat, a karta to Creek Kitchen (Marriott Marquis Dubai Creek) – sprawdzić link i cenę AED 116. | open
