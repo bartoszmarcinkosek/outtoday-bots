@@ -1781,6 +1781,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['3cdb9079-500a-4a7f-b20a-7e674bc67da6', ['dinner-50']],  // Romantic Dinner at the Beach (Fairmont Ajman) – stolik na plaży o zachodzie
+  ['0e3c2ae8-a852-4ed2-a5d9-2b1ec39cc409', ['happy_hour-8']],  // Wine and Dine at Bar Muda – wino i deska serów
+  ['d3bace22-4233-4d1c-a0ff-0702189fda4b', ['cooking-1']],  // Little Pizzaioli – warsztat gotowania, nie gotowa pizza
   ['d5411d8b-d6ee-49ba-a8b5-8e812418322e', ['ice_rink_kids-70']],  // Ice Skating Winter Camp (Zayed Sports City) – dzieci na lodowisku (GPT 14.12, wcześniej niewidoczne przez zły format nazwy)
   ['c8cd768c-3a6a-48c7-aaad-ea02c338129e', ['xmas_roast-70']],  // Christmas Eve Festive Roast – świąteczna pieczeń w restauracji w dzielnicy z ogrodami, bez morza (GPT 14.12) (przegląd 16.12)
   ['f541e1c0-f47b-491d-afc5-7526ed0aad94', ['dinner-30']],  // Seafood Dinner Buffet – owoce morza, nie kebaby (przegląd 16.12)

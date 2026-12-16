@@ -97,6 +97,9 @@ for path in files:
     _ap = {(u if isinstance(u, str) else u["id"]) for u in d.get("approve_event_ids", [])} - ev_ids
     ev_ids |= _ap; NOFIX |= _ap
     dl_ids |= {u["id"] for u in d.get("update_deal_ids", [])}
+    # 16.12.2026: to samo dla ofert – zatwierdzane przez approve_deal_ids nie były sprawdzane („checked 0”)
+    _apd = {(u if isinstance(u, str) else u["id"]) for u in d.get("approve_deal_ids", [])} - dl_ids
+    dl_ids |= _apd; NOFIX |= _apd
     pl_ids |= {u["id"] for u in d.get("update_place_ids", [])}
     rejected = set(d.get("reject_event_ids", [])) | set(d.get("reject_deal_ids", [])) | set(d.get("reject_places", []))
     ev_ids -= rejected; dl_ids -= rejected; pl_ids -= rejected
