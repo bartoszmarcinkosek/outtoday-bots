@@ -1737,7 +1737,7 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   // tester B 17.12: brunch / lunch w lokalu o znanej kuchni dostawał zdjęcie z ogólnej puli (pancakes w Barbossie, ryba w Hutongu, ognisko na plaży w PizzaExpress)
   [/barbossa/i, /^deal:(brunch|lunch|dinner)/, ['dinner-13']],
   [/hutong/i, /^deal:(lunch|dinner)/, ['brunch-53', 'lunch-5']],
-  [/pizza ?express|bussola/i, /^deal:(brunch|lunch|dinner|night_out)/, ['dinner-12', 'italian-2']],
+  [/pizza ?express|bussola/i, /^deal:(brunch|lunch|dinner)/, ['dinner-12', 'italian-2']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
@@ -2694,6 +2694,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['51d3ff95-9cac-4c63-8004-2fbe57fba381', ['lunch-6']],  // Besh Business Lunch – kuchnia turecka, nie bowl z awokado (tester B 17.12)
   ['54996613-cd1c-4bc7-8d65-3433be237518', ['dinner-13']],  // Saturday Brunch Barbossa – kuchnia meksykańska, nie pancakes (tester B 17.12)
   ['5a555f0e-7ec0-42e0-ae1c-ff406b63bf03', ['dinner-13']],  // Business Lunch Barbossa – kuchnia meksykańska (tester B 17.12)
+  ['8c4c2bf0-12fb-47aa-bc84-528a166fca8c', ['xmas-95']],  // Christmas Day at Umm Al Emarat Park – choinka na dworze, nie domek z piernika w lobby (tester B 17.12)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
