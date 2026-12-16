@@ -754,6 +754,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['xmas-116', /santa|famil|kids|child|grotto/i],
   ['xmas-111', /party|night|gala|rooftop|celebrat|ladies|drinks|nye/i],
   ['xmas-104', /beach|resort|pool|day ?pass/i],
+  ['santa-61', /\bski\b|snow|frost/i],  // 16.12: ludzie w płaszczach – tylko tam, gdzie jest śnieg (Ski Dubai)
   ['xmas-117', /\btea\b/i],  // 16.12: patera do herbaty tylko przy świątecznej herbatce, nie przy brunchu
   ['xmas-70', /gingerbread/i],  // 16.12: domek z piernika w holu – nie przy kolacjach i brunchach (kontrola AI: słabe)
   // tester B 10.12: Topgolf nocą z panoramą (golf-62) przy turnieju zawodowym (Hero Dubai Desert Classic) – drugi raz po Abu Dhabi Championship 9.12: reguła zamiast PHOTO_PICK
@@ -1687,10 +1688,10 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/film concert|home alone 2.*live in concert|lord of the rings in concert/i, /^event/, ['lm_etihad_arena_in-1', 'orchestra-80']],
   [/snegurochka|snow maiden|morozko/i, /^event/, ['theatre-82']],
   [/esmeralda/i, /^event/, ['theatre-81']],
-  [/swan lake|nutcracker in krasota/i, /^event:(?!food)/, ['theatre-50']],
+  [/swan lake(?!.*brunch)|nutcracker in krasota/i, /^event/, ['theatre-50']],
   [/pluma circus/i, /^event/, ['theatre-62']],
   [/(live|in concert) at al majaz/i, /^event/, ['concert-50', 'concert-51']],  // koncert, nie spektakl („amphitheatre” łapało teatr)
-  [/kokan mela|folk akhyan|come on keralam/i, /^event/, ['indian_dance-60', 'kathak-60']],
+  [/kokan mela|folk akhyan|come on keralam|\bpooram\b/i, /^event/, ['indian_dance-60', 'kathak-60']],
   [/abba reunion/i, /^event/, ['concert-51', 'theatre-40']],
   // jedzenie
   [/raclette/i, /^event/, ['raclette-70', 'raclette-71']],
@@ -1730,7 +1731,7 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/lad(ies|y'?s) day|ladies who drift|ladies by the pool/i, /^deal/, ['day_pass-5', 'day_pass-40', 'day_pass-1']],
   [/sharjah new year'?s eve fireworks/i, /^event/, ['fireworks-1', 'nye-3']],  // Al Majaz to środek miasta, nie wydmy
   [/emaar nye/i, /^event/, ['lm_burj_khalifa-31', 'nye-1']]  /* 11.12 Bartosz: Burj Khalifa z fontannami */,
-  [/festive season at global village/i, /^event/, ['xmas-103']],
+  [/festive season at global village|festive market/i, /^event/, ['xmas-103']],  // jarmark wśród palm
   [/festive season at .*(mall|square)|festive winter entertainment|santa's festive experience/i, /^event/, ['xmas-101']],  // choinka w centrum handlowym
   [/wild festive season/i, /^event/, ['xmas-74']],
 ];
@@ -1974,7 +1975,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ddfc1497-b85c-4266-b66b-06e6777166a3', ['dj-50']],  // Coco NYE – lounge z DJ-em
   ['c22e4757-b3c3-4aae-bf9c-bd9a3f33d11f', ['cookie_decorating-1']],  // Cookie & Gingerbread Decoration
   ['e4066a6b-1890-43cd-ab05-ff42f802d224', ['xmas-60']],  // Festive Village at Dubai Safari Park – wioska na zewnątrz
-  ['29266187-33d7-435e-8def-32dd9f634b9b', ['santa-61']],  // Santa Arrives on the Beach – Mikołaj
+  ['29266187-33d7-435e-8def-32dd9f634b9b', ['xmas-74']],  // Santa Arrives on the Beach – Mikołaj
   ['b18e4ccf-6a75-4dd5-ae8c-203f28de43d2', ['santa-61']],  // Letter to Santa at Yas Mall – Mikołaj w środku
   ['d2d676db-6619-4510-b1bf-d5c70960da89', ['horseriding-1']],  // Winter Equestrian Camp – jazda konna
   ['ef86b45f-4b64-451e-a85a-edb019eb770f', ['kids_indoor-1']],  // Winter Camp at Reem Mall (Orange Wheels)
