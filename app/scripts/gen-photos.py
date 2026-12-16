@@ -6,7 +6,8 @@ files = sorted(f for f in os.listdir(os.path.join(root, 'assets/photos')) if f.e
 # Pliki zostają w repo; po usunięciu nazwy z DISABLED wrócą przy następnym generowaniu.
 _ts = open(os.path.join(root, 'src/photos.ts'), encoding='utf-8').read()
 _m = re.search(r"const DISABLED = new Set\(\[(.*?)\]\)", _ts, re.S)
-_disabled = set(re.findall(r"'([^']+)'", _m.group(1))) if _m else set()
+# 16.12: komentarze wycinane przed czytaniem nazw – apostrof w komentarzu („Ladies' Night”) psuł pary cudzysłowów i wyłączone zdjęcia wracały do paczki
+_disabled = set(re.findall(r"'([^'\n]+)'", re.sub(r'//[^\n]*', '', _m.group(1)))) if _m else set()
 files = [f for f in files if f[:-4] not in _disabled]
 # 30.11: konkretne miejsce (lm_*) z choć jednym prawdziwym zdjęciem (podpis w photos/credits.json) i tak nie pokazuje
 # zdjęć z AI (photos.ts) – te pliki też nie trafiają do aplikacji (zwolnione miejsce w limicie 1000 plików).
