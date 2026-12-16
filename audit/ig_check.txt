@@ -1,17 +1,8 @@
-cargo | cargodubai | brunch
-reel | reelcinemas | dune
-aqua | rosewoodabudhabi | brunch
-paradiso | paradisoabudhabi | brunch
-ibn | ibnalbahr.ae | brunch
-akira | akirabackdubai | ladies
-akira2 | akirabackdubai | sunday
-akira3 | akirabackdubai | six
-wander | jwmarriottmarquisdubai | wanderlust
-feast | sheratongranddubai | seafood
-hinky | alainrotana | brunch
-murphy | alghazalgolfclub | ladies
-t23 | twentythreedubai | happy
-canary | canaryclubdubai | chicas
-mamazonia | mamazoniadubai | new year
-sbc | saadiyatbeachclub | pass
-almaya | almayaisland | splash
+Mount Mirbad | by.mirbad | mirbad
+Qasr Al Hosn | qasralhosn | witness
+Cinema Akil | cinemaakil | anywhere
+Umm Al Emarat Park | ummalemaratpark | festive
+Stray Dogs Center | straydogscenter | parker
+Theatre by QE2 | theatrebyqe2 | december
+Theatre by QE2 | theatrebyqe2 | carol
+Legoland Dubai | legolanddubai | make & take
