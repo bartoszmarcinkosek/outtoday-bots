@@ -296,4 +296,7 @@ export const PHOTO_OFF = new Set<string>([
   'c3943445-c416-4314-b2f8-7a5ab4cfd3ee', // Christmas Madness Brunch – AI 2026-12-16: Looks like a night formal party, not a daytime 12-4PM pub brunch. (było xmas-73)
   '5236f81c-1cdc-43f8-b616-992bc81823b3', // Christmas Eve Rooftop Latin Fiesta at Luchador – AI 2026-12-16: Traditional roast turkey dinner doesn't match a Latin fiesta buffet at a rooftop venue (było xmas-114)
   '0a71652a-58f3-4058-babd-4091fd0c7cda', // Wednesday Pilates and Beach Day – AI 2026-12-16: Evening sunset picture for a 09:00 morning Pilates session (było yoga-50)
+  'af6ceddc-7f6a-4aec-95a8-8ed19c2cf198', // Golden Ticket Festive Chocolate Bar Promotion – AI 2026-12-16: Pasta-making class photo for a chocolate bar promotion; wrong kind of activity. (było cooking-1)
+  'b8992e74-e083-41ca-bdbf-d8a0a8739cb0', // Latin Jazz Dance Class – AI 2026-12-16: Card is listed as a ladies' class, but the photo shows a man and couple. (było dance-1)
+  'eaa00a03-1c69-4833-9c2e-3dc215d7d2f9', // Highlander 1Day at Mohonk Preserve – AI 2026-12-16: Boxing arena doesn't match an outdoor trail adventure event. (było sport-4)
 ]);

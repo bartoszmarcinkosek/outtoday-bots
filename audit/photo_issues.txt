@@ -345,3 +345,6 @@
 2026-12-16 | event | 5236f81c-1cdc-43f8-b616-992bc81823b3 | Christmas Eve Rooftop Latin Fiesta at Luchador | got xmas-114 | AI: Traditional roast turkey dinner doesn't match a Latin fiesta buffet at a rooftop venue
 2026-12-16 | event | c8e7d930-bb4f-4070-97d0-7a6e73ab206d | Horse Grooming Experience | got horse-80 | AI WEAK: Shows desert trekking at sunset, not stable grooming or horses up close in a stable
 2026-12-16 | deal | 0a71652a-58f3-4058-babd-4091fd0c7cda | Wednesday Pilates and Beach Day | got yoga-50 | AI: Evening sunset picture for a 09:00 morning Pilates session
+2026-12-16 | event | af6ceddc-7f6a-4aec-95a8-8ed19c2cf198 | Golden Ticket Festive Chocolate Bar Promotion | got cooking-1 | AI: Pasta-making class photo for a chocolate bar promotion; wrong kind of activity.
+2026-12-16 | event | b8992e74-e083-41ca-bdbf-d8a0a8739cb0 | Latin Jazz Dance Class | got dance-1 | AI: Card is listed as a ladies' class, but the photo shows a man and couple.
+2026-12-16 | event | eaa00a03-1c69-4833-9c2e-3dc215d7d2f9 | Highlander 1Day at Mohonk Preserve | got sport-4 | AI: Boxing arena doesn't match an outdoor trail adventure event.
