@@ -1,0 +1,7 @@
+{
+ "note": "16.12.2026: przegląd stron 223 wydarzeń na 19–21.12 (diag_launch) i 3 kart z zaległych zgłoszeń. Secret Jungle Brunch: strona organizatora podaje 13:00–16:30. Brunchtopia at Creek Kitchen: link prowadził do innego wydarzenia (McGettigan's Souk Madinat, inne ceny) – karta ukryta do potwierdzenia u lokalu. Fałszywe alarmy: Cielo (strona biletów podaje 25.12), Candlelight Fairuz 19.12 i Christmas Classics 20.12 (zgodne z Fever), Sleepover SeaWorld, Ppito's (każda sobota), Desi Fusion (dwa dni).",
+ "fix_ids": [
+  {"table": "events", "id": "2af49482-f25d-4c51-95fc-23495c049970", "set": {"start_time": "13:00"}},
+  {"table": "events", "id": "006458f2-ada1-4eca-831e-a6626ef39067", "set": {"status": "pending"}}
+ ]
+}

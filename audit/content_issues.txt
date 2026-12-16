@@ -839,7 +839,7 @@
 2026-12-10 | place | c04bbd7b-5891-47a1-ae16-da61e0323805 | Al Jahili Fort | src:time | Card lists 10:00 to 18:00 daily, with Friday 14:00 to 18:00. The page gives a 9am to 7pm schedule with no Friday difference. [strona: „OPENING HOURS 9:00am -7:00pm Free entry”] | unsure
 2026-12-11 | event | 4514a006-59dc-4cd6-9eb2-b2561cd7e61f | AD Ports Group Gran Fondo Abu Dhabi 2026 | venue | Hazza bin Zayed Stadium is in Al Ain, but the city is set to Abu Dhabi; the venue text mixes two locations. | fixed
 2026-12-11 | event | 58c0ff22-2013-45c6-b6db-7625a0960ca0 | Cielo Christmas Eve Dinner | start_date | Title says Christmas Eve, but the start date is 25 December rather than 24 December. | unsure
-2026-12-11 | event | 58c0ff22-2013-45c6-b6db-7625a0960ca0 | Cielo Christmas Eve Dinner | kid_friendly | Card has separate child prices (ages 5–12) for the dinner, yet kid_friendly is false. | open
+2026-12-11 | event | 58c0ff22-2013-45c6-b6db-7625a0960ca0 | Cielo Christmas Eve Dinner | kid_friendly | Card has separate child prices (ages 5–12) for the dinner, yet kid_friendly is false. | false
 2026-12-11 | event | 7ba0eaff-e570-4590-82e2-1fc07e3af435 | Alfred Basbous: Sculpting the Line | description | Description is cut mid-sentence: 'published in.' ends without a year or completion. | fixed
 2026-12-11 | event | 0447da8c-cb5e-4648-a09e-4171374f361b | Elite Running Race | description | Description is listing meta-commentary about missing details, not a description of the event. | false
 2026-12-11 | event | 6c11afe5-b634-422f-96ed-468ba267a29f | Dimash Qudaibergen | description | Placeholder-style text about the listing; the main reason to attend is the presale registration, not the event. | open
@@ -1434,7 +1434,7 @@
 2026-12-16 | event | 9b18e923-9827-4878-9058-66826431da2c | Candlelight: Christmas Classics | src:time | Card lists 17:00 at Al Nojoom Ballroom on 19 Dec; page lists the 19 Dec Al Nojoom show at 9:00 PM. [strona: „Candlelight: Tribute to Fairuz Al Nojoom Ballroom 9:00 PM”] | fixed
 2026-12-16 | event | 9b18e923-9827-4878-9058-66826431da2c | Candlelight: Christmas Classics | src:price | Card price is AED 200; the page's 19 Dec Al Nojoom listing shows AED150.00. [strona: „Al Nojoom Ballroom 9:00 PM From AED150.00”] | fixed
 2026-12-16 | event | c3943445-c416-4314-b2f8-7a5ab4cfd3ee | Christmas Madness Brunch | description | Description places the brunch at McGettigan's JLT, but the venue field says Dubai Production City. | fixed
-2026-12-16 | event | 2af49482-f25d-4c51-95fc-23495c049970 | Secret Jungle Brunch - Christmas Day Edition at Mama Zonia | start_time | Start time is 12:30, but the description says the brunch runs from 13:00 to 16:30. | open
+2026-12-16 | event | 2af49482-f25d-4c51-95fc-23495c049970 | Secret Jungle Brunch - Christmas Day Edition at Mama Zonia | start_time | Start time is 12:30, but the description says the brunch runs from 13:00 to 16:30. | fixed
 2026-12-16 | event | 35a5ff8a-ad7d-48fa-ba81-131c6de1176f | DYC Book Club @JLT | is_free | is_free is false, but price_text says it is free to join on Meetup. | false
 2026-12-16 | event | 839c070d-c0cc-43ac-b834-e6e2f91a542c | Bohemia Presents Dimitri Vegas | price_text | "STARTING FROM 125" gives no currency and is in all caps, unlike the other price fields. | open
 2026-12-16 | event | 0e8f05b7-c097-4ef8-8f43-f73b5550fc4e | Anirudh Live in Concert | description | Raw social-media text ("link in the account's bio") instead of a usable description; the card promotes registration only. | open
@@ -1458,4 +1458,4 @@
 2026-12-16 | place | f689bf1e-e392-402f-bbf0-3229381faf2c | Palma Bowling Club | kid_friendly | Set to false, but the description says it is good for families and birthday parties, with arcade games. | open
 2026-12-16 | place | 1607f729-cfd4-4c8f-ae41-d107a51e2faa | Museum of the Future | hours_text | Museum is temporarily closed with reopening only planned for 2027, so it is not a reason to go out now. | open
 2026-12-16 | place | 8a46d8f0-4864-49e1-a706-a21dc9c87b11 | The Dubai Balloon | hours_text | Balloon is temporarily not flying with no reopening date, so it is not a reason to go out now. | open
-2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | official_url | Link prowadzi do McGettigan's Souk Madinat, a karta to Creek Kitchen (Marriott Marquis Dubai Creek) – sprawdzić link i cenę AED 116. | open
+2026-12-16 | event | 006458f2-ada1-4eca-831e-a6626ef39067 | Christmas Day Brunchtopia at Creek Kitchen | official_url | Link prowadzi do McGettigan's Souk Madinat, a karta to Creek Kitchen (Marriott Marquis Dubai Creek) – sprawdzić link i cenę AED 116. | unsure
