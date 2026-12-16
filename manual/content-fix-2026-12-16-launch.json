@@ -1,0 +1,138 @@
+{
+ "note": "16.12.2026: zaległe zgłoszenia bota treści dla kart na 19–25.12 (Bartosz: „1-4 ok”). Flagi kid_friendly wynikają z cen/atrakcji dla dzieci podanych na karcie; z opisów usunięte zdania-notatki i nieaktualne terminy.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "271aa2b7-7856-4a54-816b-9178e25296e7",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3f1b707-5ef2-40da-9125-9331d5e65366",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "5051cc36-2e42-4d5e-8f8e-da48240c7cb5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b86ad078-c75e-4893-ba66-6afb443ba06f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "024fcaba-2079-488e-b5d9-db48d8f63f0f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c1966c60-a14b-4e24-ae12-4d218ae9528b",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f6b0aa00-c414-4001-8e9b-7a32aab3e1c8",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "12c77bab-c726-4c95-a97f-99f8367328fd",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "497d640a-df9a-4565-95db-ed81fdc4f107",
+   "set": {
+    "category": "culture"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3ebd04ae-2a76-4403-8de7-70ef6fb39cf2",
+   "set": {
+    "description": "A three-week winter camp for children aged 3 to 10, running Monday to Friday with creative activities and discoveries. Abu Dhabi locations include Reem Mall, Al Wahda Mall and Al Raha Shopping Mall."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3d185dfe-2e30-4872-828e-5b9079aa63ad",
+   "set": {
+    "description": "A sports camp during the winter break in Ras Al Khaimah, running 15 to 30 December from 10:00 AM to 2:00 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3d3c36fd-796c-44b6-9a67-a052cdda143e",
+   "set": {
+    "description": "A run of intensives, open rehearsals and masterclasses under the Festival Academy, held in Abu Dhabi from 20 to 30 December 2026."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1bdfca7e-5c32-49e9-aa1a-70c8e0a3b726",
+   "set": {
+    "description": "A recurring Sunday session by FREEHAND art Abu Dhabi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7f51886c-34af-449a-bc0d-797b3f32ef54",
+   "set": {
+    "description": "A festive Christmas Eve feast at Sofra with seasonal favourites, international delicacies and live entertainment. Santa Claus makes a special visit."
+   }
+  },
+  {
+   "table": "events",
+   "id": "29266187-33d7-435e-8def-32dd9f634b9b",
+   "set": {
+    "description": "Santa arrives on the beach with gifts for every child at the Grotto."
+   }
+  },
+  {
+   "table": "events",
+   "id": "59b56405-9dc2-4be8-b397-44f8fd7806cc",
+   "set": {
+    "description": "The Souq Al Freej season continues at Al Barsha Pond Park for a run of about ten days over the turn of the year, with the same family-oriented mix of shopping, workshops and activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "52304011-b621-49c5-8bba-9207b28c5bc3",
+   "set": {
+    "description": "A Christmas Day unlimited samgyupsal barbecue with dessert at Yuraku, offered from 12 PM to 3 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "79b0bc2c-bf3b-43c2-a4b8-c1b02934fd86",
+   "set": {
+    "description": "A Christmas Eve festive buffet at Josette in Dubai. The spread includes foie gras terrine, lobster rolls, caviar, carved turkey, bûche de Noël and a selection of chocolates."
+   }
+  },
+  {
+   "table": "events",
+   "id": "15416674-b813-4045-a875-79dca54fecc4",
+   "set": {
+    "description": "A Christmas Eve dinner at Bistro 1550 in DoubleTree by Hilton Fujairah City, featuring unlimited seasonal favourites with soft drinks or house drinks packages. Kids aged 6–12 get 50% off, and children under 6 dine free."
+   }
+  }
+ ]
+}
