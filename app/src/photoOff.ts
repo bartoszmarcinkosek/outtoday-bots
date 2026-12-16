@@ -317,4 +317,5 @@ export const PHOTO_OFF = new Set<string>([
   'a84a9935-83c7-4db5-946f-d0124fb5dcae', // Elf – AI 2026-12-15: Card is a film screening at a cinema, but the photo shows an art gallery. (było culture-1)
   'c5b81fcd-3cca-4966-b97d-2270170a70ae', // Home Alone – AI 2026-12-15: Art gallery viewing, not a film screening at a hotel cinema. (było culture-1)
   '5cdf46da-66b6-402c-bf46-d4a8b341bf64', // Boxing Day Roast and Drinks – AI 2026-12-15: Beach scene for a pub roast and drinks deal, not an indoor pub (było day_pass_dubai-2)
+  'c3943445-c416-4314-b2f8-7a5ab4cfd3ee', // Christmas Madness Brunch – AI 2026-12-16: Looks like a night formal party, not a daytime 12-4PM pub brunch. (było xmas-73)
 ]);
