@@ -1,0 +1,22 @@
+{
+ "note": "16.12.2026: wskazówka od Bartosza (post na Facebooku rak_guide_tour). Sprawdzone na stronie organizatora peakssports.com: G.O.A.T. 30–31.01.2027 (nie 29–31), start i meta Jebel Yanas, dystanse 2–100 km, ceny early bird 75–750 AED. Nie dodane: Desert Ultra (20.03) i Shawka Hump Race (17.04) – strona podaje tylko datę, bez miejsca; Jabel Mebrah i Ramadan Night Race – data TBA (post podawał 17.04 i 20.02, strona tego nie potwierdza).",
+ "events": [
+  {
+   "title": "G.O.A.T. Ultra Trail Race 2027",
+   "category": "sport",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "start_time": "07:00",
+   "venue": "Jebel Yanas",
+   "area": "Jebel Yanas",
+   "city": "Ras Al Khaimah",
+   "is_free": false,
+   "price_text": "From AED 75 (2 km) to AED 750 (100 km), early bird",
+   "kid_friendly": true,
+   "description": "Mountain trail race in Ras Al Khaimah with a new start and finish at Jebel Yanas. Seven distances from a 2 km kids' run to a 100 km ultra; the longer races start on Saturday, the 2, 5 and 10 km on Sunday morning.",
+   "official_url": "https://www.peakssports.com/races/goat-ultra-trail-race-2027/details",
+   "status": "pending",
+   "source_name": "Peaks Sports (strona organizatora)"
+  }
+ ]
+}
