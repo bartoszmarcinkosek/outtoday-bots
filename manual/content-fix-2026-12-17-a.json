@@ -1,0 +1,260 @@
+{
+ "note": "17.12.2026 03:07 kontrola treści: zgłoszenia botów (A), linki/duplikaty (B), godziny (D). Każda poprawka sprawdzona na stronie organizatora/sprzedawcy biletów.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "35a5ff8a-ad7d-48fa-ba81-131c6de1176f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a61e91c-2954-4340-a58c-c5e813acc205",
+   "set": {
+    "start_date": "2026-12-17",
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e9400a8-d1d4-4fb6-bf30-c5648a2ffe4a",
+   "set": {
+    "price_text": "From AED 132"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3dd325df-8d71-4e38-abf3-31ee4b7fb9fe",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "17ab190d-4b80-4f37-b913-eb3043fa86e6",
+   "set": {
+    "city": "Abu Dhabi",
+    "area": "Al Dhafra"
+   }
+  },
+  {
+   "table": "events",
+   "id": "038c9a09-4594-4536-b4db-d5a4dc5f8854",
+   "set": {
+    "price_text": "AED 125 for ladies, AED 175 for gents"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1326bdb3-939d-4a9f-815e-dc25b223bc61",
+   "set": {
+    "price_text": "AED 210 regular package, AED 250 bubbling package"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1607ae36-2253-49ef-8f94-1cf10f12721c",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "07e2b683-8557-40c2-99f5-65fcc904673d",
+   "set": {
+    "description": "A team endurance competition at Emirates Palace: teams of five, with at least two women, race through eight hourly rounds that open with a 5 km run and alternate between SkiErg and RowErg. The top three teams share a cash prize pool."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fd178c4-ab6e-4afe-8d98-b1dcb01ce4e6",
+   "set": {
+    "description": "A night race through Expo City Dubai, past Al Wasl Dome and the lit-up boulevards, with 21.1 km, 10 km, 5 km and 3 km distances for serious and recreational runners. Finishers get a medal, a race shirt and refreshments."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4f5bcb94-a031-462c-ab5c-0f736fec07fa",
+   "set": {
+    "description": "Two days of open water swimming races at Al Mamzar Beach Park, part of the international OCEANMAN series, open to elite athletes, amateurs and first-time open water swimmers. Finishers get a medal, a certificate and a swim cap."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6118d942-d99a-4c6d-aafa-99f3589d01b6",
+   "set": {
+    "description": "A youth falconry programme run by the Abu Dhabi Sports Council with the Abu Dhabi Falconers Club, introducing children to falconry and Emirati heritage. Children need to be registered in advance."
+   }
+  },
+  {
+   "table": "events",
+   "id": "546607ec-853e-4843-a93c-64abe61be808",
+   "set": {
+    "title": "Rally Social Ride: No-Drop Group Cycling",
+    "venue": "Dubai – meeting point shared in the organiser's WhatsApp group"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba945b73-e185-4bee-a031-b1d0460289d3",
+   "set": {
+    "title": "The Roast of 2026 feat. Miqdaad D at The Clavichord",
+    "description": "A solo stand-up special by Miqdaad D, billed as The Roast of 2026, presented by Mad Cat Comedy at The Clavichord in Barsha Heights. Entry is paid at the door."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbdfa755-2d44-4399-b4fc-7baefba1a415",
+   "set": {
+    "description": "The family-friendly RAK Night Market at RAK Expo Centre returns for its second period, following a first run of four weekends."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2d5605c-1bb2-4239-ab63-49a1f4b8ba72",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9bc841dc-87f5-46f5-954b-ce5d1a586216",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "024fcaba-2079-488e-b5d9-db48d8f63f0f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e976f548-ccbb-4d39-8ea1-fb071f4e7436",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3f4c4b7-596f-492c-a15c-12244b9133cf",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "77445e6d-d5e4-4dbe-8c43-ca2a9067fa0f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "db9ff852-9cc6-4bd5-a86f-83f12c106c5f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "390f1d2b-9375-45d7-b7d6-e2de5239eaa7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "set": {
+    "official_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_4_202627_8796",
+    "start_time": "16:30",
+    "price_text": "AED 115.50–147"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "set": {
+    "official_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_3_202627_8795",
+    "description": "A monthly community run at The Ripe Market in the Dubai Police Academy park, with 2.5 km, 5 km, 10 km and 15 km distances for all ages and paces. Every participant gets a medal, and the market stays open for the post-run crowd."
+   }
+  },
+  {
+   "table": "events",
+   "id": "57f5436f-772a-45bf-884e-58f730ced5bd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "80b08cf7-dbe9-426c-a421-1b8aa17dc99d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "52675d70-c8e0-4f87-bdc2-58768e006367",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "03784c57-4e51-4f16-8ed2-679fbdc9ac8e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0e8f05b7-c097-4ef8-8f43-f73b5550fc4e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "219fa3ba-3a18-4090-b456-02d456c003ec",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a7a9c498-4041-4e70-a96c-c332940af079",
+   "set": {
+    "description": "Professional jiu-jitsu, No-Gi grappling and BATTLE Jiu-Jitsu on the mat at Hamdan Sports Complex, with two championship bouts and a UFC rematch topping the card."
+   }
+  },
+  {
+   "table": "events",
+   "id": "65218c05-781f-4ab2-ba26-94ec7ea196da",
+   "set": {
+    "description": "The PDC World Series of Darts comes to Coca-Cola Arena for two nights of professional darts. Fans are encouraged to come in fancy dress and sing along in the crowd."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dac11d38-21ac-48b1-9af2-2a415cb56476",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3d8a5d9-5135-430f-af15-d5eb5dac7e26",
+   "set": {
+    "start_time": "19:00"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "837c7b02-4c95-44b0-bfd4-97e993443685"
+ ]
+}

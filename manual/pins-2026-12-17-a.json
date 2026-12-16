@@ -1,0 +1,125 @@
+{
+ "note": "17.12.2026: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście / hotel, w którym jest lokal).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "259294fd-b169-42ed-b747-973ceb66d609",
+   "set": {
+    "lat": 25.21948,
+    "lng": 55.28398
+   }
+  },
+  {
+   "table": "events",
+   "id": "7655545f-8248-4353-b941-2222f1e19e9e",
+   "set": {
+    "lat": 25.14221,
+    "lng": 55.2242
+   }
+  },
+  {
+   "table": "events",
+   "id": "44776a8f-2e37-4bb1-a1d8-b1af8de2a11e",
+   "set": {
+    "lat": 24.45311,
+    "lng": 54.38086
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c4c2bf0-12fb-47aa-bc84-528a166fca8c",
+   "set": {
+    "lat": 24.45311,
+    "lng": 54.38086
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e6822b7-2c32-4e4b-b125-75ad5db595e2",
+   "set": {
+    "lat": 25.18008,
+    "lng": 55.27194
+   }
+  },
+  {
+   "table": "events",
+   "id": "435ad0b5-b06f-4cc2-9bef-b26e83dbbe5a",
+   "set": {
+    "lat": 25.02596,
+    "lng": 55.15311
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b160a56-1f9f-4104-a402-fce5fb5220e9",
+   "set": {
+    "lat": 24.40663,
+    "lng": 54.49054
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a40f71d-618f-47b2-9549-807f82cf443b",
+   "set": {
+    "lat": 25.13522,
+    "lng": 55.18581
+   }
+  },
+  {
+   "table": "events",
+   "id": "9a22851a-33ee-49ff-ba6a-589f2cc7608e",
+   "set": {
+    "lat": 25.10408,
+    "lng": 55.14907
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0a71652a-58f3-4058-babd-4091fd0c7cda",
+   "set": {
+    "lat": 25.24748,
+    "lng": 55.25561
+   }
+  },
+  {
+   "table": "deals",
+   "id": "15e68ed0-f90e-4fba-b6bc-d022d2e6eda6",
+   "set": {
+    "lat": 25.72184,
+    "lng": 55.85107
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0bc1773f-ad3b-48a1-9ed4-166fe4eb48bc",
+   "set": {
+    "lat": 24.20748,
+    "lng": 55.78472
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3cdb9079-500a-4a7f-b20a-7e674bc67da6",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d3bace22-4233-4d1c-a0ff-0702189fda4b",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cd256810-b087-4ff3-afd4-26b94e79d796",
+   "set": {
+    "lat": 25.67795,
+    "lng": 55.74031
+   }
+  }
+ ]
+}

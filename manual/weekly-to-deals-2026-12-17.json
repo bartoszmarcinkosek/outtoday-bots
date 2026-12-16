@@ -1,0 +1,31 @@
+{
+ "note": "17.12.2026: The Meydan Family Brunch – sobotni brunch (Platinumlist: „Saturdays… at Farriers”, terminy 19 i 26.12) zapisany jako wydarzenie 19–26.12 pokazywałby się codziennie. Przeniesiony do ofert z dniem tygodnia; strona nie podaje godziny.",
+ "deals": [
+  {
+   "title": "The Meydan Family Brunch",
+   "deal_type": "brunch",
+   "venue": "Farriers, The Meydan Hotel",
+   "area": "Meydan",
+   "city": "Dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/the-meydan-family-brunch",
+   "days_of_week": [
+    6
+   ],
+   "price_text": "From AED 295",
+   "details": "A Saturday afternoon brunch mixing Levantine and Latin American dishes, with live food stations and live entertainment. Families are welcome and children dine free, subject to the age policy.",
+   "valid_until": "2026-12-26",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "Platinumlist (moved from events 17.12)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a0d870d8-c2ff-486f-9ad8-9aeb6e5b883d",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
