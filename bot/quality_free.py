@@ -118,7 +118,7 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 if _n:
                     db.update(_t, {"id": r["id"]}, {_f: _n})
                     out("AUTOFIX_NOTE", _t, r, "notatka robocza usunięta z opisu")
-                elif r.get(_f) and re.search(C.NOTE_PAT, r[_f], re.I):
+                elif r.get(_f) and (re.search(C.NOTE_PAT, r[_f], re.I) or C.NOTE_CLAUSE.search(r[_f])):
                     out("NOTE", _t, r, "notatka robocza w opisie – poprawić ręcznie: " + r[_f][:60])
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})

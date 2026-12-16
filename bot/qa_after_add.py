@@ -159,11 +159,30 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import NOTE_PAT, NOTE_SENT, child_price  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+# 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
+# Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
+for x in events:
+    if x["id"] not in GATE_IDS:
+        continue
+    _set = {}
+    _t2 = clean_title(x.get("title"))
+    if _t2:
+        _set["title"] = _t2
+    _v2 = fix_venue(x.get("venue"), x.get("city"))
+    if _v2:
+        _set["venue"] = _v2
+    _c2 = region_city(x.get("title"), x.get("venue"), "", x.get("city"))
+    if _c2:
+        _set["city"] = _c2
+    if _set:
+        db.update("events", {"id": x["id"]}, _set)
+        print(f"QA|AUTOFIX|{x['id']}|{', '.join(f'{k}: {str(x.get(k))[:40]} → {v[:50]}' for k, v in _set.items())}")
+        x.update(_set)
 for x in events + deals:
     _f = "description" if x in events else "details"
-    if x["id"] in GATE_IDS and x.get(_f) and re.search(NOTE_PAT, x[_f], re.I):
-        _n = re.sub(r"\s{2,}", " ", NOTE_SENT.sub("", x[_f])).strip()
+    if x["id"] in GATE_IDS and x.get(_f) and (re.search(NOTE_PAT, x[_f], re.I) or NOTE_CLAUSE.search(x[_f])):
+        _n = strip_notes(x[_f], 60) or ""
         if len(_n) >= 60 and not re.search(NOTE_PAT, _n, re.I):
             db.update("events" if x in events else "deals", {"id": x["id"]}, {_f: _n})
             print(f"QA|AUTOFIX|{x['id']}|notatka robocza usunięta z opisu: {(x.get('title') or '')[:60]}")
@@ -248,9 +267,28 @@ def _vhead(v):
     return re.sub(r"[^a-z0-9]+", " ", (v or "").split(",")[0].lower()).strip()
 
 
+# 17.12.2026 (część I): duplikaty o innym tytule nadal wchodziły (6 par w nocy): „ACBJJ 24 …” (słowo 5-literowe), „Tarabband … @Alserkal
+# Avenue” i „… @The Yard, Alserkal Avenue” (to samo miejsce zapisane inaczej), „PDC Dubai Darts Masters” 22–23.01 (dwa dni – reguła
+# brała tylko jednodniowe). Teraz: słowa od 5 liter (z dłuższą listą słów ogólnych), miejsce zgodne także wtedy, gdy nazwa jednego
+# zawiera się w drugim, oraz wydarzenia kilkudniowe o identycznym początku i końcu.
+_GENERIC |= set("night party music lunch class event events dance salsa happy hours ladies trivia karaoke padel tennis rugby cricket football final finals round match games pilates rides tours movie movies latin disco house techno world grand royal golden silver great little first second third opening closing daily years santa table tables drinks sound sounds vibes under stars light lights magic dream story stage voice piano craft crafts paint kids camps show shows live brunches quiz salsa bachata group weekly today tonight offer offers early later after before every other their there where about young adult adults women girls guys start starts until ultra super mega mini plus best more with from hotel palace plaza place point street road walk park parks mall bay city town souk souq yas marina creek desert mountain jebel wadi abu dhabi ain ras khaimah quwain umm palm jumeirah downtown deira global expo emaar arabia arabic emirati indian asian irish british italian french greek turkish mexican japanese chinese korean african filipino russian".split())
+
+
+def _vnorm(v):
+    return re.sub(r"[^a-z0-9]+", " ", (v or "").lower()).strip()
+
+
+def _same_venue(a, b):
+    """To samo miejsce: ta sama nazwa przed przecinkiem albo nazwa jednego (min. 8 znaków) zawarta w pełnym zapisie drugiego."""
+    ha, hb = _vhead(a), _vhead(b)
+    if not ha or not hb:
+        return False
+    return ha == hb or (len(ha) >= 8 and ha in _vnorm(b)) or (len(hb) >= 8 and hb in _vnorm(a))
+
+
 def _twords(t, v):
     vw = set(re.findall(r"[a-z]{3,}", (v or "").lower()))
-    return {w for w in re.findall(r"[a-z]{6,}", (t or "").lower()) if w not in _GENERIC and w not in vw}
+    return {w for w in re.findall(r"[a-z]{5,}", (t or "").lower()) if w not in _GENERIC and w not in vw}
 
 
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
@@ -285,23 +323,27 @@ for e in {x["id"]: x for x in events}.values():
         # („Vagabond – Prospa” ze strony klubu i „Prospa at Surf Club” z Instagrama; „Ludovico Einaudi & UAE National Orchestra” i
         # „Ludovico Einaudi Live at Etihad Arena”). Nowa karta czeka, gdy: to samo miejsce, ten sam jeden dzień, ta sama godzina
         # (albo jedna karta bez godziny) i wspólne nietypowe słowo tytułu (6+ liter, spoza nazwy miejsca i spoza słów ogólnych).
-        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and _vhead(o.get("venue")) and _vhead(o.get("venue")) == _vhead(e.get("venue"))
-              and (o.get("end_date") or o["start_date"]) == o["start_date"] and ed == sd
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and _same_venue(o.get("venue"), e.get("venue"))
+              and (o.get("end_date") or o["start_date"]) == ed.isoformat()
               and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
-              and (_twords(o["title"], o.get("venue")) & _twords(e["title"], e.get("venue")))
+              and (_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
     if e.get("official_url") and re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I):
         for o in db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}):
-            if o["id"] != e["id"] and o["start_date"] != e["start_date"] and R.titles_match(o["title"], e["title"]) \
+            # 17.12.2026: „Sotto La Neve – Christmas Dinner at L'Olivo” 25.12 i „Sotto La Neve Christmas Eve Dinner” 24.12 – ten sam bilet,
+            # tytuły zbyt różne dla titles_match → wystarczy wspólne nietypowe słowo tytułu (tylko strony pojedynczego wydarzenia).
+            if o["id"] != e["id"] and o["start_date"] != e["start_date"] and (R.titles_match(o["title"], e["title"]) or (
+                    e["id"] in GATE_IDS and re.search(r"/event-tickets/|/event/\d+/|/m/\d+", e["official_url"]) and (_twords(o["title"], e.get("venue")) & _twords(e["title"], e.get("venue"))))) \
                     and frozenset((o["id"], e["id"])) not in NOT_DUPES:
                 out("FAIL", "event", e["id"], e["title"], f"ten sam bilet co {o['id']} ({o['start_date']}) – jedna z dat jest błędna albo połącz w jedną kartę")
                 break
     # wydarzenie za granicą (Highlander: Mount Macedon w Australii, Ehmej w Libanie, wpisane jako Ras Al Khaimah – tester 26.11.2026)
     _txt = f"{e['title']} {e.get('venue') or ''}"
-    if re.search(FOREIGN_RE, e.get("venue") or "", re.I) or (re.search(FOREIGN_RE, f"{e['title']} | {e.get('area') or ''}", re.I) and not re.search(UAE_RE, f"{e['title']} {e.get('venue') or ''} {e.get('area') or ''}", re.I)) or (re.search(GLOBAL_ORG_RE, e.get("official_url") or "", re.I)
+    # 17.12.2026: koncert w Carnegie Hall w Nowym Jorku z programu Abu Dhabi Festival wszedł jako Abu Zabi – miejsce za granicą w polu venue
+    if (re.search(r"carnegie hall|\bnew york\b|\blondon, (uk|england)\b|, (usa|uk)\s*$|united states|united kingdom", e.get("venue") or "", re.I) and not re.search(UAE_RE, e.get("venue") or "", re.I)) or re.search(FOREIGN_RE, e.get("venue") or "", re.I) or (re.search(FOREIGN_RE, f"{e['title']} | {e.get('area') or ''}", re.I) and not re.search(UAE_RE, f"{e['title']} {e.get('venue') or ''} {e.get('area') or ''}", re.I)) or (re.search(GLOBAL_ORG_RE, e.get("official_url") or "", re.I)
                                              and not re.search(UAE_RE, f"{_txt} {e.get('description') or ''}", re.I)):
         out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (miejsce za granicą albo globalny organizator bez miejsca w ZEA)")
     # ten sam spektakl rozbity na osobne karty dla każdego terminu („… 29/1”, „… 30/1”; „Peter Pan (9–10 Dec)” i „(11–12 Dec)”)
@@ -432,7 +474,7 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"brak prawdziwego miejsca: '{e.get('venue')}' – wpisz lokal ze strony biletów")
     # opis o stronie portalu zamiast o wydarzeniu („Football match listed on the Platinumlist Abu Dhabi events page.” – tester A 30.11.2026;
     # „An event at Nahel Park listed on the Al Ain City Municipality events page” – tester A 7.12.2026)
-    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I) or re.search(NOTE_PAT, e.get("description") or "", re.I):
+    if re.search(r"\blisted on (the )?(platinumlist|virgin|ticketmaster|time ?out)|\blisted on the [\w\s]{0,40}events? (page|calendar)|\blink in (the )?bio\b", e.get("description") or "", re.I) or re.search(NOTE_PAT, e.get("description") or "", re.I) or NOTE_CLAUSE.search(e.get("description") or ""):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "opis mówi o portalu / „link in bio” zamiast o wydarzeniu – opisz wydarzenie ze strony organizatora")
     # tester A 9.12: atrakcje hotelu tylko dla gości hotelu (Rixos Bab Al Bahr: Wigilia, Boże Narodzenie, sylwester dla dzieci) – nie powód do wyjścia dla ogółu
     if re.search(r"\b(exclusively|only) for (in-?house|hotel|resort) guests\b|\b(in-?house|hotel|resort) guests only\b|\bfor in-?house guests\b", f"{e.get('title') or ''} {e.get('description') or ''}", re.I):
