@@ -295,4 +295,5 @@ export const PHOTO_OFF = new Set<string>([
   '5cdf46da-66b6-402c-bf46-d4a8b341bf64', // Boxing Day Roast and Drinks – AI 2026-12-15: Beach scene for a pub roast and drinks deal, not an indoor pub (było day_pass_dubai-2)
   'c3943445-c416-4314-b2f8-7a5ab4cfd3ee', // Christmas Madness Brunch – AI 2026-12-16: Looks like a night formal party, not a daytime 12-4PM pub brunch. (było xmas-73)
   '5236f81c-1cdc-43f8-b616-992bc81823b3', // Christmas Eve Rooftop Latin Fiesta at Luchador – AI 2026-12-16: Traditional roast turkey dinner doesn't match a Latin fiesta buffet at a rooftop venue (było xmas-114)
+  '0a71652a-58f3-4058-babd-4091fd0c7cda', // Wednesday Pilates and Beach Day – AI 2026-12-16: Evening sunset picture for a 09:00 morning Pilates session (było yoga-50)
 ]);
