@@ -1,0 +1,154 @@
+{
+ "note": "Tester B 17.12.2026: 140 kart (wydarzenia na 7 dni + miejsca i oferty najdawniej oglądane). 38 stron miejsc otwartych: wszystkie działają, Sharjah Calligraphy Museum i Abrahamic Family House nadal czasowo zamknięte (karty to mówią). Odrzucone: Deli Grind Daily Special Lunch (coworking, jak Dine & Deliver 4.12). Ukryte do potwierdzenia: Ladies' Night w Souk Madinat Jumeirah (strona opisuje ofertę letnią „this summer”, lokal był pomylony: Belgian Beer Café, nie Mezzanine). Umm Al Emarat Park: 18–19.12 jedna karta, 25.12 osobna.",
+ "approve_event_ids": [
+  "44776a8f-2e37-4bb1-a1d8-b1af8de2a11e",
+  "8c4c2bf0-12fb-47aa-bc84-528a166fca8c"
+ ],
+ "update_event_ids": [
+  {
+   "id": "44776a8f-2e37-4bb1-a1d8-b1af8de2a11e",
+   "set": {
+    "title": "Festive Season at Umm Al Emarat Park",
+    "start_date": "2026-12-18",
+    "end_date": "2026-12-19",
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "description": "Two festive evenings at Umm Al Emarat Park and its Park Market, from 4 PM to 10 PM: creative kids' workshops, a gaming zone, Christmas music and carols, and a meet and greet with Santa. A third evening follows on 25 December."
+   }
+  },
+  {
+   "id": "8c4c2bf0-12fb-47aa-bc84-528a166fca8c",
+   "set": {
+    "title": "Christmas Day at Umm Al Emarat Park"
+   }
+  },
+  {
+   "id": "01e0176f-00e6-4417-a3a8-3554973d8fc5",
+   "set": {
+    "venue": "Market Kitchen, Le Royal Méridien Abu Dhabi"
+   }
+  },
+  {
+   "id": "085318b3-07e4-441f-be2f-0fb31f01e5a5",
+   "set": {
+    "venue": "Marcella, Yas Bay"
+   }
+  },
+  {
+   "id": "b4bc229f-33e1-4913-a890-e4e09ab9554a",
+   "set": {
+    "venue": "Cinque, FIVE Palm Jumeirah"
+   }
+  },
+  {
+   "id": "f5500e7c-6ea4-408e-80c3-a466bc77befd",
+   "set": {
+    "venue": "Dino's Bistro Italiano, Pearl Rotana, Al Rawdah"
+   }
+  },
+  {
+   "id": "864bd08c-59be-40bf-ae91-e9e47e21e2a7",
+   "set": {
+    "venue": "JazzBar, Radisson Blu Hotel & Resort, Abu Dhabi Corniche"
+   }
+  },
+  {
+   "id": "c8507c70-8a7d-4ae4-b90c-e150e13532d2",
+   "set": {
+    "venue": "Praia, FIVE Palm Jumeirah",
+    "price_text": "Ladies AED 200–300 · gents AED 350",
+    "description": "A Christmas edition of Secret Ladies Day by the pool at Praia, FIVE Palm Jumeirah, with Californian-style lunch, bottomless drinks packages and live DJ sets. Guests must be 21 or over."
+   }
+  },
+  {
+   "id": "f6fb96ee-6f46-4bc3-ad9c-3da3c1096b6b",
+   "set": {
+    "title": "Zikr ft. Amandeep Khayal – Life Ka Tamasha",
+    "price_text": "From AED 99"
+   }
+  },
+  {
+   "id": "f457885f-4318-4021-9d97-eaea4bb0b15a",
+   "set": {
+    "title": "Mathame at Be Beach Dubai",
+    "description": "Electronic music duo Mathame play Be Beach Dubai together with iamneenoo, with the dancefloor running late."
+   }
+  },
+  {
+   "id": "fd5383da-1d61-4cb5-ae50-a30e95fd48e7",
+   "set": {
+    "is_free": false
+   }
+  },
+  {
+   "id": "f92b8ff6-bc1c-4bc7-be25-70e8d9d9c31d",
+   "set": {
+    "title": "Rally Social Ride – No-Drop Group Cycling"
+   }
+  },
+  {
+   "id": "e976f548-ccbb-4d39-8ea1-fb071f4e7436",
+   "set": {
+    "title": "Crystalline Kids: Yoga, Creativity, Nature & Horses"
+   }
+  },
+  {
+   "id": "d537fae0-5443-4e85-bdef-16e93a31910d",
+   "set": {
+    "title": "Yas Marina Circuit Track Day – Advanced"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "9120cf60-c580-443e-8ec8-7fa2aaec6be6"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "54996613-cd1c-4bc7-8d65-3433be237518",
+   "set": {
+    "title": "Saturday Brunch at Barbossa",
+    "venue": "Barbossa, Yas Bay",
+    "details": "Mexican brunch on the Yas Bay waterfront with tacos, sizzling fajitas and colourful cocktails, DJ Sean and Latin beats."
+   }
+  },
+  {
+   "id": "5a555f0e-7ec0-42e0-ae1c-ff406b63bf03",
+   "set": {
+    "title": "Business Lunch at Barbossa",
+    "venue": "Barbossa, Yas Bay"
+   }
+  },
+  {
+   "id": "52fd8dfb-b0b8-479d-a7df-94b320548609",
+   "set": {
+    "title": "Daily Happy Hour at Spike Bar",
+    "venue": "Spike Bar, Emirates Golf Club"
+   }
+  },
+  {
+   "id": "5cd21727-152b-43e9-9f08-67af38bb76d3",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "id": "5c308c54-2bdb-4359-874f-8c3ebb177b13",
+   "set": {
+    "venue": "Belgian Beer Café, Souk Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "60e78924-ba64-4f3f-95cb-4c6b5ff438cb",
+   "set": {
+    "venue": "Big Easy Bar & Grill, The Els Club Dubai"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "5656d897-b70c-4050-bbeb-76db981cf3f2"
+ ],
+ "hide_deal_ids": [
+  "5c308c54-2bdb-4359-874f-8c3ebb177b13"
+ ]
+}

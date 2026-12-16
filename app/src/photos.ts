@@ -1734,6 +1734,10 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/festive season at global village|festive market/i, /^event/, ['xmas-103']],  // jarmark wśród palm
   [/festive season at .*(mall|square)|festive winter entertainment|santa's festive experience/i, /^event/, ['xmas-101']],  // choinka w centrum handlowym
   [/wild festive season/i, /^event/, ['xmas-74']],
+  // tester B 17.12: brunch / lunch w lokalu o znanej kuchni dostawał zdjęcie z ogólnej puli (pancakes w Barbossie, ryba w Hutongu, ognisko na plaży w PizzaExpress)
+  [/barbossa/i, /^deal:(brunch|lunch|dinner)/, ['dinner-13']],
+  [/hutong/i, /^deal:(lunch|dinner)/, ['brunch-53', 'lunch-5']],
+  [/pizza ?express|bussola/i, /^deal:(brunch|lunch|dinner|night_out)/, ['dinner-12', 'italian-2']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
@@ -2671,6 +2675,25 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c72326a7-0d21-493e-8490-75f593fe5480', ['fitness-2']],  // HYBRDX (Kite Beach) – trening siłowy na plaży nad morzem zamiast ringu bokserskiego
   ['52675d70-c8e0-4f87-bdc2-58768e006367', ['sport-4']],  // ACBJJ 24 – zawody w hali, a dostawały basen Hamdan Sports Complex (tester A 17.12)
   ['864bd08c-59be-40bf-ae91-e9e47e21e2a7', ['jazz-1']],  // A Musical Christmas Eve (JazzBar) – zespół na żywo, a dostawał scenę teatru (tester A 17.12)
+  ['c8507c70-8a7d-4ae4-b90c-e150e13532d2', ['day_pass-40']],  // Secret Ladies Day – basen dla pań, a dostawał zakupy w centrum handlowym (tester B 17.12)
+  ['e976f548-ccbb-4d39-8ea1-fb071f4e7436', ['horseriding-1']],  // Crystalline Kids – dzieci i konie, a dostawały jogę kobiet na dachu (tester B 17.12)
+  ['f6fb96ee-6f46-4bc3-ad9c-3da3c1096b6b', ['comedy-40']],  // Zikr ft. Amandeep Khayal – opowiadacz z mikrofonem, nie koncert (tester B 17.12)
+  ['225c93c8-6a98-49f2-8a40-91e08fd85ab7', ['arabic-1']],  // The Golden Era of Arab Music – muzyka arabska, nie rockowy wokalista (tester B 17.12)
+  ['201681bb-fe94-4f0c-b3e3-a83c6d8184c2', ['exhibition-52']],  // A Very Glam Christmas (TODA) – sala projekcji 360°, nie choinka w galerii handlowej (tester B 17.12)
+  ['768eac50-c503-426a-ac38-a6949b22d66d', ['food-5']],  // Taste of SLS – elegancka kolacja, nie arabskie meze (tester B 17.12)
+  ['8e71585a-7239-4c64-9179-661c05c2bd25', ['brunch-6']],  // Tropical Poolside Brunch – brunch przy basenie, nie sala bankietowa (tester B 17.12)
+  ['e120652b-48f9-450f-852e-6402f538c80e', ['day_pass-3']],  // Kyma Beach – klub plażowy z leżakami, nie plaża publiczna z meczetem (tester B 17.12)
+  ['51d7ebe3-3cfa-4d51-9ddb-e3c47c865d9a', ['nightlife-1']],  // Champagne Table Towers (The Guild, DIFC) – bar w środku, nie ognisko na plaży (tester B 17.12)
+  ['53df6990-176a-4b3a-b540-b05fe87fadb6', ['brunch-6']],  // London Social Garden Brunch – ogród w dzień, nie wieczorna sala (tester B 17.12)
+  ['59b0e89e-b4bc-4d64-9fa3-f3043f66a2dc', ['dinner-10']],  // Back at Six (Akira Back) – kuchnia japońska, nie stek z makaronem (tester B 17.12)
+  ['5bf0e530-c9dc-4fc6-9b55-e328e7b115b6', ['brunch-51']],  // Sundown Society Brunch – wieczór 17–23, nie deserowy bufet (tester B 17.12)
+  ['5c4f584a-85d2-4309-aaff-be2bb70884b0', ['brunch-6']],  // Saturday Brunch Sheraton Jumeirah Beach – dzień, basen i plaża, nie wieczór (tester B 17.12)
+  ['5cbd986d-06e1-41bf-a1b6-af01955c5189', ['dinner-12']],  // 2 For 1 Wednesdays (PizzaExpress) – pizza, nie ognisko na plaży (tester B 17.12)
+  ['5d45b2e2-d621-48f7-8f7a-fe6449824ba6', ['brunch-53']],  // Set Business Lunch (Hutong) – dim sum, nie ryba z warzywami (tester B 17.12)
+  ['6090b8e1-be35-4167-ab0c-48c144fbf36a', ['italian-2']],  // Brunchissimo (Bussola) – kuchnia włoska, nie pancakes (tester B 17.12)
+  ['51d3ff95-9cac-4c63-8004-2fbe57fba381', ['lunch-6']],  // Besh Business Lunch – kuchnia turecka, nie bowl z awokado (tester B 17.12)
+  ['54996613-cd1c-4bc7-8d65-3433be237518', ['dinner-13']],  // Saturday Brunch Barbossa – kuchnia meksykańska, nie pancakes (tester B 17.12)
+  ['5a555f0e-7ec0-42e0-ae1c-ff406b63bf03', ['dinner-13']],  // Business Lunch Barbossa – kuchnia meksykańska (tester B 17.12)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
