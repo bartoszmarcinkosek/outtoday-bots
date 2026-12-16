@@ -299,4 +299,5 @@ export const PHOTO_OFF = new Set<string>([
   'af6ceddc-7f6a-4aec-95a8-8ed19c2cf198', // Golden Ticket Festive Chocolate Bar Promotion – AI 2026-12-16: Pasta-making class photo for a chocolate bar promotion; wrong kind of activity. (było cooking-1)
   'b8992e74-e083-41ca-bdbf-d8a0a8739cb0', // Latin Jazz Dance Class – AI 2026-12-16: Card is listed as a ladies' class, but the photo shows a man and couple. (było dance-1)
   'eaa00a03-1c69-4833-9c2e-3dc215d7d2f9', // Highlander 1Day at Mohonk Preserve – AI 2026-12-16: Boxing arena doesn't match an outdoor trail adventure event. (było sport-4)
+  'a4710c98-e951-4350-b0a9-aecd46ad2b35', // Hussain Al Jassmi & Adam – Live at Khorfakkan Amphitheatre – AI 2026-12-16: Shows a palace-like building, not an open-air amphitheatre; looks like a different specific place. (było lm_khorfakkan_amph-30)
 ]);
