@@ -342,3 +342,4 @@
 2026-12-16 | event | c3943445-c416-4314-b2f8-7a5ab4cfd3ee | Christmas Madness Brunch | got xmas-73 | AI: Looks like a night formal party, not a daytime 12-4PM pub brunch.
 2026-12-16 | event | 33bbeb33-1f42-42eb-9990-77a2267c5717 | Show on 27 December 2026 (English) | got culture-4 | AI: An art gallery is not a theatre; a performance card needs a stage or theatre picture.
 2026-12-16 | event | eb87d426-4981-4f76-a58c-c94e660cce59 | Listed Ertijaal Dubai Dash | got sport-1 | AI: Card is a horse race at Dubai Racing Club, not a football match.
+2026-12-16 | event | 5236f81c-1cdc-43f8-b616-992bc81823b3 | Christmas Eve Rooftop Latin Fiesta at Luchador | got xmas-114 | AI: Traditional roast turkey dinner doesn't match a Latin fiesta buffet at a rooftop venue
