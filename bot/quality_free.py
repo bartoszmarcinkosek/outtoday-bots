@@ -1,4 +1,4 @@
-"""Darmowa kontrola jakości (bez AI), decyzja właściciela 30.11.2026. Tylko odczyt – linie QF|kod|tabela|id|miasto|tytuł|szczegół.
+"""Darmowa kontrola jakości (bez AI), decyzja właściciela 30.11.2026. Tylko odczyt (poza dwiema pewnymi poprawkami AUTOFIX z 16.12 na końcu) – linie QF|kod|tabela|id|miasto|tytuł|szczegół.
 EXPIRED – oferta po terminie valid_until; DATES – koniec przed początkiem; PIN_OUT – pinezka poza ZEA; PIN_CITY – pinezka poza emiratem z karty;
 NOEND – wydarzenie „ciągłe” (start ponad 60 dni temu, bez daty końca); LONG – trwa ponad 400 dni.
 9.12.2026 (Bartosz: „jak to naprawić na zawsze?”): NO_PIN – karta bez pinezki; SHORT_DESC – opis krótszy niż 60 znaków
@@ -104,6 +104,27 @@ for p in db.get("places", {"select": "id,name,city,lat,lng,area,description,hour
     if not (p.get("hours_text") or "").strip() and p.get("category") not in ("beaches", "daytrips"):
         bump("NO_HOURS", p)
         out("NO_HOURS", "places", p, p.get("category") or "")
+# 16.12.2026 (kontrola jakości, część I – „błędy nie mogą się powtarzać”): dwie pewne poprawki bramki nowych kart działają tu co noc
+# na CAŁEJ bazie (bramka widzi tylko nowe karty, a stare wracały w zgłoszeniach): zdanie-notatka w opisie wypada, flaga kid_friendly
+# włącza się, gdy karta sama podaje cenę dla dzieci. To jedyne miejsca, w których ten skrypt zapisuje do bazy. AUTOFIX=0 wyłącza.
+if os.environ.get("AUTOFIX", "1") != "0":
+    try:
+        import card_rules as C
+        for _t, _f, _cols in (("events", "description", "id,title,city,start_date,end_date"), ("deals", "details", "id,title,city")):
+            for r in db.get(_t, {"select": f"{_cols},price_text,kid_friendly,{_f}", "status": "eq.approved", "limit": "20000"}):
+                if _t == "events" and (r.get("end_date") or r["start_date"]) < T:
+                    continue
+                _n = C.strip_notes(r.get(_f), 60 if _t == "events" else 30)
+                if _n:
+                    db.update(_t, {"id": r["id"]}, {_f: _n})
+                    out("AUTOFIX_NOTE", _t, r, "notatka robocza usunięta z opisu")
+                elif r.get(_f) and re.search(C.NOTE_PAT, r[_f], re.I):
+                    out("NOTE", _t, r, "notatka robocza w opisie – poprawić ręcznie: " + r[_f][:60])
+                if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
+                    db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
+                    out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")
+    except Exception as e:  # poprawki są dodatkiem – raport ma powstać także wtedy, gdy się nie udadzą
+        print(f"QF|WARN|autofix: {e}")
 print("QF|SUM|" + "|".join(f"{k}={v} (nowe {NEW[k]}, stare {v - NEW[k]})" for k, v in SUM.items()))
 try:
     with open(os.path.join(os.path.dirname(__file__), "..", "audit", "quality_trend.txt"), "a", encoding="utf-8") as f:

@@ -156,8 +156,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-NOTE_PAT = r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|states|mentions|does not|doesn['’]t|has no)\b|\baccording to the (title|page|listing|post|caption)\b|\blisted under [\w\s]{1,30} on the page\b|\blink in (the |our |their |the organi[sz]er['’]?s? )?bio\b|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)"
-NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
+from card_rules import NOTE_PAT, NOTE_SENT, child_price  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 for x in events + deals:
     _f = "description" if x in events else "details"
     if x["id"] in GATE_IDS and x.get(_f) and re.search(NOTE_PAT, x[_f], re.I):
@@ -166,6 +165,15 @@ for x in events + deals:
             db.update("events" if x in events else "deals", {"id": x["id"]}, {_f: _n})
             print(f"QA|AUTOFIX|{x['id']}|notatka robocza usunięta z opisu: {(x.get('title') or '')[:60]}")
             x[_f] = _n
+# 16.12.2026 (część I, 11:07): karta sama podaje cenę dla dzieci („AED 65 per child”, „kids under 6 eat free”), a flaga kid_friendly
+# jest wyłączona – 8 kart świątecznych poprawionych ręcznie i 20 kolejnych w bazie. Flaga włączana od razu (filtr „z dziećmi” w apce).
+for _t, _rows, _f in (("events", events, "description"), ("deals", deals, "details")):
+    _g = [x["id"] for x in _rows if x["id"] in GATE_IDS]
+    for _k in range(0, len(_g), 100):
+        for r in db.get(_t, {"select": f"id,title,price_text,kid_friendly,{_f}", "id": f"in.({','.join(_g[_k:_k + 100])})"}):
+            if not r.get("kid_friendly") and child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
+                db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
+                print(f"QA|AUTOFIX|{r['id']}|kid_friendly włączone (karta podaje cenę dla dzieci): {(r.get('title') or '')[:60]}")
 failed = set()
 _out = out
 

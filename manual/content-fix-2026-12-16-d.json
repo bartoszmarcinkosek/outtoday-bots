@@ -1,0 +1,207 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "03401f66-7e2f-4110-8123-a303db1529c1",
+   "set": {
+    "description": "Electronic music night with Lost Frequencies at Bohemia, The Penthouse at FIVE Palm Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "41adf062-512b-49c3-889a-3b54e729aad0",
+   "set": {
+    "description": "A festive drinks experience at ICD Brookfield Place, running across several days in mid-December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5fcdc956-2162-45c2-a279-6e531247c461",
+   "set": {
+    "description": "A festive season at the park with meet-Santa grotto visits, arts and crafts workshops and dancing with toy soldiers, stilt walkers and elves."
+   }
+  },
+  {
+   "table": "events",
+   "id": "71b202af-7af1-4881-ae20-1a44e3296ac8",
+   "set": {
+    "description": "A talk titled Korea through Ruby's eyes, organised by UAE Korea Chingu."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2a7db85-7aec-438d-bb75-dc3434070742",
+   "set": {
+    "description": "A YRZ Adventures outing combining heritage and mountain scenery, with the group visiting the Shimal Hidden Village."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4738110-a431-47e0-8c1d-ea2d4f52eded",
+   "set": {
+    "description": "DJ night with Jamie Jones and Rolbac at Be Beach Dubai, presented by Qabila, with music running late into the night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f457885f-4318-4021-9d97-eaea4bb0b15a",
+   "set": {
+    "description": "An electronic music night with mathame_ performing alongside iamneenoo, with the dancefloor running late."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b7b1083-c107-40ee-bf61-a05d87842112",
+   "set": {
+    "description": "The Mubadala Abu Dhabi Open 2027 is a WTA 500 women's tennis tournament at the International Tennis Centre in Zayed Sports City, with qualifying rounds, main draw matches and finals across eight days of play."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3fee161-8434-4c34-87b6-c8d8773e5f5e",
+   "set": {
+    "description": "New Year's Eve countdown party at Iris on Dubai Harbour, running from the evening into the early hours."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d508474c-d720-4998-a906-066c4148d9f0",
+   "set": {
+    "description": "Souq Al Freej moves on to Al Warqa Park as a later stop of its fifth season."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ffb2129b-f61c-4224-91c1-caf353821a91",
+   "set": {
+    "description": "Marina Hop 2027 takes place at Yas Marina over a weekend in April 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a606a7a-7072-41d5-9d2b-5c9f18deb0e4",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "33df6099-ac68-49c6-a7dc-8b6891e8e4a3",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "36f32b6b-d309-4f95-825d-9add21319c4e",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "58c0ff22-2013-45c6-b6db-7625a0960ca0",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "e2d0de6b-018c-43af-bcd4-dbf218fe93c5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0c554097-449d-447d-bdac-08c7824134dd",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "177b3e93-287c-4f24-872c-8f45c83179f5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2116d217-46e8-4406-94fb-7d59eb85fb4f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6bfc823e-bc97-486a-a503-fee8429f4eda",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "813684b8-fafc-4dbb-bf9c-fd075ee7568b",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "875f88fd-ea39-4789-b2d3-2ab51d0eec2e",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "92f03f4f-748b-40eb-aaa3-52a37bdaa19f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a025ae3b-b2a0-4c8d-8f31-70592a911737",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b68da17c-03a2-4a67-b87d-02fc9789fbe0",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c5767edd-38f4-4011-a3c1-07b24bae3407",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d960a94f-fd30-494a-ab1f-c1ca315bc69f",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dacc3390-1591-4dc4-883b-add6e18bff02",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f3305766-4d13-4d83-a8b8-4732ec56389c",
+   "set": {
+    "kid_friendly": true
+   }
+  }
+ ]
+}
