@@ -2584,6 +2584,17 @@
    ],
    "trusted": true,
    "note": "14.12.2026: strona organizatora corocznego festiwalu sztuki w Umm Al Quwain; cotygodniowy przegląd małych emiratów"
+  },
+  {
+   "id": "peaks_sports_rak",
+   "name": "Peaks Sports (trail races)",
+   "city": "Ras Al Khaimah",
+   "single_venue": false,
+   "urls": [
+    "https://www.peakssports.com/races"
+   ],
+   "trusted": true,
+   "note": "16.12.2026 (Bartosz: „Tak”): strona organizatora biegów górskich w RAK i okolicy (G.O.A.T., Desert Ultra, Shawka Hump, Jabel Mebrah, Ramadan Night Race); biegi bez daty albo miejsca („coming soon”, TBA) pomijać do czasu ogłoszenia"
   }
  ]
 }
