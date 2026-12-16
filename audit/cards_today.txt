@@ -6,3 +6,4 @@
 2026-12-14 | wydarzenia 269 | oferty 369 | miejsca 681 | razem 1319 | cel 1300
 2026-12-15 | wydarzenia 276 | oferty 397 | miejsca 746 | razem 1419 | cel 1300
 2026-12-16 | wydarzenia 233 | oferty 418 | miejsca 743 | razem 1394 | cel 1300
+2026-12-17 | wydarzenia 251 | oferty 404 | miejsca 743 | razem 1398 | cel 1300
