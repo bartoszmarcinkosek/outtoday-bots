@@ -1781,6 +1781,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['d5411d8b-d6ee-49ba-a8b5-8e812418322e', ['ice_rink_kids-70']],  // Ice Skating Winter Camp (Zayed Sports City) – dzieci na lodowisku (GPT 14.12, wcześniej niewidoczne przez zły format nazwy)
   ['c8cd768c-3a6a-48c7-aaad-ea02c338129e', ['xmas_roast-70']],  // Christmas Eve Festive Roast – świąteczna pieczeń w restauracji w dzielnicy z ogrodami, bez morza (GPT 14.12) (przegląd 16.12)
   ['f541e1c0-f47b-491d-afc5-7526ed0aad94', ['dinner-30']],  // Seafood Dinner Buffet – owoce morza, nie kebaby (przegląd 16.12)
   ['54f9ab91-ad77-477a-81a1-c7930dd7e462', ['festivals-1']],  // New Year's Eve Celebration at Sheikh Zayed Festival – sylwester na Sheikh Zayed Festival – lampiony, stroje i fajerwerki zamiast sceny z laserami (przegląd 16.12)
