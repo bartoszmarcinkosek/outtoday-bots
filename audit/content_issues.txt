@@ -1500,3 +1500,12 @@
 2026-12-17 | place | 0f69be57-b80b-4f38-affc-4e218ce5c331 | Abu Dhabi Grand Mosque & Ferrari World Tour | city | Sheikh Zayed Grand Mosque and Yas Island are in Abu Dhabi, not Dubai. | open
 2026-12-17 | place | dcd760a1-8d20-454c-8dce-575df5660692 | Luxury Canal Dhow Cruise with La Perle Show | description | Describes a 90-minute cruise, but the listed times 7:00 PM to 9:30 PM span 150 minutes. | open
 2026-12-17 | place | 24ccbd19-81b3-4d21-8020-57758e9c4fb3 | Dubai Full Day with Burj Khalifa - Shared Audio Guided Tour & Transfers | description | Description is cut off mid-sentence after 'audio'. | open
+2026-12-18 | deal | bcdaa55d-3bb6-420b-9098-560555d60851 | Burgers & Beats | title | Title promises 'Beats' (music), but the details never mention any music or entertainment. | open
+2026-12-18 | deal | 8cf75e32-13fc-47aa-b6fb-257113df429a | Business Lunch at Vera Versilia | details | Ordinary weekday set lunch menu at a regular price with no special offer; not a clear reason to go out. | open
+2026-12-18 | event | 8c80173d-73f8-4d31-87e6-1b3c6f623b0b | Kids & Classics: Christmas Edition | description | Dates say 20 and 27 December, but the card has no explicit single-date detail for the 27th; verify both show times. | open
+2026-12-18 | event | ff13b3bb-38ee-4cc1-b6a1-90160c27feda | Christmas Eve Dinner at Aquarius | city | Nour Arjaan by Rotana is in Dubai, not Fujairah, so the city is wrong. | open
+2026-12-18 | deal | a84e2b07-e986-4081-b2a5-349e38c34067 | Nutcracker Colour and Hot Cocoa Workshop | deal_type | A decorate-your-own workshop with hot chocolate is an activity, not a night-out deal. | open
+2026-12-18 | event | 6964158a-6a08-4220-b2c1-6a1945d80097 | New Year's Eve Dinner & Entertainment at Smoki Moto | start_time | Start time 20:00 conflicts with the text, where the reception runs 7pm to 8pm before the dinner. | open
+2026-12-18 | event | f4c1720e-0181-49e3-8a82-f755c1009dad | Feliz Navidad Afterparty | price_text | Raw separator character "/" appears in the price text, which is a formatting artefact shown to users. | open
+2026-12-18 | deal | 433139cd-4394-4a97-a0b6-2903b9bf493f | High Tea | deal_type | Afternoon high tea is filed as "lunch"; the deal_type does not match the afternoon tea offer. | open
+2026-12-18 | deal | 0cac2513-a630-4bdb-8577-1659f0e4d7fa | Double Fun Happy Hour Tuesday, Wednesday, Friday and Saturday | details | Details say 'weekdays', but days_of_week omits Monday and Thursday, contradicting the stated schedule. | open
