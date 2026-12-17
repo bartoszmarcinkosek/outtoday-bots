@@ -307,4 +307,5 @@ export const PHOTO_OFF = new Set<string>([
   '87a270bc-aed3-4f95-91dc-fa65e41f809d', // The Second Winter Farmers' Gathering – AI 2026-12-17: Indoor café board game scene, not an outdoor park farmers' gathering with plants and seedlings. (było community-1)
   'e1153a83-71bb-41ad-ac74-97ff19b72d68', // New Year's Eve Welcome Dinner at Links Restaurant – AI 2026-12-17: Outdoor beach fireworks scene, but the event is an indoor restaurant dinner. (było nye-4)
   '676a0583-cbfc-4538-88ef-0de00bbb7bf9', // Ladies Night: Cool Latin Moves with Dr. James – AI 2026-12-17: Ladies-only event shows a man and couple dancing. (było dance-1)
+  'ebdf24fd-eda5-4f67-b4a9-f638e3955477', // Let's Dance Session with Santa – AI 2026-12-17: Shows tennis, but the card is a Let's Dance fitness session with Santa at a mall. (było sport-3)
 ]);
