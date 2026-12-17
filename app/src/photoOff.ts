@@ -306,4 +306,5 @@ export const PHOTO_OFF = new Set<string>([
   '8938f143-4222-4989-aad0-8364f44e1d99', // Winter Wonderland at Mall of UAQ – AI 2026-12-17: Outdoor seaside promenade doesn't match an indoor mall family event with workshops and games. (było family-50)
   '87a270bc-aed3-4f95-91dc-fa65e41f809d', // The Second Winter Farmers' Gathering – AI 2026-12-17: Indoor café board game scene, not an outdoor park farmers' gathering with plants and seedlings. (było community-1)
   'e1153a83-71bb-41ad-ac74-97ff19b72d68', // New Year's Eve Welcome Dinner at Links Restaurant – AI 2026-12-17: Outdoor beach fireworks scene, but the event is an indoor restaurant dinner. (było nye-4)
+  '676a0583-cbfc-4538-88ef-0de00bbb7bf9', // Ladies Night: Cool Latin Moves with Dr. James – AI 2026-12-17: Ladies-only event shows a man and couple dancing. (było dance-1)
 ]);
