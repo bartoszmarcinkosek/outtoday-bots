@@ -359,3 +359,14 @@
 2026-12-17 | deal | 676a0583-cbfc-4538-88ef-0de00bbb7bf9 | Ladies Night: Cool Latin Moves with Dr. James | got dance-1 | AI: Ladies-only event shows a man and couple dancing.
 2026-12-17 | event | ebdf24fd-eda5-4f67-b4a9-f638e3955477 | Let's Dance Session with Santa | got sport-3 | AI: Shows tennis, but the card is a Let's Dance fitness session with Santa at a mall.
 2026-12-17 | event | 99fffac3-d07b-4e2d-b290-cf7f8a61edd7 | New Year's Eve Day Party at Al Maya Island | got nightlife-2 | AI: Card is a daytime party starting 10:00, but the photo is clearly a night club scene.
+2026-12-17 | event | 2463471a-a517-42fb-b172-65526cf89068 | Festive by the Sea at Kite Beach | got xmas-101 | AI WEAK: Festive theme fits, but it shows an indoor mall rather than the outdoor Kite Beach venue.
+2026-12-17 | event | 0b6d2cb7-a33c-44fe-8217-2574b9125884 | Look Closely and Click! | got family-4 | AI: Beach scene doesn't fit an indoor photography studio workshop.
+2026-12-17 | event | 3b5c4840-9f3c-4441-8f63-2b576525225e | Cinnabon WOW Holiday Surprise | got food-2 | AI: Cinnabon is a cinnamon-roll bakery; savoury kebab mezze doesn't fit.
+2026-12-17 | event | 46c08848-7c0d-46a5-ad04-1755604e1928 | Drone Show at Dubai Parks and Resorts | got droneshow-1 | AI: Shows a seafront beach, but Dubai Parks and Resorts is an inland theme park.
+2026-12-17 | event | 52c9c6b7-1eea-4e92-9d2d-cda09b98fa21 | The Wheat Festival | got festivals-3 | AI: Night concert scene doesn't match a daytime, family-friendly agricultural wheat festival
+2026-12-17 | event | 6892079f-90f1-464d-a963-4cf936e9c855 | Liwa Signboard Challenge Run | got running-1 | AI: Sea promenade shown for a desert venue at Liwa Sign, which is inland.
+2026-12-17 | event | 924a518a-a6ec-47a5-be26-8bd7a55f51bb | Plié Method with Wanna Pilates | got workshop-81 | AI: Shows a seated art workshop, not a Pilates or barre fitness class.
+2026-12-17 | event | b693a9ba-394c-4923-86b5-c9b920f9e64a | Al Noor Island New Years Eve - By the Bay Experience | got nye-1 | AI: Raised glasses look like champagne; alcohol imagery is not allowed on Sharjah cards.
+2026-12-17 | event | cef49386-94a9-4111-86f1-1597adb888a8 | The Pretty Little Evening (Women Only) | got nightlife-2 | AI: Women-only event, but the photo shows a male DJ and men in the crowd.
+2026-12-17 | event | e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc | PinkVenture New Year Edition | got nye-4 | AI: Shows a night fireworks celebration, but the card is a daytime ladies-only mountain hike.
+2026-12-17 | event | f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9 | Strength & Core free Workout Session | got sport-50 | AI: Shows a racket sport match, not a strength and core workout session.

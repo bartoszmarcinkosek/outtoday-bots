@@ -1,2 +1,2 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-18 01:03 Dubaj – nadpisywane po każdym przebiegu
-PA|event|ebdf24fd-eda5-4f67-b4a9-f638e3955477|Abu Dhabi|sport|-|Let's Dance Session with Santa|The Galleria Al Maryah Island
+# Karty bez zdjęcia (ikonka), stan 2026-12-18 02:26 Dubaj – nadpisywane po każdym przebiegu
+PA|event|99fffac3-d07b-4e2d-b290-cf7f8a61edd7|Abu Dhabi|nightlife|-|New Year's Eve Day Party at Al Maya Island|Al Maya Island & Resort
