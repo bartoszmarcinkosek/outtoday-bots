@@ -1,0 +1,36 @@
+{
+ "note": "17.12.2026: uzupełnienia z plakatów organizatorów (paczki WhatsApp od Bartosza). COBA – plakat pracowni: ceny i strona; Fujifilm Photography Tour – plakat Public Art Abu Dhabi Biennial: 17:30–20:30; The Cove Rotana – godziny końca z plakatów hotelu.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ec7224f2-f1fb-4f74-9846-7d3ab4ff9a6e",
+   "set": {
+    "price_text": "Adults AED 300, children AED 200 (ages 5+)",
+    "official_url": "https://www.cobauae.com",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a56255ad-580c-45ba-b733-0995ae1ec6fb",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "20:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "452d5e5b-8e51-4aea-bd10-7c3def08ef65",
+   "set": {
+    "end_time": "03:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "29e0c9b6-cc48-430e-8267-3b59ae8bc173",
+   "set": {
+    "end_time": "01:00"
+   }
+  }
+ ]
+}
