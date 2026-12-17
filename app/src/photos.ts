@@ -1787,6 +1787,11 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['6892079f-90f1-464d-a963-4cf936e9c855', ['running-3']],  // Liwa Signboard Challenge Run – biegacze na pustyni (kontrola AI zdjęła promenadę nad morzem; ikonka 18.12)
+  ['a7accf9a-2849-495a-a941-aeffeaa6ffce', ['green_run-60']],  // Desert Palm X-Country Run 3 – bieg alejką wśród drzew, w głębi lądu (kontrola AI zdjęła nabrzeże; ikonka 18.12)
+  ['cef49386-94a9-4111-86f1-1597adb888a8', ['ladies_night-61']],  // The Pretty Little Evening (Women Only) – same kobiety przy stole (kontrola AI zdjęła DJ-a i mężczyzn; ikonka 18.12)
+  ['f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9', ['park_workout-1']],  // Strength & Core free Workout Session – trening siłowy grupy na trawie w parku (kontrola AI zdjęła mecz rakietowy; ikonka 18.12)
+  ['99fffac3-d07b-4e2d-b290-cf7f8a61edd7', ['dj-51']],  // New Year's Eve Day Party at Al Maya Island – DJ i taniec na plaży przed zmrokiem (kontrola AI zdjęła nocny klub nightlife-2; karta z ikonką 18.12)
   ['00a2b4e3-0abd-4a9e-a655-2ce1bff2117b', ['kids_indoor-1']],  // tester 18.12: Peaksy: sala zabaw, nie latawiec w parku
   ['0ed2d668-f954-47f2-962e-c0c285becb35', ['cooking-1']],  // tester 18.12: Lil' Chef pizza: wałkowanie ciasta, nie spacer nad morzem
   ['20ee1a5b-82a0-4c21-9a6e-7dd11395eb78', ['xmas_craft-70']],  // tester 18.12: Winter Wonderland RAK Mall: warsztaty w galerii
