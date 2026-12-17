@@ -238,15 +238,15 @@ xmas-123 | IKGYHwbWhPQ | center
 lm_p_ras_al_khor_wildlife_sanctua-11 | N2ttK1bZNvU | center
 # 17.12 – nowe wycieczki (obejrzane na arkuszach, kontrola czwartkowa)
 dhow_dinner-1 | IhlPbWgkzVo | center
-dhow_night-1 | ZSSBPLfPGG0 | center
-yacht_marina-1 | IpsVr7w2rr0 | center
-yacht_night-1 | OhizfPrPryE | center
+dhow_night-1 | ZSSBPLfPGG0 | entropy
+yacht_marina-1 | IpsVr7w2rr0 | bottom
+yacht_night-1 | OhizfPrPryE | bottom
 yellow_boat-1 | lYVxGiLzK3w | center
 # 17.12 – nowe miejsca z Google (obejrzane na arkuszach, kontrola czwartkowa)
 al_jahili_park-1 | qCGeNTM-W4o | center
-palm_park-1 | GbyIGh2HDC4 | center
+palm_park-1 | GbyIGh2HDC4 | bottom
 abu_dhabi_park-1 | wzL-9UBokRo | center
-bay_park-1 | 8V2K9-7ad-4 | center
+bay_park-1 | 8V2K9-7ad-4 | bottom
 softplay_room-1 | QMOQknSURoE | center
 kids_slides-1 | SYHnUbUDrWE | center
 escape_lock-1 | TRjJ_kg0b2w | center
