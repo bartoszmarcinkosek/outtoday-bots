@@ -1,0 +1,226 @@
+{
+ "note": "Tester A 18.12.2026: 140 kart (35 nowych miejsc bez odznaki, karty z 2 dni, wydarzenia na 7 dni). Odrzucone: części jednego programu jako osobne karty (The Green Planet ×3, seanse This Could Be Anywhere ×2, wyścigi F1H2O ×2, święta w DXB Winter Festival, parada Bluewaters = część Winter Wonderblue), druga karta tego samego spotkania adopcyjnego (Pretzel). Opisy połączonych kart uzupełnione.",
+ "update_event_ids": [
+  {
+   "id": "abcacfac-c03b-4536-8a21-b773adc5d41e",
+   "set": {
+    "description": "Three days of films on land, memory and the climate, by Ishara Art Foundation with Cinema Akil. Friday 18 December, 7:30 PM: Indus Echoes and The Skin of Light, followed by a talk with directors Rahul Aijaz and Premjish Achari. Saturday 19 December: All That Perishes at the Edge of Land (5:30 PM), We Began by Measuring Distance (6 PM), Ojhal: Cloaked in Red Dust (6:30 PM), a talk with directors Hira Nabi and Sharbendu De (7 PM) and Indus Echoes (8 PM). Tickets on the Cinema Akil website."
+   }
+  },
+  {
+   "id": "eba12564-03cc-41d0-b0e5-1307313f1f5d",
+   "set": {
+    "description": "The final round of the F1H2O UIM World Championship powerboat racing on Khalid Lagoon. Saturday 19 December: Sprint Race 1 at 3:10 PM and Sprint Race 2 at 3:50 PM. Sunday 20 December: parade lap at 2:55 PM and the Grand Prix of Sharjah from 3:10 PM, where the world title is decided. Families and children are welcome."
+   }
+  },
+  {
+   "id": "d27b8596-34f0-47af-8c94-dda6622cbb5e",
+   "set": {
+    "description": "The festive season at The Green Planet, 17–30 December, with puppet shows, mascots, magic shows and face painting among the rainforest plants. Meet Santa Thursday to Sunday until 27 December, see the tree lighting with carols on 19 December at 5 PM, and hear carollers on 24 and 25 December."
+   }
+  },
+  {
+   "id": "06736ae9-6300-4c58-b5f7-a5e328b03535",
+   "set": {
+    "venue": "Orange Wheels (Reem Mall, Al Wahda Mall, Al Raha Mall)",
+    "description": "Children build their own gingerbread house in this Lil' Chef session at Orange Wheels. Book by calling 800-ORANGE (800-672643) and choose your branch."
+   }
+  },
+  {
+   "id": "0ed2d668-f954-47f2-962e-c0c285becb35",
+   "set": {
+    "venue": "Orange Wheels (Reem Mall, Al Wahda Mall, Al Raha Mall)",
+    "description": "Children make their own pizza in this Lil' Chef session at Orange Wheels. Book by calling 800-ORANGE (800-672643) and choose your branch."
+   }
+  },
+  {
+   "id": "4192b596-ca6f-43af-91a4-4588b7cd90c4",
+   "set": {
+    "venue": "Socials & Masala by Socials, Mughal Suites"
+   }
+  },
+  {
+   "id": "58c0ff22-2013-45c6-b6db-7625a0960ca0",
+   "set": {
+    "venue": "Cielo, FIVE Luxe, JBR"
+   }
+  },
+  {
+   "id": "71c8d836-a46d-4aa9-af30-2eade68ee084",
+   "set": {
+    "title": "Surfex 2027",
+    "description": "A trade platform about surfaces for architecture, interiors, infrastructure and design, at Expo Centre Sharjah from 13 to 15 December 2027."
+   }
+  },
+  {
+   "id": "73e16731-6da7-421f-a1c8-8b4de3e2646f",
+   "set": {
+    "title": "Custom Show Night: Cars and Motorcycles"
+   }
+  },
+  {
+   "id": "76a23d41-04c4-4c9b-b01d-26b70c390943",
+   "set": {
+    "venue": "The Penthouse, FIVE Palm Jumeirah"
+   }
+  },
+  {
+   "id": "8a40f71d-618f-47b2-9549-807f82cf443b",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "id": "8bc88ef7-2920-406b-9f75-25da034e81ae",
+   "set": {
+    "title": "Stray Dogs Center Adoption Meet-Up at The Petshop",
+    "venue": "The Petshop Megastore, Dubai Investments Park"
+   }
+  },
+  {
+   "id": "99fffac3-d07b-4e2d-b290-cf7f8a61edd7",
+   "set": {
+    "title": "New Year's Eve Day Party at Al Maya Island"
+   }
+  },
+  {
+   "id": "b04b87b9-69fa-4d9e-a97a-01d5da0c4add",
+   "set": {
+    "venue": "Buffalo Wings & Rings, Town Square"
+   }
+  },
+  {
+   "id": "bdc80077-90da-4fc8-8573-b572b1ae8ddc",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "id": "00e63175-89f8-4438-9dd6-a055f06027e5",
+   "set": {
+    "venue": "Carna, SLS Dubai Hotel & Residences"
+   }
+  },
+  {
+   "id": "545a5594-812d-4910-9312-e17dabdc52b2",
+   "set": {
+    "venue": "Attiko, W Dubai – Mina Seyahi"
+   }
+  },
+  {
+   "id": "5a0995a3-556e-4c88-b343-ae9fac45cd87",
+   "set": {
+    "venue": "Attiko, W Dubai – Mina Seyahi"
+   }
+  },
+  {
+   "id": "6c02735f-bcf9-45a8-81ab-538e30b6b0c3",
+   "set": {
+    "official_url": "https://www.jumeirah.com/en/stay/dubai/jumeirah-emirates-towers/campaigns/festive-at-jumeirah-emirates-towers",
+    "description": "Open-air Christmas market at Jumeirah Emirates Towers, next to the Museum of the Future, with festive stalls, a snow play area, carnival games, face painting, craft workshops and carol singers."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "022ca2ee-3612-4c08-82c4-e5bdc484a6c7",
+  "0bd58810-5a00-4edc-ad07-e8f652ec36f5",
+  "15b0e2c8-d90d-4491-ad27-ee0122654121",
+  "3eaf127e-1bf8-49f1-bb20-35a589c1d773",
+  "d00c3b43-d61b-4062-b5d9-10fcdc2bba11",
+  "2419e8e2-fd94-4a99-b71c-db12a494f966",
+  "25ddff08-621a-4127-86d0-0e5e6957114a",
+  "71df2807-858f-4498-a2cf-c625ed48f0aa",
+  "aa1a2ea2-d724-449f-a955-4d6a4c9a45d2",
+  "c21d42c6-a62a-4af0-a30c-46dcc335f7ad"
+ ],
+ "update_place_ids": [
+  {
+   "id": "35b8a1a7-7339-4706-ba99-6b9baa0ad871",
+   "set": {
+    "area": "Rahmania Mall, Al Rahmaniya"
+   }
+  },
+  {
+   "id": "086c9f7c-3316-418e-82e8-ed30d33c816d",
+   "set": {
+    "name": "Private 50ft Yacht Cruise from Dubai Harbour"
+   }
+  },
+  {
+   "id": "165e26c6-60d9-4bc9-b027-3c67fe1b6483",
+   "set": {
+    "name": "99-Minute Boat Tour + Dubai Frame"
+   }
+  },
+  {
+   "id": "e72531a7-829d-4a27-8dbf-ecc8b35006d7",
+   "set": {
+    "name": "99-Minute Boat Tour + Madame Tussauds"
+   }
+  },
+  {
+   "id": "559f9387-ef79-4067-9fd7-d1651c643942",
+   "set": {
+    "name": "Desert Safari with Quad Biking, Dinner and Show"
+   }
+  },
+  {
+   "id": "f7c35b72-6ba4-43ec-8292-3f312797555d",
+   "set": {
+    "name": "Jebel Jais Sightseeing Tour from RAK Hotels"
+   }
+  },
+  {
+   "id": "24ccbd19-81b3-4d21-8020-57758e9c4fb3",
+   "set": {
+    "name": "Dubai Full-Day Tour with Burj Khalifa"
+   }
+  },
+  {
+   "id": "794dbdc3-2d86-40ee-ba78-4fed50cd8d65",
+   "set": {
+    "area": "Meydan Road, Al Quoz 1"
+   }
+  },
+  {
+   "id": "f20ccae5-6bc6-4815-baab-e77899402f84",
+   "set": {
+    "official_url": "https://www.dmt.gov.ae/en/aam/Media-Centre/News/Al-Ain-City-Offers-279-Public-and-Residential-Parks-to-Enhance-Community-Wellbeing"
+   }
+  },
+  {
+   "id": "ff569a1c-f52d-48a4-8785-778c85ae3e44",
+   "set": {
+    "official_url": "https://tourism.fujairah.ae/destinations/sakamkam-fort"
+   }
+  }
+ ],
+ "verified_place_ids": [
+  "794dbdc3-2d86-40ee-ba78-4fed50cd8d65",
+  "c65947bc-1927-4587-8dec-563199dd6a38",
+  "3171b310-216b-4031-94c3-d94e7ce6bad4",
+  "5c23f8be-0b4b-40cd-bcbf-ebcde77e547b",
+  "223f1b27-5ddd-4f63-b935-2a6fa870f273",
+  "ffd64392-81f3-4cce-a4da-99f50aa5b86c",
+  "c7d85525-329f-45f7-a5d2-191b2760fed6",
+  "16f552ee-88f8-45ca-91c4-ca7a43bd4286",
+  "51393055-df0e-4cb9-b475-38c7c4e93e36",
+  "6050a6f2-f970-43b0-9244-f9f6de654351",
+  "fef3afc2-3a13-4e08-8e5b-ae4e17e2a75c",
+  "81a28419-1300-4312-ac4a-7b3cec625083",
+  "d8195316-2ed6-4671-97a8-99c240aefbea",
+  "f20ccae5-6bc6-4815-baab-e77899402f84",
+  "ff569a1c-f52d-48a4-8785-778c85ae3e44"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "5178a2f0-f43f-4d42-b0ce-2a18510951d8",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "a1c997c0-7880-42a1-b3e1-0cb96c753106",
+   "date": "2026-12-18"
+  }
+ ]
+}

@@ -464,7 +464,7 @@ const RULES: [RegExp, string][] = [
   [/\bch3\b[\s\S]*\bcamp\b|\bgolf camp\b|\bjunior (amateur )?open\b|\bajga\b|\bjunior\b[\s\S]*\b(desert classic|golf)\b/i, 'golf_kids'],
   [/golf club[\s\S]*\bopen\b/i, 'golf'],
   // tester 11.12: Dubai GP Boat Racing (Nessnass Beach) dostawał stadion piłkarski (sport-1) – wyścigi łodzi motorowych → powerboat
-  [/\bpower ?boat|\bxcat\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],
+  [/\bpower ?boat|\bxcat\b|\bf1h2o\b|\bboat rac(e|es|ing)\b/i, 'powerboat'],  // 18.12: F1H2O dostawało ring bokserski i stadion
   // tester A 12.12: Crazy Horse Paris (kabaret w Jumeirah Zabeel Saray) dostawał jeźdźców na koniach na pustyni (horse-80) – scena teatralna
   [/crazy horse/i, 'theatre'],
   // turniej / bieg dla dzieci dostawał dorosłych: mecz zawodowców nocą (Manchester City Abu Dhabi Cup – drużyny U8–U16), biegaczy nad morzem (Fujairah Kids Fun Run) – tester B 1.12; ikonki do zdjęć 447–448
@@ -1714,6 +1714,8 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/candle[- ]making|bakhoor|bukhoor|oud secrets|perfumery/i, /^event:(?!music)/, ['workshop-51']],
   [/(ceramic|porcelain)\b.*workshop|workshop.*\b(ceramic|porcelain)\b/i, /^event/, ['classes-3', 'workshop-50']],
   [/kidzania winter|little christmas makers|little elves|wheely's winter studio/i, /^event/, ['xmas_craft-70', 'kids_art-80']],
+  // tester 18.12: program dla dzieci w galerii (Winter Wonderland at … Mall) – spacer nad morzem / latawiec z puli family
+  [/winter wonderland at .*mall|mall.*winter wonderland|festive storytime/i, /^event:family/, ['xmas_craft-70', 'xmas_kids_party-60']],
   [/pots of imagination|coral crown|wheely's first winter/i, /^event/, ['kids-51']],
   // rozmowy i wykłady
   [/night school \d{4} |cybersecurity of|through ruby's eyes|ai leadership/i, /^event/, ['talk-1', 'talk-50', 'talk-51']],
@@ -1785,6 +1787,24 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['00a2b4e3-0abd-4a9e-a655-2ce1bff2117b', ['kids_indoor-1']],  // tester 18.12: Peaksy: sala zabaw, nie latawiec w parku
+  ['0ed2d668-f954-47f2-962e-c0c285becb35', ['cooking-1']],  // tester 18.12: Lil' Chef pizza: wałkowanie ciasta, nie spacer nad morzem
+  ['20ee1a5b-82a0-4c21-9a6e-7dd11395eb78', ['xmas_craft-70']],  // tester 18.12: Winter Wonderland RAK Mall: warsztaty w galerii
+  ['8938f143-4222-4989-aad0-8364f44e1d99', ['xmas_kids_party-60']],  // tester 18.12: Winter Wonderland Mall of UAQ: Mikołaj i zajęcia dzieci
+  ['3f8190fa-b608-469c-89d1-ebe0a92df9b0', ['ice_rink_kids-70']],  // tester 18.12: obóz łyżwiarski: dzieci na lodzie
+  ['71c8d836-a46d-4aa9-af30-2eade68ee084', ['expo-51']],  // tester 18.12: Surfex: hala targowa, nie galeria obrazów
+  ['8b9cffe4-855f-441e-a65e-656344f9579d', ['workshop-51']],  // tester 18.12: warsztat perfum, nie fajerwerki
+  ['bdc80077-90da-4fc8-8573-b572b1ae8ddc', ['xmas_craft-70']],  // tester 18.12: Al Foah Mall: warsztaty dzieci
+  ['cbf38c0a-a147-4aef-ab95-b7fb44194a71', ['heritage-50']],  // tester 18.12: Union Fortress: wioska dziedzictwa
+  ['e5c68fba-a14c-4a17-966e-d792c4fdfba1', ['xmas_kids_party-60']],  // tester 18.12: bajki świąteczne dla dzieci
+  ['ebdf24fd-eda5-4f67-b4a9-f638e3955477', ['santa-3']],  // tester 18.12: trening z Mikołajem w galerii, nie para salsy
+  ['eee1d5d0-d957-4aac-a5b9-b3c107767cf7', ['music_camp-80']],  // tester 18.12: doświadczenie z dźwiękiem, nie spacer nad morzem
+  ['ced2e492-7244-457b-853a-2360b4f83faf', ['lm_p_nhm_ad-32']],  // tester 18.12: medytacja w Muzeum Historii Naturalnej: wnętrze muzeum
+  ['3b19e934-ea04-4496-844c-372d27adba7f', ['xmas-103']],  // tester 18.12: Winterfest JLT: stragany i lampki w parku, nie scena EDM
+  ['25afcc43-3ed8-47cd-b002-02ea29350cd1', ['xmas-111']],  // tester 18.12: świąteczna impreza na dachu, nie lobby
+  ['640940d0-c6fd-43f9-bf2c-5e694c523d6c', ['nightlife-3']],  // tester 18.12: wieczór z DJ-em nad plażą, nie pierniki
+  ['f4c1720e-0181-49e3-8a82-f755c1009dad', ['rooftop_happy_hour-60']],  // tester 18.12: 16:00–19:00 na dachu: zachód, nie noc
+  ['c7d50768-8ab4-49a1-99e1-12167b6b115c', ['walking_tour-1']],  // tester 18.12: rzeźby plenerowe, nie galeria w hali
   ['676a0583-cbfc-4538-88ef-0de00bbb7bf9', ['dance-1']],  // Ladies Night: Cool Latin Moves (Réunion, Sofitel RAK) – Bartosz 17.12: to tańce latino, nie koktajle
   ['87a270bc-aed3-4f95-91dc-fa65e41f809d', ['flowerfarm-1']],  // The Second Winter Farmers' Gathering (RAK) – ogród z grządkami zamiast gry planszowej
   ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-4']],  // NYE Welcome Dinner, Links Restaurant (RAK) – fajerwerki bez panoramy wieżowców
@@ -1869,7 +1889,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['45c8f407-84df-4b2c-8d00-e7f63056c1fe', ['ice_rink-1']],  // End of Year Skating Night – lodowisko, a dostawało piknik (było family-4)
   ['d4666b93-627b-4bc8-b285-024cda8509e1', ['immersive-1']],  // Winter Wonderverse at House of Hype – atrakcja w House of Hype, a dostawała piknik nad morzem (było family-4)
   ['4373c1f9-b24f-47bf-9650-cdbf282760e2', ['xmas-107']],  // Bolt and Pixel Elf Hunt at d3 – świąteczna zabawa w d3, a dostawała piknik nad morzem (było family-4)
-  ['b7dd2f84-befd-4b24-b392-5a33368bf5d2', ['festivals-3']],  // MOTN Abu Dhabi – festiwal z koncertami, a dostawał piknik (było family-4)
+  ['b7dd2f84-befd-4b24-b392-5a33368bf5d2', ['festivals-1']],  // MOTN Abu Dhabi – festiwal z koncertami, a dostawał piknik (było family-4)
   ['46b14b92-368d-4abc-b1ea-d5343d4f30fc', ['lm_p_al_shindagha_museum-1']],  // The Young Travellers' Trail: From Desert to Oasis Winter Cam – prawdziwe Al Shindagha Museum (było family-4)
   ['441e7e8c-6af1-4d34-95d7-b974ccbfba84', ['horseriding-1']],  // AHPC Festive League – liga polo, a dostawała bombki (było xmas-98)
   ['4939e0cc-987b-41a0-8d44-e4a7a82eb22a', ['books-61']],  // World Arabic Language Day – dzień języka arabskiego, a dostawał galerię obrazów (było culture-4)
@@ -2166,7 +2186,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0f45d4b8-80be-44b1-a634-f107258a9f01', ['lm_p_abra_creek-1']],  // Creek Sightseeing Cruise – łódź na Creeku, nie mezze
   ['226c3c79-e324-45a2-b420-8bc81ff1854d', ['science_show-1']],  // Live Science Show (Tesla) – pokaz naukowy, nie taras Madinat
   ['a2bad64d-36fa-48e5-a745-8154fd7ed503', ['science_show-1']],  // Live Science Show in the 360° Hall
-  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['santa-61', 'xmas-6']],  // Santa's Grotto at Wafi – choinka, nie świąteczne ciasto
+  ['ebadf8b1-696b-4f3b-81e4-2f76d47fce2a', ['santa-4']],  // Santa's Grotto at Wafi – choinka, nie świąteczne ciasto
   ['793f8cfa-b55e-4b32-9d8b-b149487fb225', ['painting-1']],  // Abstract Art of UAE – malowanie, nie dziecięce wycinanki
   ['8ff396b5-4f53-4b84-8d37-92ef686e236c', ['lm_yas_marina_circuit-1']],  // Race Weekend Free Lounge – tor Yas Marina, nie prototyp
   ['cce87b2d-d9cc-4d94-a1e5-e6d0e614f250', ['lm_yas_marina_circuit-1']],  // Race Weekend VIP Terrace at Ishtar

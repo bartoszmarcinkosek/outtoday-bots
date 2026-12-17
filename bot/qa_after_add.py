@@ -386,6 +386,22 @@ for e in {x["id"]: x for x in events}.values():
                 if o["id"] != e["id"] and o["start_date"] == e["start_date"] and _ek(o.get("official_url")) and _ek(o["official_url"]).group(0).split("/")[-1] == _ek(e["official_url"]).group(0).split("/")[-1] and frozenset((o["id"], e["id"])) not in NOT_DUPES:
                     out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"ta sama strona wydarzenia i ten sam dzień co {o['id']} '{o['title'][:40]}' – druga karta tego samego, odrzuć słabszą")
                     break
+        # część jednego programu jako osobna karta (tester 18.12.2026: The Green Planet ×3 z posta o „Festive Season”, seanse „This Could Be Anywhere: …”
+        # obok festiwalu, wyścigi F1H2O obok „F1H2O … Week”). Program = inna karta w tym samym miejscu, 2–21 dni, obejmująca te daty.
+        _igp = lambda u: (re.search(r"instagram\.com/(?:p|reel)/([\w-]+)", u or "") or [None, ""])[1]
+        for o in _CITY_EV[e["city"]]:
+            if o["id"] == e["id"] or not o.get("end_date") or not _vk(e.get("venue")) or _vk(o.get("venue")) != _vk(e.get("venue")) or frozenset((o["id"], e["id"])) in NOT_DUPES:
+                continue
+            _od = (dt.date.fromisoformat(o["end_date"]) - dt.date.fromisoformat(o["start_date"])).days
+            if not (1 <= _od <= 21 and o["start_date"] <= e["start_date"] and (e.get("end_date") or e["start_date"]) <= o["end_date"] and (ed - sd).days < _od):
+                continue
+            _umb = bool(re.search(r"festive season|festival|\bweek\b|championship|wonderland|carnival", o["title"], re.I))
+            _pre = e["title"].split(":")[0].strip().lower() if ":" in e["title"] else ""
+            _codes = lambda s: set(re.findall(r"\b(?=\w*[a-z])(?=\w*\d)[a-z0-9]{4,}\b", (s or "").lower())) - {"2026", "2027"}
+            if _umb and ((_igp(e.get("official_url")) and _igp(e.get("official_url")) == _igp(o.get("official_url")))
+                         or (len(_pre) >= 10 and o["title"].lower().startswith(_pre)) or (_codes(e["title"]) & _codes(o["title"]))):
+                out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"część programu, który ma już kartę: {o['id']} '{o['title'][:40]}' {o['start_date']}–{o['end_date']} – dopisz do opisu tamtej karty i odrzuć")
+                break
         for o in _CITY_EV[e["city"]]:
             if o["id"] == e["id"] or o["start_date"] == e["start_date"] or _vk(o.get("venue")) != _vk(e.get("venue")) or frozenset((o["id"], e["id"])) in NOT_DUPES:
                 continue

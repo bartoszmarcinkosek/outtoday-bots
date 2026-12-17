@@ -973,3 +973,47 @@ xmas_bbq-70 | świąteczny grill na plaży o zachodzie: kucharz w czapce Mikoła
 xmas-120 | (zdalne) złote bombki na choince, zbliżenie
 xmas-93 | (zdalne) kobieta z zakupami idzie pod świątecznymi lampkami, z góry (centrum handlowe)
 xmas-94 | (zdalne) wielka choinka z girlandami świateł nocą na placu
+heritage-50 | uliczka wioski dziedzictwa z wieżą wiatrową i palmami, zwiedzający w strojach emirackich
+heritage-51 | dziedziniec kamiennego fortu z armatą i flagą ZEA o zachodzie
+improv-70 | zajęcia improwizacji: kilka osób gra scenkę w jasnej sali, reszta siedzi na podłodze
+island_trip-60 | dziób łodzi, turkusowa woda i wysepka z palmami i leżakami, panorama miasta daleko
+lm_grand_mosque-17 | dziedziniec Wielkiego Meczetu Szejka Zajida widziany przez łuki
+lm_jebel_jais-6 | serpentyny drogi na Jebel Jais, góry
+lm_p_al_qasba-1 | kanał Al Qasba o zmierzchu z diabelskim młynem
+quiz_room-1 | studio teleturnieju: cztery osoby przy kolorowych pulpitach
+rainforest-1 | kryty las tropikalny z wodospadem i leniwcem (The Green Planet)
+shelter-81 | schronisko: opiekunka nalewa wodę psom przy boksach
+xmas-53 | chór kolędników w czerwonych togach przy choince w galerii
+xmas_roast-70 | świąteczna pieczeń przy stole, para przy choince (posiłek)
+abu_dhabi_park-1 | (zdalne) trawnik i alejka parku, palmy, wieża zegarowa w tle
+al_jahili_park-1 | (zdalne) wieża przy forcie Al Jahili i alejka z drzewami
+bay_park-1 | (zdalne) trawnik wśród wieżowców Business Bay
+bowling-1 | (zdalne) kule do kręgli na podajniku, tory
+camel_face-1 | (zdalne) wielbłąd na wprost na pustyni
+classic_car-1 | (zdalne) czerwony klasyczny kabriolet na wystawie
+dhow_dinner-1 | (zdalne) dhow z gośćmi w Dubai Marina w dzień
+dhow_night-1 | (zdalne) oświetlony dhow nocą w Dubai Marina
+escape_lock-1 | (zdalne) kłódka na turkusowych drzwiach
+gallery_space-1 | (zdalne) pusta biała sala wystawowa ze świetlikiem
+jetski-1 | (zdalne) osoba na skuterze wodnym
+kids_slides-1 | (zdalne) kolorowe zjeżdżalnie
+lm_p_emirates_palace_public_areas-1 | (zdalne) Emirates Palace z góry, ogrody, morze
+lm_p_ras_al_khor_wildlife_sanctua-11 | (zdalne) flamingi w Ras Al Khor, wieżowce w tle
+palm_park-1 | (zdalne) palmy daktylowe na zielonym trawniku
+parasail-1 | (zdalne) parasailing nad morzem, łódź
+quad_bike-1 | (zdalne) quad na wydmach
+sharjah_corniche-1 | (zdalne) dhow i wieżowce Szardży nad spokojną wodą
+softplay_room-1 | (zdalne) sala zabaw z plastikową zjeżdżalnią i tunelem
+xmas-98 | (zdalne) czerwono-zielone bombki z bliska
+yacht_marina-1 | (zdalne) biały jacht w Dubai Marina w dzień
+yacht_night-1 | (zdalne) jacht nocą w Dubai Marina
+yellow_boat-1 | (zdalne) żółte łodzie motorowe z turystami, z góry
+xmas-111 | toast szampanem na dachu nocą, girlandy, stroje wieczorowe
+xmas-116 | Mikołaj w łódce przy pomoście, palmy
+xmas-112 | ręce robią wieńce i ozdoby świąteczne przy stole
+xmas_kids_party-60 | dzieci robią kartki świąteczne, Mikołaj czyta przy choince
+kids_emotions-60 | prowadząca z gitarą i dzieci na dywanie, plansza z emocjami
+rooftop_happy_hour-60 | drinki na tarasie na dachu o zachodzie, wieżowce
+ice_rink_kids-70 | dzieci w kaskach uczą się jeździć na łyżwach
+xmas_craft-70 | dzieci przy stoliku świątecznym w galerii handlowej, choinki
+lm_p_nhm_ad-32 | sala Natural History Museum Abu Dhabi ze szkieletami
