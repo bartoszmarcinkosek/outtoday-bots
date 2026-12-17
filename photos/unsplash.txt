@@ -249,7 +249,6 @@ abu_dhabi_park-1 | wzL-9UBokRo | center
 bay_park-1 | 8V2K9-7ad-4 | center
 softplay_room-1 | QMOQknSURoE | center
 kids_slides-1 | SYHnUbUDrWE | center
-neon_games-1 | ScITlIhACwo | center
 escape_lock-1 | TRjJ_kg0b2w | center
 parasail-1 | sc7kdzyepDw | center
 jetski-1 | 0n0haTExXDc | center

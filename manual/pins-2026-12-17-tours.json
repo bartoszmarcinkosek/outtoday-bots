@@ -1,0 +1,93 @@
+{
+ "note": "17.12.2026 (kontrola czwartkowa): pinezki wycieczek w złym miejscu (safari na pustyni z pinezką w mieście, jacht z Dubai Harbour na Umm Suqeim, szlak Wadi Shees w Al Nahda) usunięte; Premium Red Dunes Safari dostało pinezkę obozu Al Khayma (ta sama co karta Sunset Camel Safari); Dubai Bowling Centre – punkt z Google Places (Al Quoz 1, strona bowlingdubai.com)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "973e6854-386c-4e95-85f3-6c515460e536",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "b87a9bdc-38ef-44db-b1c7-8f48cd079741",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "82e1126d-b48b-457c-abe2-719028131c41",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "990b6527-a64a-47d5-b387-10d175500ba5",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "14229276-b233-4a6b-9a2b-476119a772c9",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "4f5b1ee5-f559-4f65-8f76-e47936b6806e",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "57a86448-20fa-471e-b872-2c18d9da4ef2",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "3593449e-9ba8-4f6f-8477-e689e9f90fab",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "7fe471b2-5061-4dcc-99e0-67dd0c350fab",
+   "set": {
+    "lat": 25.177794,
+    "lng": 55.623845
+   }
+  },
+  {
+   "table": "places",
+   "id": "794dbdc3-2d86-40ee-ba78-4fed50cd8d65",
+   "set": {
+    "lat": 25.175064,
+    "lng": 55.255809
+   }
+  }
+ ]
+}

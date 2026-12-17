@@ -2720,8 +2720,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ffd64392-81f3-4cce-a4da-99f50aa5b86c', ['kids_slides-1']],  // Cheeky Monkeys Arabian Ranches 2 – kolorowe zjeżdżalnie
   ['fef3afc2-3a13-4e08-8e5b-ae4e17e2a75c', ['climbing-90']],  // Total Ninja Silicon Central – ścianka wspinaczkowa
   ['35b8a1a7-7339-4706-ba99-6b9baa0ad871', ['softplay-91']],  // Fabyland Rahmania Mall – zjeżdżalnia w sali zabaw
-  ['c7d85525-329f-45f7-a5d2-191b2760fed6', ['neon_games-1']],  // H Bowling Center – kręgielnia z bilardem, neony
-  ['81a28419-1300-4312-ac4a-7b3cec625083', ['bowling-1']],  // Super Bowling Ras Al Khaimah – kule przy torze
+  ['c7d85525-329f-45f7-a5d2-191b2760fed6', ['bowling-1']],  // H Bowling Center – kule przy torze (inne niż -90, -91, -92 przy kręgielniach w Dubaju)
+  ['81a28419-1300-4312-ac4a-7b3cec625083', ['bowling-90']],  // Super Bowling Ras Al Khaimah – tory do kręgli
   ['5c23f8be-0b4b-40cd-bcbf-ebcde77e547b', ['escape_lock-1']],  // GAME OVER Escape Rooms Dubai Festival City – otwarta kłódka
   ['16f552ee-88f8-45ca-91c4-ca7a43bd4286', ['parasail-1']],  // Fun Beach Water Sports – parasailing nad morzem
   ['d8195316-2ed6-4671-97a8-99c240aefbea', ['jetski-1']],  // Sea Life Water Sports Dubai – skuter wodny na morzu
