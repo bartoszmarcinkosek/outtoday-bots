@@ -370,3 +370,8 @@
 2026-12-17 | event | cef49386-94a9-4111-86f1-1597adb888a8 | The Pretty Little Evening (Women Only) | got nightlife-2 | AI: Women-only event, but the photo shows a male DJ and men in the crowd.
 2026-12-17 | event | e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc | PinkVenture New Year Edition | got nye-4 | AI: Shows a night fireworks celebration, but the card is a daytime ladies-only mountain hike.
 2026-12-17 | event | f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9 | Strength & Core free Workout Session | got sport-50 | AI: Shows a racket sport match, not a strength and core workout session.
+2026-12-17 | deal | 9acac3e0-eec9-4431-a16d-a3602e58dbdf | Padel & Pilates Sunday Morning | got yoga-1 | AI WEAK: Fits the Pilates part loosely, but shows a beach at sunset, not a morning padel and poolside venue.
+2026-12-17 | event | 08c9f620-0bc1-47ba-85d9-df8a7fe2964d | Countdown to 2027 - Midnight at Riva Beach Club | got beaches-60 | AI: Daytime beach photo for a night-time New Year's Eve countdown event
+2026-12-17 | event | 9d9c06d1-b616-44d6-bffc-7e070199c377 | Perfume Workshop: Scent & Sparkle | got workshop-81 | AI: Shows an art drawing class, not a perfume workshop; nothing suggests scents or perfume.
+2026-12-17 | event | a7accf9a-2849-495a-a941-aeffeaa6ffce | Desert Palm X-Country Run 3: 10km/5km/3km | got running-1 | AI: Card is a desert cross-country run at Desert Palm; the photo shows a coastal waterfront, not inland desert.
+2026-12-17 | event | d0233388-6bc4-464e-9d14-6157697a1e94 | Dubai 7s Returns | got sport-1 | AI: Shows a football match, not rugby sevens; wrong sport for the card.

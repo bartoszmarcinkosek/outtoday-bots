@@ -824,6 +824,11 @@
 "photo": "night_out-5",
 "verdict": "OK"
 },
+"08c9f620-0bc1-47ba-85d9-df8a7fe2964d": {
+"date": "2026-12-17",
+"photo": "beaches-60",
+"verdict": "BAD"
+},
 "08f6ab97-d79a-4891-a4d5-696818e1c4be": {
 "date": "2026-12-13",
 "photo": "community-1",
@@ -1797,6 +1802,11 @@
 "144270c5-7967-4861-a46f-fa475c80d4d5": {
 "date": "2026-12-13",
 "photo": "trampoline-1",
+"verdict": "OK"
+},
+"1451f43c-fd76-4961-845e-ac6d5f0848a3": {
+"date": "2026-12-17",
+"photo": "painting-50",
 "verdict": "OK"
 },
 "145dd5a1-2a2d-4d38-ab6c-7a61a68962a9": {
@@ -8104,6 +8114,11 @@
 "photo": "brunch-2",
 "verdict": "OK"
 },
+"6095dd32-f553-4367-925a-8122ca60db18": {
+"date": "2026-12-17",
+"photo": "running-40",
+"verdict": "OK"
+},
 "609ceee2-f37a-415b-a91c-49b1656f89fc": {
 "date": "2026-12-13",
 "photo": "lm_p_warner_bros_world_abu_dhabi-1",
@@ -12754,6 +12769,11 @@
 "photo": "rally-81",
 "verdict": "OK"
 },
+"9acac3e0-eec9-4431-a16d-a3602e58dbdf": {
+"date": "2026-12-17",
+"photo": "yoga-1",
+"verdict": "WEAK"
+},
 "9ad761a4-69c1-4efb-91ec-dc95fa98a4e1": {
 "date": "2026-12-13",
 "photo": "lm_maryah-3",
@@ -12993,6 +13013,11 @@
 "date": "2026-12-13",
 "photo": "theatre-1",
 "verdict": "OK"
+},
+"9d9c06d1-b616-44d6-bffc-7e070199c377": {
+"date": "2026-12-17",
+"photo": "workshop-81",
+"verdict": "BAD"
 },
 "9daa24fd-4379-45f3-89d5-4762e20276fc": {
 "date": "2026-12-13",
@@ -13929,6 +13954,11 @@
 "photo": "lm_p_hamdan_sports-1",
 "verdict": "BAD"
 },
+"a7accf9a-2849-495a-a941-aeffeaa6ffce": {
+"date": "2026-12-17",
+"photo": "running-1",
+"verdict": "BAD"
+},
 "a7b5c133-6d72-4b8f-8d34-62d36c85e53e": {
 "date": "2026-12-12",
 "photo": "dj-1",
@@ -14517,6 +14547,11 @@
 "afbca3d2-8884-4107-aff2-05404e23cf70": {
 "date": "2026-12-13",
 "photo": "immersive-1",
+"verdict": "OK"
+},
+"afe00c84-c580-4744-8e96-a800be9f692f": {
+"date": "2026-12-17",
+"photo": "lm_dubai_opera_in-1",
 "verdict": "OK"
 },
 "affd0f8e-28a0-4a78-b5e9-ee097d9aafbd": {
@@ -17219,6 +17254,11 @@
 "photo": "lm_p_al_shindagha_museum-2",
 "verdict": "OK"
 },
+"d0233388-6bc4-464e-9d14-6157697a1e94": {
+"date": "2026-12-17",
+"photo": "sport-1",
+"verdict": "BAD"
+},
 "d0270969-43aa-4f36-9fd4-e7937969731a": {
 "date": "2026-12-13",
 "photo": "happy_hour-40",
@@ -17487,6 +17527,11 @@
 "d2d676db-6619-4510-b1bf-d5c70960da89": {
 "date": "2026-12-13",
 "photo": "horseriding-1",
+"verdict": "OK"
+},
+"d2e72fbe-02b0-44e5-bc80-4127d7e3f555": {
+"date": "2026-12-17",
+"photo": "culture-4",
 "verdict": "OK"
 },
 "d2ea6b67-1ef1-4aa8-997b-a20fa7078962": {
@@ -18014,6 +18059,11 @@
 "photo": "droneshow-1",
 "verdict": "OK"
 },
+"da1146ae-1bee-4928-9d98-6094151000b2": {
+"date": "2026-12-17",
+"photo": "running-1",
+"verdict": "OK"
+},
 "da17f3c4-d094-4b9e-ab19-467b845b8cd1": {
 "date": "2026-12-13",
 "photo": "books-61",
@@ -18112,6 +18162,11 @@
 "dad28eb6-55e5-412e-b448-8c8a15173b0b": {
 "date": "2026-12-06",
 "photo": "lm_p_riverland_dubai-1",
+"verdict": "OK"
+},
+"dad42931-763b-4a6b-a352-94c280c5b912": {
+"date": "2026-12-17",
+"photo": "cycling-2",
 "verdict": "OK"
 },
 "db03105d-2942-46cb-9985-c505c0c5c645": {
@@ -18657,6 +18712,11 @@
 "e1f3a0f2-b4d8-493a-a062-99450bfc2265": {
 "date": "2026-11-29",
 "photo": "orchestra-1",
+"verdict": "OK"
+},
+"e220e502-912c-474f-aa44-61c5657e3a0b": {
+"date": "2026-12-17",
+"photo": "running-1",
 "verdict": "OK"
 },
 "e26e8bb7-cc86-472c-970a-c9d91285b8b1": {
@@ -21117,6 +21177,11 @@
 "fdd44676-77b2-4815-8d56-bbed5216a306": {
 "date": "2026-12-08",
 "photo": "cinema_indoor-1",
+"verdict": "OK"
+},
+"fe0b1640-39d4-4c9d-9ea2-7133e7879e02": {
+"date": "2026-12-17",
+"photo": "lm_dubai_opera_in-1",
 "verdict": "OK"
 },
 "fe17bae0-9f14-4d8a-91dd-e9ebc942f3c1": {

@@ -319,4 +319,8 @@ export const PHOTO_OFF = new Set<string>([
   'cef49386-94a9-4111-86f1-1597adb888a8', // The Pretty Little Evening (Women Only) – AI 2026-12-17: Women-only event, but the photo shows a male DJ and men in the crowd. (było nightlife-2)
   'e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc', // PinkVenture New Year Edition – AI 2026-12-17: Shows a night fireworks celebration, but the card is a daytime ladies-only mountain hike. (było nye-4)
   'f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9', // Strength & Core free Workout Session – AI 2026-12-17: Shows a racket sport match, not a strength and core workout session. (było sport-50)
+  '08c9f620-0bc1-47ba-85d9-df8a7fe2964d', // Countdown to 2027 - Midnight at Riva Beach Club – AI 2026-12-17: Daytime beach photo for a night-time New Year's Eve countdown event (było beaches-60)
+  '9d9c06d1-b616-44d6-bffc-7e070199c377', // Perfume Workshop: Scent & Sparkle – AI 2026-12-17: Shows an art drawing class, not a perfume workshop; nothing suggests scents or perfume. (było workshop-81)
+  'a7accf9a-2849-495a-a941-aeffeaa6ffce', // Desert Palm X-Country Run 3: 10km/5km/3km – AI 2026-12-17: Card is a desert cross-country run at Desert Palm; the photo shows a coastal waterfront, not inland desert. (było running-1)
+  'd0233388-6bc4-464e-9d14-6157697a1e94', // Dubai 7s Returns – AI 2026-12-17: Shows a football match, not rugby sevens; wrong sport for the card. (było sport-1)
 ]);
