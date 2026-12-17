@@ -44,6 +44,11 @@
 "photo": "lm_saadiyat-30",
 "verdict": "OK"
 },
+"00a2b4e3-0abd-4a9e-a655-2ce1bff2117b": {
+"date": "2026-12-17",
+"photo": "nye-50",
+"verdict": "BAD"
+},
 "00b1d305-35b2-467b-90b4-0bca1c50ba54": {
 "date": "2026-12-13",
 "photo": "museums-1",
@@ -2169,6 +2174,11 @@
 "photo": "quiz-2",
 "verdict": "OK"
 },
+"19791b44-2fb0-491f-9d55-a7134c36264a": {
+"date": "2026-12-17",
+"photo": "lm_p_al_ain_museum-1",
+"verdict": "OK"
+},
 "199b4dd3-3132-4528-8cf0-8a64cf547a25": {
 "date": "2026-12-13",
 "photo": "yoga-51",
@@ -2827,6 +2837,11 @@
 "20daaea4-bedb-4852-a6b0-c211fc24fea2": {
 "date": "2026-12-09",
 "photo": "nye-40",
+"verdict": "BAD"
+},
+"20ee1a5b-82a0-4c21-9a6e-7dd11395eb78": {
+"date": "2026-12-17",
+"photo": "family-50",
 "verdict": "BAD"
 },
 "2100b1b7-2f59-415d-92f4-eafb04df1372": {
@@ -5551,6 +5566,11 @@
 },
 "41783466-d6d8-421a-ab22-257588fe5f7e": {
 "date": "2026-12-13",
+"photo": "nye-50",
+"verdict": "OK"
+},
+"4192b596-ca6f-43af-91a4-4588b7cd90c4": {
+"date": "2026-12-17",
 "photo": "nye-50",
 "verdict": "OK"
 },

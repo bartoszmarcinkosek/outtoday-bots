@@ -301,4 +301,6 @@ export const PHOTO_OFF = new Set<string>([
   'eaa00a03-1c69-4833-9c2e-3dc215d7d2f9', // Highlander 1Day at Mohonk Preserve – AI 2026-12-16: Boxing arena doesn't match an outdoor trail adventure event. (było sport-4)
   'a4710c98-e951-4350-b0a9-aecd46ad2b35', // Hussain Al Jassmi & Adam – Live at Khorfakkan Amphitheatre – AI 2026-12-16: Shows a palace-like building, not an open-air amphitheatre; looks like a different specific place. (było lm_khorfakkan_amph-30)
   '4abf83b0-95e5-48c0-a190-ba0c1afbedc8', // Starlight Brunch – AI 2026-12-17: Card is an evening Modern Asian brunch with a terrace, but photo shows a daytime Western breakfast. (było brunch-2)
+  '00a2b4e3-0abd-4a9e-a655-2ce1bff2117b', // Peaksy New Year's Wonder Family Afternoon – AI 2026-12-17: Adult nighttime party photo for a daytime family afternoon event with children's activities. (było nye-50)
+  '20ee1a5b-82a0-4c21-9a6e-7dd11395eb78', // Winter Wonderland at RAK Mall – AI 2026-12-17: Shows an outdoor seaside scene, but the event is an indoor festive family event at a mall. (było family-50)
 ]);
