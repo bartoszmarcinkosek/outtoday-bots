@@ -1,23 +1,10 @@
-Ajman | Gen Z Alpha | https://genzalphakids.ae/
-Dubai | Al Barari Nature Escapes | https://www.albararinatureescapes.com/
-Dubai | Cheeky Monkeys | http://www.cheekymonkeysuae.com/
-Dubai | H Bowling | https://hbowling.ae/
-Dubai | Total Ninja | https://www.totalninja.com/
-Dubai | Sea Life WaterSports | https://www.sealifedubai.com/
-Dubai | Hydro Water Sports | https://www.hydro-watersports.com/
-Dubai | Fun Beach | https://www.funbeachwatersports.com/
-Dubai | Friends Aqua | https://friendsaquawatersports.com/
-Dubai | Crystal Clear | https://crystalclearwatersports.com/
-Abu Dhabi | Watercooled | https://www.watercooleduae.com/
-Dubai | The Camel Farm | http://www.thecamelfarm.ae/
-Dubai | Dubai Heritage Culture Village | https://dhcv.net/
-Dubai | Gallery 27 | http://www.gallery27dubai.com/
-Dubai | GAME OVER DFC | https://escapegameover.ae/
-Abu Dhabi | Sparkys | https://uae.sparkysme.com/en
-Ras Al Khaimah | Super Bowling | https://superbowling.ae/
-Sharjah | Hamriyah Studios | http://sharjahart.org/
-Sharjah | Fabyland | http://www.fabyland.ae/
-Dubai | Bay Avenue | http://www.bayavenue.ae/
-Sharjah | Al Mamzar Beach Sharjah | https://www.visitsharjah.com/en/activities/beaches/al-mamzar-beach-park/
-Sharjah | Classic Cars Museum | https://www.shjocc.com/
-Al Ain | Al Ain Farms | http://alainfarms.com/
+Sharjah | Classic Cars EN | https://www.shjocc.com/en
+Sharjah | Classic Cars museum EN | https://www.shjocc.com/en/museum
+Dubai | Cheeky locations | https://cheekymonkeysuae.com/locations
+Dubai | DHCV contact | https://dhcv.net/contact/
+Dubai | DHCV explore | https://dhcv.net/explore/
+Dubai | Camel Farm map | https://thecamelfarm.ae/contact-map
+Dubai | Camel Farm faqs | https://thecamelfarm.ae/faqs
+Abu Dhabi | Watercooled locations | https://www.watercooleduae.com/locations
+Sharjah | Hamriyah Studios | https://www.sharjahart.org/en/visit
+Dubai | Game Over DFC | https://escapegameover.ae/dubai-ii/

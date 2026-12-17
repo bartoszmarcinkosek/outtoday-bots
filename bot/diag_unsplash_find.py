@@ -4,7 +4,7 @@ import os
 import requests
 
 k = os.environ.get("UNSPLASH_KEY", "")
-QUERIES = ["dubai marina dhow night", "dubai marina yacht cruise", "dubai water canal night", "dhow dinner cruise dubai", "yellow speedboat tour sea", "dubai creek dhow lights", "desert quad bike dunes", "camel farm dubai", "arabian beach palm trees calm sea", "park palm trees lawn uae", "wadi hiking rocky mountains uae", "trampoline park indoor colorful", "bowling alley lanes", "sculpture studio gallery white", "parasailing sea", "wakeboarding sea", "stone fort tower oman", "escape room dark door"]
+QUERIES = ["dubai water canal bridge", "business bay canal dubai", "bowling ball pins lane", "neon bowling", "jet ski sea", "fujairah beach", "al ain park uae", "abu dhabi park palm", "sharjah corniche", "sharjah skyline water", "date palm garden path", "indoor playground slide", "ninja obstacle course climbing", "escape room clues lock", "vintage cars museum", "nizwa fort courtyard", "sailing dinghy sea", "arab village mud house"]
 for q in QUERIES:
     r = requests.get("https://api.unsplash.com/search/photos", params={"query": q, "per_page": 8, "orientation": "portrait"},
                      headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1"}, timeout=20)
