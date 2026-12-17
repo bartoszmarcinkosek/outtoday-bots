@@ -41,6 +41,19 @@ Reply with JSON only:
 "proof": "<short exact quote from the official page with the date or price>", "confidence": "high|medium|low"}}"""
 
 
+# 17.12.2026: miasto było wpisane na stałe „Dubai” (karta ANZU z Ras Al Khaimah weszła jako Dubaj) – teraz z pola „gdzie” wskazówki
+CITIES = [("Ras Al Khaimah", r"ras al[ -]khaimah|\bRAK\b|marjan|al hamra"), ("Abu Dhabi", r"abu dhabi|yas island|saadiyat"), ("Al Ain", r"\bal ain\b"),
+          ("Sharjah", r"sharjah|khorfakkan|kalba"), ("Ajman", r"ajman"), ("Umm Al Quwain", r"umm al quwain|\bUAQ\b"), ("Fujairah", r"fujairah|dibba")]
+
+
+def hint_city(h):
+    t = f"{h.get('where') or ''} {h.get('venue') or ''}"
+    for city, pat in CITIES:
+        if re.search(pat, t, re.I):
+            return city
+    return "Dubai"
+
+
 META = re.compile(r"\b(pages?|hint|snippet|listing|listed|lists|official|aggregator|brochure|website|I could|I checked|null|does not (state|say|mention|list|confirm))\b", re.I)
 
 
@@ -114,7 +127,7 @@ def main():
         t = page_text(url)
         nums = re.findall(r"\d{2,5}", (x.get("price_text") or "").replace(",", ""))
         ok = bool(t) and bool(FEST.search(t)) and x.get("confidence") == "high" and (not nums or any(n_ in t.replace(",", "") for n_ in nums))
-        e = {"title": str(x.get("title") or f"{h['what']} at {h['venue']}")[:110], "category": h["category"], "start_date": x["start_date"], "city": "Dubai",
+        e = {"title": str(x.get("title") or f"{h['what']} at {h['venue']}")[:110], "category": h["category"], "start_date": x["start_date"], "city": hint_city(h),
              "venue": x.get("venue") or f"{h['venue']}, {h['where']}", "official_url": url, "kid_friendly": bool(x.get("kid_friendly")), "is_free": bool(x.get("is_free")),
              "description": clean(x.get("description"), f"{h['what']} at {h['venue']}, {h['where']}."), "status": "approved" if ok else "pending", "source_name": host,
              "note": f"wskazówka z konta z okazjami; dowód ze strony: {str(x.get('proof') or '')[:160]}"}
