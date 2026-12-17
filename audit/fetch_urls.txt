@@ -1,1 +1,3 @@
-cyber | https://adsc.ae/events/cyber-run-and-ride-ver-20/
+sofitel | https://sofitel.accor.com/en/hotels/B9F8/offers/ladies-night.html
+sofitel2 | https://sofitel.accor.com/en/hotels/B9F8/R002.restaurant.html
+zorah | https://www.alzorahbeachresort.com/festive

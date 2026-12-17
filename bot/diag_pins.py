@@ -5,8 +5,8 @@ sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
 
-PREFIXES = ("a4604cbf", "0d76d38d", "53023118", "a005484c", "6a7d5800", "a6580709", "9631dc80", "fda92eab", "b6dccbb5", "e4828e41", "ce066a32", "e5cc8d8a")
-NAMES = ("banan beach", "irish village", "th8 palm", "sharjah cricket stadium", "intercontinental abu dhabi", "souq al mina", "winter city", "helipad", "pixoul", "erth ", "qe2", "sharjah art museum", "minit", "fujairah creative", "zabeel saray", "liwa village", "petshop megastore", "hatta wadi hub", "shees", "beach terrace")
+PREFIXES = ("zzzzzzzz",)
+NAMES = ('nikki beach', 'obelisk', 'five palm', 'five luxe', 'al maya', 'emirates towers', 'monkey bar', 'tap house', 'frisky fox', 'polo & equestrian', 'polo bar', 'els club', 'emirates golf club', 'cove rotana', 'green planet', 'mall of uaq', 'xva', 'anantara mina', 'souq al mina', 'jlt park', 'shangri-la dubai', 'al qana', 'jumeirah golf estates', 'aura skypool', 'grand millennium dubai', 'the club, abu dhabi', 'saadiyat nights', 'kalba stadium', 'hamdan bin rashid', 'khorfakkan art', 'hamriyah studios', 'shuwaiheen', 'al madam art', 'buffalo wings', 'the workshop dubai', 'efie gallery', 'urban bar', 'ranches restaurant', 'petshop megastore', 'shakhbout city', 'umm al emarat')
 COORD = (0.0, 0.0)
 
 for t in ("places", "events", "deals"):
