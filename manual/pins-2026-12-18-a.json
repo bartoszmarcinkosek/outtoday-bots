@@ -1,0 +1,245 @@
+{
+ "note": "18.12.2026 03:07 część F1: 25 pinezek (9 z identycznej nazwy miejsca na innej karcie, 16 z OpenStreetMap – obiekt o tej samej nazwie w tym samym mieście). 5 złych pinezek usuniętych: „Monkey Bar Dubai” wskazywało bar The Hungry Monkey w Al Barsha, „The Workshop Dubai” – biuro The Brain Workshop (oba już w pin_blocked.json).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "8217cb6c-c4c4-4712-bd84-ecea10a29b4e",
+   "set": {
+    "lat": 24.406153,
+    "lng": 54.255211
+   }
+  },
+  {
+   "table": "events",
+   "id": "859ca3e7-8bb2-46b4-a7c4-e2504d58d33e",
+   "set": {
+    "lat": 24.39479,
+    "lng": 54.7143
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff2b0206-ce36-4198-bb15-3bc5fa40df37",
+   "set": {
+    "lat": 25.060085,
+    "lng": 56.346801
+   }
+  },
+  {
+   "table": "events",
+   "id": "8938f143-4222-4989-aad0-8364f44e1d99",
+   "set": {
+    "lat": 25.520875,
+    "lng": 55.544045
+   }
+  },
+  {
+   "table": "events",
+   "id": "84528b0d-c88c-448e-922a-43336521873a",
+   "set": {
+    "lat": 25.217827,
+    "lng": 55.282041
+   }
+  },
+  {
+   "table": "events",
+   "id": "d27b8596-34f0-47af-8c94-dda6622cbb5e",
+   "set": {
+    "lat": 25.206063,
+    "lng": 55.260399
+   }
+  },
+  {
+   "table": "events",
+   "id": "76a23d41-04c4-4c9b-b01d-26b70c390943",
+   "set": {
+    "lat": 25.104097,
+    "lng": 55.148822
+   }
+  },
+  {
+   "table": "events",
+   "id": "79a4b0f4-ab92-4bab-bac2-3bc04f66727a",
+   "set": {
+    "lat": 24.528509,
+    "lng": 54.364632
+   }
+  },
+  {
+   "table": "events",
+   "id": "f2e89bf9-1486-4f9b-b626-dacf05b6d602",
+   "set": {
+    "lat": 25.031279,
+    "lng": 55.218024
+   }
+  },
+  {
+   "table": "events",
+   "id": "16596394-70e6-49e1-be57-0eabae4b6769",
+   "set": {
+    "lat": 25.231029,
+    "lng": 55.318407
+   }
+  },
+  {
+   "table": "events",
+   "id": "d1d2660c-01ee-4f41-a26e-21e788c1a541",
+   "set": {
+    "lat": 25.080889,
+    "lng": 55.136774
+   }
+  },
+  {
+   "table": "events",
+   "id": "c1333e78-c55f-41bf-8944-e1d72a190866",
+   "set": {
+    "lat": 25.038753,
+    "lng": 55.2562
+   }
+  },
+  {
+   "table": "events",
+   "id": "bbded16b-a5ac-40cc-a5a5-35810d611240",
+   "set": {
+    "lat": 25.086903,
+    "lng": 55.157881
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7326733-6e4a-49e1-ae6e-e1a635991be6",
+   "set": {
+    "lat": 25.086903,
+    "lng": 55.157881
+   }
+  },
+  {
+   "table": "events",
+   "id": "8b9cffe4-855f-441e-a65e-656344f9579d",
+   "set": {
+    "lat": 25.264116,
+    "lng": 55.299661
+   }
+  },
+  {
+   "table": "events",
+   "id": "7e401750-817c-43f2-b9f8-dc431954f577",
+   "set": {
+    "lat": 25.208143,
+    "lng": 55.271979
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b1f78ab-ba12-4952-bd35-eb1a9836a8d7",
+   "set": {
+    "lat": 25.11387,
+    "lng": 55.139868
+   }
+  },
+  {
+   "table": "events",
+   "id": "b29edd90-e8d7-4252-8dc7-3cd238c0eb8f",
+   "set": {
+    "lat": 24.513937,
+    "lng": 54.390149
+   }
+  },
+  {
+   "table": "events",
+   "id": "d1075d48-89c5-4244-9156-5bfa91949f48",
+   "set": {
+    "lat": 24.80456,
+    "lng": 56.112537
+   }
+  },
+  {
+   "table": "events",
+   "id": "72134dab-cd49-470d-ad35-749e69034782",
+   "set": {
+    "lat": 24.80456,
+    "lng": 56.112537
+   }
+  },
+  {
+   "table": "events",
+   "id": "4edfa65f-2979-4715-bda9-b51fb11e36d1",
+   "set": {
+    "lat": 25.247477,
+    "lng": 55.255606
+   }
+  },
+  {
+   "table": "events",
+   "id": "59ef3efa-69f2-407a-b09e-8fa5f28c32ae",
+   "set": {
+    "lat": 25.247477,
+    "lng": 55.255606
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ef33b71f-7642-4045-b430-62a1e7685c3a",
+   "set": {
+    "lat": 25.051011,
+    "lng": 55.268585
+   }
+  },
+  {
+   "table": "events",
+   "id": "7bd64e50-8c54-4862-a053-15bb42d30912",
+   "set": {
+    "lat": 25.264116,
+    "lng": 55.299661
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d9c06d1-b616-44d6-bffc-7e070199c377",
+   "set": {
+    "lat": 25.264116,
+    "lng": 55.299661
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d44c0e6-3fb0-4396-808a-154b7de9194c",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c8f5567-5b9f-4aa6-9050-0a2e1bc65819",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "79466070-b35d-4e27-832c-2d1447cb962e",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "a20c985e-7a6a-49f6-a846-f19d44d74acd",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "c820e930-b53c-485d-bb26-245a4e3b3e6a",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}
