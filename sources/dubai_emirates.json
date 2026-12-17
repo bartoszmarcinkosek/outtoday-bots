@@ -2595,6 +2595,40 @@
    ],
    "trusted": true,
    "note": "16.12.2026 (Bartosz: „Tak”): strona organizatora biegów górskich w RAK i okolicy (G.O.A.T., Desert Ultra, Shawka Hump, Jabel Mebrah, Ramadan Night Race); biegi bez daty albo miejsca („coming soon”, TBA) pomijać do czasu ogłoszenia"
+  },
+  {
+   "id": "wo_solutions_leisure_dubai",
+   "name": "Solutions Leisure – events (Lock Stock & Barrel, Asia Asia, The 305 …)",
+   "city": "Dubai",
+   "urls": [
+    "https://solutions-leisure.com/events/"
+   ],
+   "trusted": true,
+   "note": "17.12.2026 (kontrola czwartkowa): strona Events grupy z datami świąt i sylwestra w lokalach w Dubaju i Abu Zabi (diag_pagetext 200); miasto z nazwy lokalu"
+  },
+  {
+   "id": "wo_drift_beach_dubai",
+   "name": "DRIFT Beach Dubai – calendar",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.driftbeachdubai.com/calendar.html"
+   ],
+   "trusted": true,
+   "note": "17.12.2026 (kontrola czwartkowa): kalendarz z datami (25.12, 26.12, 31.12; diag_pagetext 200)",
+   "default_venue": "DRIFT Beach Dubai"
+  },
+  {
+   "id": "wo_riva_beach_club_dubai",
+   "name": "RIVA Beach Club – promotions & events",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.riva-beach.com/promotions"
+   ],
+   "trusted": true,
+   "note": "17.12.2026 (kontrola czwartkowa): wydarzenia z datami (25.12, 31.12; diag_pagetext 200)",
+   "default_venue": "RIVA Beach Club"
   }
  ]
 }
