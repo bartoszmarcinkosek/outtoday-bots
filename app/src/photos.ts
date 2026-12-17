@@ -1785,6 +1785,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['87a270bc-aed3-4f95-91dc-fa65e41f809d', ['flowerfarm-1']],  // The Second Winter Farmers' Gathering (RAK) – ogród z grządkami zamiast gry planszowej
+  ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-4']],  // NYE Welcome Dinner, Links Restaurant (RAK) – fajerwerki bez panoramy wieżowców
   ['4abf83b0-95e5-48c0-a190-ba0c1afbedc8', ['brunch-11']],  // Starlight Brunch (CÉ LA VI Dubai) – wieczorny brunch z widokiem na Downtown, nie dzienne śniadanie (kontrola 17.12)
   ['3cdb9079-500a-4a7f-b20a-7e674bc67da6', ['dinner-50']],  // Romantic Dinner at the Beach (Fairmont Ajman) – stolik na plaży o zachodzie
   ['0e3c2ae8-a852-4ed2-a5d9-2b1ec39cc409', ['happy_hour-8']],  // Wine and Dine at Bar Muda – wino i deska serów
