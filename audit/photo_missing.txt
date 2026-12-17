@@ -1,6 +1,7 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-18 03:24 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-18 03:34 Dubaj – nadpisywane po każdym przebiegu
 PA|event|6892079f-90f1-464d-a963-4cf936e9c855|Abu Dhabi|sport|-|Liwa Signboard Challenge Run|Liwa Sign
 PA|event|99fffac3-d07b-4e2d-b290-cf7f8a61edd7|Abu Dhabi|nightlife|-|New Year's Eve Day Party at Al Maya Island|Al Maya Island & Resort
-PA|event|cef49386-94a9-4111-86f1-1597adb888a8|Sharjah|nightlife|-|The Pretty Little Evening (Women Only)|Sharjah – meeting point shared by the organiser
+PA|event|a7accf9a-2849-495a-a941-aeffeaa6ffce|Dubai|sport|-|Desert Palm X-Country Run 3: 10km/5km/3km|Desert Palm
+PA|event|cef49386-94a9-4111-86f1-1597adb888a8|Dubai|nightlife|-|The Pretty Little Evening (Women Only)|Dubai – location shared by the organiser after registration
 PA|event|e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc|Dubai|sport|-|PinkVenture New Year Edition|
-PA|event|f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9|Sharjah|sport|-|Strength & Core free Workout Session|Al Tawar Park -1
+PA|event|f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9|Dubai|sport|-|Strength & Core free Workout Session|Al Tawar Park 1, Al Qusais
