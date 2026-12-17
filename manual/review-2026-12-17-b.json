@@ -1,0 +1,7 @@
+{
+ "note": "17.12 przegląd dzienny, część b: wędrówka Hebs – miasto Ras Al Khaimah i tytuł bez nazw zagranicznych szczytów (fałszywy alarm bramki „poza ZEA”); druga karta koncertu Vorovaiki zdjęta.",
+ "approve_event_ids": [
+  {"id": "8cea8b42-9575-4b4f-b2a5-27190069135b", "set": {"title": "Training Hike: Hebs Village 1000 Stairs Challenge", "city": "Ras Al Khaimah", "start_date": "2026-12-20", "end_time": "14:00", "description": "A demanding morning training hike with the Alpine Trekkers group up the 1,000 old stone steps to Hebs Village in the mountains of Ras Al Khaimah. Places are by request to the organiser."}}
+ ],
+ "reject_event_ids": ["af7da818-63f7-4aff-a2f2-c72a88992636"]
+}
