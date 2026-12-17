@@ -54,3 +54,5 @@ d1e1b60f-8036-4b39-bfc4-e653461f6b0a e459d7d8-dc64-45dd-ac74-38e0309d6f40  # Emi
 99fffac3-d07b-4e2d-b290-cf7f8a61edd7 da335667-a5c6-4647-b5d9-563491c095ea # dzienna impreza na Al Maya Island ≠ Edward Maya (18.12)
 165e26c6-60d9-4bc9-b027-3c67fe1b6483 a84abb36-855c-4c44-82f3-b479742db7d6 # rejs + Dubai Frame (bilet łączony) ≠ miejsce Dubai Frame (18.12)
 f7c35b72-6ba4-43ec-8292-3f312797555d 393cd622-5465-482a-851f-5d347cba5bc2 # wycieczka z hotelu ≠ miejsce Jebel Jais (18.12)
+c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad aaa878a7-b89d-4cbf-91b2-279e869058ea # McGettigan's JLT ≠ Souk Madinat (18.12)
+c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGettigan's JLT ≠ Ibn Battuta Gate (18.12)

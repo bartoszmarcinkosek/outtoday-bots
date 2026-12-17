@@ -1,0 +1,17 @@
+{
+ "note": "Tester B 18.12.2026 – po bramce: Winter Wonderblue ma już kartę 64438162 → karta ze starą edycją (Find Your Festive Glow 2025) odrzucona, daty parad przeniesione; McGettigan's JLT przywrócona (inne lokale sieci = fałszywy duplikat).",
+ "reject_event_ids": [
+  "ffa48030-bbd6-49d1-9864-95f92954ba78"
+ ],
+ "approve_event_ids": [
+  "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad"
+ ],
+ "update_event_ids": [
+  {
+   "id": "64438162-1ec9-4ff9-b20e-a5be911a35bc",
+   "set": {
+    "description": "A winter carnival at Bluewaters from 12 December to 3 January with performers, music and festive fun for the whole family. Parades with illuminated floats take place on 25, 26 and 31 December."
+   }
+  }
+ ]
+}
