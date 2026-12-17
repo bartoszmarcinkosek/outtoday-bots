@@ -349,5 +349,5 @@
 2026-12-16 | event | b8992e74-e083-41ca-bdbf-d8a0a8739cb0 | Latin Jazz Dance Class | got dance-1 | AI: Card is listed as a ladies' class, but the photo shows a man and couple.
 2026-12-16 | event | eaa00a03-1c69-4833-9c2e-3dc215d7d2f9 | Highlander 1Day at Mohonk Preserve | got sport-4 | AI: Boxing arena doesn't match an outdoor trail adventure event.
 2026-12-16 | event | a4710c98-e951-4350-b0a9-aecd46ad2b35 | Hussain Al Jassmi & Adam – Live at Khorfakkan Amphitheatre | got lm_khorfakkan_amph-30 | AI: Shows a palace-like building, not an open-air amphitheatre; looks like a different specific place.
-2026-12-17 | event | bdc80077-90da-4fc8-8573-b572b1ae8ddc | Season of Joy at Al Foah Mall | got family-1 | AI: Outdoor park scene for an indoor mall programme with art workshops and a cartoon character.
-2026-12-17 | deal | 4abf83b0-95e5-48c0-a190-ba0c1afbedc8 | Starlight Brunch | got brunch-2 | AI: Card is an evening (19:00) Modern Asian deal, but the photo is a bright daytime Western brunch.
+2026-12-17 | event | d492b5ff-0f73-4d35-a644-a081edc791af | Lil' Chef: Build Your Own Gingerbread House | got xmas-101 | AI WEAK: Festive mood fits, but it shows a mall atrium rather than the cafe or a kids' gingerbread activity.
+2026-12-17 | deal | 4abf83b0-95e5-48c0-a190-ba0c1afbedc8 | Starlight Brunch | got brunch-2 | AI: Card is an evening Modern Asian brunch with a terrace, but photo shows a daytime Western breakfast.
