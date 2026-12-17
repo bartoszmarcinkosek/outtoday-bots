@@ -348,3 +348,9 @@ CAME_BACK fd5c5e00-a5fd-4370-ba4d-cf283d756401  # 16.12: odrzucony był duplikat
 DATE_MISMATCH 2b1eadee-a377-4243-862e-8ff673087a38  # 16.12: drugi termin 20.02 podany w opisie
 DATE_MISMATCH a936a7c2-313e-4474-b1ec-c3230b20f563  # 16.12: drugi termin 27.03 potwierdzony na Fever
 DATE_MISMATCH 3bf86a8c-bbfd-492b-81cc-1eead6fa1d74  # 16.12: „4 to 6 years” to wiek, nie data
+CAME_BACK 54996613-cd1c-4bc7-8d65-3433be237518  # 17.12: oferta ze strony lokalu z ceną; odrzucona była starszą, uboższą kopią
+CAME_BACK c3943445-c416-4314-b2f8-7a5ab4cfd3ee  # 17.12: jedyna karta tego brunchu; odrzucony był duplikatem
+CAME_BACK f25e9c83-9402-4457-b851-e9277948e8e6  # 17.12: spotkanie w kawiarni z tytułem książki, sprawdzone 16.12; odrzucona była karta bez miejsca po arabsku
+DATE_MISMATCH 44776a8f-2e37-4bb1-a1d8-b1af8de2a11e  # 17.12: 25.12 ma osobną kartę
+DATE_MISMATCH f6c8a57a-61af-4f6d-a497-57d196737e40  # 17.12: 7-8.04 to dni przedpremierowe
+TIME_MISMATCH 9ff2db7e-e91b-46e4-aa8b-e518fa8275e4  # 17.12: 00:30-02:00 to afterparty, osobna karta

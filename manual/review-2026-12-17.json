@@ -1,0 +1,152 @@
+{
+ "note": "17.12 przegląd dzienny: zdjęte pozycje poza ZEA (Highlander w stanie Nowy Jork, Zayed Charity Run 18.12 = bieg w Egipcie), promocja sklepów, fajerwerki Al Seef (strona podaje 2025), atrakcje i karty ogólne większych wydarzeń, duplikaty; oczekujące: 7 zatwierdzonych, 39 odrzuconych; poprawione miejsca, data wędrówki Hebs (niedziela 20.12) i ceny Wigilii w Mi Amie wg strony biletów.",
+ "approve_event_ids": [
+  {
+   "id": "0bb3668a-3731-401d-9376-dd0f69be3e51",
+   "set": {
+    "venue": "Mi Amie, Jumeirah Emirates Towers",
+    "start_time": "20:00",
+    "price_text": "From AED 899 (drinks only); from AED 1,599 with dinner",
+    "description": "New Year's Eve on Mi Amie's open-air terrace, with a five-course sharing menu of Japanese and Latin American flavours, live performances and a DJ, and skyline views at midnight."
+   }
+  },
+  "6e1ce534-75b8-45af-bae2-c87eba89dcdd",
+  {
+   "id": "1a4a5b3a-5ee9-4af3-b2e2-06567426a212",
+   "set": {
+    "description": "A five-day market of businesses and brands from Kuwait and across the Gulf at Manarat Al Saadiyat, with more than 180 booths, restaurants and cafés, entertainment and family activities.",
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "d51004c8-05ce-47e3-855a-1523ea3ee892",
+   "set": {
+    "venue": "The Penthouse, FIVE Palm Jumeirah",
+    "title": "House Rules with WADE",
+    "description": "Tech house DJ and producer WADE plays the first House Rules night of 2027 on The Penthouse rooftop at FIVE Palm Jumeirah."
+   }
+  },
+  {
+   "id": "ce14db8e-3f7e-43ca-8896-4396efa448a7",
+   "set": {
+    "venue": "ilios Restaurant, Hudayriyat Island",
+    "description": "AFROBROS perform a live hip hop set at ILIOS, the beachside restaurant at Surf Abu Dhabi on Hudayriyat Island."
+   }
+  },
+  "af7da818-63f7-4aff-a2f2-c72a88992636",
+  {
+   "id": "cf77e8f0-a584-4bc3-b904-16695eea483c",
+   "set": {
+    "title": "Morning Book Programme: 'The Fig Tree' by Goran Vojnović (in Arabic)",
+    "description": "An Arabic-language morning discussion of Goran Vojnović's novel The Fig Tree with the Al Raweyat reading group at Al Safa Art & Design Library."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "eaa00a03-1c69-4833-9c2e-3dc215d7d2f9",
+  "fd7f8af7-96b3-4e97-9b16-e1de84a26c84",
+  "7f9c1193-b291-414e-aa7f-d3bdc118549e",
+  "0dfbcb9e-7122-48e0-a9b9-1cceb6602d00",
+  "cfd1b455-f8c6-4ae2-8105-696f0b679a5c",
+  "2c4ea638-e4d3-4a2c-940a-e4550c63cf48",
+  "abc28ed5-99b5-4b49-93ae-9ad2b05b6c9d",
+  "32672f2f-ee46-472d-8f25-740f65a605d9",
+  "c111b6fa-91d5-40a8-9093-5742e9c859d2",
+  "09e4dd79-939f-4802-a9e6-7b0578de47aa",
+  "cf8d5d2c-9161-479e-959d-3894a79d0c37",
+  "2f5271ca-b93a-47c8-8432-42a7b930da83",
+  "6d82140e-a6e1-4c70-baf9-ec613b903829",
+  "cd6da540-a462-4f1f-b8c2-f09d16f2da43",
+  "7ce4c90b-46cb-4ddd-916b-3f0e54bd41e2",
+  "b60fd6c0-c59a-4152-a409-5b0163e2e600",
+  "2ac19ac0-8b1e-4e38-8d31-e1d7dd065b3b",
+  "7226c585-33a6-4880-a8b2-9614987c4f8d",
+  "c536caba-d1dd-427e-968d-4d696adba736",
+  "59d0fbd3-da25-4177-aa1e-680b4e751801",
+  "6a17e93c-0a13-499c-b3e7-4193eb34926e",
+  "4bfb20c7-f95a-4a54-a333-dfe9c8ae952c",
+  "9b85e19a-caf3-4800-aabe-3d83d487d733",
+  "27e48b91-83c9-48d4-830f-01ab03b43736",
+  "44251432-7be6-4bf6-9cec-5f8b8a0299d5",
+  "7e2167b2-7a84-4622-ac00-5a491dacb0dd",
+  "ebd73a86-6bbb-4818-8581-8c4e4cb725da",
+  "09ed9c36-1a10-4abf-961e-1bbd700d5aee",
+  "23424bee-3565-4e1d-a5c9-51a8cbf0bce1",
+  "70f6a471-e5c8-43e5-8a4e-ce5c7fd11dc2",
+  "a54b3371-6e00-4203-b787-f60bdb5a36bc",
+  "8768c1b6-6589-4986-940a-4e2cd3d7a14b",
+  "391fd245-b0d9-4810-b77a-961a7ef3e86f",
+  "e116add2-4be8-4233-b66f-5da91449e063",
+  "5da95127-d0a8-4f82-9e39-0c574a702762",
+  "543c2534-bcdb-4fef-a59e-c9fc552e99a4",
+  "9b0bf3cc-0d41-47d0-bd06-82b75bf2cb5e",
+  "42297dc9-4c93-416a-9787-beeea7e24052",
+  "18477b31-03c6-430f-8431-fb6fd5b9b924",
+  "463b3d2f-1e22-41d8-9f04-11fa02e2afe9",
+  "1cf7f9bb-eb4c-4a6b-ae53-85f18bf10753",
+  "cdd6d637-1d4c-40a9-a5cb-3fc5c786ec8b",
+  "06a5c4ec-db1e-4f43-a718-c4f24eb0d14f",
+  "c7361f05-2145-48ec-8239-96f5700075e4",
+  "be7d8c6e-a83e-4644-9434-2e18f3d526bd",
+  "66d1409a-3eb3-4e04-99f5-223f4cba4833",
+  "f9644697-a149-4425-bf09-947d81bec0ca",
+  "3ba47d3b-0c56-48a5-b7f7-3aa0a5fe8143",
+  "31c07163-1d4f-4b59-a12e-47f759a49595",
+  "23706184-1097-4900-a03d-3a66c272b14f",
+  "546607ec-853e-4843-a93c-64abe61be808",
+  "b8992e74-e083-41ca-bdbf-d8a0a8739cb0"
+ ],
+ "reject_deal_ids": [
+  "8c939eb8-219d-417c-8c12-b6e86b30ac14"
+ ],
+ "update_event_ids": [
+  {
+   "id": "9ff2db7e-e91b-46e4-aa8b-e518fa8275e4",
+   "set": {
+    "venue": "Above Eleven, Marriott Resort Palm Jumeirah"
+   }
+  },
+  {
+   "id": "8a40f71d-618f-47b2-9549-807f82cf443b",
+   "set": {
+    "venue": "Jumeirah Mina Al Salam, Madinat Jumeirah",
+    "description": "A candlelit concert of love songs from Disney films at Jumeirah Mina Al Salam."
+   }
+  },
+  {
+   "id": "f6c8a57a-61af-4f6d-a497-57d196737e40",
+   "set": {
+    "venue": "Madinat Jumeirah"
+   }
+  },
+  {
+   "id": "8cea8b42-9575-4b4f-b2a5-27190069135b",
+   "set": {
+    "start_date": "2026-12-20",
+    "end_time": "14:00"
+   }
+  },
+  {
+   "id": "84528b0d-c88c-448e-922a-43336521873a",
+   "set": {
+    "venue": "Mi Amie, Jumeirah Emirates Towers",
+    "price_text": "From AED 295 (drinks only); from AED 525 with dinner",
+    "price_min_aed": 295,
+    "official_url": "https://dubai.platinumlist.net/event-tickets/christmas-eve-dinner-and-show-at-mi-amie",
+    "description": "Christmas Eve on Mi Amie's open-air terrace at Jumeirah Emirates Towers, with a festive sharing menu, live performances and a DJ."
+   }
+  },
+  {
+   "id": "91df5453-3023-4c57-9dff-aea8828b7912",
+   "set": {
+    "description": "A stand-up comedy night with cocktails at Bondz Bar, organised by MadCat Comedy."
+   }
+  },
+  {
+   "id": "311937c0-f3e2-48ea-a3d9-78a5ea6bb017",
+   "set": {
+    "description": "A Saturday morning yoga and walk session organised by the New Vision group, starting at 6 AM."
+   }
+  }
+ ]
+}
