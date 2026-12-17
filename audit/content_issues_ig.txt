@@ -362,3 +362,5 @@
 2026-12-15 | event | 50113f46-697d-4e7d-a51b-34c859389db7 | Pluma Circus Show | src:date | post @dxbwinterfestival podaje datę 2026-12-15 20:40, karta 2026-12-17 [https://www.instagram.com/p/Dg9zGk_N8zn/] | false
 2026-12-17 | event | 785afd20-282f-435f-aa1e-d72b1f2ab480 | Art Dubai Fair 2027 | src:date | post @artdubai podaje datę 2027-04-09, karta 2027-04-07 [https://www.instagram.com/reel/DhAURfOB6MB/] | open
 2026-12-17 | event | 7a77f99e-705c-4473-a855-369ce6aead31 | Schalk Bezuidenhout: Hey Hey Divorcé | src:date | post @thelaughterfactory podaje datę 2027-01-30 20:30, karta 2027-01-29 [https://www.instagram.com/reel/DhBCYzXI6ni/] | open
+2026-12-17 | event | eba12564-03cc-41d0-b0e5-1307313f1f5d | F1H2O Sharjah World Championship Week | src:date | post @shjtourism podaje datę 2026-12-19, karta 2026-12-18 [https://www.instagram.com/p/DhCuBmFDXsc/] | open
+2026-12-17 | event | eba12564-03cc-41d0-b0e5-1307313f1f5d | F1H2O Sharjah World Championship Week | src:date | post @shjtourism podaje datę 2026-12-20 15:10, karta 2026-12-18 [https://www.instagram.com/p/DhCuBmFDXsc/] | open
