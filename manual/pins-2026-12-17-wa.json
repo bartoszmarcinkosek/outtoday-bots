@@ -1,0 +1,8 @@
+{
+ "note": "17.12.2026: pinezki 3 nowych kart – z zatwierdzonych kart tego samego miejsca (Reunion w Sofitel Al Hamra; Tower Links Golf Club; miejsce „Saqr Park”, zgodne z OpenStreetMap „Saqr Public Park”). Bez pinezki świeża karta jest przez 30 godzin ukryta przez bramkę kompletności w apce.",
+ "fix_ids": [
+  {"table": "deals", "id": "676a0583-cbfc-4538-88ef-0de00bbb7bf9", "set": {"lat": 25.68961, "lng": 55.77489}},
+  {"table": "events", "id": "e1153a83-71bb-41ad-ac74-97ff19b72d68", "set": {"lat": 25.763337, "lng": 55.956328}},
+  {"table": "events", "id": "87a270bc-aed3-4f95-91dc-fa65e41f809d", "set": {"lat": 25.703561, "lng": 55.971084}}
+ ]
+}
