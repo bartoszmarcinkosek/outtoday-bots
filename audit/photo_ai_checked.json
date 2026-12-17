@@ -11109,6 +11109,11 @@
 "photo": "ladies_night-2",
 "verdict": "OK"
 },
+"87a270bc-aed3-4f95-91dc-fa65e41f809d": {
+"date": "2026-12-17",
+"photo": "community-1",
+"verdict": "BAD"
+},
 "87b6ce51-c716-4e5c-a15e-d86952cdd5c0": {
 "date": "2026-12-13",
 "photo": "market-61",
@@ -18337,6 +18342,11 @@
 "e10437ec-7d18-4ab5-9eae-abf201b41e2b": {
 "date": "2026-12-13",
 "photo": "lm_p_al_madam_buried_village-1",
+"verdict": "OK"
+},
+"e1153a83-71bb-41ad-ac74-97ff19b72d68": {
+"date": "2026-12-17",
+"photo": "nye-2",
 "verdict": "OK"
 },
 "e1180e6c-5954-42c6-b9e3-e0aa21cafed9": {
