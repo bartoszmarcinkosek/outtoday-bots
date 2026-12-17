@@ -1,0 +1,6 @@
+{
+ "note": "18.12.2026 03:07: sprawdzenie nowej reguły manual_add (link 404 nie jest zapisywany) na prawdziwej poprawce – link oferty Sofitelu potwierdzony botem (200).",
+ "fix_ids": [
+  {"table": "deals", "id": "676a0583-cbfc-4538-88ef-0de00bbb7bf9", "set": {"official_url": "https://sofitel.accor.com/en/hotels/B9F8/R002.restaurant.html"}}
+ ]
+}
