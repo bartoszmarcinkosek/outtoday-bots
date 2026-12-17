@@ -2706,6 +2706,30 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0f69be57-b80b-4f38-affc-4e218ce5c331', ['lm_grand_mosque-17']],  // Abu Dhabi Grand Mosque & Ferrari World – dziedziniec Wielkiego Meczetu
   ['559f9387-ef79-4067-9fd7-d1651c643942', ['quad_bike-1']],  // Desert Safari + Quad Biking – quad na wydmach
   ['f7c35b72-6ba4-43ec-8292-3f312797555d', ['lm_jebel_jais-6']],  // Jebel Jais Sightseeing Tour – serpentyny drogi na Jebel Jais
+  // 17.12.2026 (kontrola czwartkowa): nowe miejsca z Google – zdjęcia obejrzane przed zatwierdzeniem
+  ['ff569a1c-f52d-48a4-8785-778c85ae3e44', ['heritage-51']],  // Sakamkam Fort and Village – kamienny fort i wioska
+  ['c16b22f9-1946-44d1-92f4-663d5516f532', ['lm_p_aqah-3']],  // Murbah Beach – pusta plaża wschodniego wybrzeża Fudżajry
+  ['f20ccae5-6bc6-4815-baab-e77899402f84', ['al_jahili_park-1']],  // Al Jahili Park – park przy forcie Al Jahili (Al Ain)
+  ['e28b07ef-24b1-48b4-9418-b86d663d019b', ['palm_park-1']],  // Towayya Park – palmy na trawniku
+  ['5178a2f0-f43f-4d42-b0ce-2a18510951d8', ['parks-61']],  // Al Manakh Park – alejka z palmami
+  ['0b6a5edd-63b5-451a-ac5f-0d51a1a80fe4', ['green_run-60']],  // Ajman Sports Park – bieganie alejką w parku
+  ['317c70b9-0004-493c-a40c-4e8ea143b382', ['abu_dhabi_park-1']],  // Rabdan Park – park w Abu Zabi
+  ['1a0a191c-169a-4c81-a0f2-538bbbc5aeaa', ['parks-60']],  // Al Wathba Park – trawnik i palmy
+  ['ba2f866c-46ff-46bc-8401-e71fbbf7011f', ['bay_park-1']],  // Bay Avenue Park – park między wieżowcami (Downtown / Business Bay)
+  ['3171b310-216b-4031-94c3-d94e7ce6bad4', ['softplay_room-1']],  // Gen Z Alpha Kids Entertainment – sala zabaw bez ludzi
+  ['ffd64392-81f3-4cce-a4da-99f50aa5b86c', ['kids_slides-1']],  // Cheeky Monkeys Arabian Ranches 2 – kolorowe zjeżdżalnie
+  ['fef3afc2-3a13-4e08-8e5b-ae4e17e2a75c', ['climbing-90']],  // Total Ninja Silicon Central – ścianka wspinaczkowa
+  ['35b8a1a7-7339-4706-ba99-6b9baa0ad871', ['softplay-91']],  // Fabyland Rahmania Mall – zjeżdżalnia w sali zabaw
+  ['c7d85525-329f-45f7-a5d2-191b2760fed6', ['neon_games-1']],  // H Bowling Center – kręgielnia z bilardem, neony
+  ['81a28419-1300-4312-ac4a-7b3cec625083', ['bowling-1']],  // Super Bowling Ras Al Khaimah – kule przy torze
+  ['5c23f8be-0b4b-40cd-bcbf-ebcde77e547b', ['escape_lock-1']],  // GAME OVER Escape Rooms Dubai Festival City – otwarta kłódka
+  ['16f552ee-88f8-45ca-91c4-ca7a43bd4286', ['parasail-1']],  // Fun Beach Water Sports – parasailing nad morzem
+  ['d8195316-2ed6-4671-97a8-99c240aefbea', ['jetski-1']],  // Sea Life Water Sports Dubai – skuter wodny na morzu
+  ['223f1b27-5ddd-4f63-b935-2a6fa870f273', ['camel_face-1']],  // The Camel Farm – wielbłąd z bliska
+  ['51393055-df0e-4cb9-b475-38c7c4e93e36', ['heritage-50']],  // Dubai Heritage and Culture Village – stara wioska z wieżą wiatrową
+  ['a1c997c0-7880-42a1-b3e1-0cb96c753106', ['sharjah_corniche-1']],  // Sharjah Corniche – dhow i wieżowce Szardży nad wodą
+  ['f69683b4-8321-432a-a7b3-df56d8312f23', ['gallery_space-1']],  // Hamriyah Studios – jasna przestrzeń wystawowa
+  ['6050a6f2-f970-43b0-9244-f9f6de654351', ['classic_car-1']],  // Sharjah Classic Cars Museum – klasyczne auto
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
