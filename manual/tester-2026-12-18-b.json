@@ -1,0 +1,122 @@
+{
+ "note": "Tester B 18.12.2026: 140 kart (wydarzenia na 7 dni + 52 najdawniej oglądane miejsca, otwartych 40 stron). Bluewaters: karta „Find Your Festive Glow” opisywała edycję 2025 (strona bez roku) → Winter Wonderblue 12.12–3.01 z konta Bluewaters. Odrzucone: Ninja Kidz (część MOTN), Golden Ticket (promocja czekolady). La Mer: aquapark nie istnieje. Przywrócone po połowie A: 4 wycieczki i Day Party na Al Maya – zmiana nazwy uruchomiła bramkę (fałszywe duplikaty; tiqets/ticketfairy to sprzedawcy z board_tours).",
+ "update_event_ids": [
+  {
+   "id": "ffa48030-bbd6-49d1-9864-95f92954ba78",
+   "set": {
+    "title": "Winter Wonderblue at Bluewaters",
+    "start_date": "2026-12-12",
+    "end_date": "2027-01-03",
+    "official_url": "https://www.instagram.com/reel/Dg7liTitikV/",
+    "description": "A winter carnival at Bluewaters until 3 January with performers, music and festive lights for the whole family. Parades with illuminated floats take place on 25, 26 and 31 December.",
+    "kid_friendly": true
+   }
+  },
+  {
+   "id": "b7dd2f84-befd-4b24-b392-5a33368bf5d2",
+   "set": {
+    "description": "The 10th edition of the Mother of the Nation Festival on the Abu Dhabi Corniche: rides, the Ninja Kidz obstacle park, live music and shows, food from around the world and shopping, daily 4 pm to 11:30 pm. Kids under 10 get in free every Monday."
+   }
+  },
+  {
+   "id": "bd7b0759-883b-43a9-b401-d3346b74f928",
+   "set": {
+    "price_text": "AED 170 with soft drinks · AED 270 with house drinks · kids 6–12 AED 75"
+   }
+  },
+  {
+   "id": "e97e5546-47e4-4f24-8d40-38502045cd09",
+   "set": {
+    "title": "Christmas Day at The Irish Village Studio City",
+    "venue": "The Irish Village, Studio One Hotel, Dubai Studio City",
+    "price_text": "From AED 99",
+    "kid_friendly": true,
+    "description": "A family Christmas Day with a festive buffet of turkey and all the trimmings, vegetarian and vegan dishes, and live music from 2 PM to 5 PM and again from 9 PM to 11 PM."
+   }
+  },
+  {
+   "id": "e12fb032-125c-48b8-b65d-df984f1f11ff",
+   "set": {
+    "description": "A winter carnival at Boo Boo Laand on the first floor of The Dubai Mall, with mascots, puppet shows, parades, slime making, live entertainment and a New Year celebration for children."
+   }
+  },
+  {
+   "id": "ff56c7bf-b513-44b2-93ca-cbea41821e05",
+   "set": {
+    "title": "Arabian Saluki Championship – Al Dhafra",
+    "description": "Season of Arabian saluki racing over 1,000, 1,500 and 2,000 metres at the Al Dhafra track, with a saluki beauty contest and a hunting simulation, held as part of the region's heritage festivals."
+   }
+  },
+  {
+   "id": "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad",
+   "set": {
+    "kid_friendly": true,
+    "description": "Christmas Day at the Irish pub in JLT: a four-hour festive buffet brunch with roast turkey, glazed ham and all the trimmings, plus live entertainment."
+   }
+  },
+  {
+   "id": "be48ec09-46a4-40b8-bfb6-0cc5f654d87b",
+   "set": {
+    "venue": "ENVY, Th8 Palm Dubai Beach Resort",
+    "price_text": "From AED 149",
+    "kid_friendly": true,
+    "description": "A relaxed beachfront Christmas Day brunch at ENVY on Palm Jumeirah: festive grazing displays, a plated main of your choice, live entertainment and a visit from Santa."
+   }
+  },
+  {
+   "id": "cf5aed90-0017-485b-ab1f-fc3014a11983",
+   "set": {
+    "venue": "Bakalis, Th8 Palm Dubai Beach Resort",
+    "price_text": "From AED 112"
+   }
+  },
+  {
+   "id": "f79dace6-f3bc-44ad-8fb4-7b0f8b733de5",
+   "set": {
+    "title": "Christmas Day Brunch at NUMÂ",
+    "venue": "NUMÂ, FIVE Palm Jumeirah",
+    "price_text": "From AED 249"
+   }
+  },
+  {
+   "id": "e80420bf-e531-4194-924d-113dfbdd01fa",
+   "set": {
+    "venue": "Cinque, FIVE Palm Jumeirah",
+    "price_text": "From AED 249"
+   }
+  },
+  {
+   "id": "e8ea586c-962c-4c32-9dea-699e1d47dc9e",
+   "set": {
+    "venue": "Dino's Bistro Italiano, Pearl Rotana, Al Rawdah"
+   }
+  },
+  {
+   "id": "8188a04d-4db0-42f2-a89d-6b14a46123bd",
+   "set": {
+    "venue": "Souk Madinat Jumeirah"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "93af7039-bae6-4182-bede-a507bd4f232f",
+  "af6ceddc-7f6a-4aec-95a8-8ed19c2cf198"
+ ],
+ "update_place_ids": [
+  {
+   "id": "ac1856e5-7475-4c1f-9493-732e4358ce07",
+   "set": {
+    "description": "Waterfront district in Jumeirah 1 with a beach, marina, shops and places to eat. The southern part is now J1 Beach with its restaurants and beach clubs, and the former water park has closed."
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "165e26c6-60d9-4bc9-b027-3c67fe1b6483",
+  "559f9387-ef79-4067-9fd7-d1651c643942",
+  "f7c35b72-6ba4-43ec-8292-3f312797555d",
+  "24ccbd19-81b3-4d21-8020-57758e9c4fb3"
+ ],
+ "approve_event_ids": [
+  "99fffac3-d07b-4e2d-b290-cf7f8a61edd7"
+ ]
+}
