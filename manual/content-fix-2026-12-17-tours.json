@@ -1,0 +1,69 @@
+{
+ "note": "17.12.2026 (kontrola czwartkowa): 9 wycieczek zatwierdzonych po obejrzeniu zdjęcia i udanej OTA; zdjęte: Musandam (Oman, nie ZEA), Royal Dinner (strona sprzedawcy 404), Ferrari World bez biletów i Louvre (ta sama wycieczka u innego sprzedawcy, zostaje pełniejsza z biletami), Marina Ain Cruise (prawie to samo co 1 Hour Yacht Tour tego samego operatora). Cena Tiqets w USD – bez przeliczania, jak przy innych; pinezki w złym miejscu usunięte.",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "735485c2-0416-49cb-9264-373ef669122f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3f3b4b24-b13a-4083-b3d2-4eb8ae99ba55",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "834155ce-1747-460b-8e5d-d834ad350b7c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "851a4eb3-b9dc-4f36-8867-a0d237f69bca",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e377af3b-6a4b-4664-83b3-755546d45bfb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "559f9387-ef79-4067-9fd7-d1651c643942",
+   "set": {
+    "price_text": "From USD 69",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "165e26c6-60d9-4bc9-b027-3c67fe1b6483",
+   "set": {
+    "price_text": "From AED 187",
+    "lat": null,
+    "lng": null
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "5aabc31c-c33e-4671-bf89-8c52f4a0c2aa",
+  "dcd760a1-8d20-454c-8dce-575df5660692",
+  "cbf55848-15db-404c-958c-0d79476b9117",
+  "086c9f7c-3316-418e-82e8-ed30d33c816d",
+  "165e26c6-60d9-4bc9-b027-3c67fe1b6483",
+  "e72531a7-829d-4a27-8dbf-ecc8b35006d7",
+  "24ccbd19-81b3-4d21-8020-57758e9c4fb3",
+  "0f69be57-b80b-4f38-affc-4e218ce5c331",
+  "559f9387-ef79-4067-9fd7-d1651c643942"
+ ]
+}

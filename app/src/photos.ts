@@ -2705,7 +2705,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['24ccbd19-81b3-4d21-8020-57758e9c4fb3', ['lm_burj_khalifa-16']],  // Dubai Full Day with Burj Khalifa – Burj Khalifa za dnia (inne niż -33 i -34 przy podobnych)
   ['0f69be57-b80b-4f38-affc-4e218ce5c331', ['lm_grand_mosque-17']],  // Abu Dhabi Grand Mosque & Ferrari World – dziedziniec Wielkiego Meczetu
   ['559f9387-ef79-4067-9fd7-d1651c643942', ['quad_bike-1']],  // Desert Safari + Quad Biking – quad na wydmach
-  ['f7c35b72-6ba4-43ec-8292-3f312797555d', ['lm_jebel_jais-3']],  // Jebel Jais Sightseeing Tour – serpentyny drogi na Jebel Jais
+  ['f7c35b72-6ba4-43ec-8292-3f312797555d', ['lm_jebel_jais-6']],  // Jebel Jais Sightseeing Tour – serpentyny drogi na Jebel Jais
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
