@@ -1,17 +1,6 @@
 {
- "note": "17.12.2026: karta ANZU z bota wskazówek miała miasto Dubai (bot wpisywał je na stałe) i podwojoną nazwę w tytule.",
+ "note": "17.12.2026: COFNIĘCIE mojej pomyłki – poprzednia wersja tego pliku trafiła w złą kartę (wyszukiwanie „ANZ” złapało „Fanzone”). Przywrócone dane minionej karty z 29.11 (tytuł z bazy sprzed zmiany, miejsce jak w siostrzanych kartach Fanzone; pierwotna cena nieznana – siostrzane karty jej nie mają).",
  "fix_ids": [
-  {
-   "table": "events",
-   "id": "142b5ba7-7b86-415d-afb3-3e538450f731",
-   "set": {
-    "title": "New Year's Eve at ANZU Beach Club & Restaurant",
-    "city": "Ras Al Khaimah",
-    "area": "Al Hamra",
-    "venue": "ANZU Beach Club & Restaurant, Al Hamra Boardwalk",
-    "kid_friendly": false,
-    "price_text": "AED 950 minimum spend per person (16+); walk-ins at the bar AED 500 minimum spend"
-   }
-  }
+  {"table": "events", "id": "142b5ba7-7b86-415d-afb3-3e538450f731", "set": {"title": "Formula 1 Qatar Grand Prix 2026 Screening at Fanzone Sports Bar", "city": "Dubai", "area": null, "venue": "Fanzone Sports Bar, Mileo The Palm Hotel, West Beach, Palm Jumeirah", "kid_friendly": false, "price_text": null}}
  ]
 }
