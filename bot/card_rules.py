@@ -6,19 +6,22 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   strip_clauses(text) – 17.12: usuwa dopiski-notatki na końcu zdania („…, listed with a new date.”, „…, listed under fitness.”).
   clean_title(t)     – 17.12: usuwa emoji z tytułu.
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
+  17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
 NOTE_PAT = (r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|states|mentions|does not|doesn['’]t|has no)\b"
             r"|\baccording to the (title|page|listing|post|caption)\b|\blisted under [\w\s]{1,30} on the page\b"
             r"|\blink in (the |our |their |the organi[sz]er['’]?s? )?bio\b"
-            r"|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)")
+            r"|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)"
+            # 17.12.2026 11:07 (część I): „No date is given on the listing.”, „No venue or time is given.” (bot sprzedawców biletów, bot wydarzeń)
+            r"|\bno (date|time|venue|price|location|address|details?|line-?up)s?(,? (or|and|nor) (date|time|venue|price|location|address|details?))* (is|are|was|were) (given|stated|listed|provided|mentioned|shown)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
 # 17.12.2026 (część I): dopisek-notatka na końcu zdania – „A night run in Dubai…, listed with a new date.”, „…, listed under fitness.”,
 # „…, listed as an exclusive ticket.” (bot sprzedawców biletów; 3 karty poprawione ręcznie, wzorzec zdań ich nie łapał).
-NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.;!?]|$)", re.I)
+NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.,;!?]|$)", re.I)
 
 
 def strip_clauses(text):

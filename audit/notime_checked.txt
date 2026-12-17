@@ -1397,3 +1397,38 @@
 2026-12-17 | ff283f48-c0e0-45d7-9d8f-24843ed9ea93 | not stated (Instagram grafika)
 2026-12-17 | c111b6fa-91d5-40a8-9093-5742e9c859d2 | not stated (Instagram grafika)
 2026-12-17 | 1a5d9ac2-aeb5-4a65-9889-3e20777735ef | not stated (Instagram grafika)
+2026-12-17 | c7a392fa-a501-47e7-b0d4-7b40f87dfb90 | set 13:00 (Premier Online)
+2026-12-17 | 1a4a5b3a-5ee9-4af3-b2e2-06567426a212 | unreadable (robots nie odpowiada)
+2026-12-17 | e3c1de73-0ab7-4bc1-80dd-1415ecdb8853 | unreadable (weryfikacja antybotowa)
+2026-12-17 | 04cd2ca5-5021-45a8-b5a9-859bde8debde | unreadable (403)
+2026-12-17 | e5cc56f4-541e-4b9c-9c42-22668afb669e | unreadable (robots nie odpowiada)
+2026-12-17 | 65218c05-781f-4ab2-ba26-94ec7ea196da | not stated (link prowadzi na stronę główną areny)
+2026-12-17 | a788bfad-6f78-4156-8608-3cf68ac638b8 | not stated (16:00–00:00 to godziny festiwalu, nie koncertu)
+2026-12-17 | d2287925-151c-4dee-a975-244e80edd881 | not stated
+2026-12-17 | 634e4454-eb80-4cd2-ad97-bc0ed6f2d322 | not stated
+2026-12-17 | e864aa10-24e4-4d60-911b-b884c74ed602 | not stated
+2026-12-17 | f2ef2e97-e742-4e67-a6a6-3447f49bb279 | not stated
+2026-12-17 | fd165cb1-1507-497f-9fbb-566d4cebf8f1 | not stated
+2026-12-17 | 23ec71ee-174b-41cb-8796-1453b2b1f699 | not stated
+2026-12-17 | a9e9ccf6-14e1-439b-8ee3-4fa770d2c0df | not stated
+2026-12-17 | 2166356d-4faa-4582-8275-5a77eb4b6a70 | not stated
+2026-12-17 | 7c8a9cff-b6d2-4a29-9f68-b041e6fa513d | not stated
+2026-12-17 | 7e61bb10-98b0-4227-8b5e-16d30ba3cdcd | not stated
+2026-12-17 | cbf38c0a-a147-4aef-ab95-b7fb44194a71 | set 10:00–22:00 (Instagram, post oficjalnego konta)
+2026-12-17 | 19791b44-2fb0-491f-9d55-a7134c36264a | set 16:00–21:00 (Instagram, post oficjalnego konta)
+2026-12-17 | 851d7cbc-aa0f-4e12-b457-aa09f3c8f0d4 | set 13:00–17:00 (Instagram, post oficjalnego konta)
+2026-12-17 | ce14db8e-3f7e-43ca-8896-4396efa448a7 | set 18:00 doors (Instagram, post oficjalnego konta)
+2026-12-17 | 7656dd1d-7b34-4f12-ba93-d043b1b4b98e | not stated (Instagram, opis posta)
+2026-12-17 | 49e8888a-894d-4436-8f79-041dff76680b | not stated (Instagram, opis posta)
+2026-12-17 | 2a505ecc-8f27-46c9-9d6a-90858449a5e4 | not stated (Instagram, opis posta)
+2026-12-17 | 6d0c10fb-0848-4637-ae27-ac5524f9c7d3 | not stated (Instagram, opis posta)
+2026-12-17 | fbcc943e-7d3b-4dd2-a2a5-defcc620fcfb | not stated (Instagram, opis posta)
+2026-12-17 | 8d06d126-fddf-4fa1-932f-f10e072b28d1 | not stated (Instagram, opis posta)
+2026-12-17 | 995b0bbe-2d7d-43fa-b27f-d8cf9d2836df | not stated (Instagram, opis posta)
+2026-12-17 | 2419e8e2-fd94-4a99-b71c-db12a494f966 | not stated (Instagram, opis posta)
+2026-12-17 | 4d9cd2ac-2422-43b0-9c07-d189b09845a7 | not stated (Instagram, opis posta)
+2026-12-17 | c7089756-fa1b-4d8a-a742-7cdaf6f5af59 | not stated (Instagram, opis posta)
+2026-12-17 | db4af7cd-feb0-41b9-a7dd-51af6f1d0ba4 | not stated (Instagram, opis posta)
+2026-12-17 | 50d48013-3301-4a9b-beac-b00d1c33a36b | unreadable (Instagram, posta nie ma wśród ostatnich)
+2026-12-17 | ff13b3bb-38ee-4cc1-b6a1-90160c27feda | unreadable (Instagram, posta nie ma wśród ostatnich)
+2026-12-17 | da49adf3-47fc-464e-bfa8-bcee87f3a4fe | unreadable (Instagram, posta nie ma wśród ostatnich)

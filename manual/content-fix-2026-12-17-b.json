@@ -1,0 +1,70 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c7a392fa-a501-47e7-b0d4-7b40f87dfb90",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cbf38c0a-a147-4aef-ab95-b7fb44194a71",
+   "set": {
+    "start_time": "10:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "19791b44-2fb0-491f-9d55-a7134c36264a",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "851d7cbc-aa0f-4e12-b457-aa09f3c8f0d4",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce14db8e-3f7e-43ca-8896-4396efa448a7",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a788bfad-6f78-4156-8608-3cf68ac638b8",
+   "set": {
+    "description": "Rasha Rizk performs live at Animenia Abu Dhabi, the anime festival at Manarat Al Saadiyat with gaming, cosplay, workshops and challenges."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e3c1de73-0ab7-4bc1-80dd-1415ecdb8853",
+   "set": {
+    "description": "A dragon boat race on the Dubai International Marine Club calendar, held at Jebel Ali Beach. Further details are still to be announced."
+   }
+  },
+  {
+   "table": "events",
+   "id": "23ec71ee-174b-41cb-8796-1453b2b1f699",
+   "set": {
+    "description": "The 21st edition of Sharjah's Nabati poetry festival, run by the emirate's Department of Culture with sessions in Sharjah, Al Dhaid and Kalba."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e864aa10-24e4-4d60-911b-b884c74ed602",
+   "set": {
+    "description": "The 12th edition of the Khorfakkan Theatre Festival, a theatre event run by Sharjah's Department of Culture in Khorfakkan."
+   }
+  }
+ ]
+}

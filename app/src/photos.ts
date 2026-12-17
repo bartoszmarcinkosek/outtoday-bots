@@ -1785,6 +1785,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['4abf83b0-95e5-48c0-a190-ba0c1afbedc8', ['brunch-11']],  // Starlight Brunch (CÉ LA VI Dubai) – wieczorny brunch z widokiem na Downtown, nie dzienne śniadanie (kontrola 17.12)
   ['3cdb9079-500a-4a7f-b20a-7e674bc67da6', ['dinner-50']],  // Romantic Dinner at the Beach (Fairmont Ajman) – stolik na plaży o zachodzie
   ['0e3c2ae8-a852-4ed2-a5d9-2b1ec39cc409', ['happy_hour-8']],  // Wine and Dine at Bar Muda – wino i deska serów
   ['d3bace22-4233-4d1c-a0ff-0702189fda4b', ['cooking-1']],  // Little Pizzaioli – warsztat gotowania, nie gotowa pizza
