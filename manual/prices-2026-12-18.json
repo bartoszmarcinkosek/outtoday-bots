@@ -1,0 +1,13 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "bfece784-5bc7-4895-8e01-4a225e8f0cea",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "price_min_aed": 0
+   }
+  }
+ ]
+}
