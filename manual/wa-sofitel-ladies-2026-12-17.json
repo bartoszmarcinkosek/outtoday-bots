@@ -1,0 +1,21 @@
+{
+ "note": "17.12.2026: plakat hotelu Sofitel Al Hamra Beach Resort (grupa WhatsApp, od Bartosza). Część plakatu zasłonięta – wpisane tylko to, co czytelne: czwartki 18:00–22:00, lekcja tańca od 19:00, dwa darmowe drinki.",
+ "deals": [
+  {
+   "title": "Ladies Night: Cool Latin Moves with Dr. James",
+   "deal_type": "ladies_night",
+   "venue": "Sofitel Al Hamra Beach Resort",
+   "area": "Al Hamra",
+   "city": "Ras Al Khaimah",
+   "official_url": "https://sofitel.accor.com/en/hotels/B9F8.html",
+   "days_of_week": [4],
+   "start_time": "18:00",
+   "end_time": "22:00",
+   "price_text": "Two complimentary drinks for ladies",
+   "details": "Every Thursday: a Latin dance lesson with Dr. James starts at 7 pm, and ladies get two complimentary drinks.",
+   "ladies_only": true,
+   "status": "pending",
+   "source_name": "Plakat hotelu (Sofitel Al Hamra Beach Resort)"
+  }
+ ]
+}
