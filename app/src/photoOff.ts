@@ -303,4 +303,5 @@ export const PHOTO_OFF = new Set<string>([
   '4abf83b0-95e5-48c0-a190-ba0c1afbedc8', // Starlight Brunch – AI 2026-12-17: Card is an evening Modern Asian brunch with a terrace, but photo shows a daytime Western breakfast. (było brunch-2)
   '00a2b4e3-0abd-4a9e-a655-2ce1bff2117b', // Peaksy New Year's Wonder Family Afternoon – AI 2026-12-17: Adult nighttime party photo for a daytime family afternoon event with children's activities. (było nye-50)
   '20ee1a5b-82a0-4c21-9a6e-7dd11395eb78', // Winter Wonderland at RAK Mall – AI 2026-12-17: Shows an outdoor seaside scene, but the event is an indoor festive family event at a mall. (było family-50)
+  '8938f143-4222-4989-aad0-8364f44e1d99', // Winter Wonderland at Mall of UAQ – AI 2026-12-17: Outdoor seaside promenade doesn't match an indoor mall family event with workshops and games. (było family-50)
 ]);
