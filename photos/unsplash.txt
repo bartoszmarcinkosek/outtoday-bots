@@ -236,3 +236,9 @@ xmas-122 | Xg04RQGEhl0 | center
 xmas-123 | IKGYHwbWhPQ | center
 # 16.12 – miejsca z ogólnym obrazem (obejrzane na arkuszach audit/real_search)
 lm_p_ras_al_khor_wildlife_sanctua-11 | N2ttK1bZNvU | center
+# 17.12 – nowe wycieczki (obejrzane na arkuszach, kontrola czwartkowa)
+dhow_dinner-1 | IhlPbWgkzVo | center
+dhow_night-1 | ZSSBPLfPGG0 | center
+yacht_marina-1 | IpsVr7w2rr0 | center
+yacht_night-1 | OhizfPrPryE | center
+yellow_boat-1 | lYVxGiLzK3w | center

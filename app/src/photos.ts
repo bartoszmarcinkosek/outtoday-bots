@@ -2695,6 +2695,17 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['54996613-cd1c-4bc7-8d65-3433be237518', ['dinner-13']],  // Saturday Brunch Barbossa – kuchnia meksykańska, nie pancakes (tester B 17.12)
   ['5a555f0e-7ec0-42e0-ae1c-ff406b63bf03', ['dinner-13']],  // Business Lunch Barbossa – kuchnia meksykańska (tester B 17.12)
   ['8c4c2bf0-12fb-47aa-bc84-528a166fca8c', ['xmas-95']],  // Christmas Day at Umm Al Emarat Park – choinka na dworze, nie domek z piernika w lobby (tester B 17.12)
+  // 17.12.2026 (kontrola czwartkowa): nowe wycieczki z board-tours – zdjęcia obejrzane przed zatwierdzeniem
+  ['5aabc31c-c33e-4671-bf89-8c52f4a0c2aa', ['dhow_dinner-1']],  // Dubai Marina Luxury Dhow Dinner Cruise – dhow ze stolikami na pokładzie w Marinie
+  ['dcd760a1-8d20-454c-8dce-575df5660692', ['dhow_night-1']],  // Luxury Canal Dhow Cruise with La Perle – oświetlona łódź wieczorem
+  ['cbf55848-15db-404c-958c-0d79476b9117', ['yacht_marina-1']],  // Dubai Marina 1 Hour Yacht Tour – jacht w Marinie
+  ['086c9f7c-3316-418e-82e8-ed30d33c816d', ['yacht_night-1']],  // Private Luxury Cruise on 50ft Yacht – jacht wieczorem
+  ['165e26c6-60d9-4bc9-b027-3c67fe1b6483', ['yellow_boat-1']],  // 99 Minutes Boat Tour + Dubai Frame – żółta łódź na turkusowej wodzie
+  ['e72531a7-829d-4a27-8dbf-ecc8b35006d7', ['speedboat-1']],  // 99 Minutes Boat Tour + Madame Tussauds – żółta łódź (inne niż karta z Dubai Frame)
+  ['24ccbd19-81b3-4d21-8020-57758e9c4fb3', ['lm_burj_khalifa-16']],  // Dubai Full Day with Burj Khalifa – Burj Khalifa za dnia (inne niż -33 i -34 przy podobnych)
+  ['0f69be57-b80b-4f38-affc-4e218ce5c331', ['lm_grand_mosque-17']],  // Abu Dhabi Grand Mosque & Ferrari World – dziedziniec Wielkiego Meczetu
+  ['559f9387-ef79-4067-9fd7-d1651c643942', ['quad_bike-1']],  // Desert Safari + Quad Biking – quad na wydmach
+  ['f7c35b72-6ba4-43ec-8292-3f312797555d', ['lm_jebel_jais-3']],  // Jebel Jais Sightseeing Tour – serpentyny drogi na Jebel Jais
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
