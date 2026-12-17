@@ -355,3 +355,4 @@
 2026-12-17 | event | 20ee1a5b-82a0-4c21-9a6e-7dd11395eb78 | Winter Wonderland at RAK Mall | got family-50 | AI: Shows an outdoor seaside scene, but the event is an indoor festive family event at a mall.
 2026-12-17 | event | 8938f143-4222-4989-aad0-8364f44e1d99 | Winter Wonderland at Mall of UAQ | got family-50 | AI: Outdoor seaside promenade doesn't match an indoor mall family event with workshops and games.
 2026-12-17 | event | 87a270bc-aed3-4f95-91dc-fa65e41f809d | The Second Winter Farmers' Gathering | got community-1 | AI: Indoor café board game scene, not an outdoor park farmers' gathering with plants and seedlings.
+2026-12-17 | event | e1153a83-71bb-41ad-ac74-97ff19b72d68 | New Year's Eve Welcome Dinner at Links Restaurant | got nye-4 | AI: Outdoor beach fireworks scene, but the event is an indoor restaurant dinner.
