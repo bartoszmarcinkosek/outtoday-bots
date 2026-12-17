@@ -36,3 +36,8 @@ ff56c7bf-b513-44b2-93ca-cbea41821e05  # region Al Dhafra
 e49a0da5-3109-43ae-9218-66a41c8f7861  # jazda konna na pustyni, miejsce zależy od operatora
 5cfe4e96-2761-4429-9200-9dfeb194b443  # obozy w wielu miejscach
 14aca233-91be-4e54-a3dd-8d6eeed6c186  # sieć, oddział nieznany
+559f9387-ef79-4067-9fd7-d1651c643942  # safari z odbiorem z hotelu (17.12)
+165e26c6-60d9-4bc9-b027-3c67fe1b6483  # rejs + Dubai Frame, dwa miejsca (17.12)
+0f69be57-b80b-4f38-affc-4e218ce5c331  # wycieczka z Dubaju do Abu Zabi (17.12)
+086c9f7c-3316-418e-82e8-ed30d33c816d  # jacht z Dubai Harbour, miejsce podaje operator (17.12)
+5aabc31c-c33e-4671-bf89-8c52f4a0c2aa  # rejs po Marinie (17.12)

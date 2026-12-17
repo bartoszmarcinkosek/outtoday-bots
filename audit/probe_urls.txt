@@ -1,45 +1,19 @@
-Dubai | link_bowlingdubai | http://www.bowlingdubai.com
-Dubai | link_dibc | http://www.dubaibowlingcentre.ae/
-Dubai | link_ninja_silicon | https://totalninja.com/silicon-central-mall/
-Dubai | Solutions Leisure | https://solutions-leisure.com/events/
-Dubai | Soho Garden | https://sohogardendxb.com/events/
-Dubai | Ting Irie | https://tingirie.com/event/
-Dubai | Bentley Kitchen | https://www.bentleykitchen.com/event/
-Dubai | Top Chef | https://www.topchefdubai.com/concept-events/
-Dubai | Questa | https://questa.ae/our-events/
-Dubai | Hive | https://www.hiveboardgame.com/events
-Dubai | Jam Jar | https://www.thejamjardubai.com/artevents
-Dubai | Wild Wadi | https://www.wildwadi.com/en/events
-Dubai | Wild Paint House | https://www.wildpainthouse.com/events
+Dubai | Solutions | https://solutions-leisure.com/events/
 Dubai | Beekeepers | https://www.beekeepersfoundation.ae/events
-Abu Dhabi | Yas Waterworld | https://www.yaswaterworld.com/en/events
-Dubai | Hello Park | https://hellokids.ae/events/
-Dubai | Air Maniax | https://airmaniax.com/whats-on.html
-Dubai | Autodrome | https://dubaiautodrome.ae/whats-on/
-Dubai | Hamdan Sports | https://www.hamdansc.com/search-event
-Dubai | NoWayOut | https://www.nowayout.ae/events/
-Dubai | Street Maniax | https://streetmaniax.com/whats-on/
-Dubai | The View | https://www.theviewpalm.ae/en/events
-Dubai | ADCRC | https://adcrc.me/events/
-Abu Dhabi | Emirates Park Zoo | https://emiratesparkzooandresort.com/event/
-Dubai | Hero Balloon | https://uae.heroballoonflights.com/events
-Dubai | GoClimb | https://www.goclimb.ae/events
-Fujairah | Fujairah Holidays | https://fujairahholidays.com/events
-Dubai | RIVA | https://www.riva-beach.com/promotions
-Dubai | Lane 88 | https://thelane88.com/events/
-Fujairah | Umbrella Beach | https://www.umbrella-beach.com/events
-Dubai | SS Ice Rink | https://www.ssicerink.com/events/
 Dubai | Drift | https://www.driftbeachdubai.com/calendar.html
-Dubai | Infinity | https://www.infinitylumieres.com/events-dubai/
-Dubai | Mud House | https://www.themudhousestudio.com/copy-of-events
-Abu Dhabi | Al Mahara | https://www.divemahara.com/component/jevents/month.calendar/2026/12/17/-.html
-Ras Al Khaimah | Creative Hands | https://creativehands.ae/upcoming-ras-al-khaimah-event/
+Dubai | RIVA | https://www.riva-beach.com/promotions
+Dubai | Hamdan1 | https://www.hamdansc.com/major-events/upcoming
+Dubai | Hamdan2 | https://www.hamdansc.com/local-events/upcoming
+Dubai | Autodrome | https://dubaiautodrome.ae/whats-on/
+Fujairah | FujTourism | https://tourism.fujairah.ae/events
+Ras Al Khaimah | CreativeH | https://creativehands.ae/upcoming-ras-al-khaimah-event/
 Umm Al Quwain | Motorplex | https://motorplex.ae/event
-Abu Dhabi | Bar du Port | https://barduportabudhabi.com/whats-on/
-Abu Dhabi | Rosewood | https://www.rosewoodhotels.com/en/events
-Abu Dhabi | Craft | http://brewery.ae/events/
-Abu Dhabi | McCaffertys Yas | https://mccaffertysyas.com/events/
-Al Ain | Visit Al Ain | https://visitalain.ae/en/events
-Fujairah | Fujairah Tourism | https://tourism.fujairah.ae/events
-Dubai | Aventura | https://aventuraparks.com/events/
-Dubai | Sky Zone | https://skyzone.ae/hours-calendar/
+Umm Al Quwain | MotorCal | https://motorplex.ae/event_Calender
+Abu Dhabi | BarduPort | https://barduportabudhabi.com/whats-on/
+Abu Dhabi | McYas | https://mccaffertysyas.com/whats-on-yas/
+Abu Dhabi | McYasSpec | https://mccaffertysyas.com/special-events/
+Al Ain | VisitAlAin | https://visitalain.ae/en/events/calendar
+Dubai | GoClimb | https://www.goclimb.ae/events
+Dubai | WildPaint | https://www.wildpainthouse.com/events
+Abu Dhabi | YasWW | https://www.yaswaterworld.com/en/events
+Dubai | TingIrie | https://tingirie.com/experiences-and-events/
