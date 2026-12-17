@@ -1,0 +1,7 @@
+{
+ "note": "17.12.2026: wskazówka od Bartosza (WhatsApp, komunikat organizatora po arabsku i angielsku). Cyber Run & Ride jest 7–10.01.2027 – tak podaje też post oficjalnego konta @abudhabisc. Starsza karta ze strony ADSC miała 30.01.2027 (strony nie da się dziś otworzyć – robots.txt nie odpowiada) → zdjęta jako duplikat ze złą datą. Program dni dopisany do opisu.",
+ "fix_ids": [
+  {"table": "events", "id": "77943d53-971e-4c2e-a7ea-bf493124fcd3", "set": {"status": "rejected"}},
+  {"table": "events", "id": "269c10a8-8b30-4be9-9d3b-07af972b62cf", "set": {"description": "The second Cyber Run & Ride, organised by Abu Dhabi Sports Council with the UAE Cyber Security Council, combines sport with cybersecurity awareness over four days. Thursday: event village opens at Nation Towers parking on the Corniche. Friday: 2 km community event on the Corniche. Saturday: cycling races for adults and children on Hudayriyat Island. Sunday: running races and a half marathon on the Corniche.", "kid_friendly": true}}
+ ]
+}
