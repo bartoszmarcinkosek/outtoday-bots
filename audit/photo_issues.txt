@@ -358,4 +358,4 @@
 2026-12-17 | event | e1153a83-71bb-41ad-ac74-97ff19b72d68 | New Year's Eve Welcome Dinner at Links Restaurant | got nye-4 | AI: Outdoor beach fireworks scene, but the event is an indoor restaurant dinner.
 2026-12-17 | deal | 676a0583-cbfc-4538-88ef-0de00bbb7bf9 | Ladies Night: Cool Latin Moves with Dr. James | got dance-1 | AI: Ladies-only event shows a man and couple dancing.
 2026-12-17 | event | ebdf24fd-eda5-4f67-b4a9-f638e3955477 | Let's Dance Session with Santa | got sport-3 | AI: Shows tennis, but the card is a Let's Dance fitness session with Santa at a mall.
-2026-12-17 | event | 99fffac3-d07b-4e2d-b290-cf7f8a61edd7 | New Year's Eve Day Party at Al Maya Island | got nightlife-2 | AI: Card is a daytime party starting at 10:00, but the photo is clearly a night club scene.
+2026-12-17 | event | 99fffac3-d07b-4e2d-b290-cf7f8a61edd7 | New Year's Eve Day Party at Al Maya Island | got nightlife-2 | AI: Card is a daytime party starting 10:00, but the photo is clearly a night club scene.

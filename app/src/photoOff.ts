@@ -308,5 +308,5 @@ export const PHOTO_OFF = new Set<string>([
   'e1153a83-71bb-41ad-ac74-97ff19b72d68', // New Year's Eve Welcome Dinner at Links Restaurant – AI 2026-12-17: Outdoor beach fireworks scene, but the event is an indoor restaurant dinner. (było nye-4)
   '676a0583-cbfc-4538-88ef-0de00bbb7bf9', // Ladies Night: Cool Latin Moves with Dr. James – AI 2026-12-17: Ladies-only event shows a man and couple dancing. (było dance-1)
   'ebdf24fd-eda5-4f67-b4a9-f638e3955477', // Let's Dance Session with Santa – AI 2026-12-17: Shows tennis, but the card is a Let's Dance fitness session with Santa at a mall. (było sport-3)
-  '99fffac3-d07b-4e2d-b290-cf7f8a61edd7', // New Year's Eve Day Party at Al Maya Island – AI 2026-12-17: Card is a daytime party starting at 10:00, but the photo is clearly a night club scene. (było nightlife-2)
+  '99fffac3-d07b-4e2d-b290-cf7f8a61edd7', // New Year's Eve Day Party at Al Maya Island – AI 2026-12-17: Card is a daytime party starting 10:00, but the photo is clearly a night club scene. (było nightlife-2)
 ]);
