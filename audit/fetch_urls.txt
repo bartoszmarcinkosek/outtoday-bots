@@ -1,5 +1,1 @@
-ripe3 | https://www.hopasports.com/en/event/community-run-at-the-ripe-market-3
-ripe4 | https://www.hopasports.com/en/event/community-run-at-the-ripe-market-4
-ripe4p | https://www.premieronline.com/event/community_run_the_ripe_market_run_4_202627_8796
-cielo | https://luxejbr.fivehotelsandresorts.com/whats-on/
-zorah | https://www.alzorahbeachresort.com/festive
+cyber | https://adsc.ae/events/cyber-run-and-ride-ver-20/
