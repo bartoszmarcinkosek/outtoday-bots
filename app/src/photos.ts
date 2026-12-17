@@ -1797,7 +1797,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['bdc80077-90da-4fc8-8573-b572b1ae8ddc', ['xmas_craft-70']],  // tester 18.12: Al Foah Mall: warsztaty dzieci
   ['cbf38c0a-a147-4aef-ab95-b7fb44194a71', ['heritage-50']],  // tester 18.12: Union Fortress: wioska dziedzictwa
   ['e5c68fba-a14c-4a17-966e-d792c4fdfba1', ['xmas_kids_party-60']],  // tester 18.12: bajki świąteczne dla dzieci
-  ['ebdf24fd-eda5-4f67-b4a9-f638e3955477', ['santa-3']],  // tester 18.12: trening z Mikołajem w galerii, nie para salsy
+  ['ebdf24fd-eda5-4f67-b4a9-f638e3955477', ['santa-40']],  // tester 18.12: trening z Mikołajem w galerii, nie para salsy
   ['eee1d5d0-d957-4aac-a5b9-b3c107767cf7', ['music_camp-80']],  // tester 18.12: doświadczenie z dźwiękiem, nie spacer nad morzem
   ['ced2e492-7244-457b-853a-2360b4f83faf', ['lm_p_nhm_ad-32']],  // tester 18.12: medytacja w Muzeum Historii Naturalnej: wnętrze muzeum
   ['3b19e934-ea04-4496-844c-372d27adba7f', ['xmas-103']],  // tester 18.12: Winterfest JLT: stragany i lampki w parku, nie scena EDM
