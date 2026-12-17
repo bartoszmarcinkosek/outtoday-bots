@@ -1785,6 +1785,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['676a0583-cbfc-4538-88ef-0de00bbb7bf9', ['dance-1']],  // Ladies Night: Cool Latin Moves (Réunion, Sofitel RAK) – Bartosz 17.12: to tańce latino, nie koktajle
   ['87a270bc-aed3-4f95-91dc-fa65e41f809d', ['flowerfarm-1']],  // The Second Winter Farmers' Gathering (RAK) – ogród z grządkami zamiast gry planszowej
   ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-4']],  // NYE Welcome Dinner, Links Restaurant (RAK) – fajerwerki bez panoramy wieżowców
   ['4abf83b0-95e5-48c0-a190-ba0c1afbedc8', ['brunch-11']],  // Starlight Brunch (CÉ LA VI Dubai) – wieczorny brunch z widokiem na Downtown, nie dzienne śniadanie (kontrola 17.12)
