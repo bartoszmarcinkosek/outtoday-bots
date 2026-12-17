@@ -1,0 +1,20 @@
+{
+ "events": [
+  {
+   "title": "New Year's Eve at ANZÛ Beach Club & Restaurant at ANZU Beach Club & Restaurant",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "city": "Dubai",
+   "venue": "ANZÛ Beach Club & Restaurant, Al Hamra Boardwalk, Ras Al Khaimah",
+   "official_url": "https://anzubeachclub.com/",
+   "kid_friendly": true,
+   "is_free": false,
+   "description": "A New Year's Eve à la carte dining menu with festive specials, set beachside on the Al Hamra Boardwalk with live entertainment. The evening is designed to give guests front-row views of Ras Al Khaimah's fireworks display.",
+   "status": "approved",
+   "source_name": "anzubeachclub.com",
+   "note": "wskazówka z konta z okazjami; dowód ze strony: THURSDAY 31 DECEMBER | FROM 7PM ... AED 950 minimum spend per person ... No minimum spend for children 16 & below",
+   "start_time": "19:00",
+   "price_text": "AED 950 minimum spend per person; no minimum spend for children 16 & below; walk-ins at the bar AED 500 minimum spend per person (upon availability)"
+  }
+ ]
+}
