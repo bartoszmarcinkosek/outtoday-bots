@@ -1,0 +1,6 @@
+{
+ "note": "17.12.2026: pełny plakat Sofitelu od Bartosza – lokal to Réunion Brasserie, oferta: dwa darmowe drinki + 30% zniżki na jedzenie. Link do strony restauracji w hotelu (ten sam co przy „The Art of Lunch”).",
+ "fix_ids": [
+  {"table": "deals", "id": "676a0583-cbfc-4538-88ef-0de00bbb7bf9", "set": {"venue": "Réunion Brasserie, Sofitel Al Hamra Beach Resort", "price_text": "Two complimentary drinks + 30% off food", "details": "Every Thursday at Réunion Brasserie: a Latin dance lesson with Dr. James starts at 7 pm, and ladies get two complimentary drinks and 30% off food.", "official_url": "https://sofitel.accor.com/en/hotels/b9f8/r002"}}
+ ]
+}
