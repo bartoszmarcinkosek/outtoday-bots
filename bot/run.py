@@ -536,7 +536,7 @@ ABSOLUTE RULES
 - Prices: only AED amounts written on the page. "Free" only if the page says so.
 - detail_url must be copied exactly from the LINKS list.
 - Default venue for this source (use ONLY when the page clearly describes events at this one place and names no other venue): {default_venue}
-- Default city: {city}. Use it only when the page names no city for the event. When the page writes a city next to the venue or address (e.g. "Abu Hail · Dubai", "Al Marjan Island, Ras Al Khaimah"), use that city.
+- Default city: {city}. Use it only when the page names no city for the event. When the page writes a city next to the venue or address (e.g. "Abu Hail · Dubai", "Al Marjan Island, Ras Al Khaimah"), use that city. On listing pages that mix emirates (e.g. Meetup "Sharjah" pages showing Dubai groups) the city comes from the event's own address line ("… - Jumeirah 2 - Dubai", "Al Qusais, Dubai near DAFZA metro"), never from the page heading; keep that address ending in the venue field.
 
 ENTRY RULE (apply before saving)
 Save only things that are a real reason to go out at a specific time: concerts, shows, performances, talks, screenings, workshops, festivals, exhibitions with dates, sports events, markets with dates.

@@ -159,7 +159,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -181,7 +181,7 @@ for x in events:
         x.update(_set)
 for x in events + deals:
     _f = "description" if x in events else "details"
-    if x["id"] in GATE_IDS and x.get(_f) and (re.search(NOTE_PAT, x[_f], re.I) or NOTE_CLAUSE.search(x[_f])):
+    if x["id"] in GATE_IDS and x.get(_f) and (re.search(NOTE_PAT, x[_f], re.I) or NOTE_CLAUSE.search(x[_f]) or DANGLING.search(x[_f])):
         _n = strip_notes(x[_f], 60) or ""
         if len(_n) >= 60 and not re.search(NOTE_PAT, _n, re.I):
             db.update("events" if x in events else "deals", {"id": x["id"]}, {_f: _n})
@@ -329,6 +329,17 @@ for e in {x["id"]: x for x in events}.values():
               and (_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
+        # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
+        # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu
+        # (krótki punkt programu w długim festiwalu nie jest duplikatem).
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] != e["start_date"] and o.get("end_date") and ed > sd
+              and o["end_date"] > o["start_date"] and _same_venue(o.get("venue"), e.get("venue")) and R.titles_match(o["title"], e["title"])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES and not _season_only(o, e)):
+            _os, _oe = dt.date.fromisoformat(o["start_date"]), dt.date.fromisoformat(o["end_date"])
+            _ov = (min(ed, _oe) - max(sd, _os)).days + 1
+            if _ov * 2 >= max((ed - sd).days, (_oe - _os).days) + 1:
+                out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, podobny tytuł, nachodzące daty): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o['end_date']}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
     if e.get("official_url") and re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I):
@@ -340,6 +351,13 @@ for e in {x["id"]: x for x in events}.values():
                     and frozenset((o["id"], e["id"])) not in NOT_DUPES:
                 out("FAIL", "event", e["id"], e["title"], f"ten sam bilet co {o['id']} ({o['start_date']}) – jedna z dat jest błędna albo połącz w jedną kartę")
                 break
+    # 18.12.2026 03:07 (część I): strony „Meetup Sharjah / Ajman” pokazują wydarzenia grup z Dubaju – karta dostawała miasto strony
+    # (3 karty 18.12: „Paint your Mood”, „The Pretty Little Evening”, „Strength & Core”; reguła address_city z 16.12 działa tylko,
+    # gdy adres w polu venue kończy się nazwą emiratu). Grupa z „dubai” w adresie + karta w Szardży/Ajmanie → czeka na sprawdzenie miasta.
+    _mg = re.search(r"meetup\.com/([^/]+)/events/", e.get("official_url") or "", re.I)
+    if (e["id"] in GATE_IDS and _mg and re.search(r"(^|-)dubai(-|$)|^dubai", _mg.group(1), re.I) and e.get("city") in ("Sharjah", "Ajman")
+            and not re.search(r"sharjah|ajman", f"{e.get('venue') or ''} {e.get('title') or ''} {_mg.group(1)}", re.I)):
+        out("FAIL", "event", e["id"], e["title"], f"Meetup: grupa z Dubaju („{_mg.group(1)[:40]}”), a karta ma miasto {e['city']} – sprawdź adres na stronie wydarzenia")
     # wydarzenie za granicą (Highlander: Mount Macedon w Australii, Ehmej w Libanie, wpisane jako Ras Al Khaimah – tester 26.11.2026)
     _txt = f"{e['title']} {e.get('venue') or ''}"
     # 17.12.2026: koncert w Carnegie Hall w Nowym Jorku z programu Abu Dhabi Festival wszedł jako Abu Zabi – miejsce za granicą w polu venue

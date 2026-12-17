@@ -1197,8 +1197,8 @@
 2026-12-13 | event | 89c8c6dd-d5b5-4465-88f1-a6401ef2a3d0 | Presidential Guard Liwa Trail Run | is_free | Price text reads 0.00 AED, which contradicts is_free being false. | fixed
 2026-12-13 | event | 0162b6b8-c7dd-45ef-8639-931ab0088566 | Crowd Gigs / Interactive Show by Mohamed Helmy in Dubai | title | Title contains the '/' character. | false
 2026-12-13 | event | 46f0d2ee-0daa-451b-a5ea-6fe9ccdedfe3 | Kundalini Yoga at Kite Beach | city | Kite Beach is in Dubai, not Sharjah. | fixed
-2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | description | Says no specific dates are given, yet start and end dates 24-25 December are set. | open
-2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | category | An ordinary takeaway turkey product with a price is not a reason to go out. | open
+2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | description | Says no specific dates are given, yet start and end dates 24-25 December are set. | fixed
+2026-12-13 | event | ea56b7aa-4666-462a-bf56-23e119fa9af0 | McGettigan's Christmas Turkey & Ham Takeaway | category | An ordinary takeaway turkey product with a price is not a reason to go out. | fixed
 2026-12-13 | event | ca544eb5-0d33-4908-af29-25302b5c64bd | Meet Cute, Not Romantic (Women Only) | is_free | is_free is false, but price_text says the meetup is free to join. | false
 2026-12-13 | event | 8952ec22-1daf-40e8-8319-79bc0394eef8 | Elf Camp in Winter City | description | Mentions Platinumlist as the source, which is internal listing text rather than user-facing description. | fixed
 2026-12-13 | place | c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | kid_friendly | Inflatable water park with slides and climbing towers is a children's-style attraction, yet kid_friendly is false. | open

@@ -7,6 +7,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   clean_title(t)     – 17.12: usuwa emoji z tytułu.
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
   17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
+  18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
@@ -15,7 +16,13 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|st
             r"|\blink in (the |our |their |the organi[sz]er['’]?s? )?bio\b"
             r"|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)"
             # 17.12.2026 11:07 (część I): „No date is given on the listing.”, „No venue or time is given.” (bot sprzedawców biletów, bot wydarzeń)
-            r"|\bno (date|time|venue|price|location|address|details?|line-?up)s?(,? (or|and|nor) (date|time|venue|price|location|address|details?))* (is|are|was|were) (given|stated|listed|provided|mentioned|shown)\b")
+            r"|\bno (date|time|venue|price|location|address|details?|line-?up)s?(,? (or|and|nor) (date|time|venue|price|location|address|details?))* (is|are|was|were) (given|stated|listed|provided|mentioned|shown)\b"
+            # 18.12.2026 03:07 (część I): notatki, które wróciły trzeci dzień z rzędu na starych kartach – „It is listed on the Meetup Sharjah
+            # sports and hobbies page.”, „Listed with a rating of 4.6 from 43 reviews.”, „Listed by Winner dinner.”, „Date and price not shown
+            # in the listing.”, „The page promises…”, „…, listed as a new event on the page.”, „The post is a promotional teaser…”
+            r"|\blisted (on|under [\w\s]{1,30} on) the meetup\b|\blisted with a rating\b|\brating of \d(\.\d)? from \d+ reviews\b|\blisted by \w"
+            r"|\bnot (shown|given|stated|listed|mentioned) (in|on) the (listing|page|post|caption)\b"
+            r"|\bthe (page|post|caption|listing) (promises|is a (promotional )?teaser)\b|\blisted as a new event\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -24,11 +31,30 @@ NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[
 NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.,;!?]|$)", re.I)
 
 
+# 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
+# „…a midnight countdown to.”, „…in Dubai, starting.” (5 kart: Lava Beach Club, Cinque Trattoria, Yas dhow cruise, Kunal Kamra).
+# Urwana końcówka wypada, zdanie zostaje: „…, ringing in.” → „.”, „countdown to.” → „countdown.”
+DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
+
+
 def strip_clauses(text):
-    """Opis bez dopisków-notatek na końcu zdania albo None, gdy nic do usunięcia."""
-    if not text or not NOTE_CLAUSE.search(text):
+    """Opis bez dopisków-notatek na końcu zdania i bez urwanych końcówek albo None, gdy nic do usunięcia."""
+    if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text)):
         return None
-    return re.sub(r"\s{2,}", " ", NOTE_CLAUSE.sub("", text)).strip()
+    return re.sub(r"\s{2,}", " ", DANGLING.sub("", NOTE_CLAUSE.sub("", text))).strip()
+
+
+# 18.12.2026 03:07 (część I): bramka odrzuca produkty, transmisje i wydarzenia na zaproszenie tylko przy NOWYCH kartach – stare karty
+# (indyk na wynos, Yule Log Cake, Bûche de Noël, baton czekoladowy, transmisja online, „Invitation Holders”) wisiały w apce do 5 dni,
+# bo zgłoszenie bota treści czekało w kolejce jako „kategoria”. Ten sam wzorzec sprawdza co noc CAŁĄ bazę (quality_free: QF|NOT_OUTING).
+NOT_OUTING = re.compile(r"\b(take ?away|takeout|hampers?|yule log|b[ûu]che de no[ëe]l|galette des rois|chocolate bar|live broadcast|live ?stream(ed|ing)?"
+                        r"|invitation holders|by invit(e|ation) only|invitation[- ]only)\b", re.I)
+
+
+def not_outing(title):
+    """Powód (tekst), gdy tytuł karty to produkt / transmisja / tylko na zaproszenie; inaczej None."""
+    m = NOT_OUTING.search(title or "")
+    return f"tytuł wygląda na produkt, transmisję albo wydarzenie na zaproszenie („{m.group(0)}”) – sprawdzić i zdjąć" if m else None
 
 
 def strip_notes(text, minlen=60):

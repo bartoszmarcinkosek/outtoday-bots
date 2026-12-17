@@ -146,6 +146,18 @@ def main() -> int:
                     fix.update({"lat": round(float(la), 6), "lng": round(float(lo), 6)})
                 else:
                     print(f"FIX|SKIP|{r['table']}|{r['id']}|pinezka poza ZEA: {la},{lo}")
+            # 18.12.2026 (kontrola jakości, część I): ręcznie wpisany nowy link bywał martwy (Hopasports 16.12, Sofitel 17.12 – 404).
+            # Link, który odpowiada 404/410, nie jest zapisywany (reszta poprawki tak) – w logu FIX|SKIP|…|martwy link.
+            for _lk in ("official_url", "url"):
+                if isinstance(fix.get(_lk), str) and fix[_lk].startswith("http"):
+                    try:
+                        import requests as _rq
+                        _st = _rq.get(fix[_lk], timeout=20, allow_redirects=True, headers={"User-Agent": "Mozilla/5.0 (OutToday link check)"}).status_code
+                    except Exception:
+                        _st = 0
+                    if _st in (404, 410):
+                        print(f"FIX|SKIP|{r['table']}|{r['id']}|martwy link ({_st}): {fix[_lk][:120]}")
+                        fix.pop(_lk)
             if fix and db.get(r["table"], {"select": "id", "id": f"eq.{r['id']}"}):
                 db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")

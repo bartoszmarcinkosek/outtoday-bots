@@ -114,11 +114,13 @@ if os.environ.get("AUTOFIX", "1") != "0":
             for r in db.get(_t, {"select": f"{_cols},price_text,kid_friendly,{_f}", "status": "eq.approved", "limit": "20000"}):
                 if _t == "events" and (r.get("end_date") or r["start_date"]) < T:
                     continue
+                if _t == "events" and C.not_outing(r.get("title")):   # 18.12.2026: stare karty-produkty (bramka widzi tylko nowe)
+                    out("NOT_OUTING", _t, r, C.not_outing(r.get("title")))
                 _n = C.strip_notes(r.get(_f), 60 if _t == "events" else 30)
                 if _n:
                     db.update(_t, {"id": r["id"]}, {_f: _n})
                     out("AUTOFIX_NOTE", _t, r, "notatka robocza usunięta z opisu")
-                elif r.get(_f) and (re.search(C.NOTE_PAT, r[_f], re.I) or C.NOTE_CLAUSE.search(r[_f])):
+                elif r.get(_f) and (re.search(C.NOTE_PAT, r[_f], re.I) or C.NOTE_CLAUSE.search(r[_f]) or C.DANGLING.search(r[_f])):
                     out("NOTE", _t, r, "notatka robocza w opisie – poprawić ręcznie: " + r[_f][:60])
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
