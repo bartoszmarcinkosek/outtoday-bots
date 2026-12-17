@@ -300,4 +300,6 @@ export const PHOTO_OFF = new Set<string>([
   'b8992e74-e083-41ca-bdbf-d8a0a8739cb0', // Latin Jazz Dance Class – AI 2026-12-16: Card is listed as a ladies' class, but the photo shows a man and couple. (było dance-1)
   'eaa00a03-1c69-4833-9c2e-3dc215d7d2f9', // Highlander 1Day at Mohonk Preserve – AI 2026-12-16: Boxing arena doesn't match an outdoor trail adventure event. (było sport-4)
   'a4710c98-e951-4350-b0a9-aecd46ad2b35', // Hussain Al Jassmi & Adam – Live at Khorfakkan Amphitheatre – AI 2026-12-16: Shows a palace-like building, not an open-air amphitheatre; looks like a different specific place. (było lm_khorfakkan_amph-30)
+  'bdc80077-90da-4fc8-8573-b572b1ae8ddc', // Season of Joy at Al Foah Mall – AI 2026-12-17: Outdoor park scene for an indoor mall programme with art workshops and a cartoon character. (było family-1)
+  '4abf83b0-95e5-48c0-a190-ba0c1afbedc8', // Starlight Brunch – AI 2026-12-17: Card is an evening (19:00) Modern Asian deal, but the photo is a bright daytime Western brunch. (było brunch-2)
 ]);
