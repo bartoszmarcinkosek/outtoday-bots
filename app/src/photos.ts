@@ -1793,6 +1793,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['7674fc4c-52e7-4f23-9652-3aed762b15cd', ['polo_match-1']],  // Party at the Polo (Al Habtoor Polo Resort) – 19.12: gracz polo na koniu na trawie (Unsplash); karta była bez zdjęcia
+  ['89427333-4fdf-4bce-9f5f-ec6a65840841', ['coffeefest-70']],  // Caffeinection Brewtality Smackdown (Al Ain) – 19.12: barista parzący kawę przy stoisku; karta była bez zdjęcia
+  ['9d9c06d1-b616-44d6-bffc-7e070199c377', ['workshop-51']],  // Perfume Workshop: Scent & Sparkle (XVA) – 19.12: stół warsztatowy z olejkami i słoiczkami; karta była bez zdjęcia
+  ['a967eb11-59dc-4c6f-a874-97985f189b64', ['lm_p_hatta-1']],  // Suhailah Lakes Free Sunrise Hike (Hatta) – 19.12: góry Hatty nad wodą; karta była bez zdjęcia
   ['1773775e-22f4-4a2c-81ab-c2bb8cd9fca6', ['salsa_ladies-1']],  // Thursday Free Salsa and Bachata Classes – 19.12: para w figurze salsy (Unsplash) zamiast dance-1
   ['0b6d2cb7-a33c-44fe-8217-2574b9125884', ['workshop-81']],  // tester A 19.12: Look Closely and Click! (warsztat fotografii, Sharjah) – piknik z latawcem
   ['29a685b1-2bf3-4b6a-979a-da1e515df689', ['workshop-81']],  // tester A 19.12: Jingle Bucket Hats (warsztat, The Yard Alserkal) – rodzina z latawcem
