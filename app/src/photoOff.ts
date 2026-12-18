@@ -323,4 +323,11 @@ export const PHOTO_OFF = new Set<string>([
   '9d9c06d1-b616-44d6-bffc-7e070199c377', // Perfume Workshop: Scent & Sparkle – AI 2026-12-17: Shows an art drawing class, not a perfume workshop; nothing suggests scents or perfume. (było workshop-81)
   'a7accf9a-2849-495a-a941-aeffeaa6ffce', // Desert Palm X-Country Run 3: 10km/5km/3km – AI 2026-12-17: Card is a desert cross-country run at Desert Palm; the photo shows a coastal waterfront, not inland desert. (było running-1)
   'd0233388-6bc4-464e-9d14-6157697a1e94', // Dubai 7s Returns – AI 2026-12-17: Shows a football match, not rugby sevens; wrong sport for the card. (było sport-1)
+  '0afdb3e1-8160-4215-a6ab-bf500037d16e', // Al Maktoum Mile Sponsored by Emaar (Race 7) – AI 2026-12-18: Boxing ring shown for a horse race at Meydan, not racing. (było sport-4)
+  '41efc32f-33e1-4479-8f36-3e1ff5b5678f', // New Year's Day Sunset Celebration at TAPASAKE Sky Lounge – AI 2026-12-18: Shows a night dinner, not a sunset sky lounge with DJ, cocktails or city skyline. (było dinner-1)
+  '43ca00f5-292d-4375-af31-9438e6f6e15f', // Al Rashidiya Sponsored by Emaar (Race 6) – AI 2026-12-18: Shows amateur football, not a thoroughbred horse race at Meydan. (było sport-51)
+  '8a6ce92f-50ea-4543-858f-7aa7240044ec', // The Entisar Sponsored by Emaar (Race 5) – AI 2026-12-18: Shows football players, not a thoroughbred horse race at Meydan. (było sport-51)
+  'acfe2a7a-b4c5-40b3-b2b1-2f3bc3373adc', // Shahama Stakes Sponsored by Emaar (Race 3) – AI 2026-12-18: Shows a boxing ring, but the event is a horse race at Meydan. (było sport-4)
+  'b2218e4d-a59a-4781-b6c1-3784e20c3b31', // Business Bay Challenge Sponsored by Emaar (Race 2) – AI 2026-12-18: Shows football players, but the card is a horse race at Meydan. (było sport-51)
+  'e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6', // Maktoum Challenge Sponsored by Emaar (Race 1) – AI 2026-12-18: Shows padel players, but the card is a horse race at Meydan. (było sport-50)
 ]);

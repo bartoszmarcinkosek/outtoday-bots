@@ -375,3 +375,10 @@
 2026-12-17 | event | 9d9c06d1-b616-44d6-bffc-7e070199c377 | Perfume Workshop: Scent & Sparkle | got workshop-81 | AI: Shows an art drawing class, not a perfume workshop; nothing suggests scents or perfume.
 2026-12-17 | event | a7accf9a-2849-495a-a941-aeffeaa6ffce | Desert Palm X-Country Run 3: 10km/5km/3km | got running-1 | AI: Card is a desert cross-country run at Desert Palm; the photo shows a coastal waterfront, not inland desert.
 2026-12-17 | event | d0233388-6bc4-464e-9d14-6157697a1e94 | Dubai 7s Returns | got sport-1 | AI: Shows a football match, not rugby sevens; wrong sport for the card.
+2026-12-18 | event | 0afdb3e1-8160-4215-a6ab-bf500037d16e | Al Maktoum Mile Sponsored by Emaar (Race 7) | got sport-4 | AI: Boxing ring shown for a horse race at Meydan, not racing.
+2026-12-18 | event | 41efc32f-33e1-4479-8f36-3e1ff5b5678f | New Year's Day Sunset Celebration at TAPASAKE Sky Lounge | got dinner-1 | AI: Shows a night dinner, not a sunset sky lounge with DJ, cocktails or city skyline.
+2026-12-18 | event | 43ca00f5-292d-4375-af31-9438e6f6e15f | Al Rashidiya Sponsored by Emaar (Race 6) | got sport-51 | AI: Shows amateur football, not a thoroughbred horse race at Meydan.
+2026-12-18 | event | 8a6ce92f-50ea-4543-858f-7aa7240044ec | The Entisar Sponsored by Emaar (Race 5) | got sport-51 | AI: Shows football players, not a thoroughbred horse race at Meydan.
+2026-12-18 | event | acfe2a7a-b4c5-40b3-b2b1-2f3bc3373adc | Shahama Stakes Sponsored by Emaar (Race 3) | got sport-4 | AI: Shows a boxing ring, but the event is a horse race at Meydan.
+2026-12-18 | event | b2218e4d-a59a-4781-b6c1-3784e20c3b31 | Business Bay Challenge Sponsored by Emaar (Race 2) | got sport-51 | AI: Shows football players, but the card is a horse race at Meydan.
+2026-12-18 | event | e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6 | Maktoum Challenge Sponsored by Emaar (Race 1) | got sport-50 | AI: Shows padel players, but the card is a horse race at Meydan.

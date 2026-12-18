@@ -969,6 +969,11 @@
 "photo": "roast-50",
 "verdict": "OK"
 },
+"0a65e636-298f-4bdf-85cd-eacc203b5bbf": {
+"date": "2026-12-18",
+"photo": "lm_nyuad-1",
+"verdict": "OK"
+},
 "0a71652a-58f3-4058-babd-4091fd0c7cda": {
 "date": "2026-12-16",
 "photo": "yoga-50",
@@ -977,6 +982,11 @@
 "0ab3989b-0ed5-45f4-a28c-616ecc9bb7ab": {
 "date": "2026-12-09",
 "photo": "workshop-81",
+"verdict": "BAD"
+},
+"0afdb3e1-8160-4215-a6ab-bf500037d16e": {
+"date": "2026-12-18",
+"photo": "sport-4",
 "verdict": "BAD"
 },
 "0b1cce7e-10a2-4d0e-b886-1a8a786966fe": {
@@ -2854,6 +2864,11 @@
 "photo": "santa-60",
 "verdict": "OK"
 },
+"20702554-49fb-480a-80d1-c0b93bec94b5": {
+"date": "2026-12-18",
+"photo": "horse-80",
+"verdict": "OK"
+},
 "20787f35-20d1-41ee-ab6a-e919384ad2a6": {
 "date": "2026-12-09",
 "photo": "yoga-1",
@@ -4142,6 +4157,11 @@
 "2f1bb8a8-d3be-4aca-a1fd-e11055e04bdf": {
 "date": "2026-12-13",
 "photo": "lunch-1",
+"verdict": "OK"
+},
+"2f44f548-dd18-4b0e-a1e8-129fff52c127": {
+"date": "2026-12-18",
+"photo": "concert-7",
 "verdict": "OK"
 },
 "2f5271ca-b93a-47c8-8432-42a7b930da83": {
@@ -5719,6 +5739,11 @@
 "photo": "brunch-61",
 "verdict": "OK"
 },
+"41efc32f-33e1-4479-8f36-3e1ff5b5678f": {
+"date": "2026-12-18",
+"photo": "dinner-1",
+"verdict": "BAD"
+},
 "41f51c77-066a-4e5c-abf7-f6c74bcbfc30": {
 "date": "2026-12-13",
 "photo": "cinema_indoor-1",
@@ -5782,6 +5807,11 @@
 "425b565b-1ce6-49a4-8cc2-99e1f8dc4777": {
 "date": "2026-12-11",
 "photo": "ladies_night-2",
+"verdict": "OK"
+},
+"42642e51-a031-449c-94d4-8c51330e6045": {
+"date": "2026-12-18",
+"photo": "orchestra-80",
 "verdict": "OK"
 },
 "426559e8-10c6-4dd5-a2a1-843cdc0a3e8a": {
@@ -5908,6 +5938,11 @@
 "date": "2026-12-06",
 "photo": "karting-1",
 "verdict": "OK"
+},
+"43ca00f5-292d-4375-af31-9438e6f6e15f": {
+"date": "2026-12-18",
+"photo": "sport-51",
+"verdict": "BAD"
 },
 "43fd00af-5639-4af8-88ba-afe6e46ade58": {
 "date": "2026-12-13",
@@ -6637,6 +6672,11 @@
 "4dbddc45-aa13-4d03-a8ff-638ee2f0a1a8": {
 "date": "2026-12-13",
 "photo": "lm_p_al_hefaiyah_mountain_conserv-1",
+"verdict": "OK"
+},
+"4e3ae814-dc7d-4f88-b3fe-6b730eba736f": {
+"date": "2026-12-18",
+"photo": "powerboat-1",
 "verdict": "OK"
 },
 "4e47ebc5-94c4-4b2f-a8c6-3e948bdfdae3": {
@@ -8369,6 +8409,11 @@
 "photo": "xmas-51",
 "verdict": "OK"
 },
+"63a036ad-db7f-494b-bde7-51c389eb305b": {
+"date": "2026-12-18",
+"photo": "orchestra-61",
+"verdict": "OK"
+},
 "63a919f6-f4a5-4cf9-9607-d144eb9b47dc": {
 "date": "2026-12-10",
 "photo": "dinner-1",
@@ -8587,6 +8632,11 @@
 "65c2d1eb-d874-4c37-a70b-6af55c41f675": {
 "date": "2026-12-13",
 "photo": "afternoon_tea-2",
+"verdict": "OK"
+},
+"65f9d707-c120-46ce-a082-6390486a3296": {
+"date": "2026-12-18",
+"photo": "orchestra-61",
 "verdict": "OK"
 },
 "664243fa-c0e8-424f-83a6-c81c2a6d6666": {
@@ -9897,6 +9947,11 @@
 "76693f08-3eef-4731-9207-9577dbcbb7ec": {
 "date": "2026-12-13",
 "photo": "concert-50",
+"verdict": "OK"
+},
+"7674fc4c-52e7-4f23-9652-3aed762b15cd": {
+"date": "2026-12-18",
+"photo": "nightlife-1",
 "verdict": "OK"
 },
 "767638f2-ff60-44b4-9f1e-2aff6794bb2f": {
@@ -11519,6 +11574,11 @@
 "photo": "dj-2",
 "verdict": "OK"
 },
+"8a6ce92f-50ea-4543-858f-7aa7240044ec": {
+"date": "2026-12-18",
+"photo": "sport-51",
+"verdict": "BAD"
+},
 "8a7091f2-e76c-4529-9179-98575bed4f2c": {
 "date": "2026-12-13",
 "photo": "lm_camel_race-30",
@@ -11797,6 +11857,11 @@
 "8db7e998-c10b-457d-a428-618eff18b8a8": {
 "date": "2026-12-13",
 "photo": "exhibition-61",
+"verdict": "OK"
+},
+"8dd10d8b-97e6-4a48-abc2-47611f7e8894": {
+"date": "2026-12-18",
+"photo": "orchestra-61",
 "verdict": "OK"
 },
 "8df247a9-6372-48eb-b1d3-1499c44b3914": {
@@ -13824,6 +13889,11 @@
 "photo": "brunch-10",
 "verdict": "OK"
 },
+"a672dc8d-0269-4a1a-83d2-50c372398795": {
+"date": "2026-12-18",
+"photo": "theatre-50",
+"verdict": "OK"
+},
 "a6731ef5-ea43-40be-8c7c-f6cfbe37742b": {
 "date": "2026-12-10",
 "photo": "concert-2",
@@ -14364,6 +14434,11 @@
 "photo": "brunch-61",
 "verdict": "OK"
 },
+"acfe2a7a-b4c5-40b3-b2b1-2f3bc3373adc": {
+"date": "2026-12-18",
+"photo": "sport-4",
+"verdict": "BAD"
+},
 "ad211c9d-1b0f-4933-b68d-93ae1087c30a": {
 "date": "2026-12-13",
 "photo": "ladies_night-2",
@@ -14712,6 +14787,11 @@
 "b20942f1-31a8-4bb1-9be8-55f956003ebd": {
 "date": "2026-12-08",
 "photo": "lm_p_qasr_al_hosn_fort_museum-2",
+"verdict": "BAD"
+},
+"b2218e4d-a59a-4781-b6c1-3784e20c3b31": {
+"date": "2026-12-18",
+"photo": "sport-51",
 "verdict": "BAD"
 },
 "b22c01e2-f5c1-4f74-acef-84d0eb2a7809": {
@@ -18599,6 +18679,11 @@
 "photo": "happy_hour-8",
 "verdict": "OK"
 },
+"e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6": {
+"date": "2026-12-18",
+"photo": "sport-50",
+"verdict": "BAD"
+},
 "e0be98da-357b-4193-beac-ceb554ab6e3a": {
 "date": "2026-12-11",
 "photo": "lm_p_la_perle-1",
@@ -19244,6 +19329,11 @@
 "photo": "theatre-40",
 "verdict": "OK"
 },
+"e7f4dc98-7525-43ee-a9fc-5b50ff4bbd2b": {
+"date": "2026-12-18",
+"photo": "theatre-2",
+"verdict": "OK"
+},
 "e7f724fe-49c5-4f98-b3c2-42a0b1c2f396": {
 "date": "2026-12-13",
 "photo": "santa-4",
@@ -19357,6 +19447,11 @@
 "e91eb6af-d2f1-4e22-a14c-6adf1890097f": {
 "date": "2026-11-30",
 "photo": "day_pass-4",
+"verdict": "OK"
+},
+"e93eabc6-03ec-48b4-86fd-193e0b845832": {
+"date": "2026-12-18",
+"photo": "horse-1",
 "verdict": "OK"
 },
 "e952f964-b165-4fb6-a144-1e7c118ac097": {
@@ -19677,6 +19772,11 @@
 "ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3": {
 "date": "2026-12-13",
 "photo": "dinner-40",
+"verdict": "OK"
+},
+"ed026b40-ed90-446d-a7ea-066111d183aa": {
+"date": "2026-12-18",
+"photo": "orchestra-80",
 "verdict": "OK"
 },
 "ed063a34-e26f-4991-bb88-e524aaf3bfb3": {
@@ -20859,6 +20959,11 @@
 "photo": "cinema_indoor-2",
 "verdict": "OK"
 },
+"fa211390-1929-4a90-bb40-ab9ca28dd718": {
+"date": "2026-12-18",
+"photo": "concert-7",
+"verdict": "OK"
+},
 "fa252863-306f-4086-b1a7-14c04f73366d": {
 "date": "2026-12-06",
 "photo": "market-80",
@@ -20872,6 +20977,11 @@
 "fa329d81-5f42-429a-80d6-6a3aa70c16ba": {
 "date": "2026-11-29",
 "photo": "expo-1",
+"verdict": "OK"
+},
+"fa4d70ce-6bf5-490a-b546-e5db4f1ce9aa": {
+"date": "2026-12-18",
+"photo": "lm_nyuad-3",
 "verdict": "OK"
 },
 "fa51a34c-2707-4dea-8f47-a68606bb8729": {
