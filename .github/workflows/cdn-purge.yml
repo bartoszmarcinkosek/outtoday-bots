@@ -6,6 +6,9 @@ name: CDN purge (odświeżenie danych apki co 10 min, tylko gdy się zmieniły)
 on:
   schedule:
     - cron: "3-59/10 * * * *"
+  workflow_run:   # 18.12.2026: zegar GitHuba dla nowego workflow nie ruszył przez 45 min – dlatego także zaraz po każdym Snapshot
+    workflows: ["Snapshot (plik z danymi dla apki na CDN)"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: read
@@ -16,7 +19,7 @@ concurrency:
 jobs:
   purge:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -52,6 +55,16 @@ jobs:
               print(f"CP|STRAŻNIK|paczka w repo ma {rage:.0f} min – uruchamiam Snapshot: {'ok' if r.returncode == 0 else r.stderr[:150]}")
           if mine == theirs and age_h < 6:
               print("CP|bez zmian – nie odświeżam"); sys.exit(0)
+          # Najwyżej jedna prośba na 10 minut (jsDelivr blokuje częstsze): gdy CDN odświeżył się przed chwilą, poczekaj i weź najnowszą paczkę.
+          if age_h * 60 < 10:
+              wait = int(10 * 60 - age_h * 3600) + 5
+              print(f"CP|CDN odświeżony {age_h * 60:.0f} min temu – czekam {wait} s, żeby nie przekroczyć limitu"); sys.stdout.flush()
+              time.sleep(wait)
+              subprocess.run(["git", "fetch", "-q", "origin", "data"]); subprocess.run(["git", "checkout", "-q", "FETCH_HEAD"])
+              mine, gen = digest(json.load(open("snapshot.json")))
+              theirs, cgen = get_cdn()
+              if mine == theirs:
+                  print("CP|po czekaniu bez zmian – nie odświeżam"); sys.exit(0)
           res = subprocess.run(["curl", "-s", "-m", "40", f"https://purge.jsdelivr.net/gh/{repo}@data/snapshot.json"], capture_output=True).stdout.decode()[:400]
           throttled = '"throttled": true' in res or '"throttled":true' in res
           print("CP|prośba o odświeżenie:", "ZABLOKOWANA (throttled) – ponowię za 10 min" if throttled else "przyjęta")
