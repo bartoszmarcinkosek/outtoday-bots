@@ -8,3 +8,4 @@
 2026-12-16 | bez pinezki 56 (stare 35) | krótki opis 38 (stare 35) | miejsca bez godzin 174 (stare 115)
 2026-12-17 | bez pinezki 171 (stare 140) | krótki opis 36 (stare 35) | miejsca bez godzin 174 (stare 174)
 2026-12-18 | bez pinezki 171 (stare 146) | krótki opis 33 (stare 33) | miejsca bez godzin 197 (stare 175)
+2026-12-19 | bez pinezki 142 (stare 123) | krótki opis 38 (stare 33) | miejsca bez godzin 199 (stare 197)
