@@ -88,4 +88,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 18.12.2026;duplikat z inną datą (ten sam link zapisów);Premier Online vs Hopasports;e220e502;karta zdjęta;do rozważenia: QF|DUP także dla tego samego official_url przy różnej dacie
 18.12.2026;karta z datami spoza strony organizatora (druga seria);Etihad Arena;42642e51;karta zdjęta;brak – pojedynczy przypadek
 18.12.2026;karta zbiorcza trasy obok kart poszczególnych występów;Platinumlist / Instagram;b678d60f, ed107c5a, 3f3e2c8b;3 karty zdjęte, link biletów na kartach występów;do rozważenia: nocne zgłaszanie kart z tym samym linkiem biletów i nakładającymi się datami
-18.12.2026;link do strony innego lokalu;McGettigan's (bot hoteli);006458f2;karta wstrzymana (pending);brak – pojedynczy przypadek
+18.12.2026;link do strony innego lokalu;McGettigan's (bot hoteli);006458f2;link i cena poprawione z Platinumlist, karta przywrócona;brak – pojedynczy przypadek
