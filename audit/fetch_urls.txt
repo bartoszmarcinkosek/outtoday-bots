@@ -1,3 +1,2 @@
-sofitel | https://sofitel.accor.com/en/hotels/B9F8/offers/ladies-night.html
-sofitel2 | https://sofitel.accor.com/en/hotels/B9F8/R002.restaurant.html
-zorah | https://www.alzorahbeachresort.com/festive
+nhm-whatson | https://www.nhmad.ae/en/whats-on
+nhm-camp | https://www.nhmad.ae/en/event/natures-hidden-wonders-winter-camp
