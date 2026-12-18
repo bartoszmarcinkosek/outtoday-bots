@@ -1,0 +1,37 @@
+{
+ "note": "18.12.2026 (Bartosz „tak”): 4 oferty (Al Zorah, Paramount, Ajman Beach Hotel, Palazzo Versace) – „codziennie” było wnioskiem ze stron podających tylko godziny. Dni cofnięte (apka: „Days to confirm”).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "65c2d1eb-d874-4c37-a70b-6af55c41f675",
+   "expect": "Signature Afternoon ",
+   "set": {
+    "days_of_week": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7681d2e0-b883-4548-a80d-210a8c412c04",
+   "expect": "Crafty Hour",
+   "set": {
+    "days_of_week": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "972d4364-1e7a-477f-bdd7-75d3587aebe2",
+   "expect": "Dine & Drink",
+   "set": {
+    "days_of_week": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "680e11f2-95d7-4135-b59d-27a8a1a8a470",
+   "expect": "Golden Menu Journey",
+   "set": {
+    "days_of_week": null
+   }
+  }
+ ]
+}
