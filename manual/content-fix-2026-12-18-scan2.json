@@ -1,0 +1,105 @@
+{
+ "note": "18.12.2026 (Bartosz: „coś jeszcze z jakością?”): Harry Potter 10–28.03 – strona Etihad Arena podaje tylko 5–6.02.2027, karta zdjęta. Laughter Factory: 3 karty zbiorcze/duplikaty zdjęte, 6 kart koncertów E. Sonubi dostaje link do biletów Platinumlist (strona potwierdza miejsca, dni i godziny; cena od AED 140). Aura Skypool 18.01 – brak na Platinumlist, zostaje z linkiem do posta, do sprawdzenia. Brunchtopia w Creek Kitchen – link prowadził do strony McGettigan's, cena niepewna → pending do sprawdzenia.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "42642e51-a031-449c-94d4-8c51330e6045",
+   "expect": "Harry Potter",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b678d60f-022a-4409-869f-8072cde136a0",
+   "expect": "The Laughter Factory",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ed107c5a-0071-47e2-83a2-41696bad0f1f",
+   "expect": "Kate Barron",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f3e2c8b-7203-46e9-ba95-a5e58682ffb5",
+   "expect": "The Laughter Factory",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c91d07af-b4d0-4880-9acc-e3e70794b26d",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "166700b4-ce4d-4a0f-9b57-f840e4190b13",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8cd3c748-0906-4cfe-a621-b8e48cc09e3c",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b29edd90-e8d7-4252-8dc7-3cd238c0eb8f",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1e7ca168-e6e0-48d4-aea2-56963bedb8d4",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8900252-33af-4829-b9fe-61daabb79aaa",
+   "expect": "Emmanuel Sonubi",
+   "set": {
+    "official_url": "https://platinumlist.net/event-tickets/the-laughter-factory",
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, with Kate Barron, on The Laughter Factory's January 2027 tour. Over 21s only.",
+    "price_text": "From AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "006458f2-ada1-4eca-831e-a6626ef39067",
+   "expect": "Brunchtopia",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}
