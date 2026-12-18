@@ -1787,6 +1787,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['deae1326-b1c4-40fd-aaa5-40eeaa484409', ['lm_p_nhm_ad-33']],  // Nature's Hidden Wonders Winter Camp – prawdziwe zdjęcie muzeum (szkielety dinozaurów); automat dał basen z kulkami (18.12)
   ['e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc', ['hike_ladies-1']],  // PinkVenture New Year Edition – kobieta na szlaku w suchych górach za dnia (Unsplash; kontrola AI zdjęła nocne fajerwerki; ikonka 18.12)
   ['6892079f-90f1-464d-a963-4cf936e9c855', ['running-3']],  // Liwa Signboard Challenge Run – biegacze na pustyni (kontrola AI zdjęła promenadę nad morzem; ikonka 18.12)
   ['a7accf9a-2849-495a-a941-aeffeaa6ffce', ['green_run-60']],  // Desert Palm X-Country Run 3 – bieg alejką wśród drzew, w głębi lądu (kontrola AI zdjęła nabrzeże; ikonka 18.12)
