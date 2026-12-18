@@ -1787,6 +1787,11 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0b4e8b1e-8f73-49cc-8017-d3f4694996a5', ['happy_hour-2']],  // Afro Oasis Ladies Day at Lumi Beach (UAQ) – drinki na plaży (18.12)
+  ['f7fd1cbf-b54c-45c9-8b37-9ac2cabd9127', ['happy_hour-30']],  // Salt & Spritz, Lumi Beach – spritz przy basenie nad morzem (18.12)
+  ['6a6d44d3-2391-4e3c-8477-8dc1a7ab4bc2', ['happy_hour-1']],  // BOGO Bliss, Lumi Beach – wznoszenie toastu, inne zdjęcie niż dwie sąsiednie karty (18.12)
+  ['3e052880-66b4-458d-9bad-f09f9001f9da', ['parks-60']],  // Rolla Square Park (Szardża) – ogólny park z trawnikiem i palmami (18.12)
+  ['077b5fc0-6a4c-4b99-bd23-8cd0436992b5', ['souk-80']],  // Souq Al Rolla (Szardża) – ogólny kryty suk (18.12)
   ['deae1326-b1c4-40fd-aaa5-40eeaa484409', ['lm_p_nhm_ad-33']],  // Nature's Hidden Wonders Winter Camp – prawdziwe zdjęcie muzeum (szkielety dinozaurów); automat dał basen z kulkami (18.12)
   ['e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc', ['hike_ladies-1']],  // PinkVenture New Year Edition – kobieta na szlaku w suchych górach za dnia (Unsplash; kontrola AI zdjęła nocne fajerwerki; ikonka 18.12)
   ['6892079f-90f1-464d-a963-4cf936e9c855', ['running-3']],  // Liwa Signboard Challenge Run – biegacze na pustyni (kontrola AI zdjęła promenadę nad morzem; ikonka 18.12)
@@ -2685,7 +2690,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['1f6a31e9-919a-457c-88e8-548fa8b56e42', ['watersports-1']],  // UAQ Marine Club – nowe miejsce z Google 12.12
   ['e9164037-54df-4ad0-a1a2-5d0ab7741b53', ['watersports-2']],  // Fujairah International Marine Club – nowe miejsce z Google 12.12
   ['78f67ea4-3b5b-4266-9d45-68005f4ad1a1', ['diving-90']],  // Barracuda Diving Center – nowe miejsce z Google 12.12
-  ['14faf6bf-3a5d-4a50-9bf9-ac001dd179fd', ['lm_p_wadi_shawka-1']],  // Wadi Naqab Trail – nowe miejsce z Google 12.12
+  ['14faf6bf-3a5d-4a50-9bf9-ac001dd179fd', ['trail_mountain-1']],  // Wadi Naqab Trail – 18.12: ogólne zdjęcie szlaku w górach zamiast prawdziwego zdjęcia innego wadi (Wadi Shawka)
   ['49673f79-ee80-4385-8ea2-61ee1c31ecc3', ['trail_mountain-1']],  // Seven Summit Hiking Trail – nowe miejsce z Google 12.12
   ['d06853b3-918c-4ea4-b244-a910f98e1322', ['lm_p_wadi_shawka-1']],  // Hidden Oasis Wadi Shehah – nowe miejsce z Google 12.12
   ['140d60b8-0dcd-4e18-83cf-0616bf273cd1', ['watersports-1']],  // Adventure Sports RAK – nowe miejsce z Google 12.12
