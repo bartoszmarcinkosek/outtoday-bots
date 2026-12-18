@@ -384,3 +384,14 @@
 2026-12-18 | event | e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6 | Maktoum Challenge Sponsored by Emaar (Race 1) | got sport-50 | AI: Shows padel players, but the card is a horse race at Meydan.
 2026-12-18 | event | deae1326-b1c4-40fd-aaa5-40eeaa484409 | Nature's Hidden Wonders Winter Camp | got kids-4 | AI: Soft-play hall is not a natural history museum camp; wrong kind of venue.
 2026-12-18 | event | 7674fc4c-52e7-4f23-9652-3aed762b15cd | Party at the Polo | got nightlife-3 | AI: Evening beach party with sea, not an afternoon polo event at an inland resort.
+2026-12-18 | event | 20be09ae-9e13-4d5d-9614-74107380e0f9 | Waterside Bungee | got sport-4 | AI: Boxing ring shows an indoor fight, not waterside bungee jumping at Yas Bay.
+2026-12-18 | event | 4613633d-952e-4619-94f9-cb7de33ca715 | Christmas & New Year Magic at Fujairah Mall (2 Jan) | got nye-50 | AI: Adult New Year gala photo doesn't match a family mall event with kids' activities
+2026-12-18 | event | 5432f80b-909c-499a-9142-387c27ee9e01 | Weekend Kids Chess Tournament | got community-1 | AI: Shows adults playing a tile board game, not a kids chess tournament.
+2026-12-18 | event | 5c5ea8b1-5ebd-4fe1-b430-c261233d1773 | Explore Vision 2027 | got workshop-80 | AI: Men are shown on a ladies-only item hosted by Dubai Ladies Art Club
+2026-12-18 | event | 7b3213dd-09ed-4842-b754-e0f244188a0d | Christmas & New Year Magic at Fujairah Mall (1 Jan) | got nye-50 | AI: Shows an adults' formal party, but the card is a family day with kids' activities at a mall.
+2026-12-18 | event | 84fba145-3477-427b-9a8a-f3f07f748191 | 2nd Al Buraimi Open Karate Championship | got sport-4 | AI: Shows a boxing or MMA ring, not a karate championship setting
+2026-12-18 | event | 887b449e-f379-4eb0-bfb2-c391b18bb564 | New Year Getaway at Carlton Downtown Hotel | got nye-40 | AI: Skyline looks like another city's harbour, not Dubai's Carlton Downtown Hotel.
+2026-12-18 | event | 89427333-4fdf-4bce-9f5f-ec6a65840841 | Caffeinection Brewtality Smackdown Season 3 | got festivals-3 | AI: Clearly night festival picture for a 13:00 daytime event
+2026-12-18 | event | 9c984e18-9810-4bf1-b213-be8ba95af98c | Winter Wonderblue Parades | got festivals-1 | AI: Shows a desert camp festival, not a waterfront Bluewaters street parade with performers
+2026-12-18 | event | a967eb11-59dc-4c6f-a874-97985f189b64 | Suhailah Lakes Free Sunrise Hike | got sport-3 | AI: Shows tennis at night, but the card is a morning sunrise hike at Hatta lakes.
+2026-12-18 | event | eb9cf753-32c1-44ca-8c6d-6dd1fe31c4cd | Christmas & New Year Magic at Fujairah Mall (25 Dec) | got nye-50 | AI: Shows an adult New Year gala with alcohol, not a family mall event for kids.
