@@ -1,0 +1,1357 @@
+{
+ "note": "18.12.2026: przegląd paczki danych apki (Bartosz: „jeszcze coś nie tak z jakością?”). Opisy bez zdań-notatek („the page…”, „listed as…”, „the post…”), ceny bez „.00” i z „AED” na początku, 2 duplikaty zdjęte (Winterland at Al Qana – karta bez opisu; Daniil Trifonov – karta z Platinumlist, zostaje karta organizatora).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6",
+   "expect": "Maktoum Challenge Sponsor",
+   "set": {
+    "description": "Race 1 of the Meydan racecard on 18 December 2026: a Group 1 purebred Arabian race over 1600m on dirt, with AED 500,000 in prize money."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce60d57f-533d-48e9-b4b5-ac58f99be789",
+   "expect": "Joke Hub at Canopy by Hil",
+   "set": {
+    "description": "A Joke Hub stand-up night at Canopy by Hilton in Al Seef. Shows tend to sell out, so booking ahead is advised."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0b99e1d-868c-4683-b3c5-869203763881",
+   "expect": "M.O.R.O.N.S - Dubai's Top",
+   "set": {
+    "description": "A stand-up show headlined by Dubai's top comedians under the M.O.R.O.N.S name, held at First Collection in Business Bay. Shows tend to sell out, so booking ahead is advised."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "expect": "Dubai Asian Meetup · Make",
+   "set": {
+    "description": "A recurring Asian social meetup for making friends in Dubai, hosted by Lounge Asia Europe."
+   }
+  },
+  {
+   "table": "events",
+   "id": "851d7cbc-aa0f-4e12-b457-aa09f3c8f0d4",
+   "expect": "Christmas Eve Family Fest",
+   "set": {
+    "description": "A family festive lunch at McCafferty's Wafi on Christmas Eve, with a festive meal for the whole family. Booking a table ahead is advised."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd2f539e-2f1c-49c0-8973-d75e14a5c6fa",
+   "expect": "Christmas Eve at McG's",
+   "set": {
+    "description": "A Christmas Eve evening at McG's Barsha, running from 7pm to 11:30pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f2e89bf9-1486-4f9b-b626-dacf05b6d602",
+   "expect": "Christmas Day Festive Lun",
+   "set": {
+    "description": "A festive Christmas Day lunch with a holiday menu and golf course views at 261 Restaurant. Reservations are required and spaces are limited."
+   }
+  },
+  {
+   "table": "events",
+   "id": "236f10a5-b15e-48f4-a826-0fc9de2adc97",
+   "expect": "Christmas Brunch at Islan",
+   "set": {
+    "description": "Christmas Day brunch at Islanders, DoubleTree by Hilton Marjan Island, from 1 PM to 4 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314",
+   "expect": "Dimanche au Port",
+   "set": {
+    "description": "A Sunday afternoon Chalet-style lunch at BDP Chalet with unlimited Swiss raclette and mulled wine, plus charcuterie, for a festive catch-up on the harbour."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc",
+   "expect": "PinkVenture New Year Edit",
+   "set": {
+    "description": "A ladies-only, beginner-friendly mountain hike of 5-6 km with a picnic in the wild, lasting about 5 hours. Women 18+ are invited to join solo or bring a friend; registration is through the organiser."
+   }
+  },
+  {
+   "table": "events",
+   "id": "30b872f6-7ddc-413d-967a-a0e2498ab57c",
+   "expect": "Fujairah Adventure Park K",
+   "set": {
+    "description": "A kids camp at Fujairah Adventure Park, running from 15:00 to 17:30."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d2e72fbe-02b0-44e5-bc80-4127d7e3f555",
+   "expect": "Le Porteur D'Histoire",
+   "set": {
+    "description": "An upcoming show at The Junction on Tuesday 5 January."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf3280db-68df-4aa5-9aae-d70d8b2f6c4f",
+   "expect": "Abu Dhabi Comedy Season: ",
+   "set": {
+    "description": "Kevin Bridges performs a live stand-up comedy show at Etihad Arena on Yas Island, Abu Dhabi, as part of the Abu Dhabi Comedy Season."
+   }
+  },
+  {
+   "table": "events",
+   "id": "54f601f2-5d92-4d6f-95f5-1bc3371469ec",
+   "expect": "Dubai Kitesurf Competitio",
+   "set": {
+    "description": "Heat 1 of the Dubai Kitesurf Competition, organised by Dubai International Marine Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "df208256-9d8c-4504-919c-126c41a6b390",
+   "expect": "UAE Modern Sailing Champi",
+   "set": {
+    "description": "Heat 2 of the UAE Modern Sailing Championship, organised by Dubai International Marine Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fb0e436-c677-4741-b1b3-6906ae4f8abb",
+   "expect": "Introduction To Climbing",
+   "set": {
+    "description": "An introductory climbing session at Al Tuwiyain, running from 08:00 to 17:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "86c192f2-e168-49db-87d1-90b035957d6b",
+   "expect": "Rahal Desert Crossing 202",
+   "set": {
+    "description": "The 7th edition of the Rahal Desert Crossing, a desert crossing event in the Western Region."
+   }
+  },
+  {
+   "table": "events",
+   "id": "08e69dab-7c2e-4245-a06d-c7f780457cc4",
+   "expect": "Family Movie Night: Ma vi",
+   "set": {
+    "description": "Alliance Française Abu Dhabi's family movie night: a French-language film with English subtitles."
+   }
+  },
+  {
+   "table": "events",
+   "id": "46c7a6e8-86d3-49e2-9d7c-fdbd62326e49",
+   "expect": "Ibrahim Maalouf, Hiba Taw",
+   "set": {
+    "description": "Concert by Ibrahim Maalouf, Hiba Tawaji and Oussama Rahbani at Al Majaz Amphitheatre in Sharjah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9a9855a3-f224-4b2c-bbe6-dc6e98fd1afc",
+   "expect": "Masfout Trail Run 2027",
+   "set": {
+    "description": "A trail run in Masfout, Ajman, with a new date for 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8157439-f47c-497d-b06e-26c382646e2a",
+   "expect": "Asia Intercontinental Mar",
+   "set": {
+    "description": "A marathon in Dubai, with an early bird discount for registration."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4624236a-2846-4ab1-b164-ff0caf0b90a2",
+   "expect": "Shred Your Ex",
+   "set": {
+    "description": "A Friday night of music and good vibes at Cooper's, billed as a fresh-start dance night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "509ba80e-a1c6-440b-a0d4-dd4b6d27948b",
+   "expect": "ENHYPEN World Tour 'Blood",
+   "set": {
+    "description": "ENHYPEN's 'Blood Saga' world tour stop in Abu Dhabi at Etihad Arena. Tickets go on sale on Saturday, 26 December 2026 at 10:00 a.m."
+   }
+  },
+  {
+   "table": "events",
+   "id": "236158db-f014-4ed1-badb-2c23f108f841",
+   "expect": "Rockstar Anirudh XV - 15 ",
+   "set": {
+    "description": "Anirudh Ravichander brings his 15-year music celebration to Etihad Arena, following two shows in Dubai. The night features hits from films such as Vikram, Jailer, Leo and Jawan, with guest vocalists Arijit Singh and Shilpa Rao."
+   }
+  },
+  {
+   "table": "events",
+   "id": "07a2b408-68c5-4343-9411-f0698c0a726d",
+   "expect": "Rock Skills Introduction",
+   "set": {
+    "description": "A rock skills introduction session at Al Tawyeen, running from 11:00 to 17:00."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ed026b40-ed90-446d-a7ea-066111d183aa",
+   "expect": "English Chamber Orchestra",
+   "set": {
+    "description": "The English Chamber Orchestra performs as part of the Abu Dhabi Festival 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d0233388-6bc4-464e-9d14-6157697a1e94",
+   "expect": "Dubai 7s Returns",
+   "set": {
+    "description": "The Emirates Dubai 7s rugby festival returns for three days of sport, music and entertainment at The Sevens Stadium."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c91d07af-b4d0-4880-9acc-e3e70794b26d",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "166700b4-ce4d-4a0f-9b57-f840e4190b13",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8cd3c748-0906-4cfe-a621-b8e48cc09e3c",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b29edd90-e8d7-4252-8dc7-3cd238c0eb8f",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b1f78ab-ba12-4952-bd35-eb1a9836a8d7",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1e7ca168-e6e0-48d4-aea2-56963bedb8d4",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8900252-33af-4829-b9fe-61daabb79aaa",
+   "expect": "Emmanuel Sonubi Live Stan",
+   "set": {
+    "description": "Stand-up comedy from Emmanuel Sonubi, a star of BBC's Live at the Apollo, on the January 2027 tour. Early bird tickets are on sale; over 21s only."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "89e7cc49-ef71-467b-a427-bde159bee99f",
+   "expect": "Steak and Grape",
+   "set": {
+    "details": "Porterhouse steak or 450-gram ribeye with two sides for two, with a wine upgrade option."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e6c0f5a-8a03-42be-ad38-854cc69c2c45",
+   "expect": "Winterland",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f44f548-dd18-4b0e-a1e8-129fff52c127",
+   "expect": "Daniil Trifonov at Abu Dhabi Festival",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724db54b-3537-4f81-8a5e-8a6c7746a08b",
+   "expect": "Signature Afternoon Tea a",
+   "set": {
+    "price_text": "AED 225"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2e03bc89-bc2d-40b9-aec0-f6d0cc9592e6",
+   "expect": "High Tea at Mosaico",
+   "set": {
+    "price_text": "AED 189"
+   }
+  },
+  {
+   "table": "events",
+   "id": "81ae6afd-03ab-4151-af9f-f4d53d59466a",
+   "expect": "Winter City & Disney+ Pre",
+   "set": {
+    "price_text": "AED 60"
+   }
+  },
+  {
+   "table": "events",
+   "id": "806fc5a4-941a-4118-b040-f9c955baf915",
+   "expect": "Marina Festive Market at ",
+   "set": {
+    "price_text": "AED 30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ad4f6b09-3597-4763-8e23-0ed46d227395",
+   "expect": "Breakfast with Santa",
+   "set": {
+    "price_text": "AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5e5af7b-3751-44c9-852a-e910420091c1",
+   "expect": "Elf Camp in Winter City",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c8ef64b-661c-41f9-85e2-a70686c5c3e6",
+   "expect": "Kintsugi: Jewellery Mindf",
+   "set": {
+    "price_text": "Price: AED 567 (All materials are included)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a836b261-cb19-4783-95ea-1dde24cd30bd",
+   "expect": "DP World ILT20 Qualifier ",
+   "set": {
+    "price_text": "AED 10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3d8a5d9-5135-430f-af15-d5eb5dac7e26",
+   "expect": "Teatro Nights Festival wi",
+   "set": {
+    "price_text": "AED 120"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5734344f-63cd-4f37-818d-69f77672dbf0",
+   "expect": "Exesanonymous Part 2: Chr",
+   "set": {
+    "price_text": "AED 80"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9623ac7c-b5d9-406b-93bd-329bb3e56937",
+   "expect": "Romeo & Juliet by Nujoom ",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c4b020c-88e1-4c41-a92e-304d10f5fdc2",
+   "expect": "Elf The Musical",
+   "set": {
+    "price_text": "AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "425a9fde-79de-48af-8b08-045c800fbef4",
+   "expect": "Ajman Duathlon 2026",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "966bb24e-9c93-4c6a-91ba-321a6b2b1d65",
+   "expect": "Breakfast with Santa",
+   "set": {
+    "price_text": "From AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8bf54c2b-d2af-416e-a4f2-a6cb9e90d88b",
+   "expect": "TEDx Al Falah Youth 2026",
+   "set": {
+    "price_text": "AED 70"
+   }
+  },
+  {
+   "table": "events",
+   "id": "01e0176f-00e6-4417-a3a8-3554973d8fc5",
+   "expect": "Brunch with Santa Claus a",
+   "set": {
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "38fd8408-2e55-49ed-ae94-9c93d5193c1c",
+   "expect": "Chai with Chandan at Emir",
+   "set": {
+    "price_text": "AED 99"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b3c86476-2b79-42ec-bdc5-c9c8f1a4f226",
+   "expect": "Desi Fusion - The Great I",
+   "set": {
+    "price_text": "AED 50"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb7b36de-6d79-49f1-92d5-3dc7dc49e2e0",
+   "expect": "Bohemia Presents: Avangar",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "065e3409-84a3-4dae-b60e-f122ea30ddd8",
+   "expect": "Al Laila Byerja'u",
+   "set": {
+    "price_text": "AED 179"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9eaa9360-3d8d-4a2d-b056-0045fc9dd31a",
+   "expect": "Laylat Kawkab Al Sharq – ",
+   "set": {
+    "price_text": "AED 242"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6d7c8de-6f95-4687-9ca3-431a54a8706f",
+   "expect": "Danish Sait Live - A Stan",
+   "set": {
+    "price_text": "AED 245"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a631a669-c6ce-4c0c-84c5-e4fa90600095",
+   "expect": "House Rules – Butch",
+   "set": {
+    "price_text": "From AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7674fc4c-52e7-4f23-9652-3aed762b15cd",
+   "expect": "Party at the Polo",
+   "set": {
+    "price_text": "AED 390"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7293e4c4-f38a-4f74-9d4a-f56bd98051f4",
+   "expect": "Wellrun 10km, 5km, 3km, 1",
+   "set": {
+    "price_text": "AED 100 (10km, 5km, 3km); AED 70 (1km)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a237fb4f-27f4-4b75-b6dd-4f973118c4aa",
+   "expect": "Poorangalude Pooram 2026",
+   "set": {
+    "price_text": "AED 40"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c96c7f54-3a84-4ee3-b263-ae72695b780f",
+   "expect": "World Ice Skating Day",
+   "set": {
+    "price_text": "AED 199"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "expect": "Proper Sunday Roast at TH",
+   "set": {
+    "price_text": "AED 108"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c097fec-dbe9-4ded-b6d5-710d58d5aabb",
+   "expect": "Disney's The Lion King Li",
+   "set": {
+    "price_text": "AED 80"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eba35a87-4959-4ced-b885-2cd53fe79b4e",
+   "expect": "DP World ILT20 Final",
+   "set": {
+    "price_text": "AED 15"
+   }
+  },
+  {
+   "table": "events",
+   "id": "92be6acb-e4c8-4607-b853-48133a3772d5",
+   "expect": "Al Jazira FC (UAE) vs Al ",
+   "set": {
+    "price_text": "AED 20"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c56fcbae-d3e6-411a-9ff6-e1167a96b7a7",
+   "expect": "Jake Paul vs. Cédric Doum",
+   "set": {
+    "price_text": "From AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3b59a557-6830-4219-b97f-e100ce067ad6",
+   "expect": "Christmas & New Year Fest",
+   "set": {
+    "price_text": "AED 350"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4bc229f-33e1-4913-a890-e4e09ab9554a",
+   "expect": "Italian Christmas Eve Din",
+   "set": {
+    "price_text": "From AED 249"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b574965-d286-4251-a151-2fb2d513a9d7",
+   "expect": "Panjabi Hit Squad Live in",
+   "set": {
+    "price_text": "AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "171e5c0f-1f8d-4f68-8e1f-c1aa0207c1c6",
+   "expect": "Christmas Brunch at AY Re",
+   "set": {
+    "price_text": "AED 265"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e6fd234-4107-4f1b-b6be-fb302f715366",
+   "expect": "LOST at Bohemia – Christm",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46b1f3e0-1db8-4b4d-889c-ca6581c759b5",
+   "expect": "Christmas Day Brunch at L",
+   "set": {
+    "price_text": "AED 190"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5f16798-be63-414b-a808-c402daede4d8",
+   "expect": "Kumar Sanu - Live in Conc",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2df8923f-7ff6-4685-94be-b869690f1bc3",
+   "expect": "Lamhayab Ft. Yassar Lemgh",
+   "set": {
+    "price_text": "AED 169"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b28e1c0-1ae0-4997-b144-1964d7f2ff67",
+   "expect": "Sounds by AKS: Bollywood ",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ab35343-f485-4dcf-a60c-abda8b2d1b0b",
+   "expect": "Haifa Wehbe & Adam in Abu",
+   "set": {
+    "price_text": "AED 295"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8171a5a7-a737-478d-a5cf-b6fbdc813287",
+   "expect": "Naughty or Nice Christmas",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "25afcc43-3ed8-47cd-b002-02ea29350cd1",
+   "expect": "Naughty Xmas in Dubai",
+   "set": {
+    "price_text": "AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "be15fa1c-f4eb-49d4-9667-e765dd7b39d5",
+   "expect": "New Year Miracles – Child",
+   "set": {
+    "price_text": "AED 160"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ee83a333-c7b5-46fc-8ecf-56b88637da1e",
+   "expect": "Boxing Day Christmas Brun",
+   "set": {
+    "price_text": "from AED 199 (Soft AED 199, House AED 299, Premium AED 399)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "990eb7c3-1265-4382-85bf-414c69e5f8bf",
+   "expect": "Rahat Fateh Ali Khan & Sh",
+   "set": {
+    "price_text": "AED 149"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce2f104e-d609-4aa4-af8e-aa96dd2d38b3",
+   "expect": "Black Coffee at Ushuaïa D",
+   "set": {
+    "price_text": "AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3cd8b2dd-fffe-4ec8-b9da-78e670da614e",
+   "expect": "Candlelight: The Best of ",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6bdf96e4-a15d-4867-ba46-e5b5b65cdd48",
+   "expect": "Sven Väth – House Rules",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d8a28cd6-ccf6-4c2d-a93f-b925b7c9f786",
+   "expect": "Ajman Half Marathon 2026",
+   "set": {
+    "price_text": "AED 60"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e475d11d-0f5a-4957-802f-f4120c82302f",
+   "expect": "Comedy Box Office By Shar",
+   "set": {
+    "price_text": "AED 175"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d46a2793-4416-4fae-ae64-1c91e32a2cd7",
+   "expect": "ABBA Reunion - A Christma",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a57918c2-5ffb-4d66-a598-93101c7a528e",
+   "expect": "Kvartetnik at Rashid Hall",
+   "set": {
+    "price_text": "AED 250"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0ddb1b3e-6beb-4358-b7ec-74842bb60704",
+   "expect": "Last Call ft. DJ Ganesh a",
+   "set": {
+    "price_text": "AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbc3ed68-a33d-43d9-9f1d-6087cf1f74a9",
+   "expect": "Indo Warehouse – New Year",
+   "set": {
+    "price_text": "AED 300"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6db6f464-4bac-4987-b85b-324335384edc",
+   "expect": "Sonny Fodera at Bohemia –",
+   "set": {
+    "price_text": "AED 250"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4247a4dc-1d98-495c-8f74-5af6fc4fe09d",
+   "expect": "The Star Ballerina Soirée",
+   "set": {
+    "price_text": "AED 2,000"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "expect": "New Year's Eve Italian Ga",
+   "set": {
+    "price_text": "AED 799"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6dad460f-926a-4df8-99fb-b24499e65dd1",
+   "expect": "Pawsa – New Year's Eve at",
+   "set": {
+    "price_text": "AED 300"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9daa24fd-4379-45f3-89d5-4762e20276fc",
+   "expect": "NYE 2027 at The Club",
+   "set": {
+    "price_text": "From AED 745"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a093b9bf-f430-478e-ac6e-996ecf477410",
+   "expect": "The Grand Finale Gala - N",
+   "set": {
+    "price_text": "AED 644"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6cc2108-6c5c-4a56-bba9-3b04dbb3682f",
+   "expect": "Naughty Noodles New Year'",
+   "set": {
+    "price_text": "AED 800"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1c6b74eb-e5ac-4154-8479-396bc4dde1a2",
+   "expect": "New Year's Eve Concert – ",
+   "set": {
+    "price_text": "AED 525"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59857ddb-7daf-465d-b064-27bba7f942a3",
+   "expect": "The Ultimate New Year's E",
+   "set": {
+    "price_text": "AED 990"
+   }
+  },
+  {
+   "table": "events",
+   "id": "73aed5eb-02e4-4294-a244-d7350a95b6c4",
+   "expect": "Orange After Dark New Yea",
+   "set": {
+    "price_text": "AED 990"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e8bf163-292d-4a91-b297-b691db830dfb",
+   "expect": "ToyRoom New Year's Eve at",
+   "set": {
+    "price_text": "AED 300"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4710c98-e951-4350-b0a9-aecd46ad2b35",
+   "expect": "Hussain Al Jassmi & Adam ",
+   "set": {
+    "price_text": "AED 423"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bda12d57-481c-4e9b-a537-17aaafc08dd2",
+   "expect": "New Year's Eve: Wael Kfou",
+   "set": {
+    "price_text": "AED 795"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc97ad19-4c9e-44df-a4af-6d274deeeeb9",
+   "expect": "New Year's Eve Yas Island",
+   "set": {
+    "price_text": "AED 945"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc886a8f-b793-42ec-b6f8-bf20b1cc8a1b",
+   "expect": "New Year's Eve with Valer",
+   "set": {
+    "price_text": "AED 8,500"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b1eadee-a377-4243-862e-8ff673087a38",
+   "expect": "Candlelight: Tribute to A",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "expect": "Candlelight: Tribute to M",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d51004c8-05ce-47e3-855a-1523ea3ee892",
+   "expect": "House Rules with WADE",
+   "set": {
+    "price_text": "From AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbf97943-bcc3-4bfb-a60f-5001df556e76",
+   "expect": "Muay Thai X Fight Night i",
+   "set": {
+    "price_text": "AED 55"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2ed5ea43-23d4-4036-8242-4c4bb24a22e2",
+   "expect": "Big Baby Tape in Dubai",
+   "set": {
+    "price_text": "AED 370"
+   }
+  },
+  {
+   "table": "events",
+   "id": "192cd92d-3146-4717-83ce-f1fe534b07c8",
+   "expect": "Leonid Agutin in Dubai",
+   "set": {
+    "price_text": "AED 800"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8515355-8bd6-4d5e-9035-8a8419aa0fc7",
+   "expect": "La Esmeralda – Russian St",
+   "set": {
+    "price_text": "AED 289"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f4435d19-0211-4efe-9f8f-fe7143c070a5",
+   "expect": "Snegurochka – The Snow Ma",
+   "set": {
+    "price_text": "AED 260"
+   }
+  },
+  {
+   "table": "events",
+   "id": "848c12c3-087e-4e1a-b3ef-a7b2d69b2094",
+   "expect": "Plus One – New Special by",
+   "set": {
+    "price_text": "AED 275"
+   }
+  },
+  {
+   "table": "events",
+   "id": "58c0d44e-9047-48bb-98dd-40619cebfdef",
+   "expect": "Varun Grover Live in Duba",
+   "set": {
+    "price_text": "AED 155"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ed5946b1-055f-4443-a791-4293c630d61c",
+   "expect": "Crowd Gigs – Interactive ",
+   "set": {
+    "price_text": "AED 275"
+   }
+  },
+  {
+   "table": "events",
+   "id": "56c582da-6cdc-4c7b-be1d-4032c15da8ae",
+   "expect": "The Middle East Car and B",
+   "set": {
+    "price_text": "AED 99"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6ae539d-569f-418a-8bb5-39cfe2ed10b6",
+   "expect": "This Room",
+   "set": {
+    "price_text": "AED 130"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a969e8e5-bf49-429d-bb11-dacb108a1751",
+   "expect": "Terra's Novice Beekeeping",
+   "set": {
+    "price_text": "AED 2,200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a8acce0f-e06b-445e-bb0b-4d93183730ae",
+   "expect": "The Culturist Film Club: ",
+   "set": {
+    "price_text": "AED 35"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "expect": "Community Run at The Ripe",
+   "set": {
+    "price_text": "AED 156"
+   }
+  },
+  {
+   "table": "events",
+   "id": "409ade71-aadc-4149-a00d-ffa69edbfbfc",
+   "expect": "Ghayal - A Stand-Up Comed",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724b2623-fedb-4a3c-806f-7dcc5ad5393e",
+   "expect": "Paul de Saint Sernin in D",
+   "set": {
+    "price_text": "AED 270"
+   }
+  },
+  {
+   "table": "events",
+   "id": "35a4dc41-87cc-4c5c-ad41-9725d5c111ee",
+   "expect": "Snegurochka – The Snow Ma",
+   "set": {
+    "price_text": "AED 239"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c52596a3-bc13-4bef-ace1-05be0995a73a",
+   "expect": "Mashina Vremeni Concert i",
+   "set": {
+    "price_text": "AED 800"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b678d60f-022a-4409-869f-8072cde136a0",
+   "expect": "The Laughter Factory – Ja",
+   "set": {
+    "price_text": "AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46c7a6e8-86d3-49e2-9d7c-fdbd62326e49",
+   "expect": "Ibrahim Maalouf, Hiba Taw",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "79b72393-60c4-4242-a5b5-d821c01906f5",
+   "expect": "ZIKR Ft Marham in Dubai",
+   "set": {
+    "price_text": "AED 149"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f3e2c8b-7203-46e9-ba95-a5e58682ffb5",
+   "expect": "The Laughter Factory – Ja",
+   "set": {
+    "price_text": "AED 140"
+   }
+  },
+  {
+   "table": "events",
+   "id": "579766e4-df8f-48bb-9948-cf5a51cb2651",
+   "expect": "My Grandson Benjamin: A C",
+   "set": {
+    "price_text": "AED 490"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0fd1b6da-812b-4fce-89e8-b77b66f33c50",
+   "expect": "Saadiyat Nights - Kadim A",
+   "set": {
+    "price_text": "AED 295"
+   }
+  },
+  {
+   "table": "events",
+   "id": "00f836b9-3e85-4e55-98e0-097a56932163",
+   "expect": "Biswa Kalyan Rath Live in",
+   "set": {
+    "price_text": "AED 135"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e8d9c87-a7b4-4106-ab29-d60b44807e08",
+   "expect": "IIFA Awards",
+   "set": {
+    "price_text": "AED 90"
+   }
+  },
+  {
+   "table": "events",
+   "id": "634e4454-eb80-4cd2-ad97-bc0ed6f2d322",
+   "expect": "Peril at the Glasshouse A",
+   "set": {
+    "price_text": "AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cea0abc1-c8ba-4d11-a4d9-eaf0937ad436",
+   "expect": "FamilyBeatz",
+   "set": {
+    "price_text": "AED 100"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cd2c5d72-2502-4cf5-bbbc-3518a8812aea",
+   "expect": "Ludovico Einaudi & UAE Na",
+   "set": {
+    "price_text": "AED 435"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f621caf-4f5b-46e6-9ad7-3c19e2a27b6a",
+   "expect": "Kasta Live at TODA in Dub",
+   "set": {
+    "price_text": "AED 450"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eeb048d3-154b-4b2a-aeb4-938c7821ca10",
+   "expect": "Cineolio's Cinenights: Sh",
+   "set": {
+    "price_text": "AED 35"
+   }
+  },
+  {
+   "table": "events",
+   "id": "42bda43a-45c7-4180-b5c7-f7555ad6ead3",
+   "expect": "Yuja Wang - Piano Recital",
+   "set": {
+    "price_text": "AED 300"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4f574119-9f01-4add-a9a2-d057d76607ef",
+   "expect": "Tahsin Hasoğlu in Dubai",
+   "set": {
+    "price_text": "AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2166356d-4faa-4582-8275-5a77eb4b6a70",
+   "expect": "Mohandis Al Thauq Al Aam",
+   "set": {
+    "price_text": "AED 250"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7c8a9cff-b6d2-4a29-9f68-b041e6fa513d",
+   "expect": "Candlelight: Tribute to Q",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e1e9406d-12cc-4791-9ec5-e0a40e4e664f",
+   "expect": "Kokan Mela Season 7 at Am",
+   "set": {
+    "price_text": "AED 90"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cfb15007-1222-440a-a5f7-35d5bc50fb4f",
+   "expect": "East End Dubs live at Boh",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "31ca643c-c010-460a-ac0d-63d2c7be6903",
+   "expect": "This is Michael",
+   "set": {
+    "price_text": "AED 215"
+   }
+  },
+  {
+   "table": "events",
+   "id": "444dc0b4-f6bf-405b-a2d6-28fba6e2bd8b",
+   "expect": "Sitar for Mental Health b",
+   "set": {
+    "price_text": "AED 175"
+   }
+  },
+  {
+   "table": "events",
+   "id": "93b0cd59-2694-447d-96e8-2a7329873402",
+   "expect": "Whitney Cummings at Etiha",
+   "set": {
+    "price_text": "AED 215"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c124639d-58c0-479a-9a85-90039998a655",
+   "expect": "Yeng Constantino - Biyahe",
+   "set": {
+    "price_text": "AED 369"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a6824de-44bc-4736-81ea-9ae436c952fc",
+   "expect": "Music On @ Pacha ICONS",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3822d197-30c4-42dd-ac9a-4ff4c3d659f5",
+   "expect": "Barrio Fiesta Dubai 2027",
+   "set": {
+    "price_text": "From AED 25"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b9cd9861-bac6-4718-a4da-18fa157d9a75",
+   "expect": "Standing Up Ft. Kunal Kam",
+   "set": {
+    "price_text": "AED 175"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4707b6ad-f5c8-4778-b8b2-215f564ba74b",
+   "expect": "Sapan Verma Live in Dubai",
+   "set": {
+    "price_text": "AED 90"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc2f1739-62cb-4816-9cd6-fe366e967968",
+   "expect": "Getting There - A Standup",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "291bd64c-1b9f-4ed0-a589-56f29920ce62",
+   "expect": "Aditya Gadhvi Live in Con",
+   "set": {
+    "price_text": "AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "63abdba8-f02b-4b81-8a20-a0b3e28b7b27",
+   "expect": "Candlelight: Coldplay vs.",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d08c7008-9392-4210-8b63-46570a338604",
+   "expect": "Taste of Dubai 2027",
+   "set": {
+    "price_text": "AED 65"
+   }
+  },
+  {
+   "table": "events",
+   "id": "70c73505-1f0b-436d-a86e-9bd0071e349f",
+   "expect": "Silly Papa Ft. Angad Rany",
+   "set": {
+    "price_text": "AED 90"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a054b132-f28d-48ac-a5a0-61bcf009cd0f",
+   "expect": "Dubai Investments Green R",
+   "set": {
+    "price_text": "AED 30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "29d1316b-4965-41dc-88a2-c0db41cb92bf",
+   "expect": "Young Maestro: Easter Fam",
+   "set": {
+    "price_text": "AED 280"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9770ab09-82e2-4f6c-aab5-aac748ed54eb",
+   "expect": "50 Years of Abdel Halim H",
+   "set": {
+    "price_text": "AED 200"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a32faf00-7d46-4693-9735-49fe505bfa51",
+   "expect": "The Lord of The Rings in ",
+   "set": {
+    "price_text": "AED 180"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b795b38b-63eb-4ea9-93d0-2a9726430c77",
+   "expect": "A1 And Music Travel Love",
+   "set": {
+    "price_text": "AED 195"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8dd10d8b-97e6-4a48-abc2-47611f7e8894",
+   "expect": "Members of The Vienna Phi",
+   "set": {
+    "price_text": "AED 250"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bb75f14c-1609-4fcd-87ff-cfe8ab2e3b57",
+   "expect": "The Way Back Home - Live ",
+   "set": {
+    "price_text": "AED 135"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7189767f-02b9-410b-82c4-57dfafedd41d",
+   "expect": "The Way Back Home – Live ",
+   "set": {
+    "price_text": "AED 135"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e099aae-3c77-4be7-bfc3-f4317522db1d",
+   "expect": "Richard Marx Live at Coca",
+   "set": {
+    "price_text": "AED 225"
+   }
+  }
+ ]
+}
