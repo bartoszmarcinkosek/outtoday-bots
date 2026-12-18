@@ -70,6 +70,8 @@ jobs:
           since = time.time() - last
           if since < GAP:
               wait = int(GAP - since) + 5
+              if wait > 18 * 60:
+                  print(f"CP|blokada jsDelivr jeszcze ok. {wait / 60:.0f} min – wracam przy następnym przebiegu"); sys.exit(0)
               print(f"CP|ostatnia prośba {since / 60:.0f} min temu – czekam {wait} s (limit jsDelivr)"); sys.stdout.flush()
               time.sleep(wait)
               subprocess.run(["git", "fetch", "-q", "origin", "data"]); subprocess.run(["git", "checkout", "-q", "FETCH_HEAD", "--", "snapshot.json"])
@@ -81,7 +83,10 @@ jobs:
           throttled = '"throttled": true' in res or '"throttled":true' in res
           print("CP|prośba o odświeżenie:", "ZABLOKOWANA (throttled) – ponowię za 10 min" if throttled else "przyjęta")
           if throttled:   # blokada też liczy się jako „dopiero co” – nie dobijać się częściej, bo jsDelivr wydłuża blokadę
-              os.makedirs(".purge_state", exist_ok=True); open(".purge_state/last", "w").write(str(time.time()))
+              import re as _re
+              m = _re.search(r'"throttlingReset":\s*(\d+)', res); reset = int(m.group(1)) if m else GAP
+              print(f"CP|blokada jsDelivr jeszcze {reset / 60:.0f} min – następna prośba dopiero po niej")
+              os.makedirs(".purge_state", exist_ok=True); open(".purge_state/last", "w").write(str(time.time() + max(0, reset - GAP) + 30))
               open(os.environ["GITHUB_OUTPUT"], "a").write("saved=1\n")
           if not throttled:
               os.makedirs(".purge_state", exist_ok=True); open(".purge_state/last", "w").write(str(time.time()))
