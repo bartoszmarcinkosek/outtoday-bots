@@ -5,7 +5,7 @@ Sprawdza: 1) zatwierdzona w bazie, 2) przechodzi bramkę kompletności apki (app
 z krótkim opisem / bez ceny jest ukryta; wydarzenie na dziś lub jutro nie czeka), 3) jest w paczce snapshot.json na CDN."""
 import datetime as dt, json, sys, urllib.request, urllib.parse
 U = "https://ibpuispeimyyqiailjfy.supabase.co/rest/v1/"; K = "sb_publishable_2SPY_zl7rAw7K5D1T2TzwQ_mxpzYrCS"
-CDN = "https://cdn.jsdelivr.net/gh/bartoszmarcinkosek/outtoday-bots@data/snapshot.json"
+CDN = "https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/data/snapshot.json"  # 18.12.2026: apka czyta najpierw GitHub raw, potem jsDelivr
 def get(url, headers=None):
     return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=headers or {}), timeout=40))
 now = dt.datetime.now(dt.timezone.utc)

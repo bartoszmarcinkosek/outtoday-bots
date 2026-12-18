@@ -150,17 +150,22 @@ function todayUae(): string {
   return new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10); // data w ZEA (UTC+4)
 }
 
-// 13.12.2026: dane z gotowego pliku na CDN (jsDelivr, gałąź „data” repozytorium) – bez kosztu transferu bazy.
-// Plik odświeża co godzinę i po każdej zmianie workflow „Snapshot”. Gdy plik jest niedostępny albo starszy niż 36 godz.,
-// apka czyta bazę jak dotąd (Supabase).
-export const SNAPSHOT_URL = 'https://cdn.jsdelivr.net/gh/bartoszmarcinkosek/outtoday-bots@data/snapshot.json';
+// 13.12.2026: dane z gotowego pliku (gałąź „data” repozytorium) – bez kosztu transferu bazy.
+// 18.12.2026: najpierw GitHub raw (pamięć podręczna 5 min, zawsze najnowszy plik), dopiero potem jsDelivr – jsDelivr
+// po wymuszonym odświeżeniu potrafił godzinami podawać starsze paczki (różne serwery różne wersje).
+// Gdy oba źródła zawiodą albo plik jest starszy niż 36 godz., apka czyta bazę jak dotąd (Supabase).
+export const SNAPSHOT_URLS = [
+  'https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/data/snapshot.json',
+  'https://cdn.jsdelivr.net/gh/bartoszmarcinkosek/outtoday-bots@data/snapshot.json',
+];
+export const SNAPSHOT_URL = SNAPSHOT_URLS[1];
 type Raw = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[] };
 
-async function fetchSnapshot(): Promise<Raw | null> {
+async function fetchSnapshotFrom(url: string): Promise<Raw | null> {
   try {
     const ctl = new AbortController();
     const t = setTimeout(() => ctl.abort(), 10000);
-    const res = await fetch(SNAPSHOT_URL, { signal: ctl.signal });
+    const res = await fetch(url, { signal: ctl.signal });
     clearTimeout(t);
     if (!res.ok) return null;
     const j = await res.json() as { v?: number; generatedAt?: string } & Partial<Raw>;
@@ -174,6 +179,14 @@ async function fetchSnapshot(): Promise<Raw | null> {
   } catch {
     return null;
   }
+}
+
+async function fetchSnapshot(): Promise<Raw | null> {
+  for (const url of SNAPSHOT_URLS) {
+    const r = await fetchSnapshotFrom(url);
+    if (r) return r;
+  }
+  return null;
 }
 
 // Surowe dane z bazy (bez bramki) – używa ich też skrypt tworzący plik (scripts/snapshot.ts).
