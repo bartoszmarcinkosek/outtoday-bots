@@ -1293,7 +1293,8 @@
     "https://emiratesracing.com/season-calendar/current-season"
    ],
    "trusted": true,
-   "note": "dodane 30.11.2026 (przebieg 2) – kalendarz wyścigów konnych w całym kraju (Meydan, Jebel Ali, Abu Dhabi, Sharjah, Al Ain); miasto wg toru"
+   "note": "dodane 30.11.2026 (przebieg 2) – kalendarz wyścigów konnych w całym kraju (Meydan, Jebel Ali, Abu Dhabi, Sharjah, Al Ain); miasto wg toru",
+   "hint": "Return at most ONE event per race day and racecourse, titled '<racecourse> Race Meeting' with the time of the first race as start time. NEVER return individual races (e.g. 'Race 7', 'Al Maktoum Mile Sponsored by ...') or trials as separate events. Skip Meydan race days (covered by the Dubai Racing Club source)."
   },
   {
    "id": "dubai_racing_club",

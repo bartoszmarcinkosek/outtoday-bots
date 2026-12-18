@@ -78,7 +78,7 @@ import re  # noqa: E402
 # 9.12.2026 (Bartosz „4 ok”): cotygodniowy brunch / ladies' night zapisany jako wydarzenie na miesiące pokazuje się w apce codziennie –
 # takie karty przenosimy do ofert (deals z dniem tygodnia). QF|WEEKLY = kandydat do przeniesienia.
 WEEKLY = re.compile(r"\bevery\s+(?:mon|tues|wednes|thurs|fri|satur|sun)day|\bweekly\b|\bbrunch\b|ladies'? ?(?:night|day)|happy hour|\bbusiness lunch", re.I)
-ev = db.get("events", {"select": "id,title,city,start_date,end_date,start_time,lat,lng,venue,description,created_at,days_of_week,source_name", "status": "eq.approved", "limit": "20000"})
+ev = db.get("events", {"select": "id,title,city,start_date,end_date,start_time,lat,lng,venue,description,created_at,days_of_week,source_name,official_url", "status": "eq.approved", "limit": "20000"})
 for e in ev:
     end = e.get("end_date") or e["start_date"]
     if end < T and e.get("end_date"):
@@ -105,6 +105,9 @@ try:
     import card_rules as _C
     for _a, _b in _C.dup_pairs([e for e in ev if (e.get("end_date") or e["start_date"]) >= T], os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "dup_ok.txt")):
         out("DUP", "events", _a, f"{_a['start_date']} {_a.get('venue')} – druga karta: {_b['id'][:8]} „{(_b.get('title') or '')[:40]}”. To samo? zostaw kartę organizatora, drugą odrzuć (fix_ids + expect). Różne? dopisz parę do audit/dup_ok.txt")
+    # 18.12.2026 (11:07): ten sam link i tytuł, inna data startu – jedna z kart ma złą datę (duplikat ze złą datą, 4. dzień z rzędu)
+    for _a, _b in _C.dup_date_pairs([e for e in ev if (e.get("end_date") or e["start_date"]) >= T], os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "dup_ok.txt")):
+        out("DUP", "events", _a, f"{_a['start_date']} – ten sam link i tytuł co karta {_b['id'][:8]} z datą {_b['start_date']}. Sprawdź datę na stronie i odrzuć kartę ze złą datą (fix_ids + expect). Dwa prawdziwe terminy? dopisz parę do audit/dup_ok.txt")
 except Exception as _e:
     print(f"QF|WARN|dup: {_e}")
 for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng,venue,details,created_at", "status": "eq.approved", "limit": "20000"}):

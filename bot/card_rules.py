@@ -8,6 +8,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
   17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
   18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
+  18.12 (11:07): race_part(title) – pojedyncza gonitwa; dup_date_pairs – ten sam link i tytuł, inna data.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
@@ -41,7 +42,12 @@ DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| o
 # NOTE_FLAG tylko zgłasza (QF|NOTE) – zdanie często niesie fakt (godzinę, datę sprzedaży), więc poprawia się je ręcznie, nie wycina.
 NOTE_FLAG = re.compile(r"\bthe (page|post|caption|listing|homepage) (invites|frames|notes|announces|bills|describes|promises)\b|\bper the (page|post|listing)\b"
                        r"|\b(is|are) listed (as|on|by|under|with)\b|\blisted (on|by) [\w' .-]{2,40}?(calendar|line-?up|bill|page|website)\b"
-                       r"|\bon the (page|homepage|listing)\b|\bcomment on the post\b|\bschedule not stated\b", re.I)
+                       r"|\bon the (page|homepage|listing)\b|\bcomment on the post\b|\bschedule not stated\b"
+                       # 18.12.2026 (11:07): opis, który tylko powtarza rodzaj, datę i miejsce („A workshop listed for 23 December 2026 at Al Shuwaiheen Studios.”)
+                       r"|^(an?|the) [\w' -]{3,40}? (listed |held |scheduled |taking place )?(for|on) (\w+day,? )?\d{1,2}(st|nd|rd|th)? "
+                       r"(january|february|march|april|may|june|july|august|september|october|november|december)( \d{4})?,? (at|in) (?:(?! with | featuring )[^.,]){3,45}\.\s*$"
+                       r"|^(an?|the) [\w' -]{3,40}? (at|in) [^.,]{3,45} on (\w+day,? )?\d{1,2}(st|nd|rd|th)? "
+                       r"(january|february|march|april|may|june|july|august|september|october|november|december)( \d{4})?\.\s*$", re.I)
 
 
 def norm_price(p):
@@ -99,6 +105,45 @@ def dup_pairs(events, ok_file=None):
     return res
 
 
+# 18.12.2026 (kontrola 11:07): „duplikat ze złą datą” wrócił 4. dzień (Le Porteur D'Histoire 5.01 obok 5–7.02 – ten sam link biletu).
+# Bramka łapie to tylko przy nowych kartach; ta reguła sprawdza co noc CAŁĄ bazę: ten sam link (bez parametrów) i ten sam tytuł,
+# a inna data startu. Tylko zgłoszenie (QF|DUP), pary różne → audit/dup_ok.txt.
+_SERIES_HOST = re.compile(r"meetup\.com|instagram\.com|facebook\.com", re.I)
+
+
+def _url_key(u):
+    u = (u or "").split("?")[0].split("#")[0].rstrip("/").lower()
+    u = re.sub(r"^https?://(www\.)?", "", u)
+    return u if u.count("/") >= 1 and not _SERIES_HOST.search(u) else ""
+
+
+def dup_date_pairs(events, ok_file=None):
+    """Pary (a, b): ten sam link do strony wydarzenia i ten sam tytuł, ale inna data startu (jedna z kart ma złą datę)."""
+    ok = set()
+    try:
+        for ln in open(ok_file, encoding="utf-8") if ok_file else ():
+            w = ln.split("#")[0].split()
+            if len(w) == 2:
+                ok.add(frozenset(w))
+    except OSError:
+        pass
+    by = {}
+    for e in events:
+        k = _url_key(e.get("official_url"))
+        t = re.sub(r"[^a-z0-9]", "", (e.get("title") or "").lower())
+        if k and len(t) >= 8:
+            by.setdefault((k, t), []).append(e)
+    res = []
+    for grp in by.values():
+        if not 2 <= len(grp) <= 3:      # 4+ kart z jednym linkiem i tytułem = seria terminów, nie pomyłka
+            continue
+        for i, a in enumerate(grp):
+            for b in grp[i + 1:]:
+                if a["start_date"] != b["start_date"] and frozenset((a["id"][:8], b["id"][:8])) not in ok:
+                    res.append((a, b))
+    return res
+
+
 def strip_clauses(text):
     """Opis bez dopisków-notatek na końcu zdania i bez urwanych końcówek albo None, gdy nic do usunięcia."""
     if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text)):
@@ -113,8 +158,20 @@ NOT_OUTING = re.compile(r"\b(take ?away|takeout|hampers?|yule log|b[ûu]che de n
                         r"|invitation holders|by invit(e|ation) only|invitation[- ]only)\b", re.I)
 
 
+# 18.12.2026 (kontrola 11:07): kalendarz wyścigów konnych dał 6 kart „… Sponsored by Emaar (Race 7)” – każda gonitwa jednego wieczoru
+# jako osobne wydarzenie (wcześniej 9.12 „Trial 1 - Thoroughbred (Maiden)”). Wyjściem jest cały dzień wyścigowy, nie jedna gonitwa.
+RACE_PART = re.compile(r"\(\s*race\s*\d{1,2}\s*\)\s*$|^\s*race\s*\d{1,2}\s*[-–:]|^\s*trial\s*\d{1,2}\s*[-–:]\s*(thoroughbred|purebred)", re.I)
+
+
+def race_part(title):
+    """Powód (tekst), gdy tytuł to pojedyncza gonitwa z programu dnia wyścigowego; inaczej None."""
+    return "pojedyncza gonitwa z programu dnia wyścigowego – kartą jest cały dzień wyścigów, nie jedna gonitwa" if RACE_PART.search(title or "") else None
+
+
 def not_outing(title):
-    """Powód (tekst), gdy tytuł karty to produkt / transmisja / tylko na zaproszenie; inaczej None."""
+    """Powód (tekst), gdy tytuł karty to produkt / transmisja / tylko na zaproszenie / pojedyncza gonitwa; inaczej None."""
+    if race_part(title):
+        return race_part(title) + " – sprawdzić i zdjąć"
     m = NOT_OUTING.search(title or "")
     return f"tytuł wygląda na produkt, transmisję albo wydarzenie na zaproszenie („{m.group(0)}”) – sprawdzić i zdjąć" if m else None
 

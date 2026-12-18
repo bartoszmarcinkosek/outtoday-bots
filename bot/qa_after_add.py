@@ -159,7 +159,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city, race_part  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -201,7 +201,7 @@ _out = out
 
 
 # 15.12.2026: powody, przy których karta na pewno nie wejdzie – nowa karta (bramka) od razu odrzucona zamiast czekać w kolejce.
-SURE_REJECT = re.compile(r"wyprzedane|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|minęło|już minął", re.I)
+SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|minęło|już minął", re.I)
 autorej = set()
 
 
@@ -477,6 +477,8 @@ for e in {x["id"]: x for x in events}.values():
     # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
     if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
+    if race_part(e["title"]):   # 18.12.2026: 6 kart „… (Race 7)” z jednego wieczoru na Meydan
+        out("FAIL", "event", e["id"], e["title"], race_part(e["title"]))
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
     # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,
