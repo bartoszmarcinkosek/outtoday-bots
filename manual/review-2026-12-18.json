@@ -1,0 +1,21 @@
+{
+ "note": "18.12 przegląd dzienny: samozatwierdzone – zdjęte: wizyta u Mikołaja w Trump Tower (Nowy Jork), promocja Cinnabon (produkt), ogólny wieczór kobiet z Meetup bez miejsca, prywatny klub książki Book Cellar (miejsce tylko dla członków); bieg Liwa Sign – opis wg strony ADSC (19.12, 16:30); Flipped Popup – miejsce Sahara Centre (Szardża); pisownia lokali FIVE LUXE JBR i Buffalo Wings & Rings ujednolicona; pinezka Marché de Noël = DRIFT Beach. Oczekujące oferty – ukryte przez kontrolę treści, bez zmian.",
+ "reject_event_ids": [
+  "2067cb32-aa3f-4693-bcfd-5036e763a03a",
+  "3b5c4840-9f3c-4441-8f63-2b576525225e",
+  "cef49386-94a9-4111-86f1-1597adb888a8",
+  "c7090a6d-310b-41ab-b80b-e8d58ac9d5b2"
+ ],
+ "update_event_ids": [
+  {"id": "6892079f-90f1-464d-a963-4cf936e9c855", "set": {"description": "A 1 km community running challenge by the Abu Dhabi Sports Council at the Liwa Sign in Al Dhafra, open to runners of all ages and fitness levels against a desert backdrop."}},
+  {"id": "c7aec276-42dc-4d4e-b626-88f188d7eed3", "set": {"venue": "Flipped Popup, Sahara Centre"}},
+  {"id": "58c0ff22-2013-45c6-b6db-7625a0960ca0", "set": {"venue": "Cielo, FIVE LUXE JBR"}},
+  {"id": "d1d2660c-01ee-4f41-a26e-21e788c1a541", "set": {"venue": "Tête-à-Tête, FIVE LUXE JBR"}}
+ ],
+ "update_deal_ids": [
+  {"id": "09567893-85e1-45e7-8952-7f7c41abdd09", "set": {"venue": "Buffalo Wings & Rings, Town Square"}}
+ ],
+ "fix_ids": [
+  {"table": "events", "id": "5755f4da-eb60-4a47-8f97-8bdb1a542a96", "set": {"lat": 25.099875, "lng": 55.154914}}
+ ]
+}

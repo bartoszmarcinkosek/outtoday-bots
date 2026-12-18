@@ -354,3 +354,14 @@ CAME_BACK f25e9c83-9402-4457-b851-e9277948e8e6  # 17.12: spotkanie w kawiarni z 
 DATE_MISMATCH 44776a8f-2e37-4bb1-a1d8-b1af8de2a11e  # 17.12: 25.12 ma osobną kartę
 DATE_MISMATCH f6c8a57a-61af-4f6d-a497-57d196737e40  # 17.12: 7-8.04 to dni przedpremierowe
 TIME_MISMATCH 9ff2db7e-e91b-46e4-aa8b-e518fa8275e4  # 17.12: 00:30-02:00 to afterparty, osobna karta
+CAME_BACK 44776a8f-2e37-4bb1-a1d8-b1af8de2a11e  # 18.12: odrzucona była gorszą kopią (tylko 18.12)
+CAME_BACK 99fffac3-d07b-4e2d-b290-cf7f8a61edd7  # 18.12: inne wydarzenie niż Edward Maya w Ilios
+CAME_BACK d1d2660c-01ee-4f41-a26e-21e788c1a541  # 18.12: inne wydarzenie niż Above Eleven
+DATE_MISMATCH 785afd20-282f-435f-aa1e-d72b1f2ab480  # 18.12: 7–8.04 to dni preview, targi 9–11.04
+PRICE_MISMATCH 16596394-70e6-49e1-be57-0eabae4b6769  # 18.12: 695 to wariant z napojami, opisany w tekście
+CITY_IN_NAME 0f69be57-b80b-4f38-affc-4e218ce5c331  # 18.12: wycieczka z Dubaju do Abu Zabi
+GEO_OTHER_EMIRATE 52c9c6b7-1eea-4e92-9d2d-cda09b98fa21  # 18.12: Mleiha to Szardża
+GEO_OTHER_EMIRATE fdbb6cb1-5c82-47c9-afcb-5c6be77ee0f1  # 18.12: Khor Fakkan to Szardża
+PRICE_SAYS_FREE 18608334-c16c-43aa-bcb1-8f2ef52400c8  # 18.12: standardowy tekst Meetup
+PRICE_SAYS_FREE dad42931-763b-4a6b-a352-94c280c5b912  # 18.12: standardowy tekst Meetup
+PRICE_SAYS_FREE f5df4dca-e4e7-40bb-aac6-9de283f98ae3  # 18.12: standardowy tekst Meetup
