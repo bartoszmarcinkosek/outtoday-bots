@@ -1,0 +1,34 @@
+{
+ "note": "19.12.2026 03:07: opisy 3 kart wstrzymanych przez bramkę (pusty opis) + druga karta tej samej jogi na Kite Beach zdjęta (obie były wstrzymane).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "497adefe-f91d-4742-82fd-0a1c265743d1",
+   "set": {
+    "description": "A three-hour introduction to 3D printing with Ahmed Mansour: the principles and history of additive manufacturing, guided demonstrations of the design process and how a digital model is prepared for printing. No previous experience is needed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c6dcd0c-3dd6-451f-ab49-ca7a7e93781f",
+   "set": {
+    "description": "A weekly salsa class for improvers at Cobra Fitness Al Raha, working on partner-work combinations, musicality and body movement. Booking is required."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fff70059-21e3-445d-be01-9de6b7d56732",
+   "set": {
+    "description": "A weekly ladies-only heels dance class that also brings in floor and chair work, held at the Universal Dance & Music Arts studio. The first session is free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce1697eb-e6c9-40ef-b361-0293ea3f101d",
+   "expect": "Kundalini",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

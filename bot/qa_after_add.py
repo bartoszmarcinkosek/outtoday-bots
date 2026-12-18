@@ -207,7 +207,9 @@ for x in events:
     if _ctry and _ctry.lower() not in ("ae", "are", "united arab emirates", "uae"):
         MEETUP_ABROAD.add(x["id"])
         print(f"QA|MEETUP|{x['id']}|adres poza ZEA: {_loc}, {_ctry} – {(x.get('title') or '')[:60]}")
-    elif _loc and _MEETUP_CITY.get(_loc.lower()) and _MEETUP_CITY[_loc.lower()] != x.get("city"):
+    elif (_loc and _MEETUP_CITY.get(_loc.lower()) and _MEETUP_CITY[_loc.lower()] != x.get("city")
+          # wydarzenie bez adresu dostaje na stronie miasto grupy – wycieczka „… in Fujairah” grupy z Dubaju zostaje przy mieście z tytułu/miejsca
+          and (x.get("city") or "").lower() not in f"{x.get('title') or ''} {x.get('venue') or ''}".lower()):
         _nc = _MEETUP_CITY[_loc.lower()]
         db.update("events", {"id": x["id"]}, {"city": _nc})
         print(f"QA|AUTOFIX|{x['id']}|miasto wg adresu na stronie Meetup: {x.get('city')} → {_nc}: {(x.get('title') or '')[:60]}")
