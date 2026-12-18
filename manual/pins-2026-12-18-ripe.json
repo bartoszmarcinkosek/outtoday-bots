@@ -1,0 +1,14 @@
+{
+ "note": "18.12.2026: karta biegu 14.03.2027 została bez pinezki po zdjęciu duplikatu – pinezka The Ripe Market (ta sama co w kartach 10.01 i 14.02 oraz w miejscu Ripe Market).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "da1146ae-1bee-4928-9d98-6094151000b2",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  }
+ ]
+}

@@ -1,2 +1,2 @@
-nhm-whatson | https://www.nhmad.ae/en/whats-on
-nhm-camp | https://www.nhmad.ae/en/event/natures-hidden-wonders-winter-camp
+ripe-65b48f61 | https://www.premieronline.com/event/community_run_the_ripe_market_run_4_202627_8796
+ripe-e220e502 | https://www.premieronline.com/event/community_run_the_ripe_market_run_4_202627_8796
