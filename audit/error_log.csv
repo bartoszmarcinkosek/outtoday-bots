@@ -89,3 +89,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 18.12.2026;karta z datami spoza strony organizatora (druga seria);Etihad Arena;42642e51;karta zdjęta;brak – pojedynczy przypadek
 18.12.2026;karta zbiorcza trasy obok kart poszczególnych występów;Platinumlist / Instagram;b678d60f, ed107c5a, 3f3e2c8b;3 karty zdjęte, link biletów na kartach występów;do rozważenia: nocne zgłaszanie kart z tym samym linkiem biletów i nakładającymi się datami
 18.12.2026;link do strony innego lokalu;McGettigan's (bot hoteli);006458f2;link i cena poprawione z Platinumlist, karta przywrócona;brak – pojedynczy przypadek
+19.12.2026;zdjęcie nie oddaje rodzaju tańca (salsa/latino z ogólną parą dance-1);photos.ts (reguła dance);676a0583, 96ca965a, 1773775e, 1b4b719d;zdjęcia salsy z Unsplash (salsa_ladies-1/-2);photos.ts: reguła salsa/bachata/kizomba/latino → salsa_ladies, wygrywa z „classes”
