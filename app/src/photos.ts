@@ -546,6 +546,8 @@ const RULES: [RegExp, string][] = [
   [/\b(ladies|women'?s?|girls)\b.*\b(football|soccer|cycling|cycle|cricket|basketball|volleyball|padel|tennis|run|running|boxing|swim)|\b(football|soccer|cycling|cricket|basketball|volleyball|padel|boxing)\b.*\b(ladies|women'?s?)\b/i, 'sport_ladies'],
   // też „Twerk Ladies”, „Afrobeats Dance Class (Ladies)” – para z mężczyzną na zdjęciu to błąd (kontrola 28.11)
   [/^(?![\s\S]*ladies'? ?night)[\s\S]*(\b(ladies|women)('?s)?\b[\s\S]*\b(dance|dancing|heels|zumba|salsa|belly|twerk|afrobeats)\b|\b(dance|dancing|heels|zumba|salsa|belly|twerk|afrobeats)\b[\s\S]*\b(ladies|women)('?s)?\b)/i, 'dance_ladies'],
+  // 19.12.2026 (Bartosz: „tańce z dr James nie wyglądają jak Latino”): salsa/bachata/latino → prawdziwe zdjęcie salsy (Unsplash), nie ogólna para z dance-1
+  [/\b(salsa|bachata|kizomba|merengue|cumbia|latin[oa]?)\b[\s\S]*\b(night|moves|dance|dancing|party|social|class|saturdays?|fridays?|thursdays?)\b|\b(salsa|bachata|kizomba)\b/i, 'salsa_ladies'],
   [/\bdance\b|dancing|\bdancers?\b|breakdanc|hip[- ]?hop (dance|crew|theat)|salsa|bachata|kizomba|tango|heels|twerk|afrobeats dance|hip ?hop class|zumba|belly ?dance|riverdance/i, 'dance'],
   [/aqua ?fit|aqua ?aerobic|aqua ?zumba|water aerobic|aqua ?gym/i, 'aquafit'],
   // namorzyny, mokradła, rezerwaty przyrody: własne zdjęcie (albo ikonka), nigdy miejski park z fontanną
