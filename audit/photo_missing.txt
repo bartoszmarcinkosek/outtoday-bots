@@ -1,7 +1,5 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-19 03:15 Dubaj – nadpisywane po każdym przebiegu
-PA|event|20be09ae-9e13-4d5d-9614-74107380e0f9|Abu Dhabi|sport|-|Waterside Bungee|Yas Bay Waterfront
+# Karty bez zdjęcia (ikonka), stan 2026-12-19 03:42 Dubaj – nadpisywane po każdym przebiegu
 PA|event|7674fc4c-52e7-4f23-9652-3aed762b15cd|Dubai|nightlife|-|Party at the Polo|Al Habtoor Polo Resort, Polo Terrace, Wadi Al Safa 5
-PA|event|84fba145-3477-427b-9a8a-f3f07f748191|Fujairah|sport|-|2nd Al Buraimi Open Karate Championship|Al Buraimi Sports Complex, Fujairah Martial Arts Club
 PA|event|89427333-4fdf-4bce-9f5f-ec6a65840841|Al Ain|festivals|-|Caffeinection Brewtality Smackdown Season 3|Al Barza
 PA|event|9d9c06d1-b616-44d6-bffc-7e070199c377|Dubai|classes|-|Perfume Workshop: Scent & Sparkle|XVA Art Hotel
-PA|event|a967eb11-59dc-4c6f-a874-97985f189b64|Sharjah|sport|-|Suhailah Lakes Free Sunrise Hike|Suhailah Lakes, Hatta
+PA|event|a967eb11-59dc-4c6f-a874-97985f189b64|Dubai|sport|-|Suhailah Lakes Free Sunrise Hike|Suhailah Lakes, Hatta
