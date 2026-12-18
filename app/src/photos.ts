@@ -1828,7 +1828,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['640940d0-c6fd-43f9-bf2c-5e694c523d6c', ['nightlife-3']],  // tester 18.12: wieczór z DJ-em nad plażą, nie pierniki
   ['f4c1720e-0181-49e3-8a82-f755c1009dad', ['rooftop_happy_hour-60']],  // tester 18.12: 16:00–19:00 na dachu: zachód, nie noc
   ['c7d50768-8ab4-49a1-99e1-12167b6b115c', ['walking_tour-1']],  // tester 18.12: rzeźby plenerowe, nie galeria w hali
-  ['676a0583-cbfc-4538-88ef-0de00bbb7bf9', ['dance-1']],  // Ladies Night: Cool Latin Moves (Réunion, Sofitel RAK) – Bartosz 17.12: to tańce latino, nie koktajle
+  ['676a0583-cbfc-4538-88ef-0de00bbb7bf9', ['salsa_ladies-1']],  // Ladies Night: Cool Latin Moves (Réunion, Sofitel RAK) – Bartosz 19.12: dance-1 nie wygląda na latino → salsa z Unsplash (para w figurze, czerwona spódnica)
   ['87a270bc-aed3-4f95-91dc-fa65e41f809d', ['flowerfarm-1']],  // The Second Winter Farmers' Gathering (RAK) – ogród z grządkami zamiast gry planszowej
   ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-4']],  // NYE Welcome Dinner, Links Restaurant (RAK) – fajerwerki bez panoramy wieżowców
   ['4abf83b0-95e5-48c0-a190-ba0c1afbedc8', ['brunch-11']],  // Starlight Brunch (CÉ LA VI Dubai) – wieczorny brunch z widokiem na Downtown, nie dzienne śniadanie (kontrola 17.12)
