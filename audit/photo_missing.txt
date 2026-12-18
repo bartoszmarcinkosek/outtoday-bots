@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-18 10:48 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-18 10:51 Dubaj – nadpisywane po każdym przebiegu
 PA|event|0afdb3e1-8160-4215-a6ab-bf500037d16e|Dubai|sport|-|Al Maktoum Mile Sponsored by Emaar (Race 7)|Meydan
 PA|event|43ca00f5-292d-4375-af31-9438e6f6e15f|Dubai|sport|-|Al Rashidiya Sponsored by Emaar (Race 6)|Meydan
 PA|event|8a6ce92f-50ea-4543-858f-7aa7240044ec|Dubai|sport|-|The Entisar Sponsored by Emaar (Race 5)|Meydan
