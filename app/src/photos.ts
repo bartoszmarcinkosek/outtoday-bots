@@ -1793,6 +1793,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['1773775e-22f4-4a2c-81ab-c2bb8cd9fca6', ['salsa_ladies-1']],  // Thursday Free Salsa and Bachata Classes – 19.12: para w figurze salsy (Unsplash) zamiast dance-1
   ['0b6d2cb7-a33c-44fe-8217-2574b9125884', ['workshop-81']],  // tester A 19.12: Look Closely and Click! (warsztat fotografii, Sharjah) – piknik z latawcem
   ['29a685b1-2bf3-4b6a-979a-da1e515df689', ['workshop-81']],  // tester A 19.12: Jingle Bucket Hats (warsztat, The Yard Alserkal) – rodzina z latawcem
   ['ce410dbf-90ce-4efb-943e-415a4deb3eba', ['workshop-81']],  // tester A 19.12: Merry & Bright Tote Bags (warsztat, The Yard) – spacer nad morzem
@@ -2360,7 +2361,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['66b82941-e9c1-480c-adab-a243b3956a18', ['happy_hour-8']],  // Overlook Wine & Charcuterie – wino i deska (30.11 – karty z ikonką)
   ['71379c75-6733-4b18-887b-2d33435b9c8b', ['lunch-6']],  // Greek Tuesdays – śródziemnomorski stół nad morzem (30.11 – karty z ikonką)
   ['72d18785-2276-41b8-acc4-b857a941e6dc', ['cooking-1']],  // Pasta Masterclass – lepienie makaronu (30.11 – karty z ikonką)
-  ['96ca965a-d0fd-446b-8bdb-e2488c61363d', ['dance-1']],  // Salsa Social – para tańczy salsę (30.11 – karty z ikonką)
+  ['96ca965a-d0fd-446b-8bdb-e2488c61363d', ['salsa_ladies-2']],  // Salsa Social – 19.12: prawdziwe zdjęcie wieczoru salsy (Unsplash) zamiast ogólnej pary dance-1
   ['972d4364-1e7a-477f-bdd7-75d3587aebe2', ['dinner-3']],  // Dine & Drink Ajman Beach Hotel – kolacja nad plażą (30.11 – karty z ikonką)
   ['affd0f8e-28a0-4a78-b5e9-ee097d9aafbd', ['happy_hour-2']],  // Sundown Splash Al Maya – drinki na plaży (30.11 – karty z ikonką)
   ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['happy_hour-5']],  // Moules Frites Belgian Beer Cafe – pub z piwem (30.11 – karty z ikonką)
