@@ -1,0 +1,462 @@
+{
+ "note": "19.12.2026 03:07 kontrola treści (części A, B, D): poprawki sprawdzone na stronach organizatorów; zdjęte duplikaty, karty z postu-zestawienia, wyprzedane, poza ZEA.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "5c5ea8b1-5ebd-4fe1-b430-c261233d1773",
+   "set": {
+    "city": "Dubai",
+    "venue": "Khadak Restaurant, Al Wasl Road"
+   },
+   "expect": "Explore Vision"
+  },
+  {
+   "table": "events",
+   "id": "62df8372-2be1-47ec-b88b-a03a5807028d",
+   "set": {
+    "city": "Dubai",
+    "venue": "Zabeel Park, Gate 1"
+   },
+   "expect": "Speed Interval"
+  },
+  {
+   "table": "events",
+   "id": "85557978-efff-4a3a-88ac-9755a1d527c0",
+   "set": {
+    "city": "Dubai",
+    "venue": "Ginori Terrace, The St. Regis Downtown Dubai"
+   },
+   "expect": "Skills of the Future"
+  },
+  {
+   "table": "events",
+   "id": "f5df4dca-e4e7-40bb-aac6-9de283f98ae3",
+   "set": {
+    "city": "Dubai",
+    "venue": "House of Pianos (Steinway & Sons), Al Quoz"
+   },
+   "expect": "Violin Sonatas"
+  },
+  {
+   "table": "events",
+   "id": "a967eb11-59dc-4c6f-a874-97985f189b64",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "Suhailah"
+  },
+  {
+   "table": "events",
+   "id": "e7f4dc98-7525-43ee-a9fc-5b50ff4bbd2b",
+   "set": {
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "description": "An Arabic-language play staged twice on the day, with an afternoon and an evening performance."
+   }
+  },
+  {
+   "table": "events",
+   "id": "966bb24e-9c93-4c6a-91ba-321a6b2b1d65",
+   "set": {
+    "price_text": "Kids AED 149"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5755f4da-eb60-4a47-8f97-8bdb1a542a96",
+   "set": {
+    "price_text": "Soft package AED 495, house package AED 595, premium package AED 695 per person",
+    "description": "A French-style Christmas market on the beach: guests wander between festive food and drink stations with unlimited servings, including hot chocolate and mulled wine, and browse a Christmas decoration stand."
+   }
+  },
+  {
+   "table": "events",
+   "id": "223c3602-9b47-4448-af68-10d79ffe8049",
+   "set": {
+    "venue": "Various venues in Sharjah, Khor Fakkan and Kalba"
+   },
+   "expect": "Sharjah Arabic Poetry"
+  },
+  {
+   "table": "events",
+   "id": "d7429683-e826-4746-8b3f-4b936fca0d55",
+   "set": {
+    "description": "Ajman's annual Arabian horse show, part of the Emirates Arabian Horse Society's 2026–2027 season: three days of halter classes in which purebred Arabian horses are judged on beauty and movement."
+   }
+  },
+  {
+   "table": "events",
+   "id": "09bfc6b6-90ce-4512-b45c-009eaee649b6",
+   "set": {
+    "venue": "Al Tawyeen"
+   },
+   "expect": "Hiking Skills"
+  },
+  {
+   "table": "events",
+   "id": "bdd8b29f-5f88-458f-8751-9502aa48879b",
+   "set": {
+    "venue": "Reel Cinemas, The Dubai Mall"
+   },
+   "expect": "Avengers"
+  },
+  {
+   "table": "events",
+   "id": "e97a5122-1076-49dd-b03c-af1438c36482",
+   "set": {
+    "price_text": "AED 200 per day",
+    "description": "A winter camp for children with Santa Mish Mish adventures, a rope course, climbing wall, soft play, elf training, arts and crafts and team games. Snacks and lunch are included."
+   }
+  },
+  {
+   "table": "events",
+   "id": "52d491a2-d9b4-4df9-9c6e-5574d6591a96",
+   "set": {
+    "official_url": "https://auraskypool.com/experiences/",
+    "end_time": "01:00:00",
+    "price_text": "From AED 3,500 per person"
+   }
+  },
+  {
+   "table": "events",
+   "id": "62dd65a3-0924-4c0f-bafa-ab10df0dddaf",
+   "set": {
+    "title": "Cyber Run & Ride (2nd edition)",
+    "description": "The second Cyber Run & Ride, organised by Abu Dhabi Sports Council with the UAE Cyber Security Council, pairs sport with cybersecurity awareness: running races from 2.5 km to a half marathon, a children's fun run and cycling rides for adults and children."
+   },
+   "expect": "Cyber Run"
+  },
+  {
+   "table": "events",
+   "id": "39c9a8c6-8e18-4326-8c30-ef538a2f614d",
+   "set": {
+    "description": "A community swimming competition organised by Abu Dhabi Sports Council, with age categories from 4 years to masters and People of Determination and distances of 200 m, 750 m, 1,500 m and 3,000 m."
+   }
+  },
+  {
+   "table": "events",
+   "id": "199b4dd3-3132-4528-8cf0-8a64cf547a25",
+   "set": {
+    "description": "A 50-minute mat Pilates class on the beach followed by Bohemia's brunch with bottomless drinks and sharing-style Nikkei dishes. For guests aged 21 and over."
+   }
+  },
+  {
+   "table": "events",
+   "id": "236de18d-2811-4df5-acf6-6b0563cfefa0",
+   "set": {
+    "description": "Gautham Govindan brings his new stand-up show to Dubai for the first time: an hour of comedy, callbacks and unpredictable moments."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9e44c0aa-8f70-417d-8512-50fde553a31e",
+   "set": {
+    "description": "An evening at Mega Mall hosted by Radio Mirchi 102.4 FM's RJs Zohra and Sheetal, with big games, challenges and prizes for visitors."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7674fc4c-52e7-4f23-9652-3aed762b15cd",
+   "set": {
+    "end_date": "2026-12-19",
+    "end_time": "17:30:00",
+    "description": "A Saturday afternoon polo party on the Polo Terrace at Al Habtoor Polo Resort: the Festive League Final played live, with a DJ, food and drinks. Brunch packages come with or without alcohol."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "set": {
+    "start_time": "17:00:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4e3ae814-dc7d-4f88-b3fe-6b730eba736f",
+   "set": {
+    "venue": "Khalid Lagoon"
+   },
+   "expect": "F1H2O"
+  },
+  {
+   "table": "events",
+   "id": "1ff396fa-4335-4444-bb65-75293d6c01f6",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Atlas"
+  },
+  {
+   "table": "events",
+   "id": "17ee5f04-d7d8-492e-9139-fce46e09281a",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Jake Paul"
+  },
+  {
+   "table": "events",
+   "id": "61f1d00f-3eb1-4347-bbe1-b2faeb708458",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "DJ Night"
+  },
+  {
+   "table": "events",
+   "id": "36f8f8f1-2311-454f-9870-af05dee7e369",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Dhafer"
+  },
+  {
+   "table": "events",
+   "id": "9624622a-a67e-4967-8eaa-99c815843cee",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "90s Show"
+  },
+  {
+   "table": "events",
+   "id": "20be09ae-9e13-4d5d-9614-74107380e0f9",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Bungee"
+  },
+  {
+   "table": "events",
+   "id": "218063e3-900e-4510-9f76-7acc72d3c10d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Paws"
+  },
+  {
+   "table": "events",
+   "id": "3e0d21ad-7f8a-462b-b044-b6893093f5bb",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Gogo"
+  },
+  {
+   "table": "events",
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "YE Live"
+  },
+  {
+   "table": "events",
+   "id": "84fba145-3477-427b-9a8a-f3f07f748191",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Karate"
+  },
+  {
+   "table": "events",
+   "id": "7bd64e50-8c54-4862-a053-15bb42d30912",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Scent & Sparkle"
+  },
+  {
+   "table": "events",
+   "id": "8b9cffe4-855f-441e-a65e-656344f9579d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Perfume Creators"
+  },
+  {
+   "table": "events",
+   "id": "269c10a8-8b30-4be9-9d3b-07af972b62cf",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Cyber Run"
+  },
+  {
+   "table": "events",
+   "id": "fea2adf5-cee2-49d9-88a9-070eecef0a7d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Steinway"
+  },
+  {
+   "table": "events",
+   "id": "c11ead7e-cdae-487f-9925-117d038f1c6d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Winter Garden"
+  },
+  {
+   "table": "events",
+   "id": "78673eda-543e-4ffe-986f-43886a1d6fcf",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Luxury VIP Sale"
+  },
+  {
+   "table": "events",
+   "id": "8f13461f-6090-47be-a6ca-9bc3ac5627fc",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Bessan"
+  },
+  {
+   "table": "places",
+   "id": "04e99c0b-3477-47f3-bd64-c5dfd02f20e8",
+   "set": {
+    "hours_text": "Daily 10:00–24:00 (last admission 23:00)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "9ad761a4-69c1-4efb-91ec-dc95fa98a4e1",
+   "set": {
+    "name": "Game Over Escape Rooms"
+   },
+   "expect": "GAME OVER"
+  },
+  {
+   "table": "places",
+   "id": "396aeff5-fc2a-4125-b620-ed816f91e59c",
+   "set": {
+    "official_url": "https://www.braingame.ae/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f69683b4-8321-432a-a7b3-df56d8312f23",
+   "set": {
+    "official_url": "https://www.sharjahart.org/en/visit/our-venues"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a03700d2-733e-4782-9af2-7127b3b1ab93",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Modern Dubai"
+  },
+  {
+   "table": "deals",
+   "id": "874fc1ea-5386-4d38-b5e7-d95b350bb608",
+   "set": {
+    "price_text": "AED 200 per person, including AED 100 to spend on food and drinks"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c764cb19-a9e2-478b-a37c-87bc92e3f09c",
+   "set": {
+    "official_url": "https://www.saadiyatbeachclub.ae/memberships-day-passes"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e44ba2f3-88a7-4590-b3ce-fd2d7bde8195",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "54c4f745-44ce-4f14-80e0-e4ec1c36836b",
+  "9a713394-b3f1-44aa-b6c1-1ab66e8df3fc"
+ ],
+ "verified_event_ids": [
+  {
+   "id": "9225d7b6-dea3-47e4-9401-2ec248589d57",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "1b60de1f-6547-4a64-af40-d9934fe593e6",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "0358e0f6-6728-4d81-a85d-ddd2833d4703",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "64438162-1ec9-4ff9-b20e-a5be911a35bc",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "e97e5546-47e4-4f24-8d40-38502045cd09",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "1a71a733-903e-4e89-ab13-db6a949ad379",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "966bb24e-9c93-4c6a-91ba-321a6b2b1d65",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "e7f4dc98-7525-43ee-a9fc-5b50ff4bbd2b",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "5755f4da-eb60-4a47-8f97-8bdb1a542a96",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "39c9a8c6-8e18-4326-8c30-ef538a2f614d",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "236de18d-2811-4df5-acf6-6b0563cfefa0",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "62dd65a3-0924-4c0f-bafa-ab10df0dddaf",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "9daa24fd-4379-45f3-89d5-4762e20276fc",
+   "date": "2026-12-19"
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "813684b8-fafc-4dbb-bf9c-fd075ee7568b",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "f9f796b5-9aac-409f-8b33-8a51ad8f02d8",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "db744180-ce5a-406d-843a-315434e994d7",
+   "date": "2026-12-19"
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "04e99c0b-3477-47f3-bd64-c5dfd02f20e8",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "396aeff5-fc2a-4125-b620-ed816f91e59c",
+   "date": "2026-12-19"
+  }
+ ]
+}

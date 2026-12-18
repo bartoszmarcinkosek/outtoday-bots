@@ -494,3 +494,32 @@
 2026-12-18 | ade936e6-1d20-4970-b9e8-8f25ecb58bd2 | pin none
 2026-12-18 | c1af6de3-5879-477c-95a0-1442bf6b0628 | pin none
 2026-12-18 | be77828d-5977-489f-b5c6-7b129d35e110 | pin none
+2026-12-19 | 4e3ae814-dc7d-4f88-b3fe-6b730eba736f | pin set (PIN_FAR: pinezka była w Khor Fakkan – poprawiona na Khalid Lagoon)
+2026-12-19 | 7674fc4c-52e7-4f23-9652-3aed762b15cd | pin ok (PIN_FAR: granica dzielnic, Al Habtoor Polo Resort)
+2026-12-19 | 165e26c6-60d9-4bc9-b027-3c67fe1b6483 | pin none (PIN_FAR: wycieczka w dwóch miejscach – rejs z Mariny + Dubai Frame)
+2026-12-19 | 62df8372-2be1-47ec-b88b-a03a5807028d | pin set
+2026-12-19 | 70f78d90-4bb5-4155-9a84-43dccb1a6ffd | pin set
+2026-12-19 | ea90f8d8-86b3-4987-9642-3acb1aad4090 | pin set
+2026-12-19 | 081991d1-3ff8-408b-927e-aea233e45dc0 | pin set
+2026-12-19 | 89427333-4fdf-4bce-9f5f-ec6a65840841 | pin set
+2026-12-19 | 85557978-efff-4a3a-88ac-9755a1d527c0 | pin set
+2026-12-19 | 82e1126d-b48b-457c-abe2-719028131c41 | pin set
+2026-12-19 | 041370a1-1774-4896-a109-f6487b7aea85 | pin none
+2026-12-19 | 0756df4c-f1bf-4c92-9b70-5928c060dd5a | pin none
+2026-12-19 | 59301371-d875-4b52-8b29-6aea0efd20a7 | pin none
+2026-12-19 | 60c04ad1-6618-44bf-bc06-d60d1b7ac467 | pin none
+2026-12-19 | 834f056d-3348-47b7-8a40-f2ce53367636 | pin none
+2026-12-19 | 1a8c63a5-01d2-4142-bef6-2b472a6a353f | pin none
+2026-12-19 | 29a685b1-2bf3-4b6a-979a-da1e515df689 | pin none
+2026-12-19 | ce410dbf-90ce-4efb-943e-415a4deb3eba | pin none
+2026-12-19 | da832818-69dd-4c69-931e-9e2fe92c6c54 | pin none
+2026-12-19 | 37578abc-41cb-47f2-b5d3-6c310d0d7901 | pin none
+2026-12-19 | 3d214c5e-1050-4c3a-8d00-d95fe2185368 | pin none
+2026-12-19 | 3f1e3731-a7dc-44cd-9a95-adb9673c6d2d | pin none
+2026-12-19 | 3fb0e436-c677-4741-b1b3-6906ae4f8abb | pin none
+2026-12-19 | 441574c6-b8f8-4e81-bf6a-f464581b40c0 | pin none
+2026-12-19 | 5c5ea8b1-5ebd-4fe1-b430-c261233d1773 | pin none
+2026-12-19 | 6892079f-90f1-464d-a963-4cf936e9c855 | pin none
+2026-12-19 | 6b2c2455-fcac-4a03-9f31-692119736196 | pin none
+2026-12-19 | c03b1327-12be-4427-a27c-15703514807a | pin none
+2026-12-19 | e0215ea7-1ede-48a8-a370-c6598980ee35 | pin none

@@ -8,3 +8,5 @@ cf072bcd-5256-48ad-9c3d-79c8e55a7fda  # dmt.gov.ae po arabsku
 a84abb36-855c-4c44-82f3-b479742db7d6  # Dubai Frame – strona po arabsku, właściwa
 dd164f53-99a8-4110-a02d-b8223dd5b9f5  # Funworks – właściwa strona
 e3557f26-9555-4308-8e86-d268b1b0f68f  # Stray Dogs Center – właściwa strona
+9daa24fd-4379-45f3-89d5-4762e20276fc  # The Club NYE – właściwa strona biletów (19.12)
+6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8  # Tridom – oficjalna strona, nazwa tylko w logo (19.12)

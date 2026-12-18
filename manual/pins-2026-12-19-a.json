@@ -1,0 +1,69 @@
+{
+ "note": "19.12.2026 03:07 część F1: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście); F1H2O – pinezka była w Khor Fakkan (Najd Al Maqsar), wyścig jest na Khalid Lagoon w Szardży.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "4e3ae814-dc7d-4f88-b3fe-6b730eba736f",
+   "set": {
+    "lat": 25.33211,
+    "lng": 55.38304
+   }
+  },
+  {
+   "table": "events",
+   "id": "62df8372-2be1-47ec-b88b-a03a5807028d",
+   "set": {
+    "lat": 25.2353,
+    "lng": 55.29793
+   }
+  },
+  {
+   "table": "events",
+   "id": "70f78d90-4bb5-4155-9a84-43dccb1a6ffd",
+   "set": {
+    "lat": 25.163,
+    "lng": 55.20672
+   }
+  },
+  {
+   "table": "events",
+   "id": "ea90f8d8-86b3-4987-9642-3acb1aad4090",
+   "set": {
+    "lat": 25.20622,
+    "lng": 55.27296
+   }
+  },
+  {
+   "table": "events",
+   "id": "081991d1-3ff8-408b-927e-aea233e45dc0",
+   "set": {
+    "lat": 24.52335,
+    "lng": 54.436
+   }
+  },
+  {
+   "table": "events",
+   "id": "89427333-4fdf-4bce-9f5f-ec6a65840841",
+   "set": {
+    "lat": 24.23632,
+    "lng": 55.72489
+   }
+  },
+  {
+   "table": "events",
+   "id": "85557978-efff-4a3a-88ac-9755a1d527c0",
+   "set": {
+    "lat": 25.18569,
+    "lng": 55.27351
+   }
+  },
+  {
+   "table": "places",
+   "id": "82e1126d-b48b-457c-abe2-719028131c41",
+   "set": {
+    "lat": 25.29105,
+    "lng": 56.2448
+   }
+  }
+ ]
+}

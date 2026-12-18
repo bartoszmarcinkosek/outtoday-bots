@@ -9,3 +9,16 @@
 3e9f7cfd a788bfad # Animenia – spotkanie i koncert
 f2fae414 7c8a9cff # Candlelight – dwa programy
 617c271b 664243fa # Candlelight – dwa programy
+023181d3 fb12c60a # Emirati Film Month: Rashid & Rajab – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+02cf99a0 2481ac8f # Emirati Film Month: Every Last Child – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+068602c0 45f351de # Emirati Film Month: Shabab Sheyab – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+088514f7 66a07e63 # Emirati Film Month: HOTE (History of the Emirates) – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+1e0c3abc f9fde2e3 # Emirati Film Month: Azma Maliah – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+21e5c7f6 d1130c23 # Emirati Film Month: Zinzana – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+222580c2 f8cfd867 # Emirati Film Month: Khalek Shanab – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+274abaa3 61907e58 # Emirati Film Month: Hwjn – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+4a41f6c8 fa14fdd4 # Emirati Film Month: Hoba – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+557f88bb 745e8d50 # Emirati Film Month: Back to the Wild – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+60604ad1 9c4990c4 # Emirati Film Month: Going to Heaven – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+829de7c4 ecabb4ce # Emirati Film Month: As One – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
+83eeac60 a823527b # House of Bâoli – strona podaje dwa terminy: 27 Dec & 10 Jan (19.12)
