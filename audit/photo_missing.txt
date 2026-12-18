@@ -1,5 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-19 03:42 Dubaj – nadpisywane po każdym przebiegu
-PA|event|7674fc4c-52e7-4f23-9652-3aed762b15cd|Dubai|nightlife|-|Party at the Polo|Al Habtoor Polo Resort, Polo Terrace, Wadi Al Safa 5
-PA|event|89427333-4fdf-4bce-9f5f-ec6a65840841|Al Ain|festivals|-|Caffeinection Brewtality Smackdown Season 3|Al Barza
-PA|event|9d9c06d1-b616-44d6-bffc-7e070199c377|Dubai|classes|-|Perfume Workshop: Scent & Sparkle|XVA Art Hotel
-PA|event|a967eb11-59dc-4c6f-a874-97985f189b64|Dubai|sport|-|Suhailah Lakes Free Sunrise Hike|Suhailah Lakes, Hatta
+# Karty bez zdjęcia (ikonka), stan 2026-12-19 03:49 Dubaj – nadpisywane po każdym przebiegu
