@@ -1,0 +1,5 @@
+{"note":"18.12.2026: pinezka Lumi Beach (The Beach Hotel UAQ) – ta sama co w zatwierdzonej karcie SUNKSSD National Holiday Festival (5812b219) w tym lokalu.",
+ "fix_ids":[
+ {"table":"deals","id":"0b4e8b1e-8f73-49cc-8017-d3f4694996a5","expect":"Lumi Beach","set":{"lat":25.549299,"lng":55.537531}},
+ {"table":"deals","id":"6a6d44d3-2391-4e3c-8477-8dc1a7ab4bc2","expect":"Lumi Beach","set":{"lat":25.549299,"lng":55.537531}},
+ {"table":"deals","id":"f7fd1cbf-b54c-45c9-8b37-9ac2cabd9127","expect":"Lumi Beach","set":{"lat":25.549299,"lng":55.537531}}]}
