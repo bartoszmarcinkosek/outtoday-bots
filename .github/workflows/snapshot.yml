@@ -31,7 +31,7 @@ jobs:
       - name: Plik z danymi
         working-directory: app
         run: npx tsx --require ./scripts/jpg-hook.cjs scripts/snapshot.ts /tmp/snapshot.json
-      - name: Gałąź „data” (jeden commit) + odświeżenie CDN
+      - name: Gałąź „data” (jeden commit)
         run: |
           mkdir /tmp/data && cd /tmp/data
           git init -q -b data
@@ -40,6 +40,6 @@ jobs:
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
           git add . && git commit -qm "snapshot $(date -u +%FT%TZ)"
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" data
-          sleep 5
-          curl -s -m 30 "https://purge.jsdelivr.net/gh/${{ github.repository }}@data/snapshot.json" | head -c 300; echo
-          curl -s -m 30 -o /dev/null -w "CDN|status %{http_code} | %{size_download} B\n" "https://cdn.jsdelivr.net/gh/${{ github.repository }}@data/snapshot.json"
+          # 18.12.2026 (Bartosz „tak, wdróż”): odświeżenie CDN robi osobny workflow cdn-purge.yml co 10 minut i tylko gdy dane
+          # się zmieniły. Wcześniej każda zmiana prosiła jsDelivr o odświeżenie – 17.12 po kilkunastu prośbach w godzinę
+          # serwer je zablokował („throttled”) i apka przez ponad 2 godziny dostawała stare dane.

@@ -1,0 +1,51 @@
+name: CDN purge (odświeżenie danych apki co 10 min, tylko gdy się zmieniły)
+# 18.12.2026 (Bartosz „tak, wdróż”). Apka czyta snapshot.json z jsDelivr. Ten workflow co 10 minut porównuje plik z gałęzi „data”
+# z tym, co podaje CDN (treść bez pola generatedAt). Różnica → jedna prośba o odświeżenie. Najwyżej 6 próśb na godzinę,
+# więc jsDelivr nie powinien ich blokować. Bez AI, bez sekretów. Gdy CDN ma plik starszy niż 6 godzin – odświeża mimo braku zmian
+# (apka po 36 godzinach bez świeżego pliku przechodzi na bazę).
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cdn-purge
+  cancel-in-progress: false
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: data
+      - name: Porównaj i odśwież
+        env:
+          REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess, sys, time, datetime as dt
+          repo = os.environ["REPO"]
+          cdn = f"https://cdn.jsdelivr.net/gh/{repo}@data/snapshot.json"
+          def digest(d):
+              d = dict(d); gen = d.pop("generatedAt", ""); return hashlib.sha256(json.dumps(d, sort_keys=True).encode()).hexdigest()[:16], gen
+          def get_cdn():
+              out = subprocess.run(["curl", "-s", "-m", "40", cdn], capture_output=True).stdout
+              try: return digest(json.loads(out))
+              except Exception: return ("nieczytelny", "")
+          mine, gen = digest(json.load(open("snapshot.json")))
+          theirs, cgen = get_cdn()
+          age_h = 999.0
+          try: age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(cgen.replace("Z", "+00:00"))).total_seconds() / 3600
+          except Exception: pass
+          print(f"CP|repo {mine} {gen}|cdn {theirs} {cgen}|wiek pliku na CDN {age_h:.1f} h")
+          if mine == theirs and age_h < 6:
+              print("CP|bez zmian – nie odświeżam"); sys.exit(0)
+          res = subprocess.run(["curl", "-s", "-m", "40", f"https://purge.jsdelivr.net/gh/{repo}@data/snapshot.json"], capture_output=True).stdout.decode()[:400]
+          throttled = '"throttled": true' in res or '"throttled":true' in res
+          print("CP|prośba o odświeżenie:", "ZABLOKOWANA (throttled) – ponowię za 10 min" if throttled else "przyjęta")
+          if not throttled:
+              time.sleep(45); t2, g2 = get_cdn()
+              print(f"CP|po odświeżeniu cdn {t2} {g2}|{'OK – CDN ma nowe dane' if t2 == mine else 'jeszcze stare – część serwerów odświeża się dłużej'}")
+          PY
