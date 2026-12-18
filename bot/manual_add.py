@@ -166,10 +166,9 @@ def main() -> int:
             _cur = ((_row[0].get(_nm) if _row else "") or "")
             _exp = r.get("expect")
             if fix and _row and (_exp or any(k in fix for k in ("title", "name", "venue", "city"))):
-                if not _exp:
-                    print(f"FIX|SKIP|{r['table']}|{r['id']}|brak \"expect\" przy zmianie tytułu/miejsca/miasta (karta: {_cur[:60]})")
-                    continue
-                if str(_exp).lower() not in _cur.lower():
+                if not _exp:  # tylko ostrzeżenie: nocna kontrola bierze id wprost z raportów i jeszcze nie podaje "expect"
+                    print(f"FIX|WARN|{r['table']}|{r['id']}|brak \"expect\" przy zmianie tytułu/miejsca/miasta – zmieniana karta: {_cur[:70]}")
+                elif str(_exp).lower() not in _cur.lower():
                     print(f"FIX|SKIP|{r['table']}|{r['id']}|tytuł się nie zgadza: oczekiwano „{_exp}”, karta to „{_cur[:60]}”")
                     continue
             if fix and _row:
