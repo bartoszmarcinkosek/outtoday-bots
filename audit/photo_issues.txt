@@ -383,3 +383,4 @@
 2026-12-18 | event | b2218e4d-a59a-4781-b6c1-3784e20c3b31 | Business Bay Challenge Sponsored by Emaar (Race 2) | got sport-51 | AI: Shows football players, but the card is a horse race at Meydan.
 2026-12-18 | event | e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6 | Maktoum Challenge Sponsored by Emaar (Race 1) | got sport-50 | AI: Shows padel players, but the card is a horse race at Meydan.
 2026-12-18 | event | deae1326-b1c4-40fd-aaa5-40eeaa484409 | Nature's Hidden Wonders Winter Camp | got kids-4 | AI: Soft-play hall is not a natural history museum camp; wrong kind of venue.
+2026-12-18 | event | 7674fc4c-52e7-4f23-9652-3aed762b15cd | Party at the Polo | got nightlife-3 | AI: Evening beach party with sea, not an afternoon polo event at an inland resort.

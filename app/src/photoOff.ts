@@ -331,4 +331,5 @@ export const PHOTO_OFF = new Set<string>([
   'b2218e4d-a59a-4781-b6c1-3784e20c3b31', // Business Bay Challenge Sponsored by Emaar (Race 2) – AI 2026-12-18: Shows football players, but the card is a horse race at Meydan. (było sport-51)
   'e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6', // Maktoum Challenge Sponsored by Emaar (Race 1) – AI 2026-12-18: Shows padel players, but the card is a horse race at Meydan. (było sport-50)
   'deae1326-b1c4-40fd-aaa5-40eeaa484409', // Nature's Hidden Wonders Winter Camp – AI 2026-12-18: Soft-play hall is not a natural history museum camp; wrong kind of venue. (było kids-4)
+  '7674fc4c-52e7-4f23-9652-3aed762b15cd', // Party at the Polo – AI 2026-12-18: Evening beach party with sea, not an afternoon polo event at an inland resort. (było nightlife-3)
 ]);
