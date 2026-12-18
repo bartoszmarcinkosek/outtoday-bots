@@ -1,0 +1,21 @@
+{
+ "note": "18.12.2026: w dwóch opisach napisałem „Shows tend to sell out” – tego źródło nie mówi (mówiło: bilety się kończą). Wracam do faktu ze źródła.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ce60d57f-533d-48e9-b4b5-ac58f99be789",
+   "expect": "Joke Hub",
+   "set": {
+    "description": "A Joke Hub stand-up night at Canopy by Hilton in Al Seef. Tickets are selling out, so booking ahead is advised."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0b99e1d-868c-4683-b3c5-869203763881",
+   "expect": "M.O.R.O.N.S",
+   "set": {
+    "description": "A stand-up show headlined by Dubai's top comedians under the M.O.R.O.N.S name, held at First Collection in Business Bay. Tickets are selling out, so booking ahead is advised."
+   }
+  }
+ ]
+}
