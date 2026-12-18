@@ -23,7 +23,11 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|st
             # in the listing.”, „The page promises…”, „…, listed as a new event on the page.”, „The post is a promotional teaser…”
             r"|\blisted (on|under [\w\s]{1,30} on) the meetup\b|\blisted with a rating\b|\brating of \d(\.\d)? from \d+ reviews\b|\blisted by \w"
             r"|\bnot (shown|given|stated|listed|mentioned) (in|on) the (listing|page|post|caption)\b"
-            r"|\bthe (page|post|caption|listing) (promises|is a (promotional )?teaser)\b|\blisted as a new event\b")
+            r"|\bthe (page|post|caption|listing) (promises|is a (promotional )?teaser)\b|\blisted as a new event\b"
+            # 19.12.2026 03:07 (część I): karty z postu-zestawienia konta-przewodnika (@abu_dhabi_uncovered: „…, listed for Dec 18–20 in the
+            # weekend roundup.”, „…, as listed in a weekend roundup from the Abu Dhabi Uncovered account.”) – 4 karty, 2 duplikaty ze złym zakresem dat
+            r"|\b(listed|featured|mentioned|included)( for [^.]{1,25})? in (the|a|this) [^.]{0,30}round-?up\b"
+            r"|\b(round-?up|post|reel) from the [^.]{1,40} account\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 

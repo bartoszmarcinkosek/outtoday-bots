@@ -179,6 +179,39 @@ for x in events:
         db.update("events", {"id": x["id"]}, _set)
         print(f"QA|AUTOFIX|{x['id']}|{', '.join(f'{k}: {str(x.get(k))[:40]} → {v[:50]}' for k, v in _set.items())}")
         x.update(_set)
+# 19.12.2026 03:07 (część I): miasto z Meetup było złe 5. dzień (4 karty jednej nocy: Dubaj zapisany jako Szardża/Abu Zabi; do tego
+# spotkanie z West Des Moines w stanie Iowa jako Ras Al Khaimah). Strona wydarzenia Meetup podaje adres w danych strukturalnych
+# (addressLocality / addressCountry) – bramka czyta go wprost: inny emirat → poprawka miasta, inny kraj → odrzucenie („poza ZEA”).
+_MEETUP_CITY = {"dubai": "Dubai", "abu dhabi": "Abu Dhabi", "sharjah": "Sharjah", "ajman": "Ajman", "fujairah": "Fujairah", "al fujairah": "Fujairah",
+                "ras al khaimah": "Ras Al Khaimah", "ras al-khaimah": "Ras Al Khaimah", "umm al quwain": "Umm Al Quwain", "al ain": "Al Ain"}
+MEETUP_ABROAD = set()
+
+
+def meetup_place(url):
+    """(kraj, miejscowość) ze strony wydarzenia Meetup albo (None, None), gdy strona nie odpowiada / nie ma adresu."""
+    try:
+        r = requests.get(url.split("?")[0], headers=UA, timeout=15)
+        if r.status_code != 200:
+            return None, None
+        c = re.search(r'"addressCountry"\s*:\s*"([^"]{2,40})"', r.text)
+        l = re.search(r'"addressLocality"\s*:\s*"([^"]{2,60})"', r.text)
+        return (c.group(1).strip() if c else None), (l.group(1).strip() if l else None)
+    except requests.RequestException:
+        return None, None
+
+
+for x in events:
+    if x["id"] not in GATE_IDS or not re.search(r"meetup\.com/[^/]+/events/\d", x.get("official_url") or "", re.I):
+        continue
+    _ctry, _loc = meetup_place(x["official_url"])
+    if _ctry and _ctry.lower() not in ("ae", "are", "united arab emirates", "uae"):
+        MEETUP_ABROAD.add(x["id"])
+        print(f"QA|MEETUP|{x['id']}|adres poza ZEA: {_loc}, {_ctry} – {(x.get('title') or '')[:60]}")
+    elif _loc and _MEETUP_CITY.get(_loc.lower()) and _MEETUP_CITY[_loc.lower()] != x.get("city"):
+        _nc = _MEETUP_CITY[_loc.lower()]
+        db.update("events", {"id": x["id"]}, {"city": _nc})
+        print(f"QA|AUTOFIX|{x['id']}|miasto wg adresu na stronie Meetup: {x.get('city')} → {_nc}: {(x.get('title') or '')[:60]}")
+        x["city"] = _nc
 for x in events + deals:
     _f = "description" if x in events else "details"
     if x["id"] in GATE_IDS and x.get(_f) and (re.search(NOTE_PAT, x[_f], re.I) or NOTE_CLAUSE.search(x[_f]) or DANGLING.search(x[_f])):
@@ -220,6 +253,13 @@ def out(level, kind, ident, title, msg):  # noqa: F811 – przy FIX zatwierdzona
                 autorej.add(ident)
                 db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident, "status": "pending"}, {"status": "rejected"})
                 print(f"QA|AUTOREJECT|{kind}|{ident}|{title[:60]}|{msg[:80]}")
+    # 19.12.2026 03:07 (część I): dwie zatwierdzone karty będące duplikatem siebie nawzajem cofały się OBIE („Kundalini Yoga at Kite
+    # Beach” 70f78d90 i ce1697eb – z apki zniknęło całe wydarzenie). Gdy druga karta z pary już wróciła do pending w tym przebiegu,
+    # ta zostaje w apce.
+    if (level == "FAIL" and FIX and ident not in fixed and STATUS.get(ident) == "approved" and re.search(r"duplikat|druga karta tego samego|ten sam bilet", msg)
+            and any(u != ident and u in fixed for u in re.findall(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}", msg))):
+        print(f"QA|KEEP|{kind}|{ident}|druga karta z pary już wróciła do pending – ta zostaje")
+        return
     if level == "FAIL" and FIX and ident not in fixed and ident not in NOFIX and STATUS.get(ident) == "approved":
         fixed.append(ident)
         db.update({"event": "events", "deal": "deals", "place": "places"}[kind], {"id": ident}, {"status": "pending"})
@@ -263,7 +303,7 @@ STATUS = {x["id"]: x["status"] for x in events + deals + places}
 _nd = os.path.join(os.path.dirname(__file__), "..", "audit", "qa_not_dupes.txt")
 NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd) else []) if len(l.split()) >= 2 and not l.startswith("#")}
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
-FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
+FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|al buraimi|buraimi|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 _GENERIC = set("christmas festive holiday brunch dinner lunch breakfast supper buffet evening morning afternoon weekend saturday sunday friday thursday wednesday tuesday monday december january february special edition presents present official tickets ticket concert comedy standup stand-up screening cinema outdoor family children ladies workshop session masterclass festival market exhibition celebration countdown party gala tribute candlelight classics classic orchestra theatre musical experience immersive championship tournament league series season night nights sunset sunrise rooftop garden beach pool lounge restaurant hotel resort island dubai sharjah ajman fujairah emirates arabian international national shopping winter summer annual weekly monthly members member community social meetup club centre center arena stadium opera gallery museum village square avenue tower towers".split())
@@ -364,6 +404,8 @@ for e in {x["id"]: x for x in events}.values():
     if (e["id"] in GATE_IDS and _mg and re.search(r"(^|-)dubai(-|$)|^dubai", _mg.group(1), re.I) and e.get("city") in ("Sharjah", "Ajman")
             and not re.search(r"sharjah|ajman", f"{e.get('venue') or ''} {e.get('title') or ''} {_mg.group(1)}", re.I)):
         out("FAIL", "event", e["id"], e["title"], f"Meetup: grupa z Dubaju („{_mg.group(1)[:40]}”), a karta ma miasto {e['city']} – sprawdź adres na stronie wydarzenia")
+    if e["id"] in MEETUP_ABROAD:
+        out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (adres na stronie Meetup jest w innym kraju)")
     # wydarzenie za granicą (Highlander: Mount Macedon w Australii, Ehmej w Libanie, wpisane jako Ras Al Khaimah – tester 26.11.2026)
     _txt = f"{e['title']} {e.get('venue') or ''}"
     # 17.12.2026: koncert w Carnegie Hall w Nowym Jorku z programu Abu Dhabi Festival wszedł jako Abu Zabi – miejsce za granicą w polu venue
