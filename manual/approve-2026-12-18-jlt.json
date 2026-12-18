@@ -1,0 +1,2 @@
+{"note": "18.12.2026 kontrola 11:07: „New Year's Eve at JLT Park” wróciło do pending przy teście bramki (fałszywy duplikat z imprezą w McGettigan's JLT – wspólne tylko „JLT”). Przywrócone; para dopisana do audit/qa_not_dupes.txt, reguła poprawiona.",
+ "approve_event_ids": ["96c757b8-10d1-4bc7-bcd6-c7a675235f16"]}

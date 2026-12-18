@@ -234,11 +234,17 @@ SEASON_W = set("new year years year's eve nye christmas xmas day boxing festive 
                "sharjah ajman fujairah al ain ras khaimah hotel resort restaurant 2026 2027 view views beach".split())
 
 
+AREA_W = set("jlt jbr difc marina downtown palm jumeirah barsha quoz deira creek business bay yas saadiyat corniche reem maryah khalifa city "
+             "al island lakes towers mall walk festival hills silicon oasis mirdif hatta majaz qasba khor fakkan khorfakkan kalba marjan hamra".split())
+
+
 def _season_only(a, b):
     """True, gdy podobieństwo tytułów bierze się tylko ze słów świątecznych, a miejsca są wyraźnie różne."""
     if not (SEASON_RE.search(a.get("title") or "") and SEASON_RE.search(b.get("title") or "") and a.get("venue") and b.get("venue")):
         return False
-    w = lambda s: set(re.findall(r"[^\W_]+", (s or "").lower())) - SEASON_W
+    # 18.12.2026 (11:07): nazwa dzielnicy to nie wspólne słowo – „New Year's Eve at JLT Park” (festyn w parku) i
+    # „New Year's Eve Celebration at McGettigan's JLT” (pub) łączyło tylko „JLT”; karta z parku wróciła do pending.
+    w = lambda s: set(re.findall(r"[^\W_]+", (s or "").lower())) - SEASON_W - AREA_W
     return not (w(a["title"]) & w(b["title"])) and not (w(a["venue"]) & w(b["venue"]))
 
 

@@ -56,3 +56,4 @@ d1e1b60f-8036-4b39-bfc4-e653461f6b0a e459d7d8-dc64-45dd-ac74-38e0309d6f40  # Emi
 f7c35b72-6ba4-43ec-8292-3f312797555d 393cd622-5465-482a-851f-5d347cba5bc2 # wycieczka z hotelu ≠ miejsce Jebel Jais (18.12)
 c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad aaa878a7-b89d-4cbf-91b2-279e869058ea # McGettigan's JLT ≠ Souk Madinat (18.12)
 c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGettigan's JLT ≠ Ibn Battuta Gate (18.12)
+96c757b8-10d1-4bc7-bcd6-c7a675235f16 fa0f4c3a-aa69-4b04-a9b8-aa0b01ba11ca  # 18.12: festyn sylwestrowy w JLT Park vs impreza w pubie McGettigan's JLT – różne wydarzenia
