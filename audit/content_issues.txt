@@ -1555,3 +1555,15 @@
 2026-12-18 | place | 794dbdc3-2d86-40ee-ba78-4fed50cd8d65 | Dubai Bowling Centre | kid_friendly | Marked not kid-friendly, but the description says it is good for families and birthday parties. | open
 2026-12-18 | place | a7154d06-ef1e-48b4-8172-1a32e47c3444 | From Dubai: Full Day Abu Dhabi City Tour | city | Area is Abu Dhabi City, but the card is filed under Dubai, which does not match the venue or area. | open
 2026-12-18 | place | 24ccbd19-81b3-4d21-8020-57758e9c4fb3 | Dubai Full-Day Tour with Burj Khalifa | description | Description is cut off mid-sentence at 'with an English-speaking guide and audio'. | open
+2026-12-19 | event | 749cc75a-4b60-4951-9bc0-1cd4f74a0599 | ATM Dubai 2027 | description | Mentions 'promotional slides' unrelated to the event, and the registration call-to-action is not a reason to go out. | open
+2026-12-19 | event | 81ae42e7-3e1b-4899-9207-23e462c069c7 | Ramadan Souq Fifth Season (in Arabic) | title | The title ends with a language note "(in Arabic)", a scraping artifact that reads as metadata, not part of the event name. | open
+2026-12-19 | event | e5d8bceb-87b4-4c45-8628-9c0c4b38e50c | Christmas Eve at Amerigos | description | Refers to the source page ("The page presents it as...") instead of describing the event itself, and says little about what is offered. | open
+2026-12-19 | deal | 65c2d1eb-d874-4c37-a70b-6af55c41f675 | Signature Afternoon Tea | deal_type | Afternoon tea (15:30 to 18:00) is filed as "lunch"; it should be a different deal type. | open
+2026-12-19 | event | 4fcd48b9-a639-432f-9666-469de8d4e181 | Meet Santa & Snow Park at Ski Dubai | title | Title is not the issue; see FUN RUN card instead. | open
+2026-12-19 | event | 91d91833-dd20-4695-9116-be8985890187 | A Board Game Adventure Winter Camp | description | Describes a five-day camp, but the listed dates span 14 to 25 December, twelve days. | open
+2026-12-19 | event | 11cc5a3d-aaa0-4c43-9f92-20f9da3149b7 | Winter Wonderland at Ski Dubai | description | Says the event runs through December, but end_date is 25 December. | open
+2026-12-19 | event | ae3c7f6d-2b87-4650-9b1c-910c19d971f9 | A Celebration to Share at Mekong | kid_friendly | Price text sets child prices (5–11 half price, under 5 free), so kid_friendly false contradicts the card. | open
+2026-12-19 | event | 31672408-12c2-46e2-adf6-ddffb0a24b83 | Locacola (2000-Ongoing) | title | The suffix "(2000-Ongoing)" is a meaningless date range that does not match the exhibition's Oct–Dec 2026 run. | open
+2026-12-19 | event | c28436f3-123f-463b-b319-447771a8da15 | Cinderella: A Holiday Pantomime | venue | New Covent Garden Theatre is a London venue, not in Dubai or the UAE, despite city being Dubai. | open
+2026-12-19 | event | e97a5122-1076-49dd-b03c-af1438c36482 | Elf Adventure: Winter Camp | price_text | Early bird offer ended 11 December, but the discounted AED 150 price is still shown as current. | open
+2026-12-19 | event | e7326733-6e4a-49e1-ae6e-e1a635991be6 | Festive Lunch & Dinner at Carine | description | Description is a placeholder that gives no details of the menu or offer, only pointing to the event page. | open
