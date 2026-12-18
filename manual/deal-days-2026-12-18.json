@@ -1,0 +1,266 @@
+{
+ "note": "18.12.2026 (Bartosz: „zrób te 59 na sicher, nie ukrywaj”): dni tygodnia (0 = niedziela) dla ofert bez dni – tylko tam, gdzie strona lokalu albo jego oficjalny post podaje dni albo jasno wynika z nich „codziennie”. Źródło przy każdej pozycji.",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "433139cd-4394-4a97-a0b6-2903b9bf493f",
+   "expect": "High Tea",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "post lokalu: „daily for AED 99 for two”"
+  },
+  {
+   "table": "deals",
+   "id": "19dbe27c-5945-456b-aeff-b3a25ea1b959",
+   "expect": "Breakfast & Swim",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona Kempinski: „Brunello Breakfast & Swim (Daily)”"
+  },
+  {
+   "table": "deals",
+   "id": "28e118c4-3f6a-496d-a476-23413d6b9a4c",
+   "expect": "Island Drinks",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   },
+   "_zrodlo": "post hotelu: BBQ „every Saturday from 6pm to 10pm (until 30 January)”"
+  },
+  {
+   "table": "deals",
+   "id": "17420161-1b21-488a-b6f8-d7ce4c8bc7d5",
+   "expect": "Full Day Access",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona parku: otwarte pon.–czw. i pt.–niedz."
+  },
+  {
+   "table": "deals",
+   "id": "15b3bcb9-5b2c-4d02-891b-6513f05ecda7",
+   "expect": "Pool Daycation",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start_time": "07:00",
+    "end_time": "20:00"
+   },
+   "_zrodlo": "strona hotelu: „Opening Hours Daily 07:00 am to 08:00 pm”"
+  },
+  {
+   "table": "deals",
+   "id": "6caaa10f-d401-45ff-b488-17419643c02a",
+   "expect": "Play & Pamper",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona Kids Zone: „Open 365 Days”"
+  },
+  {
+   "table": "deals",
+   "id": "b0b05d58-0931-42e6-9e1f-fb2ac0419d99",
+   "expect": "Adventure Pass",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona parku: godziny w dni powszednie i weekendy"
+  },
+  {
+   "table": "deals",
+   "id": "51cac061-f104-42ba-b9e8-24cdb944e02f",
+   "expect": "Sunbed Day Pass",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "post lokalu: cena na dni powszednie i na weekendy"
+  },
+  {
+   "table": "deals",
+   "id": "581d5656-a06d-489a-a01a-71cce99dcf92",
+   "expect": "Weekend Sunset Horse Ride",
+   "set": {
+    "days_of_week": [
+     6,
+     0
+    ]
+   },
+   "_zrodlo": "strona resortu: „Weekend Sunset Horse Ride”"
+  },
+  {
+   "table": "deals",
+   "id": "f9f796b5-9aac-409f-8b33-8a51ad8f02d8",
+   "expect": "Draught Beer All Day",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona pubu: piwo „all day”, bez ograniczenia dni"
+  },
+  {
+   "table": "deals",
+   "id": "00d7d708-7df4-4243-9486-23a7e5f575e5",
+   "expect": "Night Shift",
+   "set": {
+    "days_of_week": [
+     5
+    ],
+    "start_time": "21:00",
+    "end_time": "00:00"
+   },
+   "_zrodlo": "strona Bedrock: „EVERY FRIDAY / 9PM-12AM”"
+  },
+  {
+   "table": "deals",
+   "id": "2b136d6b-ca50-4fb5-aea3-e9bd258356db",
+   "expect": "Pool Day Access",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona hotelu: „Walk in anytime”"
+  },
+  {
+   "table": "deals",
+   "id": "65c2d1eb-d874-4c37-a70b-6af55c41f675",
+   "expect": "Signature Afternoon Tea",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona resortu: tylko godziny 15:30–18:00, bez ograniczenia dni"
+  },
+  {
+   "table": "deals",
+   "id": "7681d2e0-b883-4548-a80d-210a8c412c04",
+   "expect": "Crafty Hour",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona hotelu: 16:00–19:00, lokal czynny codziennie"
+  },
+  {
+   "table": "deals",
+   "id": "972d4364-1e7a-477f-bdd7-75d3587aebe2",
+   "expect": "Dine & Drink",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   "_zrodlo": "strona hotelu: „from 12 noon to 12 midnight”, bez ograniczenia dni"
+  },
+  {
+   "table": "deals",
+   "id": "680e11f2-95d7-4135-b59d-27a8a1a8a470",
+   "expect": "Golden Menu Journey",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start_time": "18:00",
+    "end_time": "23:00"
+   },
+   "_zrodlo": "strona Enigma: „Open daily, for dinner from 6pm to 11pm”"
+  }
+ ]
+}
