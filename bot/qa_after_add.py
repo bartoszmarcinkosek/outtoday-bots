@@ -483,6 +483,14 @@ for e in {x["id"]: x for x in events}.values():
     # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
     if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
+    # tester A 19.12.2026: dzień otwarty uczelni (rekrutacja), targi B2B (Arabian Travel Market), karta z ogólnej listy kalendarza bez miejsca
+    # (heartofrak.com/en/calendar: Festive Treasures, A World of Wonder, Little Makers' Recycled Tree, Light On The Silk Road), impreza w Tulum (Gitano)
+    if re.search(r"\b(university|college|school|campus)\b.*\bopen day\b|\bopen day\b.*\b(university|college|campus)\b|\barabian travel market\b|^atm dubai\b", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "dzień otwarty uczelni / targi branżowe – nie powód do wyjścia; odrzuć")
+    if not (e.get("venue") or "").strip() and re.search(r"/(en/)?(calendar|events)/?$", e.get("official_url") or "", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak miejsca, a link to ogólna lista kalendarza – znajdź miejsce i stronę wydarzenia albo odrzuć")
+    if re.search(r"\btulum\b", f"{e['title']} {e.get('description') or ''}", re.I) and re.search(r"gitano", f"{e['title']} {e.get('venue') or ''}", re.I):
+        out("FAIL", "event", e["id"], e["title"], "Gitano w Tulum (Meksyk) – nie w ZEA; odrzuć")
     if race_part(e["title"]):   # 18.12.2026: 6 kart „… (Race 7)” z jednego wieczoru na Meydan
         out("FAIL", "event", e["id"], e["title"], race_part(e["title"]))
     if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):

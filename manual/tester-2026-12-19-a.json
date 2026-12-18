@@ -1,0 +1,95 @@
+{
+ "note": "Tester A 19.12.2026: 140 kart (11 miejsc bez odznaki, 97 nowych kart, reszta najdawniej oglądane). Odrzucone: impreza w Tulum (Gitano, Meksyk), triatlon w Maskacie (Oman), targi B2B ATM 2027, dni otwarte uczelni AAU ×2, 4 karty RAK z ogólnej listy heartofrak.com bez miejsca, warsztat Mandoos = część Hatta Cultural Nights. Uzupełnione miejsca i godziny: Party at the Polo (Al Habtoor Polo Resort), Winter Garden (Marjan HQ Park), Union Fortress 11 (Liwa), OO! (Souq Al Mina), Ramadan Souq, Family Movie Night (Alliance Française).",
+ "update_event_ids": [
+  {
+   "id": "7674fc4c-52e7-4f23-9652-3aed762b15cd",
+   "set": {
+    "venue": "Al Habtoor Polo Resort, Polo Terrace, Wadi Al Safa 5",
+    "start_time": "13:30",
+    "end_time": "17:00",
+    "description": "Saturday afternoon polo party on the Polo Terrace at Al Habtoor Polo Resort: live polo matches, DJ, food and drinks, every Saturday from 1:30 PM to 5 PM through the season."
+   }
+  },
+  {
+   "id": "c11ead7e-cdae-487f-9925-117d038f1c6d",
+   "set": {
+    "venue": "Marjan HQ Park, Al Marjan Island",
+    "start_time": "16:00",
+    "end_time": "21:00",
+    "price_text": "Free entry",
+    "is_free": true,
+    "description": "Festive winter market at Marjan HQ Park at the entrance of Al Marjan Island, with food stalls, live cooking and family activities on weekends until 20 December."
+   }
+  },
+  {
+   "id": "b7a22aae-2641-457b-b3d6-01580363feb3",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "id": "f18a2607-d08e-4945-99c8-170b8f013287",
+   "set": {
+    "venue": "Liwa, Al Dhafra (wider Liwa region)",
+    "start_time": "16:00"
+   }
+  },
+  {
+   "id": "08e69dab-7c2e-4245-a06d-c7f780457cc4",
+   "set": {
+    "venue": "Alliance Française Abu Dhabi"
+   }
+  },
+  {
+   "id": "81ae42e7-3e1b-4899-9207-23e462c069c7",
+   "set": {
+    "title": "Ramadan Souq – Fifth Season",
+    "venue": "Historic Dubai, both banks of Dubai Creek (5 locations)"
+   }
+  },
+  {
+   "id": "2463471a-a517-42fb-b172-65526cf89068",
+   "set": {
+    "description": "Festive afternoons at Kite Beach on 18, 19, 25 and 26 December from 4 PM, with Santa on a skateboard and family activities by the sea."
+   }
+  },
+  {
+   "id": "da832818-69dd-4c69-931e-9e2fe92c6c54",
+   "set": {
+    "end_date": "2026-12-20",
+    "description": "Festive workshops and activities for children by Strawberry Fields and The Jam Jar as part of the Alserkal Littles Programme at The Yard, 19–20 December."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "32b53056-ed4e-444b-8849-2ba63b462f56",
+  "99c6ddba-a14c-454a-8380-1e70366ec828",
+  "749cc75a-4b60-4951-9bc0-1cd4f74a0599",
+  "45aa2f01-d15d-4691-8d31-ac516b887e66",
+  "436f74cc-55eb-4975-af75-c616851720de",
+  "56207d10-8be7-4a65-86b6-cde679e09ae5",
+  "bce30a2d-6ed3-4e41-9944-a833e34b07ec",
+  "f03a2f0d-cab7-459d-b0ab-881d7d411f11",
+  "f6c11038-ab62-4f80-b905-95262b75cd64",
+  "88274d55-1287-402f-9b61-f832c620facc"
+ ],
+ "update_place_ids": [
+  {
+   "id": "d0f21470-33a3-4b69-b0de-1ff1df865f54",
+   "set": {
+    "area": "Mall of UAQ, Umm Al Quwain"
+   }
+  }
+ ],
+ "checked_place_ids": [
+  {
+   "id": "3e052880-66b4-458d-9bad-f09f9001f9da",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "f4b01d41-6ac2-4a7b-b3cf-278c6ce2dddf",
+   "date": "2026-12-19"
+  }
+ ]
+}

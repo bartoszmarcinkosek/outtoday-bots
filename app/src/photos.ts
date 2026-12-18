@@ -571,6 +571,10 @@ const RULES: [RegExp, string][] = [
   [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|\bvs\.?\s|rugby|sports bar)|premier league screening/i, 'sportscreen'],
+  // tester A 19.12: rugby (Dubai 7s) dostawało stadion piłkarski (sport-1) – ikonka do czasu zdjęcia; festiwal pszenicy (Mleiha) – scenę EDM; Union Fortress (pokaz wojskowy, Liwa) – scenę EDM
+  [/\brugby\b|\b(emirates |dubai )7s\b|\bsvns\b/i, 'rugby'],
+  [/\bwheat (festival|farm|harvest)\b/i, 'cropfarm'],
+  [/\bunion fortress\b/i, 'parade'],
   // kino plenerowe (plaża, dach, pod gwiazdami) -> zdjęcie pleneru; zwykły seans w sali -> sala kinowa (albo ikonka, póki zdjęcia nie ma)
   [/(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)\b.*(cinema|film|screening|movie)|(cinema|film|screening|movie).*\b(outdoor|open.?air|beach|rooftop|drive.?in|under the stars|garden|park)/i, 'cinema'],
   [/comic ?con\b|(meet ?(&|and) ?greet|cosplay)[\s\S]*animenia/i, 'comiccon'],  // tester A 12.12: spotkania z gośćmi Animenii dostawały scenę EDM z laserami (festivals-3)  // Film & Comic Con: cosplay i fani, nie kino ani targi branżowe w garniturach (expo-50 – tester A 7.12); ikonka do zdjęcia
@@ -721,7 +725,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
+const NO_FALLBACK = new Set(['rugby', 'comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -1787,6 +1791,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0b6d2cb7-a33c-44fe-8217-2574b9125884', ['workshop-81']],  // tester A 19.12: Look Closely and Click! (warsztat fotografii, Sharjah) – piknik z latawcem
+  ['29a685b1-2bf3-4b6a-979a-da1e515df689', ['workshop-81']],  // tester A 19.12: Jingle Bucket Hats (warsztat, The Yard Alserkal) – rodzina z latawcem
+  ['ce410dbf-90ce-4efb-943e-415a4deb3eba', ['workshop-81']],  // tester A 19.12: Merry & Bright Tote Bags (warsztat, The Yard) – spacer nad morzem
+  ['da832818-69dd-4c69-931e-9e2fe92c6c54', ['workshop-81']],  // tester A 19.12: Festive Play (warsztaty Alserkal Littles) – scena musicalu
+  ['2463471a-a517-42fb-b172-65526cf89068', ['xmas-91']],  // tester A 19.12: Festive by the Sea, Kite Beach – choinka w atrium centrum handlowego
+  ['fa4d70ce-6bf5-490a-b546-e5db4f1ce9aa', ['lm_nyuad-1']],  // tester A 19.12: recital w Red Theater NYUAD – dziedziniec kampusu
+  ['c11ead7e-cdae-487f-9925-117d038f1c6d', ['market-2']],  // tester A 19.12: Winter Garden, Marjan HQ Park (zimowy targ) – scena EDM
   ['0b4e8b1e-8f73-49cc-8017-d3f4694996a5', ['happy_hour-2']],  // Afro Oasis Ladies Day at Lumi Beach (UAQ) – drinki na plaży (18.12)
   ['f7fd1cbf-b54c-45c9-8b37-9ac2cabd9127', ['happy_hour-30']],  // Salt & Spritz, Lumi Beach – spritz przy basenie nad morzem (18.12)
   ['6a6d44d3-2391-4e3c-8477-8dc1a7ab4bc2', ['happy_hour-1']],  // BOGO Bliss, Lumi Beach – wznoszenie toastu, inne zdjęcie niż dwie sąsiednie karty (18.12)
