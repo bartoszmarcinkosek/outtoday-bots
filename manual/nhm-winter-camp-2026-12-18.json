@@ -1,0 +1,25 @@
+{
+ "note": "18.12.2026: wskazówka od Bartosza (plakat z WhatsApp). Sprawdzone na stronie muzeum nhmad.ae/en/event/winter-camp-2026: tydzień 2 = 21–25.12, 10:00–15:00 (przyjęcie dzieci od 9:30), wiek 5–14, Curiosity Wing, AED 100 za dzień / AED 500 za tydzień, lunch we własnym zakresie. Tydzień 1 (14–18.12) kończy się dziś – nie dodany. Bot dostaje od strony 403 (Cloudflare), stronę otworzył WebFetch.",
+ "events": [
+  {
+   "title": "Nature's Hidden Wonders Winter Camp",
+   "category": "family",
+   "start_date": "2026-12-21",
+   "end_date": "2026-12-25",
+   "start_time": "10:00",
+   "end_time": "15:00",
+   "venue": "Natural History Museum Abu Dhabi",
+   "area": "Saadiyat Island",
+   "city": "Abu Dhabi",
+   "lat": 24.528469,
+   "lng": 54.403544,
+   "is_free": false,
+   "price_text": "AED 100 per day; AED 500 per week",
+   "kid_friendly": true,
+   "description": "A winter camp for children aged 5 to 14 in the museum's Curiosity Wing, with hands-on experiments, outdoor investigations, creative challenges and workshops about plants, animals, geology and weather. Book a single day or the full week, Monday to Friday; drop-off is from 9:30 am and children bring their own lunch.",
+   "official_url": "https://www.nhmad.ae/en/event/winter-camp-2026",
+   "status": "pending",
+   "source_name": "Natural History Museum Abu Dhabi (strona organizatora)"
+  }
+ ]
+}
