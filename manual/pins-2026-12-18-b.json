@@ -1,0 +1,69 @@
+{
+ "note": "18.12.2026 kontrola 11:07: pinezki z OpenStreetMap (obiekt o tej samej nazwie w tym samym mieście, zgodny ze stroną organizatora)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "237d95db-3858-42a8-a095-1c8cd2d10d00",
+   "set": {
+    "lat": 24.528509,
+    "lng": 54.364632
+   }
+  },
+  {
+   "table": "events",
+   "id": "59b56405-9dc2-4be8-b397-44f8fd7806cc",
+   "set": {
+    "lat": 25.101252,
+    "lng": 55.202823
+   }
+  },
+  {
+   "table": "events",
+   "id": "054f367a-5505-4593-9124-64ce6c7bbd00",
+   "set": {
+    "lat": 25.37806,
+    "lng": 55.396357
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "set": {
+    "lat": 25.187017,
+    "lng": 55.271502
+   }
+  },
+  {
+   "table": "events",
+   "id": "f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9",
+   "set": {
+    "lat": 25.267369,
+    "lng": 55.374418
+   }
+  },
+  {
+   "table": "events",
+   "id": "96c757b8-10d1-4bc7-bcd6-c7a675235f16",
+   "set": {
+    "lat": 25.074851,
+    "lng": 55.146309
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b951f88-3ffd-4195-a6b9-7c6a48f09e85",
+   "set": {
+    "lat": 25.721844,
+    "lng": 55.851071
+   }
+  },
+  {
+   "table": "events",
+   "id": "e90a9622-954c-4ee3-8955-b48c0ffd2b13",
+   "set": {
+    "lat": 22.980214,
+    "lng": 53.787164
+   }
+  }
+ ]
+}

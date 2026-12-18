@@ -1,0 +1,97 @@
+{
+ "note": "18.12.2026 kontrola 11:07: 6 pojedynczych gonitw z jednego wieczoru na Meydan (jest karta „Dubai Racing Carnival: Festive Friday”) – zdjęte; Le Porteur D'Histoire 5.01 – duplikat karty 5–7.02 (strona biletów: Fri 05 Feb – Sun 07 Feb); Lounge Asia – godzina 19:30 (strona podawała czas CET) i prawdziwe miejsce; opis warsztatu SAF ze strony.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0afdb3e1-8160-4215-a6ab-bf500037d16e",
+   "expect": "Al Maktoum Mile",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "43ca00f5-292d-4375-af31-9438e6f6e15f",
+   "expect": "Al Rashidiya",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a6ce92f-50ea-4543-858f-7aa7240044ec",
+   "expect": "The Entisar",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "acfe2a7a-b4c5-40b3-b2b1-2f3bc3373adc",
+   "expect": "Shahama Stakes",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b2218e4d-a59a-4781-b6c1-3784e20c3b31",
+   "expect": "Business Bay Challenge",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e0b0ce07-ae0d-4a7b-9132-79aa2ea953c6",
+   "expect": "Maktoum Challenge",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d2e72fbe-02b0-44e5-bc80-4127d7e3f555",
+   "expect": "Le Porteur",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "expect": "Dubai Asian Meetup",
+   "set": {
+    "start_time": "19:30:00",
+    "end_time": "22:30:00",
+    "venue": "Lolita Pool Bar & Lounge, Pullman Dubai Downtown",
+    "area": "Marasi Drive, Downtown Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0b6d2cb7-a33c-44fe-8217-2574b9125884",
+   "expect": "Look Closely",
+   "set": {
+    "venue": "Al Shuwaiheen Studios, Arts Square",
+    "description": "A workshop for children aged 3 to 5 with an adult: families explore the Sharjah Art Foundation neighbourhood with a camera, photographing textures, shapes and shadows up close and from afar. Held in English and Arabic."
+   }
+  },
+  {
+   "table": "events",
+   "id": "054f367a-5505-4593-9124-64ce6c7bbd00",
+   "expect": "Yoga by the Beach",
+   "set": {
+    "venue": "The Beach, Sharjah Ladies Club"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e90a9622-954c-4ee3-8955-b48c0ffd2b13",
+   "expect": "Nitro Circus",
+   "set": {
+    "venue": "Liwa Village, Liwa"
+   }
+  }
+ ]
+}
