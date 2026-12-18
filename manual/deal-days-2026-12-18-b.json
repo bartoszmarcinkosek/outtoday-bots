@@ -1,0 +1,21 @@
+{
+ "note": "18.12.2026: Fairmont Ajman – oficjalna strona oferty (fairmont.com/ajman/offers) podaje „Booking Dates: Everyday” przy „Dive, Dine & Unwind: Pool Day Pass”, AED 225.",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "a5749c35-d0d2-4a10-9bef-d693597d62aa",
+   "expect": "Pool Day Pass",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  }
+ ]
+}
