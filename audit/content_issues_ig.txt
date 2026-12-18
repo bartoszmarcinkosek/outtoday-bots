@@ -367,3 +367,4 @@
 2026-12-18 | event | 9225d7b6-dea3-47e4-9401-2ec248589d57 | Abu Dhabi Festival: Dhafer Youssef | src:date | post @abu_dhabi_uncovered podaje datę 2026-12-18, karta 2026-12-19 [https://www.instagram.com/reel/DhFDhvnRXeY/] | open
 2026-12-18 | event | 1b60de1f-6547-4a64-af40-d9934fe593e6 | Orthodox Christmas Eve Dinner at Rixos Al Mairid | src:date | post @rixosalmairid podaje datę 2026-12-24, karta 2027-01-06 [https://www.instagram.com/reel/DhFUz6so1pt/] | open
 2026-12-18 | event | 0358e0f6-6728-4d81-a85d-ddd2833d4703 | Orthodox Christmas Day Brunch at Rixos Al Mairid | src:date | post @rixosalmairid podaje datę 2026-12-25, karta 2027-01-07 [https://www.instagram.com/reel/DhFUz6so1pt/] | open
+2026-12-19 | event | 64438162-1ec9-4ff9-b20e-a5be911a35bc | Winter Wonderblue | src:date | post @bluewatersdubai podaje datę 2026-12-25, karta 2026-12-12 [https://www.instagram.com/reel/DhFqDbJByx1/] | open
