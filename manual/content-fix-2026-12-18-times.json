@@ -1,0 +1,41 @@
+{
+ "note": "18.12.2026 (Bartosz: „ukryć do czasu potwierdzenia”): godziny biegów The Ripe Market 10.01 (17:00) i luty (16:30) usunięte – nietypowe dla serii, źródła się różnią (luty: 13.02 20:30 na stronie zapisów vs 14.02 16:30). Druga karta biegu lutowego (ten sam link) zdjęta. Kayan Wellness Festival: godziny 16:30–23:30 bez potwierdzenia na stronie, a sesja Open Circle Yoga jest w sobotę 30.01 o 12:00 – godziny usunięte, opis uzupełniony o rodzaje karnetów i wstęp do 16 lat (strona Platinumlist).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "start_time": null,
+    "end_time": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "start_time": null,
+    "end_time": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "e220e502-912c-474f-aa44-61c5657e3a0b",
+   "expect": "Trellis Hospital community run -4",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "29f02bdc-4510-49a8-893b-55547f694536",
+   "expect": "Kayan Wellness Festival",
+   "set": {
+    "start_time": null,
+    "end_time": null,
+    "description": "Kayan Wellness Festival 2027 is the region's largest wellness festival, held on Fahid Island in Abu Dhabi for its third edition. Attendees can join talks, movement and meditation sessions, live music, and wellness food and brand stalls across six zones. Passes cover one evening, one full day or all three days; under 16s go free with an adult."
+   }
+  }
+ ]
+}
