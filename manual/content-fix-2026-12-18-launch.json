@@ -1,0 +1,10 @@
+{
+ "note": "18.12.2026: zaległe zgłoszenia bota treści dla wydarzeń 19–27.12 (9 linii: 5 poprawek, 2 już poprawione wcześniej, 2 fałszywe). Każda poprawka z „expect”.",
+ "fix_ids": [
+  {"table": "events", "id": "f788ced7-c51f-46f7-8388-d62db1fe4362", "expect": "Saluki Championship", "set": {"description": "The final 1500m race of the 2026–2027 Arabian Saluki Championship, a sighthound racing series, takes place in Al Dhafra."}},
+  {"table": "events", "id": "79a4b0f4-ab92-4bab-bac2-3bc04f66727a", "expect": "DIY Charm Bar", "set": {"description": "The Noor Creative hosts a DIY jewellery-making corner inspired by Mina Zayed, where people make their own charms. Registration is required."}},
+  {"table": "events", "id": "b04b87b9-69fa-4d9e-a97a-01d5da0c4add", "expect": "Quizmas", "set": {"description": "A festive quiz night closing the year, with trivia, laughs and prizes at Buffalo Wings & Rings' Town Square branch, plus happy hour all night."}},
+  {"table": "events", "id": "eee1d5d0-d957-4aac-a5b9-b3c107767cf7", "expect": "Contemporary to Go", "set": {"kid_friendly": true}},
+  {"table": "events", "id": "17028a27-0656-4317-a5db-4a0706a1cb67", "expect": "Secret Letter", "set": {"kid_friendly": true}}
+ ]
+}
