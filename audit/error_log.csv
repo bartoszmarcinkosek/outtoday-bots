@@ -75,3 +75,6 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-18;zgłoszenia otwarte dla kart już zdjętych (zaległa kolejka);content_issues.txt;37 kart / 39 linii;linie zamknięte;zasada: na początku części A odczytać status wszystkich id z liniami open (diag_ids) i zamknąć linie kart zdjętych
 2026-12-18;dane w apce spóźnione ponad 2 h (jsDelivr blokował odświeżenia po kilkunastu prośbach na godzinę; zegar Snapshot spóźniony);snapshot.yml;–;odświeżone ręcznie;cdn-purge.yml co 10 min tylko przy zmianie danych + strażnik: paczka starsza niż 90 min tworzy się sama
 2026-12-18;reguły po błędach 17.12;manual_add / geocode / quality_free;–;–;fix_ids „expect” (zły tytuł → FIX|SKIP); Geocode i Snapshot po każdym ręcznym dodaniu; QF|POSTER dla kart z plakatu 2 dni przed startem; tools/visible.py przed „jest w apce”
+18.12.2026;notatka o stronie w opisie („the page invites…”, „listed as…”);różne (boty wydarzeń, Instagram);34 karty;opisy przepisane ręcznie;card_rules.NOTE_FLAG – nocna kontrola zgłasza QF|NOTE
+18.12.2026;zapis ceny „225.00 AED”;Platinumlist i inne;132 karty;ceny w zapisie „AED 225”;card_rules.norm_price – nocna poprawka AUTOFIX_PRICE
+18.12.2026;duplikat wydarzenia (ta sama data i miejsce, dwa źródła);Al Qana, Abu Dhabi Festival;6e6c0f5a, 2f44f548;jedna karta zdjęta;bez nowej reguły – skan par data+miejsce w nocnej kontroli

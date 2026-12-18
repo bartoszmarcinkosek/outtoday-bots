@@ -124,8 +124,12 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 if _n:
                     db.update(_t, {"id": r["id"]}, {_f: _n})
                     out("AUTOFIX_NOTE", _t, r, "notatka robocza usunięta z opisu")
-                elif r.get(_f) and (re.search(C.NOTE_PAT, r[_f], re.I) or C.NOTE_CLAUSE.search(r[_f]) or C.DANGLING.search(r[_f])):
+                elif r.get(_f) and (re.search(C.NOTE_PAT, r[_f], re.I) or C.NOTE_CLAUSE.search(r[_f]) or C.DANGLING.search(r[_f]) or C.NOTE_FLAG.search(r[_f])):
                     out("NOTE", _t, r, "notatka robocza w opisie – poprawić ręcznie: " + r[_f][:60])
+                _p = C.norm_price(r.get("price_text"))   # 18.12.2026: 132 ceny w zapisie „225.00 AED” – zapis poprawia się sam
+                if _p:
+                    db.update(_t, {"id": r["id"]}, {"price_text": _p})
+                    out("AUTOFIX_PRICE", _t, r, f"zapis ceny: {r['price_text']} → {_p}")
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
                     out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")

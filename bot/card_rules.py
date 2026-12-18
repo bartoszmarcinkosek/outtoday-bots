@@ -37,6 +37,25 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
+# 18.12.2026 (przegląd paczki danych przed premierą): 34 opisy miały zdania o stronie źródłowej, których NOTE_PAT nie znał.
+# NOTE_FLAG tylko zgłasza (QF|NOTE) – zdanie często niesie fakt (godzinę, datę sprzedaży), więc poprawia się je ręcznie, nie wycina.
+NOTE_FLAG = re.compile(r"\bthe (page|post|caption|listing|homepage) (invites|frames|notes|announces|bills|describes|promises)\b|\bper the (page|post|listing)\b"
+                       r"|\b(is|are) listed (as|on|by|under|with)\b|\blisted (on|by) [\w' .-]{2,40}?(calendar|line-?up|bill|page|website)\b"
+                       r"|\bon the (page|homepage|listing)\b|\bcomment on the post\b|\bschedule not stated\b", re.I)
+
+
+def norm_price(p):
+    """„225.00 AED” → „AED 225”, „AED 100.00” → „AED 100”. Tylko zapis – kwoty i waluty się nie zmieniają (walut nie przeliczamy). None = bez zmian."""
+    if not p or not re.search(r"\d\.00(?!\d)|\b\d[\d,]* AED\b", p):
+        return None
+    q = re.sub(r"(\d)\.00(?!\d)", r"\1", p)
+    # zamiana „80 AED” → „AED 80” tylko gdy cena nie ma już zapisu „AED 80” (inaczej „kids 6–12 AED 175” psuło się na „6–AED 12 175”)
+    # i nie jest zakresem („100 - 200 AED” zostaje)
+    if not re.search(r"AED\s?\d", q) and not re.search(r"\d\s?[-–]\s?\d[\d,]* AED", q):
+        q = re.sub(r"(?<![\d.,])(\d[\d,]*) AED\b", r"AED \1", q)
+    return q if q != p else None
+
+
 def strip_clauses(text):
     """Opis bez dopisków-notatek na końcu zdania i bez urwanych końcówek albo None, gdy nic do usunięcia."""
     if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text)):
