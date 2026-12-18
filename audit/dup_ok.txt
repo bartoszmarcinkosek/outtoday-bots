@@ -1,0 +1,11 @@
+# Pary kart wydarzeń sprawdzone jako RÓŻNE wydarzenia (QF|DUP ich nie zgłasza). Format: id8 id8 # opis
+52ee117a 80d6780d # Artist's Room – różni artyści
+52ee117a e11c0b88 # Artist's Room – różni artyści
+80d6780d e11c0b88 # Artist's Room – różni artyści
+27f6c89f 155aa47f # SeaWorld – nocleg i osobny program
+08480151 56044a8f # Korean Cultural Center – dwa różne kursy
+6c7dfdce b27857b4 # Marriott Harbour – Prime52 i Observatory to dwie sale
+54f601f2 df208256 # DIMC – dwa różne wyścigi
+3e9f7cfd a788bfad # Animenia – spotkanie i koncert
+f2fae414 7c8a9cff # Candlelight – dwa programy
+617c271b 664243fa # Candlelight – dwa programy

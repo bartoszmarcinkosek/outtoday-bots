@@ -56,6 +56,49 @@ def norm_price(p):
     return q if q != p else None
 
 
+# 18.12.2026 (Bartosz „tak”): duplikaty – ta sama data startu, to samo miejsce i wspólne słowo w tytule (dwa źródła tego samego wydarzenia).
+_STOP = set("the and for with from at in on of a an to by live night show event festival edition dubai abu dhabi sharjah ajman fujairah uae day evening party "
+            "christmas eve new year years nye brunch dinner lunch family festive special presents featuring concert tour 2026 2027".split())
+
+
+def _toks(t):
+    return {w for w in re.findall(r"[a-z0-9]+", (t or "").lower().replace("’", "").replace("'", "")) if len(w) > 2}
+
+
+def dup_pairs(events, ok_file=None):
+    """Pary (a, b) kart wydarzeń, które wyglądają na to samo wydarzenie. Tylko zgłoszenie – decyduje kontrola (część B), nic nie znika samo.
+    ok_file (audit/dup_ok.txt): pary już sprawdzone jako RÓŻNE wydarzenia – „id8 id8 # opis” w linii – nie wracają w zgłoszeniach."""
+    ok = set()
+    try:
+        for ln in open(ok_file, encoding="utf-8") if ok_file else ():
+            w = ln.split("#")[0].split()
+            if len(w) == 2:
+                ok.add(frozenset(w))
+    except OSError:
+        pass
+    by = {}
+    for e in events:
+        if e.get("venue"):
+            by.setdefault((e["start_date"], e.get("city") or ""), []).append(e)
+    res = []
+    for grp in by.values():
+        for i, a in enumerate(grp):
+            va, ta = _toks(a["venue"]), _toks(a.get("title"))
+            for b in grp[i + 1:]:
+                vb, tb = _toks(b["venue"]), _toks(b.get("title"))
+                if not va or not vb or len(va & vb) / len(va | vb) < 0.6:
+                    continue
+                if (a.get("end_date") or a["start_date"]) != (b.get("end_date") or b["start_date"]):
+                    continue
+                if a.get("start_time") and b.get("start_time") and a["start_time"] != b["start_time"]:
+                    continue
+                if frozenset((a["id"][:8], b["id"][:8])) in ok:
+                    continue
+                if (ta & tb) - _STOP - (va | vb):
+                    res.append((a, b))
+    return res
+
+
 def strip_clauses(text):
     """Opis bez dopisków-notatek na końcu zdania i bez urwanych końcówek albo None, gdy nic do usunięcia."""
     if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text)):

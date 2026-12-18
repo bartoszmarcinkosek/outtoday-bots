@@ -3,7 +3,8 @@ EXPIRED – oferta po terminie valid_until; DATES – koniec przed początkiem; 
 NOEND – wydarzenie „ciągłe” (start ponad 60 dni temu, bez daty końca); LONG – trwa ponad 400 dni.
 9.12.2026 (Bartosz: „jak to naprawić na zawsze?”): NO_PIN – karta bez pinezki; SHORT_DESC – opis krótszy niż 60 znaków
 (oferty: 30); NO_HOURS – miejsce bez godzin (plaże i wycieczki pominięte). QF|SUM|... – liczniki; dopisywane też do audit/quality_trend.txt,
-żeby było widać, czy braków ubywa."""
+żeby było widać, czy braków ubywa.
+18.12.2026: DUP – dwie karty tego samego wydarzenia (data + miejsce + słowo w tytule); tylko zgłoszenie."""
 import datetime as dt
 import os
 import sys
@@ -77,7 +78,7 @@ import re  # noqa: E402
 # 9.12.2026 (Bartosz „4 ok”): cotygodniowy brunch / ladies' night zapisany jako wydarzenie na miesiące pokazuje się w apce codziennie –
 # takie karty przenosimy do ofert (deals z dniem tygodnia). QF|WEEKLY = kandydat do przeniesienia.
 WEEKLY = re.compile(r"\bevery\s+(?:mon|tues|wednes|thurs|fri|satur|sun)day|\bweekly\b|\bbrunch\b|ladies'? ?(?:night|day)|happy hour|\bbusiness lunch", re.I)
-ev = db.get("events", {"select": "id,title,city,start_date,end_date,lat,lng,venue,description,created_at,days_of_week,source_name", "status": "eq.approved", "limit": "20000"})
+ev = db.get("events", {"select": "id,title,city,start_date,end_date,start_time,lat,lng,venue,description,created_at,days_of_week,source_name", "status": "eq.approved", "limit": "20000"})
 for e in ev:
     end = e.get("end_date") or e["start_date"]
     if end < T and e.get("end_date"):
@@ -97,6 +98,15 @@ for e in ev:
     if e.get("end_date") and not e.get("days_of_week") and (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days > 6 \
             and WEEKLY.search(f"{e.get('title') or ''} {e.get('description') or ''}"):
         out("WEEKLY", "events", e, f"{e['start_date']} .. {e['end_date']} – cotygodniowe? oferta (brunch, ladies night…) → przenieść do ofert; koncert/zajęcia/pokaz → ustawić dni: fix_ids \"days_of_week\": [6] (0 = niedziela), gdy strona potwierdza dzień")
+# 18.12.2026 (Bartosz „tak”): QF|DUP – dwie karty tego samego wydarzenia (ta sama data, miejsce i słowo w tytule). Tylko zgłoszenie:
+# kontrola (część B) otwiera obie, zostawia kartę organizatora / pełniejszą, drugą odrzuca przez fix_ids z "expect".
+# Para sprawdzona jako RÓŻNE wydarzenia → dopisać do audit/dup_ok.txt („id8 id8 # opis”), żeby nie wracała co noc.
+try:
+    import card_rules as _C
+    for _a, _b in _C.dup_pairs([e for e in ev if (e.get("end_date") or e["start_date"]) >= T], os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "dup_ok.txt")):
+        out("DUP", "events", _a, f"{_a['start_date']} {_a.get('venue')} – druga karta: {_b['id']} „{(_b.get('title') or '')[:50]}”")
+except Exception as _e:
+    print(f"QF|WARN|dup: {_e}")
 for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng,venue,details,created_at", "status": "eq.approved", "limit": "20000"}):
     if d.get("valid_until") and d["valid_until"] < T:
         out("EXPIRED", "deals", d, d["valid_until"])

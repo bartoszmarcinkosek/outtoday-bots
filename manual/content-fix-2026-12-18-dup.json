@@ -1,0 +1,30 @@
+{
+ "note": "18.12.2026: duplikaty znalezione nową regułą QF|DUP. Adopcja psów 19.12 – zostaje karta ze strony organizatora; bieg 14.03.2027 – dwie karty z tym samym linkiem, zostaje ta z godziną (tytuł i opis poprawione).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "8bc88ef7-2920-406b-9f75-25da034e81ae",
+   "expect": "Stray Dogs Center Adoption",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "520f5d02-09a4-42fc-8ffc-75ab799dd181",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da1146ae-1bee-4928-9d98-6094151000b2",
+   "expect": "Trellis Hospital community run",
+   "set": {
+    "title": "Community Run at The Ripe Market – Run 5",
+    "description": "The fifth run of the Trellis Hospital community run series at The Ripe Market in the Dubai Police Academy park, starting at 6:00 am."
+   }
+  }
+ ]
+}
