@@ -1,0 +1,45 @@
+{
+ "note": "18.12.2026 (Bartosz: oferty małych emiratów, „zrób 3”): stały tygodniowy program Lumi Beach w The Beach Hotel Umm Al Quwain – strona hotelu thebeachhoteluaq.com/lumi-beach-umm-al-quwain/ otwarta botem. Wpisane tylko dni i rabaty podane na stronie; godzin strona nie podaje (poza wstępem pań do 15:00). Pinezkę dodaje geocode po Manual add.",
+ "deals": [
+  {
+   "title": "Afro Oasis Ladies Day at Lumi Beach",
+   "deal_type": "ladies_night",
+   "venue": "Lumi Beach, The Beach Hotel Umm Al Quwain",
+   "area": "Al Raas",
+   "city": "Umm Al Quwain",
+   "official_url": "https://thebeachhoteluaq.com/lumi-beach-umm-al-quwain/",
+   "days_of_week": [4],
+   "price_text": "Free entry for ladies until 3 pm; 30% off drinks",
+   "details": "Every Thursday at Lumi Beach: ladies get free entry until 3 pm, Afro beats and sunset music, and 30% off alcoholic drinks, cold plunges and hotel stays.",
+   "ladies_only": true,
+   "status": "pending",
+   "source_name": "Strona hotelu (The Beach Hotel Umm Al Quwain)"
+  },
+  {
+   "title": "Salt & Spritz: 50% Off Pitchers at Lumi Beach",
+   "deal_type": "happy_hour",
+   "venue": "Lumi Beach, The Beach Hotel Umm Al Quwain",
+   "area": "Al Raas",
+   "city": "Umm Al Quwain",
+   "official_url": "https://thebeachhoteluaq.com/lumi-beach-umm-al-quwain/",
+   "days_of_week": [2],
+   "price_text": "50% off signature pitchers",
+   "details": "Every Tuesday at Lumi Beach, the beach bar of The Beach Hotel Umm Al Quwain, signature pitchers are half price, from cocktails to alcohol-free mixes.",
+   "status": "pending",
+   "source_name": "Strona hotelu (The Beach Hotel Umm Al Quwain)"
+  },
+  {
+   "title": "BOGO Bliss: Second Bottle Free at Lumi Beach",
+   "deal_type": "happy_hour",
+   "venue": "Lumi Beach, The Beach Hotel Umm Al Quwain",
+   "area": "Al Raas",
+   "city": "Umm Al Quwain",
+   "official_url": "https://thebeachhoteluaq.com/lumi-beach-umm-al-quwain/",
+   "days_of_week": [1],
+   "price_text": "Buy one bottle, get the second free",
+   "details": "Every Monday at Lumi Beach: buy one bottle of selected alcoholic drinks and get the second one free, with sea views from the beach.",
+   "status": "pending",
+   "source_name": "Strona hotelu (The Beach Hotel Umm Al Quwain)"
+  }
+ ]
+}

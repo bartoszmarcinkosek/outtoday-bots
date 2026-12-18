@@ -1,0 +1,38 @@
+{
+ "note": "18.12.2026 (Bartosz: małe emiraty, „zrób 3”): diag_places_discover – 58 kandydatów, prawie wszystko już było pod inną pisownią (Jebel/Jabal, Heera/Heerah, Al Zorah, Zakher, Mubazzarah, Wadi Abadilah, Jais, Naqab). Nowe: Rolla Square Park i Souq Al Rolla (Szardża). Wadi Naqab Trail dostaje pinezkę startu szlaku z Google (Wadi Naqab Hiking Starting Point). Pominięte: malle, hipermarkety, warsztaty, kina, wypożyczalnie skuterów wodnych, Al Ain Palace Museum (zamknięte – zdjęte 29.11).",
+ "places": [
+  {
+   "name": "Rolla Square Park",
+   "category": "parks",
+   "city": "Sharjah",
+   "area": "Al Ghuwair",
+   "lat": 25.355977,
+   "lng": 55.391535,
+   "description": "A popular public park in the heart of old Sharjah, next to Rolla Square, with playgrounds, fountains, walking paths and lawns. A small entrance fee applies, and it is busy with families in the evenings.",
+   "status": "pending",
+   "source_name": "Google Maps (diag_places_discover)"
+  },
+  {
+   "name": "Souq Al Rolla",
+   "category": "markets",
+   "city": "Sharjah",
+   "area": "Rolla",
+   "lat": 25.354809,
+   "lng": 55.38793,
+   "description": "A traditional covered souq near Rolla Square in old Sharjah, with small shops selling clothes, fabrics, perfumes, household goods and souvenirs at local prices.",
+   "status": "pending",
+   "source_name": "Google Maps (diag_places_discover)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "14faf6bf-3a5d-4a50-9bf9-ac001dd179fd",
+   "expect": "Wadi Naqab",
+   "set": {
+    "lat": 25.715003,
+    "lng": 56.106311
+   }
+  }
+ ]
+}
