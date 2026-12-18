@@ -1,0 +1,7 @@
+{"note":"18.12.2026: Brunchtopia w Creek Kitchen sprawdzona na Platinumlist: 25.12.2026, 13:00–16:00, Marriott Marquis Dubai Creek, cena od AED 95, pakiety z napojami bezalkoholowymi, domowymi albo bąbelkami, dzieci 6–12 osobny pakiet, do 6 lat gratis. Link poprawiony (był do McGettigan's), cena poprawiona (była AED 116). Karta wraca przez bramkę qa-pending.",
+ "fix_ids":[{"table":"events","id":"006458f2-ada1-4eca-831e-a6626ef39067","expect":"Brunchtopia","set":{
+  "official_url":"https://dubai.platinumlist.net/event-tickets/christmas-day-brunchtopia-at-creek-kitchen",
+  "venue":"Creek Kitchen, Marriott Marquis Dubai Creek",
+  "end_time":"16:00",
+  "price_text":"From AED 95; under 6 free",
+  "description":"A Christmas Day brunch at Creek Kitchen in Marriott Marquis Dubai Creek, with an international buffet, live cooking stations and live entertainment. Packages come with soft drinks, house drinks or bubbles, there is a kids' package for ages 6–12, and under 6s dine free."}}]}
