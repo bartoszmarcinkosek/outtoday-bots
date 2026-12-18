@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: write   # strażnik: może uruchomić Snapshot, gdy paczka jest za stara
 concurrency:
   group: cdn-purge
   cancel-in-progress: false
@@ -23,6 +24,7 @@ jobs:
       - name: Porównaj i odśwież
         env:
           REPO: ${{ github.repository }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
           import hashlib, json, os, subprocess, sys, time, datetime as dt
@@ -40,6 +42,14 @@ jobs:
           try: age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(cgen.replace("Z", "+00:00"))).total_seconds() / 3600
           except Exception: pass
           print(f"CP|repo {mine} {gen}|cdn {theirs} {cgen}|wiek pliku na CDN {age_h:.1f} h")
+          # Strażnik (18.12.2026): zegar GitHuba bywa spóźniony o godziny – gdy paczka w repo jest starsza niż 90 min, uruchom Snapshot.
+          try:
+              rage = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(gen.replace("Z", "+00:00"))).total_seconds() / 60
+          except Exception:
+              rage = 9999
+          if rage > 90:
+              r = subprocess.run(["gh", "workflow", "run", "snapshot.yml", "-R", repo, "--ref", "main"], capture_output=True, text=True)
+              print(f"CP|STRAŻNIK|paczka w repo ma {rage:.0f} min – uruchamiam Snapshot: {'ok' if r.returncode == 0 else r.stderr[:150]}")
           if mine == theirs and age_h < 6:
               print("CP|bez zmian – nie odświeżam"); sys.exit(0)
           res = subprocess.run(["curl", "-s", "-m", "40", f"https://purge.jsdelivr.net/gh/{repo}@data/snapshot.json"], capture_output=True).stdout.decode()[:400]

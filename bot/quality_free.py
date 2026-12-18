@@ -77,7 +77,7 @@ import re  # noqa: E402
 # 9.12.2026 (Bartosz „4 ok”): cotygodniowy brunch / ladies' night zapisany jako wydarzenie na miesiące pokazuje się w apce codziennie –
 # takie karty przenosimy do ofert (deals z dniem tygodnia). QF|WEEKLY = kandydat do przeniesienia.
 WEEKLY = re.compile(r"\bevery\s+(?:mon|tues|wednes|thurs|fri|satur|sun)day|\bweekly\b|\bbrunch\b|ladies'? ?(?:night|day)|happy hour|\bbusiness lunch", re.I)
-ev = db.get("events", {"select": "id,title,city,start_date,end_date,lat,lng,venue,description,created_at,days_of_week", "status": "eq.approved", "limit": "20000"})
+ev = db.get("events", {"select": "id,title,city,start_date,end_date,lat,lng,venue,description,created_at,days_of_week,source_name", "status": "eq.approved", "limit": "20000"})
 for e in ev:
     end = e.get("end_date") or e["start_date"]
     if end < T and e.get("end_date"):
@@ -90,6 +90,10 @@ for e in ev:
         out("LONG", "events", e, f"{e['start_date']} .. {e['end_date']}")
     pin("events", e)
     gaps("events", e, e.get("description"), 60)
+    # 18.12.2026 (Bartosz „tak”): karta dodana tylko z plakatu (source_name zaczyna się od „Plakat”) – 2 dni przed startem
+    # sprawdzić jeszcze raz u organizatora (strona, oficjalne konto), czy termin i godzina się nie zmieniły.
+    if (e.get("source_name") or "").startswith("Plakat") and today <= dt.date.fromisoformat(e["start_date"]) <= today + dt.timedelta(days=2):
+        out("POSTER", "events", e, f"start {e['start_date']} – tylko z plakatu: potwierdzić u organizatora (część B)")
     if e.get("end_date") and not e.get("days_of_week") and (dt.date.fromisoformat(e["end_date"]) - dt.date.fromisoformat(e["start_date"])).days > 6 \
             and WEEKLY.search(f"{e.get('title') or ''} {e.get('description') or ''}"):
         out("WEEKLY", "events", e, f"{e['start_date']} .. {e['end_date']} – cotygodniowe? oferta (brunch, ladies night…) → przenieść do ofert; koncert/zajęcia/pokaz → ustawić dni: fix_ids \"days_of_week\": [6] (0 = niedziela), gdy strona potwierdza dzień")

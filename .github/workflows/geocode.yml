@@ -4,7 +4,7 @@ on:
   schedule:
     - cron: "23 21 * * *"   # co noc 01:23 Dubaj – nowe wpisy dostają pinezki (darmowe, OpenStreetMap)
   workflow_run:   # pinezki dla nowych wpisów zaraz po bocie wydarzeń (wcześniej uruchamiało zadanie Claude)
-    workflows: ["Events bot"]
+    workflows: ["Events bot", "Manual add"]   # 18.12.2026: także po ręcznym dodaniu – karta bez pinezki jest w apce ukryta do 30 h
     types: [completed]
   workflow_dispatch:
     inputs:

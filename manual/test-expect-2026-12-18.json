@@ -1,0 +1,8 @@
+{
+ "note": "18.12.2026: test nowej blokady „expect” (bez zmian w danych): 1) zły expect → pominięte, 2) brak expect przy zmianie miejsca → pominięte, 3) dobry expect → zastosowane (ta sama wartość co w bazie).",
+ "fix_ids": [
+  {"table": "events", "id": "87a270bc-aed3-4f95-91dc-fa65e41f809d", "expect": "Fanzone", "set": {"kid_friendly": true}},
+  {"table": "events", "id": "87a270bc-aed3-4f95-91dc-fa65e41f809d", "set": {"venue": "Saqr Public Park"}},
+  {"table": "events", "id": "87a270bc-aed3-4f95-91dc-fa65e41f809d", "expect": "Farmers' Gathering", "set": {"venue": "Saqr Public Park"}}
+ ]
+}

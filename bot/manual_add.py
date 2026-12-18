@@ -158,7 +158,21 @@ def main() -> int:
                     if _st in (404, 410):
                         print(f"FIX|SKIP|{r['table']}|{r['id']}|martwy link ({_st}): {fix[_lk][:120]}")
                         fix.pop(_lk)
-            if fix and db.get(r["table"], {"select": "id", "id": f"eq.{r['id']}"}):
+            # 18.12.2026 (Bartosz „tak”, po pomyłce z 17.12 – poprawka trafiła w kartę „Fanzone” zamiast „ANZU”): gdy poprawka zmienia
+            # tytuł, nazwę, miejsce albo miasto, plik MUSI podać "expect": fragment obecnego tytułu/nazwy karty. Brak albo niezgodność
+            # → poprawka pominięta (FIX|SKIP). Dla pozostałych pól "expect" jest opcjonalne, ale gdy jest – też musi się zgadzać.
+            _nm = "name" if r["table"] == "places" else "title"
+            _row = db.get(r["table"], {"select": f"id,{_nm}", "id": f"eq.{r['id']}"})
+            _cur = ((_row[0].get(_nm) if _row else "") or "")
+            _exp = r.get("expect")
+            if fix and _row and (_exp or any(k in fix for k in ("title", "name", "venue", "city"))):
+                if not _exp:
+                    print(f"FIX|SKIP|{r['table']}|{r['id']}|brak \"expect\" przy zmianie tytułu/miejsca/miasta (karta: {_cur[:60]})")
+                    continue
+                if str(_exp).lower() not in _cur.lower():
+                    print(f"FIX|SKIP|{r['table']}|{r['id']}|tytuł się nie zgadza: oczekiwano „{_exp}”, karta to „{_cur[:60]}”")
+                    continue
+            if fix and _row:
                 db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
         # "update_deals": [{"title":..., "venue":..., "set": {...}}] – poprawki z oficjalnej strony.

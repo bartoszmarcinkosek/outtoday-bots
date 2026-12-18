@@ -7,7 +7,7 @@ on:
     - cron: "7 * * * *"   # co godzinę (zapas, gdy coś nie wywoła po zmianie)
   workflow_run:
     workflows: ["Manual add", "QA after bots (rule 26.11.2026)", "QA pending (sprawdź i zatwierdź czekające)", "Events bot",
-                "Instagram (official accounts -> pending events)", "Photo AI check (nowe karty)", "Quality daily (linki, duplikaty, daty, pinezki, źródła)"]
+                "Instagram (official accounts -> pending events)", "Photo AI check (nowe karty)", "Geocode (współrzędne miejsc z OpenStreetMap)", "Quality daily (linki, duplikaty, daty, pinezki, źródła)"]
     types: [completed]
   workflow_dispatch:
 permissions:
