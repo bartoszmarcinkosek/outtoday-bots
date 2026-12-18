@@ -24,7 +24,7 @@ BOX = {"Dubai": (24.60, 25.45, 54.85, 56.20), "Abu Dhabi": (22.50, 25.30, 51.40,
 def out(code, table, r, detail):
     if code in ("NO_PIN", "SHORT_DESC", "NO_HOURS"):
         detail = ("NEW " if is_new(r) else "OLD ") + str(detail)
-    print("QF|" + "|".join(str(x).replace("|", "/")[:120] for x in (code, table, r["id"], r.get("city") or "", r.get("title") or r.get("name") or "", detail)))
+    print("QF|" + "|".join(str(x).replace("|", "/")[:260] for x in (code, table, r["id"], r.get("city") or "", r.get("title") or r.get("name") or "", detail)))
 
 
 def pin(table, r):
@@ -104,7 +104,7 @@ for e in ev:
 try:
     import card_rules as _C
     for _a, _b in _C.dup_pairs([e for e in ev if (e.get("end_date") or e["start_date"]) >= T], os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "dup_ok.txt")):
-        out("DUP", "events", _a, f"{_a['start_date']} {_a.get('venue')} – druga karta: {_b['id']} „{(_b.get('title') or '')[:50]}”")
+        out("DUP", "events", _a, f"{_a['start_date']} {_a.get('venue')} – druga karta: {_b['id'][:8]} „{(_b.get('title') or '')[:40]}”. To samo? zostaw kartę organizatora, drugą odrzuć (fix_ids + expect). Różne? dopisz parę do audit/dup_ok.txt")
 except Exception as _e:
     print(f"QF|WARN|dup: {_e}")
 for d in db.get("deals", {"select": "id,title,city,valid_until,lat,lng,venue,details,created_at", "status": "eq.approved", "limit": "20000"}):
