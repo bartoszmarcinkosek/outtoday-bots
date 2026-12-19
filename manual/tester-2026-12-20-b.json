@@ -1,0 +1,18 @@
+{
+ "note": "Tester B 20.12.2026: 140 kart (oferty najdawniej oglądane, 4.12). Bez odrzuceń. Poprawione: Trellis Community Run – tytuły z miesiącem (dwa różne biegi serii, potwierdzone na stronach zapisów: 14.03 i 2.05.2027), opis biegu 6. Zdjęcia: Wine and Cheese, Moules Frites, COCO Ladies Day, Night Swim (Mama Shelter) – PHOTO_PICK; reguła night_out-1 nie przy basenie.",
+ "update_event_ids": [
+  {
+   "id": "6a66d7e2-e3d0-44cd-9c5d-f91fcaca56e4",
+   "set": {
+    "title": "Trellis Hospital Community Run (March)"
+   }
+  },
+  {
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "title": "Trellis Hospital Community Run (May)",
+    "description": "Non-competitive community run at The Ripe Market, Dubai Police Academy, part of the Trellis Hospital Community Run series (October 2026 to May 2027): 2.5, 5, 10 and 15 km distances for all ages, medals and goodies for every runner."
+   }
+  }
+ ]
+}

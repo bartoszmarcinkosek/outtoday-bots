@@ -920,7 +920,8 @@ const ONLY_IF = new Map<string, RegExp>([
   ['lm_louvre_in-3', /draw|sketch|art class|workshop|life drawing|atelier/i],
   // kontrola doboru zdjęć 27.11: zdjęcia z konkretną kuchnią / czynnością tylko dla pasujących kart
   // panie śpiewające na scenie: nie dla after party z DJ-em (Mama's Brunch After Party – tester A 28.11)
-  ['night_out-1', /karaoke|open mic|live (music|band)|band|singer|gig|after ?dark|night shift|raise a mic/i],
+  // tester B 20.12: „Mama After Dark – Night Swim” (basen na dachu) dostawał śpiewające panie – nie przy basenie / pływaniu
+  ['night_out-1', /^(?![\s\S]*(\bswim|pool\b))[\s\S]*(karaoke|open mic|live (music|band)|band|singer|gig|after ?dark|night shift|raise a mic)/i],
   ['dinner-5', /arab|leban|mezze|emirati|turkish|shawarma|middle east|oriental|syrian|iftar|sultan|levant|majlis|persian|moroccan|dawat|journey to the orient/i],
   ['dinner-6', /(?!)/],  // Florencja w tle – to nie ZEA (29.11)
   ['lunch-5', /dim sum|chinese|cantonese|yum cha|asian|teahouse/i],
@@ -1793,6 +1794,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['89cff76e-b686-4737-97fd-7576a22ad3a5', ['day_pass-7']],  // tester B 20.12: Mama After Dark – Night Swim (basen wieczorem) – śpiewające panie / restauracja
+  ['ab4bf879-76c3-4148-9e7d-71a8942e448f', ['happy_hour-8']],  // tester B 20.12: Wine and Cheese (McGettigan's Souk Madinat) – grillowane mięso z Burj Al Arab zamiast wina i serów
+  ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['dinner-3']],  // tester B 20.12: Moules Frites (Belgian Beer Cafe) – pub z meczem zamiast owoców morza
+  ['83c2db52-af77-4281-a19f-0c82145674ed', ['ladies_night-95']],  // tester B 20.12: COCO Ladies Day (restauracja z sziszą) – basen infinity nad morzem
   ['466413ca-ba86-4737-92f2-fc61f0c0158d', ['jazz-1']],  // tester A 20.12: Jahari Stampley Trio (jazz, Black Box NYUAD) – dziedziniec kampusu bez występu
   ['5b47fa60-aa2d-44fb-aea4-d444dd0ddf1a', ['workshop-81']],  // tester A 20.12: Children's Urban Imagination Lab (warsztat dla dzieci) – latawiec w parku
   ['5432f80b-909c-499a-9142-387c27ee9e01', ['chess-1']],  // tester A 20.12: Weekend Kids Chess Tournament – piknik z latawcem
