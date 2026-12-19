@@ -13,7 +13,7 @@ SHOTS = sorted(glob.glob(os.path.join(os.environ["GITHUB_WORKSPACE"], "app/store
 LOC = "en-US"
 
 NAME = "OutToday: UAE Events & Deals"
-SUBTITLE = "Things to do in Dubai & AD"
+SUBTITLE = "Things to do in all 7 emirates"  # 19.12.2026 Bartosz: nie tylko Dubaj i AD; wejdzie z wersją 1.0.1
 PROMO = ("What's on today across the UAE: concerts, festivals, brunches, happy hours, beaches and family days out, "
          "with prices and times from official pages.")
 KEYWORDS = "dubai,abu dhabi,events,things to do,brunch,happy hour,ladies night,concerts,weekend,expat,sharjah"
