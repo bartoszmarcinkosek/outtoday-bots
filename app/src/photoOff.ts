@@ -354,4 +354,8 @@ export const PHOTO_OFF = new Set<string>([
   '2838cde9-5618-4d59-ba51-85c39462aa34', // Seaside Romantic Getaway – AI 2026-12-19: A festival concert doesn't match a romantic seaside hotel getaway in Ajman. (było festivals-3)
   '8db9fc54-683e-4867-9d82-7b72c7f7e90a', // Shawka Hump Race – AI 2026-12-19: Shows tennis, but the card is a race, a different kind of activity. (było sport-3)
   'a48b1075-cdf3-4e3f-8f98-f980e4c13558', // Season of Joy Winter Shows at Barari Outlet Mall – AI 2026-12-19: Shows a beach and sea for an inland Al Ain mall event. (było family-4)
+  '77879474-4615-4d65-ad02-745ebdad537f', // Yallah Bowling Sunday 9pm – AI 2026-12-19: Shows padel, not bowling lanes or a bowling centre. (było sport-50)
+  'd46890dd-a221-4295-9623-b7e3226230b6', // Adult Musical Theatre Workshop – AI 2026-12-19: Shows a design or planning meeting, not a musical theatre or performing arts workshop. (było workshop-80)
+  '72a73f22-d301-4a9b-8da4-ba5b2dcec18d', // Winter Break Kids Activities – AI 2026-12-19: Adult resort pool scene, not a kids' winter activity program at a Sharjah mall. (było day_pass-5)
+  'fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc', // Unlimited Mussels & Fries – AI 2026-12-19: Shows a fish fillet dish, not mussels and fries; the card's signature food is absent. (było lunch-1)
 ]);
