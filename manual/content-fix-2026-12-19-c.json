@@ -1,0 +1,126 @@
+{
+ "note": "19.12.2026 11:07: część D – 8 godzin z postów oficjalnych kont Instagram; część F2 – 7 opisów ze stron (urwane zdanie, daty w opisie, opis bez faktów); Animal Enrichment Family Day zdjęte – strona wydarzeń Dubai Safari Park wymienia na grudzień tylko Winter Camp i Wild Festive Season.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "237d95db-3858-42a8-a095-1c8cd2d10d00",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b47fa60-aa2d-44fb-aea4-d444dd0ddf1a",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "79a4b0f4-ab92-4bab-bac2-3bc04f66727a",
+   "set": {
+    "start_time": "17:30",
+    "end_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4aa22a9d-019e-4dbf-ba28-650af8170a1a",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb8f288a-645e-4af8-af29-6e79c2b24323",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff16e81e-dcc9-4f4d-8229-78f1f4bd943a",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7e5b4205-3e94-4b90-bcf6-06660ff0160a",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "00:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8b16e469-19e3-4587-bd6d-20ed6fae7147",
+   "set": {
+    "start_time": "13:30",
+    "end_time": "16:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9a9855a3-f224-4b2c-bbe6-dc6e98fd1afc",
+   "set": {
+    "description": "A mountain trail run through Ajman's Masfout highlands, with 10 km and 24 km routes over steep climbs, fast descents, rocky trails, water crossings and forest paths. Trail shoes with strong grip and a hydration pack are recommended."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a7accf9a-2849-495a-a941-aeffeaa6ffce",
+   "set": {
+    "description": "A cross-country run starting from the Melia Desert Palm hotel, over grass polo fields, sandy tracks and tree-lined estate roads past grazing horses. Run or walk 3 km, 5 km or 10 km; parents and children can run together."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc9bbfd0-2bb4-426d-a0b9-48a2b3a033b7",
+   "set": {
+    "description": "A cross-country run starting from the Melia Desert Palm hotel, over grass polo fields, sandy tracks and tree-lined estate roads. Run or walk 3 km, 5 km, 10 km or 15 km; entry includes a medal, shirt, timing and refreshments."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e08642c6-9c42-428f-bf04-fc71f11255f5",
+   "set": {
+    "description": "Second race of the Oceanic Multisport Series: a sea swim, a bike ride on city roads managed by Sharjah Police and a run on the Khorfakkan Corniche jogging track. Olympic, sprint, super sprint and junior distances, plus mixed relay teams of two or three."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d68e06eb-e2d9-492e-959e-0f0a929424b2",
+   "set": {
+    "description": "Triathlon organised by Super Sports: a swim in the calm bay of Mamzar Beach Park, a bike leg on roads closed to traffic and a run inside the park beside the beach. Suited to first-timers, with relay teams of two or three welcome."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b795e9c-ea91-4b8e-a632-a21a20c62031",
+   "set": {
+    "description": "A family edutainment event introducing visitors to marine life and its conservation through interactive activities and educational workshops, with a main theatrical performance inspired by the world of the seas."
+   }
+  },
+  {
+   "table": "events",
+   "id": "86c192f2-e168-49db-87d1-90b035957d6b",
+   "set": {
+    "description": "A two-day desert driving and navigation challenge for teams, about 100 km on day one and 50 km on day two with an overnight camp. It is not a race: teams plan the shortest safe route and carry their own fuel and camping supplies."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f3dafd72-ae05-42b6-8a65-1f167668ea8f",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Animal Enrichment"
+  }
+ ]
+}

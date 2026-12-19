@@ -1,0 +1,29 @@
+{
+ "note": "19.12.2026 11:07 część F1: OpenStreetMap – Desert Palm Dubai (Al Awir Road; strona zawodów: start z hotelu Melia Desert Palm) i Al Mamzar Park (strona: pływanie w zatoce Mamzar Beach Park, bieg w parku).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a7accf9a-2849-495a-a941-aeffeaa6ffce",
+   "set": {
+    "lat": 25.16662,
+    "lng": 55.44477
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc9bbfd0-2bb4-426d-a0b9-48a2b3a033b7",
+   "set": {
+    "lat": 25.16662,
+    "lng": 55.44477
+   }
+  },
+  {
+   "table": "events",
+   "id": "d68e06eb-e2d9-492e-959e-0f0a929424b2",
+   "set": {
+    "lat": 25.32188,
+    "lng": 55.34992
+   }
+  }
+ ]
+}
