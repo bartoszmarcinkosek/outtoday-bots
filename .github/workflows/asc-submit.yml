@@ -1,4 +1,4 @@
-name: App Store – wyślij do przeglądu (ręczne wydanie)
+name: App Store – wyślij do przeglądu (wydanie po zatwierdzeniu)
 
 on:
   workflow_dispatch:

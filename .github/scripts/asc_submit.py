@@ -70,7 +70,7 @@ api("PATCH", f"appStoreVersions/{VID}/relationships/build", json={"data": {"type
 api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"releaseType": "AFTER_APPROVAL"}}})
 v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
 assert v2["releaseType"] == "AFTER_APPROVAL", v2
-print("OK: build", build["attributes"]["version"], "podpięty, releaseType=MANUAL")
+print("OK: build", build["attributes"]["version"], "podpięty, releaseType=AFTER_APPROVAL (wydanie samo po zatwierdzeniu)")
 
 app = api("GET", f"apps/{APP_ID}")["data"]["attributes"]
 if not app.get("contentRightsDeclaration"):
