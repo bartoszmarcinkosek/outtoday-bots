@@ -259,8 +259,9 @@
    "default_venue": "Al Wathba Desert",
    "trusted": true,
    "urls": [
-    "https://arabia.spartan.com/en/races/abu-dhabi"
-   ]
+    "https://arabia.spartan.com/en/race/find-race"
+   ],
+   "note": "Adres naprawiony automatycznie 2026-12-19 (stary: https://arabia.spartan.com/en/races/abu-dhabi)."
   },
   {
    "id": "ad_desert_challenge",
