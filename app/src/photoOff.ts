@@ -3,6 +3,10 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '4a9ed2e4-fc29-414b-85ed-c31503d57b37', // UAE Flyboard Championship – Round 1 – flyboard, a dostawał deski SUP (tester A 20.12)
+  'cb8f288a-645e-4af8-af29-6e79c2b24323', // Words in Motion: Live Calligraphy Performance – kaligrafia na żywo, a dostawała kolorową rzeźbę w galerii (tester A 20.12)
+  'bdae2b7a-f3b2-44aa-9bd5-3fda28c16d20', // Cartoon Network Characters at Festival Bay – postacie z kreskówek, a dostawała latawiec w parku (tester A 20.12)
+  '9c7d4631-b059-464d-85b4-ca1327e6f130', // Winter World at Al Qana – zimowa wioska ze śniegiem, a dostawała scenę EDM z laserami (tester A 20.12)
   'b2fec6e3-9173-49cf-a4a8-c94476b9e622', // Willy Wonka Enchanted Gardens at House of Wisdom – Charlie i fabryka czekolady, a dostawało rodzinę na promenadzie (tester B 14.12)
   'ca544eb5-0d33-4908-af29-25302b5c64bd', // (Women Only) Meet Cute, Not Romantic – spotkanie kobiet przy kawie, a dostawało rzeźbę w galerii (tester B 13.12)
   'f73be18a-013d-4330-a8f5-bb1e03f0c64c', // Sunset Coffee & Gelato: Monday Weekly Meetup – kawa i lody o zachodzie, a dostawało stek z winem (tester B 13.12)

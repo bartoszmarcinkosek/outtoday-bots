@@ -572,7 +572,7 @@ const RULES: [RegExp, string][] = [
   [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
   [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
-  [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|\bvs\.?\s|rugby|sports bar)|premier league screening/i, 'sportscreen'],
+  [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|\bvs\.?\s|rugby|sports bar)|premier league screening|\blive premier league\b/i, 'sportscreen'],
   // tester A 19.12: rugby (Dubai 7s) dostawało stadion piłkarski (sport-1) – ikonka do czasu zdjęcia; festiwal pszenicy (Mleiha) – scenę EDM; Union Fortress (pokaz wojskowy, Liwa) – scenę EDM
   [/\brugby\b|\b(emirates |dubai )7s\b|\bsvns\b/i, 'rugby'],
   [/\bwheat (festival|farm|harvest)\b/i, 'cropfarm'],
@@ -1793,6 +1793,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['466413ca-ba86-4737-92f2-fc61f0c0158d', ['jazz-1']],  // tester A 20.12: Jahari Stampley Trio (jazz, Black Box NYUAD) – dziedziniec kampusu bez występu
+  ['5b47fa60-aa2d-44fb-aea4-d444dd0ddf1a', ['workshop-81']],  // tester A 20.12: Children's Urban Imagination Lab (warsztat dla dzieci) – latawiec w parku
+  ['5432f80b-909c-499a-9142-387c27ee9e01', ['chess-1']],  // tester A 20.12: Weekend Kids Chess Tournament – piknik z latawcem
+  ['700b433d-a2a9-40cf-8d87-c636239259f2', ['happy_hour-1']],  // tester A 20.12: Spritz @ The Ritz (Sorso) – zespół rockowy w pubie z cegły
+  ['69a571c7-f884-4b2f-832a-1473ff84e103', ['happy_hour-50']],  // tester A 20.12: Live Sports Deals (Blacksmith) – koktajle z panoramą zamiast pubu z meczem
+  ['680e11f2-95d7-4135-b59d-27a8a1a8a470', ['dinner-34']],  // tester A 20.12: Golden Menu Journey (Enigma – kuchnia perska) – stek w steakhouse
+  ['eb9cf753-32c1-44ca-8c6d-6dd1fe31c4cd', ['xmas-98']],  // tester A 20.12: Christmas Day at Fujairah Mall – rodzina na promenadzie
   ['7674fc4c-52e7-4f23-9652-3aed762b15cd', ['polo_match-1']],  // Party at the Polo (Al Habtoor Polo Resort) – 19.12: gracz polo na koniu na trawie (Unsplash); karta była bez zdjęcia
   ['89427333-4fdf-4bce-9f5f-ec6a65840841', ['coffeefest-70']],  // Caffeinection Brewtality Smackdown (Al Ain) – 19.12: barista parzący kawę przy stoisku; karta była bez zdjęcia
   ['9d9c06d1-b616-44d6-bffc-7e070199c377', ['workshop-51']],  // Perfume Workshop: Scent & Sparkle (XVA) – 19.12: stół warsztatowy z olejkami i słoiczkami; karta była bez zdjęcia

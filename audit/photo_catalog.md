@@ -1027,3 +1027,11 @@ lm_v_conrad_etihad-11 | dwa wysokie wieżowce obok siebie (Etihad Towers), widok
 lm_v_conrad_etihad-12 | łódź na wodzie, w tle wysokie wieżowce (Corniche Abu Dhabi) (Unsplash)
 lm_yas_marina_circuit-11 | tor wyścigowy z lotu ptaka z samochodami (Unsplash)
 park_workout-1 | grupa ćwicząca z hantlami na trawie w parku (Unsplash)
+coffeefest-70 | festiwal kawy w plenerze w dzień: barista parzy kawę metodą drip na drewnianym stoisku, tabliczki czekolady, palmy, goście w strojach emirackich
+crab-80 | stół zastawiony krabami, krewetkami i cytrynami na papierze, ludzie jedzą rękami (seafood boil)
+lm_p_al_shindagha_museum-2 | wejście do Al Shindagha Museum: tradycyjne mury z gliny, latarnia na bramie, tablica z nazwą muzeum, dzień
+dinner-83 | wieczorny bufet arabski w plenerze: kucharz przy shawarmie, meze, chleb, lampiony, palmy
+pizza_beer-80 | pizza i kufel piwa na tarasie z widokiem na pole golfowe o zachodzie słońca
+cookie_decorating-1 | (zdalne, Unsplash) dekorowanie pierników białym lukrem
+salsa_ladies-1 | (zdalne, Unsplash) mężczyzna i kobieta tańczą salsę w parze
+chess-1 | szachy w kawiarni wieczorem: dorośli grają przy drewnianych stołach, kawa latte, zegar szachowy, okno z panoramą wieżowców

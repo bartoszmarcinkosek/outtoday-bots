@@ -1,0 +1,85 @@
+{
+ "note": "Tester A 20.12.2026: 140 kart (29 miejsc bez odznaki oglądanych 13.12, 45 nigdy nieoglądanych, reszta najdawniej oglądane). Odrzucone: Paper & Tissue Show (targi B2B w ADNEC). Poprawione: Vienna Philharmonic (miejsce i daty ze strony biletów: Emirates Palace Mandarin Oriental, 12–13.12.2027), Winter City (Al Wasl Plaza, od 12.12), Trellis Community Run 5/6 (tytuły bez numeru, godzina 16:30), Candlelight Al Ain (tytuł), Christmas Day at Fujairah Mall (tytuł bez daty), Jump Boxx (obszar Mirdif), LockOut Escape Room (link do innej marki usunięty). Odznaki: Quest Escape Rooms, Jump Boxx (Verified), Khaleej Al Arabi Park (Checked, pinezka z OSM).",
+ "update_event_ids": [
+  {
+   "id": "07986603-e49b-4296-9158-0676bbcc0fd7",
+   "set": {
+    "venue": "Emirates Palace Mandarin Oriental",
+    "start_date": "2027-12-12",
+    "end_date": "2027-12-13",
+    "description": "The Vienna Philharmonic plays two evenings at Emirates Palace Mandarin Oriental as part of the Abu Dhabi Festival, with orchestral works and a virtuoso piano programme including Grieg's Piano Concerto and Schumann's Symphony No. 2."
+   }
+  },
+  {
+   "id": "2ee4db8e-1930-4184-ae76-c5400463dd9d",
+   "set": {
+    "title": "Winter City & Disney+: Once Upon a Holiday",
+    "venue": "Al Wasl Plaza, Expo City Dubai",
+    "start_date": "2026-12-12",
+    "description": "Winter City returns to Al Wasl Plaza at Expo City Dubai with Disney+, a winter wonderland where favourite stories come alive, open daily 4 PM to 10 PM until 31 December."
+   }
+  },
+  {
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "title": "Trellis Hospital Community Run",
+    "start_time": "16:30"
+   }
+  },
+  {
+   "id": "6a66d7e2-e3d0-44cd-9c5d-f91fcaca56e4",
+   "set": {
+    "title": "Trellis Hospital Community Run"
+   }
+  },
+  {
+   "id": "3f1e3731-a7dc-44cd-9a95-adb9673c6d2d",
+   "set": {
+    "title": "Candlelight Concert at ADNEC Centre Al Ain"
+   }
+  },
+  {
+   "id": "eb9cf753-32c1-44ca-8c6d-6dd1fe31c4cd",
+   "set": {
+    "title": "Christmas Day at Fujairah Mall"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "342a9345-dd99-4d5f-8dc9-16653508be13"
+ ],
+ "update_place_ids": [
+  {
+   "id": "ca8059f4-82bc-41ba-a739-1dd2bd3413f3",
+   "set": {
+    "area": "Mirdif"
+   }
+  },
+  {
+   "id": "03b754fe-35d4-44bb-a69f-59555e7fca66",
+   "set": {
+    "official_url": null
+   }
+  }
+ ],
+ "verified_place_ids": [
+  "07a042db-62ab-4027-9100-5348dffb0f43",
+  "ca8059f4-82bc-41ba-a739-1dd2bd3413f3"
+ ],
+ "checked_place_ids": [
+  {
+   "id": "337743c6-df51-46e7-90b4-0defd9dbd2f8",
+   "date": "2026-12-20"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "337743c6-df51-46e7-90b4-0defd9dbd2f8",
+   "set": {
+    "lat": 24.40549,
+    "lng": 54.47663
+   }
+  }
+ ]
+}
