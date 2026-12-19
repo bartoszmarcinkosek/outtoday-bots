@@ -20,8 +20,39 @@ URL = "https://ibpuispeimyyqiailjfy.supabase.co"
 KEY = "sb_publishable_2SPY_zl7rAw7K5D1T2TzwQ_mxpzYrCS"  # publiczny klucz apki (tylko odczyt zatwierdzonych wpisów)
 H = {"apikey": KEY, "Authorization": f"Bearer {KEY}"}
 # Linki do sklepów: wpisz, gdy apka będzie publicznie dostępna (wtedy na stronach pojawi się przycisk "Get the app").
-PLAY_URL = ""      # np. https://play.google.com/store/apps/details?id=ae.outtoday.app
-APPSTORE_URL = ""  # np. https://apps.apple.com/app/id...
+# 19.12.2026: apka wydana w obu sklepach. Przycisk sklepu pojawia się sam, gdy strona sklepu naprawdę pokazuje apkę
+# (Apple: wyszukiwarka iTunes zwraca wynik; Google Play: strona apki odpowiada 200) – do tego czasu „Coming soon”.
+PLAY_LIVE = "https://play.google.com/store/apps/details?id=ae.outtoday.app"
+APPSTORE_LIVE = "https://apps.apple.com/app/id6837590273"
+
+
+def _store_live() -> tuple[str, str]:
+    play = apple = ""
+    try:
+        r = requests.get(PLAY_LIVE + "&hl=en&gl=AE", timeout=20, headers={"User-Agent": "Mozilla/5.0"})
+        if r.status_code == 200 and "ae.outtoday.app" in r.text:
+            play = PLAY_LIVE
+    except Exception as ex:
+        print(f"SITE|WARN|play: {ex}")
+    try:
+        j = requests.get("https://itunes.apple.com/lookup?id=6837590273&country=ae", timeout=20).json()
+        if j.get("resultCount"):
+            apple = APPSTORE_LIVE
+    except Exception as ex:
+        print(f"SITE|WARN|appstore: {ex}")
+    print(f"SITE|STORES|play={'tak' if play else 'nie'}|appstore={'tak' if apple else 'nie'}")
+    return play, apple
+
+
+PLAY_URL, APPSTORE_URL = _store_live()
+_SOON = "Coming soon to Google Play and the App Store."
+_NOW = ("Free on Google Play and the App Store." if PLAY_URL and APPSTORE_URL else
+        "Free on Google Play. Coming soon to the App Store." if PLAY_URL else
+        "Free on the App Store. Coming soon to Google Play." if APPSTORE_URL else _SOON)
+
+
+def store_text(h: str) -> str:
+    return h.replace(_SOON, _NOW)
 # 5.12 Bartosz: jedna duża belka (logo + OutToday + opis + Coming soon) zamiast dwóch podobnych linii
 HEAD_STYLE = ('<main>\n  <style>.getapp{padding:14px 16px;gap:16px;margin-bottom:20px}.getapp img{width:64px;height:64px;border-radius:14px}'
               '.getapp div{font-size:15px}.getapp b{font-size:32px;font-weight:900;letter-spacing:-0.5px;line-height:1.1;margin-bottom:2px}'
@@ -324,7 +355,7 @@ def hm(t: str | None) -> str:
 
 
 e = lambda v: html.escape(str(v or ""), quote=True)  # noqa: E731
-TPL = open(os.path.join(ROOT, "bot/site_page.html"), encoding="utf-8").read().replace("{{GETAPP}}", GETAPP)
+TPL = store_text(open(os.path.join(ROOT, "bot/site_page.html"), encoding="utf-8").read()).replace("{{GETAPP}}", GETAPP)
 
 os.makedirs(os.path.join(OUT, "e"), exist_ok=True)
 os.makedirs(os.path.join(OUT, "img"), exist_ok=True)
@@ -620,7 +651,7 @@ for city in CITIES:
     ending = sorted((x for x in mine if x.get("end_date") and x["end_date"] != x["start_date"] and td.isoformat() <= x["end_date"] <= (td + dt.timedelta(days=3)).isoformat()), key=lambda x: x["end_date"])
     body += rows_sec("Last chance", ending)
     panels.append(f'<section id="{slug}"{"" if not panels else " hidden"}>{body}</section>')
-home = open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read()
+home = store_text(open(os.path.join(ROOT, "bot/site_home.html"), encoding="utf-8").read())
 home = home.replace("</style>", HOME_CSS + "</style>", 1)
 home = home.replace('<nav class="tabs">{{TABS}}</nav>', '<div class="top"><label class="city"><select id="city" aria-label="City">{{OPTIONS}}</select></label></div>')
 home = home.replace("<main>", HEAD_STYLE, 1).replace("<b>OutToday app</b>", "<b>OutToday</b>")
@@ -693,7 +724,7 @@ for city in CITIES:
                 used.add(top_img)
 # ?d=data: WhatsApp trzyma stary podgląd linku; nowy adres co dzień = świeży podgląd ze zdjęciem
 wa = quote(f"🌴 *This weekend in the UAE* · {rng_txt}\n\n" + "\n\n".join(wa_lines) + f"\n\n👉 All picks: {SITE}/weekend.html?d={today}")
-weekend = app_look(open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read(), cat_tiles(PAGE_CATS + ["brunch"]))
+weekend = app_look(store_text(open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read()), cat_tiles(PAGE_CATS + ["brunch"]))
 weekend = (weekend
            .replace("{{GETAPP}}", GETAPP).replace("{{RANGE}}", e(rng_txt)).replace("{{TABS}}", "".join(w_tabs)).replace("{{PANELS}}", "".join(w_panels))
            .replace("{{WA}}", f"https://wa.me/?text={wa}").replace("{{OGDESC}}", e(" · ".join(re.sub(r"\s*\n•\s*", ", ", re.sub(r"[📍*]", "", l)).replace(",", ":", 1).strip() for l in wa_lines)[:280] or "Things to do this weekend across the UAE."))
@@ -702,7 +733,7 @@ with open(os.path.join(OUT, "weekend.html"), "w", encoding="utf-8") as fh:
     fh.write(weekend)
 
 # ---- 1.12.2026: strony pod wyszukiwarkę „things to do in <miasto>” (dziś + weekend + za darmo + z dziećmi) i mapa strony
-WTPL = open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read()
+WTPL = store_text(open(os.path.join(ROOT, "bot/site_weekend.html"), encoding="utf-8").read())
 city_pages = []
 for city in CITIES:
     mine = [x for x in ev if (x.get("city") or "") == city]
@@ -956,3 +987,12 @@ if not os.path.exists(og_def) or not os.path.exists(OG_MARK):
     share_card(None, og_def)
 open(OG_MARK, "w").write("v2 – większe logo 26.11.2026")
 print(json.dumps({"pages": len(keep), "images": len(used)}))
+
+# 19.12.2026: strona linku „Share” (e.html, stała w repo strony) – to samo zdanie o sklepach co na reszcie strony
+_e = os.path.join(OUT, "e.html")
+if os.path.exists(_e):
+    _h = open(_e, encoding="utf-8").read()
+    _n = store_text(_h)
+    if _n != _h:
+        open(_e, "w", encoding="utf-8").write(_n)
+        print("SITE|e.html|zdanie o sklepach podmienione")

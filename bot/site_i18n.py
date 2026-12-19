@@ -85,6 +85,20 @@ FIXED = {
 }
 
 
+# 19.12.2026: apka wydana w sklepach – nowe zdania o sklepach (site_pages.store_text podmienia „Coming soon…”, gdy strona sklepu działa)
+for _l, _v in {
+    "ar": {"All events, places, brunches, happy hours and day passes, with maps and filters.": "كل الفعاليات والأماكن والبرانش والعروض مع الخرائط والفلاتر.",
+           "Free on Google Play and the App Store.": "مجاناً على Google Play وApp Store.",
+           "Free on Google Play. Coming soon to the App Store.": "مجاناً على Google Play. قريباً على App Store.",
+           "Free on the App Store. Coming soon to Google Play.": "مجاناً على App Store. قريباً على Google Play."},
+    "ru": {"All events, places, brunches, happy hours and day passes, with maps and filters.": "Все события, места, бранчи, счастливые часы и дневные пропуска — с картой и фильтрами.",
+           "Free on Google Play and the App Store.": "Бесплатно в Google Play и App Store.",
+           "Free on Google Play. Coming soon to the App Store.": "Бесплатно в Google Play. Скоро в App Store.",
+           "Free on the App Store. Coming soon to Google Play.": "Бесплатно в App Store. Скоро в Google Play."},
+}.items():
+    FIXED[_l].update(_v)
+
+
 def titles(lang: str, city: str, yr: int) -> dict:
     """Tytuły stron (EN → język) dla miasta."""
     c = CITY[lang][city]
