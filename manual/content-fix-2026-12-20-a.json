@@ -1,0 +1,387 @@
+{
+ "note": "20.12.2026 03:07 kontrola treści (części A, B, D, G): poprawki sprawdzone na stronach organizatorów; zdjęte duplikaty, pakiety pobytu w hotelu, stara zapowiedź sztuki (styczeń 2026).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "0cac2513-a630-4bdb-8577-1659f0e4d7fa",
+   "set": {
+    "details": "Discounts on selected house beverages and 30% off food in the early evening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "171e5c0f-1f8d-4f68-8e1f-c1aa0207c1c6",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "4247a4dc-1d98-495c-8f74-5af6fc4fe09d",
+   "set": {
+    "category": "nightlife"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b2c2455-fcac-4a03-9f31-692119736196",
+   "set": {
+    "description": "A Christmas brunch weekend at Buffalo Wings & Rings with brunch bites and festive vibes, with sessions on Saturday and Sunday at 3–6 PM and 8–11 PM, plus a Meet & Greet with Santa, Chef Buffalo and carols."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2af49482-f25d-4c51-95fc-23495c049970",
+   "set": {
+    "start_time": "13:00",
+    "description": "Christmas Day edition of the Secret Jungle Brunch at Mama Zonia on Pier 7 in Dubai Marina, a party brunch with food, drinks and entertainment."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e5d8bceb-87b4-4c45-8628-9c0c4b38e50c",
+   "set": {
+    "description": "A Christmas Eve festive dinner at Amerigos, the restaurant at Yas World Resort."
+   }
+  },
+  {
+   "table": "events",
+   "id": "49dec8fa-0a52-4df7-8486-adbc7a887047",
+   "set": {
+    "description": "A winter break camp for little children at Leo & Loona with games, playtime and creative workshops on weekdays."
+   }
+  },
+  {
+   "table": "events",
+   "id": "11cc5a3d-aaa0-4c43-9f92-20f9da3149b7",
+   "set": {
+    "description": "A festive Winter Wonderland at Ski Dubai, with family fun and holiday activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "510cfd9d-e1c7-41af-b145-93133036b820",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "12febc1c-7f6b-4a8e-ba8d-46eacc01cdd7",
+   "set": {
+    "description": "Christmas Day brunch at Brasserie Boulud in Sofitel Dubai The Obelisk, with live vocals."
+   }
+  },
+  {
+   "table": "events",
+   "id": "10ddf33a-b71e-4ae3-8dad-3fda6bcf86d3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d6f56c7-4218-457a-9db8-1445e830d4db",
+   "set": {
+    "description": "A not-so-silent Christmas quiz night at The Nine, the pub at Sofitel Dubai The Obelisk, part of the hotel's Christmas Day line-up."
+   }
+  },
+  {
+   "table": "events",
+   "id": "59857ddb-7daf-465d-b064-27bba7f942a3",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "56c582da-6cdc-4c7b-be1d-4032c15da8ae",
+   "set": {
+    "category": "festivals",
+    "description": "An automotive and motorcycling festival at Dubai Studio City with supercar and superbike displays, custom builds, drift shows and stunt riding, plus karting, sim racing, live music and a kids' arena."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0b6d2cb7-a33c-44fe-8217-2574b9125884",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "d0f36329-773d-4d7f-850d-27b271fd8041",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae3c7f6d-2b87-4650-9b1c-910c19d971f9",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "76cea913-71d8-4708-b720-acfc7ef7b683",
+   "set": {
+    "description": "Stop two of the EVA Beach Tour, a beach volleyball event on Kite Beach."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48589973-2241-44e9-8d79-92882a6de46c",
+   "set": {
+    "description": "ELISSA performs live in concert at Space42 Arena."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c1af6de3-5879-477c-95a0-1442bf6b0628",
+   "set": {
+    "price_text": "AED 315",
+    "description": "A workshop making trinket trays with dried resin flowers, taught in English at The Workshop Dubai for ages 15 and up. All materials are included."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ead3d9b4-acfc-4d6d-9f06-78dad687549a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7326733-6e4a-49e1-ae6e-e1a635991be6",
+   "set": {
+    "description": "Festive à la carte menus at carine, the French-Mediterranean restaurant overlooking the greens of Emirates Golf Club, served for Christmas Eve dinner and for lunch and dinner on Christmas Day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "41efc32f-33e1-4479-8f36-3e1ff5b5678f",
+   "set": {
+    "description": "Celebrate the first sunset of the year at TAPASAKE's Sky Lounge with live DJ sets, signature cocktails and panoramic views of Dubai's skyline."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4e3ae814-dc7d-4f88-b3fe-6b730eba736f",
+   "set": {
+    "description": "The final round of the UIM F1H2O World Powerboat Championship, raced on Khalid Lagoon as part of Sharjah World Championship Week."
+   }
+  },
+  {
+   "table": "events",
+   "id": "91d91833-dd20-4695-9116-be8985890187",
+   "set": {
+    "start_date": "2026-12-21"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc6bfc01-3f47-4499-b5aa-fd29f018f1a2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "set": {
+    "start_time": null,
+    "end_time": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "794dbdc3-2d86-40ee-ba78-4fed50cd8d65",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "24ccbd19-81b3-4d21-8020-57758e9c4fb3",
+   "set": {
+    "description": "A nine-hour shared sightseeing trip with hotel pick-up and drop-off, covering Jumeirah Mosque, Bastakiya, the Gold and Spice Souq, and an abra ride across Dubai Creek. Includes the Burj Khalifa At The Top visit, Souk Madinat, Palm Jumeirah and Dubai Marina, with audio commentary in several languages."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a005484c-af78-4080-8971-3e952888672e",
+   "set": {
+    "start_date": "2026-11-12",
+    "start_time": "18:30",
+    "end_time": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/108444/new-years-eve-gala-dinner-at-jumeirah-beach-hotel"
+   }
+  },
+  {
+   "table": "places",
+   "id": "db06e53c-d1b8-4219-987a-9d4f8232b585",
+   "set": {
+    "hours_text": "Tue–Thu 09:00–18:00; Fri 14:00–18:00; Sat–Sun 09:00–18:00; closed Mon"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6f902435-3e5d-4862-96ab-68cf5e5b2028",
+   "set": {
+    "hours_text": "08:00–18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9768c6b8-86af-4859-ad2e-7a2b70fd1fc9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65218c05-781f-4ab2-ba26-94ec7ea196da",
+   "set": {
+    "official_url": "https://dubai.platinumlist.net/event-tickets/110281/world-series-of-darts-dubai-darts-masters",
+    "price_text": "From AED 199"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2ee4db8e-1930-4184-ae76-c5400463dd9d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "81ae6afd-03ab-4151-af9f-f4d53d59466a",
+   "set": {
+    "description": "Winter City returns to Al Wasl Plaza at Expo City Dubai with Disney+: a winter wonderland where toys come to life, superheroes appear in action and princess moments await families."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e4cb70cf-047b-4d38-9d50-aee7faeae556",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "de09a07e-2689-4eb0-82bc-25e91c156a58",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f1e3731-a7dc-44cd-9a95-adb9673c6d2d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7f4dc98-7525-43ee-a9fc-5b50ff4bbd2b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "201681bb-fe94-4f0c-b3e3-a83c6d8184c2",
+   "set": {
+    "description": "A festive show staged in the 360° projection hall of the Theatre of Digital Art at Souk Madinat Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "225c93c8-6a98-49f2-8a40-91e08fd85ab7",
+   "set": {
+    "description": "A performance of Arab music staged in the 360° projection hall of the Theatre of Digital Art at Souk Madinat Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a77c8d41-a0a0-4730-ab48-732aa743a45f",
+   "set": {
+    "description": "A festive show for the Christmas season staged in the 360° projection hall of the Theatre of Digital Art at Souk Madinat Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ee8471b4-5573-4943-8343-728543019ec4",
+   "set": {
+    "description": "An English-language show staged in the 360° projection hall of the Theatre of Digital Art at Souk Madinat Jumeirah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6095dd32-f553-4367-925a-8122ca60db18",
+   "set": {
+    "start_time": "06:00",
+    "description": "A run along the Crescent of Palm Jumeirah with 21 km, 10 km and 1 km categories, including dedicated entries for kids and People of Determination."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2838cde9-5618-4d59-ba51-85c39462aa34",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "64df3403-3bd7-4130-a7a2-fa0028b71eac",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7605ef39-cccc-42b1-b550-14526fd23f2a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fc503cf9-b97a-4835-ab69-0f92b528d56f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "867ae7f4-075a-41c7-aacb-fc55328b0a0a",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db9fc54-683e-4867-9d82-7b72c7f7e90a",
+   "set": {
+    "description": "A trail race in the Shawka mountains from organisers Peaks Sports, part of their 2026/27 season of trail and mountain running events in the UAE. Distance and elevation are still to be announced."
+   }
+  }
+ ]
+}

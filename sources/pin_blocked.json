@@ -279,7 +279,7 @@
 "Al Ain Racecourse|Al Ain": "2026-12-16 niepotwierdzona: osm=brak km, google=brak km",
 "Al Nojoom Ballroom, Shangri-La Dubai, Sheikh Zayed Road|Dubai": "2026-12-16 niepotwierdzona: osm=brak km, google=17.8 km",
 "Mi Amie, DIFC|Dubai": "2026-12-16 niepotwierdzona: osm=brak km, google=0.7 km",
-"Al Qana|Abu Dhabi": "2026-12-16 niepotwierdzona: osm=0.0 km, google=22.0 km",
+"Al Qana|Abu Dhabi": "2026-12-16 niepotwierdzona: osm=0.0 km, google=22.0 km; 2026-12-20 ręcznie: prawidłowy punkt 24.4023,54.4977 wpisany w manual/pins-2026-12-20-a.json (geokoder trafia na ulicę w Al Shamkha)",
 "Shakhbout City Square|Abu Dhabi": "2026-12-16 niepotwierdzona: osm=brak km, google=26.3 km",
 "Western Region|Abu Dhabi": "2026-12-16 niepotwierdzona: osm=0.0 km, google=brak km",
 "Liwa, Al Dhafra Region|Abu Dhabi": "2026-12-16 niepotwierdzona: osm=brak km, google=93.0 km",
@@ -348,5 +348,7 @@
 "Luxury Sahara Desert Oasis Dinner Without Dune Bashing|Dubai": "2026-12-17 ręcznie: pinezka poza miejscem wycieczki",
 "Sunseeker Superyacht Experience with Gourmet Dining, Premium Drinks & Live|Dubai": "2026-12-17 ręcznie: pinezka poza miejscem wycieczki",
 "Dubai Desert Discovery: Red Dunes Safari, Sandboard & Camel Ride|Dubai": "2026-12-17 ręcznie: pinezka poza miejscem wycieczki",
-"Khalid Lagoon, Najd Al Maqsar Heritage Village|Sharjah": "2026-12-19 ręcznie: dwa różne miejsca w jednym polu – geokoder wskazywał Najd Al Maqsar w Khor Fakkan (91 km od Khalid Lagoon)"
+"Khalid Lagoon, Najd Al Maqsar Heritage Village|Sharjah": "2026-12-19 ręcznie: dwa różne miejsca w jednym polu – geokoder wskazywał Najd Al Maqsar w Khor Fakkan (91 km od Khalid Lagoon)",
+"Khadak Restaurant, Al Wasl Road|Dubai": "2026-12-20 ręcznie: geokoder wpisuje punkt w Mirdif, lokal jest przy Al Wasl Road (OSM go nie zna)",
+"Khadak Restaurant|Dubai": "2026-12-20 ręcznie: jak wyżej"
 }

@@ -1,0 +1,45 @@
+{
+ "note": "20.12.2026 03:07 część F1: NYUAD Arts Center (OSM, ten sam obiekt co 19.12); Al Qana – pinezka z 18.12 była na ulicy o podobnej nazwie w Al Shamkha (22 km dalej), poprawiona na Al Qana przy Al Maqta (OSM: Cinemacity Al Qana / Al Qana Canal Promenade); Khadak Restaurant – pinezka geokodera w Mirdif, lokal przy Al Wasl Road, usunięta.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "466413ca-ba86-4737-92f2-fc61f0c0158d",
+   "set": {
+    "lat": 24.52335,
+    "lng": 54.436
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c7d4631-b059-464d-85b4-ca1327e6f130",
+   "set": {
+    "lat": 24.4023,
+    "lng": 54.4977
+   }
+  },
+  {
+   "table": "events",
+   "id": "859ca3e7-8bb2-46b4-a7c4-e2504d58d33e",
+   "set": {
+    "lat": 24.4023,
+    "lng": 54.4977
+   }
+  },
+  {
+   "table": "events",
+   "id": "0c287570-5a1c-463e-ae45-aa19fc0eeb4d",
+   "set": {
+    "lat": 24.4023,
+    "lng": 54.4977
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c5ea8b1-5ebd-4fe1-b430-c261233d1773",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}
