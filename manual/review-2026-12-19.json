@@ -1,0 +1,21 @@
+{
+ "note": "19.12 przegląd dzienny: samozatwierdzone – zdjęte: mecz Al Rayyan–Al Wahda (Superpuchar Katar–ZEA, stadion Ahmad Bin Ali w Katarze), menu Secret Parties bez miejsca, ogólne spotkania Meetup (kawa i poznawanie ludzi, sesja 'Skills of the Future Professional'), pakiety pokojowe na Nowy Rok (Carlton Downtown, Rixos Bab Al Bahr), wyjazd do Omanu; miejsca uzupełnione (Karma RAK, Khadak Restaurant, Auditorium ADNEC Centre Al Ain); Cyber Run & Ride – kategoria sport; dni karnetu Al Maya w dni robocze. Odczyt wczorajszych poprawek: obie różnice to późniejsza świadoma poprawka kontroli treści.",
+ "reject_event_ids": [
+  "082db82a-181e-4a25-ad8f-974c4696b458",
+  "782a7332-34d2-4be2-9f88-1c2854d9e908",
+  "74c15512-b399-4035-90bc-24566a66896e",
+  "85557978-efff-4a3a-88ac-9755a1d527c0",
+  "887b449e-f379-4eb0-bfb2-c391b18bb564",
+  "fe14fcee-c451-4790-99a8-c6b937104aff",
+  "e4b85fe5-752e-4946-ac93-531a100d0c40"
+ ],
+ "update_event_ids": [
+  {"id": "a6a71ef2-7cf6-410a-bf1f-198af54f982d", "set": {"venue": "Karma RAK by Buddha-Bar"}},
+  {"id": "9768c6b8-86af-4859-ad2e-7a2b70fd1fc9", "set": {"venue": "Khadak Restaurant"}},
+  {"id": "3f1e3731-a7dc-44cd-9a95-adb9673c6d2d", "set": {"venue": "Auditorium, ADNEC Centre Al Ain"}},
+  {"id": "62dd65a3-0924-4c0f-bafa-ab10df0dddaf", "set": {"category": "sport"}}
+ ],
+ "update_deal_ids": [
+  {"id": "874fc1ea-5386-4d38-b5e7-d95b350bb608", "set": {"days_of_week": [1, 2, 3, 4]}}
+ ]
+}
