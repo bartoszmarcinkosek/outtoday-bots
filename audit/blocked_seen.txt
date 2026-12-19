@@ -1,15 +1,3 @@
-2026-11-27 | platinumlist_dxb | Wasla Festival (28.11) i ARTBAT Upperground (28.11) nie trafiły z listy Platinumlist Dubai – sprawdzić, czy lista event/list zawiera wydarzenia „coming soon” i czy 10 stron wystarcza (missing check)
-2026-11-27 | sharjaharchitecture.org | blokuje roboty (robots.txt) – Sharjah Architecture Triennial potrzebuje zastępstwa IG (nazwa konta tylko ze strony oficjalnej) (missing check)
-2026-11-27 | skidxb.com | Ski Dubai / Snow Abu Dhabi „Meet Santa” nie było w apce – brak źródła stron; rozważyć skidxb.com/en-ae/ski-dubai i /snow-abu-dhabi (missing check)
-2026-11-27 | jumeirah.com Madinat Jumeirah | Festive Market nie było w apce – jumeirah.com tylko jako hotele; rozważyć stronę experiences Madinat Jumeirah (missing check)
-2026-11-27 | yasmarinacircuit.com/en | pokazuje treści z 2025 (Yasalam) – dodano abudhabigp.com/en/ jako źródło (missing check)
-2026-11-28 | Al Ain Raceway | HTTP 200, 0 znaków (pusta lub błąd)
-2026-11-28 | Al Qasba events | robots.txt nie odpowiada, dziś pomijam
-2026-11-28 | Dubai Creek Striders Half Marathon (official) | robots.txt nie odpowiada, dziś pomijam
-2026-11-28 | Expo Centre Sharjah | HTTP 200, 51 znaków (pusta lub błąd)
-2026-11-28 | Global Village | błąd pobierania: TimeoutError
-2026-11-28 | Global Village – Eid Al Etihad | błąd pobierania: TimeoutError
-2026-11-28 | Madinat Theatre | robots.txt nie odpowiada, dziś pomijam
 2026-11-28 | Mall of the Emirates events | robots.txt nie odpowiada, dziś pomijam
 2026-11-28 | Mleiha National Park | HTTP 404, 634 znaków (pusta lub błąd)
 2026-11-28 | Super Sports Run Series | HTTP 403, 100 znaków (pusta lub błąd)
@@ -54,3 +42,19 @@
 2026-12-15 | Global Village (globalvillage.ae) | TimeoutError na /en, /en/whats-on, /en/newyeareve | sobota
 2026-12-15 | Visit Dubai dubai-events-calendar | lista wydarzeń ładowana skryptem, bot widzi tylko kilka wyróżnionych (brakowało Mohamed Chaker, Bessan Ismail, MOTB) | sobota
 2026-12-15 | platinumlist_dxb / coverage | strony „Experiences” bez daty w nagłówku (data w „Timing and schedule: 31 December (Thursday)”) – 11 pozycji z coverage_missing nie weszło | sobota
+2026-12-19 | Abu Dhabi Culture (DCT) events | robots.txt ZABRANIA
+2026-12-19 | Cultural Foundation | robots.txt ZABRANIA
+2026-12-19 | Dubai Creek Golf & Yacht Club | robots.txt nie odpowiada, dziś pomijam
+2026-12-19 | Dubai Creek Striders Half Marathon (official) | robots.txt nie odpowiada, dziś pomijam
+2026-12-19 | Global Village – Eid Al Etihad | błąd pobierania: TimeoutError
+2026-12-19 | Global Village | błąd pobierania: TimeoutError
+2026-12-19 | Louvre Abu Dhabi | HTTP 403, 267 znaków (pusta lub błąd)
+2026-12-19 | Madinat Theatre | robots.txt nie odpowiada, dziś pomijam
+2026-12-19 | Mall of the Emirates events | robots.txt nie odpowiada, dziś pomijam
+2026-12-19 | Nikki Beach Dubai | HTTP 403, 100 znaków (pusta lub błąd)
+2026-12-19 | RaceME | HTTP 403, 255 znaków (pusta lub błąd)
+2026-12-19 | Spartan World Championship Abu Dhabi (official) | HTTP 404, 438 znaków (pusta lub błąd)
+2026-12-19 | Super Sports Run Series | HTTP 403, 100 znaków (pusta lub błąd)
+2026-12-19 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
+2026-12-19 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
+2026-12-19 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam

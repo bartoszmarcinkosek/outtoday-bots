@@ -1526,10 +1526,10 @@
    "city": "Dubai",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/cities/ae/dubai/health-wellness/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--dubai/health-and-wellbeing/)."
+   "note": "Adres 19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła); stary adres daje 404; nowy znaleziony w wyszukiwarce na meetup.com, do potwierdzenia przez bota."
   },
   {
    "id": "meetup_dubai_arts",
@@ -1537,10 +1537,10 @@
    "city": "Dubai",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--dubai/art-and-culture/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--dubai/art-and-culture/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_dubai_dance",
@@ -1578,10 +1578,10 @@
    "city": "Dubai",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--dubai/community-and-environment/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--dubai/community-and-environment/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_sharjah_social",
@@ -1619,11 +1619,11 @@
    "city": "Sharjah",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--sharjah/health-and-wellbeing/"
    ],
    "trusted": false,
    "disabled": true,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--sharjah/health-and-wellbeing/). 16.12.2026 wyłączone: nowy adres to ogólna lista Meetup (nie Szardża) – dawała karty z Dubaju jako Szardża."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_rasalkhaimah_social",
@@ -1631,10 +1631,10 @@
    "city": "Ras Al Khaimah",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--ras-al-khaimah/social-activities/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/social-activities/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_rasalkhaimah_hobbies",
@@ -1642,10 +1642,10 @@
    "city": "Ras Al Khaimah",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--ras-al-khaimah/sports-and-hobbies/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/sports-and-hobbies/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_rasalkhaimah_outdoor",
@@ -1653,10 +1653,10 @@
    "city": "Ras Al Khaimah",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--ras-al-khaimah/outdoor-activities/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/outdoor-activities/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "meetup_rasalkhaimah_fitness",
@@ -1664,10 +1664,10 @@
    "city": "Ras Al Khaimah",
    "single_venue": false,
    "urls": [
-    "https://www.meetup.com/find/?source=EVENTS"
+    "https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/"
    ],
    "trusted": false,
-   "note": "Adres naprawiony automatycznie 2026-12-12 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii)."
   },
   {
    "id": "wo_mcgettigan_s_ajman_ajman",
@@ -2215,10 +2215,10 @@
    "city": "Dubai",
    "single_venue": true,
    "urls": [
-    "https://www.jumeirah.com/en/events"
+    "https://www.jumeirah.com/en/stay/dubai/burj-al-arab-jumeirah/events/listing"
    ],
    "trusted": true,
-   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson) Adres naprawiony automatycznie 2026-12-12 (stary: https://www.jumeirah.com/en/stay/dubai/jumeirah-burj-al-arab/events).",
+   "note": "9.12.2026: strona wydarzeń lokalu/hotelu z naszej listy (diag_whatson) Adres naprawiony automatycznie 2026-12-12 (stary: https://www.jumeirah.com/en/stay/dubai/jumeirah-burj-al-arab/events). 19.12.2026: ogólna /en/events (konferencje całej sieci) zastąpiona stroną wydarzeń hotelu znalezioną w wyszukiwarce na jumeirah.com.",
    "default_venue": "Jumeirah Burj Al Arab"
   },
   {

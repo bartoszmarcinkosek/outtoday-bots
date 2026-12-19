@@ -1,4 +1,6 @@
+ADNEC Centre Al Ain
 ADNEC events
+Alliance Française Dubai
 Alpine Trekkers (Meetup)
 Bookends Dubai (Meetup)
 Discover Shurooq
@@ -9,15 +11,21 @@ Eid Al Etihad (official)
 Eid Al Etihad 2026 posters (WhatsApp)
 Emirates Golf Federation tournaments
 Emirates Racing Authority season calendar
+Etihad Arena
 Eventbrite
 Expo Centre Sharjah
+FIVE Palm Jumeirah
+Fever (coverage bot)
 Fever / Candlelight (Dubai)
+Heart of RAK (RAK Government Media Office) calendar
 Highlander Adventure
 Live Nation Middle East
 Louvre Abu Dhabi
+Manarat Al Saadiyat
 Meetup Dubai – games
 Meetup Dubai – outdoor activities
 Meetup Dubai – social activities
+Meetup Sharjah – social activities
 Meetup – book clubs Dubai
 Meetup – make friends Abu Dhabi
 Meetup – make friends Dubai
@@ -26,48 +34,80 @@ Meetup – sports & hobbies Abu Dhabi
 MyDubai Communities
 NYU Abu Dhabi Public Programs
 OutToday hotel bot (search result, to verify)
+Platinumlist Abu Dhabi
+Platinumlist Dubai
+Platinumlist Sharjah
 Ras Al Khaimah Chamber poster (WhatsApp)
 Reem Mall
 Rixos Bab Al Bahr – festive season
-The Arts Center at NYU Abu Dhabi
+Sharjah Museums Authority
 The Dubai Mall
 The National
 Theatre by QE2
 UAE Equestrian & Racing Federation – show jumping calendar
+Virgin Megastore Tickets
+Visit Abu Dhabi
+Visit Dubai – Dubai Calendar
 Yalla Abu Dhabi
 Yas Bay Waterfront
+Zrzut ekranu
+ig:aboveelevendubai
 ig:abu_dhabi_uncovered
 ig:abudhabifestival
+ig:abudhabisc
 ig:adhousemovement
-ig:airmaniax
+ig:afabudhabi
 ig:ajman.tourism
 ig:albandarrotana
+ig:alqana_ae
+ig:alserkalavenue
 ig:baoli.dubai
+ig:barduportabudhabi
+ig:bawadimallalain
 ig:carltondowntowndxb
 ig:cocacolaarena
+ig:craft_by_sidehustle
 ig:craftyfox.dubai
+ig:dubai_calendar
 ig:dubaidailydeals
+ig:dubaimediaoffice
 ig:dubaiopera
+ig:fairmontajman
+ig:fujairah.ma
+ig:fujairahholidays
 ig:gitex_global
-ig:iicabudhab
 ig:ilios.abudhabi
+ig:insidedubaiguide
+ig:josettedubai
+ig:just_football_dubai
 ig:livenationme
 ig:motnfestival
 ig:palazzoversacedubai
-ig:qasralhosn
 ig:qe2dubai
+ig:racingdubai
 ig:rak_guide_tour
 ig:reelcinemas
 ig:reemmall
 ig:reformdubai
+ig:saadiyatbeachclub
+ig:seaworldyasisland
 ig:sharjahart
-ig:soledxb
+ig:sharjahevents
+ig:skidxb
+ig:surfclubdubai
+ig:the_walking_lens_
 ig:thebeachdubai
 ig:thegalleriauae
+ig:thegreenplanetdubai
 ig:thelaughterfactory
 ig:timessquaredxb
-ig:topgolfdubai
+ig:ummalemaratpark
 ig:virginmegastoreme
+ig:visitrasalkhaimah
+ig:waficitydubai
 ig:whiteabudhabi
+ig:yasalamae
+ig:yasmallad
 ig:ymcofficial
+ig:zayedsportscity
 ig:znmuae
