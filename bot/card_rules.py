@@ -7,6 +7,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   clean_title(t)     – 17.12: usuwa emoji z tytułu.
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
   17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
+  19.12 (11:07): strip_clauses – dopisek „listed for 02.05.2027” (data cyframi) i urwane „…, and the race starts.” (źródło: Premier Online).
   18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
   18.12 (11:07): race_part(title) – pojedyncza gonitwa; dup_date_pairs – ten sam link i tytuł, inna data.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
@@ -33,13 +34,13 @@ NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[
 
 # 17.12.2026 (część I): dopisek-notatka na końcu zdania – „A night run in Dubai…, listed with a new date.”, „…, listed under fitness.”,
 # „…, listed as an exclusive ticket.” (bot sprzedawców biletów; 3 karty poprawione ręcznie, wzorzec zdań ich nie łapał).
-NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.,;!?]|$)", re.I)
+NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.,;!?]|$)", re.I)
 
 
 # 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
 # „…a midnight countdown to.”, „…in Dubai, starting.” (5 kart: Lava Beach Club, Cinque Trattoria, Yas dhow cruise, Kunal Kamra).
 # Urwana końcówka wypada, zdanie zostaje: „…, ringing in.” → „.”, „countdown to.” → „countdown.”
-DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
+DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
 # 18.12.2026 (przegląd paczki danych przed premierą): 34 opisy miały zdania o stronie źródłowej, których NOTE_PAT nie znał.
