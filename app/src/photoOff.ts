@@ -343,4 +343,7 @@ export const PHOTO_OFF = new Set<string>([
   '9c984e18-9810-4bf1-b213-be8ba95af98c', // Winter Wonderblue Parades – AI 2026-12-18: Shows a desert camp festival, not a waterfront Bluewaters street parade with performers (było festivals-1)
   'a967eb11-59dc-4c6f-a874-97985f189b64', // Suhailah Lakes Free Sunrise Hike – AI 2026-12-18: Shows tennis at night, but the card is a morning sunrise hike at Hatta lakes. (było sport-3)
   'eb9cf753-32c1-44ca-8c6d-6dd1fe31c4cd', // Christmas & New Year Magic at Fujairah Mall (25 Dec) – AI 2026-12-18: Shows an adult New Year gala with alcohol, not a family mall event for kids. (było nye-50)
+  '342a9345-dd99-4d5f-8dc9-16653508be13', // Paper & Tissue Show – AI 2026-12-19: Outdoor night festival doesn't match an indoor daytime paper and tissue trade show in exhibition halls. (było festivals-1)
+  '4aa22a9d-019e-4dbf-ba28-650af8170a1a', // An Introduction to Arabic Calligraphy – AI 2026-12-19: Shows landscape watercolour painting, not Arabic calligraphy practice. (było painting-51)
+  'cb8f288a-645e-4af8-af29-6e79c2b24323', // Words in Motion: Live Calligraphy Performance – AI 2026-12-19: Shows a landscape painting class, not a live Arabic calligraphy performance at House of Wisdom. (było painting-50)
 ]);

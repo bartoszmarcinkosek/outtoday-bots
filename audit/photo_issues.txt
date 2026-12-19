@@ -395,3 +395,6 @@
 2026-12-18 | event | 9c984e18-9810-4bf1-b213-be8ba95af98c | Winter Wonderblue Parades | got festivals-1 | AI: Shows a desert camp festival, not a waterfront Bluewaters street parade with performers
 2026-12-18 | event | a967eb11-59dc-4c6f-a874-97985f189b64 | Suhailah Lakes Free Sunrise Hike | got sport-3 | AI: Shows tennis at night, but the card is a morning sunrise hike at Hatta lakes.
 2026-12-18 | event | eb9cf753-32c1-44ca-8c6d-6dd1fe31c4cd | Christmas & New Year Magic at Fujairah Mall (25 Dec) | got nye-50 | AI: Shows an adult New Year gala with alcohol, not a family mall event for kids.
+2026-12-19 | event | 342a9345-dd99-4d5f-8dc9-16653508be13 | Paper & Tissue Show | got festivals-1 | AI: Outdoor night festival doesn't match an indoor daytime paper and tissue trade show in exhibition halls.
+2026-12-19 | event | 4aa22a9d-019e-4dbf-ba28-650af8170a1a | An Introduction to Arabic Calligraphy | got painting-51 | AI: Shows landscape watercolour painting, not Arabic calligraphy practice.
+2026-12-19 | event | cb8f288a-645e-4af8-af29-6e79c2b24323 | Words in Motion: Live Calligraphy Performance | got painting-50 | AI: Shows a landscape painting class, not a live Arabic calligraphy performance at House of Wisdom.
