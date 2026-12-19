@@ -8,12 +8,19 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
   17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
   19.12 (11:07): strip_clauses – dopisek „listed for 02.05.2027” (data cyframi) i urwane „…, and the race starts.” (źródło: Premier Online).
+  20.12: NOTE_PAT (presents / also mentions / invites, „Booking is done online”, „details are on the event page”, „an Instagram post”),
+         NOTE_CLAUSE „listed by <Nazwa>”, CHILD_CONTENT (treść dla dzieci → kid_friendly), STAY_PACK (pakiet pobytu).
   18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
   18.12 (11:07): race_part(title) – pojedyncza gonitwa; dup_date_pairs – ten sam link i tytuł, inna data.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
-NOTE_PAT = (r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|states|mentions|does not|doesn['’]t|has no)\b"
+NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks|says|states|mentions|presents|invites|does not|doesn['’]t|has no)\b"
+            # 20.12.2026 03:07 (część I): notatki, których wzorzec nie znał (9 kart z Instagrama i stron): „The page presents it as…”,
+            # „The page also mentions…”, „The caption also lists…”, „The post invites followers…”, „Booking is done online.”,
+            # „(Further) details are on the event page.”, „…with an Instagram post sharing what attendees need to know…”
+            r"|\bbooking is done online\b|\b(further |more |full )?details are on the (event |ticket |booking )?page\b"
+            r"|\b(an|the|this) instagram (post|reel|caption)\b"
             r"|\baccording to the (title|page|listing|post|caption)\b|\blisted under [\w\s]{1,30} on the page\b"
             r"|\blink in (the |our |their |the organi[sz]er['’]?s? )?bio\b"
             r"|\btickets are sold (via|through|on) (platinumlist|virgin|ticketmaster|fever)"
@@ -32,9 +39,11 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (gives|lists|shows|marks|says|st
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
+# 20.12.2026 03:07 (część I): „…, listed by BADMINTON ACTIVE-DUBAI.” i „A comedy show listed by Mad Cat Comedy at The Clavichord” – nocna bramka
+# cofała przez to dopisek do pending 7 dobrych, nadchodzących kart (badminton ×5, Mad Cat ×2). Dopisek „listed by <Nazwa>” wypada, zdanie zostaje.
 # 17.12.2026 (część I): dopisek-notatka na końcu zdania – „A night run in Dubai…, listed with a new date.”, „…, listed under fitness.”,
 # „…, listed as an exclusive ticket.” (bot sprzedawców biletów; 3 karty poprawione ręcznie, wzorzec zdań ich nie łapał).
-NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?)(?=\s*[.,;!?]|$)", re.I)
+NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?|by (?-i:[A-Z][\w&'’-]*(?:[ -]+(?-i:[A-Z][\w&'’-]*)){0,5}))(?=\s*[.,;!?]|\s+(?:at|in|on)\s|$)", re.I)
 
 
 # 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
@@ -236,5 +245,30 @@ CHILD_PRICE = re.compile(
 NO_KIDS = re.compile(r"adults?[- ]only|\bno (?:kids|children)\b|(?:kids|children)[^.;|\n]{0,20}\bnot (?:allowed|permitted|admitted)", re.I)
 
 
+# 20.12.2026 03:07 (część I): 7 kart z kid_friendly = false, choć opis mówi wprost o dzieciach („A workshop for children aged 3 to 5”,
+# „Kids' Corner and a special kids' buffet”, „a children's package for ages 6–13”, „kids' activities and a visit from Santa”).
+CHILD_CONTENT = re.compile(
+    r"\bfor (?:children|kids) aged\b|\b(?:workshop|camp|class|session|show) for (?:young |little )?(?:children|kids)\b"
+    r"|\bkids['’]? (?:corner|buffet|club|activities|zone|area|menu)\b|\bchildren['’]s (?:package|menu|buffet|activities|corner)\b"
+    r"|\bactivities for (?:younger guests|children|kids|little ones)\b", re.I)
+
+
 def child_price(text):
-    return bool(text) and bool(CHILD_PRICE.search(text)) and not NO_KIDS.search(text)
+    """True, gdy karta sama podaje cenę dla dzieci albo treść wprost dla dzieci (i nie jest „adults only”)."""
+    return bool(text) and bool(CHILD_PRICE.search(text) or CHILD_CONTENT.search(text)) and not NO_KIDS.search(text)
+
+
+# 20.12.2026 03:07 (część I): pakiety pobytu w hotelu jako wydarzenia – 5 kart jednej nocy (Fairmont Ajman „Seaside Romantic Getaway”,
+# „Family Beach Escape”, „Ultimate Resort Experience”; „Christmas Festive Escape” Grand Millennium Al Wahda; LEGOLAND „VIP Elf Wake-Up
+# Experience” – niespodzianki w pokoju dla gości hotelu). Reguła z 30.11 wymagała słowa „stay” w TYTULE.
+_STAY_TITLE = re.compile(r"\b(stay|staycation|room package|getaway|escape(?!\s+(?:room|rooms|game|games|hunt|quest|challenge)))\b", re.I)
+_STAY_DESC = re.compile(r"\bbook (?:a|your) stay\b|\bper night\b|\b(?:in-)?room\b|\bstay\b|\bbest available rate\b|\bbreakfast\b", re.I)
+_STAY_SURE = re.compile(r"\b(?:resort|hotel|beach|seaside|holiday|one-night|two-night|\d-night) stay\b|\b(?:one|two|three|\d)[- ]night stay\b|\boff the best available rate\b", re.I)
+
+
+def stay_pack(title, description):
+    """Powód (tekst), gdy karta wydarzenia to pakiet pobytu w hotelu; inaczej None."""
+    t, d = title or "", description or ""
+    if _STAY_SURE.search(d) or (_STAY_TITLE.search(t) and _STAY_DESC.search(d)):
+        return "pakiet pobytu w hotelu – to oferta noclegu (staycation), nie wydarzenie"
+    return None

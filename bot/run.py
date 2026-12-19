@@ -1216,7 +1216,7 @@ def main() -> int:
     existing = []
     if db:
         since = (today_uae() - dt.timedelta(days=120)).isoformat()
-        cols = "id,title,start_date,end_date,start_time,venue,price_text,price_min_aed,status,url,official_url"
+        cols = "id,title,start_date,end_date,start_time,venue,price_text,price_min_aed,status,url,official_url,city"
         try:
             existing = db.get("events", {"select": cols + ",bot_key", "start_date": f"gte.{since}", "limit": "5000"})
         except Exception:
@@ -1436,7 +1436,16 @@ def main() -> int:
                 try:
                     low = lambda u: any(t in urlparse(u or "").netloc.lower() for t in TICKET_SELLERS + AGGREGATORS)
                     org_page = it.get("organiser_url") or it.get("detail_url") or it["evidence"]["page"]
-                    if match["status"] == "approved" and low(match.get("official_url")) and not low(org_page) and not low(src["urls"][0]) and not src.get("gov_tourism"):
+                    # 20.12.2026 (kontrola jakości, część I): dopasowanie idzie po tytule i dacie, więc „New Year's Eve Gala Dinner” z Platinumlist
+                    # (Jumeirah Beach Hotel, Dubaj) dostało link i źródło strony Anantara w RAK; tak samo sylwester Socials & Masala → Banan Beach
+                    # i AURA Skypool → Etihad Live (19.12). Link organizatora podmieniamy tylko, gdy miasto i miejsce się zgadzają.
+                    _GENERIC_PLACE = {"al", "the", "hotel", "resort", "beach", "club", "island", "by", "at", "and", "dubai", "abu", "dhabi", "restaurant", "bar", "lounge", "mall", "park"}
+                    _oc, _nc = match.get("city") or "", it.get("city") or ""
+                    _ov, _nv = match.get("venue") or "", it.get("venue") or ""
+                    _other_place = bool(_oc and _nc and _oc != _nc) or bool(_ov and _nv and not ((set(_tokens(_ov)) & set(_tokens(_nv))) - _GENERIC_PLACE) and not titles_match(_ov, _nv))
+                    if _other_place:
+                        print(f"   [organizator] {it['title']}: inne miasto/miejsce ({_ov}, {_oc} / {_nv}, {_nc}) – link bez zmian")
+                    if not _other_place and match["status"] == "approved" and low(match.get("official_url")) and not low(org_page) and not low(src["urls"][0]) and not src.get("gov_tourism"):
                         upd["official_url"] = org_page
                         upd["source_name"] = src["name"]
                         upd.update({f: it.get(f) for f in ("start_time", "price_text", "price_min_aed")

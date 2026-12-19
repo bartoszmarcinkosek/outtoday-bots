@@ -159,7 +159,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city, race_part  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -496,8 +496,9 @@ for e in {x["id"]: x for x in events}.values():
     if re.match(r"^\s*(abu dhabi |[a-z]+ )?(fbma )?csi(o|ch|j|y|yh|u25|am)?\d?\*?(-[a-z]+)?\b", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tytuł zaczyna się kodem klasy FEI (CSI…) – jedna karta na zawody z czytelnym tytułem, np. „Al Forsan International Show Jumping (CSI4*)”")
     # pakiet pobytu w hotelu jako wydarzenie („National Day Stay with …”) – tester B 30.11.2026
-    if re.search(r"\b(stay|staycation|room package|night stay)\b", e["title"], re.I) and re.search(r"\bbook (a|your) stay|\bper night\b|\broom\b", e.get("description") or "", re.I):
-        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "pakiet pobytu w hotelu – to oferta (staycation), nie wydarzenie")
+    # 20.12.2026: wspólna reguła card_rules.stay_pack (także „Getaway” / „Escape” w tytule i „resort stay”, „holiday stay” w opisie)
+    if stay_pack(e["title"], e.get("description")):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], stay_pack(e["title"], e.get("description")))
     # godzina w tytule („Board game night …, 6 PM”) – godzina należy do pola start_time (tester B 27.11.2026)
     # także w nawiasie: „RAK NYE early fireworks at Manar Mall (8 pm)” (tester A 1.12.2026)
     if re.search(r",?\s\(?\d{1,2}(:\d{2})?\s?(am|pm)\)?\s*$", e["title"], re.I):
@@ -537,7 +538,8 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], "Gitano w Tulum (Meksyk) – nie w ZEA; odrzuć")
     if race_part(e["title"]):   # 18.12.2026: 6 kart „… (Race 7)” z jednego wieczoru na Meydan
         out("FAIL", "event", e["id"], e["title"], race_part(e["title"]))
-    if re.search(r"\b(take ?away|takeout|delivery|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
+    # 20.12.2026: „delivery” nie dotyczy tytułu filmu „Kiki's Delivery Service” (pokaz w Cinema Akil odrzucony od razu jako „produkt na wynos”)
+    if re.search(r"\b(take ?away|takeout|delivery(?! service\b)|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")
     # zakupowe targi mody, abai, perfum, biżuterii (Sajaya, Ghabgat Sajaya, Latifa Al Ameri, Wa'ad Luxury, Emirates Perfumes and Oud, Jewels of Emirates,
     # Watch & Jewellery Middle East Show, Middle East Cosmetics Show – tester A 7.12) – sprzedaż, nie powód do wyjścia (zasada 2.12, tester A 5.12.2026)

@@ -1372,7 +1372,8 @@
     "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html"
    ],
    "trusted": true,
-   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd); 20.12.2026: hint – strona ofert dała 3 pakiety pobytu jako wydarzenia",
+   "hint": "Return ONLY dated events and restaurant or beach offers a non-guest can attend (brunch, dinner, party, show, day pass). SKIP every room or stay offer: getaway, escape, staycation, all-inclusive stay, room rate discount, package that includes a night in the hotel.",
    "default_venue": "Fairmont Ajman"
   },
   {
