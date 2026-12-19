@@ -93,6 +93,7 @@ INFO_ID = info["id"]
 ver = [v for v in api("GET", f"apps/{APP_ID}/appStoreVersions", params={"filter[platform]": "IOS"})["data"]
        if v["attributes"]["appStoreState"] in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED")][0]
 VER_ID = ver["id"]
+VER_STR = ver["attributes"]["versionString"]
 print("appInfo", INFO_ID, "| version", VER_ID, ver["attributes"]["versionString"])
 
 
@@ -123,6 +124,8 @@ def _():
     locs = api("GET", f"appStoreVersions/{VER_ID}/appStoreVersionLocalizations")["data"]
     attrs = {"description": DESCRIPTION, "keywords": KEYWORDS, "promotionalText": PROMO,
              "supportUrl": f"{SITE}/support.html", "marketingUrl": SITE}
+    if VER_STR != "1.0.0":  # 19.12: kolejne wersje wymagają „What's New”
+        attrs["whatsNew"] = "Now available in the UAE. New screenshots and small improvements."
     l = [x for x in locs if x["attributes"]["locale"] == LOC]
     if l:
         VLOC["id"] = l[0]["id"]
