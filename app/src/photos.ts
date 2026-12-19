@@ -1794,6 +1794,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['77879474-4615-4d65-ad02-745ebdad537f', ['bowling-92']],  // Yallah Bowling Sunday 9pm (Dubai Bowling Centre) – kręgle, to samo zdjęcie co karta miejsca; było bez zdjęcia
+  ['d46890dd-a221-4295-9623-b7e3226230b6', ['improv-70']],  // Adult Musical Theatre Workshop (Courtyard Playhouse) – grupa na warsztatach aktorskich; było bez zdjęcia (improv-1 jest wyłączone)
+  ['72a73f22-d301-4a9b-8da4-ba5b2dcec18d', ['trampoline-1']],  // Winter Break Kids Activities (Flipped Popup, Sahara Centre) – park trampolin dla dzieci; było bez zdjęcia
+  ['fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc', ['dinner-3']],  // Unlimited Mussels & Fries (Three Cuts, Nakheel Mall, Palma) – owoce morza; było bez zdjęcia
+  ['4a9ed2e4-fc29-414b-85ed-c31503d57b37', ['flyboard-1']],  // UAE Flyboard Championship – Round 1 – zawody flyboardu, nie było zdjęcia tego sportu (Unsplash)
+  ['8db9fc54-683e-4867-9d82-7b72c7f7e90a', ['trail_mountain-1']],  // Shawka Hump Race – bieg górski w Shawka (RAK), karta była bez zdjęcia
   ['89cff76e-b686-4737-97fd-7576a22ad3a5', ['day_pass-7']],  // tester B 20.12: Mama After Dark – Night Swim (basen wieczorem) – śpiewające panie / restauracja
   ['ab4bf879-76c3-4148-9e7d-71a8942e448f', ['happy_hour-8']],  // tester B 20.12: Wine and Cheese (McGettigan's Souk Madinat) – grillowane mięso z Burj Al Arab zamiast wina i serów
   ['b5a23c3f-ba61-4e83-81ff-135b1b3738df', ['dinner-3']],  // tester B 20.12: Moules Frites (Belgian Beer Cafe) – pub z meczem zamiast owoców morza
