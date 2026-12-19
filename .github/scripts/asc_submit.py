@@ -69,7 +69,7 @@ if ver["attributes"]["versionString"] != want:
 api("PATCH", f"appStoreVersions/{VID}/relationships/build", json={"data": {"type": "builds", "id": build["id"]}})
 api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"releaseType": "AFTER_APPROVAL"}}})
 v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
-assert v2["releaseType"] == "MANUAL", v2
+assert v2["releaseType"] == "AFTER_APPROVAL", v2
 print("OK: build", build["attributes"]["version"], "podpięty, releaseType=MANUAL")
 
 app = api("GET", f"apps/{APP_ID}")["data"]["attributes"]
