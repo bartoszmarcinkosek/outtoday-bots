@@ -62,12 +62,12 @@ if DRY:
 # szyfrowanie (ITSAppUsesNonExemptEncryption=false zwykle ustawia to automatycznie)
 if build["attributes"].get("usesNonExemptEncryption") is None:
     api("PATCH", f"builds/{build['id']}", json={"data": {"type": "builds", "id": build["id"], "attributes": {"usesNonExemptEncryption": False}}})
-want = os.environ.get("APP_VERSION", "1.0.0")
+want = os.environ.get("APP_VERSION") or json.load(open(os.path.join(os.environ.get("GITHUB_WORKSPACE", "."), "app/app.json")))["expo"]["version"]  # 19.12: wersja z app.json
 if ver["attributes"]["versionString"] != want:
     api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"versionString": want}}})
     print("numer wersji ->", want)
 api("PATCH", f"appStoreVersions/{VID}/relationships/build", json={"data": {"type": "builds", "id": build["id"]}})
-api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"releaseType": "MANUAL"}}})
+api("PATCH", f"appStoreVersions/{VID}", json={"data": {"type": "appStoreVersions", "id": VID, "attributes": {"releaseType": "AFTER_APPROVAL"}}})
 v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
 assert v2["releaseType"] == "MANUAL", v2
 print("OK: build", build["attributes"]["version"], "podpięty, releaseType=MANUAL")

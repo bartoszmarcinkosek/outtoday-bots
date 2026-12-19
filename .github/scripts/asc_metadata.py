@@ -135,10 +135,10 @@ def _():
 @step("copyright")
 def _():
     api("PATCH", f"appStoreVersions/{VER_ID}", json={"data": {"type": "appStoreVersions", "id": VER_ID,
-        "attributes": {"copyright": "2026 Julita Kosek", "releaseType": "MANUAL"}}})
+        "attributes": {"copyright": "2026 Julita Kosek", "releaseType": "AFTER_APPROVAL"}}})
 
 
-@step("kategoria wiekowa (alkohol: często → 18+)")
+@step("kategoria wiekowa (alkohol: rzadko/łagodnie + ręcznie 18+)")
 def _():
     d = api("GET", f"appInfos/{INFO_ID}/ageRatingDeclaration")["data"]
     print("ageRating attrs:", json.dumps(d["attributes"]))
@@ -147,14 +147,21 @@ def _():
         if any(x in k.lower() for x in ("override", "korea", "grac", "url", "kidsageband", "classification")):
             continue
         if k == "alcoholTobaccoOrDrugUseOrReferences":
-            out[k] = "FREQUENT_OR_INTENSE"
+            out[k] = "INFREQUENT_OR_MILD"
         elif isinstance(v, bool) or v is None and k[0:2] in ("is", "ha") or k in (
                 "gambling", "unrestrictedWebAccess", "lootBox", "messagingAndChat", "userGeneratedContent", "advertising",
                 "parentalControls", "ageAssurance", "healthOrWellnessTopics", "seventeenPlus"):
             out[k] = False
         elif v is None or isinstance(v, str):
             out[k] = "NONE"
-    out["alcoholTobaccoOrDrugUseOrReferences"] = "FREQUENT_OR_INTENSE"
+    # 19.12.2026 (Bartosz „tak”): przy FREQUENT_OR_INTENSE Apple nie sprzedaje apki w ZEA, Arabii Saudyjskiej i kilku innych krajach
+    # (CANNOT_SELL_FREQUENT_..._ALCOHOL). Alkohol jest tylko wspomniany w części ofert (happy hour, ladies night) → INFREQUENT_OR_MILD,
+    # a 18+ ustawiamy ręcznie (ageRatingOverrideV2), bo oferty z alkoholem są dla dorosłych.
+    out["alcoholTobaccoOrDrugUseOrReferences"] = "INFREQUENT_OR_MILD"
+    if "ageRatingOverrideV2" in d["attributes"]:
+        out["ageRatingOverrideV2"] = "EIGHTEEN_PLUS"
+    elif "ageRatingOverride" in d["attributes"]:
+        out["ageRatingOverride"] = "SEVENTEEN_PLUS"
     # Apple nie mówi z góry, które pola są tak/nie, a które mają skalę – poprawiamy po komunikacie błędu.
     for _ in range(40):
         try:
