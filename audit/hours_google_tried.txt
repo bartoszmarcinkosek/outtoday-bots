@@ -315,3 +315,63 @@ fd418970-2798-46d7-81a8-6126763a87eb | Shees Park | 2026-12-10
 a13edbd7-b203-45a0-ab36-83d0cc32a86f | Fear Factory Abu Dhabi | 2026-12-13
 a4638b1c-032e-43fc-a22d-5a3f34602e99 | Sufouh Beach | 2026-12-13
 a5092200-1fbb-492f-8a54-e94a30a048d0 | Kshisha Park | 2026-12-13
+024df9cf-155e-4039-b7bf-1f3dc737f813 | Mamsha Beach | 2026-12-19
+05afd3c9-3271-40a9-b1bc-df1003a7d530 | The Storm Coaster | 2026-12-19
+077b5fc0-6a4c-4b99-bd23-8cd0436992b5 | Souq Al Rolla | 2026-12-19
+09c8188c-807c-435d-b7ac-a34261df1f3e | 3D Blacklight Minigolf Dubai | 2026-12-19
+0b6a5edd-63b5-451a-ac5f-0d51a1a80fe4 | Ajman Sports Park | 2026-12-19
+0d8dde93-538a-4ea6-a2c7-0b49b3a1e236 | Al Fayha Park | 2026-12-19
+12381409-f241-4f68-9bc1-97b26ca9a1dc | Hili Ice Rink | 2026-12-19
+12a8a0bf-f967-4aa9-b834-5f916d689abb | Al Qusais Pond Park | 2026-12-19
+143c0e0e-331b-4f73-8c0d-26da1770614c | Wild Paint House | 2026-12-19
+143c78fd-28af-463a-93e8-c29d96ae7361 | Al Quoz Pond Park | 2026-12-19
+16f552ee-88f8-45ca-91c4-ca7a43bd4286 | Fun Beach Water Sports | 2026-12-19
+1a0a191c-169a-4c81-a0f2-538bbbc5aeaa | Al Wathba Park | 2026-12-19
+1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412 | JSR Equestrian Club | 2026-12-19
+1f1277cd-7de2-4c6f-a09d-e042a86eb363 | Winners Equestrian Club | 2026-12-19
+223f1b27-5ddd-4f63-b935-2a6fa870f273 | The Camel Farm | 2026-12-19
+25598ce2-747d-40f2-bcdd-6e2c972f912e | Al Khawaneej Pond Park | 2026-12-19
+25754f45-2a0b-4f5d-8910-8df08b26f181 | Air Maniax Arabian Center | 2026-12-19
+2713ecf4-01bc-4fd4-b95b-42ee93156d48 | Rashideya Ladies Park | 2026-12-19
+2d2d933e-3f5e-48dc-b095-0fb95699d3fc | Xstrike | 2026-12-19
+3171b310-216b-4031-94c3-d94e7ce6bad4 | Gen Z Alpha Kids Entertainment | 2026-12-19
+317c70b9-0004-493c-a40c-4e8ea143b382 | Rabdan Park | 2026-12-19
+3439b23f-143e-4b7a-81f1-2c558fefb467 | Al Hamra Watersports | 2026-12-19
+35b8a1a7-7339-4706-ba99-6b9baa0ad871 | Fabyland Rahmania Mall | 2026-12-19
+3921f48f-b68c-4df6-b4ca-c9af4ca66d5e | Festival Land Ajman | 2026-12-19
+396aeff5-fc2a-4125-b620-ed816f91e59c | Brain Game Dubai | 2026-12-19
+3e052880-66b4-458d-9bad-f09f9001f9da | Rolla Square Park | 2026-12-19
+3e1780fe-1c01-43af-871e-b5d250af3110 | Ajman Equestrian Club | 2026-12-19
+46ef1ca7-d03b-40f1-b104-e87d322f0192 | RAK Track | 2026-12-19
+4ba09a3c-e322-4277-af86-629b076d3f3e | HUOM. Culinary Canvas | 2026-12-19
+51393055-df0e-4cb9-b475-38c7c4e93e36 | Dubai Heritage and Culture Village | 2026-12-19
+5178a2f0-f43f-4d42-b0ce-2a18510951d8 | Al Manakh Park | 2026-12-19
+52af4ac5-0054-464f-b0f4-c3519101bc4f | Al Jazeera Diving & Swimming Center | 2026-12-19
+52be4feb-db82-44d9-84c9-53fdb07c1af0 | Al Maerid Fish Market | 2026-12-19
+542087bc-30b1-495e-840a-263ba0f8ee24 | Zayed Sports City Ice Rink | 2026-12-19
+56a52ac7-a4a1-44a6-bbde-06213c6520b5 | PAC-MAN Live Experience | 2026-12-19
+5c23f8be-0b4b-40cd-bcbf-ebcde77e547b | GAME OVER Escape Rooms Dubai Festival City | 2026-12-19
+5eacbbe5-e870-4f43-8e7f-c8c95f0d665b | Okaydive | 2026-12-19
+5ece4218-b969-48f7-bd12-775329225536 | Namaa Pottery | 2026-12-19
+6050a6f2-f970-43b0-9244-f9f6de654351 | Sharjah Classic Cars Museum | 2026-12-19
+627ead3a-2b48-4d7e-8c65-24a0ec5c7778 | Friday Market Musaffah | 2026-12-19
+63ba8acf-16cc-4d38-87e4-393c088932fb | Kai Beach Saadiyat | 2026-12-19
+6f9093b9-7c33-4c4e-8199-1a116b1cadd9 | Ain Al Faydah Lake | 2026-12-19
+711a33f1-9f10-4fbd-8e25-c70ac7da6761 | Jungle Bay Waterpark | 2026-12-19
+767638f2-ff60-44b4-9f1e-2aff6794bb2f | Air Maniax Nad Al Sheba | 2026-12-19
+794dbdc3-2d86-40ee-ba78-4fed50cd8d65 | Dubai Bowling Centre | 2026-12-19
+7c16d372-4ef5-46d7-a6d9-6a1bbb665a05 | Sharjah Academy of Astronomy, Space Sciences & Technology | 2026-12-19
+7c3f7405-a6e4-4336-90ba-7b291431e540 | Mandara Equestrian Club | 2026-12-19
+7c4a1100-c0dd-43ef-8bf7-b587b87c80c7 | Jet Ski Abu Dhabi – Waves Marine | 2026-12-19
+80c94285-019b-415f-95e8-be077825a9b8 | Busy Bees Makani Mall | 2026-12-19
+81a28419-1300-4312-ac4a-7b3cec625083 | Super Bowling Ras Al Khaimah | 2026-12-19
+81c9db50-1931-40dd-8214-954ca97b4d74 | Al Boom Diving | 2026-12-19
+90896003-e9b8-43f6-b2b0-c6d81afdf9d2 | No Grip DXB | 2026-12-19
+951e7798-85e8-47ef-a633-bde2907fc5ec | Al Sarooj Park | 2026-12-19
+9764d2cc-c6d9-4dec-ba33-3c3645dd773f | Maison Terraē | 2026-12-19
+97d5a3df-d242-4105-93e6-ca3222caf2a9 | Al Sadeem Observatory | 2026-12-19
+9b8812e2-30da-4ec2-8a6c-6848ed8f5c9a | Sharjah Equestrian & Racing Club | 2026-12-19
+a18558c9-4fa7-4dfc-b2e8-26efe539f33b | Skate Park at The Blocks | 2026-12-19
+a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2 | Wadi Al Hayl Dam | 2026-12-19
+a1c997c0-7880-42a1-b3e1-0cb96c753106 | Sharjah Corniche | 2026-12-19
+a3a705d9-1645-479f-8ab5-c57e78a05a33 | Battleworld RAK | 2026-12-19
