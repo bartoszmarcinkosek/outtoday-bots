@@ -350,4 +350,8 @@ export const PHOTO_OFF = new Set<string>([
   '342a9345-dd99-4d5f-8dc9-16653508be13', // Paper & Tissue Show – AI 2026-12-19: Outdoor night festival doesn't match an indoor daytime paper and tissue trade show in exhibition halls. (było festivals-1)
   '4aa22a9d-019e-4dbf-ba28-650af8170a1a', // An Introduction to Arabic Calligraphy – AI 2026-12-19: Shows landscape watercolour painting, not Arabic calligraphy practice. (było painting-51)
   'cb8f288a-645e-4af8-af29-6e79c2b24323', // Words in Motion: Live Calligraphy Performance – AI 2026-12-19: Shows a landscape painting class, not a live Arabic calligraphy performance at House of Wisdom. (było painting-50)
+  '226c1104-5b83-4458-92c7-e1db8de3fb62', // King – AI 2026-12-19: A film screening at a cinema shown as an art gallery, not a cinema. (było culture-4)
+  '2838cde9-5618-4d59-ba51-85c39462aa34', // Seaside Romantic Getaway – AI 2026-12-19: A festival concert doesn't match a romantic seaside hotel getaway in Ajman. (było festivals-3)
+  '8db9fc54-683e-4867-9d82-7b72c7f7e90a', // Shawka Hump Race – AI 2026-12-19: Shows tennis, but the card is a race, a different kind of activity. (było sport-3)
+  'a48b1075-cdf3-4e3f-8f98-f980e4c13558', // Season of Joy Winter Shows at Barari Outlet Mall – AI 2026-12-19: Shows a beach and sea for an inland Al Ain mall event. (było family-4)
 ]);

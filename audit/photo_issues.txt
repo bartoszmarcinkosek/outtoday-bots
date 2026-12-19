@@ -398,3 +398,7 @@
 2026-12-19 | event | 342a9345-dd99-4d5f-8dc9-16653508be13 | Paper & Tissue Show | got festivals-1 | AI: Outdoor night festival doesn't match an indoor daytime paper and tissue trade show in exhibition halls.
 2026-12-19 | event | 4aa22a9d-019e-4dbf-ba28-650af8170a1a | An Introduction to Arabic Calligraphy | got painting-51 | AI: Shows landscape watercolour painting, not Arabic calligraphy practice.
 2026-12-19 | event | cb8f288a-645e-4af8-af29-6e79c2b24323 | Words in Motion: Live Calligraphy Performance | got painting-50 | AI: Shows a landscape painting class, not a live Arabic calligraphy performance at House of Wisdom.
+2026-12-19 | event | 226c1104-5b83-4458-92c7-e1db8de3fb62 | King | got culture-4 | AI: A film screening at a cinema shown as an art gallery, not a cinema.
+2026-12-19 | event | 2838cde9-5618-4d59-ba51-85c39462aa34 | Seaside Romantic Getaway | got festivals-3 | AI: A festival concert doesn't match a romantic seaside hotel getaway in Ajman.
+2026-12-19 | event | 8db9fc54-683e-4867-9d82-7b72c7f7e90a | Shawka Hump Race | got sport-3 | AI: Shows tennis, but the card is a race, a different kind of activity.
+2026-12-19 | event | a48b1075-cdf3-4e3f-8f98-f980e4c13558 | Season of Joy Winter Shows at Barari Outlet Mall | got family-4 | AI: Shows a beach and sea for an inland Al Ain mall event.
