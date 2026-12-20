@@ -125,7 +125,10 @@ def _():
     attrs = {"description": DESCRIPTION, "keywords": KEYWORDS, "promotionalText": PROMO,
              "supportUrl": f"{SITE}/support.html", "marketingUrl": SITE}
     if VER_STR != "1.0.0":  # 19.12: kolejne wersje wymagają „What's New”
-        attrs["whatsNew"] = "Now available in the UAE. New screenshots and small improvements."
+        attrs["whatsNew"] = {  # tekst „Co nowego” dla każdej wersji
+            "1.0.1": "Now available in the UAE. New screenshots and small improvements.",
+            "1.0.2": "Share any event, deal or place straight to your Instagram or Facebook story, TikTok or chats – with a ready-made picture.",
+        }.get(VER_STR, "Small improvements and fixes.")
     l = [x for x in locs if x["attributes"]["locale"] == LOC]
     if l:
         VLOC["id"] = l[0]["id"]
