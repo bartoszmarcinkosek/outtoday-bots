@@ -31,6 +31,8 @@ for v in vers:
     print("wersja", v["id"], v["attributes"]["versionString"], v["attributes"]["appStoreState"], v["attributes"].get("releaseType"))
 ver = [v for v in vers if v["attributes"]["appStoreState"] in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED")]
 if not ver:
+    if DRY:  # 20.12: samo sprawdzanie stanu nie może kończyć się błędem (maile „Run failed” co 2 h)
+        print("Brak wersji do wysłania – tylko raport."); sys.exit(0)
     sys.exit("Brak wersji do wysłania (może już jest w przeglądzie).")
 ver = ver[0]; VID = ver["id"]
 
