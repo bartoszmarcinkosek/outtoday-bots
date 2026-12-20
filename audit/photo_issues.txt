@@ -419,3 +419,8 @@
 2026-12-19 | place | e06082af-9ce2-4f84-a742-e36e5565a198 | Pots & Paints Cafe | got painting-1 | AI WEAK: Shows canvas painting at easels, not pottery decorating; the pottery is only a small detail.
 2026-12-19 | deal | 35c4d6f2-bda2-49fb-9c4b-8abb94a0a574 | SAIANA Brunch | got brunch-62 | AI WEAK: Evening candlelit mood with dark windows does not fit a daytime brunch deal
 2026-12-20 | event | 04d1808c-07a5-44dd-bd33-b70e1a5cf71f | Terra Winter Camp | got kids-1 | AI: Indoor soft-play area doesn't match a nature-themed holiday camp at Terra.
+2026-12-20 | event | 01a1359f-d35d-47a7-8bbd-3e1d0fd17be5 | Sharjah Nation Cup CSIOY | got sport-1 | AI: Show jumping event shown as a football stadium, not an equestrian venue.
+2026-12-20 | event | 0bf7966e-9c36-46e4-a901-049a445b100e | Latin Jazz | got jazz-1 | AI: Shows men performing at a club, but the card is a ladies-only dance class.
+2026-12-20 | event | 3bfbd8e3-5d79-43d2-8ee2-35e83d678303 | Sharjah Nation Cup CSIO4* | got sport-1 | AI: Football stadium shown for a show jumping equestrian event
+2026-12-20 | event | d2503ddd-6c9b-4db8-989d-44b9c4b1506e | Sharjah Nation Cup CSIOJ | got sport-1 | AI: Football stadium shown for a show jumping event at an equestrian club.
+2026-12-20 | event | d989d900-d888-4483-8865-9f6dae95ad92 | Burj2Burj Race (Seiko Prospex Official Partner) | got sport-3 | AI: Burj2Burj is a running race, not a tennis match.

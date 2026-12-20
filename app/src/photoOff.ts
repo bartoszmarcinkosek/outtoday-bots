@@ -360,4 +360,9 @@ export const PHOTO_OFF = new Set<string>([
   '72a73f22-d301-4a9b-8da4-ba5b2dcec18d', // Winter Break Kids Activities – AI 2026-12-19: Adult resort pool scene, not a kids' winter activity program at a Sharjah mall. (było day_pass-5)
   'fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc', // Unlimited Mussels & Fries – AI 2026-12-19: Shows a fish fillet dish, not mussels and fries; the card's signature food is absent. (było lunch-1)
   '04d1808c-07a5-44dd-bd33-b70e1a5cf71f', // Terra Winter Camp – AI 2026-12-20: Indoor soft-play area doesn't match a nature-themed holiday camp at Terra. (było kids-1)
+  '01a1359f-d35d-47a7-8bbd-3e1d0fd17be5', // Sharjah Nation Cup CSIOY – AI 2026-12-20: Show jumping event shown as a football stadium, not an equestrian venue. (było sport-1)
+  '0bf7966e-9c36-46e4-a901-049a445b100e', // Latin Jazz – AI 2026-12-20: Shows men performing at a club, but the card is a ladies-only dance class. (było jazz-1)
+  '3bfbd8e3-5d79-43d2-8ee2-35e83d678303', // Sharjah Nation Cup CSIO4* – AI 2026-12-20: Football stadium shown for a show jumping equestrian event (było sport-1)
+  'd2503ddd-6c9b-4db8-989d-44b9c4b1506e', // Sharjah Nation Cup CSIOJ – AI 2026-12-20: Football stadium shown for a show jumping event at an equestrian club. (było sport-1)
+  'd989d900-d888-4483-8865-9f6dae95ad92', // Burj2Burj Race (Seiko Prospex Official Partner) – AI 2026-12-20: Burj2Burj is a running race, not a tennis match. (było sport-3)
 ]);
