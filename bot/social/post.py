@@ -202,12 +202,12 @@ def verify(it):
         return bool(recent), "strona niedostępna" + (" – sprawdzone niedawno" if recent else "")
     q = (f"Official page text of a UAE {'event' if it['table'] == 'events' else 'offer'}:\n---\n{txt}\n---\n"
          f"Our listing: title '{it['title']}', date {it['date'].isoformat()} ({it['when']}), venue '{it['where']}', price '{it['price']}'.\n"
-         "Answer ONLY JSON: {\"ok\": true/false, \"note\": \"short reason\"}. ok=false if the page shows a different date, says cancelled/sold out/postponed, "
+         "Answer ONLY JSON: {\"ok\": true/false, \"note\": \"reason, max 12 words\"}. ok=false if the page shows a different date, says cancelled/sold out/postponed, "
          "or shows a different price. If the page simply does not mention the price or time, that is still ok=true when the event/offer and date match.")
     try:
         if not os.environ.get("ANTHROPIC_API_KEY", "").strip():
             return bool(recent), "brak klucza AI"
-        a = ask(q, 300) or ""
+        a = ask(q, 1500) or ""
         m = re.search(r"\{.*\}", a, re.S); j = json.loads(m.group(0)) if m else {}
         if not m: return bool(recent), "AI bez odpowiedzi: " + a[:80]
         return bool(j.get("ok")), j.get("note", "")
@@ -227,7 +227,7 @@ def captions(kind, items, rng):
          "Facebook: like Instagram but with 'Get the free app: outtodayapp.github.io' instead of link in bio, max 3 hashtags.\n"
          "Answer ONLY JSON: {\"instagram\": \"...\", \"tiktok\": \"...\", \"facebook\": \"...\"}")
     try:
-        a = ask(q, 1500)
+        a = ask(q, 4000)
         m = re.search(r"\{.*\}", a or "", re.S)
         if m: return json.loads(m.group(0))
     except Exception as e:
