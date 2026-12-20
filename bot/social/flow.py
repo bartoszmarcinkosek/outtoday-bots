@@ -19,7 +19,7 @@ PAGE = "https://outtodayapp.github.io/social-review.html"
 G = "https://graph.facebook.com/v22.0"
 H = lambda: {"apikey": KEY, "Authorization": f"Bearer {KEY}"}  # noqa: E731
 PUBLISH_FROM, PUBLISH_UNTIL = 17, 21   # ZEA
-KIND_PL = {"weekend": "This weekend in the UAE (czw)", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
+KIND_PL = {"weekend": "This weekend in the UAE (czw)", "nye": "New Year's Eve & weekend (wt 29.12)", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
 
 
 # ------------------------------------------------------------------ Storage
@@ -153,7 +153,7 @@ def wait_ready(cid, tries=40):
 
 
 def music(ig, kind):
-    q = {"weekend": "upbeat", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
+    q = {"weekend": "upbeat", "nye": "party", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
     try:
         j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
         a = (j.get("audio") or [None])[0]

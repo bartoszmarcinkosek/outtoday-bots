@@ -132,23 +132,27 @@ def ev_item(e, pm, when, free_bonus=3):
 
 
 def select(kind, snap, pm, today):
-    if kind in ("weekend", "free"):
-        if kind == "weekend":
+    if kind in ("weekend", "free", "nye"):
+        if kind == "nye":   # Sylwester: od 31.12 do najbliższej niedzieli (decyzja Bartosza 20.12)
+            a = dt.date(today.year, 12, 31); b = a + dt.timedelta(days=(6 - a.weekday()) % 7 or 7)
+        elif kind == "weekend":
             a = today + dt.timedelta(days=(4 - today.weekday()) % 7); b = a + dt.timedelta(days=2)
         else:
             a = today - dt.timedelta(days=today.weekday()); b = a + dt.timedelta(days=6); a = max(a, today)
         out = []
         for e in snap["events"]:
             s, en = d(e["start_date"]), d(e.get("end_date") or e["start_date"])
-            if not s or en < a or s > b or (kind == "weekend" and (en - s).days > 3) or (en - s).days > 120: continue
+            if not s or en < a or s > b or (kind in ("weekend", "nye") and (en - s).days > 4) or (en - s).days > 120: continue
             if kind == "free" and not e.get("is_free"): continue
             dow = e.get("days_of_week")
             day = max(s, a)
             if dow:   # 0 = niedziela
                 while day <= min(en, b) and ((day.weekday() + 1) % 7) not in dow: day += dt.timedelta(days=1)
                 if day > min(en, b): continue
-            it = ev_item(e, pm, day, 1 if kind == "weekend" else 3)
-            if it: out.append(it)
+            it = ev_item(e, pm, day, 1 if kind in ("weekend", "nye") else 3)
+            if it:
+                if kind == "nye" and re.search(r"new year|nye|countdown|firework|31 dec", it["title"].lower()): it["score"] = it.get("score", 0) + 100
+                out.append(it)
         return out, (a, b)
     if kind == "deals":
         fri = today + dt.timedelta(days=(4 - today.weekday()) % 7); sat = fri + dt.timedelta(days=1)
@@ -254,7 +258,7 @@ def verify(it):
 
 def captions(kind, items, rng):
     lst = "\n".join(f"- {x['title']} ({x['where']}, {x['when']}, {x['price'] or 'see official page'})" for x in items)
-    head = {"weekend": "This weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches & deals this weekend"}[kind]
+    head = {"weekend": "This weekend in the UAE", "nye": "New Year's Eve & weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches & deals this weekend"}[kind]
     q = (f"Write social media captions in English for OutToday (free UAE events app). Post: '{head}', {fmt_range(*rng)}.\nItems:\n{lst}\n"
          "Rules: friendly, short, no exaggeration, no prices other than given, no invented facts, max 3 emoji. Instagram: hook line, one line per item "
          "with a fitting emoji, then 'All of this and more in OutToday – free on the App Store & Google Play. Link in bio.' then 6-8 hashtags "
@@ -274,10 +278,10 @@ def captions(kind, items, rng):
 
 
 def group_texts(kind, items, rng):
-    head = {"weekend": "This weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches this weekend"}[kind]
+    head = {"weekend": "This weekend in the UAE", "nye": "New Year's Eve & weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches this weekend"}[kind]
     body = "\n".join(f"• {x['title']} – {x['where']}, {x['when']}" for x in items)
     en = f"{head} ({fmt_range(*rng)}) 👇\n{body}\n\nAll events, places and deals in one free app – OutToday: outtodayapp.github.io"
-    pl = (f"{'Weekend w ZEA' if kind != 'free' else 'Za darmo w tym tygodniu w ZEA'} ({fmt_range(*rng)}) 👇\n{body}\n\n"
+    pl = (f"{'Sylwester i weekend w ZEA' if kind == 'nye' else 'Weekend w ZEA' if kind != 'free' else 'Za darmo w tym tygodniu w ZEA'} ({fmt_range(*rng)}) 👇\n{body}\n\n"
           "Wszystkie wydarzenia, miejsca i oferty w jednej darmowej apce OutToday: outtodayapp.github.io")
     return {"expats_en": en, "polonia_pl": pl}
 
@@ -305,7 +309,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     pool = sorted(cands, key=lambda x: -x["score"])
     tries = 0
     while len(items) < 6 and pool and tries < 16:
-        trial = pick(items + pool, n=6, max_free=3 if kind == "weekend" else None, cat_cap=kind == "weekend")
+        trial = pick(items + pool, n=6, max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye"))
         new = [x for x in trial if x not in items]
         if not new: break
         for x in new:
@@ -320,7 +324,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if len(items) < 3:
         print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
         return None
-    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind == "weekend" else None, cat_cap=kind == "weekend"))
+    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye")))
     # zdjęcia x4 + kontrola ostrości
     hi = os.path.join(out, "hi"); os.makedirs(hi, exist_ok=True)
     import sr
@@ -342,7 +346,9 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     c0 = color_start(state); col = lambda k: R.CYCLE[(c0 + k) % 5]  # noqa: E731
     files = {}
     rs = fmt_range(*rng); cities = " · ".join(dict.fromkeys(x["city"] for x in items))
-    if kind == "weekend":
+    if kind == "nye":
+        cover = R.card_slogan(col(0), f"NEW YEAR'S EVE & WEEKEND · {rs.upper()}", ["New Year's Eve", "in the UAE."], [f"{len(items)} picks, checked with the organisers."], cities, os.path.join(out, "01_cover.jpg"))
+    elif kind == "weekend":
         cover = R.card_slogan(col(0), f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], [f"{len(items)} picks, checked with the organisers."], cities, os.path.join(out, "01_cover.jpg"))
     elif kind == "free":
         cover = R.card_slogan(col(0), f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], ["No ticket needed."], cities, os.path.join(out, "01_cover.jpg"))
@@ -354,12 +360,12 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         files["carousel"].append(R.card_frame(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
                                               x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"{i + 2:02d}_item.jpg"), free=x["free"]))
     files["carousel"].append(R.card_end(col(0), os.path.join(out, f"{len(items) + 2:02d}_app.jpg")))
-    if kind == "weekend":
-        files["reel"] = R.reel((col(0), f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], cities),
+    if kind in ("weekend", "nye"):
+        files["reel"] = R.reel((col(0), (f"NEW YEAR'S EVE · {rs.upper()}" if kind == "nye" else f"THIS WEEKEND · {rs.upper()}"), (["New Year's Eve", "in the UAE."] if kind == "nye" else ["This weekend", "in the UAE."]), cities),
                                [(x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"]), x["title"], x["when"], x["where"], x["price"]) for x in items],
                                os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"))
-    files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
-                             {"weekend": ["New post:", "this weekend", "in the UAE."], "free": ["New post:", "free things", "to do."], "deals": ["New post:", "weekend", "brunches."]}[kind],
+    files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "nye": "NEW YEAR'S EVE", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
+                             {"weekend": ["New post:", "this weekend", "in the UAE."], "nye": ["New post:", "New Year's Eve", "in the UAE."], "free": ["New post:", "free things", "to do."], "deals": ["New post:", "weekend", "brunches."]}[kind],
                              [f"{len(items)} picks · {cities}"], os.path.join(out, "story.jpg"))
     # relacja = kilka slajdów (decyzja Bartosza 20.12): okładka → po jednym wydarzeniu → apka
     files["stories"] = [files.pop("story")]
@@ -407,8 +413,14 @@ def screenshot(path, full_path):
         pg.screenshot(path=path); pg.screenshot(path=full_path, full_page=True); b.close()
 
 
+# Wyjątki świąteczne (decyzje Bartosza): None = tego dnia bez posta
+SPECIAL = {dt.date(2026, 12, 29): "nye",   # Sylwester w czwartek → post sylwestrowo-weekendowy we wtorek 29.12
+           dt.date(2026, 12, 31): None}
+
+
 def due_kind(today):
     """Który post wypada dziś (pon free, śr deals, czw weekend, sob app co 7 tygodni)."""
+    if today in SPECIAL: return SPECIAL[today]
     wd = today.weekday()
     if wd == 0: return "free"
     if wd == 2: return "deals"
