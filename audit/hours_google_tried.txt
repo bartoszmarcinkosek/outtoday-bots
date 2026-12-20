@@ -375,3 +375,63 @@ a18558c9-4fa7-4dfc-b2e8-26efe539f33b | Skate Park at The Blocks | 2026-12-19
 a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2 | Wadi Al Hayl Dam | 2026-12-19
 a1c997c0-7880-42a1-b3e1-0cb96c753106 | Sharjah Corniche | 2026-12-19
 a3a705d9-1645-479f-8ab5-c57e78a05a33 | Battleworld RAK | 2026-12-19
+a72edf47-a221-42b5-bbec-52d403c124a8 | Cheeky Monkeys RAK | 2026-12-20
+a78aab30-66a7-4627-a4d4-fb13659ea8a7 | Al Nakheel Oasis Park | 2026-12-20
+a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | 2026-12-20
+a9404db8-4230-42c3-b2c6-c8d77dade588 | Fujairah Corniche | 2026-12-20
+a9487299-c84c-4813-a73a-7851c47e35c3 | Ajman Dhow Yard | 2026-12-20
+ac1856e5-7475-4c1f-9493-732e4358ce07 | La Mer | 2026-12-20
+acf34c1c-4a38-4605-a612-8dd6080b90cb | Al Surour Park | 2026-12-20
+ad82cf62-be40-4b97-89aa-686e023ffc7a | Al Luluyah Beach | 2026-12-20
+add7eabc-7419-4271-9c48-845bdb14d236 | Fili Heritage Souq | 2026-12-20
+b0414967-16cd-48d2-84b6-8766977bab96 | Air Maniax Al Jimi Mall | 2026-12-20
+b0421ecf-21ac-43d7-9dd6-ce924587ed47 | Al Rams Museum | 2026-12-20
+b1c97961-338d-4257-a93d-ef7e2a9c3362 | Zakher Lake | 2026-12-20
+b2d05ed3-9c00-48b8-a5e7-d70ed4a25f0f | Fujairah Adventure Park | 2026-12-20
+b3023289-6f64-4bac-9369-524d77c55a27 | Al Aqah Beach | 2026-12-20
+b5b3476c-8394-470c-9e99-4fbd99d67fc5 | Umm Al Quwain Fish Market | 2026-12-20
+b68cc5c1-1e00-4781-bccd-1da2802850d3 | Lane 88 | 2026-12-20
+b716f4b9-1ff2-41f7-b699-eef1581e92b9 | Kaber Stables | 2026-12-20
+b74a268b-27bd-4b88-a521-a7cbcf538aa7 | Kalba Beach | 2026-12-20
+b7544932-4d70-4398-a1f1-62a1bfef54e5 | Quiz Room Dubai | 2026-12-20
+b91cb043-1d64-43e0-9d2c-b14f5a6f3c6d | Al Ain Equestrian, Shooting & Golf Club | 2026-12-20
+ba2f866c-46ff-46bc-8401-e71fbbf7011f | Bay Avenue Park | 2026-12-20
+bad27142-201c-4937-bbe5-21d0a89af5d8 | Good Earth Organic Farm | 2026-12-20
+bb8b1aba-fa99-4dd3-a5fc-cf659173f327 | Dubai Hills Splash Park | 2026-12-20
+bc09c7bc-99bd-44e1-865f-493ab5fd6112 | Pursuit Games Paintball | 2026-12-20
+bc28002b-1a82-45ec-b622-a2f2b27f75ed | Al Noor Island | 2026-12-20
+bcaed5a7-6760-467f-9ecd-c62ee763c61c | M11 Equestrian Club | 2026-12-20
+bd4b1ae8-7916-4e1c-9164-5332e8cc60ee | Al Qasba | 2026-12-20
+bead590d-98c5-45e4-bbdb-62d0a5b1aac2 | Findout Escape Rooms | 2026-12-20
+c12d510f-db70-4e8e-9ea4-0b1da3bfefd2 | Snoopy Island | 2026-12-20
+c16b22f9-1946-44d1-92f4-663d5516f532 | Murbah Beach | 2026-12-20
+c298b8f8-d740-4326-acdb-182d3700cde1 | Bermuda Diving Center | 2026-12-20
+c36e20ec-ecb3-452f-9fa6-1e4eb381a298 | Ajman Secret Beach | 2026-12-20
+c4720d7d-304a-4d2d-be61-5ed7c61fac20 | Fujairah Fish Market | 2026-12-20
+c5ccf692-2432-401f-98de-4995c0a1ec60 | Kids Nation My Town | 2026-12-20
+c65947bc-1927-4587-8dec-563199dd6a38 | Dubai International Bowling Centre | 2026-12-20
+c66cf6fd-4904-43fe-8663-ad059b22b591 | Sci Fi Land Al Ain | 2026-12-20
+c7d85525-329f-45f7-a5d2-191b2760fed6 | H Bowling Center | 2026-12-20
+c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | 2026-12-20
+c956c62c-94b8-4d82-970b-cb9d5488066b | Jumeirah Public Beach 2 | 2026-12-20
+c9e9ac6f-4aab-4a5d-9a7d-111d62b73fcd | Grand Souk Bur Dubai | 2026-12-20
+ca8059f4-82bc-41ba-a739-1dd2bd3413f3 | Jump Boxx | 2026-12-20
+cb23a700-966c-4982-af1f-559f301e92d3 | Al Zafranah Park | 2026-12-20
+ccef48fc-7615-481b-9971-eec09015ddec | Dino World | 2026-12-20
+cdc7e56e-357d-4969-9a77-cc9466ffc1a2 | Al Barsha Pond Park | 2026-12-20
+cefda1a8-e854-4c59-a703-5f7cb814d7d8 | Adventureland Sharjah | 2026-12-20
+d06853b3-918c-4ea4-b244-a910f98e1322 | Hidden Oasis Wadi Shehah | 2026-12-20
+d0f21470-33a3-4b69-b0de-1ff1df865f54 | Orange Hub UAQ | 2026-12-20
+d1200d23-cb40-45ee-9ba9-9f2586072808 | Tourist Club Park | 2026-12-20
+d12f3807-4bdb-4299-9fcf-0bebdcb2da8f | Orange Wheels Al Mamsha | 2026-12-20
+d21c15c0-9125-4bb3-9fd6-acec460130e9 | Fujairah Dam | 2026-12-20
+d2a74b54-bfb9-45c6-96aa-3711942546f4 | Flow Studio Resin Art | 2026-12-20
+d4d15cbc-4657-4929-a1a2-5f39f051e2e0 | Skate Gate | 2026-12-20
+d578dd42-e18a-41e7-b5e2-6718e81003dd | Kalba Ice Factory | 2026-12-20
+d612b8e8-568e-4d8a-b8cd-c7343129efeb | Delma Park | 2026-12-20
+d8195316-2ed6-4671-97a8-99c240aefbea | Sea Life Water Sports Dubai | 2026-12-20
+d968699c-a0a8-48a3-a1e5-3f3369eec873 | Kids Nation Makani Zakher | 2026-12-20
+e060af36-cdd7-4736-a62f-a1cf0235d92d | Fabyland Sharjah Central | 2026-12-20
+e0cfb497-1c4e-48d1-838a-5ab6a0cca41d | The Mud House Studio | 2026-12-20
+e16f6935-43aa-4087-b242-3c4665d97b21 | Total Ninja Interactive | 2026-12-20
+e24df8df-cea2-4b76-a925-f050ef0bedf4 | Escape Hunt Dubai | 2026-12-20
