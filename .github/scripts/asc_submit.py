@@ -72,6 +72,13 @@ v2 = api("GET", f"appStoreVersions/{VID}")["data"]["attributes"]
 assert v2["releaseType"] == "AFTER_APPROVAL", v2
 print("OK: build", build["attributes"]["version"], "podpięty, releaseType=AFTER_APPROVAL (wydanie samo po zatwierdzeniu)")
 
+# 20.12.2026 (Bartosz: „dlaczego wcześniej nie powiedziałeś…”) – STAŁA BLOKADA: przy alkoholu FREQUENT_OR_INTENSE Apple
+# nie sprzedaje apki w ZEA (CANNOT_SELL_FREQUENT_INTENSE_ALCOHOL_TOBACCO_DRUGS). Nie wysyłamy do przeglądu z taką odpowiedzią.
+_info = [i for i in api("GET", f"apps/{APP_ID}/appInfos")["data"] if i["attributes"].get("appStoreState") not in ("READY_FOR_SALE", "REMOVED_FROM_SALE")]
+if _info:
+    _age = api("GET", f"appInfos/{_info[0]['id']}/ageRatingDeclaration")["data"]["attributes"]
+    assert _age.get("alcoholTobaccoOrDrugUseOrReferences") != "FREQUENT_OR_INTENSE", "STOP: alkohol FREQUENT_OR_INTENSE blokuje sprzedaż w ZEA"
+    print("OK: kategoria wiekowa nie blokuje ZEA (alkohol:", _age.get("alcoholTobaccoOrDrugUseOrReferences"), ")")
 app = api("GET", f"apps/{APP_ID}")["data"]["attributes"]
 if not app.get("contentRightsDeclaration"):
     api("PATCH", f"apps/{APP_ID}", json={"data": {"type": "apps", "id": APP_ID,
