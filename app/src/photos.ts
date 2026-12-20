@@ -1924,6 +1924,10 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['2c92d62a-60fa-44d2-a8de-707809669d89', ['dinner-10']],  // Christmas Eve at AKA Sushi – japońskie menu, nie indyk
   ['956b952f-6509-44ca-ab4b-cfd4e04184fb', ['dinner-10']],  // Christmas Day at AKA Sushi – japońskie menu, nie indyk
   ['4011658a-70ad-43fd-936f-b9b1a9dc5134', ['theatre-1']],  // Christmas Eve with Joe Labero – Illusion Show – pokaz iluzji na scenie, nie choinka
+  ['5c5ea8b1-5ebd-4fe1-b430-c261233d1773', ['painting-50']],  // Explore Vision 2027 (Dubai Ladies Art Club) – kobiety malują, a dostawało stół z mężczyzną w kandurze (było workshop-80, tester A 21.12)
+  ['69c87953-8300-40f0-9122-4d85fd438067', ['market-3']],  // Drop Day by Drop District – dzienny targ marek w Safa Park, a dostawał nocną scenę EDM (było festivals-3, tester A 21.12)
+  ['d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6', ['market-2']],  // Business Stars – stoiska młodych przedsiębiorców wieczorem, a dostawało grę planszową (było community-1, tester A 21.12)
+  ['c65f778e-2564-4359-9199-9249925efbdc', ['nye-52']],  // DJ SAV – New Year Dance Party (Palma Beach UAQ) – sylwester na plaży, a dostawał parę tańczącą salsę (było dance-1, tester A 21.12)
   // 15.12.2026 przegląd przed premierą: arkusze Home (7 dni) i Places – złe albo powtarzające się zdjęcia, nowe obejrzane
   ['555c9d9a-5a98-415f-b494-b486c9b7cb92', ['lm_louvre-8']],  // Spices and Wonders: Sailing the Indian Ocean – wystawa w Luwrze, a dostawała deski na morzu (było watersports-2)
   ['3d185dfe-2e30-4872-828e-5b9079aa63ad', ['football_kids-1']],  // Winter Break Sports Camp – obóz sportowy, a dostawał ring bokserski (było sport-4)

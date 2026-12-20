@@ -1035,3 +1035,8 @@ pizza_beer-80 | pizza i kufel piwa na tarasie z widokiem na pole golfowe o zacho
 cookie_decorating-1 | (zdalne, Unsplash) dekorowanie pierników białym lukrem
 salsa_ladies-1 | (zdalne, Unsplash) mężczyzna i kobieta tańczą salsę w parze
 chess-1 | szachy w kawiarni wieczorem: dorośli grają przy drewnianych stołach, kawa latte, zegar szachowy, okno z panoramą wieżowców
+waterpark-90 | (zdalne Unsplash) niebiesko-białe leżaki przy basenie w dzień, bez ludzi
+street_food_british-60 | wieczorny targ uliczny pod palmami, brytyjskie flagi na budkach z jedzeniem, ludzie jedzą przy drewnianych stołach, wieżowce w tle
+sports_bar-60 | bar sportowy: przyjaciele z piwem i frytkami przy stole, mecz piłki na ekranach
+food-51 | stół z burgerami, tacos, frytkami i nachos, ręce sięgają po jedzenie (bez twarzy)
+nye_italian-60 | uroczysta kolacja w eleganckiej trattorii: goście wznoszą toast szampanem, świece, fajerwerki za oknem nad wodą

@@ -1,0 +1,115 @@
+{
+ "note": "Tester A 21.12.2026: 140 kart (31 nigdy nieoglądanych + najdawniej oglądane z 4–5.12; wszystkie 113 miejsc bez odznaki oglądane w ostatnich 7 dniach). Połączone: Christmas & New Year Magic at Fujairah Mall (1 Jan)/(2 Jan) – jedna karta 1–2.01 (25.12 ma osobną kartę). Odrzucone: brak. Uzupełnione miejsca ofert bez miejsca (Bar Du Port, Iris, Ray's Bar, Moli, Barbossa, ROKA, Nuri, Goose Island, Kempinski/Nai, Telal, Mamsha, Zoya, Dubai Marine), TAPASAKE (One&Only The Palm), Shawka Hump Race.",
+ "update_event_ids": [
+  {
+   "id": "7b3213dd-09ed-4842-b754-e0f244188a0d",
+   "set": {
+    "title": "Christmas & New Year Magic at Fujairah Mall",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-02",
+    "description": "A festive family day at Fujairah Mall on 1 and 2 January with Santa and Elves, Snowflake Dancers, a Gingerbread Mascot, the Grinch, face painting, balloon twisting and kids arts and crafts, 5 PM to 9 PM."
+   }
+  },
+  {
+   "id": "538f5060-cb04-4028-a474-6b8b8862dfe0",
+   "set": {
+    "venue": "TAPASAKE, One&Only The Palm"
+   }
+  },
+  {
+   "id": "8db9fc54-683e-4867-9d82-7b72c7f7e90a",
+   "set": {
+    "venue": "Shawka, Ras Al Khaimah"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "4613633d-952e-4619-94f9-cb7de33ca715"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "e32b1c53-03e2-4948-8bfc-e8dad4e83ac6",
+   "set": {
+    "venue": "Bar Du Port, Dubai Harbour"
+   }
+  },
+  {
+   "id": "f3a62b3f-f1ae-428c-aed3-88770c217227",
+   "set": {
+    "venue": "Iris, Dubai Harbour"
+   }
+  },
+  {
+   "id": "ed48d777-461e-41ac-b0b3-d83d8ef6328a",
+   "set": {
+    "venue": "Ray's Bar, Conrad Abu Dhabi Etihad Towers"
+   }
+  },
+  {
+   "id": "e1b75605-8cf2-4166-9d78-ef2901283dc8",
+   "set": {
+    "venue": "Moli by SHI, Dubai Hills Business Park"
+   }
+  },
+  {
+   "id": "e2bbfeae-f8f0-4a40-89cc-4330976389ad",
+   "set": {
+    "venue": "Lock, Stock & Barrel, Yas Bay"
+   }
+  },
+  {
+   "id": "ec586754-eca0-4c0c-8235-69264e7fb514",
+   "set": {
+    "venue": "Barbossa, Yas Bay"
+   }
+  },
+  {
+   "id": "f40484c3-2777-4ecd-84fd-3d9001ff0dae",
+   "set": {
+    "venue": "ROKA Business Bay"
+   }
+  },
+  {
+   "id": "f5614c31-4c8b-484b-93be-8bf325c75ba4",
+   "set": {
+    "venue": "Nuri Grill & Bar, Yas Bay"
+   }
+  },
+  {
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "set": {
+    "venue": "Goose Island Tap House, FIVE LUXE JBR"
+   }
+  },
+  {
+   "id": "05ad1646-d54a-4445-ab7e-ebe6e819b6b0",
+   "set": {
+    "venue": "Nai, Kempinski Hotel Central Avenue Dubai"
+   }
+  },
+  {
+   "id": "0730c876-3286-4a5b-a692-9fc8bbeb1d7f",
+   "set": {
+    "venue": "Telal Resort, Al Ain"
+   }
+  },
+  {
+   "id": "07ac1de7-1ac9-4c36-8f25-a56f0dd36c79",
+   "set": {
+    "venue": "Mamsha Beach, Saadiyat Island"
+   }
+  },
+  {
+   "id": "414cc657-e9e7-49c4-8f36-c4841fa34287",
+   "set": {
+    "venue": "Zoya Health & Wellbeing Resort, Al Zorah"
+   }
+  },
+  {
+   "id": "eed26949-6beb-423f-8b3e-31f4fccf2dbc",
+   "set": {
+    "venue": "Dubai Marine Beach Resort & Spa, Jumeirah"
+   }
+  }
+ ]
+}
