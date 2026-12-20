@@ -33,7 +33,7 @@ export function socialNative(): Native | null {
 export type ShareTarget = 'instagram' | 'facebook' | 'more' | 'link';
 
 export const SHARE_W = 360;
-export const SHARE_H = 640;
+export const SHARE_H = 560; // 20.12: karta jako „okienko” (naklejka) w relacji, nie na cały ekran
 
 /** Karta do udostępnienia (rysowana poza ekranem, zrzut 1080×1920). */
 export function ShareCard({ item, source, onReady, ref }: { item: Item; source?: ImageSourcePropType | null; onReady: () => void; ref?: React.Ref<any> }) {
@@ -51,7 +51,7 @@ export function ShareCard({ item, source, onReady, ref }: { item: Item; source?:
       <View style={s.body}>
         <View style={[s.pill, { borderColor: c.accent }]}><Text style={[s.pillTxt, { color: c.accent }]}>{c.label}</Text></View>
         <Text style={s.title} numberOfLines={3}>{item.title}</Text>
-        {lines.slice(0, 3).map((l, i) => (
+        {lines.slice(0, 2).map((l, i) => (
           <Text key={i} style={s.line} numberOfLines={2}>{l}</Text>
         ))}
       </View>
@@ -70,7 +70,7 @@ export function ShareCard({ item, source, onReady, ref }: { item: Item; source?:
 export async function captureCard(ref: React.RefObject<any>): Promise<string> {
   const n = socialNative();
   if (!n || !ref.current) throw new Error('no-native');
-  return n.shot.captureRef(ref, { format: 'png', width: 1080, height: 1920, result: 'tmpfile' });
+  return n.shot.captureRef(ref, { format: 'png', width: 1080, height: 1680, result: 'tmpfile' });
 }
 
 /** Udostępnij kartę w wybranym miejscu. Zwraca false, gdy użytkownik zamknął okno lub brak apki. */
@@ -87,8 +87,13 @@ export async function shareTo(target: ShareTarget, item: Item, fileUri: string |
       await n.share.shareSingle({
         social: target === 'instagram' ? n.share.Social.INSTAGRAM_STORIES : n.share.Social.FACEBOOK_STORIES,
         appId: META_APP_ID,
-        backgroundImage: url,
+        // karta jako mniejsze okienko na granatowym tle (Bartosz 20.12: „mniejsze, jako okienko”)
+        stickerImage: url,
+        backgroundTopColor: '#112141',
+        backgroundBottomColor: '#0B1730',
         attributionURL: link,
+        linkUrl: link,
+        linkText: 'OutToday',
         failOnCancel: false,
       });
     } else {
@@ -134,13 +139,13 @@ export function ShareChoices(props: { visible: boolean; onPick: (t: ShareTarget)
 }
 
 const s = StyleSheet.create({
-  card: { width: SHARE_W, height: SHARE_H, backgroundColor: colors.bg, overflow: 'hidden' },
-  photoBox: { width: SHARE_W, height: 330, backgroundColor: colors.surface },
+  card: { width: SHARE_W, height: SHARE_H, backgroundColor: colors.bg, overflow: 'hidden', borderRadius: 24 },
+  photoBox: { width: SHARE_W, height: 250, backgroundColor: colors.surface },
   photo: { width: '100%', height: '100%' },
-  body: { paddingHorizontal: 24, paddingTop: 20, flex: 1 },
+  body: { paddingHorizontal: 22, paddingTop: 16, flex: 1 },
   pill: { alignSelf: 'flex-start', borderWidth: 1, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3, marginBottom: 12 },
   pillTxt: { fontSize: 11, fontWeight: '700', letterSpacing: 0.4 },
-  title: { color: colors.text, fontFamily: fonts.head, fontSize: 28, lineHeight: 34, marginBottom: 12 },
+  title: { color: colors.text, fontFamily: fonts.head, fontSize: 24, lineHeight: 29, marginBottom: 10 },
   line: { color: colors.muted, fontSize: 15, lineHeight: 21, marginBottom: 4 },
   footer: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 24, paddingBottom: 28, paddingTop: 12, borderTopWidth: 1, borderTopColor: colors.border, marginHorizontal: 0 },
   logo: { width: 44, height: 44, marginRight: 12 },
