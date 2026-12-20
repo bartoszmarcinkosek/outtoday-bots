@@ -1,0 +1,4 @@
+{"fix_ids": [
+ {"table": "events", "id": "04d1808c-07a5-44dd-bd33-b70e1a5cf71f", "set": {"end_time": "14:00", "kid_friendly": true, "description": "A nature-themed holiday camp at Terra for children aged 5 to 11, with time to play, explore and make new friends. Families can book a single day, a full week or all three weeks."}},
+ {"table": "events", "id": "d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6", "set": {"description": "An annual initiative where school and university students present their small businesses to the public, aimed at preparing and inspiring the next generation of entrepreneurs."}}
+]}

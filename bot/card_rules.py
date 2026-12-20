@@ -10,6 +10,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   19.12 (11:07): strip_clauses – dopisek „listed for 02.05.2027” (data cyframi) i urwane „…, and the race starts.” (źródło: Premier Online).
   20.12: NOTE_PAT (presents / also mentions / invites, „Booking is done online”, „details are on the event page”, „an Instagram post”),
          NOTE_CLAUSE „listed by <Nazwa>”, CHILD_CONTENT (treść dla dzieci → kid_friendly), STAY_PACK (pakiet pobytu).
+  20.12 (11:07): NOTE_PAT „Tickets are listed from…”, NOTE_CLAUSE „…, listed as new on the page” (źródło: Platinumlist Dubai).
   18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
   18.12 (11:07): race_part(title) – pojedyncza gonitwa; dup_date_pairs – ten sam link i tytuł, inna data.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
@@ -35,7 +36,9 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks
             # 19.12.2026 03:07 (część I): karty z postu-zestawienia konta-przewodnika (@abu_dhabi_uncovered: „…, listed for Dec 18–20 in the
             # weekend roundup.”, „…, as listed in a weekend roundup from the Abu Dhabi Uncovered account.”) – 4 karty, 2 duplikaty ze złym zakresem dat
             r"|\b(listed|featured|mentioned|included)( for [^.]{1,25})? in (the|a|this) [^.]{0,30}round-?up\b"
-            r"|\b(round-?up|post|reel) from the [^.]{1,40} account\b")
+            r"|\b(round-?up|post|reel) from the [^.]{1,40} account\b"
+            # 20.12.2026 11:07 (część I): „Tickets are listed from 55 AED.” (bot sprzedawców biletów, karta Drop Day) – cena jest w polu karty
+            r"|\b(tickets?|prices?|entry) (is|are) listed (from|at|for|as)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -43,7 +46,7 @@ NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[
 # cofała przez to dopisek do pending 7 dobrych, nadchodzących kart (badminton ×5, Mad Cat ×2). Dopisek „listed by <Nazwa>” wypada, zdanie zostaje.
 # 17.12.2026 (część I): dopisek-notatka na końcu zdania – „A night run in Dubai…, listed with a new date.”, „…, listed under fitness.”,
 # „…, listed as an exclusive ticket.” (bot sprzedawców biletów; 3 karty poprawione ręcznie, wzorzec zdań ich nie łapał).
-NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|among [\w\s'’-]{3,60}?|by (?-i:[A-Z][\w&'’-]*(?:[ -]+(?-i:[A-Z][\w&'’-]*)){0,5}))(?=\s*[.,;!?]|\s+(?:at|in|on)\s|$)", re.I)
+NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|as (?:a )?new(?: event)?(?: on the (?:page|listing|site|website))?|among [\w\s'’-]{3,60}?|by (?-i:[A-Z][\w&'’-]*(?:[ -]+(?-i:[A-Z][\w&'’-]*)){0,5}))(?=\s*[.,;!?]|\s+(?:at|in|on)\s|$)", re.I)
 
 
 # 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
