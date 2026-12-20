@@ -117,14 +117,15 @@ async function handle(b: any): Promise<{ status: number; data: unknown }> {
     return { status: 200, data: { publish_id } };
   }
 
-  if (b.action === "check") {
+  if (b.action === "check" || b.action === "last") {
     const row = await freshToken(env);
+    if (b.action === "last") { const log: any[] = (await getJson(`uploads-${env}.json`)) ?? []; b.publish_id = log[0]?.publish_id; }
     const s = await (await fetch(`${API}/post/publish/status/fetch/`, {
       method: "POST",
       headers: { Authorization: `Bearer ${row.access_token}`, "Content-Type": "application/json; charset=UTF-8" },
       body: JSON.stringify({ publish_id: String(b.publish_id ?? "") }),
     })).json();
-    return { status: 200, data: { status: s?.data?.status, fail_reason: s?.data?.fail_reason } };
+    return { status: 200, data: { publish_id: b.publish_id, status: s?.data?.status, fail_reason: s?.data?.fail_reason, error: s?.error?.code !== "ok" ? s?.error : undefined } };
   }
 
   return { status: 400, data: { error: "Nieznana akcja." } };
