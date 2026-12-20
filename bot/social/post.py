@@ -127,7 +127,7 @@ def ev_item(e, pm, when, free_bonus=3):
     return {"id": e["id"], "table": "events", "title": e["title"], "cat": e.get("category") or "community", "city": e.get("city") or "",
             "free": bool(e.get("is_free")), "photo": p, "url": e["official_url"], "score": sc, "date": when,
             "when": fmt_day(when) + (f" · {hhmm(e.get('start_time'))}" if e.get("start_time") else ""),
-            "where": short_venue(e.get("venue"), e.get("city")), "price": "Free" if e.get("is_free") else (e.get("price_text") or ""),
+            "where": short_venue(e.get("venue"), e.get("city")), "price": "Free" if e.get("is_free") else short_price(e.get("price_text")),
             "verified_at": e.get("verified_at")}
 
 
@@ -164,7 +164,7 @@ def select(kind, snap, pm, today):
             out.append({"id": x["id"], "table": "deals", "title": x["title"], "cat": "brunch", "city": x.get("city") or "", "free": False,
                         "photo": p, "url": x["official_url"], "score": 3 + (1 if x.get("start_time") else 0), "date": days[0],
                         "when": " & ".join(DAYS[dd.weekday()] for dd in days) + (f" · {hhmm(x.get('start_time'))}" if x.get("start_time") else ""),
-                        "where": short_venue(x.get("venue"), x.get("city")), "price": x["price_text"], "verified_at": x.get("verified_at")})
+                        "where": short_venue(x.get("venue"), x.get("city")), "price": short_price(x["price_text"]), "verified_at": x.get("verified_at")})
         return out, (fri, sat)
     raise SystemExit("nieznany rodzaj")
 
@@ -192,6 +192,41 @@ def ask(prompt, max_tokens=600):
     t = "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text")
     if not t: print("  (pusta odpowiedź AI:", str(j)[:300], ")")
     return t
+
+
+def short_price(p):
+    """Krótka cena na slajd – tylko z ceny ze strony organizatora, bez przeliczania (pełna cena zostaje w podpisie/apce)."""
+    p = (p or "").strip()
+    if len(p) <= 34: return p
+    nums = [float(x.replace(",", "")) for x in re.findall(r"AED\s?([\d,]+(?:\.\d+)?)", p)]
+    if len(set(nums)) >= 2:
+        n = min(nums); return f"From AED {int(n) if n == int(n) else n}"
+    for x in [x.strip(" .·") for x in re.split(r"; |, | – | - |\. | · ", p)]:
+        if re.search(r"AED|free", x, re.I) and len(x) <= 34: return x
+    return p[:32].rsplit(" ", 1)[0] + "…"
+
+
+def photo_ok(path):
+    """Kontrola zdjęcia przed postem (stałe zasady): skromne ubrania (bez strojów kąpielowych z bliska), bez widocznych twarzy dzieci,
+    bez napisów/logo, dobrze wygląda. Haiku z obrazem, ok. 0,005 USD."""
+    if not os.environ.get("ANTHROPIC_API_KEY", "").strip(): return True, "brak klucza AI"
+    import base64, io
+    from PIL import Image
+    im = Image.open(path).convert("RGB"); im.thumbnail((768, 768)); b = io.BytesIO(); im.save(b, "JPEG", quality=85)
+    key = os.environ["ANTHROPIC_API_KEY"].strip()
+    q = ("This photo will be posted by a family-friendly UAE events account. Reply ONLY JSON {\"ok\": true/false, \"reason\": \"max 10 words\"}. "
+         "ok=false if: people in swimwear/bikini or revealing clothes are prominent; a child's face is clearly visible; readable text, brand logos or watermarks; "
+         "the photo is blurry, dark/grey or unattractive.")
+    try:
+        r = requests.post("https://api.anthropic.com/v1/messages", timeout=90, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                          json={"model": MODEL, "max_tokens": 1500, "messages": [{"role": "user", "content": [
+                              {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": base64.b64encode(b.getvalue()).decode()}},
+                              {"type": "text", "text": q}]}]})
+        t = "".join(x.get("text", "") for x in r.json().get("content", []) if x.get("type") == "text")
+        m = re.search(r"\{.*\}", t, re.S); j = json.loads(m.group(0)) if m else {}
+        return bool(j.get("ok", True)), j.get("reason", "")
+    except Exception as e:
+        return True, f"błąd kontroli zdjęcia: {e}"[:80]
 
 
 def verify(it):
@@ -273,6 +308,9 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         for x in new:
             pool.remove(x); tries += 1
             ok, note = verify(x) if do_verify else (True, "bez sprawdzania")
+            if ok and do_verify:
+                pok, why = photo_ok(x["photo"])
+                if not pok: ok, note = False, "zdjęcie: " + why
             x["check"] = note
             (items if ok else rejected).append(x)
             print(("  OK  " if ok else "  ODRZ") + f" {x['city']:<14} {x['title'][:60]} | {note}")
