@@ -1,4 +1,5 @@
 import { Ionicons } from '@expo/vector-icons';
+import { requireOptionalNativeModule } from 'expo-modules-core';
 import React, { useState } from 'react';
 import { Image, Linking, Platform, Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { sendSuggestion } from './api';
@@ -8,7 +9,9 @@ import { colors } from './theme';
 import { Sheet } from './ui';
 
 const PRIVACY_URL = 'https://outtodayapp.github.io/privacy.html';
-const VERSION = '1.0.0';
+// 20.12.2026 (Bartosz: „w About nie zmienia wersji”): wersja z zainstalowanej apki (sklep), a gdy moduł niedostępny – z app.json
+const VERSION: string = requireOptionalNativeModule<{ nativeApplicationVersion?: string }>('ExpoApplication')?.nativeApplicationVersion
+  ?? (require('../app.json') as { expo: { version: string } }).expo.version;
 
 // Ekran "About": czym jest apka, skąd dane, prywatność, kontakt.
 export function AboutSheet(props: { visible: boolean; onClose: () => void; onSuggest: () => void; onTour?: () => void }) {
