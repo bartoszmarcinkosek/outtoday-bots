@@ -406,3 +406,15 @@
 2026-12-19 | event | d46890dd-a221-4295-9623-b7e3226230b6 | Adult Musical Theatre Workshop | got workshop-80 | AI: Shows a design or planning meeting, not a musical theatre or performing arts workshop.
 2026-12-19 | deal | 72a73f22-d301-4a9b-8da4-ba5b2dcec18d | Winter Break Kids Activities | got day_pass-5 | AI: Adult resort pool scene, not a kids' winter activity program at a Sharjah mall.
 2026-12-19 | deal | fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc | Unlimited Mussels & Fries | got lunch-1 | AI: Shows a fish fillet dish, not mussels and fries; the card's signature food is absent.
+2026-12-19 | event | 3d0f9e4e-d72c-45be-ac71-9756f18092fe | New Year's Eve Dinner Buffet at Seven Seeds | got nye-4 | AI WEAK: Fits the New Year's Eve theme but not a food or buffet dinner, and it lacks any dining setting.
+2026-12-19 | event | 609ceee2-f37a-415b-a91c-49b1656f89fc | Winter Spectacular | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a gift shop detail rather than the park or the Winter Spectacular event
+2026-12-19 | event | b413f919-bb11-4cf0-bd5c-5fdfbc935d5b | OPA Festive Brunch | got brunch-62 | AI WEAK: Too dark and evening-like for a brunch; food is cut off at the edge, so the subject is unclear.
+2026-12-19 | place | 375fbfce-ebd0-4bf1-93fb-c7c790883122 | Gold Souk | got lm_p_gold_souk-30 | AI WEAK: Shows one shop's display case, not the Gold Souk lane or market itself.
+2026-12-19 | place | 6165dfd1-2db2-4166-b984-41df957d1bf1 | Corniche promenade and parks | got lm_corniche-31 | AI WEAK: Shows the beach, not the promenade or parks the card is about
+2026-12-19 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | got lm_al_majaz-1 | AI WEAK: Shows city towers and roads, not the lake or boats; a poor fit for self-drive boats
+2026-12-19 | place | b3023289-6f64-4bac-9369-524d77c55a27 | Al Aqah Beach | got lm_p_aqah-3 | AI WEAK: Photographer's shadow dominates the lower frame; sand fills much of the shot
+2026-12-19 | place | bb8b1aba-fa99-4dd3-a5fc-cf659173f327 | Dubai Hills Splash Park | got waterpark-50 | AI WEAK: Shows a big waterpark with a wave pool, not a small free kids' splash pad.
+2026-12-19 | place | cd13eb94-4b5e-497d-9de4-9f6b9bc92888 | NYU Abu Dhabi Art Gallery | got lm_nyuad-3 | AI WEAK: Shows outdoor campus courtyard, not the indoor art gallery the card describes.
+2026-12-19 | place | dc3730bc-05e3-41fa-963b-2e0841331fa7 | Global Village | got lm_global_village-30 | AI WEAK: Shows a wall detail rather than the open-air park or its pavilions.
+2026-12-19 | place | e06082af-9ce2-4f84-a742-e36e5565a198 | Pots & Paints Cafe | got painting-1 | AI WEAK: Shows canvas painting at easels, not pottery decorating; the pottery is only a small detail.
+2026-12-19 | deal | 35c4d6f2-bda2-49fb-9c4b-8abb94a0a574 | SAIANA Brunch | got brunch-62 | AI WEAK: Evening candlelit mood with dark windows does not fit a daytime brunch deal

@@ -1,3 +1,7 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-20 02:51 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-20 02:58 Dubaj – nadpisywane po każdym przebiegu
 PA|event|4a9ed2e4-fc29-414b-85ed-c31503d57b37|Abu Dhabi|sport|-|UAE Flyboard Championship – Round 1|ADMSC (Abu Dhabi Marine Sports Club)
+PA|event|77879474-4615-4d65-ad02-745ebdad537f|Dubai|sport|-|Yallah Bowling Sunday 9pm|Dubai Bowling Centre
 PA|event|8db9fc54-683e-4867-9d82-7b72c7f7e90a|Ras Al Khaimah|sport|-|Shawka Hump Race|
+PA|event|d46890dd-a221-4295-9623-b7e3226230b6|Dubai|classes|-|Adult Musical Theatre Workshop|The Courtyard Playhouse
+PA|deal|72a73f22-d301-4a9b-8da4-ba5b2dcec18d|Sharjah|day_pass|-|Winter Break Kids Activities|Flipped Popup, Food Court, Sahara Center, Sahara Centre
+PA|deal|fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc|Dubai|lunch|-|Unlimited Mussels & Fries|Three Cuts Steakhouse & Bar (Rooftop West, Nakheel Mall)
