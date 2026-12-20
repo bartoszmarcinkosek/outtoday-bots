@@ -99,9 +99,9 @@ async function handle(b: any): Promise<{ status: number; data: unknown }> {
   }
 
   if (b.action === "upload") {
-    // Zabezpieczenie: najwyżej jedna wysyłka na 10 minut.
+    // Zabezpieczenie: najwyżej jedna wysyłka na 2 minuty.
     const log: any[] = (await getJson(`uploads-${env}.json`)) ?? [];
-    if (log[0] && Date.now() - Date.parse(log[0].created_at) < 10 * 60e3) return { status: 429, data: { error: "Ostatnia wysyłka była przed chwilą. Spróbuj za 10 minut." } };
+    if (log[0] && Date.now() - Date.parse(log[0].created_at) < 2 * 60e3) return { status: 429, data: { error: "Ostatnia wysyłka była przed chwilą. Spróbuj za 2 minuty." } };
     const row = await freshToken(env);
     const vid = new Uint8Array(await (await fetch(POST_FILE, { cache: "no-store" })).arrayBuffer());
     const init = await (await fetch(`${API}/post/publish/inbox/video/init/`, {
