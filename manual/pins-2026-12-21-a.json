@@ -1,0 +1,20 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "368c372a-4b60-422d-841b-744405f43284",
+   "set": {
+    "lat": 25.29667,
+    "lng": 55.4658
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f3a62b3f-f1ae-428c-aed3-88770c217227",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}

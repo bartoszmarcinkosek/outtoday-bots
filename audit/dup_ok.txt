@@ -22,3 +22,4 @@ f2fae414 7c8a9cff # Candlelight – dwa programy
 60604ad1 9c4990c4 # Emirati Film Month: Going to Heaven – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
 829de7c4 ecabb4ce # Emirati Film Month: As One – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
 83eeac60 a823527b # House of Bâoli – strona podaje dwa terminy: 27 Dec & 10 Jan (19.12)
+04119c13 eedd7feb # 21.12: Cinema Akil 22.12 – Home Alone i Kiki's Delivery Service to dwa różne seanse

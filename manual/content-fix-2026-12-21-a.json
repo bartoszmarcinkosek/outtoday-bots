@@ -1,0 +1,373 @@
+{
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "e24df8df-cea2-4b76-a925-f050ef0bedf4",
+   "set": {
+    "hours_text": "Daily 11:30–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3fae33f1-bb60-4e6d-8d4a-56e1f560521b",
+   "set": {
+    "hours_text": "Mon–Thu 11:00–24:00; Fri–Sun 10:00–01:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "01135ccb-5dda-4c3b-b63f-edb23fc5b4eb",
+   "set": {
+    "hours_text": "Mon–Fri 10:00–18:00; Sat–Sun 08:00–18:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1fde6a8d-490e-4817-a54f-18fbe6fe9591",
+   "set": {
+    "hours_text": "Mon–Thu 13:00–02:00; Fri–Sun 10:00–03:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "09c8188c-807c-435d-b7ac-a34261df1f3e",
+   "set": {
+    "hours_text": "Daily 11:30–23:30",
+    "description": "18-hole indoor minigolf in three blacklight rooms, played with 3D glasses."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c956c62c-94b8-4d82-970b-cb9d5488066b",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "a4638b1c-032e-43fc-a22d-5a3f34602e99",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "a18558c9-4fa7-4dfc-b2e8-26efe539f33b",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "98386ae5-2d7d-46c7-b0c3-6b33dbab0341",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "3e052880-66b4-458d-9bad-f09f9001f9da",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "b68cc5c1-1e00-4781-bccd-1da2802850d3",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "c65947bc-1927-4587-8dec-563199dd6a38",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "a92b6d56-4adc-4727-98cb-d663474eb393",
+   "set": {
+    "is_indoor": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "9ad761a4-69c1-4efb-91ec-dc95fa98a4e1",
+   "set": {
+    "is_indoor": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "e5e2e75a-ae07-4d56-ae38-90a9f75d30cf",
+   "set": {
+    "description": "Indoor adventure venue on Yas Island (formerly CLYMB) with an indoor skydiving flight chamber and tall indoor climbing walls for beginners and experienced climbers."
+   }
+  },
+  {
+   "table": "places",
+   "id": "ca8059f4-82bc-41ba-a739-1dd2bd3413f3",
+   "set": {
+    "description": "Indoor trampoline park in Mirdif with more than 25,000 square feet of air-conditioned space: open jump arenas, dodgeball and other trampoline activities, plus birthday parties and kids' camps."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2393cb40-3555-4851-8e1e-153c4b5668e5",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a025ae3b-b2a0-4c8d-8f31-70592a911737",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ef22d9d8-cf64-42b8-b0ad-8a73d7f77dd1",
+   "set": {
+    "details": "Saturday house music club night at The Penthouse, FIVE Palm Jumeirah, with a guest headline DJ each week from 10PM.",
+    "valid_until": "2026-12-26"
+   }
+  },
+  {
+   "table": "events",
+   "id": "40fd11b9-0ce8-47ea-af88-58915dc571ab",
+   "set": {
+    "end_time": "00:00",
+    "description": "Veglione di Capodanno, an Italian-style New Year's Eve gala dinner at Bussola in Jumeirah Golf Estates, running through the evening until midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d790e1e7-8fc8-4ddf-8d38-bf44f0ce1361",
+   "set": {
+    "description": "A New Year's Eve dinner by the sea at Turtle Bay, Saadiyat Rotana Resort & Villas, with live music from Soul & Beats, DJ Mimounemusic and fire performances."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48517e63-191a-4657-8b82-ec906468ad9d",
+   "set": {
+    "kid_friendly": false
+   }
+  },
+  {
+   "table": "events",
+   "id": "91ae9039-2980-4517-b86a-02c654a94e1c",
+   "set": {
+    "description": "A Christmas Eve dinner with all-you-can-eat sushi, sashimi and Pan-Asian dishes, plus a traditional turkey roast. Santa visits with gifts for children and there is live entertainment through the evening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3f1b707-5ef2-40da-9125-9331d5e65366",
+   "set": {
+    "description": "A festive five-course set dinner on Christmas Eve at Basilico, the Mediterranean restaurant at The Cove Rotana Resort in Ras Al Khaimah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa0f214b-b627-4678-b6d9-a659656a15bd",
+   "set": {
+    "description": "Santa meets children at The Galleria Al Maryah Island in the days before Christmas, with time for a chat and a festive photo. Visits run in pre-booked slots."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a48b1075-cdf3-4e3f-8f98-f980e4c13558",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "21:00",
+    "days_of_week": [
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "c099b6e7-b537-4c79-a89c-89d928fd7b75",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "153e7cc1-3102-4931-8577-80a87c10fae8",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "21:30",
+    "price_text": "From AED 395",
+    "venue": "Manarat Al Saadiyat"
+   }
+  },
+  {
+   "table": "events",
+   "id": "805967ec-6ad8-4265-b6c4-8bd943448f6c",
+   "set": {
+    "description": "A desert ultra trail race from organisers Peaks Sports, part of their 2026/27 season of trail, ultra and mountain running events in the UAE."
+   }
+  },
+  {
+   "table": "events",
+   "id": "04119c13-54d9-4f29-9cca-8b57d1a36f62",
+   "set": {
+    "description": "A Pajama Day screening of the Christmas comedy Home Alone at Cinema Akil in Alserkal Avenue, where the audience watches from the cinema's comfortable sofas."
+   }
+  },
+  {
+   "table": "events",
+   "id": "538f5060-cb04-4028-a474-6b8b8862dfe0",
+   "set": {
+    "description": "TAPASAKE at One&Only The Palm teams up with Boatriders for a one-night collaboration event at the restaurant."
+   }
+  },
+  {
+   "table": "events",
+   "id": "90d7615c-4013-4734-9ae1-39b6073ac9a4",
+   "set": {
+    "description": "Joke Hub, a stand-up night from Mad Cat Comedy at Canopy by Hilton Al Seef, held in a purpose-built comedy room and billed as Dubai's wildest comedy night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f982798-215a-4d06-9757-8030d5c127b0",
+   "set": {
+    "end_time": "22:30",
+    "description": "Mad Cat Comedy brings its Politically Incorrect Comedy stand-up night back to The Clavichord in Barsha Heights, billed as Dubai's top comedy night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9fcf6a0e-9ef5-4c60-801c-00255a73c388",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "21:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbbc8822-2ac4-4c9a-a585-48b88319b148",
+   "set": {
+    "price_text": "AED 20",
+    "official_url": "https://ajman.platinumlist.net/event-tickets/110755/ajman-fc-vs-al-wasl-fc"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c1f27549-811e-46cd-94ae-f56433f92074",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "feec6ff7-49cc-4745-90cc-f3b1fb74d78b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3ae88ae8-20bd-41b1-9e6a-9df333445f69",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aadf1c21-bb2d-4d0a-98b3-3a18909f6434",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "867ae7f4-075a-41c7-aacb-fc55328b0a0a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "49e8888a-894d-4436-8f79-041dff76680b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c382314-1bce-49a6-abdc-6ba4e8b108d3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d989d900-d888-4483-8865-9f6dae95ad92",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1ed11ba5-2532-49ba-814a-8a18ea295fe1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "21fbdab8-6a52-4bb7-b87a-662b1779d85e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6ce5e347-90cc-47a6-a0d1-8647f4c51861",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "984a54b5-d1a8-4c0f-9851-036cbc6fe6a3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d98d74c1-8f66-4514-841e-6bb81ab525d3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8da33c8a-771f-4dfc-8a21-05b8c1fc304f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b78661d8-897d-424b-a2ce-27ec41d8a859",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "a78c31f9-da89-4970-883e-27de810aa24a"
+ ]
+}
