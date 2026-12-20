@@ -4,7 +4,7 @@
 // i wtedy pokazujemy tylko zwykłe „Send link” – bez awarii.
 import { Ionicons } from '@expo/vector-icons';
 import React from 'react';
-import { Alert, Image, ImageSourcePropType, NativeModules, Platform, Pressable, Share, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
+import { ActivityIndicator, Alert, Image, ImageSourcePropType, Modal, NativeModules, Platform, Pressable, Share, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
 import { shareContent, shareLink } from './actions';
 import { Item } from './logic';
 import { colors, fonts } from './theme';
@@ -105,22 +105,31 @@ export async function shareTo(target: ShareTarget, item: Item, fileUri: string |
   }
 }
 
-/** Przyciski wyboru – pokazywane po stuknięciu „Share”. */
-export function ShareChoices(props: { onPick: (t: ShareTarget) => void; busy: ShareTarget | null; canImage: boolean }) {
-  // 20.12.2026 (Bartosz: „ciemne kolory – zmienić na kolory Insta, FB…”): kolory marek, biały tekst.
+/** Okienko „Share” – opcje w kolorach marek (Bartosz 20.12: „po wciśnięciu Share okienko z opcjami w kolorach”). */
+export function ShareChoices(props: { visible: boolean; onPick: (t: ShareTarget) => void; onClose: () => void; busy: ShareTarget | null; canImage: boolean }) {
   const opts: [ShareTarget, any, string, string][] = props.canImage
     ? [['instagram', 'logo-instagram', 'Instagram story', '#D62976'], ['facebook', 'logo-facebook', 'Facebook story', '#1877F2'],
        ['more', 'logo-tiktok', 'TikTok & more', '#000000'], ['link', 'link-outline', 'Send link', colors.chip]]
     : [['link', 'link-outline', 'Send link', colors.chip]];
   return (
-    <View style={s.choices}>
-      {opts.map(([t, icon, label, bg]) => (
-        <Pressable key={t} onPress={() => props.onPick(t)} disabled={!!props.busy} style={({ pressed }) => [s.choice, { backgroundColor: bg }, t === 'more' && s.tiktok, pressed && { opacity: 0.6 }]}>
-          <Ionicons name={icon} size={22} color="#FFFFFF" />
-          <Text style={s.choiceTxt}>{props.busy === t ? 'Preparing…' : label}</Text>
+    <Modal visible={props.visible} transparent animationType="fade" onRequestClose={props.onClose}>
+      <Pressable style={s.backdrop} onPress={props.busy ? undefined : props.onClose}>
+        <Pressable style={s.box} onPress={() => undefined}>
+          <Text style={s.boxTitle}>Share</Text>
+          {opts.map(([t, icon, label, bg]) => (
+            <Pressable key={t} onPress={() => props.onPick(t)} disabled={!!props.busy}
+              style={({ pressed }) => [s.choice, { backgroundColor: bg }, t === 'more' && s.tiktok, pressed && { opacity: 0.7 }]}>
+              <Ionicons name={icon} size={24} color="#FFFFFF" />
+              <Text style={s.choiceTxt}>{label}</Text>
+              {props.busy === t && <ActivityIndicator color="#FFFFFF" style={{ marginLeft: 'auto' }} />}
+            </Pressable>
+          ))}
+          <Pressable onPress={props.onClose} disabled={!!props.busy} style={s.cancel}>
+            <Text style={s.cancelTxt}>Cancel</Text>
+          </Pressable>
         </Pressable>
-      ))}
-    </View>
+      </Pressable>
+    </Modal>
   );
 }
 
@@ -137,8 +146,12 @@ const s = StyleSheet.create({
   logo: { width: 44, height: 44, marginRight: 12 },
   brand: { color: colors.text, fontFamily: fonts.head, fontSize: 20 },
   small: { color: colors.muted, fontSize: 12, marginTop: 2 },
-  choices: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', marginTop: 4, marginBottom: 8 },
-  choice: { width: '48%', flexDirection: 'row', alignItems: 'center', backgroundColor: colors.chip, borderRadius: 12, paddingVertical: 12, paddingHorizontal: 12, marginBottom: 8 },
-  choiceTxt: { color: '#FFFFFF', fontSize: 14, fontWeight: '600', marginLeft: 10, flexShrink: 1 },
-  tiktok: { borderWidth: 1, borderColor: '#25F4EE' },
+  choice: { flexDirection: 'row', alignItems: 'center', borderRadius: 14, paddingVertical: 15, paddingHorizontal: 16, marginBottom: 10 },
+  choiceTxt: { color: '#FFFFFF', fontSize: 17, fontWeight: '600', marginLeft: 14, flexShrink: 1 },
+  tiktok: { borderWidth: 1.5, borderColor: '#25F4EE' },
+  backdrop: { flex: 1, backgroundColor: 'rgba(0,0,0,0.55)', justifyContent: 'flex-end' },
+  box: { backgroundColor: colors.surface, borderTopLeftRadius: 22, borderTopRightRadius: 22, padding: 20, paddingBottom: 34 },
+  boxTitle: { color: colors.text, fontFamily: fonts.head, fontSize: 22, marginBottom: 14 },
+  cancel: { alignItems: 'center', paddingVertical: 12, marginTop: 2 },
+  cancelTxt: { color: colors.muted, fontSize: 16 },
 });

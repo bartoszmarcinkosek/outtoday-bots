@@ -295,11 +295,12 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   };
   const pickShare = async (t: ShareTarget) => {
     count('share', `${t}:${item.kind}:${item.catKey ?? ''}`);
-    if (t === 'link') { await shareTo('link', item, null); return; }
+    if (t === 'link') { setShareOpenKey(null); await shareTo('link', item, null); return; }
     setShareBusy(t);
     try {
       await cardReady.current;
       const uri = await captureCard(cardRef);
+      setShareOpenKey(null);
       await shareTo(t, item, uri);
     } catch {
       await shareTo('link', item, null);
@@ -374,7 +375,7 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         {!!digits && <Action icon="call-outline" label="Call" onPress={() => { count('map', `call:${item.kind}`, item.city); open(`tel:${digits}`); }} />}
         {!!digits && <Action icon="logo-whatsapp" label="WhatsApp" onPress={() => open(`https://wa.me/${digits.replace('+', '')}`)} />}
       </View>
-      {shareOpenKey === item.key && <ShareChoices onPick={pickShare} busy={shareBusy} canImage={canImage} />}
+      <ShareChoices visible={shareOpenKey === item.key} onClose={() => setShareOpenKey(null)} onPick={pickShare} busy={shareBusy} canImage={canImage} />
       {canImage && (
         <View style={{ position: 'absolute', left: -10000, top: 0 }} pointerEvents="none">
           <ShareCard ref={cardRef} item={item} onReady={() => readyResolve.current()}
