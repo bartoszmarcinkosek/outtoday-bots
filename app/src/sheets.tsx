@@ -295,14 +295,17 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   };
   const pickShare = async (t: ShareTarget) => {
     count('share', `${t}:${item.kind}:${item.catKey ?? ''}`);
-    if (t === 'link') { setShareOpenKey(null); await shareTo('link', item, null); return; }
+    // iPhone nie pokaże okna udostępniania, dopóki nasze okienko się zamyka – czekamy na koniec animacji
+    const closeFirst = async () => { setShareOpenKey(null); await new Promise((r) => setTimeout(r, 500)); };
+    if (t === 'link') { await closeFirst(); await shareTo('link', item, null); return; }
     setShareBusy(t);
     try {
       await cardReady.current;
       const uri = await captureCard(cardRef);
-      setShareOpenKey(null);
+      await closeFirst();
       await shareTo(t, item, uri);
     } catch {
+      await closeFirst();
       await shareTo('link', item, null);
     } finally {
       setShareBusy(null);
