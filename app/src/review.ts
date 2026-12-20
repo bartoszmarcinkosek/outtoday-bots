@@ -1,5 +1,6 @@
 // Prośba o ocenę w App Store / Google Play: raz, gdy ktoś realnie używa apki
-// (co najmniej 5 otwartych wpisów w co najmniej 3 różne dni). System sam decyduje, czy okno pokazać.
+// (co najmniej 3 otwarte wpisy w co najmniej 2 różne dni – 20.12 Bartosz: „zrób koniecznie”, wcześniej 5 w 3 dni).
+// System sam decyduje, czy okno pokazać.
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
 const KEY = 'review_v1';
@@ -21,7 +22,7 @@ export async function noteItemOpened(): Promise<void> {
     const today = new Date().toISOString().slice(0, 10);
     s.opens += 1;
     if (!s.days.includes(today)) s.days = [...s.days, today].slice(-10);
-    if (s.opens >= 5 && s.days.length >= 3 && StoreReview?.isAvailableAsync && (await StoreReview.isAvailableAsync())) {
+    if (s.opens >= 3 && s.days.length >= 2 && StoreReview?.isAvailableAsync && (await StoreReview.isAvailableAsync())) {
       s.asked = true;
       await AsyncStorage.setItem(KEY, JSON.stringify(s));
       setTimeout(() => { StoreReview?.requestReview?.().catch(() => undefined); }, 1500);
