@@ -32,6 +32,14 @@
       "android": {
         "track": "alpha"
       }
+    },
+    "play": {
+      "android": {
+        "serviceAccountKeyPath": "./play-sa.json",
+        "track": "production",
+        "releaseStatus": "inProgress",
+        "rollout": 0.2
+      }
     }
   }
 }

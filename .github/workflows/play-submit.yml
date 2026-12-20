@@ -1,0 +1,46 @@
+name: Google Play – wyślij wersję (produkcja, etapowo)
+
+# 20.12.2026 (Bartosz: „zróbmy automatyczny system wysyłki na Androida”).
+# Wysyła najnowszy gotowy build Androida (AAB) z EAS do Google Play: produkcja, wdrożenie etapowe (domyślnie 20%).
+# Wymaga sekretu GOOGLE_PLAY_SA_JSON (klucz konta usługi z dostępem w Play Console) – nigdy w czacie ani w repo.
+on:
+  workflow_dispatch:
+    inputs:
+      build_id:
+        description: "ID buildu EAS (puste = najnowszy Android)"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      - name: Klucz Google Play
+        env:
+          SA: ${{ secrets.GOOGLE_PLAY_SA_JSON }}
+        run: |
+          test -n "$SA" || { echo "Brak sekretu GOOGLE_PLAY_SA_JSON"; exit 1; }
+          printf '%s' "$SA" > play-sa.json && chmod 600 play-sa.json
+          python3 -c "import json;d=json.load(open('play-sa.json'));print('konto usługi OK:', d.get('type'))"
+      - name: Wyślij do Google Play
+        env:
+          BID: ${{ inputs.build_id }}
+        run: |
+          if [ -n "$BID" ]; then eas submit --platform android --profile play --id "$BID" --non-interactive --wait;
+          else eas submit --platform android --profile play --latest --non-interactive --wait; fi
+      - if: always()
+        run: rm -f play-sa.json

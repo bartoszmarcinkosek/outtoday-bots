@@ -2,3 +2,4 @@ node_modules/
 .expo/
 dist/
 credentials.json
+play-sa.json
