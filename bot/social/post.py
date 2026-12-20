@@ -186,8 +186,12 @@ def ask(prompt, max_tokens=600):
     if not key: return None
     r = requests.post("https://api.anthropic.com/v1/messages", timeout=90, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
                       json={"model": MODEL, "max_tokens": max_tokens, "messages": [{"role": "user", "content": prompt}]})
-    r.raise_for_status()
-    return "".join(b.get("text", "") for b in r.json().get("content", []))
+    if r.status_code != 200:
+        raise RuntimeError(f"API {r.status_code}: {r.text[:200]}")
+    j = r.json()
+    t = "".join(b.get("text", "") for b in j.get("content", []) if b.get("type") == "text")
+    if not t: print("  (pusta odpowiedź AI:", str(j)[:300], ")")
+    return t
 
 
 def verify(it):
@@ -201,8 +205,11 @@ def verify(it):
          "Answer ONLY JSON: {\"ok\": true/false, \"note\": \"short reason\"}. ok=false if the page shows a different date, says cancelled/sold out/postponed, "
          "or shows a different price. If the page simply does not mention the price or time, that is still ok=true when the event/offer and date match.")
     try:
-        a = ask(q, 200) or ""
+        if not os.environ.get("ANTHROPIC_API_KEY", "").strip():
+            return bool(recent), "brak klucza AI"
+        a = ask(q, 300) or ""
         m = re.search(r"\{.*\}", a, re.S); j = json.loads(m.group(0)) if m else {}
+        if not m: return bool(recent), "AI bez odpowiedzi: " + a[:80]
         return bool(j.get("ok")), j.get("note", "")
     except Exception as e:
         return bool(recent), f"błąd sprawdzania: {e}"[:120]
@@ -258,12 +265,13 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     print(f"{kind}: {len(cands)} kandydatów, {fmt_range(*rng)}")
     items, rejected = [], []
     pool = sorted(cands, key=lambda x: -x["score"])
-    while len(items) < 6 and pool:
+    tries = 0
+    while len(items) < 6 and pool and tries < 16:
         trial = pick(items + pool, n=6, max_free=3 if kind == "weekend" else None)
         new = [x for x in trial if x not in items]
         if not new: break
         for x in new:
-            pool.remove(x)
+            pool.remove(x); tries += 1
             ok, note = verify(x) if do_verify else (True, "bez sprawdzania")
             x["check"] = note
             (items if ok else rejected).append(x)
