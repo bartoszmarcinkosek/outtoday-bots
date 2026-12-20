@@ -1,0 +1,21 @@
+{
+ "note": "Godziny i ceny wydarzeń z grafik postów oficjalnych kont Instagram (bot ig_time_image, cytat w logu)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ddf07980-ee04-4370-a515-dfe0af34f33d",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf12c578-cd20-4a99-87ea-ff95ab830ec5",
+   "set": {
+    "start_time": "08:00",
+    "end_time": "10:00"
+   }
+  }
+ ]
+}
