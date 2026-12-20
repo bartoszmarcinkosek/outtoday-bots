@@ -245,7 +245,8 @@ def story(col, kicker, lines, sub, path):
     d.text((80, y), kicker, font=sans(38, "SemiBold"), fill=light(c, .7)); y += 80
     for ln in lines: d.text((80, y), ln, font=serif(118), fill=CREAM); y += 140
     y += 30
-    for ln in sub: d.text((80, y), ln, font=sans(42, "Regular"), fill=light(c, .75)); y += 60
+    fs = sans(42, "Regular")
+    for ln in [w for t in sub for w in wrap(d, t, fs, RW - 160)]: d.text((80, y), ln, font=fs, fill=light(c, .75)); y += 60
     d.text((80, RH - 240), "Link in bio · " + STORES, font=sans(34, "Medium"), fill=light(c, .7))
     return save(img, path)
 
