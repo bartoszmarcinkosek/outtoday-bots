@@ -1202,7 +1202,7 @@
 2026-12-13 | event | ca544eb5-0d33-4908-af29-25302b5c64bd | Meet Cute, Not Romantic (Women Only) | is_free | is_free is false, but price_text says the meetup is free to join. | false
 2026-12-13 | event | 8952ec22-1daf-40e8-8319-79bc0394eef8 | Elf Camp in Winter City | description | Mentions Platinumlist as the source, which is internal listing text rather than user-facing description. | fixed
 2026-12-13 | place | c938a236-246a-4614-a865-4de345f1fb92 | AquaFun Dubai | kid_friendly | Inflatable water park with slides and climbing towers is a children's-style attraction, yet kid_friendly is false. | open
-2026-12-13 | place | a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | is_indoor | Area says 'Dubai Indoor Kartdrome' but is_indoor is false, contradicting the venue name. | fixed
+2026-12-13 | place | a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | is_indoor | Area says 'Dubai Indoor Kartdrome' but is_indoor is false, contradicting the venue name. | unsure
 2026-12-13 | place | 19424f79-d459-449f-a229-597c80bf1cc0 | Creek Harbour Viewing Deck | is_free | Marked not free, but the description says it is a free public viewing deck. | open
 2026-12-13 | place | 98b59410-440c-44e9-9c3b-576364e93a78 | GoClimb Dubai | kid_friendly | Description says the centre is for kids and adults, but kid_friendly is false. | open
 2026-12-13 | place | 888d0ba6-5a0e-4034-92ac-fb12b9b673d1 | Hamriyah Heritage Village | description | Description says Al Hamriyah is in Dubai, but the card's city and area say Sharjah. | fixed
@@ -1248,7 +1248,7 @@
 2026-12-14 | place | 98b59410-440c-44e9-9c3b-576364e93a78 | GoClimb Dubai | kid_friendly | Marked not kid-friendly, but the description says it is for kids and adults. | open
 2026-12-14 | place | 8b836892-5543-4fbb-a97a-98dc899ac7c1 | Battleworld Al Ain | category | Filed under kids, but the description says it is for teens and adults. | open
 2026-12-14 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | title | Name is in ALL CAPS, which is inconsistent with the other titles. | fixed
-2026-12-14 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | is_indoor | Escape rooms in The Galleria mall are indoor venues, but the card says is_indoor is false. | fixed
+2026-12-14 | place | 9ad761a4-69c1-4efb-91ec-dc95fa98a4e1 | GAME OVER Escape Rooms | is_indoor | Escape rooms in The Galleria mall are indoor venues, but the card says is_indoor is false. | unsure
 2026-12-14 | event | f79dace6-f3bc-44ad-8fb4-7b0f8b733de5 | Christmas Day Brunch at NUMA in Dubai | description | Contains a garbled character in the venue name, "NUMÂ", which should read "NUMA". | false
 2026-12-14 | event | fb63fb09-350f-48e5-9f54-8c424b1d7a68 | Step of Life Marathon | city | Al Mamzer Beach is in Sharjah, not Dubai. | false
 2026-12-14 | event | 4b7b1083-c107-40ee-bf61-a05d87842112 | Mubadala Abu Dhabi Open 2027 | description | Refers to 'the page' as a source; reads like scraper text, not a user-facing description. | open
@@ -1632,7 +1632,7 @@
 2026-12-20 | place | 3e052880-66b4-458d-9bad-f09f9001f9da | Rolla Square Park | kid_friendly | Park with playgrounds, busy with families, is marked kid_friendly false. | fixed
 2026-12-20 | place | 3e052880-66b4-458d-9bad-f09f9001f9da | Rolla Square Park | area | Al Ghuwair is a Dubai neighbourhood, not in old Sharjah near Rolla Square. | false
 2026-12-20 | place | b68cc5c1-1e00-4781-bccd-1da2802850d3 | Lane 88 | kid_friendly | Description says good for families and birthday parties, but kid_friendly is false, unlike the near-identical Dubai Bowling Centre card. | fixed
-2026-12-20 | place | a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | is_indoor | Area is 'Dubai Indoor Kartdrome', yet is_indoor is false, which contradicts the venue name. | fixed
+2026-12-20 | place | a92b6d56-4adc-4727-98cb-d663474eb393 | Rush Racing eSports | is_indoor | Area is 'Dubai Indoor Kartdrome', yet is_indoor is false, which contradicts the venue name. | unsure
 2026-12-20 | place | c66cf6fd-4904-43fe-8663-ad059b22b591 | Sci Fi Land Al Ain | hours_text | Monday opening time 01:30 is implausible and inconsistent with the other days; likely a typo. | unsure
 2026-12-20 | place | c65947bc-1927-4587-8dec-563199dd6a38 | Dubai International Bowling Centre | kid_friendly | Description says good for families and birthday parties, but kid_friendly is false. | fixed
 2026-12-20 | place | a18558c9-4fa7-4dfc-b2e8-26efe539f33b | Skate Park at The Blocks | is_free | Description calls the skate park free, but is_free is set to false. | fixed

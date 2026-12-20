@@ -38,7 +38,14 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks
             r"|\b(listed|featured|mentioned|included)( for [^.]{1,25})? in (the|a|this) [^.]{0,30}round-?up\b"
             r"|\b(round-?up|post|reel) from the [^.]{1,40} account\b"
             # 20.12.2026 11:07 (część I): „Tickets are listed from 55 AED.” (bot sprzedawców biletów, karta Drop Day) – cena jest w polu karty
-            r"|\b(tickets?|prices?|entry) (is|are) listed (from|at|for|as)\b")
+            r"|\b(tickets?|prices?|entry) (is|are) listed (from|at|for|as)\b"
+            # 21.12.2026 03:07 (część I): „Tickets are sold on the venue's website.” (Cinema Akil, Instagram), „…, announced in a 'save the date'
+            # post. No further details such as time, format or tickets are given on the page.” (TAPASAKE) oraz zdanie o zniżce „early bird”
+            # z terminem, który minął (Toshi: „booking before 20 December gets a 25% early bird discount”) – ceny i terminy sprzedaży nie należą do opisu
+            r"|\btickets? (is|are) (sold|available|on sale) (on|at|via|through) (the|its|their) (venue|organi[sz]er|cinema|theatre|theater|club|restaurant|hotel)?['’]?s? ?(own |official )?(web)?site\b"
+            r"|\bannounced in an? ['‘’\"“]?save the date['’\"”]? (post|reel|story)\b"
+            r"|\bno (further|other|more) (details|information)\b[^.]*\b(given|stated|provided|shared|available)\b"
+            r"|\bearly[- ]bird (discount|offer|price|pricing|rate|tickets?|deal|savings?)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -52,6 +59,10 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(
 # 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
 # „…a midnight countdown to.”, „…in Dubai, starting.” (5 kart: Lava Beach Club, Cinque Trattoria, Yas dhow cruise, Kunal Kamra).
 # Urwana końcówka wypada, zdanie zostaje: „…, ringing in.” → „.”, „countdown to.” → „countdown.”
+# 21.12.2026 03:07 (część I): dopisek o zniżce z terminem rezerwacji w środku zdania – „Packages start at AED 1,800 per person, with 10% off
+# for bookings made by 10 December.” (Turtle Bay, wisiało 11 dni po terminie), „…; kids' discounts are available and booking before
+# 20 December gets a 25% early bird discount.” (Toshi). Wypada sam dopisek (od przecinka / średnika do końca zdania), zdanie zostaje.
+PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
@@ -163,9 +174,9 @@ def dup_date_pairs(events, ok_file=None):
 
 def strip_clauses(text):
     """Opis bez dopisków-notatek na końcu zdania i bez urwanych końcówek albo None, gdy nic do usunięcia."""
-    if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text)):
+    if not text or not (NOTE_CLAUSE.search(text) or DANGLING.search(text) or PROMO_CLAUSE.search(text)):
         return None
-    return re.sub(r"\s{2,}", " ", DANGLING.sub("", NOTE_CLAUSE.sub("", text))).strip()
+    return re.sub(r"\s{2,}", " ", DANGLING.sub("", NOTE_CLAUSE.sub("", PROMO_CLAUSE.sub("", text)))).strip()
 
 
 # 18.12.2026 03:07 (część I): bramka odrzuca produkty, transmisje i wydarzenia na zaproszenie tylko przy NOWYCH kartach – stare karty

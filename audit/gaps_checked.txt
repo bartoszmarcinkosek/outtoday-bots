@@ -573,3 +573,13 @@
 2026-12-20 | 04d1808c-07a5-44dd-bd33-b70e1a5cf71f | desc set
 2026-12-20 | d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6 | desc set
 2026-12-20 | b7b79547-6c5c-46e5-ad5d-14a4f29996a3 | desc none
+2026-12-21 | f3a62b3f-f1ae-428c-aed3-88770c217227 | pin removed (PIN_FAR: pinezka w dawnej lokalizacji, lokal w Dubai Harbour; pin_blocked)
+2026-12-21 | f95131ac-3b52-4e8a-8c3e-14213bc4af2e | pin none (PIN_FAR: oferta w trzech lokalach naraz)
+2026-12-21 | 368c372a-4b60-422d-841b-744405f43284 | pin set
+2026-12-21 | 805967ec-6ad8-4265-b6c4-8bd943448f6c | pin none
+2026-12-21 | 805967ec-6ad8-4265-b6c4-8bd943448f6c | desc set
+2026-12-21 | 8db9fc54-683e-4867-9d82-7b72c7f7e90a | pin none
+2026-12-21 | b209a4d2-2f2f-4fef-bbd5-cb5129418c8e | pin none
+2026-12-21 | e1c3d6ae-56a5-4e62-80cd-ae8468d8b0dd | pin none
+2026-12-21 | d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6 | pin none
+2026-12-21 | 47982b63-25c0-43fc-a590-ba4e1f6ca3fb | desc none (link tylko do Instagrama)

@@ -105,9 +105,9 @@ for path in files:
     ev_ids -= rejected; dl_ids -= rejected; pl_ids -= rejected
 
 # wiersze z bazy: poprawiane po id, nowe po tytule
-events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
+events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
 for e in new_ev:
-    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text",
+    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text",
                "title": f"eq.{e['title']}", "start_date": f"eq.{e['start_date']}"})]
 deals = db.get("deals", {"select": "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until", "id": f"in.({','.join(dl_ids)})"}) if dl_ids else []
 for e in new_dl:
@@ -360,7 +360,7 @@ for e in {x["id"]: x for x in events}.values():
     if e.get("city") not in CITIES:
         out("FAIL", "event", e["id"], e["title"], f"miasto spoza listy: {e.get('city')}")
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
-    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time", "status": "eq.approved", "city": f"eq.{e['city']}",
+    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,official_url", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
     for o in near:
         # ten sam dzień startu + podobny tytuł = duplikat; inny dzień to zwykle osobny punkt programu festiwalu
@@ -377,6 +377,15 @@ for e in {x["id"]: x for x in events}.values():
               and (_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 21.12.2026 03:07 (część I): „RAK NYE Festival and Sky Show” weszło obok „Ras Al Khaimah New Year's Eve festival (RAKNYE)” –
+        # ten sam link (raknye.com), to samo miejsce, dzień i godzina, a tytuły bez wspólnego nietypowego słowa. Ten sam link (nie Instagram)
+        # + to samo miejsce + ten sam jeden dzień + ta sama godzina (obie karty ją mają) = druga karta tego samego wydarzenia.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and e.get("official_url")
+              and "instagram.com" not in e["official_url"] and (o.get("official_url") or "").rstrip("/") == e["official_url"].rstrip("/")
+              and _same_venue(o.get("venue"), e.get("venue")) and (o.get("end_date") or o["start_date"]) == ed.isoformat()
+              and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam link, miejsce, dzień i godzina): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
         # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
         # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu
