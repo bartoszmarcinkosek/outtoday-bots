@@ -11,6 +11,10 @@ on:
         description: "true = tylko sprawdź, nic nie wysyłaj"
         type: string
         default: "true"
+      app_version:
+        description: "wersja (pusta = z app/app.json)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -26,6 +30,7 @@ jobs:
       ASC_APP_ID: "6837590273"
       BUILD_NUMBER: ${{ inputs.build_number }}
       DRY_RUN: ${{ inputs.dry_run }}
+      APP_VERSION: ${{ inputs.app_version }}
     steps:
       - uses: actions/checkout@v4
       - name: Klucz
