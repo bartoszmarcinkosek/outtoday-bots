@@ -424,3 +424,4 @@
 2026-12-20 | event | 3bfbd8e3-5d79-43d2-8ee2-35e83d678303 | Sharjah Nation Cup CSIO4* | got sport-1 | AI: Football stadium shown for a show jumping equestrian event
 2026-12-20 | event | d2503ddd-6c9b-4db8-989d-44b9c4b1506e | Sharjah Nation Cup CSIOJ | got sport-1 | AI: Football stadium shown for a show jumping event at an equestrian club.
 2026-12-20 | event | d989d900-d888-4483-8865-9f6dae95ad92 | Burj2Burj Race (Seiko Prospex Official Partner) | got sport-3 | AI: Burj2Burj is a running race, not a tennis match.
+2026-12-20 | event | 26682a7f-b9ac-46f5-8ec1-a34533c1eef1 | Dubai Basketball Festive Bundle | got lm_coca_cola_arena_in-1 | AI: Shows a music concert, not a basketball event or game

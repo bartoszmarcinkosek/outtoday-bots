@@ -365,4 +365,5 @@ export const PHOTO_OFF = new Set<string>([
   '3bfbd8e3-5d79-43d2-8ee2-35e83d678303', // Sharjah Nation Cup CSIO4* – AI 2026-12-20: Football stadium shown for a show jumping equestrian event (było sport-1)
   'd2503ddd-6c9b-4db8-989d-44b9c4b1506e', // Sharjah Nation Cup CSIOJ – AI 2026-12-20: Football stadium shown for a show jumping event at an equestrian club. (było sport-1)
   'd989d900-d888-4483-8865-9f6dae95ad92', // Burj2Burj Race (Seiko Prospex Official Partner) – AI 2026-12-20: Burj2Burj is a running race, not a tennis match. (było sport-3)
+  '26682a7f-b9ac-46f5-8ec1-a34533c1eef1', // Dubai Basketball Festive Bundle – AI 2026-12-20: Shows a music concert, not a basketball event or game (było lm_coca_cola_arena_in-1)
 ]);
