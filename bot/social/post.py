@@ -91,7 +91,7 @@ def spread_free(items):
     return [o if o else next(it) for o in out]
 
 
-def pick(cands, n=6, max_city=3, min_cities=3, max_free=None):
+def pick(cands, n=6, max_city=3, min_cities=3, max_free=None, cat_cap=True):
     cands = sorted(cands, key=lambda x: -x["score"])
     chosen, cats = [], {}
     for c in cands:
@@ -100,7 +100,7 @@ def pick(cands, n=6, max_city=3, min_cities=3, max_free=None):
         if any(series(x["title"]) == series(c["title"]) for x in chosen): continue
         if max_free is not None and c["free"] and sum(1 for x in chosen if x["free"]) >= max_free: continue
         pen = cats.get(c["cat"], 0)
-        if pen >= (1 if c["cat"] in ("food", "nightlife") else 2): continue
+        if cat_cap and pen >= (1 if c["cat"] in ("food", "nightlife") else 2): continue
         chosen.append(c); cats[c["cat"]] = pen + 1
     cities = {x["city"] for x in chosen}
     if len(cities) < min_cities:   # wymiana najsłabszych z najczęstszego miasta na inne miasta
@@ -140,7 +140,7 @@ def select(kind, snap, pm, today):
         out = []
         for e in snap["events"]:
             s, en = d(e["start_date"]), d(e.get("end_date") or e["start_date"])
-            if not s or en < a or s > b or (en - s).days > 3: continue
+            if not s or en < a or s > b or (kind == "weekend" and (en - s).days > 3) or (en - s).days > 120: continue
             if kind == "free" and not e.get("is_free"): continue
             dow = e.get("days_of_week")
             day = max(s, a)
@@ -299,10 +299,13 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     cands = [c for c in cands if c["id"] not in used] or cands
     print(f"{kind}: {len(cands)} kandydatów, {fmt_range(*rng)}")
     items, rejected = [], []
+    import random
+    rnd = random.Random(today.toordinal())   # przy równej ocenie co tydzień inna kolejność
+    for c in cands: c["score"] += rnd.random() * 0.9
     pool = sorted(cands, key=lambda x: -x["score"])
     tries = 0
     while len(items) < 6 and pool and tries < 16:
-        trial = pick(items + pool, n=6, max_free=3 if kind == "weekend" else None)
+        trial = pick(items + pool, n=6, max_free=3 if kind == "weekend" else None, cat_cap=kind == "weekend")
         new = [x for x in trial if x not in items]
         if not new: break
         for x in new:
@@ -317,7 +320,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if len(items) < 3:
         print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
         return None
-    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind == "weekend" else None))
+    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind == "weekend" else None, cat_cap=kind == "weekend"))
     # zdjęcia x4 + kontrola ostrości
     hi = os.path.join(out, "hi"); os.makedirs(hi, exist_ok=True)
     import sr
@@ -348,7 +351,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         cover = R.card_photo(f0["hi"], "BRUNCHES & DEALS THIS WEEKEND", "Your weekend brunch, sorted.", f"{len(items)} brunches · {cities}", os.path.join(out, "01_cover.jpg"))
     files["carousel"] = [cover]
     for i, x in enumerate(items):
-        files["carousel"].append(R.card_frame(R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
+        files["carousel"].append(R.card_frame(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
                                               x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"{i + 2:02d}_item.jpg"), free=x["free"]))
     files["carousel"].append(R.card_end(col(0), os.path.join(out, f"{len(items) + 2:02d}_app.jpg")))
     if kind == "weekend":
