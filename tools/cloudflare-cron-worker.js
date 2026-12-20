@@ -19,6 +19,20 @@ const PLAN = {
   ],
 };
 
+// 20.12.2026: posty social (plan claude/tygodniowe-posty-plan.md). Jeden cron „*/15 8-17 * * 1,3,4,6” (UTC, pon/śr/czw/sob):
+// 08:00 UTC (12:00 ZEA) budowa posta, pozostałe kwadranse sprawdzanie (zatwierdzenie → publikacja od 17:00 ZEA).
+const SOCIAL_CRON = "*/15 8-17 * * 1,3,4,6";
+
+async function dispatchNow(env, wf, inputs) {
+  const d = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "outtoday-cron",
+               "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
+    body: JSON.stringify({ ref: "main", inputs }),
+  });
+  return `${wf} ${inputs.mode}: ${d.status === 204 ? "uruchomiony" : "BŁĄD " + d.status}`;
+}
+
 async function dispatch(env, wf, inputs) {
   const h = {
     Authorization: `Bearer ${env.GH_TOKEN}`,
@@ -45,6 +59,13 @@ async function dispatch(env, wf, inputs) {
 
 export default {
   async scheduled(event, env, ctx) {
+    const c = event.cron.trim().split(/\s+/);
+    if (event.cron.trim() === SOCIAL_CRON || (c[0] === "*/15" && c[1] === "8-17")) {
+      const t = new Date(event.scheduledTime);
+      const mode = t.getUTCHours() === 8 && t.getUTCMinutes() < 5 ? "build" : "poll";
+      console.log(await dispatchNow(env, "social.yml", { mode }));
+      return;
+    }
     // Cloudflare może zapisać „SUN” jako liczbę – dopasowanie po minucie i godzinie, gdy pełny napis się nie zgadza.
     const f = event.cron.trim().split(/\s+/);
     const key = PLAN[event.cron] ? event.cron : Object.keys(PLAN).find((k) => k.split(" ")[0] === f[0] && k.split(" ")[1] === f[1]);
