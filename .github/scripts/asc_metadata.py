@@ -12,11 +12,11 @@ KEY = open(os.environ["EXPO_ASC_API_KEY_PATH"]).read()
 SHOTS = sorted(glob.glob(os.path.join(os.environ["GITHUB_WORKSPACE"], "app/store/ios/ios-6.9-*.png")))
 LOC = "en-US"
 
-NAME = "OutToday: UAE Events & Deals"
-SUBTITLE = "Things to do in all 7 emirates"  # 19.12.2026 Bartosz: nie tylko Dubaj i AD; wejdzie z wersją 1.0.1
+NAME = "OutToday: Things to Do in UAE"  # 20.12.2026 Bartosz „zrób 2” (słowa kluczowe): najczęstsza fraza w nazwie; wejdzie z 1.0.3
+SUBTITLE = "Dubai events, brunch & deals"  # 20.12.2026: słowa z nazwy i podtytułu Apple liczy osobno – bez powtórek
 PROMO = ("What's on today across the UAE: concerts, festivals, brunches, happy hours, beaches and family days out, "
          "with prices and times from official pages.")
-KEYWORDS = "dubai,abu dhabi,events,things to do,brunch,happy hour,ladies night,concerts,weekend,expat,sharjah"
+KEYWORDS = "abu dhabi,happy hour,ladies night,concert,weekend,festival,free,kids,sharjah,al ain,whats on,beach"  # 98/100 znaków, bez słów z nazwy i podtytułu
 DESCRIPTION = """OutToday shows what's on across the UAE today, this weekend and in the weeks ahead, all in one free app.
 
 EVENTS
