@@ -1,0 +1,4 @@
+{"fix_ids": [
+ {"table": "events", "id": "69c87953-8300-40f0-9122-4d85fd438067", "set": {"start_time": "10:00", "kid_friendly": true, "description": "An outdoor day at Safa Park with more than 40 local brands, food vendors, a bubble show, a science show and other live performances. Children get inflatables, carnival games, teddy bear making, cookie decorating and slime making."}},
+ {"table": "events", "id": "49e8888a-894d-4436-8f79-041dff76680b", "set": {"start_date": "2026-12-22", "end_date": "2026-12-22", "start_time": "19:30", "end_time": "21:30"}}
+]}
