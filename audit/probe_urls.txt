@@ -1,19 +1,8 @@
-Dubai | Solutions | https://solutions-leisure.com/events/
-Dubai | Beekeepers | https://www.beekeepersfoundation.ae/events
-Dubai | Drift | https://www.driftbeachdubai.com/calendar.html
-Dubai | RIVA | https://www.riva-beach.com/promotions
-Dubai | Hamdan1 | https://www.hamdansc.com/major-events/upcoming
-Dubai | Hamdan2 | https://www.hamdansc.com/local-events/upcoming
-Dubai | Autodrome | https://dubaiautodrome.ae/whats-on/
-Fujairah | FujTourism | https://tourism.fujairah.ae/events
-Ras Al Khaimah | CreativeH | https://creativehands.ae/upcoming-ras-al-khaimah-event/
-Umm Al Quwain | Motorplex | https://motorplex.ae/event
-Umm Al Quwain | MotorCal | https://motorplex.ae/event_Calender
-Abu Dhabi | BarduPort | https://barduportabudhabi.com/whats-on/
-Abu Dhabi | McYas | https://mccaffertysyas.com/whats-on-yas/
-Abu Dhabi | McYasSpec | https://mccaffertysyas.com/special-events/
-Al Ain | VisitAlAin | https://visitalain.ae/en/events/calendar
-Dubai | GoClimb | https://www.goclimb.ae/events
-Dubai | WildPaint | https://www.wildpainthouse.com/events
-Abu Dhabi | YasWW | https://www.yaswaterworld.com/en/events
-Dubai | TingIrie | https://tingirie.com/experiences-and-events/
+Abu Dhabi | shamrock | https://www.marriott.com/en-us/hotels/auhdm-le-royal-meridien-abu-dhabi/dining/
+Abu Dhabi | flipped | https://flippedpark.com/flipped-abu-dhabi/
+Dubai | horror | https://horrorrooms.ae/contact
+Abu Dhabi | bounce | https://bounce.ae/locations/khalifa-city-abu-dhabi/
+Abu Dhabi | zscbowl | https://www.zsc.ae/en/venues/khalifa-international-bowling-centre/
+Ras Al Khaimah | basilico | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/diningout/basilico
+Ras Al Khaimah | covefestive | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/festive
+Ajman | aquario | https://www.alzorahbeachresort.com/festive
