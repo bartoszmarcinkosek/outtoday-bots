@@ -1,0 +1,47 @@
+{
+ "note": "Tester B 21.12.2026: 140 kart (najdawniej oglądane z 5.12: oferty, wydarzenia od stycznia, miejsca na wschodnim wybrzeżu). Odrzucone: Sharjah Education Week (targi szkół i EdTech dla wystawców). Poprawione: Face Aux Murs (opis: publiczne spektakle 12–13.06, nie poranek szkolny; godzina 19:30), Dubai Burger Championship (opis był urywkiem), The Light Village (miejsce), Business Lunch (The Tap House – miejsce), Papas Ladies' Night (miejsce: Papas, Dubai Marina). Tytuł Tapasake x Boatriders bez wielkich liter (WARN z QA A).",
+ "update_event_ids": [
+  {
+   "id": "3cf05b0e-e81e-4f72-9d40-8becaa3f565c",
+   "set": {
+    "start_time": "19:30",
+    "description": "An acrobatic trampoline performance by Cie Hors Surface: six acrobats on a vertiginous Plexiglas wall explore human relationships, doubt and starting again. UAE premiere at The Red Theater, The Arts Center at NYU Abu Dhabi, Saturday 12 June at 7:30 pm and Sunday 13 June at 3 pm."
+   }
+  },
+  {
+   "id": "6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66",
+   "set": {
+    "description": "A four-day burger festival and championship at Dubai Media City Amphitheatre, 4 PM to 10 PM, with burger vendors, live music, DJs and a Kids & Family Fun Zone. Pet-friendly."
+   }
+  },
+  {
+   "id": "29c95efd-475c-49fe-bd77-699c1d0b2417",
+   "set": {
+    "venue": "University City, Sharjah (opposite University City Hall)"
+   }
+  },
+  {
+   "id": "538f5060-cb04-4028-a474-6b8b8862dfe0",
+   "set": {
+    "title": "Tapasake x Boatriders"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "561178f5-9073-496a-8f17-736ce1f4d8fc"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "f95131ac-3b52-4e8a-8c3e-14213bc4af2e",
+   "set": {
+    "venue": "The Tap House (Club Vista Mare, Souk Al Bahar, Dubai Hills Business Park)"
+   }
+  },
+  {
+   "id": "fc0bb7f1-ef8c-4f68-9190-693bf2483e79",
+   "set": {
+    "venue": "Papas, Dubai Marina"
+   }
+  }
+ ]
+}
