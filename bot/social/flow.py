@@ -66,6 +66,14 @@ def token(pid):
     return make_token(KEY, "sp", pid, days=3)
 
 
+def tok_warn():
+    left = token_days()
+    if left is None or left > 14: return ""
+    return (f'<p style="background:#fee2e2;padding:10px;border-radius:8px"><b>Token Meta wygasa za {left:.0f} dni.</b> '
+            'Bartosz: wygeneruj nowy (Graph API Explorer → Extend Access Token) i podmień sekret META_TOKEN w GitHubie, '
+            'inaczej posty przestaną wychodzić.</p>')
+
+
 def mail(st, note=""):
     from digest import send
     import html as h
@@ -81,6 +89,7 @@ def mail(st, note=""):
     body = f"""<div style="font-family:Arial,sans-serif;max-width:820px">
 <h2>{KIND_PL.get(st['kind'], st['kind'])} · wersja {st['version']}</h2>
 {f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
+{tok_warn()}
 <p>Publikacja <b>dziś o 17:00 ZEA</b> (14:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzenie po 17:00 → od razu, najpóźniej do 21:00 ZEA. Decyduje pierwszy klik (Bartosz albo Julka).</p>
 <p>{btn('approve', '✅ Zatwierdź', '#16a34a')}{btn('reject', '✏️ Odrzuć / zmień', '#dc2626')}</p>
 <div>{imgs}</div>{vids}{story}
@@ -163,7 +172,19 @@ def ids():
     return ig, page
 
 
+def token_days():
+    """Ile dni zostało do wygaśnięcia META_TOKEN (None = nie wiadomo / bezterminowy)."""
+    try:
+        t = os.environ["META_TOKEN"].strip()
+        d = gget("debug_token", input_token=t).get("data", {})
+        exp = d.get("data_access_expires_at") if not d.get("expires_at") else min(d["expires_at"], d.get("data_access_expires_at") or d["expires_at"])
+        return None if not exp else round((exp - time.time()) / 86400, 1)
+    except Exception as e:
+        print("token: nie udało się sprawdzić", e); return None
+
+
 def meta_check():
+    print("token ważny jeszcze dni:", token_days())
     try: print("aplikacja:", gget("app", fields="id,name,link"))
     except Exception as e: print("aplikacja: błąd", e)
     try: print("użytkownik:", gget("me", fields="id,name"))
