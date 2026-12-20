@@ -18,14 +18,26 @@ const REDIRECT = "https://outtodayapp.github.io/tiktok-connect.html";
 const POST_FILE = "https://outtodayapp.github.io/tiktok/latest.mp4";
 const API = "https://open.tiktokapis.com/v2";
 
-async function db(path: string, init: RequestInit = {}): Promise<any> {
-  const r = await fetch(`${SUPABASE_URL}/rest/v1/${path}`, {
-    ...init,
-    headers: { apikey: KEY, "Content-Type": "application/json", Prefer: "return=representation", ...(init.headers ?? {}) },
-  });
-  const t = await r.text();
-  if (!r.ok) throw new Error(`db ${r.status}: ${t.slice(0, 200)}`);
-  return t ? JSON.parse(t) : null;
+// Przechowywanie: prywatny kosz Supabase Storage „tiktok” (bez dostępu publicznego, tylko klucz tajny).
+const SH = () => ({ apikey: KEY, Authorization: `Bearer ${KEY}` });
+let bucketReady = false;
+async function ensureBucket() {
+  if (bucketReady) return;
+  const r = await fetch(`${SUPABASE_URL}/storage/v1/bucket`, { method: "POST", headers: { ...SH(), "Content-Type": "application/json" }, body: JSON.stringify({ id: "tiktok", name: "tiktok", public: false }) });
+  if (!r.ok) { const t = await r.text(); if (!/already exists|Duplicate|409/i.test(t + r.status)) throw new Error(`storage bucket ${r.status}: ${t.slice(0, 150)}`); }
+  bucketReady = true;
+}
+async function getJson(name: string): Promise<any> {
+  await ensureBucket();
+  const r = await fetch(`${SUPABASE_URL}/storage/v1/object/tiktok/${name}`, { headers: SH() });
+  if (r.status === 400 || r.status === 404) return null;
+  if (!r.ok) throw new Error(`storage get ${r.status}`);
+  return await r.json();
+}
+async function putJson(name: string, data: unknown) {
+  await ensureBucket();
+  const r = await fetch(`${SUPABASE_URL}/storage/v1/object/tiktok/${name}`, { method: "POST", headers: { ...SH(), "Content-Type": "application/json", "x-upsert": "true" }, body: JSON.stringify(data) });
+  if (!r.ok) throw new Error(`storage put ${r.status}: ${(await r.text()).slice(0, 150)}`);
 }
 
 async function tokenCall(env: string, params: Record<string, string>) {
@@ -46,12 +58,11 @@ async function saveTokens(env: string, j: any, extra: Record<string, unknown> = 
     refresh_expires_at: j.refresh_expires_in ? new Date(now + j.refresh_expires_in * 1000).toISOString() : null,
     updated_at: new Date(now).toISOString(), ...extra,
   };
-  await db("tiktok_auth?on_conflict=env,open_id", { method: "POST", headers: { Prefer: "resolution=merge-duplicates,return=minimal" }, body: JSON.stringify(row) });
+  await putJson(`auth-${env}.json`, row);
 }
 
 async function current(env: string) {
-  const rows = await db(`tiktok_auth?env=eq.${env}&order=updated_at.desc&limit=1`);
-  return rows?.[0] ?? null;
+  return await getJson(`auth-${env}.json`);
 }
 
 async function freshToken(env: string) {
@@ -65,6 +76,10 @@ async function freshToken(env: string) {
 
 async function handle(b: any): Promise<{ status: number; data: unknown }> {
   const env = b.env === "sandbox" ? "sandbox" : "production";
+  if (b.action === "status") {
+    const row = await current(env);
+    return { status: 200, data: row ? { connected: true, display_name: row.display_name, avatar_url: row.avatar_url, scope: row.scope } : { connected: false } };
+  }
   if (!APPS[env].key || !APPS[env].secret) return { status: 503, data: { error: `Brak klucza aplikacji (${env}).` } };
 
   if (b.action === "config") return { status: 200, data: { client_key: APPS[env].key, redirect_uri: REDIRECT, scope: "user.info.basic,video.upload" } };
@@ -83,15 +98,10 @@ async function handle(b: any): Promise<{ status: number; data: unknown }> {
     return { status: 200, data: { display_name: user.display_name, avatar_url: user.avatar_url, scope: j.scope } };
   }
 
-  if (b.action === "status") {
-    const row = await current(env);
-    return { status: 200, data: row ? { connected: true, display_name: row.display_name, avatar_url: row.avatar_url, scope: row.scope } : { connected: false } };
-  }
-
   if (b.action === "upload") {
     // Zabezpieczenie: najwyżej jedna wysyłka na 10 minut.
-    const last = await db(`tiktok_uploads?env=eq.${env}&order=created_at.desc&limit=1`);
-    if (last?.[0] && Date.now() - Date.parse(last[0].created_at) < 10 * 60e3) return { status: 429, data: { error: "Ostatnia wysyłka była przed chwilą. Spróbuj za 10 minut." } };
+    const log: any[] = (await getJson(`uploads-${env}.json`)) ?? [];
+    if (log[0] && Date.now() - Date.parse(log[0].created_at) < 10 * 60e3) return { status: 429, data: { error: "Ostatnia wysyłka była przed chwilą. Spróbuj za 10 minut." } };
     const row = await freshToken(env);
     const vid = new Uint8Array(await (await fetch(POST_FILE, { cache: "no-store" })).arrayBuffer());
     const init = await (await fetch(`${API}/post/publish/inbox/video/init/`, {
@@ -103,7 +113,7 @@ async function handle(b: any): Promise<{ status: number; data: unknown }> {
     const { publish_id, upload_url } = init.data;
     const put = await fetch(upload_url, { method: "PUT", headers: { "Content-Type": "video/mp4", "Content-Length": String(vid.length), "Content-Range": `bytes 0-${vid.length - 1}/${vid.length}` }, body: vid });
     if (!put.ok) throw new Error(`tiktok upload ${put.status}`);
-    await db("tiktok_uploads", { method: "POST", headers: { Prefer: "return=minimal" }, body: JSON.stringify({ env, open_id: row.open_id, file_url: POST_FILE, publish_id, status: "SENT" }) });
+    await putJson(`uploads-${env}.json`, [{ open_id: row.open_id, file_url: POST_FILE, publish_id, created_at: new Date().toISOString() }, ...log].slice(0, 50));
     return { status: 200, data: { publish_id } };
   }
 
