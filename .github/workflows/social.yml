@@ -43,15 +43,20 @@ jobs:
           import os, requests, datetime as dt
           sb, k = os.environ["SUPABASE_URL"].rstrip("/"), os.environ["SUPABASE_SECRET_KEY"]
           h = {"apikey": k, "Authorization": f"Bearer {k}"}
-          r = requests.get(f"{sb}/storage/v1/object/social-state/current.json", headers=h, timeout=30)
           today = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
-          go = r.status_code == 200 and r.json().get("id", "").startswith(today)
-          if go:
-              s = requests.get(f"{sb}/storage/v1/object/social-state/{r.json()['id']}.json", headers=h, timeout=30).json()
-              go = s.get("status") in ("pending", "approved", "rejected", "published") and not s.get("fb_done")
-              heavy = s.get("status") == "rejected" and not s.get("rebuilt")
-          else:
-              heavy = False
+          r = requests.get(f"{sb}/storage/v1/object/social-state/active.json", headers=h, timeout=30)
+          ids = r.json() if r.status_code == 200 else []
+          if r.status_code != 200:
+              c = requests.get(f"{sb}/storage/v1/object/social-state/current.json", headers=h, timeout=30)
+              ids = [c.json()["id"]] if c.status_code == 200 else []
+          go = heavy = False
+          for i in ids:
+              s = requests.get(f"{sb}/storage/v1/object/social-state/{i}.json", headers=h, timeout=30).json()
+              st, d = s.get("status"), s.get("date", "")
+              if i.endswith("test"): go = True; continue          # sprzątanie listy
+              if st == "rejected" and not s.get("rebuilt") and s.get("note"): go = heavy = True
+              elif d < today: go = True                            # przeterminowany – do zamknięcia
+              elif d == today and st in ("pending", "approved", "rejected", "published") and not s.get("fb_done"): go = True
           open(os.environ["GITHUB_OUTPUT"], "a").write(f"go={'1' if go else '0'}\nheavy={'1' if heavy else '0'}\n")
           print("dalej:", go)
           PY

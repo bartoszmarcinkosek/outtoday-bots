@@ -44,7 +44,17 @@ def get_state(pid):
 def set_state(st):
     st["updated_at"] = dt.datetime.utcnow().isoformat() + "Z"
     put("social-state", f"{st['id']}.json", json.dumps(st, ensure_ascii=False, default=str).encode(), "application/json")
-    put("social-state", "current.json", json.dumps({"id": st["id"]}).encode(), "application/json")
+    act = active_ids()
+    if st["id"] not in act:
+        act.append(st["id"]); put("social-state", "active.json", json.dumps(act).encode(), "application/json")
+
+
+def active_ids():
+    """Posty w toku (od 20.12: podgląd dzień wcześniej, więc naraz mogą czekać dwa – jutrzejszy i dzisiejszy)."""
+    r = requests.get(f"{SB}/storage/v1/object/social-state/active.json", headers=H(), timeout=30)
+    if r.status_code == 200: return r.json()
+    r = requests.get(f"{SB}/storage/v1/object/social-state/current.json", headers=H(), timeout=30)
+    return [r.json()["id"]] if r.status_code == 200 else []
 
 
 def upload_dir(man, out, folder):
@@ -63,7 +73,13 @@ def upload_dir(man, out, folder):
 
 def token(pid):
     from digest import make_token
-    return make_token(KEY, "sp", pid, days=3)
+    return make_token(KEY, "sp", pid, days=4)
+
+
+def pub_day(iso):
+    d = P.d(iso); dni = ["pon", "wt", "śr", "czw", "pt", "sob", "niedz"]
+    rel = {0: "dziś", 1: "jutro"}.get((d - P.uae_today()).days, "")
+    return f"{rel} ({dni[d.weekday()]} {d.day}.{d.month:02d})".strip()
 
 
 def tok_warn():
@@ -91,7 +107,7 @@ def mail(st, note=""):
 <h2>{KIND_PL.get(st['kind'], st['kind'])} · wersja {st['version']}</h2>
 {f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
 {tok_warn()}
-<p>Publikacja <b>dziś o 17:00 ZEA</b> (14:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzenie po 17:00 → od razu, najpóźniej do 21:00 ZEA. Decyduje pierwszy klik (Bartosz albo Julka).</p>
+<p>Publikacja <b>{pub_day(st['date'])} o 17:00 ZEA</b> (14:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzić można do tego dnia do 21:00 ZEA (po 17:00 → wychodzi od razu). Decyduje pierwszy klik (Bartosz albo Julka).</p>
 <p>{btn('approve', '✅ Zatwierdź', '#16a34a')}{btn('reject', '✏️ Odrzuć / zmień', '#dc2626')}</p>
 <div>{imgs}</div>{vids}{story}
 <h3>Pozycje (sprawdzone u organizatora)</h3><ol>{items}</ol>
@@ -249,21 +265,28 @@ def uae_now():
 
 
 def poll():
-    r = requests.get(f"{SB}/storage/v1/object/social-state/current.json", headers=H(), timeout=30)
-    if r.status_code != 200: print("brak posta"); return
-    st = get_state(r.json()["id"]); now = uae_now()
-    if not st or st["date"] != now.date().isoformat():
-        print("brak dzisiejszego posta"); return
-    print("stan:", st["status"], "v", st["version"])
+    act = active_ids(); keep = []
+    for pid in act:
+        st = get_state(pid)
+        if st and handle(st): keep.append(pid)
+    if keep != act:
+        put("social-state", "active.json", json.dumps(keep).encode(), "application/json")
+    if not act: print("brak postów w toku")
+
+
+def handle(st):
+    """Jeden post. Zwraca True, jeśli post jest nadal w toku."""
+    now = uae_now(); today = now.date().isoformat()
+    print(st["id"], "stan:", st["status"], "v", st["version"])
     if st["id"].endswith("test"):
-        print("post próbny – bez publikacji"); return
-    if st["status"] == "rejected" and st.get("note") and not st.get("rebuilt"):
+        return False   # próby nigdy nie wychodzą
+    if st["status"] == "rejected" and st.get("note") and not st.get("rebuilt") and today <= st["date"]:
         idx = [int(x) for x in __import__("re").findall(r"\b([1-9])\b", st["note"])]
         excl = [st["items"][i - 1]["id"] for i in idx if 0 < i <= len(st["items"])] or [x["id"] for x in st["items"][:1]]
         st["rebuilt"] = True; set_state(st)
-        build(st["kind"], now.date(), exclude=excl, version=st["version"] + 1, pid=st["id"], note=f"Nowa wersja po uwadze: „{st['note']}”")
-        return
-    if st["status"] == "approved" and PUBLISH_FROM <= now.hour < PUBLISH_UNTIL:
+        build(st["kind"], P.d(st["date"]), exclude=excl, version=st["version"] + 1, pid=st["id"], note=f"Nowa wersja po uwadze: „{st['note']}”")
+        return True
+    if st["status"] == "approved" and today == st["date"] and PUBLISH_FROM <= now.hour < PUBLISH_UNTIL:
         st["status"] = "publishing"; set_state(st)
         try:
             res = publish(st); st["status"] = "published"; st["result"] = res
@@ -275,28 +298,32 @@ def poll():
         s0.setdefault("used_ids", []).extend(x["id"] for x in st["items"]); s0["used_ids"] = s0["used_ids"][-120:]
         json.dump(s0, open(P.STATE, "w"), indent=1)
         print("publikacja:", st.get("result") or st.get("error"))
-        return
-    if st["status"] == "published" and not st.get("fb_done"):
+        return st["status"] == "published"
+    if st["status"] == "published":
+        if st.get("fb_done"): return False
         pub = dt.datetime.fromisoformat(st["updated_at"].rstrip("Z"))
         if dt.datetime.utcnow() - pub >= dt.timedelta(minutes=10):
             try: st["fb"] = fb_check_or_post(st)
             except Exception as e: st["fb"] = {"error": str(e)[:200]}
             st["fb_done"] = True; set_state(st); print("facebook:", st["fb"])
-        return
-    if st["status"] in ("pending", "approved") and now.hour >= PUBLISH_UNTIL:
-        st["status"] = "expired"; set_state(st); print("bez zatwierdzenia do 21:00 – post nie wychodzi")
+            return False
+        return True
+    if st["status"] in ("pending", "approved", "rejected") and (today > st["date"] or (today == st["date"] and now.hour >= PUBLISH_UNTIL)):
+        st["status"] = "expired"; set_state(st); print("bez zatwierdzenia do 21:00 – post nie wychodzi"); return False
+    return st["status"] in ("pending", "approved", "rejected", "publishing")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
-    today = P.d(a.date) if a.date else P.uae_today()
+    # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
+    today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
     START = P.d(os.environ.get("SOCIAL_START", "2026-12-24"))   # start ustalony z Bartoszem: czw 24.12.2026 (zmiana 20.12 z 31.12)
     if a.mode == "build" and a.kind == "auto" and today < START and os.environ.get("SOCIAL_TEST") != "1":
         print(f"Przed startem ({START}) – bez posta."); sys.exit(0)
     if a.mode == "build":
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
-        if not kind: print("Dziś nie ma posta."); sys.exit(0)
+        if not kind: print(f"{today}: nie ma posta."); sys.exit(0)
         build(kind, today)
     elif a.mode == "meta-check":
         sys.exit(0 if meta_check() else 1)
