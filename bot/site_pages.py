@@ -38,6 +38,11 @@ def _store_live() -> tuple[str, str]:
         j = requests.get("https://itunes.apple.com/lookup?id=6837590273&country=ae", timeout=20).json()
         if j.get("resultCount"):
             apple = APPSTORE_LIVE
+        else:  # 20.12: wyszukiwarka iTunes potrafi się spóźniać o dni – sprawdź też samą stronę sklepu
+            r = requests.get("https://apps.apple.com/ae/app/id6837590273", timeout=20,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            if r.status_code == 200 and "OutToday" in r.text:
+                apple = APPSTORE_LIVE
     except Exception as ex:
         print(f"SITE|WARN|appstore: {ex}")
     print(f"SITE|STORES|play={'tak' if play else 'nie'}|appstore={'tak' if apple else 'nie'}")
