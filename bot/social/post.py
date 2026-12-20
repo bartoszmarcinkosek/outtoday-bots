@@ -258,7 +258,7 @@ def captions(kind, items, rng):
     q = (f"Write social media captions in English for OutToday (free UAE events app). Post: '{head}', {fmt_range(*rng)}.\nItems:\n{lst}\n"
          "Rules: friendly, short, no exaggeration, no prices other than given, no invented facts, max 3 emoji. Instagram: hook line, one line per item "
          "with a fitting emoji, then 'All of this and more in OutToday – free on the App Store & Google Play. Link in bio.' then 6-8 hashtags "
-         "(#UAE #Dubai #AbuDhabi #ThingsToDoUAE etc. matching cities). TikTok: max 150 chars + 'Search \"OutToday\" on Google Play' + 4 hashtags. "
+         "(#UAE #Dubai #AbuDhabi #ThingsToDoUAE etc. matching cities). TikTok: max 150 chars + 'Search \"OutToday\" on the App Store & Google Play' + 4 hashtags. "
          "Facebook: like Instagram but with 'Get the free app: outtodayapp.github.io' instead of link in bio, max 3 hashtags.\n"
          "Answer ONLY JSON: {\"instagram\": \"...\", \"tiktok\": \"...\", \"facebook\": \"...\"}")
     try:
@@ -269,7 +269,7 @@ def captions(kind, items, rng):
         print("podpisy: błąd", e)
     body = "\n".join(f"• {x['title']} – {x['where']}, {x['when']}" for x in items)
     return {"instagram": f"{head} ✨ {fmt_range(*rng)}\n\n{body}\n\nAll of this and more in OutToday – free on the App Store & Google Play. Link in bio.\n\n#UAE #Dubai #AbuDhabi #ThingsToDoUAE #OutToday",
-            "tiktok": f"{head} ✨ Search \"OutToday\" on Google Play #UAE #Dubai #AbuDhabi #OutToday",
+            "tiktok": f"{head} ✨ Search \"OutToday\" on the App Store & Google Play #UAE #Dubai #AbuDhabi #OutToday",
             "facebook": f"{head} ✨ {fmt_range(*rng)}\n\n{body}\n\nGet the free app: outtodayapp.github.io\n\n#UAE #OutToday"}
 
 
@@ -385,7 +385,7 @@ def build_app(today, out, state):
     else:
         files["reel"] = R.scroll_video(col, shot_full, os.path.join(out, "app_scroll.mp4"))
     cap = {"instagram": "Everything on today in the UAE – events, places, brunches & deals in one free app 🌅\n\nFree on the App Store & Google Play. Link in bio.\n\n#UAE #Dubai #AbuDhabi #ThingsToDoUAE #OutToday",
-           "tiktok": "What's on today in the UAE? 🌅 Search \"OutToday\" on Google Play #UAE #Dubai #AbuDhabi #OutToday",
+           "tiktok": "What's on today in the UAE? 🌅 Search \"OutToday\" on the App Store & Google Play #UAE #Dubai #AbuDhabi #OutToday",
            "facebook": "Everything on today in the UAE – events, places, brunches & deals in one free app 🌅\n\nGet the free app: outtodayapp.github.io"}
     man = {"kind": "app", "variant": variant, "date": today.isoformat(), "color_index": c0, "files": files, "captions": cap, "items": [], "colors_used": 1}
     json.dump(man, open(os.path.join(out, "manifest.json"), "w"), indent=1, ensure_ascii=False)
