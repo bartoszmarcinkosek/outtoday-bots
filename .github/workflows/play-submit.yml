@@ -29,6 +29,8 @@ jobs:
         with:
           eas-version: latest
           token: ${{ secrets.EXPO_TOKEN }}
+      - name: Paczki apki
+        run: npm ci --no-audit --no-fund
       - name: Klucz Google Play
         env:
           SA: ${{ secrets.GOOGLE_PLAY_SA_JSON }}
