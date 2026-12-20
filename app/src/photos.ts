@@ -2835,7 +2835,7 @@ const TILE_PHOTO: Record<string, string> = {
 };
 // 7.12 Bartosz: kafelki kategorii w Places – prawdziwe zdjęcia miejsc z danego miasta (przejrzane ręcznie).
 const CITY_TILE: Record<string, Record<string, string>> = {
-  Dubai: { top: 'lm_burj_khalifa-14', attractions: 'lm_dubai_frame-30', beaches: 'lm_p_kite_beach_dubai-2', museums: 'lm_museum_future-1',
+  Dubai: { top: 'lm_downtown-1',  /* 20.12 Bartosz: burj_khalifa-14 w szerokim kafelku = ucięty środek wieży + logo EMAAR */ attractions: 'lm_dubai_frame-30', beaches: 'lm_p_kite_beach_dubai-2', museums: 'lm_museum_future-1',
     parks: 'lm_miracle_garden-2', kids: 'lm_p_dubai_safari-2', active: 'lm_p_skydive-3', markets: 'lm_p_gold_souk-30', daytrips: 'lm_p_hatta-1' },
   'Abu Dhabi': { top: 'lm_grand_mosque-14', attractions: 'lm_p_ferrari_world_abu_dhabi-1', beaches: 'lm_corniche-30', museums: 'lm_louvre-8',
     parks: 'lm_p_khalifa_park-2', kids: 'lm_p_seaworld_yas_island-2', markets: 'lm_p_mina_market-2', daytrips: 'lm_p_al_wathba_fossil_dunes-1' },
