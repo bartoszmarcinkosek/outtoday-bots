@@ -1640,3 +1640,10 @@
 2026-12-20 | place | 09c8188c-807c-435d-b7ac-a34261df1f3e | 3D Blacklight Minigolf Dubai | hours_text | Hours_text says Mon–Thu opens 13:00 and Fri–Sun 11:00, but the description says open 11:30–23:30. | open
 2026-12-20 | place | 24ccbd19-81b3-4d21-8020-57758e9c4fb3 | Dubai Full-Day Tour with Burj Khalifa | hours_text | Text says nine hours, but 8:00 AM to 6:30 PM is about 10.5 hours. | open
 2026-12-20 | place | c4720d7d-304a-4d2d-be61-5ed7c61fac20 | Fujairah Fish Market | hours_text | Odd 16:28 opening time on Mon–Thu and Sat–Sun conflicts with 16:30 on Friday; likely a typo. | open
+2026-12-21 | event | 48517e63-191a-4657-8b82-ec906468ad9d | Furry Christmas Brunch | kid_friendly | Brunch marked kid-friendly, but the text only mentions dogs dining free, with no child price or children's offer. | open
+2026-12-21 | event | 91ae9039-2980-4517-b86a-02c654a94e1c | Christmas Eve Dinner at Toshi | description | Early bird 25% discount requires booking before 20 December, which has already passed (today is 21 December). | open
+2026-12-21 | event | a3f1b707-5ef2-40da-9125-9331d5e65366 | Christmas Eve Set Menu Dinner at Basilico | price_text | Description says adult and child pricing is listed, but the card has no price_text. | open
+2026-12-21 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Alcohol-based brunch marked kid-friendly without a child price or children-eat-free offer; only a Santa visit is mentioned. | open
+2026-12-21 | event | fa0f214b-b627-4678-b6d9-a659656a15bd | Meet Santa at The Galleria | description | Reads as a booking notice for registration via Instagram Highlights, not a clear reason to go out. | open
+2026-12-21 | event | 5d1b7ba3-d423-410d-921e-9e238681e875 | MINT Market at Arabian Ranches 2 Souk | start_date | Description says the market runs throughout December, but the dates cover only 24-27 December. | open
+2026-12-21 | event | c099b6e7-b537-4c79-a89c-89d928fd7b75 | Winter Nights | end_date | Description says the Saturday evenings run throughout December, but the dates end on 26 December. | open
