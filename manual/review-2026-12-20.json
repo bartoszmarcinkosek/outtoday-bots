@@ -1,0 +1,43 @@
+{
+ "note": "20.12 przegląd dzienny: oczekujące oferty – zatwierdzony lunch The Big Easy (Craft by Side Hustle, oficjalne konto), odrzucone śniadanie Dream Sip (konto blogera, zły adres/miasto); samozatwierdzone – zdjęte: zbiórka zabawek Virgin Megastore (to nie wyjście), seminarium Ajman DED, ćwiczenia wystąpień Meetup, premiery kinowe King i Pendulum (zwykły repertuar), drugi wpis Hatta Winter Festival (z konta blogera, wraca po odrzuceniu 57f5436f, jest f6b0aa00), pakiet pobytu Saadiyat Rotana (brak ceny); Crowd Gigs – termin 9–10.01.2027 wg Platinumlist; poprawione miejsca (Etihad Arena, Flipped Popup Sahara Centre).",
+ "approve_deal_ids": [
+  "47982b63-25c0-43fc-a590-ba4e1f6ca3fb"
+ ],
+ "reject_deal_ids": [
+  "8b7d7cfe-bdeb-4898-872b-3048b59c925c",
+  "11eeb8ae-c4b9-43cf-828e-e67fd67974f4"
+ ],
+ "reject_event_ids": [
+  "04d19826-a6bb-4fdd-8a9a-939ba90c9a5d",
+  "af6242db-2f66-4346-8f2d-4472b1ab08f9",
+  "d8c35f85-f392-45e9-b646-d8cfef6559f7",
+  "226c1104-5b83-4458-92c7-e1db8de3fb62",
+  "2f861b94-5dcd-4b40-a7e8-07357c39a88f",
+  "5b27c2cf-dcaf-4bce-955e-497e7a04addf"
+ ],
+ "update_event_ids": [
+  {
+   "id": "aa913323-1f2b-44f3-bda1-ba19f53d9f09",
+   "set": {
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "official_url": "https://dubai.platinumlist.net/event-tickets/109904/crowd-gigs-interactive-show-by-mohamed-helmy",
+    "price_text": "From AED 275"
+   }
+  },
+  {
+   "id": "87c52065-c3d9-417f-9164-ba4c69c11a45",
+   "set": {
+    "venue": "Etihad Arena, Yas Island"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "72a73f22-d301-4a9b-8da4-ba5b2dcec18d",
+   "set": {
+    "venue": "Flipped Popup, Sahara Centre"
+   }
+  }
+ ]
+}
