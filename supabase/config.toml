@@ -1,3 +1,6 @@
 # Ustawienia funkcji Supabase dla OutToday
 [functions.review]
 verify_jwt = false
+
+[functions.tiktok]
+verify_jwt = false

@@ -28,8 +28,23 @@ jobs:
           supabase secrets set --yes --project-ref "$PROJECT_REF" \
             OT_SECRET_KEY="$OT_SECRET_KEY" \
             OT_ALLOWED_ORIGINS="https://outtodayapp.github.io,https://bartoszmarcinkosek.github.io"
+      - name: Sekrety TikToka (tylko gdy są w GitHub Secrets)
+        env:
+          TT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TT_SB_KEY: ${{ secrets.TIKTOK_SANDBOX_CLIENT_KEY }}
+          TT_SB_SECRET: ${{ secrets.TIKTOK_SANDBOX_CLIENT_SECRET }}
+          TT_IDS: ${{ secrets.TIKTOK_ALLOWED_OPEN_IDS }}
+        run: |
+          args=""
+          [ -n "$TT_SECRET" ] && args="$args TIKTOK_CLIENT_SECRET=$TT_SECRET"
+          [ -n "$TT_SB_KEY" ] && args="$args TIKTOK_SANDBOX_CLIENT_KEY=$TT_SB_KEY"
+          [ -n "$TT_SB_SECRET" ] && args="$args TIKTOK_SANDBOX_CLIENT_SECRET=$TT_SB_SECRET"
+          [ -n "$TT_IDS" ] && args="$args TIKTOK_ALLOWED_OPEN_IDS=$TT_IDS"
+          if [ -n "$args" ]; then supabase secrets set --yes --project-ref "$PROJECT_REF" $args >/dev/null && echo "sekrety TikToka ustawione"; else echo "brak sekretów TikToka"; fi
       - name: Wgranie funkcji
-        run: supabase functions deploy review --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
+        run: |
+          supabase functions deploy review --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
+          supabase functions deploy tiktok --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
