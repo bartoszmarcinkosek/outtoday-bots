@@ -11,6 +11,7 @@ import { REMOTE, photoSource, remoteCredit } from './photos';
 import { count } from './stats';
 import { colors, fonts } from './theme';
 import { Pill, Sheet, badgesFor } from './ui';
+import { ShareCard, ShareChoices, ShareTarget, captureCard, shareTo, socialNative } from './socialShare';
 import { CITIES, ZONES, ZONE_CENTER, distanceKm } from './zones';
 
 // ---------- Wybór miasta i dzielnic ----------
@@ -266,16 +267,45 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   // zdjęcie z Unsplash bez internetu → bez zdjęcia (nie pusty prostokąt)
   const [photoFailed, setPhotoFailed] = useState(false);
   useEffect(() => setPhotoFailed(false), [props.photo]);
+  const [shareOpenKey, setShareOpenKey] = useState<string | null>(null);
+  const [shareBusy, setShareBusy] = useState<ShareTarget | null>(null);
+  const cardRef = useRef<any>(null);
+  const readyResolve = useRef<() => void>(() => undefined);
+  const cardReady = useRef<Promise<void>>(Promise.resolve());
+  useEffect(() => {
+    // karta gotowa do zrzutu po wczytaniu zdjęcia (najwyżej 4 s)
+    cardReady.current = new Promise<void>((res) => { readyResolve.current = res; setTimeout(res, 4000); });
+  }, [props.item?.key]);
   const item = props.item;
   if (!item) return null;
   if (reportFor !== item.key && reporting !== 'closed') { setReporting('closed'); }
   if (reportFor !== item.key) setReportFor(item.key);
   const c = item.look;
   const maps = mapLinks(item);
+  // 20.12.2026: „Share” otwiera wybór – relacja Instagram / Facebook, TikTok i inne (obrazek karty) albo sam link.
+  const canImage = !!socialNative();
   const share = () => {
-    // link do strony wpisu na naszej stronie (działa też u osób bez apki); iPhone: link osobno (podgląd w WhatsApp), Android: w tekście
-    count('share', `${item.kind}:${item.catKey ?? ''}`);
-    Share.share(shareContent(item, Platform.OS)).catch(() => undefined);
+    if (!canImage) {
+      // starsza wersja apki bez modułów natywnych – jak dotąd: tekst + link do strony wpisu
+      count('share', `${item.kind}:${item.catKey ?? ''}`);
+      Share.share(shareContent(item, Platform.OS)).catch(() => undefined);
+      return;
+    }
+    setShareOpenKey((k) => (k === item.key ? null : item.key));
+  };
+  const pickShare = async (t: ShareTarget) => {
+    count('share', `${t}:${item.kind}:${item.catKey ?? ''}`);
+    if (t === 'link') { await shareTo('link', item, null); return; }
+    setShareBusy(t);
+    try {
+      await cardReady.current;
+      const uri = await captureCard(cardRef);
+      await shareTo(t, item, uri);
+    } catch {
+      await shareTo('link', item, null);
+    } finally {
+      setShareBusy(null);
+    }
   };
   // Zgłoszenie problemu trafia do tabeli suggestions → poranny mail do zespołu (bez maila po stronie użytkownika).
   const report = (reason: string) => {
@@ -344,6 +374,13 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         {!!digits && <Action icon="call-outline" label="Call" onPress={() => { count('map', `call:${item.kind}`, item.city); open(`tel:${digits}`); }} />}
         {!!digits && <Action icon="logo-whatsapp" label="WhatsApp" onPress={() => open(`https://wa.me/${digits.replace('+', '')}`)} />}
       </View>
+      {shareOpenKey === item.key && <ShareChoices onPick={pickShare} busy={shareBusy} canImage={canImage} />}
+      {canImage && (
+        <View style={{ position: 'absolute', left: -10000, top: 0 }} pointerEvents="none">
+          <ShareCard ref={cardRef} item={item} onReady={() => readyResolve.current()}
+            source={props.photo && !photoFailed ? (REMOTE.has(props.photo) || PHOTO_URL.has(props.photo) ? photoSource(props.photo, true) : PHOTO_FULL.get(props.photo) ?? props.photo) : null} />
+        </View>
+      )}
       {!!item.officialUrl && (
         <BigButton label={linkLabel(item.officialUrl!, isTicketing)} icon={linkIcon(item.officialUrl!)} onPress={() => { open(item.officialUrl!); count('item', `${isTicketing ? 'tickets' : 'official'}:${item.kind}:${item.catKey ?? ''}`, item.city); }} />
       )}

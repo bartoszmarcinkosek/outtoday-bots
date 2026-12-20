@@ -1,0 +1,142 @@
+// 20.12.2026 (Bartosz: „dodajemy” – udostępnianie na Instagram, Facebook i TikTok).
+// Karta wydarzenia jako obrazek 1080×1920 → relacja na Instagramie / Facebooku albo arkusz systemowy (TikTok, WhatsApp…).
+// Moduły natywne ładowane leniwie: starsze wersje apki (bez tych modułów) dostają tę samą aktualizację w tle
+// i wtedy pokazujemy tylko zwykłe „Send link” – bez awarii.
+import { Ionicons } from '@expo/vector-icons';
+import React from 'react';
+import { Alert, Image, ImageSourcePropType, NativeModules, Platform, Pressable, Share, StyleSheet, Text, TurboModuleRegistry, View } from 'react-native';
+import { shareContent, shareLink } from './actions';
+import { Item } from './logic';
+import { colors, fonts } from './theme';
+
+// Aplikacja Meta „OutToday Bot” – Instagram i Facebook wymagają jej identyfikatora przy udostępnianiu do relacji.
+export const META_APP_ID = '1664884821942618';
+
+type Native = { share: any; shot: any };
+let native: Native | null | undefined;
+
+/** Moduły natywne, jeśli są w tej wersji apki; inaczej null. */
+export function socialNative(): Native | null {
+  if (native !== undefined) return native;
+  try {
+    const hasShare = !!TurboModuleRegistry.get('RNShare');
+    const hasShot = !!(TurboModuleRegistry.get('RNViewShot') ?? NativeModules.RNViewShot);
+    if (!hasShare || !hasShot) { native = null; return native; }
+    // eslint-disable-next-line @typescript-eslint/no-require-imports
+    native = { share: require('react-native-share').default, shot: require('react-native-view-shot') };
+  } catch {
+    native = null;
+  }
+  return native;
+}
+
+export type ShareTarget = 'instagram' | 'facebook' | 'more' | 'link';
+
+export const SHARE_W = 360;
+export const SHARE_H = 640;
+
+/** Karta do udostępnienia (rysowana poza ekranem, zrzut 1080×1920). */
+export function ShareCard({ item, source, onReady, ref }: { item: Item; source?: ImageSourcePropType | null; onReady: () => void; ref?: React.Ref<any> }) {
+  const c = item.look;
+  const lines = [item.whenFull, item.where, item.free ? item.priceText ?? 'Free' : item.priceText].filter(Boolean) as string[];
+  return (
+    <View ref={ref} collapsable={false} style={s.card}>
+      <View style={s.photoBox}>
+        {source ? (
+          <Image source={source} resizeMode="cover" style={s.photo} onLoadEnd={onReady} />
+        ) : (
+          <View style={[s.photo, { backgroundColor: c.card }]} onLayout={onReady} />
+        )}
+      </View>
+      <View style={s.body}>
+        <View style={[s.pill, { borderColor: c.accent }]}><Text style={[s.pillTxt, { color: c.accent }]}>{c.label}</Text></View>
+        <Text style={s.title} numberOfLines={3}>{item.title}</Text>
+        {lines.slice(0, 3).map((l, i) => (
+          <Text key={i} style={s.line} numberOfLines={2}>{l}</Text>
+        ))}
+      </View>
+      <View style={s.footer}>
+        <Image source={require('../assets/splash-icon.png')} style={s.logo} />
+        <View style={{ flex: 1 }}>
+          <Text style={s.brand}>OutToday</Text>
+          <Text style={s.small}>Free app · outtodayapp.github.io</Text>
+        </View>
+      </View>
+    </View>
+  );
+}
+
+/** Zrzut karty → plik PNG. */
+export async function captureCard(ref: React.RefObject<any>): Promise<string> {
+  const n = socialNative();
+  if (!n || !ref.current) throw new Error('no-native');
+  return n.shot.captureRef(ref, { format: 'png', width: 1080, height: 1920, result: 'tmpfile' });
+}
+
+/** Udostępnij kartę w wybranym miejscu. Zwraca false, gdy użytkownik zamknął okno lub brak apki. */
+export async function shareTo(target: ShareTarget, item: Item, fileUri: string | null): Promise<void> {
+  const n = socialNative();
+  const link = shareLink(item);
+  if (target === 'link' || !n || !fileUri) {
+    await Share.share(shareContent(item, Platform.OS)).catch(() => undefined);
+    return;
+  }
+  const url = fileUri.startsWith('file://') ? fileUri : `file://${fileUri}`;
+  try {
+    if (target === 'instagram' || target === 'facebook') {
+      await n.share.shareSingle({
+        social: target === 'instagram' ? n.share.Social.INSTAGRAM_STORIES : n.share.Social.FACEBOOK_STORIES,
+        appId: META_APP_ID,
+        backgroundImage: url,
+        attributionURL: link,
+        failOnCancel: false,
+      });
+    } else {
+      await n.share.open({
+        url, type: 'image/png', failOnCancel: false,
+        message: [item.title, item.whenFull, item.where, `More on OutToday: ${link}`].filter(Boolean).join('\n'),
+      });
+    }
+  } catch (e: any) {
+    const msg = String(e?.message ?? e ?? '');
+    if (/cancel/i.test(msg)) return;
+    const app = target === 'instagram' ? 'Instagram' : target === 'facebook' ? 'Facebook' : null;
+    if (app) Alert.alert(`${app} not found`, `Install ${app} to share to your story, or use “More” to share the picture another way.`);
+  }
+}
+
+/** Przyciski wyboru – pokazywane po stuknięciu „Share”. */
+export function ShareChoices(props: { onPick: (t: ShareTarget) => void; busy: ShareTarget | null; canImage: boolean }) {
+  const opts: [ShareTarget, any, string][] = props.canImage
+    ? [['instagram', 'logo-instagram', 'Instagram story'], ['facebook', 'logo-facebook', 'Facebook story'],
+       ['more', 'logo-tiktok', 'TikTok & more'], ['link', 'link-outline', 'Send link']]
+    : [['link', 'link-outline', 'Send link']];
+  return (
+    <View style={s.choices}>
+      {opts.map(([t, icon, label]) => (
+        <Pressable key={t} onPress={() => props.onPick(t)} disabled={!!props.busy} style={({ pressed }) => [s.choice, pressed && { opacity: 0.6 }]}>
+          <Ionicons name={icon} size={22} color={colors.text} />
+          <Text style={s.choiceTxt}>{props.busy === t ? 'Preparing…' : label}</Text>
+        </Pressable>
+      ))}
+    </View>
+  );
+}
+
+const s = StyleSheet.create({
+  card: { width: SHARE_W, height: SHARE_H, backgroundColor: colors.bg, overflow: 'hidden' },
+  photoBox: { width: SHARE_W, height: 330, backgroundColor: colors.surface },
+  photo: { width: '100%', height: '100%' },
+  body: { paddingHorizontal: 24, paddingTop: 20, flex: 1 },
+  pill: { alignSelf: 'flex-start', borderWidth: 1, borderRadius: 12, paddingHorizontal: 9, paddingVertical: 3, marginBottom: 12 },
+  pillTxt: { fontSize: 11, fontWeight: '700', letterSpacing: 0.4 },
+  title: { color: colors.text, fontFamily: fonts.head, fontSize: 28, lineHeight: 34, marginBottom: 12 },
+  line: { color: colors.muted, fontSize: 15, lineHeight: 21, marginBottom: 4 },
+  footer: { flexDirection: 'row', alignItems: 'center', paddingHorizontal: 24, paddingBottom: 28, paddingTop: 12, borderTopWidth: 1, borderTopColor: colors.border, marginHorizontal: 0 },
+  logo: { width: 44, height: 44, marginRight: 12 },
+  brand: { color: colors.text, fontFamily: fonts.head, fontSize: 20 },
+  small: { color: colors.muted, fontSize: 12, marginTop: 2 },
+  choices: { flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between', marginTop: 4, marginBottom: 8 },
+  choice: { width: '48%', flexDirection: 'row', alignItems: 'center', backgroundColor: colors.chip, borderRadius: 12, paddingVertical: 12, paddingHorizontal: 12, marginBottom: 8 },
+  choiceTxt: { color: colors.text, fontSize: 14, marginLeft: 10, flexShrink: 1 },
+});
