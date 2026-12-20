@@ -164,6 +164,10 @@ def ids():
 
 
 def meta_check():
+    try: print("aplikacja:", gget("app", fields="id,name,link"))
+    except Exception as e: print("aplikacja: błąd", e)
+    try: print("użytkownik:", gget("me", fields="id,name"))
+    except Exception as e: print("użytkownik: błąd", e)
     perms = {p["permission"]: p["status"] for p in gget("me/permissions").get("data", [])}
     need = ["instagram_basic", "instagram_content_publish", "pages_show_list", "pages_read_engagement", "pages_manage_posts"]
     print("uprawnienia:", {k: perms.get(k, "BRAK") for k in need})
