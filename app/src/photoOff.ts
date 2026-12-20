@@ -358,4 +358,5 @@ export const PHOTO_OFF = new Set<string>([
   'd46890dd-a221-4295-9623-b7e3226230b6', // Adult Musical Theatre Workshop – AI 2026-12-19: Shows a design or planning meeting, not a musical theatre or performing arts workshop. (było workshop-80)
   '72a73f22-d301-4a9b-8da4-ba5b2dcec18d', // Winter Break Kids Activities – AI 2026-12-19: Adult resort pool scene, not a kids' winter activity program at a Sharjah mall. (było day_pass-5)
   'fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc', // Unlimited Mussels & Fries – AI 2026-12-19: Shows a fish fillet dish, not mussels and fries; the card's signature food is absent. (było lunch-1)
+  '04d1808c-07a5-44dd-bd33-b70e1a5cf71f', // Terra Winter Camp – AI 2026-12-20: Indoor soft-play area doesn't match a nature-themed holiday camp at Terra. (było kids-1)
 ]);

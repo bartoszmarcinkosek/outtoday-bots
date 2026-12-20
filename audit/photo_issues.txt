@@ -418,3 +418,4 @@
 2026-12-19 | place | dc3730bc-05e3-41fa-963b-2e0841331fa7 | Global Village | got lm_global_village-30 | AI WEAK: Shows a wall detail rather than the open-air park or its pavilions.
 2026-12-19 | place | e06082af-9ce2-4f84-a742-e36e5565a198 | Pots & Paints Cafe | got painting-1 | AI WEAK: Shows canvas painting at easels, not pottery decorating; the pottery is only a small detail.
 2026-12-19 | deal | 35c4d6f2-bda2-49fb-9c4b-8abb94a0a574 | SAIANA Brunch | got brunch-62 | AI WEAK: Evening candlelit mood with dark windows does not fit a daytime brunch deal
+2026-12-20 | event | 04d1808c-07a5-44dd-bd33-b70e1a5cf71f | Terra Winter Camp | got kids-1 | AI: Indoor soft-play area doesn't match a nature-themed holiday camp at Terra.

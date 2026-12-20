@@ -429,6 +429,11 @@
 "photo": "lm_louvre_in-11",
 "verdict": "OK"
 },
+"04d1808c-07a5-44dd-bd33-b70e1a5cf71f": {
+"date": "2026-12-20",
+"photo": "kids-1",
+"verdict": "BAD"
+},
 "04e99c0b-3477-47f3-bd64-c5dfd02f20e8": {
 "date": "2026-12-19",
 "photo": "immersive-1",
@@ -18387,6 +18392,11 @@
 "d4d15cbc-4657-4929-a1a2-5f39f051e2e0": {
 "date": "2026-12-19",
 "photo": "ice_rink-1",
+"verdict": "OK"
+},
+"d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6": {
+"date": "2026-12-20",
+"photo": "community-1",
 "verdict": "OK"
 },
 "d4ebe34b-48ec-470c-9a06-a573ede62114": {
