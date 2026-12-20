@@ -92,6 +92,8 @@ def mail(st, note=""):
 <h3>Teksty do grup (wklejacie ręcznie)</h3>{groups}
 </div>"""
     test = os.environ.get("SOCIAL_TEST") == "1"
+    if test:   # 20.12: próby NIE wysyłają maili (Bartosz dostał 4) – podgląd tylko w Storage
+        print("podgląd maila:", put("social", f"_test/{st['id']}-v{st['version']}.html", body.encode(), "text/html")); return
     os.environ["MAIL_TO"] = os.environ["MAIL_USER"] if test else (os.environ.get("SOCIAL_MAIL_TO") or os.environ.get("MAIL_TO", ""))
     send(("[PRÓBA] " if test else "") + f"OutToday post do zatwierdzenia: {KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
 
