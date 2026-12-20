@@ -269,6 +269,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     today = P.d(a.date) if a.date else P.uae_today()
+    START = P.d(os.environ.get("SOCIAL_START", "2026-12-31"))   # start ustalony z Bartoszem: czw 31.12.2026
+    if a.mode == "build" and a.kind == "auto" and today < START and os.environ.get("SOCIAL_TEST") != "1":
+        print(f"Przed startem ({START}) – bez posta."); sys.exit(0)
     if a.mode == "build":
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
         if not kind: print("Dziś nie ma posta."); sys.exit(0)

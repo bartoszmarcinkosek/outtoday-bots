@@ -19,9 +19,9 @@ const PLAN = {
   ],
 };
 
-// 20.12.2026: posty social (plan claude/tygodniowe-posty-plan.md). Jeden cron „*/15 8-17 * * 1,3,4,6” (UTC, pon/śr/czw/sob):
+// 20.12.2026: posty social (plan claude/tygodniowe-posty-plan.md). Jeden cron „*/15 8-17 * * MON,WED,THU,SAT” (UTC, pon/śr/czw/sob):
 // 08:00 UTC (12:00 ZEA) budowa posta, pozostałe kwadranse sprawdzanie (zatwierdzenie → publikacja od 17:00 ZEA).
-const SOCIAL_CRON = "*/15 8-17 * * 1,3,4,6";
+const SOCIAL_CRON = "*/15 8-17 * * MON,WED,THU,SAT";   // w Cloudflare 1 = niedziela, więc nazwy dni
 
 async function dispatchNow(env, wf, inputs) {
   const d = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${wf}/dispatches`, {
