@@ -1,0 +1,273 @@
+"""OutToday – obieg posta: budowa → podgląd w mailu → zatwierdzenie → publikacja 17:00 ZEA (Instagram, Facebook).
+
+Tryby:
+  build  – (12:00 ZEA w dni postów) buduje post, wgrywa pliki do Supabase Storage (kosz publiczny „social”), wysyła mail z podglądem.
+  poll   – (co 15 min 12:30–21:00 ZEA) odrzucony z uwagą → nowa wersja i nowy mail; zatwierdzony i ≥17:00 → publikacja; po 21:00 bez decyzji → nic.
+Stan posta: prywatny kosz „social-state”, plik <post_id>.json (status: pending/approved/rejected/published/expired).
+Decyzje zapisuje funkcja Supabase „social” (przyciski z maila → https://outtodayapp.github.io/social-review.html).
+Sekrety: SUPABASE_URL, SUPABASE_SECRET_KEY, MAIL_USER, MAIL_PASSWORD, SOCIAL_MAIL_TO, ANTHROPIC_API_KEY, META_TOKEN (publikacja), IG_USER_ID, FB_PAGE_ID."""
+import argparse, datetime as dt, json, os, secrets, sys, time
+import requests
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
+import post as P  # noqa: E402
+
+SB = os.environ.get("SUPABASE_URL", "").strip().rstrip("/")
+KEY = os.environ.get("SUPABASE_SECRET_KEY", "").strip()
+PAGE = "https://outtodayapp.github.io/social-review.html"
+G = "https://graph.facebook.com/v22.0"
+H = lambda: {"apikey": KEY, "Authorization": f"Bearer {KEY}"}  # noqa: E731
+PUBLISH_FROM, PUBLISH_UNTIL = 17, 21   # ZEA
+KIND_PL = {"weekend": "This weekend in the UAE (czw)", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
+
+
+# ------------------------------------------------------------------ Storage
+
+def bucket(name, public):
+    r = requests.post(f"{SB}/storage/v1/bucket", headers={**H(), "Content-Type": "application/json"}, json={"id": name, "name": name, "public": public}, timeout=30)
+    if r.status_code not in (200, 201) and "exists" not in r.text.lower() and r.status_code != 409:
+        raise SystemExit(f"bucket {name}: {r.status_code} {r.text[:200]}")
+
+
+def put(bucket_name, path, data, ctype):
+    r = requests.post(f"{SB}/storage/v1/object/{bucket_name}/{path}", headers={**H(), "Content-Type": ctype, "x-upsert": "true"}, data=data, timeout=180)
+    r.raise_for_status()
+    return f"{SB}/storage/v1/object/public/{bucket_name}/{path}"
+
+
+def get_state(pid):
+    r = requests.get(f"{SB}/storage/v1/object/social-state/{pid}.json", headers=H(), timeout=30)
+    return r.json() if r.status_code == 200 else None
+
+
+def set_state(st):
+    st["updated_at"] = dt.datetime.utcnow().isoformat() + "Z"
+    put("social-state", f"{st['id']}.json", json.dumps(st, ensure_ascii=False, default=str).encode(), "application/json")
+    put("social-state", "current.json", json.dumps({"id": st["id"]}).encode(), "application/json")
+
+
+def upload_dir(man, out, folder):
+    urls = {}
+    def up(p):
+        ct = "video/mp4" if p.endswith(".mp4") else "image/jpeg"
+        return put("social", f"{folder}/{os.path.basename(p)}", open(p, "rb").read(), ct)
+    for k, v in man["files"].items():
+        urls[k] = [up(p) for p in v] if isinstance(v, list) else up(v)
+    if os.path.exists(os.path.join(out, "reel_cover.jpg")):
+        urls["reel_cover"] = up(os.path.join(out, "reel_cover.jpg"))
+    return urls
+
+
+# ------------------------------------------------------------------ mail
+
+def token(pid):
+    from digest import make_token
+    return make_token(KEY, "sp", pid, days=3)
+
+
+def mail(st, note=""):
+    from digest import send
+    import html as h
+    t = token(st["id"]); u = st["urls"]
+    imgs = "".join(f'<img src="{x}" width="190" style="border-radius:10px;margin:4px">' for x in u.get("carousel", []) + ([u["image"]] if u.get("image") else []))
+    vids = "".join(f'<p><a href="{u[k]}">▶ {lbl}</a></p>' for k, lbl in (("reel", "Rolka (Instagram/Facebook/TikTok)"),) if u.get(k))
+    story = f'<p><a href="{u["story"]}">Relacja (story)</a></p>' if u.get("story") else ""
+    items = "".join(f"<li>{h.escape(x['title'])} – {h.escape(x['where'])}, {h.escape(x['when'])} · {h.escape(x['price'] or '')} "
+                    f"<a href='{h.escape(x['url'])}'>strona</a> <span style='color:#888'>({h.escape(x.get('check', ''))})</span></li>" for x in st["items"])
+    cap = st["captions"]
+    groups = "".join(f"<p><b>{k}</b><br><pre style='white-space:pre-wrap;font-family:inherit'>{h.escape(v)}</pre></p>" for k, v in (st.get("groups") or {}).items())
+    btn = lambda a, lbl, c: f'<a href="{PAGE}?a={a}&t={t}" style="display:inline-block;padding:14px 22px;border-radius:12px;background:{c};color:#fff;text-decoration:none;font-weight:600;margin-right:8px">{lbl}</a>'  # noqa: E731
+    body = f"""<div style="font-family:Arial,sans-serif;max-width:820px">
+<h2>{KIND_PL.get(st['kind'], st['kind'])} · wersja {st['version']}</h2>
+{f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
+<p>Publikacja <b>dziś o 17:00 ZEA</b> (14:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzenie po 17:00 → od razu, najpóźniej do 21:00 ZEA. Decyduje pierwszy klik (Bartosz albo Julka).</p>
+<p>{btn('approve', '✅ Zatwierdź', '#16a34a')}{btn('reject', '✏️ Odrzuć / zmień', '#dc2626')}</p>
+<div>{imgs}</div>{vids}{story}
+<h3>Pozycje (sprawdzone u organizatora)</h3><ol>{items}</ol>
+<h3>Podpis Instagram</h3><pre style="white-space:pre-wrap;font-family:inherit">{h.escape(cap.get('instagram', ''))}</pre>
+<h3>Podpis Facebook</h3><pre style="white-space:pre-wrap;font-family:inherit">{h.escape(cap.get('facebook', ''))}</pre>
+<h3>TikTok (wrzuca Bartosz)</h3><pre style="white-space:pre-wrap;font-family:inherit">{h.escape(cap.get('tiktok', ''))}</pre>
+<p>Muzyka do rolki na Instagramie: {h.escape(st.get('music_title') or 'dobierana przy publikacji z biblioteki Instagrama')}</p>
+<h3>Teksty do grup (wklejacie ręcznie)</h3>{groups}
+</div>"""
+    test = os.environ.get("SOCIAL_TEST") == "1"
+    os.environ["MAIL_TO"] = os.environ["MAIL_USER"] if test else (os.environ.get("SOCIAL_MAIL_TO") or os.environ.get("MAIL_TO", ""))
+    send(("[PRÓBA] " if test else "") + f"OutToday post do zatwierdzenia: {KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
+
+
+# ------------------------------------------------------------------ budowa
+
+def build(kind, today, exclude=None, version=1, pid=None, note=""):
+    out = f"/tmp/social/{today.isoformat()}-{kind}-v{version}"
+    if exclude:
+        st0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
+        st0.setdefault("used_ids", []).extend(exclude); os.makedirs(os.path.dirname(P.STATE), exist_ok=True)
+        json.dump(st0, open(P.STATE, "w"))
+    man = P.build(kind, today, out)
+    if not man:
+        print("Brak posta (za mało pewnych pozycji)."); return None
+    pid = pid or f"{today.isoformat()}-{kind}" + ("test" if os.environ.get("SOCIAL_TEST") == "1" else "")
+    bucket("social", True); bucket("social-state", False)
+    urls = upload_dir(man, out, f"{pid}-v{version}-{secrets.token_hex(6)}")
+    st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
+          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "variant": man.get("variant")}
+    set_state(st); mail(st, note)
+    return st
+
+
+# ------------------------------------------------------------------ publikacja
+
+def gpost(path, **data):
+    r = requests.post(f"{G}/{path}", data={**data, "access_token": os.environ["META_TOKEN"].strip()}, timeout=120)
+    j = r.json()
+    if "error" in j: raise RuntimeError(f"{path}: {j['error'].get('message')}")
+    return j
+
+
+def gget(path, **params):
+    j = requests.get(f"{G}/{path}", params={**params, "access_token": os.environ["META_TOKEN"].strip()}, timeout=60).json()
+    if "error" in j: raise RuntimeError(f"{path}: {j['error'].get('message')}")
+    return j
+
+
+def wait_ready(cid, tries=40):
+    for _ in range(tries):
+        s = gget(cid, fields="status_code").get("status_code")
+        if s == "FINISHED": return
+        if s == "ERROR": raise RuntimeError(f"kontener {cid}: ERROR")
+        time.sleep(10)
+    raise RuntimeError(f"kontener {cid}: za długo")
+
+
+def music(ig, kind):
+    q = {"weekend": "upbeat", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
+    try:
+        j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
+        a = (j.get("audio") or [None])[0]
+        return (a["audio_id"], f"{a.get('title')} – {a.get('display_artist')}") if a else (None, None)
+    except Exception as e:
+        print("muzyka: brak", e); return None, None
+
+
+def ids():
+    """IG_USER_ID i FB_PAGE_ID – z sekretów albo z tokenu (strona OutToday połączona z kontem Instagram)."""
+    ig, page = os.environ.get("IG_USER_ID", "").strip(), os.environ.get("FB_PAGE_ID", "").strip()
+    if not ig or not page:
+        for a in gget("me/accounts", fields="id,name,instagram_business_account").get("data", []):
+            if a.get("instagram_business_account") and ("outtoday" in a.get("name", "").lower() or not page):
+                page, ig = page or a["id"], ig or a["instagram_business_account"]["id"]
+        os.environ["IG_USER_ID"], os.environ["FB_PAGE_ID"] = ig, page
+    return ig, page
+
+
+def meta_check():
+    perms = {p["permission"]: p["status"] for p in gget("me/permissions").get("data", [])}
+    need = ["instagram_basic", "instagram_content_publish", "pages_show_list", "pages_read_engagement", "pages_manage_posts"]
+    print("uprawnienia:", {k: perms.get(k, "BRAK") for k in need})
+    try: print("konta:", ids())
+    except Exception as e: print("konta: błąd", e)
+    return all(perms.get(k) == "granted" for k in need)
+
+
+def publish(st):
+    ig = ids()[0]; u = st["urls"]; cap = st["captions"]; res = {}
+    if u.get("carousel"):
+        kids = [gpost(f"{ig}/media", image_url=x, is_carousel_item="true")["id"] for x in u["carousel"]]
+        cid = gpost(f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap["instagram"])["id"]
+        wait_ready(cid); res["ig_carousel"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]
+    if u.get("image") and not u.get("carousel"):
+        cid = gpost(f"{ig}/media", image_url=u["image"], caption=cap["instagram"])["id"]; wait_ready(cid)
+        res["ig_image"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]
+    if u.get("reel"):
+        aid, title = music(ig, st["kind"])
+        extra = {"audio_configuration": json.dumps({"audio_id": aid, "audio_volume": 80})} if aid else {}
+        cid = gpost(f"{ig}/media", media_type="REELS", video_url=u["reel"], caption=cap["instagram"], share_to_feed="true",
+                    **({"cover_url": u["reel_cover"]} if u.get("reel_cover") else {}), **extra)["id"]
+        wait_ready(cid); res["ig_reel"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]; res["music"] = title
+    if u.get("story"):
+        try:
+            cid = gpost(f"{ig}/media", media_type="STORIES", image_url=u["story"])["id"]; wait_ready(cid)
+            res["ig_story"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]
+        except Exception as e:
+            res["ig_story_error"] = str(e)[:200]
+    return res
+
+
+def fb_check_or_post(st):
+    """10 min po Instagramie: jeśli post nie przyszedł sam na Facebooka (Accounts Center), publikujemy go sami."""
+    page = ids()[1]
+    if not page: return {"fb": "brak strony FB"}
+    since = int(time.time()) - 3600
+    feed = gget(f"{page}/feed", fields="id,created_time,message", since=since).get("data", [])
+    head = (st["captions"].get("instagram") or "")[:40]
+    if any((p.get("message") or "")[:40] == head for p in feed):
+        return {"fb": "przyszedł sam z Instagrama"}
+    ptok = gget(page, fields="access_token")["access_token"]
+    u = st["urls"]; media = []
+    for x in (u.get("carousel") or ([u["image"]] if u.get("image") else [])):
+        r = requests.post(f"{G}/{page}/photos", data={"url": x, "published": "false", "access_token": ptok}, timeout=120).json()
+        if "id" in r: media.append({"media_fbid": r["id"]})
+    data = {"message": st["captions"]["facebook"], "access_token": ptok}
+    for i, m in enumerate(media): data[f"attached_media[{i}]"] = json.dumps(m)
+    r = requests.post(f"{G}/{page}/feed", data=data, timeout=120).json()
+    return {"fb": r.get("id") or r.get("error", {}).get("message")}
+
+
+# ------------------------------------------------------------------ poll
+
+def uae_now():
+    return dt.datetime.utcnow() + dt.timedelta(hours=4)
+
+
+def poll():
+    r = requests.get(f"{SB}/storage/v1/object/social-state/current.json", headers=H(), timeout=30)
+    if r.status_code != 200: print("brak posta"); return
+    st = get_state(r.json()["id"]); now = uae_now()
+    if not st or st["date"] != now.date().isoformat():
+        print("brak dzisiejszego posta"); return
+    print("stan:", st["status"], "v", st["version"])
+    if st["id"].endswith("test"):
+        print("post próbny – bez publikacji"); return
+    if st["status"] == "rejected" and st.get("note") and not st.get("rebuilt"):
+        idx = [int(x) for x in __import__("re").findall(r"\b([1-9])\b", st["note"])]
+        excl = [st["items"][i - 1]["id"] for i in idx if 0 < i <= len(st["items"])] or [x["id"] for x in st["items"][:1]]
+        st["rebuilt"] = True; set_state(st)
+        build(st["kind"], now.date(), exclude=excl, version=st["version"] + 1, pid=st["id"], note=f"Nowa wersja po uwadze: „{st['note']}”")
+        return
+    if st["status"] == "approved" and PUBLISH_FROM <= now.hour < PUBLISH_UNTIL:
+        st["status"] = "publishing"; set_state(st)
+        try:
+            res = publish(st); st["status"] = "published"; st["result"] = res
+        except Exception as e:
+            st["status"] = "error"; st["error"] = str(e)[:300]
+        set_state(st)
+        s0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
+        s0["next_color"] = (st.get("color_index", 0) + 1) % 5
+        s0.setdefault("used_ids", []).extend(x["id"] for x in st["items"]); s0["used_ids"] = s0["used_ids"][-120:]
+        json.dump(s0, open(P.STATE, "w"), indent=1)
+        print("publikacja:", st.get("result") or st.get("error"))
+        return
+    if st["status"] == "published" and not st.get("fb_done"):
+        pub = dt.datetime.fromisoformat(st["updated_at"].rstrip("Z"))
+        if dt.datetime.utcnow() - pub >= dt.timedelta(minutes=10):
+            try: st["fb"] = fb_check_or_post(st)
+            except Exception as e: st["fb"] = {"error": str(e)[:200]}
+            st["fb_done"] = True; set_state(st); print("facebook:", st["fb"])
+        return
+    if st["status"] in ("pending", "approved") and now.hour >= PUBLISH_UNTIL:
+        st["status"] = "expired"; set_state(st); print("bez zatwierdzenia do 21:00 – post nie wychodzi")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    a = ap.parse_args()
+    today = P.d(a.date) if a.date else P.uae_today()
+    if a.mode == "build":
+        kind = P.due_kind(today) if a.kind == "auto" else a.kind
+        if not kind: print("Dziś nie ma posta."); sys.exit(0)
+        build(kind, today)
+    elif a.mode == "meta-check":
+        sys.exit(0 if meta_check() else 1)
+    else:
+        poll()

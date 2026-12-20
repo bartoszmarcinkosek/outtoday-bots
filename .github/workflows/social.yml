@@ -1,0 +1,87 @@
+name: Posty social (budowa, zatwierdzanie, publikacja)
+
+# Plan 20.12.2026 (claude/tygodniowe-posty-plan.md). Uruchamiane przez Cloudflare Worker (punktualnie):
+#   build – 12:00 ZEA w pon/śr/czw (+ sob co 7 tygodni od 2.01.2027)
+#   poll  – co 15 min 12:30–21:00 ZEA w te dni (nowa wersja po odrzuceniu, publikacja ≥17:00 po zatwierdzeniu, sprawdzenie Facebooka)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "build / poll / meta-check", type: string, default: poll }
+      kind: { description: "auto / weekend / free / deals / app", type: string, default: auto }
+      date: { description: "data ZEA (RRRR-MM-DD), puste = dziś", type: string, default: "" }
+      test: { description: "1 = próba: mail tylko na skrzynkę OutToday, bez publikacji", type: string, default: "0" }
+permissions:
+  contents: write
+concurrency:
+  group: social
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      MAIL_USER: ${{ secrets.MAIL_USER }}
+      MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+      MAIL_TO: ${{ secrets.MAIL_TO }}
+      SOCIAL_MAIL_TO: ${{ secrets.SOCIAL_MAIL_TO }}
+      META_TOKEN: ${{ secrets.META_TOKEN || secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Szybkie wyjście (poll bez posta na dziś)
+        id: q
+        if: inputs.mode == 'poll'
+        run: |
+          pip install -q requests
+          python - <<'PY'
+          import os, requests, datetime as dt
+          sb, k = os.environ["SUPABASE_URL"].rstrip("/"), os.environ["SUPABASE_SECRET_KEY"]
+          h = {"apikey": k, "Authorization": f"Bearer {k}"}
+          r = requests.get(f"{sb}/storage/v1/object/social-state/current.json", headers=h, timeout=30)
+          today = (dt.datetime.utcnow() + dt.timedelta(hours=4)).date().isoformat()
+          go = r.status_code == 200 and r.json().get("id", "").startswith(today)
+          if go:
+              s = requests.get(f"{sb}/storage/v1/object/social-state/{r.json()['id']}.json", headers=h, timeout=30).json()
+              go = s.get("status") in ("pending", "approved", "rejected", "published") and not s.get("fb_done")
+              heavy = s.get("status") == "rejected" and not s.get("rebuilt")
+          else:
+              heavy = False
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"go={'1' if go else '0'}\nheavy={'1' if heavy else '0'}\n")
+          print("dalej:", go)
+          PY
+      - name: Zależności
+        if: inputs.mode != 'poll' || steps.q.outputs.go == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q requests pillow opencv-python-headless numpy
+          if [ "${{ inputs.mode }}" = "build" ] || [ "${{ steps.q.outputs.heavy }}" = "1" ]; then
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
+          fi
+      - name: Cache wag Real-ESRGAN
+        if: inputs.mode == 'build' || steps.q.outputs.heavy == '1'
+        uses: actions/cache@v4
+        with: { path: /tmp/RealESRGAN_x4plus.pth, key: esrgan-x4plus-v1 }
+      - name: Uruchomienie
+        if: inputs.mode != 'poll' || steps.q.outputs.go == '1'
+        env:
+          CI: "true"
+          SOCIAL_TEST: ${{ inputs.test }}
+        run: |
+          args="${{ inputs.mode }}"
+          [ "${{ inputs.mode }}" = "build" ] && args="$args --kind ${{ inputs.kind }}"
+          [ -n "${{ inputs.date }}" ] && args="$args --date ${{ inputs.date }}"
+          python bot/social/flow.py $args
+      - name: Zapis stanu (kolory, użyte pozycje)
+        if: always()
+        run: |
+          git config user.name "OutToday bot"; git config user.email "bot@outtoday"
+          if [ -n "$(git status --porcelain audit/social_state.json 2>/dev/null)" ]; then
+            git add audit/social_state.json && git commit -qm "Posty social: stan" && git pull -q --rebase && git push -q
+          fi

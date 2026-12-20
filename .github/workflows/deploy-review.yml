@@ -42,6 +42,7 @@ jobs:
       - name: Wgranie funkcji
         run: |
           supabase functions deploy review --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
+          supabase functions deploy social --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
           supabase functions deploy tiktok --yes --project-ref "$PROJECT_REF" --no-verify-jwt --use-api
       - uses: actions/setup-python@v5
         with:

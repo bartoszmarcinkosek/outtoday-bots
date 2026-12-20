@@ -1,0 +1,374 @@
+"""OutToday – cotygodniowe posty (plan z 20.12.2026, claude/tygodniowe-posty-plan.md w projekcie).
+
+Rodzaje (czas ZEA):  weekend (czw) · free (pon) · deals (śr) · app (sobota co 7 tygodni od 2.01.2027).
+Zasady: mix miast (max 3 z jednego, min. 3 różne), darmowe rozłożone (1: początek; 2: początek+koniec; 3: początek/środek/koniec),
+każda pozycja sprawdzona na stronie organizatora (Haiku), zdjęcia tylko x4 / ≥1440 px, brak pewnych pozycji = brak posta.
+
+Użycie: python bot/social/post.py --kind weekend [--date 2026-12-24] [--out /tmp/post] [--no-verify] [--no-sr]
+Wynik: katalog z plikami + manifest.json (podpisy, lista pozycji, kolory)."""
+import argparse, datetime as dt, json, os, re, shutil, sys
+import requests
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import render as R  # noqa: E402
+assert "--no-sr" not in sys.argv or os.environ.get("CI") != "true", "x4 jest obowiązkowe w produkcji"
+
+ROOT = R.ROOT
+SNAP = "https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/data/snapshot.json"
+PHOTOS = os.path.join(ROOT, "app/assets/photos/full")
+STATE = os.path.join(ROOT, "audit/social_state.json")
+MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
+UA = {"User-Agent": "Mozilla/5.0 (compatible; OutTodayBot/1.0; +https://outtodayapp.github.io)"}
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+CAT_SCORE = {"music": 5, "festivals": 5, "sport": 4, "family": 4, "food": 4, "culture": 3, "market": 3, "nature": 3,
+             "community": 2, "classes": 2, "nightlife": 2}
+APP_START = dt.date(2027, 1, 2)
+
+
+def uae_today():
+    return (dt.datetime.utcnow() + dt.timedelta(hours=4)).date()
+
+
+def d(s):
+    return dt.date.fromisoformat(s) if s else None
+
+
+def fmt_day(x: dt.date):
+    return f"{DAYS[x.weekday()]} {x.day} {MON[x.month - 1]}"
+
+
+def fmt_range(a: dt.date, b: dt.date):
+    return f"{a.day}–{b.day} {MON[b.month - 1]}" if a.month == b.month else f"{a.day} {MON[a.month - 1]} – {b.day} {MON[b.month - 1]}"
+
+
+def hhmm(t):
+    return t[:5] if t else ""
+
+
+GENERIC = re.compile(r"^(lobby|hall|room|level|floor|ground floor|gate|gates|main|auditorium|studio|terrace|pool|deck|ballroom|tent)\b", re.I)
+
+
+def short_venue(v, city):
+    parts = [x.strip() for x in (v or "").split(",") if x.strip()]
+    while len(parts) > 1 and (GENERIC.match(parts[0]) or len(parts[0]) < 6):
+        parts.pop(0)
+    v = parts[0] if parts else ""
+    return f"{v}, {city}" if city and city.lower() not in v.lower() else v
+
+
+def is_caps(t):
+    letters = [c for c in t if c.isalpha()]
+    return letters and sum(c.isupper() for c in letters) / len(letters) > 0.7
+
+
+# ------------------------------------------------------------------ dane
+
+def load():
+    j = requests.get(SNAP, timeout=60).json()
+    pm = json.load(open(os.path.join(ROOT, "audit/photo_map.json"), encoding="utf-8"))
+    return j, pm
+
+
+def photo_for(pm, kind, rid):
+    name = pm.get(f"{kind}:{rid}")
+    if not name:
+        return None
+    p = os.path.join(PHOTOS, name + ".jpg")
+    return p if os.path.exists(p) else None
+
+
+def spread_free(items):
+    """Zasada Bartosza: darmowe na początku / końcu / w środku."""
+    free = [x for x in items if x["free"]]; paid = [x for x in items if not x["free"]]
+    n = len(items); slots = {1: [0], 2: [0, n - 1], 3: [0, n // 2, n - 1]}.get(len(free))
+    if not slots:
+        return items
+    out = [None] * n
+    for s, x in zip(slots, free): out[s] = x
+    it = iter(paid)
+    return [o if o else next(it) for o in out]
+
+
+def pick(cands, n=6, max_city=3, min_cities=3, max_free=None):
+    cands = sorted(cands, key=lambda x: -x["score"])
+    chosen, cats = [], {}
+    for c in cands:
+        if len(chosen) >= n: break
+        if sum(1 for x in chosen if x["city"] == c["city"]) >= max_city: continue
+        if any(series(x["title"]) == series(c["title"]) for x in chosen): continue
+        if max_free is not None and c["free"] and sum(1 for x in chosen if x["free"]) >= max_free: continue
+        pen = cats.get(c["cat"], 0)
+        if pen >= (1 if c["cat"] in ("food", "nightlife") else 2): continue
+        chosen.append(c); cats[c["cat"]] = pen + 1
+    cities = {x["city"] for x in chosen}
+    if len(cities) < min_cities:   # wymiana najsłabszych z najczęstszego miasta na inne miasta
+        for c in cands:
+            if len({x["city"] for x in chosen}) >= min_cities: break
+            if c in chosen or c["city"] in {x["city"] for x in chosen}: continue
+            top = max({x["city"] for x in chosen}, key=lambda k: sum(1 for x in chosen if x["city"] == k))
+            worst = min((x for x in chosen if x["city"] == top), key=lambda x: x["score"])
+            chosen[chosen.index(worst)] = c
+    return chosen
+
+
+def series(t):
+    return re.split(r"[:–\-|]", t)[0].strip().lower()[:30]
+
+
+def ev_item(e, pm, when, free_bonus=3):
+    p = photo_for(pm, "event", e["id"])
+    if not p or not e.get("official_url") or is_caps(e["title"]):
+        return None
+    if re.search(r"set menu|tasting menu|menu|dining|brunch|dinner|lunch|afternoon tea|happy hour|ladies.? night", e["title"], re.I):
+        return None   # jedzenie i oferty idą w środowym poście
+    sc = CAT_SCORE.get(e.get("category"), 2) + (free_bonus if e.get("is_free") else 0) + (1 if e.get("price_text") else 0) + (1 if e.get("start_time") else 0)
+    return {"id": e["id"], "table": "events", "title": e["title"], "cat": e.get("category") or "community", "city": e.get("city") or "",
+            "free": bool(e.get("is_free")), "photo": p, "url": e["official_url"], "score": sc, "date": when,
+            "when": fmt_day(when) + (f" · {hhmm(e.get('start_time'))}" if e.get("start_time") else ""),
+            "where": short_venue(e.get("venue"), e.get("city")), "price": "Free" if e.get("is_free") else (e.get("price_text") or ""),
+            "verified_at": e.get("verified_at")}
+
+
+def select(kind, snap, pm, today):
+    if kind in ("weekend", "free"):
+        if kind == "weekend":
+            a = today + dt.timedelta(days=(4 - today.weekday()) % 7); b = a + dt.timedelta(days=2)
+        else:
+            a = today - dt.timedelta(days=today.weekday()); b = a + dt.timedelta(days=6); a = max(a, today)
+        out = []
+        for e in snap["events"]:
+            s, en = d(e["start_date"]), d(e.get("end_date") or e["start_date"])
+            if not s or en < a or s > b or (en - s).days > 3: continue
+            if kind == "free" and not e.get("is_free"): continue
+            dow = e.get("days_of_week")
+            day = max(s, a)
+            if dow:   # 0 = niedziela
+                while day <= min(en, b) and ((day.weekday() + 1) % 7) not in dow: day += dt.timedelta(days=1)
+                if day > min(en, b): continue
+            it = ev_item(e, pm, day, 1 if kind == "weekend" else 3)
+            if it: out.append(it)
+        return out, (a, b)
+    if kind == "deals":
+        fri = today + dt.timedelta(days=(4 - today.weekday()) % 7); sat = fri + dt.timedelta(days=1)
+        out = []
+        for x in snap["deals"]:
+            if x.get("deal_type") != "brunch": continue
+            if x.get("valid_until") and d(x["valid_until"]) < fri: continue
+            dow = x.get("days_of_week") or [0, 1, 2, 3, 4, 5, 6]
+            days = [dd for dd in (fri, sat) if ((dd.weekday() + 1) % 7) in dow]
+            if not days or not x.get("official_url") or not x.get("price_text"): continue
+            p = photo_for(pm, "deal", x["id"])
+            if not p: continue
+            out.append({"id": x["id"], "table": "deals", "title": x["title"], "cat": "brunch", "city": x.get("city") or "", "free": False,
+                        "photo": p, "url": x["official_url"], "score": 3 + (1 if x.get("start_time") else 0), "date": days[0],
+                        "when": " & ".join(DAYS[dd.weekday()] for dd in days) + (f" · {hhmm(x.get('start_time'))}" if x.get("start_time") else ""),
+                        "where": short_venue(x.get("venue"), x.get("city")), "price": x["price_text"], "verified_at": x.get("verified_at")})
+        return out, (fri, sat)
+    raise SystemExit("nieznany rodzaj")
+
+
+# ------------------------------------------------------------------ sprawdzenie u organizatora (Haiku, tanio)
+
+def page_text(u):
+    try:
+        r = requests.get(u, headers=UA, timeout=25)
+        if r.status_code != 200: return None
+        t = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", r.text)
+        return re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", t))[:14000]
+    except Exception:
+        return None
+
+
+def ask(prompt, max_tokens=600):
+    key = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+    if not key: return None
+    r = requests.post("https://api.anthropic.com/v1/messages", timeout=90, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                      json={"model": MODEL, "max_tokens": max_tokens, "messages": [{"role": "user", "content": prompt}]})
+    r.raise_for_status()
+    return "".join(b.get("text", "") for b in r.json().get("content", []))
+
+
+def verify(it):
+    """True = strona organizatora potwierdza datę (i cenę, jeśli jest). Brak strony → tylko świeżo sprawdzone (≤ 7 dni)."""
+    txt = page_text(it["url"])
+    recent = it.get("verified_at") and (dt.datetime.utcnow() - dt.datetime.fromisoformat(it["verified_at"][:19])).days <= 7
+    if not txt or len(txt) < 200:
+        return bool(recent), "strona niedostępna" + (" – sprawdzone niedawno" if recent else "")
+    q = (f"Official page text of a UAE {'event' if it['table'] == 'events' else 'offer'}:\n---\n{txt}\n---\n"
+         f"Our listing: title '{it['title']}', date {it['date'].isoformat()} ({it['when']}), venue '{it['where']}', price '{it['price']}'.\n"
+         "Answer ONLY JSON: {\"ok\": true/false, \"note\": \"short reason\"}. ok=false if the page shows a different date, says cancelled/sold out/postponed, "
+         "or shows a different price. If the page simply does not mention the price or time, that is still ok=true when the event/offer and date match.")
+    try:
+        a = ask(q, 200) or ""
+        m = re.search(r"\{.*\}", a, re.S); j = json.loads(m.group(0)) if m else {}
+        return bool(j.get("ok")), j.get("note", "")
+    except Exception as e:
+        return bool(recent), f"błąd sprawdzania: {e}"[:120]
+
+
+# ------------------------------------------------------------------ podpisy
+
+def captions(kind, items, rng):
+    lst = "\n".join(f"- {x['title']} ({x['where']}, {x['when']}, {x['price'] or 'see official page'})" for x in items)
+    head = {"weekend": "This weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches & deals this weekend"}[kind]
+    q = (f"Write social media captions in English for OutToday (free UAE events app). Post: '{head}', {fmt_range(*rng)}.\nItems:\n{lst}\n"
+         "Rules: friendly, short, no exaggeration, no prices other than given, no invented facts, max 3 emoji. Instagram: hook line, one line per item "
+         "with a fitting emoji, then 'All of this and more in OutToday – free on the App Store & Google Play. Link in bio.' then 6-8 hashtags "
+         "(#UAE #Dubai #AbuDhabi #ThingsToDoUAE etc. matching cities). TikTok: max 150 chars + 'Search \"OutToday\" on Google Play' + 4 hashtags. "
+         "Facebook: like Instagram but with 'Get the free app: outtodayapp.github.io' instead of link in bio, max 3 hashtags.\n"
+         "Answer ONLY JSON: {\"instagram\": \"...\", \"tiktok\": \"...\", \"facebook\": \"...\"}")
+    try:
+        a = ask(q, 1500)
+        m = re.search(r"\{.*\}", a or "", re.S)
+        if m: return json.loads(m.group(0))
+    except Exception as e:
+        print("podpisy: błąd", e)
+    body = "\n".join(f"• {x['title']} – {x['where']}, {x['when']}" for x in items)
+    return {"instagram": f"{head} ✨ {fmt_range(*rng)}\n\n{body}\n\nAll of this and more in OutToday – free on the App Store & Google Play. Link in bio.\n\n#UAE #Dubai #AbuDhabi #ThingsToDoUAE #OutToday",
+            "tiktok": f"{head} ✨ Search \"OutToday\" on Google Play #UAE #Dubai #AbuDhabi #OutToday",
+            "facebook": f"{head} ✨ {fmt_range(*rng)}\n\n{body}\n\nGet the free app: outtodayapp.github.io\n\n#UAE #OutToday"}
+
+
+def group_texts(kind, items, rng):
+    head = {"weekend": "This weekend in the UAE", "free": "Free this week in the UAE", "deals": "Brunches this weekend"}[kind]
+    body = "\n".join(f"• {x['title']} – {x['where']}, {x['when']}" for x in items)
+    en = f"{head} ({fmt_range(*rng)}) 👇\n{body}\n\nAll events, places and deals in one free app – OutToday: outtodayapp.github.io"
+    pl = (f"{'Weekend w ZEA' if kind != 'free' else 'Za darmo w tym tygodniu w ZEA'} ({fmt_range(*rng)}) 👇\n{body}\n\n"
+          "Wszystkie wydarzenia, miejsca i oferty w jednej darmowej apce OutToday: outtodayapp.github.io")
+    return {"expats_en": en, "polonia_pl": pl}
+
+
+# ------------------------------------------------------------------ budowa
+
+def color_start(state):
+    return state.get("next_color", 0) % 5
+
+
+def build(kind, today, out, do_verify=True, do_sr=True):
+    os.makedirs(out, exist_ok=True)
+    state = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    used = set(state.get("used_ids", [])[-60:])
+    snap, pm = load()
+    if kind == "app":
+        return build_app(today, out, state)
+    cands, rng = select(kind, snap, pm, today)
+    cands = [c for c in cands if c["id"] not in used] or cands
+    print(f"{kind}: {len(cands)} kandydatów, {fmt_range(*rng)}")
+    items, rejected = [], []
+    pool = sorted(cands, key=lambda x: -x["score"])
+    while len(items) < 6 and pool:
+        trial = pick(items + pool, n=6, max_free=3 if kind == "weekend" else None)
+        new = [x for x in trial if x not in items]
+        if not new: break
+        for x in new:
+            pool.remove(x)
+            ok, note = verify(x) if do_verify else (True, "bez sprawdzania")
+            x["check"] = note
+            (items if ok else rejected).append(x)
+            print(("  OK  " if ok else "  ODRZ") + f" {x['city']:<14} {x['title'][:60]} | {note}")
+    if len(items) < 3:
+        print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
+        return None
+    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind == "weekend" else None))
+    # zdjęcia x4 + kontrola ostrości
+    hi = os.path.join(out, "hi"); os.makedirs(hi, exist_ok=True)
+    import sr
+    MIN_SHARP = float(os.environ.get("MIN_SHARP", "25"))
+    keep = []
+    for x in items:
+        dst = os.path.join(hi, os.path.basename(x["photo"]))
+        if do_sr:
+            sr.upscale(x["photo"], dst)
+        else:   # tylko do szybkich testów układu – nigdy w produkcji (flow.py zawsze z x4)
+            shutil.copy(x["photo"], dst)
+        x["hi"] = dst; x["sharp"] = round(sr.sharpness(dst), 1)
+        if do_sr and x["sharp"] < MIN_SHARP:
+            print(f"  ODRZ (nieostre {x['sharp']}) {x['title'][:50]}"); rejected.append(x); continue
+        keep.append(x)
+    items = keep
+    if len(items) < 3:
+        print("Za mało ostrych zdjęć – post nie wychodzi."); return None
+    c0 = color_start(state); col = lambda k: R.CYCLE[(c0 + k) % 5]  # noqa: E731
+    files = {}
+    rs = fmt_range(*rng); cities = " · ".join(dict.fromkeys(x["city"] for x in items))
+    if kind == "weekend":
+        cover = R.card_slogan(col(0), f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], [f"{len(items)} picks, checked with the organisers."], cities, os.path.join(out, "01_cover.jpg"))
+    elif kind == "free":
+        cover = R.card_slogan(col(0), f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], ["No ticket needed."], cities, os.path.join(out, "01_cover.jpg"))
+    else:
+        f0 = items[0]
+        cover = R.card_photo(f0["hi"], "BRUNCHES & DEALS THIS WEEKEND", "Your weekend brunch, sorted.", f"{len(items)} brunches · {cities}", os.path.join(out, "01_cover.jpg"))
+    files["carousel"] = [cover]
+    for i, x in enumerate(items):
+        files["carousel"].append(R.card_frame(R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
+                                              x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"{i + 2:02d}_item.jpg"), free=x["free"]))
+    files["carousel"].append(R.card_end(col(0), os.path.join(out, f"{len(items) + 2:02d}_app.jpg")))
+    if kind == "weekend":
+        files["reel"] = R.reel((col(0), f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], cities),
+                               [(x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"]), x["title"], x["when"], x["where"], x["price"]) for x in items],
+                               os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"))
+    files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
+                             {"weekend": ["New post:", "this weekend", "in the UAE."], "free": ["New post:", "free things", "to do."], "deals": ["New post:", "weekend", "brunches."]}[kind],
+                             [f"{len(items)} picks · {cities}"], os.path.join(out, "story.jpg"))
+    cap = captions(kind, items, rng)
+    man = {"kind": kind, "date": today.isoformat(), "range": [rng[0].isoformat(), rng[1].isoformat()], "color_index": c0,
+           "items": [{k: v for k, v in x.items() if k not in ("photo",)} for x in items], "rejected": [{k: v for k, v in x.items() if k in ("title", "city", "url", "check")} for x in rejected],
+           "files": files, "captions": cap, "groups": group_texts(kind, items, rng), "colors_used": 1}
+    json.dump(man, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1, ensure_ascii=False)
+    print(json.dumps(cap, ensure_ascii=False, indent=1))
+    return man
+
+
+def build_app(today, out, state):
+    n = (today - APP_START).days // 7 if today >= APP_START else 0
+    variant = "phone" if (n // 7) % 2 == 0 else "scroll"
+    c0 = color_start(state); col = R.CYCLE[c0]
+    shot_full = os.path.join(out, "site_full.png"); shot = os.path.join(out, "site.png")
+    screenshot(shot, shot_full)
+    files = {}
+    if variant == "phone":
+        topics = [("TODAY · EVENTS · DEALS", ["Every concert,", "brunch and market.", "One free app."]), ("PLACES", ["Beaches, parks", "and day trips.", "All in one app."]),
+                  ("DEALS", ["Brunches, pool passes", "and happy hours.", "All in one app."])]
+        k, lines = topics[(n // 14) % len(topics)]
+        files["image"] = R.card_phone(col, k, lines, shot, os.path.join(out, "app_phone.jpg"))
+    else:
+        files["reel"] = R.scroll_video(col, shot_full, os.path.join(out, "app_scroll.mp4"))
+    cap = {"instagram": "Everything on today in the UAE – events, places, brunches & deals in one free app 🌅\n\nFree on the App Store & Google Play. Link in bio.\n\n#UAE #Dubai #AbuDhabi #ThingsToDoUAE #OutToday",
+           "tiktok": "What's on today in the UAE? 🌅 Search \"OutToday\" on Google Play #UAE #Dubai #AbuDhabi #OutToday",
+           "facebook": "Everything on today in the UAE – events, places, brunches & deals in one free app 🌅\n\nGet the free app: outtodayapp.github.io"}
+    man = {"kind": "app", "variant": variant, "date": today.isoformat(), "color_index": c0, "files": files, "captions": cap, "items": [], "colors_used": 1}
+    json.dump(man, open(os.path.join(out, "manifest.json"), "w"), indent=1, ensure_ascii=False)
+    return man
+
+
+def screenshot(path, full_path):
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={"width": 390, "height": 844}, device_scale_factor=3, is_mobile=True, has_touch=True)
+        pg.goto("https://outtodayapp.github.io/", wait_until="networkidle", timeout=60000); pg.wait_for_timeout(2500)
+        pg.screenshot(path=path); pg.screenshot(path=full_path, full_page=True); b.close()
+
+
+def due_kind(today):
+    """Który post wypada dziś (pon free, śr deals, czw weekend, sob app co 7 tygodni)."""
+    wd = today.weekday()
+    if wd == 0: return "free"
+    if wd == 2: return "deals"
+    if wd == 3: return "weekend"
+    if wd == 5 and today >= APP_START and (today - APP_START).days % 49 == 0: return "app"
+    return None
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--kind", default="auto"); ap.add_argument("--date"); ap.add_argument("--out", default="/tmp/post")
+    ap.add_argument("--no-verify", action="store_true"); ap.add_argument("--no-sr", action="store_true")
+    a = ap.parse_args()
+    today = d(a.date) if a.date else uae_today()
+    kind = due_kind(today) if a.kind == "auto" else a.kind
+    if not kind:
+        print("Dziś nie ma posta."); sys.exit(0)
+    build(kind, today, a.out, not a.no_verify, not a.no_sr)

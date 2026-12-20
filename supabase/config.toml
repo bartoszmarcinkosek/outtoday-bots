@@ -4,3 +4,6 @@ verify_jwt = false
 
 [functions.tiktok]
 verify_jwt = false
+
+[functions.social]
+verify_jwt = false
