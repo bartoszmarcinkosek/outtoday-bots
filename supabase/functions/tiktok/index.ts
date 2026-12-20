@@ -11,7 +11,7 @@ const ALLOWED_OPEN_IDS = (Deno.env.get("TIKTOK_ALLOWED_OPEN_IDS") ?? "").split("
 
 const APPS: Record<string, { key: string; secret: string }> = {
   production: { key: "awz3pscoo6ybveef", secret: Deno.env.get("TIKTOK_CLIENT_SECRET") ?? "" },
-  sandbox: { key: Deno.env.get("TIKTOK_SANDBOX_CLIENT_KEY") ?? "", secret: Deno.env.get("TIKTOK_SANDBOX_CLIENT_SECRET") ?? "" },
+  sandbox: { key: "sbawnr9ydghv9lw2b2", secret: Deno.env.get("TIKTOK_SANDBOX_CLIENT_SECRET") ?? "" },
 };
 const REDIRECT = "https://outtodayapp.github.io/tiktok-connect.html";
 // Plik gotowego posta (bot podmienia go przed każdą wysyłką). Tylko nasza strona – nic z zewnątrz.
