@@ -250,6 +250,29 @@ def story(col, kicker, lines, sub, path):
     return save(img, path)
 
 
+def story_item(col, photo, cat, title, when, where, price, idx, path, free=False):
+    """Slajd relacji 1080×1920: jedno wydarzenie (zdjęcie x4 + opis). Dół zostawiony pod naklejkę z linkiem, jeśli Julka doda ręcznie."""
+    c = PAL[col]; img = Image.new("RGB", (RW, RH), c); d = ImageDraw.Draw(img)
+    pw, ph = RW - 120, 1000
+    pim = cover(Image.open(photo).convert("RGB"), pw, ph)
+    m = Image.new("L", (pw, ph), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, pw, ph], 40, fill=255)
+    img.paste(pim, (60, 200), m)
+    logo(img, 60, 70, 84)
+    fi = sans(32, "SemiBold"); d.text((RW - 60 - d.textlength(idx, font=fi), 96), idx, font=fi, fill=light(c, .75))
+    fch = sans(32, "SemiBold"); tw = d.textlength(cat, font=fch)
+    d.rounded_rectangle([90, 230, 90 + tw + 48, 290], 30, fill=light(c, .8)); d.text((114, 238), cat, font=fch, fill=NAVY)
+    if free:
+        tw2 = d.textlength("FREE", font=fch)
+        d.rounded_rectangle([RW - 90 - tw2 - 48, 230, RW - 90, 290], 30, fill=CREAM); d.text((RW - 90 - tw2 - 24, 238), "FREE", font=fch, fill=NAVY)
+    lines, fs = fit_lines(d, title, RW - 160, 80, 56, 3)
+    y = 1260
+    for ln in lines: d.text((80, y), ln, font=serif(fs), fill=CREAM); y += int(fs * 1.18)
+    y += 26
+    for t in (when, where, price):
+        if t: d.text((80, y), t[:60], font=sans(40, "Regular"), fill=light(c, .8)); y += 58
+    return save(img, path)
+
+
 def scroll_video(col, full_png, path, title=("What's on today?", "Just scroll."), kicker="TODAY IN THE UAE"):
     full = Image.open(full_png).convert("RGB")
     pad = Image.new("RGB", (full.width, full.height + 150), NAVY); pad.paste(full, (0, 150)); full = pad

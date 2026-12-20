@@ -361,6 +361,12 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
                              {"weekend": ["New post:", "this weekend", "in the UAE."], "free": ["New post:", "free things", "to do."], "deals": ["New post:", "weekend", "brunches."]}[kind],
                              [f"{len(items)} picks · {cities}"], os.path.join(out, "story.jpg"))
+    # relacja = kilka slajdów (decyzja Bartosza 20.12): okładka → po jednym wydarzeniu → apka
+    files["stories"] = [files.pop("story")]
+    for i, x in enumerate(items):
+        files["stories"].append(R.story_item(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()),
+                                             x["title"], x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"story_{i + 1:02d}.jpg"), free=x["free"]))
+    files["stories"].append(R.story(col(0), "OUTTODAY", ["All of this", "and more", "in one app."], ["Events, places, brunches & deals", "across all seven emirates."], os.path.join(out, "story_end.jpg")))
     cap = captions(kind, items, rng)
     man = {"kind": kind, "date": today.isoformat(), "range": [rng[0].isoformat(), rng[1].isoformat()], "color_index": c0,
            "items": [{k: v for k, v in x.items() if k not in ("photo",)} for x in items], "rejected": [{k: v for k, v in x.items() if k in ("title", "city", "url", "check")} for x in rejected],

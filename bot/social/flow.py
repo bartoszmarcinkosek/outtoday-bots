@@ -80,7 +80,8 @@ def mail(st, note=""):
     t = token(st["id"]); u = st["urls"]
     imgs = "".join(f'<img src="{x}" width="190" style="border-radius:10px;margin:4px">' for x in u.get("carousel", []) + ([u["image"]] if u.get("image") else []))
     vids = "".join(f'<p><a href="{u[k]}">▶ {lbl}</a></p>' for k, lbl in (("reel", "Rolka (Instagram/Facebook/TikTok)"),) if u.get(k))
-    story = f'<p><a href="{u["story"]}">Relacja (story)</a></p>' if u.get("story") else ""
+    st_list = u.get("stories") or ([u["story"]] if u.get("story") else [])
+    story = (f'<h3>Relacja – {len(st_list)} slajdów</h3><div>' + "".join(f'<img src="{x}" width="120" style="border-radius:8px;margin:3px">' for x in st_list) + "</div>") if st_list else ""
     items = "".join(f"<li>{h.escape(x['title'])} – {h.escape(x['where'])}, {h.escape(x['when'])} · {h.escape(x['price'] or '')} "
                     f"<a href='{h.escape(x['url'])}'>strona</a> <span style='color:#888'>({h.escape(x.get('check', ''))})</span></li>" for x in st["items"])
     cap = st["captions"]
@@ -212,12 +213,12 @@ def publish(st):
         cid = gpost(f"{ig}/media", media_type="REELS", video_url=u["reel"], caption=cap["instagram"], share_to_feed="true",
                     **({"cover_url": u["reel_cover"]} if u.get("reel_cover") else {}), **extra)["id"]
         wait_ready(cid); res["ig_reel"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]; res["music"] = title
-    if u.get("story"):
+    for i, su in enumerate(u.get("stories") or ([u["story"]] if u.get("story") else [])):   # slajdy po kolei
         try:
-            cid = gpost(f"{ig}/media", media_type="STORIES", image_url=u["story"])["id"]; wait_ready(cid)
-            res["ig_story"] = gpost(f"{ig}/media_publish", creation_id=cid)["id"]
+            cid = gpost(f"{ig}/media", media_type="STORIES", image_url=su)["id"]; wait_ready(cid)
+            res.setdefault("ig_stories", []).append(gpost(f"{ig}/media_publish", creation_id=cid)["id"])
         except Exception as e:
-            res["ig_story_error"] = str(e)[:200]
+            res.setdefault("ig_story_errors", []).append(f"{i + 1}: {str(e)[:150]}")
     return res
 
 
