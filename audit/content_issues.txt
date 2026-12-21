@@ -1665,3 +1665,9 @@
 2026-12-21 | deal | 6bfc823e-bc97-486a-a503-fee8429f4eda | Day pass: Nation Riviera Beach Club | src:time | Card end time 20:00 conflicts with the page's stated club hours, which run until sunset. [strona: „Nation Riviera Beach Club: 8:00 AM - Sunset”] | false
 2026-12-21 | deal | db744180-ce5a-406d-843a-315434e994d7 | Day pass: ILIOS Beach Club | src:price | Card day pass is AED 100 Mon-Fri and AED 200 Sat-Sun, but the page lists sunbeds and cabanas at AED 300 for Friday to Sunday. [strona: „AED 300 (Friday to Sunday), fully redeemable on F&B”] | false
 2026-12-21 | event | c1966c60-a14b-4e24-ae12-4d218ae9528b | Christmas Day Brunch at The Bay | sample | brak linku | open
+2026-12-21 | event | 12c77bab-c726-4c95-a97f-99f8367328fd | Christmas Tasting Menu at Beach House | price_text | Price "162" has no currency, so the amount is unclear. | open
+2026-12-21 | event | d2503ddd-6c9b-4db8-989d-44b9c4b1506e | Sharjah Nation Cup CSIOJ | is_free | is_free is false but price_text states AED 0, which contradicts it. | open
+2026-12-21 | event | 153e7cc1-3102-4931-8577-80a87c10fae8 | Satsuki Yukino Meet & Greet at Animenia Abu Dhabi 2027 | start_time | Single 19:30–21:30 time conflicts with the description saying the second day's session is in the afternoon. | open
+2026-12-21 | event | 79ff5e9f-226a-4a72-a698-137ecdd3a0da | Nitro Circus Live at Liwa 2027 | description | Description ends with a stray raw website fragment "jumps.net." instead of finished text. | open
+2026-12-21 | event | 6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66 | Dubai Burger Championship 2027 | kid_friendly | Description lists a Kids & Family Fun Zone, but kid_friendly is false. | open
+2026-12-21 | event | c8a6c320-eba5-4aa9-8086-11f1328ccc09 | Home Alone 2 Outdoor Screening | kid_friendly | Home Alone 2 is a family film aimed at children, but kid_friendly is false. | open
