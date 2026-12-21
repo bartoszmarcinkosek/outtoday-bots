@@ -1,0 +1,8 @@
+{
+  "note": "Tester B 22.12.2026: 140 kart (miejsca, oferty, Emirati Film Month, Emirates Villages Festivals). Sky Adventures (Szardża): to centrum paralotniowe na Al Faya, przy Maleha Road (visitsharjah.com, Khaleej Times, Gulf Today 1.2023) – karta mówiła tylko „Central Region”.",
+  "update_event_ids": [], "reject_event_ids": [], "update_deal_ids": [], "reject_deal_ids": [],
+  "update_place_ids": [
+    {"id": "46f389a7-1ca9-4df4-9045-f3229723e998", "set": {"area": "Al Faya, Maleha Road (Central Region)", "description": "Sharjah's licensed paragliding centre at Al Faya, with tandem paragliding flights over the desert against the Hajar Mountains, plus courses for a paragliding licence. Check conditions and book via the official website."}}
+  ],
+  "reject_places": [], "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []
+}
