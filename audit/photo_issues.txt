@@ -441,3 +441,4 @@
 2026-12-21 | event | e66786a2-20cf-4823-9340-4afc7150f5b9 | Midnight Fireworks Countdown (Jais Festival Ground) | got lm_jebel_jais-31 | AI: Daytime scene with a signboard; the card is a midnight fireworks event.
 2026-12-21 | event | f3ee836f-ff11-48c2-b875-00118f0a8f9e | Narnia: The Magician's Nephew | got culture-1 | AI: Card is a film screening at a cinema, not an art gallery visit.
 2026-12-21 | event | f7d12d10-1d2a-4f7d-9764-6daea3904e8e | Bioxial at Bâoli Dubai | got dj-2 | AI: Night club scene for an afternoon 14:00 set
+2026-12-21 | event | c6d8e265-859e-4b7e-bdfb-c4c4744fa772 | Jake Paul vs. Cédric Doumbé - Public Weigh-Ins | got sport-1 | AI: Football stadium shown for a boxing event at an indoor arena.

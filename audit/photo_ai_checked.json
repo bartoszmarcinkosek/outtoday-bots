@@ -1324,6 +1324,11 @@
 "photo": "xmas-2",
 "verdict": "OK"
 },
+"0eacb940-3d8b-4558-ae0b-41158fe2b970": {
+"date": "2026-12-21",
+"photo": "xmas-2",
+"verdict": "OK"
+},
 "0ebbaa76-b0bc-4bce-ab18-ed726bc76c1a": {
 "date": "2026-12-19",
 "photo": "brunch-9",
@@ -5847,6 +5852,11 @@
 "3fb0e436-c677-4741-b1b3-6906ae4f8abb": {
 "date": "2026-12-19",
 "photo": "active-80",
+"verdict": "OK"
+},
+"3fb347d5-94ea-45a3-a263-446d9173724b": {
+"date": "2026-12-21",
+"photo": "xmas-100",
 "verdict": "OK"
 },
 "3fba4982-d78f-4542-92ba-3e1d507a6d6f": {
@@ -17524,6 +17534,11 @@
 "photo": "cropfarm-1",
 "verdict": "OK"
 },
+"c6d8e265-859e-4b7e-bdfb-c4c4744fa772": {
+"date": "2026-12-21",
+"photo": "sport-1",
+"verdict": "BAD"
+},
 "c6dfdbe5-bcfe-4d03-8164-3a9e33423cfa": {
 "date": "2026-11-30",
 "photo": "arabic-2",
@@ -17532,6 +17547,11 @@
 "c6ea2006-1669-4c84-b963-7d416690b79b": {
 "date": "2026-12-19",
 "photo": "afternoon_tea-51",
+"verdict": "OK"
+},
+"c6eb4e25-9a3e-4f6b-a385-7ab0af70e1d5": {
+"date": "2026-12-21",
+"photo": "daytrips-80",
 "verdict": "OK"
 },
 "c7049dc0-31aa-4457-8186-9afbba9c29bb": {
@@ -19034,6 +19054,11 @@
 "photo": "horse-80",
 "verdict": "OK"
 },
+"d76e0e5c-63b2-4ecb-84f0-cc1550ff15a3": {
+"date": "2026-12-21",
+"photo": "jazz-1",
+"verdict": "OK"
+},
 "d790e1e7-8fc8-4ddf-8d38-bf44f0ce1361": {
 "date": "2026-12-19",
 "photo": "nye-50",
@@ -19957,6 +19982,11 @@
 "e2a36dcd-b4b7-4d3c-89f9-37fe24e4f775": {
 "date": "2026-11-29",
 "photo": "nightlife-2",
+"verdict": "OK"
+},
+"e2b977b4-dfce-4a7c-b222-c2ce0e08eecb": {
+"date": "2026-12-21",
+"photo": "family-1",
 "verdict": "OK"
 },
 "e2bbfeae-f8f0-4a40-89cc-4330976389ad": {
@@ -21884,6 +21914,11 @@
 "photo": "market-80",
 "verdict": "OK"
 },
+"f74db1d8-68ac-479d-a9ba-9650ff2c4bef": {
+"date": "2026-12-21",
+"photo": "football-1",
+"verdict": "OK"
+},
 "f755dc52-9e71-4131-9d62-5746f4a13656": {
 "date": "2026-12-06",
 "photo": "lm_p_alserkal_avenue-3",
@@ -22452,6 +22487,11 @@
 "fd5ea120-8a1b-4803-8e37-5e880a723cb3": {
 "date": "2026-11-30",
 "photo": "dj-1",
+"verdict": "OK"
+},
+"fd69e529-6c82-4d67-b8c5-aa9fc9df6286": {
+"date": "2026-12-21",
+"photo": "football-1",
 "verdict": "OK"
 },
 "fd72708f-1528-43a1-a94b-be26195d5482": {

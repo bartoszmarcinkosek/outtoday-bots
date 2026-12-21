@@ -384,4 +384,5 @@ export const PHOTO_OFF = new Set<string>([
   'e66786a2-20cf-4823-9340-4afc7150f5b9', // Midnight Fireworks Countdown (Jais Festival Ground) – AI 2026-12-21: Daytime scene with a signboard; the card is a midnight fireworks event. (było lm_jebel_jais-31)
   'f3ee836f-ff11-48c2-b875-00118f0a8f9e', // Narnia: The Magician's Nephew – AI 2026-12-21: Card is a film screening at a cinema, not an art gallery visit. (było culture-1)
   'f7d12d10-1d2a-4f7d-9764-6daea3904e8e', // Bioxial at Bâoli Dubai – AI 2026-12-21: Night club scene for an afternoon 14:00 set (było dj-2)
+  'c6d8e265-859e-4b7e-bdfb-c4c4744fa772', // Jake Paul vs. Cédric Doumbé - Public Weigh-Ins – AI 2026-12-21: Football stadium shown for a boxing event at an indoor arena. (było sport-1)
 ]);
