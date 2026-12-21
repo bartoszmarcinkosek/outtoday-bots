@@ -1,0 +1,9 @@
+{
+ "note": "21.12: 4 wydarzenia z manual/small-emirates-2026-12-21.json (potwierdzone: Al Bayan 14.12.2026, Gulf News 18.11.2026, fie.org, vidahotels.com; duplikaty sprawdzone) – wpuszczam przez kontrolę jakości.",
+ "approve_event_ids": [
+  "50e27972-970f-484a-b365-2f113e514ed1",
+  "dc4f50c2-a2f6-4bed-8dda-690cf95cd3d4",
+  "2623c687-37b8-4657-854f-638db12a7fd9",
+  "5810a381-2161-4d35-bba8-93cb2c4c768e"
+ ]
+}
