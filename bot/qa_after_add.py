@@ -159,7 +159,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, bare_price, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -179,6 +179,10 @@ for x in events:
         db.update("events", {"id": x["id"]}, _set)
         print(f"QA|AUTOFIX|{x['id']}|{', '.join(f'{k}: {str(x.get(k))[:40]} → {v[:50]}' for k, v in _set.items())}")
         x.update(_set)
+    if bare_price(x.get("price_text")):   # 22.12.2026 03:07 (część I): „162” bez waluty (kwota z przelicznika walut na stronie hotelu)
+        db.update("events", {"id": x["id"]}, {"price_text": None})
+        print(f"QA|AUTOFIX|{x['id']}|cena bez waluty usunięta: {x['price_text']}: {(x.get('title') or '')[:60]}")
+        x["price_text"] = None
 # 19.12.2026 03:07 (część I): miasto z Meetup było złe 5. dzień (4 karty jednej nocy: Dubaj zapisany jako Szardża/Abu Zabi; do tego
 # spotkanie z West Des Moines w stanie Iowa jako Ras Al Khaimah). Strona wydarzenia Meetup podaje adres w danych strukturalnych
 # (addressLocality / addressCountry) – bramka czyta go wprost: inny emirat → poprawka miasta, inny kraj → odrzucenie („poza ZEA”).
@@ -399,7 +403,11 @@ for e in {x["id"]: x for x in events}.values():
                 out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, podobny tytuł, nachodzące daty): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o['end_date']}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
-    if e.get("official_url") and re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I):
+    # 22.12.2026 03:07 (część I): Fever – „Candlelight: Tribute to Michael Jackson” i „…Adele” weszły drugi raz z datą 2.02 (strona:
+    # 2 Jan / „2 Jan - 20 Feb”); bramka dawała tylko WARN, bo feverup nie był na liście stron biletów. Tylko NOWE karty (stare
+    # pary z dwoma prawdziwymi terminami zostają; prawdziwy drugi termin → para do audit/qa_not_dupes.txt).
+    if e.get("official_url") and (re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I)
+                                  or ((SINCE or e["id"] in GATE_IDS) and re.search(r"feverup\.com/m/\d+", e["official_url"], re.I))):
         for o in db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}):
             # 17.12.2026: „Sotto La Neve – Christmas Dinner at L'Olivo” 25.12 i „Sotto La Neve Christmas Eve Dinner” 24.12 – ten sam bilet,
             # tytuły zbyt różne dla titles_match → wystarczy wspólne nietypowe słowo tytułu (tylko strony pojedynczego wydarzenia).
@@ -502,7 +510,10 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\bwinner of (q|sf|qf|match)\s?\d|\bseed \d+ vs\.? seed \d+|\bloser of (q|match)\s?\d", e["title"], re.I):
         out("WARN", "event", e["id"], e["title"], "tytuł z kodem fazy turnieju – wpisz nazwę turnieju (np. „DP World ILT20 Final”)")
     # zawody skoków rozbite na karty klas FEI („CSIJ-A Abu Dhabi”, „CSICh-A …”, „CSI1* …” – ten sam pokaz, te same dni) – tester A 2.12.2026
-    if re.match(r"^\s*(abu dhabi |[a-z]+ )?(fbma )?csi(o|ch|j|y|yh|u25|am)?\d?\*?(-[a-z]+)?\b", e["title"], re.I):
+    # 22.12.2026 03:07 (część I): „Sharjah Nation Cup CSIOY / CSIYH1* / CSIO4* / CSI1* / CSIOJ” – 5 kart jednych zawodów (kod klasy na
+    # KOŃCU tytułu, reguła z 2.12 patrzyła tylko na początek). Tytuł z kodem w nawiasie („… Show Jumping (CSIO4*)”) przechodzi.
+    if re.match(r"^\s*(abu dhabi |[a-z]+ )?(fbma )?csi(o|ch|j|y|yh|u25|am)?\d?\*?(-[a-z]+)?\b", e["title"], re.I) \
+            or re.search(r"\bcsi(o|ch|j|y|yh|u25|am)?(j|y|yh|ch)?\d?\*?(-[a-z]+)?\s*$", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tytuł zaczyna się kodem klasy FEI (CSI…) – jedna karta na zawody z czytelnym tytułem, np. „Al Forsan International Show Jumping (CSI4*)”")
     # pakiet pobytu w hotelu jako wydarzenie („National Day Stay with …”) – tester B 30.11.2026
     # 20.12.2026: wspólna reguła card_rules.stay_pack (także „Getaway” / „Escape” w tytule i „resort stay”, „holiday stay” w opisie)
@@ -523,6 +534,9 @@ for e in {x["id"]: x for x in events}.values():
     # próbne biegi koni (kalendarz ERA) jako osobna karta na każdy bieg (tester 16.12.2026: „Trial 3 - Thoroughbred (Open)”)
     if re.search(r"^trial \d+\b.*(thoroughbred|arabian)", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "próbny bieg koni – nie wydarzenie dla widzów; odrzuć (dzień wyścigów to jedna karta)")
+    # 22.12.2026 03:07 (część I): karnet sezonowy jako wydarzenie („Sharjah Sports Club Season Cards 2026 - 2027”) – produkt na wynos
+    if re.search(r"\bseason (cards?|tickets?)\b", e["title"], re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "karnet sezonowy – produkt na wynos, nie wydarzenie; odrzuć")
     # tylko na zaproszenie / tort jako wydarzenie (tester 16.12.2026: Art @ Embassies, Signature Christmas Bûche de Noël)
     if re.search(r"\b(by invit(e|ation) only|invitation[- ]only)\b", f"{e['title']} {e.get('description') or ''}", re.I) or re.search(r"b[ûu]che de no[ëe]l|yule log", e["title"], re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko na zaproszenie albo produkt (ciasto) – nie powód do wyjścia; odrzuć")

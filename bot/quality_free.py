@@ -145,6 +145,9 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 if _p:
                     db.update(_t, {"id": r["id"]}, {"price_text": _p})
                     out("AUTOFIX_PRICE", _t, r, f"zapis ceny: {r['price_text']} → {_p}")
+                elif C.bare_price(r.get("price_text")):   # 22.12.2026: sama liczba bez waluty („162” z przelicznika walut) – pole czyszczone
+                    db.update(_t, {"id": r["id"]}, {"price_text": None})
+                    out("AUTOFIX_PRICE", _t, r, f"cena bez waluty usunięta: {r['price_text']}")
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
                     out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")

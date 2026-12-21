@@ -151,6 +151,7 @@
   },
   {
    "id": "iic_abudhabi",
+   "hint": "The city is where the venue is, not where the institute is: when the page says 'Place: ... Dubai' (e.g. House of Pianos Dubai), the city is Dubai.",
    "name": "Italian Cultural Institute Abu Dhabi",
    "city": "Abu Dhabi",
    "single_venue": false,
@@ -586,6 +587,7 @@
   },
   {
    "id": "uaeerf_jumping",
+   "hint": "Return ONE event per show (same venue and dates), titled '<show name> Show Jumping (<highest class>)', e.g. 'Sharjah Nation Cup Show Jumping (CSIO4*)'. NEVER return one event per FEI class (CSI1*, CSIOJ, CSIOY, CSIYH1* ...). Entry fees for riders are not a price. Do not mention entries or registration in the description.",
    "name": "UAE Equestrian & Racing Federation – show jumping calendar",
    "city": "Abu Dhabi",
    "single_venue": false,

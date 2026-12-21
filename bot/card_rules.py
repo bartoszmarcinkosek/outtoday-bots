@@ -50,7 +50,16 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks
             # published.”, „The venue and spectator details have not been published on the federation's page.”, „Times and prices are on the
             # hotel's offer page; booking is needed.” – brak danych to nie opis, a godziny i ceny są w polach karty
             r"|\b(has|have) (not|yet to) (yet )?be(en)? (published|announced|released|confirmed|shared|disclosed)\b"
-            r"|\b(times?|timings?|prices?|pricing|details|menus?|schedules?)( and (times?|timings?|prices?|pricing|details|menus?|schedules?))? (is|are) on the [^.;]{0,40}\b(page|website|site)\b")
+            r"|\b(times?|timings?|prices?|pricing|details|menus?|schedules?)( and (times?|timings?|prices?|pricing|details|menus?|schedules?))? (is|are) on the [^.;]{0,40}\b(page|website|site)\b"
+            # 22.12.2026 03:07 (część I): notatki, które wróciły 7. dzień (10 kart: Premier Online, Platinumlist, strony organizatorów,
+            # Instagram): „The hotel has not published a start time.”, „Registration is open for the 2027 edition.”, „Registration for
+            # presale access is open.”, „A triathlon in Ras Al Khaimah listed for 2027 on Premier Online.”, „Tickets are sold via a Find
+            # Tickets link.”, „Priced at 850 AED.” – zapisy, sprzedawca i cena nie są opisem wydarzenia (cena jest w polu karty)
+            r"|\b(has|have) (not|yet to) (yet )?(publish|announce|release|confirm|share|disclose)(ed|d)?\b"
+            r"|\bregistrations?( for [^.;,]{1,40})? (is|are) (now |currently |already )?open\b"
+            r"|\blisted (for [^.;,]{1,30} )?on (premier ?online|platinumlist|meetup|eventbrite|fever|q-?tickets|hopasports)\b"
+            r"|\btickets? (is|are) sold (via|through) (a|an|the) [^.;]{0,40}\b(link|button|page)\b"
+            r"|^\s*priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?\.?\s*$|(?<=[.!?] )priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?(?=\.)")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -58,7 +67,7 @@ NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[
 # cofała przez to dopisek do pending 7 dobrych, nadchodzących kart (badminton ×5, Mad Cat ×2). Dopisek „listed by <Nazwa>” wypada, zdanie zostaje.
 # 17.12.2026 (część I): dopisek-notatka na końcu zdania – „A night run in Dubai…, listed with a new date.”, „…, listed under fitness.”,
 # „…, listed as an exclusive ticket.” (bot sprzedawców biletów; 3 karty poprawione ręcznie, wzorzec zdań ich nie łapał).
-NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|as (?:a )?new(?: event)?(?: on the (?:page|listing|site|website))?|among [\w\s'’-]{3,60}?|by (?-i:[A-Z][\w&'’-]*(?:[ -]+(?-i:[A-Z][\w&'’-]*)){0,5}))(?=\s*[.,;!?]|\s+(?:at|in|on)\s|$)", re.I)
+NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|with a run from [^.,;]{3,50}?|(?:for|on) (?:\d{1,2}[./]\d{1,2}[./]\d{4}|\d{1,2}(?:st|nd|rd|th)?(?: ?(?:to|and|[-–]) ?\d{1,2}(?:st|nd|rd|th)?)? [A-Z][a-z]+|[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?)(?:,? \d{4})?|under (?:the\s)?[\w&' -]{2,30}?|as an? exclusive ticket|as (?:a )?new(?: event)?(?: on the (?:page|listing|site|website))?|among [\w\s'’-]{3,60}?|by (?-i:[A-Z][\w&'’-]*(?:[ -]+(?-i:[A-Z][\w&'’-]*)){0,5}))(?=\s*[.,;!?]|\s+(?:at|in|on)\s|$)", re.I)
 
 
 # 18.12.2026 03:07 (część I): zdanie urwane po wycięciu roku albo godziny z opisu – „…ringing in.” (było „ringing in 2027”),
@@ -67,7 +76,10 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|(
 # 21.12.2026 03:07 (część I): dopisek o zniżce z terminem rezerwacji w środku zdania – „Packages start at AED 1,800 per person, with 10% off
 # for bookings made by 10 December.” (Turtle Bay, wisiało 11 dni po terminie), „…; kids' discounts are available and booking before
 # 20 December gets a 25% early bird discount.” (Toshi). Wypada sam dopisek (od przecinka / średnika do końca zdania), zdanie zostaje.
-PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
+# 22.12.2026 03:07 (część I): dopisek o cenie albo zapisach na końcu zdania – „…at Mleiha in Sharjah, priced from 850 AED.”,
+# „…for 2026-2027, priced at 300 AED.”, „…returns on Saturday 18 December 2027, with registrations now open.”, „…at Yas Links in
+# Abu Dhabi, with registration of interest open for the 2027 edition.” – wypada sam dopisek, zdanie zostaje.
+PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
@@ -93,6 +105,14 @@ def norm_price(p):
     if not re.search(r"AED\s?\d", q) and not re.search(r"\d\s?[-–]\s?\d[\d,]* AED", q):
         q = re.sub(r"(?<![\d.,])(\d[\d,]*) AED\b", r"AED \1", q)
     return q if q != p else None
+
+
+# 22.12.2026 03:07 (część I): cena „162” bez waluty („Christmas Tasting Menu at Beach House” – strona Anantary pokazuje „FROM <lista walut>
+# 162”, czyli kwotę z przelicznika, a prawdziwa cena to AED 595). Sama liczba bez waluty i słów nie jest ceną – pole czyści się
+# (bramka: QA|AUTOFIX, co noc cała baza: QF|AUTOFIX_PRICE); cenę uzupełnia potem bot cen albo kontrola ze strony organizatora.
+def bare_price(p):
+    """True, gdy cena to sama liczba bez waluty i słów („162”, „52.50”)."""
+    return bool(p) and bool(re.fullmatch(r"\s*\d[\d,]*(\.\d+)?\s*", p))
 
 
 # 18.12.2026 (Bartosz „tak”): duplikaty – ta sama data startu, to samo miejsce i wspólne słowo w tytule (dwa źródła tego samego wydarzenia).
@@ -188,7 +208,10 @@ def strip_clauses(text):
 # (indyk na wynos, Yule Log Cake, Bûche de Noël, baton czekoladowy, transmisja online, „Invitation Holders”) wisiały w apce do 5 dni,
 # bo zgłoszenie bota treści czekało w kolejce jako „kategoria”. Ten sam wzorzec sprawdza co noc CAŁĄ bazę (quality_free: QF|NOT_OUTING).
 NOT_OUTING = re.compile(r"\b(take ?away|takeout|hampers?|yule log|b[ûu]che de no[ëe]l|galette des rois|chocolate bar|live broadcast|live ?stream(ed|ing)?"
-                        r"|invitation holders|by invit(e|ation) only|invitation[- ]only)\b", re.I)
+                        r"|invitation holders|by invit(e|ation) only|invitation[- ]only"
+                        # 22.12.2026 03:07 (część I): „Sharjah Sports Club Season Cards 2026 - 2027” (Platinumlist) – karnet na sezon to produkt,
+                        # nie wydarzenie; bramka zatwierdziła kartę z terminem 19.08–28.05 (pokazywałaby się codziennie przez 9 miesięcy)
+                        r"|season (cards?|tickets?))\b", re.I)
 
 
 # 18.12.2026 (kontrola 11:07): kalendarz wyścigów konnych dał 6 kart „… Sponsored by Emaar (Race 7)” – każda gonitwa jednego wieczoru
