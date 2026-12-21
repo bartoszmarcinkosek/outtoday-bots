@@ -457,6 +457,10 @@ const AREAS = new Set(['lm_rams', 'lm_palm', 'lm_saadiyat', 'lm_corniche', 'lm_r
 const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera', 'lm_nyuad', 'lm_expo_city', 'lm_louvre', 'lm_museum_future']);
 
 const RULES: [RegExp, string][] = [
+  // tester A 22.12: koncerty w kopule 360° ToDA (Dreams of Rumi – sufi, Italian Night 360, Hisaishi) dostawały scenę EDM / plenerową – sala cyfrowa 360°
+  [/^(?![\s\S]*science)[\s\S]*\bat toda in dubai\b/i, 'immersive'],
+  // tester A 22.12: szermierka (Fujairah World Cup – Junior Foil) dostawała stadion piłkarski (sport-1) → ikonka do zdjęcia 484
+  [/\bfencing\b|\bfoil (world cup|fencing)|\b[ée]p[ée]e\b|\bsabre\b/i, 'fencing'],
   // 1.12: turniej golfowy w klubie jeździecko-golfowym (Al Ain Equestrian, Shooting & Golf Club … Open) dostawał konia
   // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
   [/^(?![\s\S]*\bmen'?s\b)(?=[\s\S]*\b(ladies|women'?s?)\b)(?=[\s\S]*(golf|\blinks\b|els club|\bladies (amateur )?open\b))/i, 'golf_ladies'],
@@ -485,7 +489,7 @@ const RULES: [RegExp, string][] = [
   [/\bwreaths?\b/i, 'wreath'],
   // skoki przez przeszkody (CSI, Union Cup) to nie wyścig konny (tester A 29.11) – ikonka do czasu zdjęcia
   [/dressage/i, 'dressage'],  // ujeżdżenie ≠ skoki przez przeszkody (Fujairah International Dressage – tester A 30.11; ikonka do zdjęcia 411)
-  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|\bcsi(y|yh|j|u\d*|ch|am|p)\d?\*?(?=[\s*-]|$)|\bcsi[a-z0-9]*-a\b/i, 'showjumping'],  // 1.12: też CSIYH1*, CSIJ-A, CSIU25-A, CSICh-A (Al Forsan, ADEC)
+  [/show ?jumping|jumping championship|\bcsi\d|\bcsio\b|\bcsio(y|j|ch|\d)\*?|nations? cup csi|\bcsi(y|yh|j|u\d*|ch|am|p)\d?\*?(?=[\s*-]|$)|\bcsi[a-z0-9]*-a\b/i, 'showjumping'],  // 1.12: też CSIYH1*, CSIJ-A, CSIU25-A, CSICh-A (Al Forsan, ADEC)
   [/matsuev|minsoo sohn/i, 'orchestra'],
   // obóz dla dzieci (Expo City Winter Camp): dzieci, nie scena teatralna z opisu (przegląd 28.11)
   [/\b(winter|summer|spring|holiday|kids'?|children'?s) camp\b/i, 'kids'],
@@ -727,7 +731,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['rugby', 'comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
+const NO_FALLBACK = new Set(['rugby', 'fencing', 'comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -1794,6 +1798,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['36a60335-df30-4539-9ee4-b99f127e655c', ['market-2']],  // Shams Creative Fest (Sharjah Media City) – targ małych firm z warsztatami; dostawał scenę EDM z fajerwerkami (tester A 22.12)
+  ['1679043c-4f47-4a3e-b1a5-81b0a098039e', ['lm_p_la_perle-31']],  // La Perle New Year's Day 2027 Show – pokaz La Perle; dostawał koncert w hali z laserami (tester A 22.12)
+  ['aa29ab9f-0f51-4ae7-8e70-aa1ffe7e38c4', ['cinema_indoor-2']],  // Dinner in America (pokaz filmu w Cinema Akil) – dostawał galerię z obrazami (tester A 22.12)
   ['77879474-4615-4d65-ad02-745ebdad537f', ['bowling-92']],  // Yallah Bowling Sunday 9pm (Dubai Bowling Centre) – kręgle, to samo zdjęcie co karta miejsca; było bez zdjęcia
   ['d46890dd-a221-4295-9623-b7e3226230b6', ['improv-70']],  // Adult Musical Theatre Workshop (Courtyard Playhouse) – grupa na warsztatach aktorskich; było bez zdjęcia (improv-1 jest wyłączone)
   ['72a73f22-d301-4a9b-8da4-ba5b2dcec18d', ['trampoline-1']],  // Winter Break Kids Activities (Flipped Popup, Sahara Centre) – park trampolin dla dzieci; było bez zdjęcia

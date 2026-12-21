@@ -1,0 +1,9 @@
+{
+  "note": "Tester A 22.12.2026: 140 kart (17 miejsc bez odznaki + 123 karty). Odrzucone: program galerii handlowej (Season of Joy, Al Wahda Mall) i druga karta Can't Pay? Won't Pay! z datami 15–23.01, których nie ma na stronie biletów (spektakl tylko 26.12). Tytuł Rat Pack poprawiony.",
+  "update_event_ids": [
+    {"id": "ef4fd48d-3c9a-4531-8a02-7de9f7570fb9", "set": {"title": "Rat Pack – Swingin' at the Sands"}}
+  ],
+  "reject_event_ids": ["496fe88c-c389-41a9-89ea-26a29dbcaa79", "b9789eb8-6769-419e-b69c-2544a29b0c51"],
+  "update_deal_ids": [], "reject_deal_ids": [], "update_place_ids": [], "reject_places": [],
+  "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []
+}

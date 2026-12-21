@@ -1040,3 +1040,7 @@ street_food_british-60 | wieczorny targ uliczny pod palmami, brytyjskie flagi na
 sports_bar-60 | bar sportowy: przyjaciele z piwem i frytkami przy stole, mecz piłki na ekranach
 food-51 | stół z burgerami, tacos, frytkami i nachos, ręce sięgają po jedzenie (bez twarzy)
 nye_italian-60 | uroczysta kolacja w eleganckiej trattorii: goście wznoszą toast szampanem, świece, fajerwerki za oknem nad wodą
+folklore-2 | rząd mężczyzn w białych kandurach i gutrach z laskami – taniec ayyala nocą
+beekeeping-60 | pszczelarz w kapeluszu z siatką pokazuje ramkę z plastrem grupie w kapeluszach (dzieci i dorośli) w ogrodzie
+rally-81 | terenowe auto rajdowe na wydmie o zachodzie słońca, kurz spod kół
+camel-2 | karawana wielbłądów z jeźdźcami na pustyni, płaskie wydmy, czyste niebo
