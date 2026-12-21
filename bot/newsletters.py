@@ -171,7 +171,18 @@ def main() -> int:
     # Czytamy WSZYSTKO, co przychodzi na skrzynkę OutToday (decyzja właściciela 22.11): Odebrane + etykieta Newsletters.
     # "All Mail" daje każdą wiadomość raz, także zarchiwizowaną; wysłane przez nas pomijamy po nadawcy.
     msgs = []
-    for folder in ('"[Gmail]/All Mail"', "INBOX", f'"{FOLDER}"'):
+    # 21.12: Gmail po polsku nazywa „All Mail” inaczej („[Gmail]/Wszystkie”), więc szukamy folderu po fladze \All.
+    # Bez tego bot czytał tylko Odebrane i nie widział odpowiedzi organizatorów, które Duet przeniósł do etykiet.
+    all_box = None
+    try:
+        for ln in im.list()[1] or []:
+            ln = ln.decode(errors="ignore") if isinstance(ln, bytes) else str(ln)
+            if "\\All" in ln:
+                all_box = ln.rsplit(' "/" ', 1)[-1].strip()
+                break
+    except Exception:
+        pass
+    for folder in ([all_box] if all_box else []) + ['"[Gmail]/All Mail"', "INBOX", f'"{FOLDER}"']:
         typ, _ = im.select(folder, readonly=True)
         if typ != "OK":
             continue
