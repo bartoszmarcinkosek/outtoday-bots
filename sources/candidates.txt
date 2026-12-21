@@ -166,3 +166,13 @@ fujairah_equestrian_champs | Fujairah | Fujairah Equestrian Championships (komit
 # 14.12: 200, ale lista ładowana skryptem (bez dat w HTML) – nie dodane; eahs_calendar | Abu Dhabi | Emirates Arabian Horse Society – season calendar (pokazy w Ajmanie, Fudżajrze, Szardży, Abu Zabi) | https://eahs.ae/calendar
 art_uaq | Umm Al Quwain | ART UAQ (festiwal sztuki na żywo, Casa Mikoko) | https://www.artuaq.com/
 # JUŻ JEST (źródło visit_ajman) visit_ajman_upcoming | Ajman | Visit Ajman – upcoming events | https://visit-ajman.ae/en/activities/upcoming-events
+# 21.12.2026 – cotygodniowy przegląd (źródeł jest ponad 250 → tylko urzędy/organizatorzy z małych emiratów). Sprawdzone ręcznie, NIE dodane:
+# ODRZUCONE 21.12 (wydarzenia wewnętrzne uczelni, głównie minione) rakmhsu_events | Ras Al Khaimah | RAK Medical & Health Sciences University events | https://www.rakmhsu.ac.ae/events
+# ODRZUCONE 21.12 (nic po czerwcu 2026, wydarzenia kampusowe) cu_ajman_events | Ajman | City University Ajman – upcoming events | https://cu.ac.ae/upcoming-event/
+# ODRZUCONE 21.12 (kalendarz wewnętrzny uczelni) gmu_events | Ajman | Gulf Medical University events calendar | https://gmu.ac.ae/office-student-affair/events-calendar/
+# ODRZUCONE 21.12 (targi zagraniczne i online) ajman_chamber_events | Ajman | Ajman Chamber events | https://www.ajmanchamber.ae/en/events
+# 21.12: „No upcoming events at the moment" – sprawdzić ponownie; rak_dok_calendar | Ras Al Khaimah | RAK Department of Knowledge – events calendar | https://dok.rak.ae/events-calendar
+# 21.12: terminarz ładowany skryptem („No records" w HTML) – nie dodane; uae_pro_league_fixtures | Dubai | UAE Pro League fixtures | https://uaeproleague.ae/en/fixtures
+# 21.12: strona bez dat w HTML – nie dodane; ajman_stud | Ajman | Ajman Stud (Ajman Arabian Horse Show) | https://ajmanstud.com
+# 21.12: tylko stałe wieczory tygodniowe bez dat – nie dodane; radisson_marjan_whatson | Ras Al Khaimah | Radisson Resort Ras Al Khaimah Marjan Island what's on | https://www.radissonhotels.com/en-us/hotels/radisson-resort-marjan-island/whats-on
+# 21.12: puste / nieczytelne – Fujairah Government all events (fujairah.ae/en/Pages/allev.aspx), Fujairah Chamber (fujcci.ae), UAQ Municipality (md.uaq.ae), Oberoi Al Zorah events, Ajman DED food festival page (edycja 2024)
