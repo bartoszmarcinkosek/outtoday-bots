@@ -375,4 +375,13 @@ export const PHOTO_OFF = new Set<string>([
   'aa29ab9f-0f51-4ae7-8e70-aa1ffe7e38c4', // Dinner in America – AI 2026-12-21: Shows a restaurant meal, but the event is a film screening at a cinema. (było dinner-4)
   'c8a6c320-eba5-4aa9-8086-11f1328ccc09', // Home Alone 2 Outdoor Screening – AI 2026-12-21: Beach setting for a mall venue in Dubai Festival City, which is not beachfront. (było cinema-1)
   '0d51489c-d878-4df6-aefd-a28eb5daea24', // Boxing Day Brunch – AI 2026-12-21: Card is a 13:00 daytime brunch, but the photo shows a night-time party. (było brunch-62)
+  '323afbd0-206f-4ce3-8ba9-c2c169cdf058', // Winter Funfest – AI 2026-12-21: Outdoor sunset waterfront for an indoor mall festival with group games. (było family-50)
+  '59ba9729-290b-4c19-98a0-845ec8f10cb4', // DJ Jono at McGettigan's JLT (St. Stephen's Day) – AI 2026-12-21: Clearly night club scene, but the event runs at 16:00 in late afternoon. (było dj-41)
+  'aa7623ee-42f8-4e33-9d57-f803f9805b44', // Martin Go Live at McGettigan's JLT – AI 2026-12-21: Clearly night scene, but the event is an afternoon slot at 15:00. (było concert-1)
+  'b1c28649-49e2-432a-a30d-2d18533726f5', // Fiestas Navideñas at La Niña – AI 2026-12-21: Latin festive dinner card, but the photo shows Levantine food, a different cuisine. (było food-1)
+  'd3266102-fdd5-436b-aded-39a210ffa715', // Ice Bath Sessions at Embody Fitness – AI 2026-12-21: Shows an outdoor group workout by the sea, not ice baths at an indoor Dubai venue. (było fitness-1)
+  'df15d417-1187-491e-bc59-ecedde942b04', // Winter Village Show – AI 2026-12-21: Outdoor park scene for an indoor mall atrium winter village show (było family-1)
+  'e66786a2-20cf-4823-9340-4afc7150f5b9', // Midnight Fireworks Countdown (Jais Festival Ground) – AI 2026-12-21: Daytime scene with a signboard; the card is a midnight fireworks event. (było lm_jebel_jais-31)
+  'f3ee836f-ff11-48c2-b875-00118f0a8f9e', // Narnia: The Magician's Nephew – AI 2026-12-21: Card is a film screening at a cinema, not an art gallery visit. (było culture-1)
+  'f7d12d10-1d2a-4f7d-9764-6daea3904e8e', // Bioxial at Bâoli Dubai – AI 2026-12-21: Night club scene for an afternoon 14:00 set (było dj-2)
 ]);
