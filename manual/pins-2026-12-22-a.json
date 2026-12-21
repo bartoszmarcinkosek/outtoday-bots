@@ -1,0 +1,21 @@
+{
+ "note": "Kontrola 03:07 (22.12.2026): pinezki z OpenStreetMap – obiekt o tej samej nazwie w tym samym mieście.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "237d7445-563f-4ac7-8136-86ef743e58be",
+   "set": {
+    "lat": 25.20621,
+    "lng": 55.27296
+   }
+  },
+  {
+   "table": "events",
+   "id": "5be894f5-4339-404e-8233-44a87e3e12fd",
+   "set": {
+    "lat": 25.06008,
+    "lng": 56.3468
+   }
+  }
+ ]
+}

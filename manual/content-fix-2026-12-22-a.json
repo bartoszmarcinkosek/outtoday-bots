@@ -1,0 +1,350 @@
+{
+ "note": "Kontrola 03:07 (22.12.2026): zgłoszenia treści, duplikaty, złe daty, linki, godziny wydarzeń.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "40dbcab0-d807-47a1-9316-07d0265fa8be",
+   "set": {
+    "start_time": "19:30",
+    "description": "Dubai Basketball take on Belgrade club Partizan Mozzart Bet in a home game at Coca-Cola Arena."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6becca5d-3b50-43e8-99bb-c06fd689119f",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c07ff2f5-3896-41f0-89ef-9cdce7e29009",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "Pietro Ceresini"
+  },
+  {
+   "table": "events",
+   "id": "467a0e4e-6157-486b-8435-bad06b4a928b",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Michael Jackson"
+  },
+  {
+   "table": "events",
+   "id": "b60e6200-eb32-43f9-8d30-30a1696115f1",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Adele"
+  },
+  {
+   "table": "events",
+   "id": "5268a135-b1a9-455f-9b28-4e808949cdce",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Rumi"
+  },
+  {
+   "table": "events",
+   "id": "3d3c36fd-796c-44b6-9a67-a052cdda143e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Festival Academy"
+  },
+  {
+   "table": "events",
+   "id": "79ff5e9f-226a-4a72-a698-137ecdd3a0da",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Nitro Circus"
+  },
+  {
+   "table": "events",
+   "id": "84528b0d-c88c-448e-922a-43336521873a",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Eve"
+  },
+  {
+   "table": "events",
+   "id": "97475181-92a9-43f3-b7a7-a0daf17831b1",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Breast of Luck"
+  },
+  {
+   "table": "events",
+   "id": "268c6aff-1121-4cb9-8f41-b817e64557bd",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Mega"
+  },
+  {
+   "table": "events",
+   "id": "857d47a0-b677-4a60-8437-3522895462f9",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Heels"
+  },
+  {
+   "table": "events",
+   "id": "17babe1e-e37c-4838-bd09-4b238d371402",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Siddharta"
+  },
+  {
+   "table": "events",
+   "id": "2c8f3ac2-f915-4989-a5f5-71fd51b4f3f3",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Glamping"
+  },
+  {
+   "table": "events",
+   "id": "ff2b0206-ce36-4198-bb15-3bc5fa40df37",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Kalba"
+  },
+  {
+   "table": "events",
+   "id": "d00cebf7-041a-4ae5-b8db-68f2f9ce18d6",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Club Monkey"
+  },
+  {
+   "table": "events",
+   "id": "01a1359f-d35d-47a7-8bbd-3e1d0fd17be5",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Nation Cup"
+  },
+  {
+   "table": "events",
+   "id": "312ccf44-6a68-4eed-bbed-b2ff28676c10",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Nation Cup"
+  },
+  {
+   "table": "events",
+   "id": "96328c85-4ecc-4891-9d5a-be9d23e6aea9",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Nation Cup"
+  },
+  {
+   "table": "events",
+   "id": "d2503ddd-6c9b-4db8-989d-44b9c4b1506e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Nation Cup"
+  },
+  {
+   "table": "events",
+   "id": "bcb7c2b5-e97f-486c-9625-b87531972475",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Season Cards"
+  },
+  {
+   "table": "events",
+   "id": "12c77bab-c726-4c95-a97f-99f8367328fd",
+   "set": {
+    "price_text": "AED 595 per person; AED 695 with house beverages"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "set": {
+    "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season.html"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff283f48-c0e0-45d7-9d8f-24843ed9ea93",
+   "set": {
+    "start_time": "13:00",
+    "description": "Dubai Basketball host Serbian side Mega Basket in ABA League Round 15, a Sunday afternoon game with family activities and entertainment around the match."
+   }
+  },
+  {
+   "table": "events",
+   "id": "15aa4902-9279-441c-8bd8-4ef50bae8815",
+   "set": {
+    "venue": "Mleiha Glamping",
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "description": "An overnight stay in a furnished tent in the Mleiha desert, with dinner, breakfast and evening stargazing through telescopes. Stays run on Sunday to Thursday nights; bring warm clothes and a power bank, as tents have no electricity."
+   },
+   "expect": "Glamping"
+  },
+  {
+   "table": "events",
+   "id": "3bfbd8e3-5d79-43d2-8ee2-35e83d678303",
+   "set": {
+    "title": "Sharjah Nation Cup Show Jumping (CSIO4*)",
+    "description": "An international Nations Cup show jumping meeting at Sharjah Equestrian & Racing Club, with four-star, one-star, young-horse, junior and young-rider classes held over four days."
+   },
+   "expect": "Nation Cup"
+  },
+  {
+   "table": "events",
+   "id": "b8157439-f47c-497d-b06e-26c382646e2a",
+   "set": {
+    "start_time": "14:00",
+    "description": "The Asian leg of the World Marathon Challenge, seven marathons on seven continents in seven days: a 42.2 km marathon and a 21.1 km half marathon run in laps around Expo City Dubai into the evening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c9f71a3-536f-4235-be8c-309046030bd6",
+   "set": {
+    "description": "The eighth Ras Al Khaimah Triathlon: a bay swim from the hotel beach, a bike leg on traffic-free roads and a run beside the water. Olympic, sprint, super sprint and junior distances suit beginners to advanced athletes, and relay teams are welcome."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bbded16b-a5ac-40cc-a5a5-35810d611240",
+   "set": {
+    "description": "A New Year's Eve party at carine, Emirates Golf Club, themed on the golden age of Hollywood, with French-Mediterranean dining and champagne."
+   }
+  },
+  {
+   "table": "events",
+   "id": "46b04352-3f86-4fdb-928d-1ee94573a50b",
+   "set": {
+    "description": "Half marathon on a fast, flat course on Al Marjan Island, aimed at runners chasing personal bests."
+   }
+  },
+  {
+   "table": "events",
+   "id": "498f2532-67e0-4fba-9414-69d186e9c315",
+   "set": {
+    "description": "Golf tournament played over four days at Yas Links on Yas Island, Abu Dhabi."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9288db4a-b2c6-446d-b19c-cd8dbd21ee92",
+   "set": {
+    "description": "Formula 1 race weekend at Yas Marina Circuit on Yas Island, with a Sprint race added to the programme."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b2f0745b-220d-433e-9634-9e2efcc7c886",
+   "set": {
+    "description": "The 14th edition of the Fujairah Open International Taekwondo Championship, rated G2 by World Taekwondo, brings competitors from around the world to Fujairah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce26fb89-b144-4fe0-98a2-e9d782945103",
+   "set": {
+    "description": "The 2027 edition of the ADNOC Abu Dhabi Marathon, the capital's full 42.2 km road race."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8d7582a-43ac-4ff7-bbd7-84d209dd2ae7",
+   "set": {
+    "description": "Open-air New Year's Eve gala dinner on the resort lawn in Al Aqah, Fujairah."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48d2c9c0-f305-43e7-9dd9-bb5654598880",
+   "set": {
+    "description": "A string quartet plays songs by Ed Sheeran and Coldplay by candlelight at Madinat Jumeirah. The concert lasts about an hour."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "AED 52.50"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dece496a-8a7c-4ec6-a450-c622edd1743c",
+   "set": {
+    "price_text": "Selected cocktails, beers, wines, and spirits from AED 27",
+    "details": "Daily happy hour with selected drinks from AED 27 in the afternoon and early evening."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7f4776e5-15fe-4168-93c9-937360faca0f",
+   "set": {
+    "price_text": "AED 99 per person"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ac2649ae-50ae-45a7-b90d-268198854411",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Stay Longer"
+  },
+  {
+   "table": "deals",
+   "id": "01c5a3cf-4b95-435c-b9e4-1001ab72dd50",
+   "set": {
+    "official_url": "https://www.zumarestaurant.com/en/dubai/whats-on"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "ff196d76-9587-4815-9a77-74ccf7e0bce1",
+  "59b0e89e-b4bc-4d64-9fa3-f3043f66a2dc"
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "01c5a3cf-4b95-435c-b9e4-1001ab72dd50",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "dece496a-8a7c-4ec6-a450-c622edd1743c",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "7f4776e5-15fe-4168-93c9-937360faca0f",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "6a0eb9f0-8963-4ecb-965a-98b3ba452865",
+   "date": "2026-12-22"
+  }
+ ]
+}

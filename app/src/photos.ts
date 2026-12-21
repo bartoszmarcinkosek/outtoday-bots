@@ -1798,6 +1798,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0d51489c-d878-4df6-aefd-a28eb5daea24', ['sports_bar-60']],  // Boxing Day Brunch – The Yard Sports Bar (Topgolf Dubai): brunch w barze sportowym; karta była bez zdjęcia (kontrola 22.12)
   ['36a60335-df30-4539-9ee4-b99f127e655c', ['market-2']],  // Shams Creative Fest (Sharjah Media City) – targ małych firm z warsztatami; dostawał scenę EDM z fajerwerkami (tester A 22.12)
   ['1679043c-4f47-4a3e-b1a5-81b0a098039e', ['lm_p_la_perle-31']],  // La Perle New Year's Day 2027 Show – pokaz La Perle; dostawał koncert w hali z laserami (tester A 22.12)
   ['aa29ab9f-0f51-4ae7-8e70-aa1ffe7e38c4', ['cinema_indoor-2']],  // Dinner in America (pokaz filmu w Cinema Akil) – dostawał galerię z obrazami (tester A 22.12)

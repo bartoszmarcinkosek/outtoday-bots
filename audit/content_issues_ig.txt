@@ -369,5 +369,5 @@
 2026-12-18 | event | 0358e0f6-6728-4d81-a85d-ddd2833d4703 | Orthodox Christmas Day Brunch at Rixos Al Mairid | src:date | post @rixosalmairid podaje datę 2026-12-25, karta 2027-01-07 [https://www.instagram.com/reel/DhFUz6so1pt/] | false
 2026-12-19 | event | 64438162-1ec9-4ff9-b20e-a5be911a35bc | Winter Wonderblue | src:date | post @bluewatersdubai podaje datę 2026-12-25, karta 2026-12-12 [https://www.instagram.com/reel/DhFqDbJByx1/] | false
 2026-12-20 | event | 91d91833-dd20-4695-9116-be8985890187 | A Board Game Adventure Winter Camp | src:date | post @louvreabudhabi podaje datę 2026-12-21, karta 2026-12-14 [https://www.instagram.com/reel/DhH48MuqQ69/] | fixed
-2026-12-21 | event | b34c51a5-7a13-430e-9742-1655ff835ebb | Nitro Circus | src:date | post @liwafest podaje datę 2026-12-26, karta 2026-12-19 [https://www.instagram.com/reel/DhMA3PJTrDc/] | open
-2026-12-22 | event | 303a7418-8ea3-47bf-af64-ee4ff14d0ee8 | Sur La Croisette: New Year's Eve with Roger Sanchez at Bâoli | src:time | post @baoli.dubai podaje godzinę 22:00, karta 20:00 [https://www.instagram.com/reel/DhM-Cf5gk_j/] | open
+2026-12-21 | event | b34c51a5-7a13-430e-9742-1655ff835ebb | Nitro Circus | src:date | post @liwafest podaje datę 2026-12-26, karta 2026-12-19 [https://www.instagram.com/reel/DhMA3PJTrDc/] | false
+2026-12-22 | event | 303a7418-8ea3-47bf-af64-ee4ff14d0ee8 | Sur La Croisette: New Year's Eve with Roger Sanchez at Bâoli | src:time | post @baoli.dubai podaje godzinę 22:00, karta 20:00 [https://www.instagram.com/reel/DhM-Cf5gk_j/] | false
