@@ -1,0 +1,54 @@
+{
+ "note": "21.12.2026 – cotygodniowy przegląd małych emiratów. Festiwal wielbłądów w Al Sawan: Al Bayan 14.12.2026 (tylko prasa arabska; organizator: UAE Camel Racing Federation; bez linku). RAK Night Market 29–31.01: ostatni weekend drugiej fazy (Gulf News 18.11.2026: 8–31 stycznia 2027, pt–nd) – jak pozostałe weekendy. Fujairah World Cup 2027: strona FIE (fie.org/tournaments/2027/136) – 7–10.01.2027, miejsce niepodane. Vida UAQ: lista ofert hotelu (vidahotels.com) podaje 24–25.12.2026, bez godzin i cen. Duplikaty sprawdzone (diag_small_all + diag_kw 21.12). Nie dodane: Jewels of Emirates Al Ain (już odrzucone w bazie), Khorfakkan Marine Festival i fajerwerki Szardży (już są).",
+ "events": [
+  {
+   "title": "Mohamed bin Zayed Camel Racing and Camel Beauty Festival",
+   "category": "sport",
+   "start_date": "2026-12-23",
+   "end_date": "2026-12-30",
+   "venue": "Al Sawan Camel Racetrack",
+   "city": "Ras Al Khaimah",
+   "description": "Eight days of camel racing and camel beauty (mazayna) contests at the Al Sawan track, organised by the UAE Camel Racing Federation: 198 races, 24 beauty rounds, milking contests and heritage races, with the open-category finals on the last day. Daily times have not been published.",
+   "status": "approved",
+   "source_name": "albayan.ae (14.12.2026)"
+  },
+  {
+   "title": "RAK Night Market (29–31 Jan)",
+   "category": "festivals",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "start_time": "16:00",
+   "venue": "Outdoor area, RAK Exhibition Center",
+   "city": "Ras Al Khaimah",
+   "description": "Final weekend of the evening market at the RAK Exhibition Center, with around 100 stalls from small local businesses, home producers and young entrepreneurs, plus food, family entertainment and competitions. The second phase runs Friday to Sunday, 8–31 January.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "Ras Al Khaimah Chamber of Commerce (Gulf News, 2nd edition dates)"
+  },
+  {
+   "title": "Fujairah World Cup 2027 – Junior Foil Fencing",
+   "category": "sport",
+   "start_date": "2027-01-07",
+   "end_date": "2027-01-10",
+   "venue": "Fujairah",
+   "city": "Fujairah",
+   "description": "A junior foil World Cup of the International Fencing Federation hosted in Fujairah: men's individual on 8 January, women's individual on 9 January and both team events on 10 January. The venue and spectator details have not been published on the federation's page.",
+   "status": "approved",
+   "source_name": "fie.org (International Fencing Federation)",
+   "official_url": "https://fie.org/tournaments/2027/136"
+  },
+  {
+   "title": "A Magical Christmas at Vida Umm Al Quwain",
+   "category": "food",
+   "start_date": "2026-12-24",
+   "end_date": "2026-12-25",
+   "venue": "Vida Beach Resort Umm Al Quwain",
+   "city": "Umm Al Quwain",
+   "description": "The beach resort's Christmas Eve and Christmas Day festive dining on 24 and 25 December. Times and prices are on the hotel's offer page; booking is needed.",
+   "is_free": false,
+   "status": "approved",
+   "source_name": "vidahotels.com",
+   "official_url": "https://www.vidahotels.com/en/offers/a-magical-christmas-at-vida-uaq/"
+  }
+ ]
+}

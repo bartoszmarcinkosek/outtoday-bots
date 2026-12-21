@@ -4346,6 +4346,34 @@
   {
    "username": "cobaabudhabi",
    "city": "Abu Dhabi"
+  },
+  {
+   "username": "dusitajman",
+   "city": "Ajman",
+   "venue": "Dusit Ajman Resort & Villas"
+  },
+  {
+   "username": "ramadaajman",
+   "city": "Ajman",
+   "venue": "Ramada Hotel & Suites by Wyndham Ajman"
+  },
+  {
+   "username": "masaficlub",
+   "city": "Fujairah",
+   "venue": "Masafi Cultural & Sports Club"
+  },
+  {
+   "username": "jhscae",
+   "city": "Ras Al Khaimah",
+   "venue": "Al Jazeera Al Hamra Cultural & Sports Club"
+  },
+  {
+   "username": "alainclubsg",
+   "city": "Al Ain"
+  },
+  {
+   "username": "uaqded",
+   "city": "Umm Al Quwain"
   }
  ]
 }
