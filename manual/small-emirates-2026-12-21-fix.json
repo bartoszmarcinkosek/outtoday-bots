@@ -1,0 +1,6 @@
+{
+ "note": "21.12: QA|FAIL – RAK Night Market (29–31 Jan) to czwarta osobna karta tego samego cyklu (są już 8–10, 15–17, 22–24 stycznia; zasada: najwyżej 3 najbliższe terminy cyklu). Zdejmuję nową kartę; termin 29–31.01 dodać, gdy minie pierwszy weekend.",
+ "reject_event_ids": [
+  "dc4f50c2-a2f6-4bed-8dda-690cf95cd3d4"
+ ]
+}
