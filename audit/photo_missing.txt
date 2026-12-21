@@ -1,3 +1,2 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-22 03:47 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-22 03:54 Dubaj – nadpisywane po każdym przebiegu
 PA|event|d3266102-fdd5-436b-aded-39a210ffa715|Dubai|sport|-|Ice Bath Sessions at Embody Fitness|ICD Brookfield Place
-PA|deal|0d51489c-d878-4df6-aefd-a28eb5daea24|Dubai|brunch|-|Boxing Day Brunch|The Yard Sports Bar (Topgolf Dubai)
