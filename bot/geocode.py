@@ -113,7 +113,7 @@ def lookup_places(venue: str, city: str, cache: dict) -> list | None:
     Przyjmujemy tylko, gdy WSZYSTKIE znaczące słowa nazwy (pierwsza część przed przecinkiem) są w nazwie z Google."""
     global _g_used
     k = f"p:{venue}|{city}"
-    if k in cache:
+    if k in cache and not (RETRY and cache[k] == []):
         return cache[k]
     if not GKEY or _g_used >= G_MAX:
         return None
@@ -141,7 +141,10 @@ def lookup_places(venue: str, city: str, cache: dict) -> list | None:
 _BL = os.path.join(os.path.dirname(__file__), "..", "sources", "pin_blocked.json")
 BLOCKED = json.load(open(_BL, encoding="utf-8")) if os.path.exists(_BL) else {}
 GKEY = os.environ.get("GOOGLE_GEOCODE_KEY", "").strip()
-G_MAX = int(os.environ.get("G_MAX", "1500"))  # bezpiecznik: darmowe 10 000 zapytań miesięcznie
+G_MAX = int(os.environ.get("G_MAX", "1500"))
+# 21.12.2026 (Bartosz: „pinezki szybciej”): RETRY_MISS=1 – ponów w Google wpisy, które kiedyś dały „brak” (zapisany pusty wynik
+# blokował ponowne pytanie na zawsze; Google z czasem dodaje nowe lokale). Raz w tygodniu (niedziela) + ręcznie.
+RETRY = os.environ.get("RETRY_MISS", "") == "1"  # bezpiecznik: darmowe 10 000 zapytań miesięcznie
 _g_used = 0
 COARSE = {"locality", "political", "country", "administrative_area_level_1", "administrative_area_level_2", "colloquial_area"}
 
@@ -150,7 +153,7 @@ def lookup_google(q: str, cache: dict) -> list | None:
     """Zapas dla miejsc, których OpenStreetMap nie zna (hotelowe restauracje, bary). Tylko trafienia w konkretne miejsce."""
     global _g_used
     k = "g:" + q
-    if k in cache:
+    if k in cache and not (RETRY and cache[k] == []):
         return cache[k]
     if not GKEY or _g_used >= G_MAX:
         return None
