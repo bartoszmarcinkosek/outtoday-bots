@@ -1,0 +1,9 @@
+{
+  "note": "Kontrola 11:07 (21.12.2026): godzina ze strony biletów (Afro Bros), notatki robocze usunięte z opisów 3 kart dodanych rano z pliku manual.",
+  "fix_ids": [
+    {"table": "events", "id": "56db7e4f-a840-43ee-b33f-dcdbcf805913", "set": {"start_time": "22:00", "end_time": "04:00", "venue": "Cavo", "description": "Afro house duo Afro Bros headline Cavo's Global Groove night with MC Mars, supported by DJ sets from Taina, Qtee Rue and Hellfox. One house drink is included; a door policy and party-wear dress code apply."}},
+    {"table": "events", "id": "5810a381-2161-4d35-bba8-93cb2c4c768e", "set": {"description": "Festive dining at the beach resort in Umm Al Quwain on Christmas Eve and Christmas Day. Booking is needed."}},
+    {"table": "events", "id": "2623c687-37b8-4657-854f-638db12a7fd9", "set": {"description": "A junior foil World Cup of the International Fencing Federation hosted in Fujairah, with men's and women's individual competitions followed by both team events on the final day."}},
+    {"table": "events", "id": "50e27972-970f-484a-b365-2f113e514ed1", "set": {"description": "Eight days of camel racing and camel beauty (mazayna) contests at the Al Sawan track, organised by the UAE Camel Racing Federation: 198 races, 24 beauty rounds, milking contests and heritage races, with the open-category finals on the last day."}}
+  ]
+}

@@ -45,7 +45,12 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks
             r"|\btickets? (is|are) (sold|available|on sale) (on|at|via|through) (the|its|their) (venue|organi[sz]er|cinema|theatre|theater|club|restaurant|hotel)?['’]?s? ?(own |official )?(web)?site\b"
             r"|\bannounced in an? ['‘’\"“]?save the date['’\"”]? (post|reel|story)\b"
             r"|\bno (further|other|more) (details|information)\b[^.]*\b(given|stated|provided|shared|available)\b"
-            r"|\bearly[- ]bird (discount|offer|price|pricing|rate|tickets?|deal|savings?)\b")
+            r"|\bearly[- ]bird (discount|offer|price|pricing|rate|tickets?|deal|savings?)\b"
+            # 21.12.2026 11:07 (część I): notatki w kartach z pliku manual (zadanie „małe emiraty”, 3 z 4 kart): „Daily times have not been
+            # published.”, „The venue and spectator details have not been published on the federation's page.”, „Times and prices are on the
+            # hotel's offer page; booking is needed.” – brak danych to nie opis, a godziny i ceny są w polach karty
+            r"|\b(has|have) (not|yet to) (yet )?be(en)? (published|announced|released|confirmed|shared|disclosed)\b"
+            r"|\b(times?|timings?|prices?|pricing|details|menus?|schedules?)( and (times?|timings?|prices?|pricing|details|menus?|schedules?))? (is|are) on the [^.;]{0,40}\b(page|website|site)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 

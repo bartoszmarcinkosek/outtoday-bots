@@ -138,3 +138,5 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 21.12.2026;zła pinezka po przeprowadzce lokalu;geokoder;f3a62b3f;pinezka usunięta;wpis w sources/pin_blocked.json
 21.12.2026;zła cena i godzina (dwa dni z różnymi godzinami);Platinumlist Abu Dhabi;153e7cc1;godzina, cena i miejsce wg strony biletów;brak – pojedynczy przypadek
 21.12.2026;seria w wybrane dni tygodnia zapisana jako ciągły okres;Instagram (@bararioutletmall), slc.ae;a48b1075, c099b6e7;dni tygodnia i godziny wpisane;brak – wykrywa nocne QF|WEEKLY
+21.12.2026;opis-notatka (brak danych / odesłanie do strony);plik manual zadania „małe emiraty” (albayan.ae, fie.org, vidahotels.com);50e27972, 2623c687, 5810a381;zdania-notatki usunięte z opisów;card_rules NOTE_PAT: „…have not been published / has yet to be announced”, „Times and prices are on the … page” (bramka + co noc cała baza)
+21.12.2026;brak godziny i miejsca przy koncercie ze strony biletów;Platinumlist Dubai;56db7e4f;godzina 22:00–04:00, miejsce Cavo i opis wg strony biletów;brak – pojedynczy przypadek

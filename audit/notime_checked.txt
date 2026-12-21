@@ -1899,3 +1899,9 @@
 2026-12-21 | 7b47256a-798b-4c61-b9c8-d158176abd28 | not stated
 2026-12-21 | 7383f66e-1b13-496f-9ad0-f546a9208dfc | not stated
 2026-12-21 | a48b1075-cdf3-4e3f-8f98-f980e4c13558 | set (post konta: 6 PM – 9 PM)
+2026-12-21 | 56db7e4f-a840-43ee-b33f-dcdbcf805913 | set (strona biletów: Start 22:00)
+2026-12-21 | 2623c687-37b8-4657-854f-638db12a7fd9 | not stated
+2026-12-21 | 5810a381-2161-4d35-bba8-93cb2c4c768e | unreadable (403; dwa różne dni)
+2026-12-21 | fbac2ef7-3c7e-49f7-b9bf-730ca1eb2b00 | not stated
+2026-12-21 | 5e020e88-0ed4-4b42-a3d1-1b5453e9c8ba | not stated
+2026-12-21 | 69efd48d-1b4a-4f9c-8dc4-d9f7d5d81169 | not stated
