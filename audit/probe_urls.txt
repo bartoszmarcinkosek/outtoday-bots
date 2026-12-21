@@ -1,8 +1,4 @@
-Abu Dhabi | shamrock | https://www.marriott.com/en-us/hotels/auhdm-le-royal-meridien-abu-dhabi/dining/
-Abu Dhabi | flipped | https://flippedpark.com/flipped-abu-dhabi/
-Dubai | horror | https://horrorrooms.ae/contact
-Abu Dhabi | bounce | https://bounce.ae/locations/khalifa-city-abu-dhabi/
-Abu Dhabi | zscbowl | https://www.zsc.ae/en/venues/khalifa-international-bowling-centre/
-Ras Al Khaimah | basilico | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/diningout/basilico
-Ras Al Khaimah | covefestive | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/festive
-Ajman | aquario | https://www.alzorahbeachresort.com/festive
+Dubai | roseandcrown | https://roseandcrowndubai.com/
+Dubai | wtaste | https://www.marriott.com/en-us/hotels/dxbtp-w-dubai-the-palm/experiences/taste-of-w/
+Dubai | zuma | https://www.zumarestaurant.com/en/dubai
+Dubai | zumaevents | https://www.zumarestaurant.com/en/dubai/whats-on

@@ -1,2 +1,3 @@
-darts | https://dubai.platinumlist.net/event-tickets/110281/world-series-of-darts-dubai-darts-masters
-jbh | https://dubai.platinumlist.net/event-tickets/108444/new-years-eve-gala-dinner-at-jumeirah-beach-hotel
+fair1 | https://www.fairmont.com/ajman/festive-season
+fair2 | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season.html
+fair3 | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season/new-year-at-salt-and-sea.html
