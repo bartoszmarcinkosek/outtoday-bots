@@ -2843,6 +2843,8 @@ const CITY_TILE: Record<string, Record<string, string>> = {
     parks: 'lm_miracle_garden-2', kids: 'lm_p_dubai_safari-2', active: 'lm_p_skydive-3', markets: 'lm_p_gold_souk-30', daytrips: 'lm_p_hatta-1' },
   'Abu Dhabi': { top: 'lm_grand_mosque-14', attractions: 'lm_p_ferrari_world_abu_dhabi-1', beaches: 'lm_corniche-30', museums: 'lm_louvre-8',
     parks: 'lm_p_khalifa_park-2', kids: 'lm_p_seaworld_yas_island-2', markets: 'lm_p_mina_market-2', daytrips: 'lm_p_al_wathba_fossil_dunes-1' },
+  // 21.12 (Bartosz 19.12: „Parks” w RAK = nabrzeże z ulicą i samochodami; Day Trips = czerwona pinezka z napisem) – przegląd kafelków wszystkich miast
+  'Ras Al Khaimah': { parks: 'parks-62', daytrips: 'lm_jebel_jais-3' },
 };
 // 7.12: kafelki w Deals – zdjęcia bez ludzi i bez panoramy konkretnego miasta (pasują do każdego emiratu)
 // 14.12: stałe zdjęcia kafelków (wcześniej brunch brał zdjęcie karty – wieżowce)
