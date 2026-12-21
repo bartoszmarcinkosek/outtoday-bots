@@ -37,6 +37,10 @@ export function AboutSheet(props: { visible: boolean; onClose: () => void; onSug
         your phone.
       </Text>
       <Text style={styles.note}>
+        {/* 21.12.2026 Bartosz: informacja o linkach partnerskich (Platinumlist) */}
+        Some links (e.g. to Platinumlist) may be affiliate links – we may earn a small commission at no extra cost to you.
+      </Text>
+      <Text style={styles.note}>
         Map locations: © OpenStreetMap contributors (openstreetmap.org/copyright), geocoding by Nominatim.
       </Text>
       <Text style={styles.note}>Version {VERSION} · {REPORT_EMAIL}</Text>
