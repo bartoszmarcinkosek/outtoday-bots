@@ -23,6 +23,8 @@ def parse_price(text):  # jak parsePrice w logic.ts
 PAID = re.compile(r"(?<!vendor )(?<!stall )(?<!table )\b(tickets? (from|start|cost|priced)|entry (fee|costs?)|admission (fee|costs?|is aed)|from aed\s*[1-9]|aed\s*[1-9]\d* (per|pp|/)|court fee|class fee|per person|per child)\b", re.I)
 ADULT = re.compile(r"\b(18\+|21\+|adults? only|over 18|over 21|ladies'? night|happy hour|pub crawl|nightclub|wine (tasting|pairing)|beer|cocktail|bar crawl|casino|burlesque)\b", re.I)
 KIDS = re.compile(r"\b(kids?|children|child|toddlers?|famil(y|ies)|junior|teens?|little ones)\b", re.I)
+# zawody dla juniorów (np. szermierka) to nie atrakcja dla dzieci
+SPORT_COMP = re.compile(r"\b(world cup|championships?|tournament|grand prix|cadet)\b", re.I)
 MEN = re.compile(r"\b(men only|gentlemen only|for men)\b", re.I)
 
 out, n = [], {}
@@ -54,7 +56,7 @@ for e in ev:
         flag("free", "events", e, "cena 'Free', ale nie w filtrze Free", e["title"], e.get("price_text"))
     if e.get("kid_friendly") and ADULT.search(txt):
         flag("kids", "events", e, f"w filtrze Kids, a tekst: '{ADULT.search(txt).group(0)}'", e["title"])
-    elif not e.get("kid_friendly") and (e.get("category") == "family" or KIDS.search(e["title"])) and not ADULT.search(txt):
+    elif not e.get("kid_friendly") and (e.get("category") == "family" or (KIDS.search(e["title"]) and not SPORT_COMP.search(e["title"]))) and not ADULT.search(txt):
         flag("kids", "events", e, "rodzinne/dla dzieci, a poza filtrem Kids", e["title"])
     lad = bool(e.get("ladies_only")) or bool(LADIES_RE.search(txt))
     if lad and MEN.search(txt):
@@ -66,7 +68,7 @@ for p in pl:
     indoor = p.get("is_indoor") if p.get("is_indoor") is not None else (False if cat in ("beaches", "parks", "daytrips") else True if cat in ("museums", "markets", "studios") else None)
     if p.get("is_indoor") is None and indoor is True and cat in ("beaches", "parks", "daytrips"):
         flag("indoor", "places", p, f"Indoor, a kategoria {cat}", p["name"])
-    if indoor is True and re.search(r"\b(beach|outdoor|open[- ]air|desert|dunes?|wadi|hike|trail|safari)\b", p["name"], re.I):
+    if indoor is True and re.search(r"\b(beach|outdoor|open[- ]air|desert|dunes?|wadi|hike|trail|safari)\b", p["name"], re.I) and not re.search(r"\b(learning centre|learning center|museum|gallery|centre|center)\b", p["name"], re.I):
         flag("indoor", "places", p, "Indoor, a nazwa wskazuje na zewnątrz", p["name"])
     free = bool(p.get("is_free")) or parse_price(p.get("price_text")) == 0
     # "Free; women's beach AED 25" = darmowy wstęp, płatna tylko część -> nie alarmuj
