@@ -1,6 +1,7 @@
 import { Ionicons } from '@expo/vector-icons';
 import * as Calendar from 'expo-calendar/legacy';
 import React, { useEffect, useRef, useState } from 'react';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import { Image, Linking, PanResponder, Platform, Pressable, Share, StyleSheet, Text, View } from 'react-native';
 import { sendSuggestion } from './api';
 import { fmtDate, fmtPick } from './dates';
@@ -261,6 +262,9 @@ function linkIcon(url: string): any {
   return SOCIAL.find(([re]) => re.test(url))?.[2] ?? 'open-outline';
 }
 
+const NUDGE_KEY = 'outtoday.shareNudge.count';
+const NUDGE_MAX = 5;
+
 export function DetailSheet(props: { item: Item | null; photo?: number | null; fav: boolean; onFav: () => void; onClose: () => void; nearby?: Item[]; onPick?: (i: Item) => void; pickedDate?: string | null }) {
   const [reporting, setReporting] = useState<'closed' | 'open' | 'sending' | 'sent'>('closed');
   const [reportFor, setReportFor] = useState<string | null>(null);
@@ -269,6 +273,8 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   useEffect(() => setPhotoFailed(false), [props.photo]);
   const [shareOpenKey, setShareOpenKey] = useState<string | null>(null);
   const [shareBusy, setShareBusy] = useState<ShareTarget | null>(null);
+  // 21.12.2026 (Bartosz): po zapisaniu do ulubionych delikatna zachęta „Going with friends? Share it” – najwyżej 5 razy w ogóle
+  const [nudgeKey, setNudgeKey] = useState<string | null>(null);
   const cardRef = useRef<any>(null);
   const readyResolve = useRef<() => void>(() => undefined);
   const cardReady = useRef<Promise<void>>(Promise.resolve());
@@ -370,7 +376,16 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         <Text style={styles.note}>Last day: {fmtDate(item.event.end_date)}</Text>
       )}
       <View style={styles.actions}>
-        <Action icon={props.fav ? 'heart' : 'heart-outline'} label={props.fav ? 'Saved' : 'Save'} onPress={props.onFav} />
+        <Action icon={props.fav ? 'heart' : 'heart-outline'} label={props.fav ? 'Saved' : 'Save'} onPress={() => {
+          const saving = !props.fav;
+          props.onFav();
+          if (saving) {
+            AsyncStorage.getItem(NUDGE_KEY).then((v) => {
+              const n = Number(v ?? '0');
+              if (n < NUDGE_MAX) { setNudgeKey(item.key); AsyncStorage.setItem(NUDGE_KEY, String(n + 1)).catch(() => undefined); count('share', 'nudge_shown'); }
+            }).catch(() => undefined);
+          } else if (nudgeKey === item.key) setNudgeKey(null);
+        }} />
         <Action icon="share-outline" label="Share" onPress={share} />
         <Action icon="map-outline" label="Google Maps" onPress={() => { count('map', `gmaps:${item.kind}`, item.city); open(maps.google); }} />
         <Action icon="navigate-outline" label="Waze" onPress={() => { count('map', `waze:${item.kind}`, item.city); open(maps.waze); }} />
@@ -378,6 +393,13 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         {!!digits && <Action icon="call-outline" label="Call" onPress={() => { count('map', `call:${item.kind}`, item.city); open(`tel:${digits}`); }} />}
         {!!digits && <Action icon="logo-whatsapp" label="WhatsApp" onPress={() => open(`https://wa.me/${digits.replace('+', '')}`)} />}
       </View>
+      {nudgeKey === item.key && props.fav && (
+        <Pressable onPress={() => { setNudgeKey(null); count('share', 'nudge_tap'); share(); }} style={styles.nudge} accessibilityRole="button">
+          <Ionicons name="people-outline" size={18} color={colors.text} />
+          <Text style={styles.nudgeText}>Saved! Going with friends? <Text style={styles.nudgeLink}>Share it</Text></Text>
+          <Pressable onPress={() => setNudgeKey(null)} hitSlop={10} accessibilityLabel="Close"><Ionicons name="close" size={16} color={colors.muted} /></Pressable>
+        </Pressable>
+      )}
       <ShareChoices visible={shareOpenKey === item.key} onClose={() => setShareOpenKey(null)} onPick={pickShare} busy={shareBusy} canImage={canImage} />
       {canImage && (
         <View style={{ position: 'absolute', left: -10000, top: 0 }} pointerEvents="none">
@@ -473,6 +495,9 @@ const styles = StyleSheet.create({
   },
   actionText: { color: colors.text, fontSize: 14, marginLeft: 7 },
   note: { color: colors.muted, fontSize: 12, marginTop: 12, lineHeight: 17 },
+  nudge: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 10, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 12, backgroundColor: colors.chip },
+  nudgeText: { flex: 1, color: colors.text, fontSize: 14 },
+  nudgeLink: { color: colors.primary, fontWeight: '700' },
   nearRow: { flexDirection: 'row', alignItems: 'center', paddingVertical: 10, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.muted },
   nearTitle: { color: colors.text, fontSize: 15, fontWeight: '600' },
   nearSub: { color: colors.muted, fontSize: 13, marginTop: 2 },
