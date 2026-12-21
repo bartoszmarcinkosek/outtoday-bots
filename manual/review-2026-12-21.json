@@ -1,0 +1,57 @@
+{
+ "note": "21.12 przegląd dzienny: samozatwierdzone – zdjęte: kolacja L'Abysse z konta programu lojalnościowego @viyarewards (post ogólny, bez potwierdzenia u lokalu), kampania 'Wishlist' Global Village (promocja, nie wydarzenie), pakiet biletów Dubai Basketball Festive Bundle (produkt), oferta talerza śniadaniowego Three Bites Later (zwykła pozycja z menu); Big Fat Quiz – kategoria community; opis Hamleys bez notatki; miejsce adopcji psów (Petshop Megastore, DIP) i Xposure (Aljada). Odczyt wczorajszych poprawek: Trellis Community Run (May) – godzina 16:30 wg PremierOnline (04:30 pm) wpisana ponownie; godziny e24df8df zmienione świadomie przez kontrolę treści 21.12. Spójność: ujednolicona pisownia Goose Island Tap House, Five Luxe JBR i Telal Resort, Al Ain.",
+ "reject_event_ids": [
+  "91fbb0f8-2cc3-4e02-9a77-d7b8090a790d",
+  "4cc5dd21-2364-466d-a154-8a2de94eb2b8",
+  "26682a7f-b9ac-46f5-8ec1-a34533c1eef1"
+ ],
+ "reject_deal_ids": [
+  "9b8ac2a9-3d8a-4530-832e-50080dcd6e33"
+ ],
+ "update_event_ids": [
+  {
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "id": "69efd48d-1b4a-4f9c-8dc4-d9f7d5d81169",
+   "set": {
+    "category": "community"
+   }
+  },
+  {
+   "id": "1fb8264f-4b5b-40bc-ba3b-643c042f2b8b",
+   "set": {
+    "description": "Festive characters from Hamleys visit Dubai Aquarium & Underwater Zoo in The Dubai Mall on 24 and 25 December for meet-and-greets with visitors."
+   }
+  },
+  {
+   "id": "b209a4d2-2f2f-4fef-bbd5-cb5129418c8e",
+   "set": {
+    "venue": "The Petshop Megastore, DIP"
+   }
+  },
+  {
+   "id": "e1c3d6ae-56a5-4e62-80cd-ae8468d8b0dd",
+   "set": {
+    "venue": "Aljada"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "047833ed-9521-44d9-8d9e-31cc5c45a4f6",
+   "set": {
+    "venue": "Goose Island Tap House, Five Luxe JBR"
+   }
+  },
+  {
+   "id": "9e127025-aa10-4306-a49f-d719ed994dd9",
+   "set": {
+    "venue": "Telal Resort, Al Ain"
+   }
+  }
+ ]
+}
