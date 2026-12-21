@@ -1,0 +1,15 @@
+{
+ "note": "21.12 popr.: Liwa wrocila do pending przez falszywy duplikat (Freestyle Car Show to inny punkt programu) -> approve; Run for Your Life price_min_aed null",
+ "update_event_ids": [
+  {
+   "id": "9785246b-cdc6-41c1-a2fe-e321236d199d",
+   "set": {
+    "price_min_aed": null,
+    "is_free": false
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "429835e8-769c-40ef-b371-1cd26f263d1c"
+ ]
+}

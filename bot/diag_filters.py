@@ -56,7 +56,7 @@ for e in ev:
         flag("free", "events", e, "cena 'Free', ale nie w filtrze Free", e["title"], e.get("price_text"))
     if e.get("kid_friendly") and ADULT.search(txt):
         flag("kids", "events", e, f"w filtrze Kids, a tekst: '{ADULT.search(txt).group(0)}'", e["title"])
-    elif not e.get("kid_friendly") and (e.get("category") == "family" or (KIDS.search(e["title"]) and not SPORT_COMP.search(e["title"]))) and not ADULT.search(txt):
+    elif not e.get("kid_friendly") and (e.get("category") == "family" or (KIDS.search(e["title"]) and not SPORT_COMP.search(e["title"]) and e.get("category") not in ("music", "nightlife"))) and not ADULT.search(txt):
         flag("kids", "events", e, "rodzinne/dla dzieci, a poza filtrem Kids", e["title"])
     lad = bool(e.get("ladies_only")) or bool(LADIES_RE.search(txt))
     if lad and MEN.search(txt):
