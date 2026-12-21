@@ -4,3 +4,4 @@
 2026-12-18 | sprawdzone 50 | bez błędu 46 | z błędem 0 | niepewne 4 | bez godziny 4 | bez pinezki 2
 2026-12-19 | sprawdzone 50 | bez błędu 45 | z błędem 0 | niepewne 5 | bez godziny 7 | bez pinezki 4
 2026-12-20 | sprawdzone 50 | bez błędu 42 | z błędem 0 | niepewne 8 | bez godziny 7 | bez pinezki 3
+2026-12-21 | sprawdzone 50 | bez błędu 45 | z błędem 1 | niepewne 4 | bez godziny 6 | bez pinezki 2
