@@ -369,4 +369,6 @@ export const PHOTO_OFF = new Set<string>([
   '00dfd339-5ae2-4bdd-98f9-5b0d67dea87f', // Al Fahidi Young Architects Winter Camp – AI 2026-12-21: Soft-play hall shown for a historical neighbourhood architecture camp; wrong kind of place. (było kids-1)
   'b9789eb8-6769-419e-b69c-2544a29b0c51', // Cant' Pay? Won't Pay! at The Junction in Dubai – AI 2026-12-21: A art gallery visit, not a theatre play at The Junction. (było culture-1)
   '2623c687-37b8-4657-854f-638db12a7fd9', // Fujairah World Cup 2027 – Junior Foil Fencing – AI 2026-12-21: Football stadium shown for a junior foil fencing event, which needs a fencing hall. (było sport-1)
+  'aa29ab9f-0f51-4ae7-8e70-aa1ffe7e38c4', // Dinner in America – AI 2026-12-21: Shows a restaurant meal, but the event is a film screening at a cinema. (było dinner-4)
+  'c8a6c320-eba5-4aa9-8086-11f1328ccc09', // Home Alone 2 Outdoor Screening – AI 2026-12-21: Beach setting for a mall venue in Dubai Festival City, which is not beachfront. (było cinema-1)
 ]);
