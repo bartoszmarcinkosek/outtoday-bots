@@ -1,4 +1,2 @@
-Dubai | roseandcrown | https://roseandcrowndubai.com/
-Dubai | wtaste | https://www.marriott.com/en-us/hotels/dxbtp-w-dubai-the-palm/experiences/taste-of-w/
-Dubai | zuma | https://www.zumarestaurant.com/en/dubai
-Dubai | zumaevents | https://www.zumarestaurant.com/en/dubai/whats-on
+Dubai | wdining | https://www.marriott.com/en-gb/hotels/dxbtp-w-dubai-the-palm/dining/
+Ajman | fairfest | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season.html
