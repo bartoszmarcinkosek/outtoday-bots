@@ -330,3 +330,7 @@
 2026-12-22 | 5810a381-2161-4d35-bba8-93cb2c4c768e | unreadable (finder page)
 2026-12-22 | 56db7e4f-a840-43ee-b33f-dcdbcf805913 | foreign currency (finder)
 2026-12-22 | 2623c687-37b8-4657-854f-638db12a7fd9 | not stated (finder)
+2026-12-23 | f74db1d8-68ac-479d-a9ba-9650ff2c4bef | not stated (finder)
+2026-12-23 | f06778f3-5905-4daf-95bb-68158636a2dc | not stated (finder)
+2026-12-23 | af3eb621-8607-4ef1-ad8a-7da1c5849b03 | set (finder)
+2026-12-23 | 19eb6d49-649c-42f5-a7d2-714268a3b1b3 | not stated (finder)
