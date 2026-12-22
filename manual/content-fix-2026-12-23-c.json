@@ -1,0 +1,1 @@
+{"note":"Kontrola 03:07 (23.12.2026): Wadi Al Hayl leży w Fudżajrze – bramka wpisała miasto grupy Meetup (Dubaj); reguła poprawiona tego samego dnia.","fix_ids":[{"table":"events","id":"19eb6d49-649c-42f5-a7d2-714268a3b1b3","expect":"Wadi Al Hayl","set":{"city":"Fujairah"}}]}

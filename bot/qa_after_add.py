@@ -220,7 +220,10 @@ for x in events:
     if _ctry and _ctry.lower() not in ("ae", "are", "united arab emirates", "uae"):
         MEETUP_ABROAD.add(x["id"])
         print(f"QA|MEETUP|{x['id']}|adres poza ZEA: {_loc}, {_ctry} – {(x.get('title') or '')[:60]}")
+    # 23.12.2026 (część I): wyjazd w góry / do wadi ma na stronie Meetup miasto GRUPY („Wadi Al Hayl New Year 2027 … Hike” – Fudżajra,
+    # poprawiona ręcznie, a bramka tej samej nocy wpisała z powrotem Dubaj). Tytuł/miejsce z nazwą terenu poza miastem → bez zmiany miasta.
     elif (_loc and _MEETUP_CITY.get(_loc.lower()) and _MEETUP_CITY[_loc.lower()] != x.get("city")
+          and not re.search(r"\b(wadi|jebel|jabal|khor ?fakkan|kalba|dibba|masafi|shees|showka|mleiha|liwa|al hayl|al hail|hajar)\b", f"{x.get('title') or ''} {x.get('venue') or ''}", re.I)
           # wydarzenie bez adresu dostaje na stronie miasto grupy – wycieczka „… in Fujairah” grupy z Dubaju zostaje przy mieście z tytułu/miejsca
           and (x.get("city") or "").lower() not in f"{x.get('title') or ''} {x.get('venue') or ''}".lower()):
         _nc = _MEETUP_CITY[_loc.lower()]
@@ -320,6 +323,7 @@ NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd)
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
 FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|al buraimi|buraimi|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
+FOREIGN_TRIP_MORE = r"|colombia|peru|machu picchu|bolivia|patagonia|everest|annapurna|k2 base camp|iceland|petra|azerbaijan|baku|bosnia|albania|montenegro|seychelles|mauritius|madagascar"
 UAE_RE = r"\b(uae|emirates|dubai|abu dhabi|sharjah|ajman|ras al khaimah|rak|fujairah|umm al quwain|al ain|hatta|jebel jais|jais|khor ?fakkan|kalba|dibba|liwa|al dhafra|mleiha)\b"
 _GENERIC = set("christmas festive holiday brunch dinner lunch breakfast supper buffet evening morning afternoon weekend saturday sunday friday thursday wednesday tuesday monday december january february special edition presents present official tickets ticket concert comedy standup stand-up screening cinema outdoor family children ladies workshop session masterclass festival market exhibition celebration countdown party gala tribute candlelight classics classic orchestra theatre musical experience immersive championship tournament league series season night nights sunset sunrise rooftop garden beach pool lounge restaurant hotel resort island dubai sharjah ajman fujairah emirates arabian international national shopping winter summer annual weekly monthly members member community social meetup club centre center arena stadium opera gallery museum village square avenue tower towers".split())
 
@@ -444,6 +448,10 @@ for e in {x["id"]: x for x in events}.values():
     if (re.search(r"carnegie hall|\bnew york\b|\blondon, (uk|england)\b|, (usa|uk)\s*$|united states|united kingdom", e.get("venue") or "", re.I) and not re.search(UAE_RE, e.get("venue") or "", re.I)) or re.search(FOREIGN_RE, e.get("venue") or "", re.I) or (re.search(FOREIGN_RE, f"{e['title']} | {e.get('area') or ''}", re.I) and not re.search(UAE_RE, f"{e['title']} {e.get('venue') or ''} {e.get('area') or ''}", re.I)) or (re.search(GLOBAL_ORG_RE, e.get("official_url") or "", re.I)
                                              and not re.search(UAE_RE, f"{_txt} {e.get('description') or ''}", re.I)):
         out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (miejsce za granicą albo globalny organizator bez miejsca w ZEA)")
+    # 23.12.2026 (część I): wyjazd zagraniczny grupy Meetup ma jako „miejsce” punkt zbiórki w ZEA („The Lost City | Journey Across
+    # Colombia” – Airport Terminal 3; „The Great Oman Getaway: A Salalah Eid Journey” – Abu Dhabi), więc reguła wyżej go nie widziała.
+    elif re.search(r"meetup\.com/", e.get("official_url") or "", re.I) and re.search(FOREIGN_RE[:-3] + FOREIGN_TRIP_MORE + r")\b", e["title"], re.I):
+        out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (wyjazd zagraniczny grupy Meetup – w ZEA jest tylko punkt zbiórki)")
     # ten sam spektakl rozbity na osobne karty dla każdego terminu („… 29/1”, „… 30/1”; „Peter Pan (9–10 Dec)” i „(11–12 Dec)”)
     _stem = SESSION_RE.sub("", e["title"]).strip(" –-")
     # (też identyczny tytuł w tym samym miejscu 1–3 dni później: Hansel & Gretel 9.12 i 10.12 jako dwie karty)
