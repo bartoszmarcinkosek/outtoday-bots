@@ -1809,6 +1809,38 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['955800f2-1360-4c2d-bc75-ab3baf3b7ef3', ['dinosaurs-90']],  // Dinosaurs: The Immersive Odyssey – Platinumlist 22.12
+  ['b29ce964-6bab-435e-8fb4-6f20fb669bd4', ['kids_indoor-50']],  // 360 Play Adventure Land – Platinumlist 22.12
+  ['2562196b-f648-40cb-84dd-930545097065', ['trampoline-1']],  // 360 Play Jump Trampo – Platinumlist 22.12
+  ['d6bc3ac9-c50a-4221-bc32-66c6ce6e23ed', ['kids_slides-1']],  // Air Maniax Al Quoz – Platinumlist 22.12
+  ['05582c6d-64ce-445d-b619-e2d343a14172', ['kids_slides-1']],  // Air Maniax Marina Mall – Platinumlist 22.12
+  ['9f6e5c32-93a4-4145-947e-d2e484ea1d77', ['family-1']],  // Al Barari Playground – Platinumlist 22.12
+  ['5c76c57f-53b4-465f-b385-f60be4804edf', ['naturekids-1']],  // XPark Jr – Platinumlist 22.12
+  ['7f5c2c36-e09c-4957-86fa-d10c741a36e2', ['skatepark-80']],  // XPark – Platinumlist 22.12
+  ['98e6a3f6-7ab1-46a6-8d11-69a3e4bb42d2', ['arcade-91']],  // TR88HOUSE – Platinumlist 22.12
+  ['e03da23b-1528-4436-9789-367fc218f16a', ['kids-4']],  // Leo & Loona Dalma Mall – Platinumlist 22.12
+  ['f6f82581-1066-45d8-9bac-e8bec673978a', ['active-1']],  // Loco Bear – Platinumlist 22.12
+  ['afe7a3c8-9c7e-4e8c-984b-9ef494d301ff', ['arcade-92']],  // Glitch Arabia – Platinumlist 22.12
+  ['3af48bb0-4a3a-4263-9377-a26a8e09c274', ['gaming-1']],  // Lucky 8 Arcade & Billiards – Platinumlist 22.12
+  ['f3c39eb6-22ba-4536-b4ba-f4dc3209c083', ['golf-52']],  // Five Iron Golf Mina Seyahi – Platinumlist 22.12
+  ['0db4b788-9ac3-4978-9c68-2bcb283e455c', ['golf-52']],  // Five Iron Golf Business Bay – Platinumlist 22.12
+  ['5a1c914c-b042-4cd5-857c-62ee84b85f25', ['butterfly-1']],  // Abu Dhabi Butterfly Gardens – Platinumlist 22.12
+  ['e265a27b-5d49-4987-ae7f-1657f4bbe052', ['softplay-91']],  // Koala Kids Dubai Mall – Platinumlist 22.12
+  ['291b7b8a-1ca0-45fd-a460-5c4d49b164ad', ['softplay-90']],  // Koala Kids Al Quoz – Platinumlist 22.12
+  ['8905b9e2-8ddd-4ccc-b8e3-a215057c2863', ['arcade-90']],  // PlayDXB – Platinumlist 22.12
+  ['c958354f-06df-4189-a961-df61fd1ac955', ['softplay-91']],  // KidsZone Souk Al Bahar – Platinumlist 22.12
+  ['31de1d6c-5a10-4c5e-b5d5-79489048a951', ['escape-90']],  // Prison Island Dubai – Platinumlist 22.12
+  ['940c6b4e-a7e1-4909-8475-b5c22a590227', ['kids_indoor-51']],  // Trampo Extreme Dubai Mall – Platinumlist 22.12
+  ['8f1aca95-3a0e-4e82-b4f5-d5e08e3f1f09', ['trampoline-1']],  // Trampo Extreme Nakheel Mall – Platinumlist 22.12
+  ['9af05000-a557-40bf-ad37-99ff98aff732', ['softplay_room-1']],  // Titter Totter – Platinumlist 22.12
+  ['c5eef5fa-950a-44d1-8fb6-d2b5f417ecd3', ['kids_indoor-50']],  // Gogo Village – Platinumlist 22.12
+  ['ecb33190-69b9-452f-a9b3-57fb014741e4', ['active-1']],  // Black Bunny Dubai – Platinumlist 22.12
+  ['d94734f6-f0a7-48bb-b25d-0e16d43f02ac', ['lm_al_fahidi-2']],  // Bayt Al Khanyar Museum – Platinumlist 22.12
+  ['3e44b4fe-63db-4adc-bbeb-3152ef34c4f9', ['climbing-92']],  // Adventure Park by Emaar – Platinumlist 22.12
+  ['faf98c8d-6d06-4f5c-924b-f733da8da7aa', ['softplay-90']],  // Ready Set Go – Platinumlist 22.12
+  ['a6d16ce9-2ae0-4742-bf74-42b9ca9a6aff', ['paintball-90']],  // Ground Zero Laser Tag Sharjah – Platinumlist 22.12
+  ['340dd853-34b2-43ca-a785-6961853b3207', ['diving-80']],  // Reef Oasis Dive Club Fujairah – Platinumlist 22.12
+  ['75e69886-db53-4c80-94ca-8dbe29bbc1f9', ['jetski-1']],  // Nemo WaterSports – Platinumlist 22.12
   ['1e1e3638-abf6-45fd-bfbb-220c6ed23026', ['seafood_buffet-70']],  // Ocean Feast, Giardino – bufet owoców morza (GPT 22.12)
   ['33f6adf0-6e27-489d-8aa1-91fa59c2aa0c', ['chinese_dinner-70']],  // A Taste of Winter, Maiden Shanghai – chińska kolacja (GPT 22.12)
   ['005ee031-55c0-478f-bc68-7970b5b636e5', ['food-5']],  // menu degustacyjne w sali (22.12, oferty Platinumlist)

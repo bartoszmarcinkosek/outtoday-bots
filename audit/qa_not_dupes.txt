@@ -64,3 +64,5 @@ c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGe
 599b708b-da52-42d2-bfb9-76bb005a54ed f0a53356-8ca5-4d17-8fff-0d08776677db  # 22.12: Al Wasl Dhow – rejs z Dubai Marina vs z Al Seef, dwa osobne bilety
 9edc8a49-de3e-4851-8157-8c407c1f1474 9c6bcb3e-2aeb-4cb1-a278-764d30b2552d  # 22.12: rejs jachtem w Marinie vs impreza w Emirates Golf Club
 9edc8a49-de3e-4851-8157-8c407c1f1474 a505ba65-4e9b-4a1d-82a9-a3d6c95f974b  # 22.12: Falcon Oasis – jacht Premium vs jacht Sapphire, dwa osobne bilety
+c958354f-06df-4189-a961-df61fd1ac955 df83436b-c3ca-4952-a105-75f2ca95579d  # 22.12: sala zabaw w Souk Al Bahar vs cały pasaż
+e03da23b-1528-4436-9789-367fc218f16a 2b1e16e4-994d-41be-a7c9-14352155ee4b  # 22.12: Dalma Mall vs Yas Mall
