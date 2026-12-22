@@ -1036,6 +1036,10 @@ function wrongCity(name: string, city?: string | null): boolean {
 }
 const POOL_ONLY = new Set(['day_pass-1', 'day_pass-2', 'day_pass-4', 'day_pass-40', 'day_pass-5', 'day_pass-52', 'day_pass-6', 'day_pass-60', 'day_pass-7', 'day_pass-8',
   'day_pass_abudhabi-1', 'day_pass_abudhabi-2', 'day_pass_dubai-1', 'day_pass_dubai-3', 'day_pass_rak-1', 'day_pass_rak-2']);
+// Lokale przy plaży BEZ basenu – nigdy zdjęcie basenu (dopisywać kolejne potwierdzone)
+const NO_POOL = /25 minutes to tulum/i;
+// Kluby plażowe, które basen mają, choć opis karty o nim nie mówi
+const HAS_POOL = /caf[eé] del mar|\bdrift\b|bohemia/i;
 const DAYLIGHT_XMAS = new Set(['xmas-2', 'xmas-8', 'xmas-61', 'xmas-117']);
 function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   const n = PHOTO_NAMES.get(f);
@@ -1066,6 +1070,12 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   if (item.city === 'Al Ain' && SEA_FILES.has(n)) return false;
   // 7.12 Bartosz: klub plażowy bez basenu (Kai Beach, Mamsha/Soul Beach) dostawał basen – zdjęcie basenu tylko gdy karta nie jest „samą plażą”
   if (POOL_ONLY.has(n) && /beach|sand|\bsea\b|sunbed|lounger/i.test(text) && !/pool|swim|resort|hotel|water ?park/i.test(text)) return false;
+  // 22.12 Bartosz: 25 Minutes to Tulum (sama plaża, bez basenu) dostawał basen – tytuł i nazwa nie mówią „beach”, mówi to dopiero opis
+  if (POOL_ONLY.has(n) && NO_POOL.test(text)) return false;
+  if (POOL_ONLY.has(n) && item.kind === 'deal') {
+    const full = `${text} ${item.deal?.details ?? ''}`;
+    if (/private beach|beach (access|day|club|pass)|waterfront beach/i.test(full) && !/pool|swim|resort|hotel|water ?park/i.test(full) && !HAS_POOL.test(full)) return false;
+  }
   // AI 30.11 (cała baza): stół/bar/choinka NAD MORZEM przy lokalach w głębi miasta (pola golfowe, Barsha, Motor City, Al Ain) – tylko gdy karta wspomina wybrzeże
   if (!chosen && SEA_STRICT.has(n) && !COAST.test(text)) return false;  // pokój z widokiem na morze / bieg nad morzem – Al Ain leży w głębi lądu
   // METKI (29.11): zdjęcie plenerowe nie trafia do miejsca pod dachem i odwrotnie (Yas SkyDive Arena – tunel – dostała skok z samolotu).
@@ -1798,6 +1808,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['ebc311e1-e523-4911-8dac-1a5474024016', ['day_pass-50']],  // The Palm Escape, The Tap House – dzień na plaży, a dostawało basen (22.12)
+  ['5a1c170a-ba67-4e4b-ba94-f3b690a1bf6d', ['beaches-1']],  // Day pass: 25 Minutes to Tulum – sama plaża, bez basenu (Bartosz 22.12)
+  ['6de03fcb-2932-4a60-8b26-302b832aaf54', ['day_pass-3']],  // Dog-Friendly Sunday, 25 Minutes to Tulum – plaża z leżakami, bez basenu (22.12)
+  ['6af47a26-4956-4f2e-8419-762633c38632', ['watersports-1']],  // Unlimited Non-Motorised Watersports, Bab Al Nojoum – kajaki/SUP, a dostawało basen (22.12)
   ['c6d8e265-859e-4b7e-bdfb-c4c4744fa772', ['sport-4']],  // Jake Paul vs Doumbé – Public Weigh-Ins (CoveBeach): ring bokserski jak przy gali; dostawał stadion piłkarski (kontrola 22.12 11:07)
   ['d3266102-fdd5-436b-aded-39a210ffa715', ['ice_bath-1']],  // Ice Bath Sessions at Embody Fitness (ICD Brookfield Place) – wanna z lodem (Unsplash); bot zdjęć odrzucił trening nad morzem, karta była bez zdjęcia (kontrola 22.12)
   ['0d51489c-d878-4df6-aefd-a28eb5daea24', ['sports_bar-60']],  // Boxing Day Brunch – The Yard Sports Bar (Topgolf Dubai): brunch w barze sportowym; karta była bez zdjęcia (kontrola 22.12)
