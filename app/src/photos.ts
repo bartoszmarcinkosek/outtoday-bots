@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'nye-40',  // 22.12.2026: panorama Hongkongu przy kartach z ZEA – kontrola AI odrzuciła ją 11 razy, więc zdjęcie znika na stałe
   'xmas-60',  // przegląd 16.12: ludzie w płaszczach i szalikach, europejski jarmark – nie klimat ZEA
   'lm_qasr_al_watan-1',  // przegląd 16.12: wymyślony budynek (AI) zamiast Qasr Al Watan; jest prawdziwe zdjęcie -11
   'ladies_night-91',  // tester 16.12: zasada skromnego ubioru (7.12) – odkryte ramiona i nogi
@@ -1808,6 +1809,18 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['005ee031-55c0-478f-bc68-7970b5b636e5', ['food-5']],  // menu degustacyjne w sali (22.12, oferty Platinumlist)
+  ['b39d78d6-9889-4683-80d9-81a225a917d9', ['dinner-4']],  // steki w restauracji (22.12, oferty Platinumlist)
+  ['e5c35799-f317-49e9-a4f2-8e874a7cc017', ['sushi-1']],  // omakase (22.12, oferty Platinumlist)
+  ['630a77d4-400e-41ef-82b7-c054800cb3cc', ['lunch-2']],  // dzienny brunch bez alkoholu (22.12, oferty Platinumlist)
+  ['292f0caa-5851-4ce7-84e2-258a37170ddd', ['lm_creek-30']],  // rejs po Dubai Creek (22.12, oferty Platinumlist)
+  ['afef8904-9a5e-4230-8fba-d0cdcfcd6082', ['bowling-90']],  // kręgle i jedzenie w SOCO (22.12, oferty Platinumlist)
+  ['5547b822-1af6-4c91-84eb-23939dfe9e89', ['desert_nye-1']],  // Sylwester w obozie na pustyni (22.12, było nye-40 = Hongkong)
+  ['599b708b-da52-42d2-bfb9-76bb005a54ed', ['nye-3']],  // rejs dhow z Dubai Marina, fajerwerki nad wodą (22.12, było nye-40 = Hongkong)
+  ['9edc8a49-de3e-4851-8157-8c407c1f1474', ['nye-1']],  // rejs jachtem w Marinie, fajerwerki nad wodą (22.12, było nye-40 = Hongkong)
+  ['cd1947d9-9feb-4d0b-b36a-d525df322ae5', ['nye-2']],  // kolacja na jachcie z widokiem na fajerwerki (22.12, było nye-40 = Hongkong)
+  ['f1c0df95-76fa-4f1f-b261-a4134b4e4587', ['nye-50']],  // gala w hotelowej restauracji (22.12, było nye-40 = Hongkong)
+  ['66efaf5c-6602-4510-bb8c-f47b52e96ea5', ['nye-2']],  // kolacja galowa (22.12, było nye-40 = Hongkong)
   ['ebc311e1-e523-4911-8dac-1a5474024016', ['day_pass-50']],  // The Palm Escape, The Tap House – dzień na plaży, a dostawało basen (22.12)
   ['5a1c170a-ba67-4e4b-ba94-f3b690a1bf6d', ['beaches-1']],  // Day pass: 25 Minutes to Tulum – sama plaża, bez basenu (Bartosz 22.12)
   ['6de03fcb-2932-4a60-8b26-302b832aaf54', ['day_pass-3']],  // Dog-Friendly Sunday, 25 Minutes to Tulum – plaża z leżakami, bez basenu (22.12)
