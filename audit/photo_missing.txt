@@ -1,1 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-23 02:15 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-23 03:30 Dubaj – nadpisywane po każdym przebiegu
+PA|event|717cf559-e114-4e9a-a867-8fdc9fc2e0b6|Sharjah|sport|-|The Morning Hike   Wake the Right way|Mushrif park
+PA|event|72bb4479-aa22-4b87-8195-44f9bc5d70ce|Sharjah|sport|-|Walk & Talk: Weekly Stroll & Social|Dubai Dubai, Dubai United Arab Emirates
