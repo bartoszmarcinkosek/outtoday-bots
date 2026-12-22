@@ -1798,6 +1798,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c6d8e265-859e-4b7e-bdfb-c4c4744fa772', ['sport-4']],  // Jake Paul vs Doumbé – Public Weigh-Ins (CoveBeach): ring bokserski jak przy gali; dostawał stadion piłkarski (kontrola 22.12 11:07)
   ['d3266102-fdd5-436b-aded-39a210ffa715', ['ice_bath-1']],  // Ice Bath Sessions at Embody Fitness (ICD Brookfield Place) – wanna z lodem (Unsplash); bot zdjęć odrzucił trening nad morzem, karta była bez zdjęcia (kontrola 22.12)
   ['0d51489c-d878-4df6-aefd-a28eb5daea24', ['sports_bar-60']],  // Boxing Day Brunch – The Yard Sports Bar (Topgolf Dubai): brunch w barze sportowym; karta była bez zdjęcia (kontrola 22.12)
   ['36a60335-df30-4539-9ee4-b99f127e655c', ['market-2']],  // Shams Creative Fest (Sharjah Media City) – targ małych firm z warsztatami; dostawał scenę EDM z fajerwerkami (tester A 22.12)
