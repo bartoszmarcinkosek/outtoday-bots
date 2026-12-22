@@ -1,3 +1,5 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-23 03:46 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-23 03:51 Dubaj – nadpisywane po każdym przebiegu
+PA|event|0a09cde8-e451-4867-847e-44820ca8f07e|Dubai|sport|-|Yallah Bowling Sunday 9pm at Dubai Bowling Centre|Dubai Bowling Centre
 PA|event|717cf559-e114-4e9a-a867-8fdc9fc2e0b6|Dubai|sport|-|The Morning Hike – Wake the Right way|Mushrif park
 PA|event|72bb4479-aa22-4b87-8195-44f9bc5d70ce|Dubai|sport|-|Walk & Talk: Weekly Stroll & Social|Dubai – meeting point shared by the organiser
+PA|event|7689b24a-c8f1-44cc-9add-40c029ac8881|Dubai|sport|-|UAE Modern Sailing Championship - Heat 1|DOSC
