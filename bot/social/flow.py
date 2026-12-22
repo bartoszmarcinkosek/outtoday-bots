@@ -95,7 +95,8 @@ def mail(st, note=""):
     import html as h
     t = token(st["id"]); u = st["urls"]
     imgs = "".join(f'<img src="{x}" width="190" style="border-radius:10px;margin:4px">' for x in u.get("carousel", []) + ([u["image"]] if u.get("image") else []))
-    vids = "".join(f'<p><a href="{u[k]}">▶ {lbl}</a></p>' for k, lbl in (("reel", "Rolka (Instagram/Facebook/TikTok)"),) if u.get(k))
+    fmt_note = {"text": "Na Instagram: karuzela z okładką-napisem.", "photo": "Na Instagram: karuzela z okładką-zdjęciem.", "reel": "Na Instagram: sama rolka (wideo), bez karuzeli."}.get(st.get("cover"), "")
+    vids = (f"<p><b>{fmt_note}</b></p>" if fmt_note else "") + "".join(f'<p><a href="{u[k]}">▶ {lbl}</a></p>' for k, lbl in (("reel", "Rolka (Instagram/Facebook/TikTok)"),) if u.get(k))
     st_list = u.get("stories") or ([u["story"]] if u.get("story") else [])
     story = (f'<h3>Relacja – {len(st_list)} slajdów</h3><div>' + "".join(f'<img src="{x}" width="120" style="border-radius:8px;margin:3px">' for x in st_list) + "</div>") if st_list else ""
     items = "".join(f"<li>{h.escape(x['title'])} – {h.escape(x['where'])}, {h.escape(x['when'])} · {h.escape(x['price'] or '')} "
@@ -139,7 +140,7 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     bucket("social", True); bucket("social-state", False)
     urls = upload_dir(man, out, f"{pid}-v{version}-{secrets.token_hex(6)}")
     st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
-          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "variant": man.get("variant")}
+          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "variant": man.get("variant")}
     set_state(st); mail(st, note)
     return st
 
@@ -148,12 +149,12 @@ def split(src_day):
     """Podział posta na dwa (Bartosz 22.12): pierwsza połowa pozycji zostaje w dniu src_day (nowa wersja), druga idzie dzień później."""
     pid = f"{src_day.isoformat()}-weekend"; st = get_state(pid)
     ids = [x["id"] for x in st["items"]]; h = (len(ids) + 1) // 2
-    os.environ["SOCIAL_ONLY"] = ",".join(ids[:h])
+    os.environ["SOCIAL_ONLY"] = ",".join(ids[:h]); os.environ["SOCIAL_COVER"] = "text"
     build(st["kind"], src_day, version=st["version"] + 1, pid=pid, note=f"Podział na 2 posty – część 1 (pozycje 1–{h}), publikacja {pub_day(src_day.isoformat())}")
     nxt = src_day + dt.timedelta(days=1)
-    os.environ["SOCIAL_ONLY"] = ",".join(ids[h:]); os.environ["SOCIAL_COLOR_SHIFT"] = "1"
+    os.environ["SOCIAL_ONLY"] = ",".join(ids[h:]); os.environ["SOCIAL_COLOR_SHIFT"] = "1"; os.environ["SOCIAL_COVER"] = "photo"
     build(st["kind"], nxt, pid=f"{nxt.isoformat()}-{st['kind']}", note=f"Podział na 2 posty – część 2 (pozycje {h + 1}–{len(ids)}), publikacja {pub_day(nxt.isoformat())}")
-    os.environ.pop("SOCIAL_ONLY"); os.environ.pop("SOCIAL_COLOR_SHIFT")
+    for k in ("SOCIAL_ONLY", "SOCIAL_COLOR_SHIFT", "SOCIAL_COVER"): os.environ.pop(k, None)
 
 
 # ------------------------------------------------------------------ publikacja
@@ -227,7 +228,10 @@ def meta_check():
 
 
 def publish(st):
-    ig = ids()[0]; u = st["urls"]; cap = st["captions"]; res = {}
+    ig = ids()[0]; u = dict(st["urls"]); cap = st["captions"]; res = {}
+    fmt = st.get("cover")   # na zmianę: text / photo → karuzela, reel → sama rolka (Bartosz 22.12)
+    if fmt == "reel": u.pop("carousel", None)
+    elif fmt in ("text", "photo"): u.pop("reel", None)
     if u.get("carousel"):
         kids = [gpost(f"{ig}/media", image_url=x, is_carousel_item="true")["id"] for x in u["carousel"]]
         cid = gpost(f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap["instagram"])["id"]
@@ -261,6 +265,9 @@ def fb_check_or_post(st):
         return {"fb": "przyszedł sam z Instagrama"}
     ptok = gget(page, fields="access_token")["access_token"]
     u = st["urls"]; media = []
+    if st.get("cover") == "reel" or (u.get("reel") and not u.get("carousel")):
+        r = requests.post(f"{G}/{page}/videos", data={"file_url": u["reel"], "description": st["captions"]["facebook"], "access_token": ptok}, timeout=300).json()
+        return {"fb": r.get("id") or r.get("error", {}).get("message")}
     for x in (u.get("carousel") or ([u["image"]] if u.get("image") else [])):
         r = requests.post(f"{G}/{page}/photos", data={"url": x, "published": "false", "access_token": ptok}, timeout=120).json()
         if "id" in r: media.append({"media_fbid": r["id"]})
@@ -307,6 +314,9 @@ def handle(st):
         set_state(st)
         s0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
         s0["next_color"] = (st.get("color_index", 0) + 1) % 5
+        if st["kind"] != "app":
+            order = ["text", "photo", "reel"]; cur = st.get("cover", "text")
+            s0["next_format"] = order[(order.index(cur) + 1) % 3] if cur in order else "text"
         s0.setdefault("used_ids", []).extend(x["id"] for x in st["items"]); s0["used_ids"] = s0["used_ids"][-120:]
         json.dump(s0, open(P.STATE, "w"), indent=1)
         print("publikacja:", st.get("result") or st.get("error"))

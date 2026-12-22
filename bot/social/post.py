@@ -352,22 +352,28 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     c0 = color_start(state); col = lambda k: R.CYCLE[(c0 + k) % 5]  # noqa: E731
     files = {}
     rs = fmt_range(*rng); cities = " · ".join(dict.fromkeys(x["city"] for x in items))
-    if kind == "nye":
-        cover = R.card_slogan(col(0), f"NEW YEAR'S EVE & WEEKEND · {rs.upper()}", ["New Year's Eve", "in the UAE."], [f"{len(items)} picks, checked with the organisers."], cities, os.path.join(out, "01_cover.jpg"))
-    elif kind == "weekend":
-        cover = R.card_slogan(col(0), f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], [f"{len(items)} picks, checked with the organisers."], cities, os.path.join(out, "01_cover.jpg"))
-    elif kind == "free":
-        cover = R.card_slogan(col(0), f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], ["No ticket needed."], cities, os.path.join(out, "01_cover.jpg"))
+    # okładka NA PRZEMIAN: napis / zdjęcie (Bartosz 22.12 – żeby kafelki na profilu nie były monotonne)
+    # format posta po kolei: napis → zdjęcie → rolka (Bartosz 22.12: „raz rolka, raz…” – kafelki na zmianę)
+    style = os.environ.get("SOCIAL_COVER") or state.get("next_format") or state.get("next_cover", "text")
+    kick, big, sub = {
+        "nye": (f"NEW YEAR'S EVE & WEEKEND · {rs.upper()}", ["New Year's Eve", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
+        "weekend": (f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
+        "free": (f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], "No ticket needed."),
+        "deals": ("BRUNCHES & DEALS THIS WEEKEND", ["Your weekend", "brunch, sorted."], f"{len(items)} brunches"),
+    }[kind]
+    if style == "reel":
+        cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
+    elif style == "photo":
+        cover = R.card_photo(items[0]["hi"], kick, " ".join(big), f"{len(items)} picks · {cities}", os.path.join(out, "01_cover.jpg"))
     else:
-        f0 = items[0]
-        cover = R.card_photo(f0["hi"], "BRUNCHES & DEALS THIS WEEKEND", "Your weekend brunch, sorted.", f"{len(items)} brunches · {cities}", os.path.join(out, "01_cover.jpg"))
+        cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     files["carousel"] = [cover]
     for i, x in enumerate(items):
         files["carousel"].append(R.card_frame(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
                                               x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"{i + 2:02d}_item.jpg"), free=x["free"]))
     files["carousel"].append(R.card_end(col(0), os.path.join(out, f"{len(items) + 2:02d}_app.jpg")))
-    if kind in ("weekend", "nye"):
-        files["reel"] = R.reel((col(0), (f"NEW YEAR'S EVE · {rs.upper()}" if kind == "nye" else f"THIS WEEKEND · {rs.upper()}"), (["New Year's Eve", "in the UAE."] if kind == "nye" else ["This weekend", "in the UAE."]), cities),
+    if True:   # rolka zawsze (TikTok, podgląd); na Instagram idzie tylko w formacie „reel” (wtedy bez karuzeli)
+        files["reel"] = R.reel((col(0), kick, big, cities),
                                [(x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"]), x["title"], x["when"], x["where"], x["price"]) for x in items],
                                os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"))
     files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "nye": "NEW YEAR'S EVE", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
@@ -380,7 +386,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
                                              x["title"], x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"story_{i + 1:02d}.jpg"), free=x["free"]))
     files["stories"].append(R.story(col(0), "OUTTODAY", ["All of this", "and more", "in one app."], ["Events, places, brunches & deals", "across all seven emirates."], os.path.join(out, "story_end.jpg")))
     cap = captions(kind, items, rng)
-    man = {"kind": kind, "date": today.isoformat(), "range": [rng[0].isoformat(), rng[1].isoformat()], "color_index": c0,
+    man = {"kind": kind, "date": today.isoformat(), "range": [rng[0].isoformat(), rng[1].isoformat()], "color_index": c0, "cover": style,
            "items": [{k: v for k, v in x.items() if k not in ("photo",)} for x in items], "rejected": [{k: v for k, v in x.items() if k in ("title", "city", "url", "check")} for x in rejected],
            "files": files, "captions": cap, "groups": group_texts(kind, items, rng), "colors_used": 1}
     json.dump(man, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1, ensure_ascii=False)
