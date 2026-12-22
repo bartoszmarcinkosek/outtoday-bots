@@ -1,0 +1,36 @@
+name: Platinumlist API (wydarzenia, bez AI)
+
+on:
+  schedule:
+    - cron: "41 1 * * *"   # 05:41 Dubaj, codziennie
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Próba: nic nie zapisuje"
+        type: boolean
+        default: true
+
+concurrency:
+  group: platinumlist-api
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install anthropic requests beautifulsoup4
+      - name: Platinumlist API
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          PLATINUMLIST_API_KEY: ${{ secrets.PLATINUMLIST_API_KEY }}
+          IN_DRY: ${{ inputs.dry_run || 'false' }}
+        run: |
+          A=(); if [ "$IN_DRY" = "true" ]; then A+=(--dry-run); fi
+          python bot/platinumlist_api.py "${A[@]}"
