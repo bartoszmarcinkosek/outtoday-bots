@@ -33,7 +33,7 @@ H.OFFER_RULES += """
 THIS PAGE is a ticket page for ONE offer sold to the public. Report exactly that one offer (never other products on the page), also when it is
 a dinner, lunch or breakfast set menu, a buffet or a weekly comedy/live night (deal_type "night_out").
 Take days and times from "Timing and schedule". "Price from" is often the CHILD price: in price_text give the ADULT price first and label any
-child price, e.g. "AED 599 adult; AED 299 child 3-11"."""
+child price, e.g. "AED 599 adult; AED 299 child 3-11". price_text holds prices only: no remarks about the page."""
 H.plain_meal = lambda *_a, **_k: False  # płatny bilet na konkretne menu to oferta, nie zwykła karta restauracji
 
 
@@ -73,14 +73,14 @@ def main() -> int:
     evs = P.fetch_all(key)
     uae = [e for e in evs if P.city_of(e)]
     deals = db.get("deals", {"select": "id,title,venue,city,deal_type,days_of_week,start_time,price_text,status,official_url,valid_until,source_name", "limit": "10000"})
-    events = db.get("events", {"select": "id,url,official_url", "status": "eq.approved", "or": f"(start_date.gte.{today},end_date.gte.{today})", "limit": "10000"})
+    events = db.get("events", {"select": "id,title,venue,url,official_url", "status": "eq.approved", "or": f"(start_date.gte.{today},end_date.gte.{today})", "limit": "10000"})
     known = {P.slug(d.get("official_url") or "") for d in deals if "platinumlist" in (d.get("official_url") or "")}
     known |= {P.slug(u) for e in events for u in (e.get("url"), e.get("official_url")) if u and "platinumlist" in u}
     stats = {"oferty_w_api": 0, "nowe_do_sprawdzenia": 0, "dodane": 0, "przedluzone": 0, "ukryte": 0, "duplikaty": 0, "odrzucone": 0}
 
     # 1. istniejące oferty z Platinumlist: koniec sprzedaży i nowe terminy (tylko gdy API oddało pełną listę)
     on_sale = {P.slug(e.get("url") or ""): e for e in uae if e.get("status") == "on sale"}
-    if len(uae) > 400:
+    if P.CACHE.exists() and len(uae) > 400:
         for d in deals:
             if d.get("source_name") != P.SOURCE or d.get("status") != "approved":
                 continue
@@ -140,6 +140,12 @@ def main() -> int:
                 if not row or not row.get("venue"):
                     stats["odrzucone"] += 1
                     print(f"  x {e['name'][:60]}: {why or 'brak lokalu'}")
+                elif not row.get("days_of_week") and not row.get("start_time"):
+                    stats["odrzucone"] += 1
+                    print(f"  x {row['title']}: strona nie podaje dni ani godzin")
+                elif any(P.same_venue(x.get("venue"), row["venue"]) and (R.titles_match(x["title"], row["title"]) or R.titles_match(x["title"], e["name"])) for x in events):
+                    stats["duplikaty"] += 1
+                    print(f"  = jest już jako wydarzenie: {row['title']} @ {row['venue']}")
                 elif H.sharjah_alcohol(row):
                     stats["odrzucone"] += 1
                     print(f"  x {row['title']}: alkohol w Szardży")

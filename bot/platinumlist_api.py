@@ -16,9 +16,11 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import html
+import json
 import os
 import re
 import sys
+import time
 from pathlib import Path
 
 import requests
@@ -50,8 +52,14 @@ def slug(url: str) -> str | None:
     return m.group(1) if m else None
 
 
+CACHE = Path("/tmp/platinumlist_all.json")  # pełna lista pobiera się ok. 5 minut – drugi krok tego samego przebiegu bierze ją z pliku
+
+
 def fetch_all(key: str) -> list[dict]:
+    if CACHE.exists() and time.time() - CACHE.stat().st_mtime < 7200:
+        return json.loads(CACHE.read_text(encoding="utf-8"))
     out: list[dict] = []
+    complete = False
     page = 1
     while page <= 40:
         r = requests.get(API, headers={"Api-Key": key}, timeout=60, params={
@@ -62,8 +70,11 @@ def fetch_all(key: str) -> list[dict]:
         d = r.json()
         out += d.get("data", [])
         if page >= ((d.get("meta") or {}).get("pagination") or d.get("pagination") or {}).get("total_pages", 0):
+            complete = True
             break
         page += 1
+    if complete:
+        CACHE.write_text(json.dumps(out), encoding="utf-8")
     return out
 
 
