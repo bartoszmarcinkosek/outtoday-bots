@@ -4,7 +4,7 @@ import os
 import requests
 
 k = os.environ.get("UNSPLASH_KEY", "")
-QUERIES = ["BAPS Hindu Mandir Abu Dhabi", "hindu temple abu dhabi", "smashed plates broken", "sledgehammer smashing", "cricket nets batting", "cricket bat ball indoor", "butterfly on flower greenhouse", "laser tag neon", "neon led floor game", "indoor golf simulator"]
+QUERIES = ["hammers dark background", "broken plates floor", "safety helmet goggles smash"]
 for q in QUERIES:
     r = requests.get("https://api.unsplash.com/search/photos", params={"query": q, "per_page": 8, "orientation": "portrait"},
                      headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1"}, timeout=20)
@@ -13,3 +13,7 @@ for q in QUERIES:
         continue
     for p in r.json().get("results", []):
         print("US|" + "|".join([q, p["id"], p["user"]["name"], (p.get("alt_description") or "")[:70], p["urls"]["small"]]))
+
+for pid in ("zsDZRnxf1rY",):  # gdzie zrobiono zdjęcie (miejsce konkretne = tylko prawdziwe)
+    j = requests.get(f"https://api.unsplash.com/photos/{pid}", headers={"Authorization": f"Client-ID {k}", "Accept-Version": "v1"}, timeout=20).json()
+    print("UL|" + "|".join([pid, str(j.get("location")), str(j.get("description")), str([t.get("title") for t in j.get("tags", [])]), str(j.get("created_at"))]))
