@@ -1,9 +1,3 @@
-Dubai | 102890 | https://dubai.platinumlist.net/aed/event-tickets/giardino-dinner-buffet
-Dubai | 102909 | https://dubai.platinumlist.net/aed/event-tickets/giardino-ocean-feast-dinner-buffet
-Dubai | 109208 | https://dubai.platinumlist.net/aed/event-tickets/sana-sunday-brunch
-Dubai | 110489 | https://dubai.platinumlist.net/aed/event-tickets/morons-by-mad-cat-comedy
-Dubai | 110157 | https://dubai.platinumlist.net/aed/event-tickets/the-hour-of-the-frost-rixos-the-palm-dubai
-Dubai | 110136 | https://dubai.platinumlist.net/aed/event-tickets/110136/under-the-stars-new-years-eve-in-dubai
-Dubai | 110153 | https://dubai.platinumlist.net/aed/event-tickets/christmas-by-the-pool-at-mimis-pool-club
-Dubai | 110141 | https://dubai.platinumlist.net/aed/event-tickets/italian-christmas-brunch-at-cinque-trattoria
-Dubai | 110534 | https://abu-dhabi.platinumlist.net/aed/event-tickets/animenia-abu-dhabi
+Dubai | glitterati | https://dubai.platinumlist.net/event-tickets/glitterati-new-years-eve-party
+Dubai | bisou | https://dubai.platinumlist.net/event-tickets/bisou-bisou-new-years-eve-edition
+Dubai | bisouweb | https://luxejbr.fivehotelsandresorts.com/whats-on/
