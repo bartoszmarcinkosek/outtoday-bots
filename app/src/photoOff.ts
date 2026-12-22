@@ -404,4 +404,8 @@ export const PHOTO_OFF = new Set<string>([
   'cd1947d9-9feb-4d0b-b36a-d525df322ae5', // Le Reveillon: New Year's Eve Dinner aboard Lady Nara with Burj Khalifa – AI 2026-12-22: Skyline looks like Hong Kong harbour, not Dubai, so it does not fit this Dubai card. (było nye-40)
   '98d24b59-41ca-483d-9437-6a663116e0d7', // Party at the Polo – AI 2026-12-22: Night bar interior for a Saturday afternoon polo deal at a resort field (było night_out-50)
   '76dfdbff-75c8-4abc-ae82-045cdc4ec8ed', // Ladies-Only Winter Bonfire Night – AI 2026-12-22: Ladies-only event, but men appear in the crowd; skyline may not be Umm Al Quwain (było night_out-8)
+  '19eb6d49-649c-42f5-a7d2-714268a3b1b3', // Wadi Al Hayl New Year 2027 Family-Friendly Hike & Optional Camping – AI 2026-12-22: Shows a formal New Year party with alcohol, not a family hike at Wadi Al Hayl in Sharjah. (było nye-50)
+  '717cf559-e114-4e9a-a867-8fdc9fc2e0b6', // The Morning Hike   Wake the Right way – AI 2026-12-22: Shows an indoor boxing arena at night, not a morning hike in a park. (było sport-4)
+  '72bb4479-aa22-4b87-8195-44f9bc5d70ce', // Walk & Talk: Weekly Stroll & Social – AI 2026-12-22: A seated lecture hall doesn't match an outdoor social walk. (było talk-1)
+  'ce79fd6b-7668-4bcf-ab83-3b43585776b0', // Junior Climbers Program – AI 2026-12-22: Kite-flying family scene does not match a youth climbing programme for ages 12 to 16. (było family-1)
 ]);

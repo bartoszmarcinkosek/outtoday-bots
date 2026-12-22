@@ -468,3 +468,7 @@
 2026-12-22 | place | 9f6e5c32-93a4-4145-947e-d2e484ea1d77 | Al Barari Playground | got family-1 | AI WEAK: Fits outdoor family theme but shows no playground equipment; it is a kite-flying scene
 2026-12-22 | place | 258e8d91-7aee-464a-93ff-d755987db7fd | Traditional Dubai Tour | got daytrips-81 | AI: Shows a natural seaside mountain landscape, not Old Dubai's souks or city sightseeing.
 2026-12-22 | deal | 76dfdbff-75c8-4abc-ae82-045cdc4ec8ed | Ladies-Only Winter Bonfire Night | got night_out-8 | AI: Ladies-only event, but men appear in the crowd; skyline may not be Umm Al Quwain
+2026-12-22 | event | 19eb6d49-649c-42f5-a7d2-714268a3b1b3 | Wadi Al Hayl New Year 2027 Family-Friendly Hike & Optional Camping | got nye-50 | AI: Shows a formal New Year party with alcohol, not a family hike at Wadi Al Hayl in Sharjah.
+2026-12-22 | event | 717cf559-e114-4e9a-a867-8fdc9fc2e0b6 | The Morning Hike   Wake the Right way | got sport-4 | AI: Shows an indoor boxing arena at night, not a morning hike in a park.
+2026-12-22 | event | 72bb4479-aa22-4b87-8195-44f9bc5d70ce | Walk & Talk: Weekly Stroll & Social | got talk-1 | AI: A seated lecture hall doesn't match an outdoor social walk.
+2026-12-22 | event | ce79fd6b-7668-4bcf-ab83-3b43585776b0 | Junior Climbers Program | got family-1 | AI: Kite-flying family scene does not match a youth climbing programme for ages 12 to 16.
