@@ -1,0 +1,25 @@
+{
+  "note": "Tester A 23.12.2026: 140 kart (37 miejsc bez odznaki + 103 nowe karty). Odrzucone: kolacja networkingowa dla inwestorów (B2B), część festiwalu jako osobna karta (Stellar VR, Sheikh Zayed Festival), rozdanie prezentów w Rixy Kids Club (dla gości hotelu), plakat McGettigan's JLT 26.12 rozbity na 3 karty (połączone). Tytuły sylwestrowe bez '2027', start z 'Start' zamiast 'Doors', Narnia w Reel Cinemas, Loco Bear z linkiem do indyjskiej strony, pinezka Trampo Extreme Dubai Mall.",
+  "update_event_ids": [
+    {"id": "01a6ffe8-be94-43f2-ad5d-944b30bdd029", "set": {"title": "New Year's Eve Creek Dinner Dhow Cruise"}},
+    {"id": "19c82e7b-972f-49df-be49-e848ab3fbd08", "set": {"title": "New Year's Eve at Rock Bottom Café"}},
+    {"id": "5547b822-1af6-4c91-84eb-23939dfe9e89", "set": {"title": "New Year's Eve Desert Party at Oasis Palm Desert Safari"}},
+    {"id": "599b708b-da52-42d2-bfb9-76bb005a54ed", "set": {"title": "New Year's Eve Al Wasl Dhow Cruise, Dubai Marina"}},
+    {"id": "a505ba65-4e9b-4a1d-82a9-a3d6c95f974b", "set": {"title": "New Year's Eve Sapphire Dinner Cruise, Dubai Marina"}},
+    {"id": "f0a53356-8ca5-4d17-8fff-0d08776677db", "set": {"title": "New Year's Eve Al Wasl Dhow Cruise, Al Seef"}},
+    {"id": "9edc8a49-de3e-4851-8157-8c407c1f1474", "set": {"start_time": "22:30"}},
+    {"id": "a203eb35-07b3-4960-b427-38288e33e6ff", "set": {"title": "St. Stephen's Day at McGettigan's JLT", "start_time": "16:00", "category": "music", "description": "A St. Stephen's Day session with live music at McGettigan's JLT: DJ Jono from 4 pm to 7:30 pm, then Brass Tacks and Matt Grieves playing late."}},
+    {"id": "f3ee836f-ff11-48c2-b875-00118f0a8f9e", "set": {"venue": "Reel Cinemas", "category": "culture", "description": "Greta Gerwig's film adaptation of Narnia: The Magician's Nephew opens at Reel Cinemas in the UAE on 11 February."}},
+    {"id": "070c11fe-7bad-463f-beb0-663e0e56cb5b", "set": {"category": "music"}},
+    {"id": "369687bf-e998-4302-aac6-b2702fda70f4", "set": {"venue": "Abu Dhabi Royal Equestrian Arts (ADREA), Al Jubail Island"}}
+  ],
+  "reject_event_ids": ["18fa6cbc-fff4-4b16-b457-04fcd3295147", "7bd7b067-4460-4fe2-9aba-62fe942dd69e", "683ce76e-f3e4-4037-a724-e02428db7e75", "368cfbc0-89b2-4b5b-b04b-1a9432a0c3b2", "59ba9729-290b-4c19-98a0-845ec8f10cb4"],
+  "update_deal_ids": [], "reject_deal_ids": [],
+  "update_place_ids": [
+    {"id": "f6f82581-1066-45d8-9bac-e8bec673978a", "set": {"official_url": "https://dubai.platinumlist.net/event-tickets/loco-bear-entertainment-hub"}}
+  ],
+  "reject_places": [],
+  "verified_place_ids": ["d6bc3ac9-c50a-4221-bc32-66c6ce6e23ed", "05582c6d-64ce-445d-b619-e2d343a14172", "98e6a3f6-7ab1-46a6-8d11-69a3e4bb42d2", "df36b7e5-578b-41ee-a942-2265fb06552e", "faf98c8d-6d06-4f5c-924b-f733da8da7aa", "291b7b8a-1ca0-45fd-a460-5c4d49b164ad", "e265a27b-5d49-4987-ae7f-1657f4bbe052", "955800f2-1360-4c2d-bc75-ab3baf3b7ef3", "b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d", "afe7a3c8-9c7e-4e8c-984b-9ef494d301ff", "693c1b98-f242-4c0b-bd53-8f0cac28161f", "31de1d6c-5a10-4c5e-b5d5-79489048a951", "c5eef5fa-950a-44d1-8fb6-d2b5f417ecd3"],
+  "checked_place_ids": [],
+  "fix_ids": [{"table": "places", "id": "940c6b4e-a7e1-4909-8475-b5c22a590227", "set": {"lat": 25.1975, "lng": 55.2796}}]
+}

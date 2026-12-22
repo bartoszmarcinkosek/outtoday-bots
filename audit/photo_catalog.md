@@ -1044,3 +1044,18 @@ folklore-2 | rząd mężczyzn w białych kandurach i gutrach z laskami – tanie
 beekeeping-60 | pszczelarz w kapeluszu z siatką pokazuje ramkę z plastrem grupie w kapeluszach (dzieci i dorośli) w ogrodzie
 rally-81 | terenowe auto rajdowe na wydmie o zachodzie słońca, kurz spod kół
 camel-2 | karawana wielbłądów z jeźdźcami na pustyni, płaskie wydmy, czyste niebo
+chinese_dinner-70 | chińska kolacja: kaczka po pekińsku, dim sum w koszyczkach bambusowych, herbata, ciemna sala z czerwienią
+dinner-80 | długi stół z arabskimi daniami (meze, pieczywo, lampiony) w restauracji z łukami, goście przy stole
+lm_p_ritz_al_wadi-3 | dziedziniec resortu w stylu arabskim: białe zasłony, ażurowe ścianki, sofy, marmurowa posadzka
+music-1 | wielka scena koncertowa z ekranem (błyskawice), reflektory, tłum z rękami w górze
+seafood_buffet-70 | bufet owoców morza na lodzie: krewetki, kraby, ostrygi, cytryny, elegancka sala
+xmas-100 | promenada nad morzem o zmierzchu, palmy owinięte lampkami, spacerowicze
+naturekids-1 | dzieci w kapeluszach z mamą sadzą rośliny w skrzyniach ogrodu pod żaglem cieniującym
+butterfly_leaf-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) motyl na zielonym liściu
+cricket_indoor-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) krykiecista w pełnym stroju odbija piłkę w hali
+golf_indoor-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) putter i piłki golfowe na sztucznej trawie
+lm_p_baps_mandir-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) kamienne wieże świątyni ze złotymi iglicami (BAPS Mandir)
+neon_game-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) wielobarwne wnętrze pokoju z podświetleniem
+smash_room-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) narzędzia leżące na stole
+ice_bath-1 | (zdjęcie zdalne Unsplash, opis z Unsplash) wiadro z lodem na drewnianej podłodze
+xmas-92 | (zdjęcie zdalne Unsplash, opis z Unsplash) wielka oświetlona choinka nocą

@@ -1762,6 +1762,16 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/barbossa/i, /^deal:(brunch|lunch|dinner)/, ['dinner-13']],
   [/hutong/i, /^deal:(lunch|dinner)/, ['brunch-53', 'lunch-5']],
   [/pizza ?express|bussola/i, /^deal:(brunch|lunch|dinner)/, ['dinner-12', 'italian-2']],
+  // tester A 23.12: Animenia (festiwal anime) bez „meet & greet” dostawała scenę EDM z laserami (festivals-3)
+  [/\banimenia\b/i, /^event/, ['comiccon-1']],
+  // tester A 23.12: Furusiyya (pokaz jeździecki ADREA) dostawała galerię obrazów / rzeźbę (culture-1/2)
+  [/furusiyya/i, /^event/, ['dressage-1', 'horseshow-1']],
+  // tester A 23.12: wieczory DJ w Cavo (Soul of Cavo, Eden Presents, Global Groove) dostawały wielką scenę koncertową / wokalistę
+  [/^(?!.*\b(orchestra|choir)\b).*(@ cavo\b|\bat cavo\b|soul of cavo|cavo'?s global groove)/i, /^event:(music|nightlife)/, ['dj-41', 'dj-1']],
+  // tester A 23.12: zespoły grające w pubach McGettigan's / Bla Bla dostawały scenę stadionową z laserami (music-1, concert-7/51)
+  [/^(?!.*\b(dj|quiz|bingo)\b).*@ (mcgettigan'?s|bla bla)/i, /^event:(music|festivals|nightlife)/, ['night_out-4']],
+  // tester A 23.12: kolacja-pokaz z projekcjami w KRASOTA dostawała arabskie meze (food-1)
+  [/@ krasota/i, /^event/, ['food-5']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
@@ -1809,6 +1819,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['070c11fe-7bad-463f-beb0-663e0e56cb5b', ['comedy-3']],  // Bad Weather: True Crime Edition – komediowy kryminał z improwizacją, nie scena plenerowa (tester A 23.12)
+  ['8d77f850-71f5-4a34-a038-f385b6c34bf1', ['theatre-40']],  // Lungs (sztuka, The Junction) – rzeźba w galerii (tester A 23.12)
+  ['f3ee836f-ff11-48c2-b875-00118f0a8f9e', ['cinema_indoor-1']],  // Narnia: The Magician's Nephew (Reel Cinemas) – mężczyźni w galerii (tester A 23.12)
+  ['df15d417-1187-491e-bc59-ecedde942b04', ['xmas-101']],  // Winter Village Show (Bawadi Mall, atrium) – latawiec w parku (tester A 23.12)
+  ['e2b977b4-dfce-4a7c-b222-c2ce0e08eecb', ['workshop-81']],  // Spring Arts Camp (Jameel Arts Centre) – latawiec w parku (tester A 23.12)
+  ['3d6d4acd-e0c5-4d4d-a8db-88d6784f0d86', ['jazz-1']],  // Francesco Cafiso Duo (saksofon jazzowy) – koncert w hali (tester A 23.12)
   ['b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d', ['lm_p_baps_mandir-1']],  // BAPS Hindu Mandir Abu Dhabi – Platinumlist 22.12 (obejrzane, prawdziwe zdjęcie tej świątyni, GPS)
   ['693c1b98-f242-4c0b-bd53-8f0cac28161f', ['smash_room-1']],  // The Smash Room Al Quoz – Platinumlist 22.12 (obejrzane)
   ['df36b7e5-578b-41ee-a942-2265fb06552e', ['cricket_indoor-1']],  // WIKIT – Platinumlist 22.12 (obejrzane)

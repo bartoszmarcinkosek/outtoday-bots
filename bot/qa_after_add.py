@@ -552,6 +552,13 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko dla posiadaczy rocznych karnetów albo produkt (ciasto) – nie wyjście dla każdego; odrzuć")
     if "q-tickets" in (e.get("official_url") or "") and re.fullmatch(r"\s*(from )?(aed )?([1-9]|1\d|21)(\.0+)?( aed)?\s*", e.get("price_text") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"cena '{e.get('price_text')}' z Q-Tickets to raczej wiek („Admission: 5+”) – sprawdź")
+    # tester A 23.12.2026: rok następnego roku w tytule sylwestra 31.12 („New Year's Eve 2027: Al Wasl Dhow Cruise”, 6 kart) – czytelnik myśli, że to za rok
+    _sd = str(e.get("start_date") or "")
+    if _sd[5:10] == "12-31" and re.search(r"new years?'?s? eve|\bnye\b", e["title"], re.I) and str(int(_sd[:4]) + 1) in e["title"]:
+        out("WARN", "event", e["id"], e["title"], "sylwester 31.12 z rokiem następnego roku w tytule – usuń rok z tytułu")
+    # tester A 23.12.2026: networking / pitch dla inwestorów jako wydarzenie (GCC Elite Investors Dinner) – B2B, nie wyjście dla ogółu
+    if re.search(r"\binvestors? (dinner|summit|forum|networking)\b|\bpitch (presentations?|night)\b", f"{e['title']} {e.get('description') or ''}", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "spotkanie inwestorów / pitch (B2B) – nie powód do wyjścia; odrzuć")
     # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
     if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
