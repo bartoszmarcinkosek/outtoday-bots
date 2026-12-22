@@ -2,7 +2,7 @@
 
 Klucz: GitHub Secret PLATINUMLIST_API_KEY (od Alexa Nesveta, 21.12.2026; ref Julki w programie partnerskim).
 Co robi:
-1. Nowe wydarzenia z jednym terminem (do 2 dni), które jeszcze nie są w apce → status "pending"
+1. Nowe wydarzenia jednodniowe i kilkudniowe (do 31 dni, przed startem), które jeszcze nie są w apce → status "pending"
    (przechodzą nocną kontrolę jakości jak każda nowa karta).
 2. Karty, które już mamy z linkiem do Platinumlist, a brakuje im godziny albo ceny → uzupełnia z API.
 Pomija: atrakcje i oferty ciągłe (brunche, kolacje trwające miesiącami) – to nie są pojedyncze wydarzenia;
@@ -31,7 +31,9 @@ UAE = {"dubai": "Dubai", "abu-dhabi": "Abu Dhabi", "al-ain": "Al Ain", "sharjah"
        "ras-al-khaimah": "Ras Al Khaimah", "fujairah": "Fujairah", "umm-al-quwain": "Umm Al Quwain"}
 TZ = dt.timezone(dt.timedelta(hours=4))
 MAX_SPAN = 2 * 86400          # jedno wydarzenie: koniec najpóźniej 2 dni po początku
-HORIZON_DAYS = 120            # nie dodajemy wydarzeń dalej niż 4 miesiące
+HORIZON_DAYS = 270            # 22.12.2026: było 120 – wypadały duże musicale (Cats, Charlie w Etihad Arena)
+MAX_RUN = 31 * 86400          # 22.12.2026: wydarzenie kilkudniowe (musical, festiwal, targi) też jest wydarzeniem, nie ofertą
+OFFER_TYPES = re.compile(r"dining|brunch|membership|season card|pool|spa|combo|ladies night", re.I)
 # kolejność ma znaczenie: pierwsze trafienie wygrywa
 CAT_RULES = [
     (r"kids|family", "family"), (r"comedy", "culture"), (r"theat|musical|opera|ballet|dance show|dinner show", "culture"),
@@ -118,7 +120,9 @@ def main() -> int:
         if ev.get("is_online") or ev.get("is_attraction"):
             continue
         st, en = ev.get("start") or 0, ev.get("end") or 0
-        if not st or (en and en - st > MAX_SPAN):
+        types = " ".join(t.get("name", "") for t in (ev.get("event_types") or {}).get("data", []))
+        multi = bool(en and en - st > MAX_SPAN)
+        if not st or (multi and (en - st > MAX_RUN or st < now.timestamp() or OFFER_TYPES.search(types + " " + (ev.get("name") or "")))):
             stats["pominiete_ciagle"] += 1
             continue
         sdt = dt.datetime.fromtimestamp(st, TZ)
@@ -151,7 +155,10 @@ def main() -> int:
         if bk in keys:
             continue
         title = (ev.get("name") or "").strip()
-        if any(e["start_date"] == sd and titles_match(e["title"], title) for e in existing):
+        ed = dt.datetime.fromtimestamp(en, TZ).date().isoformat() if multi else sd
+        # kilkudniowe: ta sama nazwa w okolicy tych dat (±45 dni) = duplikat, bo inne źródło mogło podać inny pierwszy dzień
+        lo, hi = ((sdt.date() - dt.timedelta(days=45)).isoformat(), (dt.date.fromisoformat(ed) + dt.timedelta(days=45)).isoformat()) if multi else (sd, sd)
+        if any(lo <= e["start_date"] <= hi and titles_match(e["title"], title) for e in existing):
             stats["duplikaty"] += 1
             continue
         venue = (((ev.get("venues") or {}).get("data") or [{}])[0].get("name") or "").strip() or None
