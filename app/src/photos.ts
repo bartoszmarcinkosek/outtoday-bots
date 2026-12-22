@@ -1809,6 +1809,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['1e1e3638-abf6-45fd-bfbb-220c6ed23026', ['seafood_buffet-70']],  // Ocean Feast, Giardino – bufet owoców morza (GPT 22.12)
+  ['33f6adf0-6e27-489d-8aa1-91fa59c2aa0c', ['chinese_dinner-70']],  // A Taste of Winter, Maiden Shanghai – chińska kolacja (GPT 22.12)
   ['005ee031-55c0-478f-bc68-7970b5b636e5', ['food-5']],  // menu degustacyjne w sali (22.12, oferty Platinumlist)
   ['b39d78d6-9889-4683-80d9-81a225a917d9', ['dinner-4']],  // steki w restauracji (22.12, oferty Platinumlist)
   ['e5c35799-f317-49e9-a4f2-8e874a7cc017', ['food-5']],  // menu degustacyjne (22.12, oferty Platinumlist)

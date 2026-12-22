@@ -1,4 +1,4 @@
-name: Platinumlist API (wydarzenia, bez AI)
+name: Platinumlist API (wydarzenia i oferty)
 
 on:
   schedule:
@@ -17,14 +17,14 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
-      - run: pip install anthropic requests beautifulsoup4
+      - run: pip install -r requirements.txt && python -m playwright install --with-deps chromium >/dev/null
       - name: Platinumlist API
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
@@ -34,3 +34,28 @@ jobs:
         run: |
           A=(); if [ "$IN_DRY" = "true" ]; then A+=(--dry-run); fi
           python bot/platinumlist_api.py "${A[@]}"
+      # 22.12.2026 (Bartosz): stałe oferty też dodaje bot – strona biletu + cytaty; koszt ułamek centa za nową ofertę
+      - name: Stałe oferty (Deals)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          PLATINUMLIST_API_KEY: ${{ secrets.PLATINUMLIST_API_KEY }}
+          PL_DEALS_FILE: /tmp/pl_deals.json
+          IN_DRY: ${{ inputs.dry_run || 'false' }}
+        run: |
+          A=(); if [ "$IN_DRY" = "true" ]; then A+=(--dry-run); fi
+          python bot/platinumlist_deals.py "${A[@]}"
+      - name: Kontrola jakości nowych ofert
+        if: ${{ !inputs.dry_run }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          FILES: manual/_qa_tmp.json
+          QA_FIX: "1"
+          QA_GATE_FILE: /tmp/pl_deals.json
+        run: |
+          N=$(python -c "import json;print(len(json.load(open('/tmp/pl_deals.json'))['deals']))")
+          if [ "$N" = "0" ]; then echo "Brak nowych ofert."; exit 0; fi
+          python -c "import json;d=json.load(open('/tmp/pl_deals.json'));json.dump({'update_event_ids':[],'update_deal_ids':[{'id':i} for i in d['deals']],'update_place_ids':[]},open('manual/_qa_tmp.json','w'))"
+          python bot/qa_after_add.py
