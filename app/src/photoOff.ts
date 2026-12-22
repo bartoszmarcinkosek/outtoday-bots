@@ -406,4 +406,5 @@ export const PHOTO_OFF = new Set<string>([
   'cd1947d9-9feb-4d0b-b36a-d525df322ae5', // Le Reveillon: New Year's Eve Dinner aboard Lady Nara with Burj Khalifa – AI 2026-12-22: Skyline looks like Hong Kong harbour, not Dubai, so it does not fit this Dubai card. (było nye-40)
   '98d24b59-41ca-483d-9437-6a663116e0d7', // Party at the Polo – AI 2026-12-22: Night bar interior for a Saturday afternoon polo deal at a resort field (było night_out-50)
   '258e8d91-7aee-464a-93ff-d755987db7fd', // Traditional Dubai Tour – AI 2026-12-22: Shows a natural seaside mountain landscape, not Old Dubai's souks or city sightseeing. (było daytrips-81)
+  '76dfdbff-75c8-4abc-ae82-045cdc4ec8ed', // Ladies-Only Winter Bonfire Night – AI 2026-12-22: Ladies-only event, but men appear in the crowd; skyline may not be Umm Al Quwain (było night_out-8)
 ]);

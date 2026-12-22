@@ -467,3 +467,4 @@
 2026-12-22 | place | 7f5c2c36-e09c-4957-86fa-d10c741a36e2 | XPark | got active-80 | AI WEAK: Shows only the climbing detail in an indoor gym, not the outdoor skate park at Kite Beach.
 2026-12-22 | place | 9f6e5c32-93a4-4145-947e-d2e484ea1d77 | Al Barari Playground | got family-1 | AI WEAK: Fits outdoor family theme but shows no playground equipment; it is a kite-flying scene
 2026-12-22 | place | 258e8d91-7aee-464a-93ff-d755987db7fd | Traditional Dubai Tour | got daytrips-81 | AI: Shows a natural seaside mountain landscape, not Old Dubai's souks or city sightseeing.
+2026-12-22 | deal | 76dfdbff-75c8-4abc-ae82-045cdc4ec8ed | Ladies-Only Winter Bonfire Night | got night_out-8 | AI: Ladies-only event, but men appear in the crowd; skyline may not be Umm Al Quwain

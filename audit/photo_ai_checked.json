@@ -10914,6 +10914,11 @@
 "photo": "xmas-51",
 "verdict": "OK"
 },
+"76dfdbff-75c8-4abc-ae82-045cdc4ec8ed": {
+"date": "2026-12-22",
+"photo": "night_out-8",
+"verdict": "BAD"
+},
 "76f60db3-4579-4e85-a338-b1b87f11e87d": {
 "date": "2026-12-19",
 "photo": "dinner-4",
@@ -14710,8 +14715,8 @@
 "verdict": "OK"
 },
 "a203eb35-07b3-4960-b427-38288e33e6ff": {
-"date": "2026-12-21",
-"photo": "concert-51",
+"date": "2026-12-22",
+"photo": "night_out-4",
 "verdict": "OK"
 },
 "a20c985e-7a6a-49f6-a846-f19d44d74acd": {
@@ -22430,8 +22435,8 @@
 "verdict": "OK"
 },
 "f6541dbe-3ab0-432a-8655-5b423cf460d3": {
-"date": "2026-12-21",
-"photo": "festivals-1",
+"date": "2026-12-22",
+"photo": "comiccon-1",
 "verdict": "OK"
 },
 "f654e016-d309-4f35-baff-7d6c09270843": {
