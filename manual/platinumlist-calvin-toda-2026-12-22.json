@@ -1,0 +1,38 @@
+{
+ "note": "22.12: Calvin Harris – bilety w sprzedaży na Platinumlist; Sylwester w TODA (wcześniejsza karta z posta o wynajmie sali była błędna, to jest prawdziwy bilet).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1f892c77-eb50-4220-be98-9dc5fa723e3b",
+   "expect": "Calvin",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "03:00",
+    "price_text": "From AED 350",
+    "official_url": "https://dubai.platinumlist.net/event-tickets/110781/calvin-harris-at-ushuaia-dubai-harbour-experience-in-dubai",
+    "url": "https://dubai.platinumlist.net/event-tickets/110781/calvin-harris-at-ushuaia-dubai-harbour-experience-in-dubai",
+    "category": "music",
+    "description": "Calvin Harris returns to Ushuaïa Dubai Harbour Experience for an open-air night of his dance hits."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "1f892c77-eb50-4220-be98-9dc5fa723e3b"
+ ],
+ "events": [
+  {
+   "title": "New Year's Eve Gala Dinner at TODA",
+   "venue": "Theatre of Digital Art (ToDA), Souk Madinat Jumeirah",
+   "city": "Dubai",
+   "category": "festivals",
+   "start_date": "2026-12-31",
+   "start_time": "20:30",
+   "end_time": "01:00",
+   "price_text": "From AED 1,490",
+   "description": "New Year's Eve gala dinner with a programme across the theatre's 360-degree hall, foyer, lounge and bar.",
+   "url": "https://dubai.platinumlist.net/event-tickets/110533/new-years-eve-gala-dinner-at-toda-in-dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/110533/new-years-eve-gala-dinner-at-toda-in-dubai",
+   "source_name": "Platinumlist"
+  }
+ ]
+}
