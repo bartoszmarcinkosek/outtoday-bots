@@ -1809,6 +1809,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d', ['lm_p_baps_mandir-1']],  // BAPS Hindu Mandir Abu Dhabi – Platinumlist 22.12 (obejrzane, prawdziwe zdjęcie tej świątyni, GPS)
+  ['693c1b98-f242-4c0b-bd53-8f0cac28161f', ['smash_room-1']],  // The Smash Room Al Quoz – Platinumlist 22.12 (obejrzane)
+  ['df36b7e5-578b-41ee-a942-2265fb06552e', ['cricket_indoor-1']],  // WIKIT – Platinumlist 22.12 (obejrzane)
+  ['59a88b8b-f980-4446-9c4c-d1f3875f0fc8', ['neon_game-1']],  // Activate Dubai – Platinumlist 22.12 (obejrzane)
+  ['5a1c914c-b042-4cd5-857c-62ee84b85f25', ['butterfly_leaf-1']],  // Abu Dhabi Butterfly Gardens – Platinumlist 22.12 (obejrzane)
+  ['f3c39eb6-22ba-4536-b4ba-f4dc3209c083', ['golf_indoor-1']],  // Five Iron Golf Mina Seyahi – Platinumlist 22.12 (obejrzane)
+  ['0db4b788-9ac3-4978-9c68-2bcb283e455c', ['golf_indoor-1']],  // Five Iron Golf Business Bay – Platinumlist 22.12 (obejrzane)
+  ['e265a27b-5d49-4987-ae7f-1657f4bbe052', ['softplay_room-1']],  // Koala Kids Dubai Mall – Platinumlist 22.12 (obejrzane)
+  ['c958354f-06df-4189-a961-df61fd1ac955', ['softplay-90']],  // KidsZone Souk Al Bahar – Platinumlist 22.12 (obejrzane)
   ['955800f2-1360-4c2d-bc75-ab3baf3b7ef3', ['dinosaurs-90']],  // Dinosaurs: The Immersive Odyssey – Platinumlist 22.12
   ['b29ce964-6bab-435e-8fb4-6f20fb669bd4', ['kids_indoor-50']],  // 360 Play Adventure Land – Platinumlist 22.12
   ['2562196b-f648-40cb-84dd-930545097065', ['trampoline-1']],  // 360 Play Jump Trampo – Platinumlist 22.12
@@ -1822,13 +1831,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['f6f82581-1066-45d8-9bac-e8bec673978a', ['active-1']],  // Loco Bear – Platinumlist 22.12
   ['afe7a3c8-9c7e-4e8c-984b-9ef494d301ff', ['arcade-92']],  // Glitch Arabia – Platinumlist 22.12
   ['3af48bb0-4a3a-4263-9377-a26a8e09c274', ['gaming-1']],  // Lucky 8 Arcade & Billiards – Platinumlist 22.12
-  ['f3c39eb6-22ba-4536-b4ba-f4dc3209c083', ['golf-52']],  // Five Iron Golf Mina Seyahi – Platinumlist 22.12
-  ['0db4b788-9ac3-4978-9c68-2bcb283e455c', ['golf-52']],  // Five Iron Golf Business Bay – Platinumlist 22.12
-  ['5a1c914c-b042-4cd5-857c-62ee84b85f25', ['butterfly-1']],  // Abu Dhabi Butterfly Gardens – Platinumlist 22.12
-  ['e265a27b-5d49-4987-ae7f-1657f4bbe052', ['softplay-91']],  // Koala Kids Dubai Mall – Platinumlist 22.12
   ['291b7b8a-1ca0-45fd-a460-5c4d49b164ad', ['softplay-90']],  // Koala Kids Al Quoz – Platinumlist 22.12
   ['8905b9e2-8ddd-4ccc-b8e3-a215057c2863', ['arcade-90']],  // PlayDXB – Platinumlist 22.12
-  ['c958354f-06df-4189-a961-df61fd1ac955', ['softplay-91']],  // KidsZone Souk Al Bahar – Platinumlist 22.12
   ['31de1d6c-5a10-4c5e-b5d5-79489048a951', ['escape-90']],  // Prison Island Dubai – Platinumlist 22.12
   ['940c6b4e-a7e1-4909-8475-b5c22a590227', ['kids_indoor-51']],  // Trampo Extreme Dubai Mall – Platinumlist 22.12
   ['8f1aca95-3a0e-4e82-b4f5-d5e08e3f1f09', ['trampoline-1']],  // Trampo Extreme Nakheel Mall – Platinumlist 22.12

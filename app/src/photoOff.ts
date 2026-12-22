@@ -3,10 +3,6 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
-  'b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d', // BAPS Hindu Mandir Abu Dhabi – nie mamy prawdziwego zdjęcia tej świątyni (22.12)
-  '693c1b98-f242-4c0b-bd53-8f0cac28161f', // The Smash Room Al Quoz – brak zdjęcia rage room (22.12)
-  'df36b7e5-578b-41ee-a942-2265fb06552e', // WIKIT – brak zdjęcia symulatora krykieta (22.12)
-  '59a88b8b-f980-4446-9c4c-d1f3875f0fc8', // Activate Dubai – brak zdjęcia sal z grami (22.12)
   '46f389a7-1ca9-4df4-9045-f3229723e998', // Sky Adventures (Szardża) – paralotnie na Al Faya, a dostawało park linowy (tester B 22.12)
   '38590d1d-9a57-436c-9f33-81b847e4d0c7', // Enchanted Gardens at House of Wisdom – świąteczne ogrody w bibliotece, a dostawały scenę EDM z fajerwerkami (tester A 22.12)
   '368c372a-4b60-422d-841b-744405f43284', // Al Qasimia University Ramadan Majlis – ramadanowy majlis z dyskusją, a dostawał grę planszową przy kawie (tester A 22.12)
