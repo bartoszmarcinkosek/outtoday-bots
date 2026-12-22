@@ -61,3 +61,6 @@ c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGe
 1907a535-e17f-47f9-bb92-68ee9539f86d 369687bf-e998-4302-aac6-b2702fda70f4  # 22.12: Furusiyya – dwa prawdziwe terminy na stronie biletów: 9.01 i 23.01.2027
 2a9be1a0-fb9c-45b3-a687-ff3ce2951943 96c757b8-10d1-4bc7-bcd6-c7a675235f16  # 22.12: Under The Stars w Zabeel Park vs Sylwester w JLT Park
 14170977-e53b-478f-b9e9-9bb1fb399cd4 b6cc2108-6c5c-4a56-bba9-3b04dbb3682f  # 22.12: Bisou Bisou w FIVE LUXE JBR vs Naughty Noodles w FIVE Palm Jumeirah
+599b708b-da52-42d2-bfb9-76bb005a54ed f0a53356-8ca5-4d17-8fff-0d08776677db  # 22.12: Al Wasl Dhow – rejs z Dubai Marina vs z Al Seef, dwa osobne bilety
+9edc8a49-de3e-4851-8157-8c407c1f1474 9c6bcb3e-2aeb-4cb1-a278-764d30b2552d  # 22.12: rejs jachtem w Marinie vs impreza w Emirates Golf Club
+9edc8a49-de3e-4851-8157-8c407c1f1474 a505ba65-4e9b-4a1d-82a9-a3d6c95f974b  # 22.12: Falcon Oasis – jacht Premium vs jacht Sapphire, dwa osobne bilety
