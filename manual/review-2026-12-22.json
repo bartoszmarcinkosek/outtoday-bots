@@ -1,0 +1,16 @@
+{
+ "note": "22.12 przegląd dzienny: oczekujące 0, zmiany botów 0; oferty pending bez zmian (ukryte przez kontrolę treści do potwierdzenia u lokalu). Odczyt: Trellis Community Run (May) – godzina 16:30 wpisana ponownie (bot nadpisał na 17:00). Samozatwierdzone – zdjęte: druga karta meczu Kalba–Bani Yas z błędną godziną 19:35 (liga i Platinumlist: 16:50), 'Festive Drinks at Encounter' (karta napojów, nie wydarzenie), cztery karty tylko z konta z okazjami @dubaidailydeals bez potwierdzenia u hotelu na 2026 (Avani Ibn Battuta: wigilia i obiad świąteczny; Dusit Thani: brunch świąteczny i sylwester w VIEW – strona hotelu ma tylko ofertę 2025). Poprawione: Hisaishi & Miyazaki w TODA – start 20:00 i opis bez błędnej ceny 299 (Platinumlist: od 180 AED); pisownia lokalu Bla Bla Bar.",
+ "reject_event_ids": [
+  "fd69e529-6c82-4d67-b8c5-aa9fc9df6286",
+  "c9cfa3b4-2838-49aa-9be1-20757284ac7c",
+  "4b04308d-01c3-4305-a4d2-933dfa12e903",
+  "5535c100-43c3-4a1d-be62-c75851038197",
+  "237d7445-563f-4ac7-8136-86ef743e58be",
+  "ef6c7c02-dccb-4bea-955a-99bda4e54181"
+ ],
+ "update_event_ids": [
+  {"id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7", "set": {"start_time": "16:30"}},
+  {"id": "dc20186f-9603-4107-a846-36cf04da94ba", "set": {"start_time": "20:00", "description": "Pianist Margarita Ryzhenko plays Joe Hisaishi's themes from the Studio Ghibli films of Hayao Miyazaki, including Spirited Away, My Neighbor Totoro and Howl's Moving Castle, with immersive visuals at the Theatre of Digital Art. The solo piano concert lasts about an hour and is open to ages 6 and up."}},
+  {"id": "2ae3aae1-1aad-45b2-ba0b-0a6790962742", "set": {"venue": "Bla Bla Bar"}}
+ ]
+}

@@ -396,3 +396,7 @@ GEO_OTHER_EMIRATE f6b0aa00-c414-4001-8e9b-7a32aab3e1c8  # 20.12: Hatta is Dubai
 GEO_OTHER_EMIRATE ff2b0206-ce36-4198-bb15-3bc5fa40df37  # 20.12: Kalba is Sharjah
 GEO_OTHER_EMIRATE 4f238160-ee73-48e1-904e-01fc63761756  # 20.12: Khor Fakkan is Sharjah
 LONG_EVENT e2d0de6b-018c-43af-bcd4-dbf218fe93c5  # 20.12: exhibition
+CAME_BACK 5be894f5-4339-404e-8233-44a87e3e12fd  # 22.12: odrzucony ff2b0206 to duplikat tej karty (zdjęty przez kontrolę 03:07); ta karta zostaje
+CAME_BACK 910c75e4-53c5-44d1-af82-330171c3afc8  # 22.12: brunch wigilijny Josette z oficjalnego konta ICD Brookfield Place – inna karta niż zdjęta kolacja
+PIN_MISMATCH 635ec3c5-cb6e-4e2f-8713-8caebc18ffc9  # 22.12: Aljada to duża dzielnica, 2.8 km między punktami w porządku
+PIN_SHARED a093b9bf-f430-478e-ac6e-996ecf477410  # 22.12: kilka kart w tym samym resorcie Th8 Palm – wspólna pinezka poprawna
