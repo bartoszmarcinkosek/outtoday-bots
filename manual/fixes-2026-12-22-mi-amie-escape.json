@@ -1,0 +1,5 @@
+{"fix_ids": [
+ {"table": "events", "id": "0bb3668a-3731-401d-9376-dd0f69be3e51", "expect": "Mi Amie", "set": {"official_url": "https://dubai.platinumlist.net/event-tickets/new-years-eve-dinner-and-show-at-mi-amie"}},
+ {"table": "places", "id": "9ad761a4-69c1-4efb-91ec-dc95fa98a4e1", "expect": "Game Over", "set": {"is_indoor": true}},
+ {"table": "places", "id": "73d17e98-e6ae-49b9-8b7a-8cc845e320c0", "expect": "Phobia", "set": {"is_indoor": true}}
+]}
