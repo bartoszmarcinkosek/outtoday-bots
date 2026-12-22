@@ -114,7 +114,7 @@ function Intro({ waiting }: { waiting: boolean }) {
       <Animated.View style={[st.ring, { opacity: ring.interpolate({ inputRange: [0, 1], outputRange: [0.8, 0] }), transform: [{ scale: ring.interpolate({ inputRange: [0, 1], outputRange: [0.3, 5] }) }] }]} />
       <Animated.Image source={require('../assets/splash-icon.png')} style={{ width: 150, height: 150, opacity: sun,
         transform: [{ translateY: sun.interpolate({ inputRange: [0, 1], outputRange: [40, 0] }) }, { scale: sun.interpolate({ inputRange: [0, 1], outputRange: [0.85, 1] }) }] }} />
-      <View style={{ flexDirection: 'row', marginTop: 4 }}>
+      <View style={{ flexDirection: 'row', direction: 'ltr', marginTop: 4 }}>
         {'OutToday'.split('').map((c, i) => (
           <Animated.Text key={i} style={[st.logo, i >= 3 && { color: colors.primary }, { opacity: letters[i],
             transform: [{ translateY: letters[i].interpolate({ inputRange: [0, 1], outputRange: [24, 0] }) }] }]}>{c}</Animated.Text>
