@@ -3601,7 +3601,7 @@
 },
 "2562196b-f648-40cb-84dd-930545097065": {
 "date": "2026-12-22",
-"photo": "kids_indoor-51",
+"photo": "trampoline-1",
 "verdict": "OK"
 },
 "2564c36e-fe29-4850-b567-38a09980b12d": {
@@ -4894,6 +4894,11 @@
 "photo": "dinner-4",
 "verdict": "BAD"
 },
+"340dd853-34b2-43ca-a785-6961853b3207": {
+"date": "2026-12-22",
+"photo": "diving-80",
+"verdict": "OK"
+},
 "34179561-2435-43f5-b881-43c6d9290386": {
 "date": "2026-12-19",
 "photo": "books-61",
@@ -5012,6 +5017,11 @@
 "3593449e-9ba8-4f6f-8477-e689e9f90fab": {
 "date": "2026-12-19",
 "photo": "desert-3",
+"verdict": "OK"
+},
+"359ff761-7e15-4ada-b646-e5c5d84f2835": {
+"date": "2026-12-22",
+"photo": "afternoon_tea-60",
 "verdict": "OK"
 },
 "35a4dc41-87cc-4c5c-ad41-9725d5c111ee": {
@@ -5482,6 +5492,11 @@
 "3af3f91f-58dd-4791-a612-2df9891e29b9": {
 "date": "2026-12-19",
 "photo": "mangrove-60",
+"verdict": "OK"
+},
+"3af48bb0-4a3a-4263-9377-a26a8e09c274": {
+"date": "2026-12-22",
+"photo": "gaming-1",
 "verdict": "OK"
 },
 "3af6e2b2-6437-437d-a53c-d84b223101cf": {
@@ -8509,6 +8524,11 @@
 "photo": "salsa_ladies-70",
 "verdict": "OK"
 },
+"5c76c57f-53b4-465f-b385-f60be4804edf": {
+"date": "2026-12-22",
+"photo": "naturekids-1",
+"verdict": "OK"
+},
 "5c97574f-9043-4e49-8e98-ef28c2a63a2c": {
 "date": "2026-12-19",
 "photo": "parks-61",
@@ -10104,6 +10124,11 @@
 "photo": "day_pass-4",
 "verdict": "OK"
 },
+"6de5c95a-e70e-4ae8-8803-c45a9835bd4e": {
+"date": "2026-12-22",
+"photo": "night_out-8",
+"verdict": "OK"
+},
 "6ded1aee-ca4a-4008-9dcb-f5b842e930b6": {
 "date": "2026-12-09",
 "photo": "community-3",
@@ -11596,8 +11621,8 @@
 },
 "7f5c2c36-e09c-4957-86fa-d10c741a36e2": {
 "date": "2026-12-22",
-"photo": "active-80",
-"verdict": "WEAK"
+"photo": "skatepark-80",
+"verdict": "OK"
 },
 "7f708a46-1af5-40ac-a640-89526bfbb96f": {
 "date": "2026-12-19",
@@ -13034,6 +13059,11 @@
 "photo": "concert-1",
 "verdict": "OK"
 },
+"8f1aca95-3a0e-4e82-b4f5-d5e08e3f1f09": {
+"date": "2026-12-22",
+"photo": "trampoline-1",
+"verdict": "OK"
+},
 "8f36f45e-1670-4de7-af7b-9c8937bdfc11": {
 "date": "2026-12-19",
 "photo": "night_out-8",
@@ -13466,7 +13496,7 @@
 },
 "940c6b4e-a7e1-4909-8475-b5c22a590227": {
 "date": "2026-12-22",
-"photo": "kids_indoor-1",
+"photo": "kids_indoor-51",
 "verdict": "OK"
 },
 "941107c9-46d8-4486-99c9-13f3a491e869": {
@@ -14414,6 +14444,11 @@
 "photo": "afternoon_tea-60",
 "verdict": "OK"
 },
+"9f6e5c32-93a4-4145-947e-d2e484ea1d77": {
+"date": "2026-12-22",
+"photo": "family-1",
+"verdict": "WEAK"
+},
 "9f8af23f-4f14-4f15-a86a-1e79a7e9d553": {
 "date": "2026-12-19",
 "photo": "nye-3",
@@ -14612,6 +14647,11 @@
 "a199389d-188b-4f5b-bb77-c7113df665c9": {
 "date": "2026-12-09",
 "photo": "running-2",
+"verdict": "OK"
+},
+"a199f0d5-9175-4abd-abd7-a9a5a5890560": {
+"date": "2026-12-22",
+"photo": "day_pass-60",
 "verdict": "OK"
 },
 "a19a36ee-4190-4e4c-a007-99afa539d2ea": {
@@ -16156,7 +16196,7 @@
 },
 "b29ce964-6bab-435e-8fb4-6f20fb669bd4": {
 "date": "2026-12-22",
-"photo": "kids_indoor-1",
+"photo": "kids_indoor-50",
 "verdict": "OK"
 },
 "b29edd90-e8d7-4252-8dc7-3cd238c0eb8f": {
@@ -17604,6 +17644,11 @@
 "photo": "motorsport-1",
 "verdict": "OK"
 },
+"c1d326f6-f7a3-4846-a5e9-e6200286b839": {
+"date": "2026-12-22",
+"photo": "brunch-51",
+"verdict": "OK"
+},
 "c1f05eff-afa6-44de-a0cd-5b2bd3458e49": {
 "date": "2026-12-19",
 "photo": "cycling-1",
@@ -17931,7 +17976,7 @@
 },
 "c5eef5fa-950a-44d1-8fb6-d2b5f417ecd3": {
 "date": "2026-12-22",
-"photo": "kids_indoor-1",
+"photo": "kids_indoor-50",
 "verdict": "OK"
 },
 "c5f9ab70-7c19-4d2b-a284-6203eae52c44": {
@@ -19661,7 +19706,7 @@
 },
 "d94734f6-f0a7-48bb-b25d-0e16d43f02ac": {
 "date": "2026-12-22",
-"photo": "museums-2",
+"photo": "lm_al_fahidi-2",
 "verdict": "OK"
 },
 "d94e3425-9161-4d39-8b58-df505e0e7a2a": {
@@ -20277,6 +20322,11 @@
 "e0361c55-e921-43a6-bd4c-84fbf6cf94db": {
 "date": "2026-12-19",
 "photo": "heritage-1",
+"verdict": "OK"
+},
+"e03da23b-1528-4436-9789-367fc218f16a": {
+"date": "2026-12-22",
+"photo": "kids-4",
 "verdict": "OK"
 },
 "e06082af-9ce2-4f84-a742-e36e5565a198": {
@@ -21441,7 +21491,7 @@
 },
 "ecb33190-69b9-452f-a9b3-57fb014741e4": {
 "date": "2026-12-22",
-"photo": "kids_indoor-1",
+"photo": "active-1",
 "verdict": "OK"
 },
 "ecce7b0e-3636-4269-925a-92ec1c735cd6": {
@@ -22471,7 +22521,7 @@
 },
 "f6f82581-1066-45d8-9bac-e8bec673978a": {
 "date": "2026-12-22",
-"photo": "active-80",
+"photo": "active-1",
 "verdict": "OK"
 },
 "f6fb96ee-6f46-4bc3-ad9c-3da3c1096b6b": {
