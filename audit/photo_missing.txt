@@ -1,4 +1,2 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:23 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:49 Dubaj – nadpisywane po każdym przebiegu
 PA|event|d7858bfc-24ce-4cb8-87cc-9e263205665f|Al Ain|food|-|Poolside New Year Brunch|Aloft Al Ain
-PA|deal|1e1e3638-abf6-45fd-bfbb-220c6ed23026|Dubai|dinner|-|Ocean Feast Dinner Buffet|Giardino, Palazzo Versace Dubai · Al Jaddaf
-PA|deal|33f6adf0-6e27-489d-8aa1-91fa59c2aa0c|Dubai|dinner|-|A Taste of Winter Set Menu|Maiden Shanghai, FIVE Palm Jumeirah
