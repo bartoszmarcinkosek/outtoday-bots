@@ -1819,6 +1819,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['0a09cde8-e451-4867-847e-44820ca8f07e', ['bowling-1']],  // Yallah Bowling Sunday 9pm at Dubai Bowling Centre – kule przy torze, bez napisów (kontrola 23.12)
+  ['7689b24a-c8f1-44cc-9add-40c029ac8881', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 1 (DOSC) – nowoczesne żaglówki regatowe na tle Dubaju, jak Heat 2 (kontrola 23.12)
+  ['717cf559-e114-4e9a-a867-8fdc9fc2e0b6', ['lm_p_mushrif_park-1']],  // The Morning Hike – Wake the Right way – poranny marsz w Mushrif Park; prawdziwe zdjęcie tego parku (kontrola 23.12)
+  ['72bb4479-aa22-4b87-8195-44f9bc5d70ce', ['parks-61']],  // Walk & Talk: Weekly Stroll & Social – wieczorny spacer towarzyski w Dubaju; promenada ze spacerującymi, jak przy karcie 80cbe86e (kontrola 23.12)
   ['8001ecc3-8eb9-4192-a069-0f2b6b143ba9', ['day_pass-60']],  // Christmas By The Pool, MiMi’s – 23.12, obejrzane
   ['d7858bfc-24ce-4cb8-87cc-9e263205665f', ['day_pass-40']],  // Poolside New Year Brunch, Aloft Al Ain – 23.12, obejrzane
   ['258e8d91-7aee-464a-93ff-d755987db7fd', ['lm_al_fahidi-4']],  // Traditional Dubai Tour – prawdziwe Al Fahidi – 23.12, obejrzane
