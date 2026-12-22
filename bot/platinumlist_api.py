@@ -145,7 +145,7 @@ def main() -> int:
     uae = [e for e in evs if city_of(e)]
     print(f"Platinumlist API: {len(evs)} pozycji, w ZEA {len(uae)}")
 
-    existing = db.get("events", {"select": "id,title,venue,start_date,start_time,price_text,url,official_url,bot_key,status",
+    existing = db.get("events", {"select": "id,title,venue,start_date,end_date,start_time,price_text,url,official_url,bot_key,status",
                                  "start_date": f"gte.{today}", "limit": "10000"})
     by_slug: dict[str, list[dict]] = {}
     for e in existing:
@@ -225,7 +225,80 @@ def main() -> int:
         keys.add(bk)
         stats["nowe"] += 1
     print("Platinumlist API:", stats)
+    date_check(db, uae, existing, now, args.dry_run, now_iso)
     return 0
+
+
+def date_check(db, uae: list[dict], existing: list[dict], now: dt.datetime, dry: bool, now_iso: str) -> None:
+    """3. KONTROLA DAT (23.12.2026, kontrola jakości – część I). Bot stron-list (źródło „Platinumlist Dubai”) przypisywał wydarzeniu
+    datę sąsiedniej pozycji z listy: 23.12 zdjęte ręcznie 22 karty z tym samym biletem i złą datą (Big Baby Tape 24.12 i 17.04 zamiast
+    3.01, Kumar Sanu 3.01 zamiast 25.12, Sooryaputhran ×4). API podaje prawdziwy termin, więc co dzień:
+      - karta zatwierdzona z linkiem do biletu, której data nie mieści się w żadnym terminie z API, a inna zatwierdzona karta
+        z tym samym biletem ma dobrą datę → karta ze złą datą odrzucona (PL|DATE_REJECT);
+      - zła data, brak drugiej karty, a API zna dokładnie jeden jednodniowy termin → data (i godzina) poprawione (PL|DATE_FIX);
+      - pozostałe → tylko PL|DATE_CHECK do ręcznego sprawdzenia w nocnej kontroli.
+    Bezpiecznik: ponad 40 kart do zmiany w jednym przebiegu = podejrzenie błędu API, nic nie jest zapisywane."""
+    today = now.date()
+    ranges: dict[str, list[tuple[dt.date, dt.date, str]]] = {}
+    unknown: set[str] = set()
+    for ev in uae:
+        s = slug(ev.get("url") or "")
+        if not s:
+            continue
+        st, en = ev.get("start") or 0, ev.get("end") or 0
+        if not st:
+            unknown.add(s)
+            continue
+        sdt = dt.datetime.fromtimestamp(st, TZ)
+        edt = dt.datetime.fromtimestamp(en, TZ) if en and en > st else sdt
+        ranges.setdefault(s, []).append((sdt.date(), edt.date(), sdt.strftime("%H:%M")))
+    todo = []
+    by_slug: dict[str, list[dict]] = {}
+    for e in existing:
+        if e.get("status") != "approved" or not e.get("id"):
+            continue
+        for s in {slug(u) for u in (e.get("url"), e.get("official_url")) if u and "platinumlist" in u} - {None}:
+            by_slug.setdefault(s, []).append(e)
+
+    def fits(e: dict, rs) -> bool:
+        d0 = dt.date.fromisoformat(e["start_date"])
+        d1 = dt.date.fromisoformat(e["end_date"]) if e.get("end_date") else d0
+        # jeden dzień luzu: impreza po północy bywa zapisana z datą poprzedniego wieczoru
+        return any(d0 <= b and d1 >= a - dt.timedelta(days=1) for a, b, _ in rs)
+
+    for s, cards in by_slug.items():
+        rs = ranges.get(s)
+        if not rs or s in unknown:
+            continue
+        good = [e for e in cards if fits(e, rs)]
+        for e in cards:
+            if e in good:
+                continue
+            api = ", ".join(sorted({a.isoformat() if a == b else f"{a.isoformat()}..{b.isoformat()}" for a, b, _ in rs}))[:120]
+            if good:
+                todo.append(("DATE_REJECT", e, {"status": "rejected"}, api))
+            elif len(rs) == 1 and rs[0][0] == rs[0][1] and rs[0][0] >= today:
+                # ta sama impreza może już mieć kartę z dobrą datą pod innym linkiem (strona organizatora) – wtedy bez drugiej kopii
+                if any(o.get("status") == "approved" and o.get("id") != e["id"] and o["start_date"] == rs[0][0].isoformat()
+                       and titles_match(o.get("title") or "", e.get("title") or "") for o in existing):
+                    todo.append(("DATE_REJECT", e, {"status": "rejected"}, api))
+                    continue
+                fix = {"start_date": rs[0][0].isoformat(), "start_time": rs[0][2]}
+                if e.get("end_date"):
+                    fix["end_date"] = None
+                todo.append(("DATE_FIX", e, fix, api))
+                good.append(e)  # kolejna karta tego samego biletu ze złą datą jest już tylko kopią
+            else:
+                todo.append(("DATE_CHECK", e, None, api))
+    writes = [t for t in todo if t[2]]
+    if len(writes) > 40:
+        print(f"PL|DATE_STOP|{len(writes)} kart do zmiany – za dużo, nic nie zapisuję (sprawdź API)")
+        writes = []
+    for kind, e, fix, api in todo:
+        print(f"PL|{kind}|{e['id']}|{(e.get('title') or '')[:70]}|karta {e['start_date']}|API {api}")
+        if fix and not dry and (kind, e, fix, api) in writes:
+            db.update("events", {"id": e["id"]}, {**fix, "updated_at": now_iso})
+    print(f"PL|DATE_SUM|sprawdzone bilety {len(by_slug)}|odrzucone {sum(t[0] == 'DATE_REJECT' for t in todo)}|poprawione {sum(t[0] == 'DATE_FIX' for t in todo)}|do sprawdzenia {sum(t[0] == 'DATE_CHECK' for t in todo)}")
 
 
 if __name__ == "__main__":

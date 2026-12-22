@@ -1046,6 +1046,16 @@ class DB:
             raise RuntimeError(f"upsert {table}: {r.status_code} {r.text[:300]}")
 
 
+def gate_recheck(table: str, ident: str) -> bool:
+    """23.12.2026: w przebiegach z bramką jakości (QA_GATE_WORKFLOWS) czekająca karta nie jest zatwierdzana wprost – jej id trafia
+    do qa_gate.jsonl i decyduje „QA after bots” (przejdzie → approved, nie przejdzie → zostaje pending). Zwraca True, gdy zapisano."""
+    if os.environ.get("GITHUB_WORKFLOW") not in QA_GATE_WORKFLOWS:
+        return False
+    with open(os.environ.get("QA_GATE_FILE", "qa_gate.jsonl"), "a") as fh:
+        fh.write(json.dumps({"t": table, "id": ident}) + "\n")
+    return True
+
+
 def auto_ok(item: dict, source: dict) -> bool:
     """Bot sam zatwierdza wpis, gdy data i miejsce są pewne (potwierdzone cytatem z oficjalnego źródła).
     Brak ceny lub godziny nie blokuje: apka pokazuje wtedy "check the official page" (decyzja użytkownika 17.11)."""
@@ -1437,8 +1447,14 @@ def main() -> int:
                     if it.get("ticket_url"):
                         upd["url"] = it["ticket_url"]
                 if auto_ok(it, src) and src_key(src["name"]) not in db.probation():
-                    upd.update({"status": "approved", "verified_at": now_iso,
-                                "evidence": {**it["evidence"], "auto": True}})
+                    # 23.12.2026 (kontrola jakości, część I): to zatwierdzenie omijało bramkę – karta zatrzymana przez „QA after bots”
+                    # (ten sam bilet z inną datą, duplikat) wracała do apki przy następnym przebiegu bota (22 karty Platinumlist ze złą
+                    # datą zdjęte 23.12, „Kalba FC vs Baniyas FC” 22.12). W przebiegach z bramką karta zostaje pending i idzie do kontroli.
+                    if gate_recheck("events", match["id"]):
+                        upd["updated_at"] = now_iso
+                    else:
+                        upd.update({"status": "approved", "verified_at": now_iso,
+                                    "evidence": {**it["evidence"], "auto": True}})
             else:
                 # --- REGUŁA (25.11.2026, decyzja właściciela): PIERWSZEŃSTWO ORGANIZATORA ---
                 # To samo wydarzenie jest już w apce ze sprzedawcy biletów lub portalu, a teraz podaje je sam organizator:
@@ -1518,9 +1534,15 @@ def auto_approve_pending(db: "DB", sources: list[dict], now_iso: str) -> int:
             ev["price"] = f"{fe['quote']} ({fe['url']})"
             upd.update(price_text="Free entry", is_free=True, price_min_aed=0, gaps=item["gaps"], evidence=ev)
         if auto_ok(item, src) and src_key(src["name"]) not in db.probation():
-            ev["auto"] = True
-            upd.update(status="approved", verified_at=now_iso, evidence=ev)
-            n += 1
+            # 23.12.2026: jak wyżej – czekające karty zatwierdza bramka jakości, nie ten przegląd (omijał kontrolę duplikatów i dat)
+            # (minione czekające karty nie idą do bramki i nie są zatwierdzane – w apce i tak ich nie widać)
+            if os.environ.get("GITHUB_WORKFLOW") in QA_GATE_WORKFLOWS:
+                if (r.get("end_date") or r["start_date"]) >= today_uae().isoformat() and gate_recheck("events", r["id"]):
+                    upd["updated_at"] = now_iso
+            else:
+                ev["auto"] = True
+                upd.update(status="approved", verified_at=now_iso, evidence=ev)
+                n += 1
         if upd:
             upd["updated_at"] = now_iso
             db.update("events", {"id": r["id"]}, upd)

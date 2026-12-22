@@ -133,6 +133,15 @@ if _gf and os.path.exists(_gf):
     else:
         GATE = json.load(open(_gf))
 GATE_IDS = {i for ids in GATE.values() for i in ids}
+# 23.12.2026 (część I): id z pliku bramki, którego nie ma wśród wczytanych wierszy (np. czekająca karta wysłana do ponownej
+# kontroli przez run.py gate_recheck), było na końcu zatwierdzane BEZ kontroli. Brakujące wiersze są dociągane po id.
+_have = {x["id"] for x in events + deals + places}
+for _t, _rows, _cols in (("events", events, "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text"),
+                         ("deals", deals, "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until"),
+                         ("places", places, "id,name,city,official_url,status,category,description")):
+    _miss = [i for i in GATE.get(_t, []) if i not in _have]
+    for _k in range(0, len(_miss), 60):
+        _rows += db.get(_t, {"select": _cols, "id": f"in.({','.join(_miss[_k:_k + 60])})", "status": "in.(approved,pending)"})
 for x in events + deals + places:
     if x["id"] in GATE_IDS:
         x["status"] = "approved"

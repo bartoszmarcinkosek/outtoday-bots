@@ -1,0 +1,1 @@
+{"note":"Kontrola 03:07 (23.12.2026): dwie poprawki pominięte w pliku -a (tytuł z pionową kreską).","fix_ids":[{"table":"events","id":"717cf559-e114-4e9a-a867-8fdc9fc2e0b6","expect":"Morning Hike","set":{"city":"Dubai"}},{"table":"events","id":"9459b4ca-3395-4639-a072-dc2b6ff3feb7","expect":"Lost City","set":{"status":"rejected"}}]}
