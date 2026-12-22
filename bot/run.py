@@ -692,6 +692,7 @@ def clean_output(out) -> dict:
 
 
 # Miejsca za granicą, które pojawiają się na stronach partnerów z ZEA (wystawy wyjazdowe, Biennale itp.).
+OFFSITE_EVENT = re.compile(r"\b(weigh[- ]?ins?|press conference|open workouts?|media day)\b", re.I)
 ABROAD = re.compile(r"\b(irish museum|imma|dublin|ireland|london|paris|new york|venice|venezia|berlin|tokyo|beirut|cairo|"
                     r"riyadh|jeddah|doha|kuwait|muscat|bahrain|manama|amman|istanbul|mumbai|delhi|karachi|lahore|"
                     r"united kingdom|france|germany|italy|usa|india|pakistan|saudi arabia|qatar|oman|egypt|lebanon|jordan)\b")
@@ -758,14 +759,18 @@ def check_item(raw: dict, page_norm: str, link_urls: set[str], source: dict, pag
     venue = (raw.get("venue") or "").strip() or None
     vq = ev.get("venue")
     default_venue = source.get("default_venue")
+    # 22.12.2026: wydarzenie towarzyszące (ważenie, konferencja prasowa, otwarty trening) bywa poza obiektem źródła
+    # (ważenie Jake Paul – CoveBeach JBR, karta miała Coca-Cola Arena) -> nie doklejamy i nie wpisujemy miejsca domyślnego;
+    # bez miejsca ze strony karta czeka (gap "venue") zamiast trafić do apki ze złym miejscem.
+    offsite = bool(OFFSITE_EVENT.search(item.get("title") or raw.get("title") or ""))
     if venue and quote_on_page(vq, page_norm):
         # sala w obiekcie (np. "Main Auditorium") -> "Main Auditorium, Dubai Opera, Downtown Dubai"
-        if source.get("single_venue") and default_venue and not titles_match(venue, default_venue) \
+        if source.get("single_venue") and default_venue and not offsite and not titles_match(venue, default_venue) \
                 and not set(_tokens(default_venue.split(",")[0])) <= set(_tokens(venue)):
             venue = f"{venue}, {default_venue}"
         item["venue"] = venue
         item["evidence"]["venue"] = vq
-    elif default_venue and (source.get("single_venue") or (venue and norm(venue) == norm(default_venue))):
+    elif default_venue and not offsite and (source.get("single_venue") or (venue and norm(venue) == norm(default_venue))):
         item["venue"] = default_venue
         item["evidence"]["venue"] = "domyślne miejsce źródła"
     else:

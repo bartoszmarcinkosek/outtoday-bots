@@ -10,7 +10,9 @@
     "https://www.coca-cola-arena.com/events"
    ],
    "default_venue": "Coca-Cola Arena, City Walk",
-   "trusted": true
+   "trusted": true,
+   "hint": "Side events such as public weigh-ins, press conferences or open workouts are often held AWAY from the arena (e.g. at a beach club in JBR). For such an event return the place its own page names as the venue; never assume the arena.",
+   "note": "22.12.2026: ważenie Jake Paul vs Doumbé (CoveBeach, JBR) weszło z miejscem areny – hint + reguła OFFSITE_EVENT w run.py."
   },
   {
    "id": "dubai_opera",
