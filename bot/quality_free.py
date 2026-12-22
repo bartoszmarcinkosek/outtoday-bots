@@ -151,6 +151,12 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
                     out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")
+        import hours_sync as HS   # 23.12.2026: tekst godzin poprawiony, a pole „otwarte teraz” zostawało stare (36 miejsc)
+        for r in db.get("places", {"select": "id,name,city,hours_text,hours", "status": "eq.approved", "limit": "20000"}):
+            _h = HS.parse(r.get("hours_text"))
+            if _h and HS.norm(r.get("hours")) != HS.norm(_h):
+                db.update("places", {"id": r["id"]}, {"hours": _h})
+                out("AUTOFIX_HOURS", "places", r, f"„otwarte teraz” wyrównane do tekstu: {r['hours_text']}")
     except Exception as e:  # poprawki są dodatkiem – raport ma powstać także wtedy, gdy się nie udadzą
         print(f"QF|WARN|autofix: {e}")
 print("QF|SUM|" + "|".join(f"{k}={v} (nowe {NEW[k]}, stare {v - NEW[k]})" for k, v in SUM.items()))

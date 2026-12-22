@@ -4,7 +4,7 @@ Wynik: manual/hours-google-<data>.json (update_place_ids: hours_text + hours) ->
 22.12.2026 (Bartosz: „na zawsze”): OFICJALNA STRONA WYGRYWA Z GOOGLE – bot/hours_official.py. Karta z linkiem: godziny z Google wchodzą tylko,
 gdy strona ich nie zaprzecza; „24h” dodatkowo wymaga strony, którą da się przeczytać. Sprzeczność -> audit/content_issues.txt (open).
 RECHECK=1: nic nie ustawia, tylko porównuje zatwierdzone karty z godzinami z Google z ich stronami."""
-import json, os, sys, datetime as dt
+import json, os, re, sys, datetime as dt
 import requests
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R  # noqa: E402
@@ -34,6 +34,12 @@ def official(r, hours):
         else:
             p = BR.fetch(u)
             txt = (p.get("full_text") or p.get("text") or "") if int(p.get("status") or 0) < 400 else ""
+            try:  # godziny schowane w zakładkach strony (BOUNCE) są tylko w kodzie HTML
+                q = requests.get(u, timeout=20, headers={"User-Agent": R.USER_AGENT})
+                if q.status_code < 400:
+                    txt += " . " + re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", q.text))
+            except Exception:  # noqa: BLE001
+                pass
     except Exception:  # noqa: BLE001
         txt = ""
     ok, why, found = HO.verdict(txt, hours)

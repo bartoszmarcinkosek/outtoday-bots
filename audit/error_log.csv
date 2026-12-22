@@ -163,3 +163,5 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 22.12.2026;zdjęcie basenu przy samej plaży;;6af47a26-4956-4f2e-8419-762633c38632;Watersports Bab Al Nojoum: basen -> kajaki i SUP;photos.ts: NO_POOL + basen odpada, gdy opis mówi o samej plaży (HAS_POOL = wyjątki)
 22.12.2026;godziny z Google sprzeczne z oficjalną stroną;Google Maps (hours_google);e0e95d4f;Flamingo Beach: 24h -> 06:00–20:00, okolica Al Nadiyah;bot/hours_official.py: oficjalna strona wygrywa z Google
 22.12.2026;godziny z Google sprzeczne z oficjalną stroną;Google Maps (hours_google);af6a20cd;Abra Creek Crossing: 24h -> od 06:00;bot/hours_official.py: oficjalna strona wygrywa z Google
+23.12.2026;„otwarte teraz” niezgodne z tekstem godzin;poprawki hours_text bez pola hours;36 miejsc;pole hours wyrównane do tekstu;hours_sync.py: manual_add zmienia oba pola naraz + co noc QF|AUTOFIX_HOURS na całej bazie
+23.12.2026;godziny z Google sprzeczne z oficjalną stroną;Google Maps (hours_google);0f77e92b, 7299424b, db06b863;BOUNCE ×2 godziny ze strony lokalu, LEGOLAND – zależne od dnia;hours_official.py: czyta też zakładki strony, pomija infolinię

@@ -175,6 +175,9 @@ def main() -> int:
                 elif str(_exp).lower() not in _cur.lower():
                     print(f"FIX|SKIP|{r['table']}|{r['id']}|tytuł się nie zgadza: oczekiwano „{_exp}”, karta to „{_cur[:60]}”")
                     continue
+            if r["table"] == "places" and "hours_text" in fix:   # 23.12.2026: razem z tekstem zmienia się pole „otwarte teraz”
+                import hours_sync as _hs
+                fix["hours"] = _hs.parse(fix["hours_text"])       # None = tekst nietypowy, przeliczy go hours.py
             if fix and _row:
                 db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
@@ -293,6 +296,9 @@ def main() -> int:
             print(f"~ event ukryty do potwierdzenia: {i}")
         for r in data.get("update_place_ids", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("name", "area", "city", "description", "hours_text", "hours", "official_url", "price_text", "is_free")}
+            if "hours_text" in fix and "hours" not in fix:   # 23.12.2026: jak w fix_ids
+                import hours_sync as _hs
+                fix["hours"] = _hs.parse(fix["hours_text"])
             if fix:
                 db.update("places", {"id": r["id"]}, fix)
                 print(f"~ miejsce poprawione: {r['id']} {fix}")

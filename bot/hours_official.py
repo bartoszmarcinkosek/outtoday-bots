@@ -24,8 +24,12 @@ def _m(h, mi, ap):
     return (h % 24) * 60 + int(mi or 0)
 
 
+# godziny infolinii / recepcji telefonicznej to nie godziny miejsca (BOUNCE: „Call Center Working Hours 11 AM – 9 PM”)
+CALL = re.compile(r"call cent(er|re)[^.]{0,60}|\+?971[\d\s,+]{7,40}\([^)]{0,30}\)", re.I)
+
+
 def ranges(text):
-    t = re.sub(r"\s+", " ", html.unescape(text or ""))
+    t = CALL.sub(" ", re.sub(r"\s+", " ", html.unescape(text or "")))
     out = []
     for m in RANGE.finditer(t):
         a, b = m.group(3), m.group(6)
