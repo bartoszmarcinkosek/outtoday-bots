@@ -408,4 +408,8 @@ export const PHOTO_OFF = new Set<string>([
   '717cf559-e114-4e9a-a867-8fdc9fc2e0b6', // The Morning Hike   Wake the Right way – AI 2026-12-22: Shows an indoor boxing arena at night, not a morning hike in a park. (było sport-4)
   '72bb4479-aa22-4b87-8195-44f9bc5d70ce', // Walk & Talk: Weekly Stroll & Social – AI 2026-12-22: A seated lecture hall doesn't match an outdoor social walk. (było talk-1)
   'ce79fd6b-7668-4bcf-ab83-3b43585776b0', // Junior Climbers Program – AI 2026-12-22: Kite-flying family scene does not match a youth climbing programme for ages 12 to 16. (było family-1)
+  '0a09cde8-e451-4867-847e-44820ca8f07e', // Yallah Bowling Sunday 9pm at Dubai Bowling Centre – AI 2026-12-22: Shows padel, but the card is about bowling at a bowling centre. (było sport-50)
+  '165d0514-27a9-4c2f-a760-0a82385433e9', // Winter Camp 2026 (4 to 6 years): Playful Typography – AI 2026-12-22: Soft-play hall shown for an art workshop at Tashkeel, a different kind of venue (było kids-1)
+  '56288406-4227-405d-8f3f-37edfbba2333', // Winter Camp 2026 (4 to 6 years): Abstract Clay Structure – AI 2026-12-22: Clay art workshop card shows a soft-play playground, not a clay or art workshop. (było kids-1)
+  '7689b24a-c8f1-44cc-9add-40c029ac8881', // UAE Modern Sailing Championship - Heat 1 – AI 2026-12-22: Tennis court photo for a sailing championship at DOSC; wrong sport and venue type. (było sport-3)
 ]);

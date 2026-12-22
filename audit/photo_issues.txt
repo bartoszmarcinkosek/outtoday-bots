@@ -472,3 +472,7 @@
 2026-12-22 | event | 717cf559-e114-4e9a-a867-8fdc9fc2e0b6 | The Morning Hike   Wake the Right way | got sport-4 | AI: Shows an indoor boxing arena at night, not a morning hike in a park.
 2026-12-22 | event | 72bb4479-aa22-4b87-8195-44f9bc5d70ce | Walk & Talk: Weekly Stroll & Social | got talk-1 | AI: A seated lecture hall doesn't match an outdoor social walk.
 2026-12-22 | event | ce79fd6b-7668-4bcf-ab83-3b43585776b0 | Junior Climbers Program | got family-1 | AI: Kite-flying family scene does not match a youth climbing programme for ages 12 to 16.
+2026-12-22 | event | 0a09cde8-e451-4867-847e-44820ca8f07e | Yallah Bowling Sunday 9pm at Dubai Bowling Centre | got sport-50 | AI: Shows padel, but the card is about bowling at a bowling centre.
+2026-12-22 | event | 165d0514-27a9-4c2f-a760-0a82385433e9 | Winter Camp 2026 (4 to 6 years): Playful Typography | got kids-1 | AI: Soft-play hall shown for an art workshop at Tashkeel, a different kind of venue
+2026-12-22 | event | 56288406-4227-405d-8f3f-37edfbba2333 | Winter Camp 2026 (4 to 6 years): Abstract Clay Structure | got kids-1 | AI: Clay art workshop card shows a soft-play playground, not a clay or art workshop.
+2026-12-22 | event | 7689b24a-c8f1-44cc-9add-40c029ac8881 | UAE Modern Sailing Championship - Heat 1 | got sport-3 | AI: Tennis court photo for a sailing championship at DOSC; wrong sport and venue type.
