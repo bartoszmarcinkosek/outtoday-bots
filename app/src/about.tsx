@@ -13,6 +13,13 @@ const PRIVACY_URL = 'https://outtodayapp.github.io/privacy.html';
 const VERSION: string = requireOptionalNativeModule<{ nativeApplicationVersion?: string }>('ExpoApplication')?.nativeApplicationVersion
   ?? (require('../app.json') as { expo: { version: string } }).expo.version;
 
+const PLAY_URL = 'https://play.google.com/store/apps/details?id=ae.outtoday.app';
+function rateApp() {
+  if (Platform.OS === 'ios') { Linking.openURL('https://apps.apple.com/app/id6837590273?action=write-review').catch(() => undefined); return; }
+  // Android: aplikacja Sklep Play; gdy jej nie ma (np. Huawei) – strona w przeglądarce
+  Linking.openURL('market://details?id=ae.outtoday.app').catch(() => Linking.openURL(PLAY_URL).catch(() => undefined));
+}
+
 // Ekran "About": czym jest apka, skąd dane, prywatność, kontakt.
 export function AboutSheet(props: { visible: boolean; onClose: () => void; onSuggest: () => void; onTour?: () => void }) {
   return (
@@ -28,6 +35,8 @@ export function AboutSheet(props: { visible: boolean; onClose: () => void; onSug
       </Text>
       <Row icon="add-circle-outline" label="Suggest an event" onPress={() => { props.onClose(); setTimeout(props.onSuggest, 450); }} />
       {props.onTour && <Row icon="sparkles-outline" label="Welcome tour" onPress={() => { props.onClose(); setTimeout(props.onTour!, 450); }} />}
+      {/* 22.12.2026 Bartosz: stały przycisk oceny – otwiera od razu stronę oceny w sklepie */}
+      <Row icon="star-outline" label="Rate OutToday" onPress={rateApp} />
       <Feedback />
       <Row icon="mail-outline" label="Email us"
         onPress={() => Linking.openURL(`mailto:${REPORT_EMAIL}?subject=${encodeURIComponent('OutToday feedback')}`)} />
