@@ -1,3 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-22 15:00 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-22 16:56 Dubaj – nadpisywane po każdym przebiegu
 PA|event|d7858bfc-24ce-4cb8-87cc-9e263205665f|Al Ain|food|-|Poolside New Year Brunch|Aloft Al Ain
 PA|place|258e8d91-7aee-464a-93ff-d755987db7fd|Dubai|daytrips|-|Traditional Dubai Tour|Old Dubai
