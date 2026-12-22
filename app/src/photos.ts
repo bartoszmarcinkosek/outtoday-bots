@@ -1819,6 +1819,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['8001ecc3-8eb9-4192-a069-0f2b6b143ba9', ['day_pass-60']],  // Christmas By The Pool, MiMi’s – 23.12, obejrzane
+  ['d7858bfc-24ce-4cb8-87cc-9e263205665f', ['day_pass-40']],  // Poolside New Year Brunch, Aloft Al Ain – 23.12, obejrzane
+  ['258e8d91-7aee-464a-93ff-d755987db7fd', ['lm_al_fahidi-4']],  // Traditional Dubai Tour – prawdziwe Al Fahidi – 23.12, obejrzane
   ['f7d12d10-1d2a-4f7d-9764-6daea3904e8e', ['dj-41']],  // Bioxial at Bâoli (DJ set) – gitarzysta akustyczny (tester B 23.12)
   ['76dfdbff-75c8-4abc-ae82-045cdc4ec8ed', ['night_out-8']],  // Ladies-Only Winter Bonfire Night (plaża, UAQ) – kobieta przy barze z barmanem; ognisko na plaży (tester B 23.12)
   ['070c11fe-7bad-463f-beb0-663e0e56cb5b', ['comedy-3']],  // Bad Weather: True Crime Edition – komediowy kryminał z improwizacją, nie scena plenerowa (tester A 23.12)
