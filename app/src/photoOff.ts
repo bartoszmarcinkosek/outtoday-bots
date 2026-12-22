@@ -388,4 +388,13 @@ export const PHOTO_OFF = new Set<string>([
   '19c82e7b-972f-49df-be49-e848ab3fbd08', // New Year's Eve 2027 at Rock Bottom Café – AI 2026-12-22: Rock concert picture for a Latin-themed dance party with a Dubai fireworks view (było rock-1)
   '66efaf5c-6602-4510-bb8c-f47b52e96ea5', // New Year Gala Dinner – Under The Stars at Jumeirah Zabeel Saray – AI 2026-12-22: Skyline appears to be another city's harbour, not Palm Jumeirah or a Dubai hotel venue. (było nye-40)
   'af3eb621-8607-4ef1-ad8a-7da1c5849b03', // Festive Village and Motown New Year's Eve – AI 2026-12-22: Waterfront and sea setting doesn't fit an inland golf club in DAMAC Hills. (było nye-3)
+  '18fa6cbc-fff4-4b16-b457-04fcd3295147', // GCC Elite Investors Dinner in Dubai – AI 2026-12-22: Evening beach scene doesn't match a 16:30 indoor-style networking pitch dinner at a hotel (było dinner-50)
+  '8001ecc3-8eb9-4192-a069-0f2b6b143ba9', // Christmas By The Pool at MiMi's Pool Club – AI 2026-12-22: Card is an afternoon poolside party; photo is an evening indoor dinner setting (było xmas-109)
+  'b309643e-9030-43e1-99b4-8280800a4fa7', // Animenia Abu Dhabi 2027 – AI 2026-12-22: Clearly night festival picture for a 16:00 daytime anime festival (było festivals-3)
+  '005ee031-55c0-478f-bc68-7970b5b636e5', // Love by the Course Tasting Menu – AI 2026-12-22: Shows Western steak and pasta on a terrace, but the card is an Indian tasting menu in an indoor dining room. (było dinner-1)
+  '1e1e3638-abf6-45fd-bfbb-220c6ed23026', // Ocean Feast Dinner Buffet – AI 2026-12-22: Shows Middle Eastern grill and mezze, not a seafood buffet at an Italian-style venue. (było dinner-5)
+  '33f6adf0-6e27-489d-8aa1-91fa59c2aa0c', // A Taste of Winter Set Menu – AI 2026-12-22: Steakhouse dinner shown for a Chinese festive set menu; wrong cuisine. (było dinner-4)
+  '630a77d4-400e-41ef-82b7-c054800cb3cc', // Brunch for Two at DOORS – AI 2026-12-22: Clearly a night party scene, but the card is a daytime 14:00 brunch deal. (było brunch-62)
+  'b39d78d6-9889-4683-80d9-81a225a917d9', // Steak Saturdays – AI 2026-12-22: Card is a steak deal, but the photo shows fish and salad, not steak. (było lunch-50)
+  'e5c35799-f317-49e9-a4f2-8e874a7cc017', // Unconventional Omakase – AI 2026-12-22: Steak dinner shown for a Japanese omakase tasting menu, which should show sushi or similar. (było dinner-4)
 ]);
