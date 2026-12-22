@@ -23,3 +23,6 @@ f2fae414 7c8a9cff # Candlelight – dwa programy
 829de7c4 ecabb4ce # Emirati Film Month: As One – program z powtórkami filmów w kolejnych tygodniach; strona Cultural Foundation zamknięta dla bota (19.12, niepotwierdzone)
 83eeac60 a823527b # House of Bâoli – strona podaje dwa terminy: 27 Dec & 10 Jan (19.12)
 04119c13 eedd7feb # 21.12: Cinema Akil 22.12 – Home Alone i Kiki's Delivery Service to dwa różne seanse
+2b1e16e4 e03da23b # 23.12: Leo & Loona – Yas Mall i Dalma Mall to dwa oddziały
+369687bf 1907a535 # 23.12: Furusiyya – strona biletów podaje dwa terminy: 9 i 23 stycznia
+794dbdc3 c65947bc # 23.12: Dubai Bowling Centre ≠ Dubai International Bowling Centre (dwie kręgielnie)

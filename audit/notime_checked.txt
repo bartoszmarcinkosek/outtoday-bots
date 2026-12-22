@@ -2128,3 +2128,14 @@
 2026-12-22 | 9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1 | not stated (Instagram)
 2026-12-22 | 7ed0563c-52ea-4e27-aeba-0c3d39fa07af | unreadable (Instagram NO_POST)
 2026-12-22 | c6d8e265-859e-4b7e-bdfb-c4c4744fa772 | set
+2026-12-23 | 5810a381-2161-4d35-bba8-93cb2c4c768e | not stated (dwa dni z różnymi godzinami)
+2026-12-23 | 6b795e9c-ea91-4b8e-a632-a21a20c62031 | not stated
+2026-12-23 | fa97a56e-b274-41bb-b80a-d3fc80595f11 | not stated
+2026-12-23 | 1a4a5b3a-5ee9-4af3-b2e2-06567426a212 | not stated
+2026-12-23 | aeff2c7a-f475-4659-b16c-62b680b43e0d | not stated (strona i wyszukiwanie bez godziny)
+2026-12-23 | 95fc3b10-4979-43f2-9fce-d9196186f7bb | not stated (TBC)
+2026-12-23 | 5f10766c-060c-4afd-aa88-7311525212dd | not stated (karta zdjęta jako duplikat)
+2026-12-23 | af3eb621-8607-4ef1-ad8a-7da1c5849b03 | set
+2026-12-23 | 866ce760-e2b0-4275-9ad3-686c41fa5a1e | not stated
+2026-12-23 | d7429683-e826-4746-8b3f-4b936fca0d55 | not stated
+2026-12-23 | 0ca9e4cc-f238-4beb-b5f1-fbbc4182d064 | not stated (dwa spektakle dziennie)

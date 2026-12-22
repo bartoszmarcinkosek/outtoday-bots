@@ -1,0 +1,618 @@
+{
+ "note": "Kontrola 03:07 (23.12.2026): poprawki po sprawdzeniu na stronach organizatorów / sprzedawców biletów. Zdjęte: karty ze złą datą przy tym samym bilecie Platinumlist, duplikaty, wyprzedane, odwołane, wyjazdy poza ZEA.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "e2b977b4-dfce-4a7c-b222-c2ce0e08eecb",
+   "set": {
+    "price_text": "AED 300 per day; AED 1,500 for the full week",
+    "is_free": false
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d8f3320-47aa-4c78-857a-3a5b5677f5b8",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "Sunset Hatha Yoga at Sunset Beach"
+  },
+  {
+   "table": "events",
+   "id": "72bb4479-aa22-4b87-8195-44f9bc5d70ce",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "Walk & Talk: Weekly Stroll & Social"
+  },
+  {
+   "table": "events",
+   "id": "b87704b8-39b2-4a4f-b8b3-94a0a7f33fb9",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "AFC Smashers Badminton"
+  },
+  {
+   "table": "events",
+   "id": "717cf559-e114-4e9a-a867-8fdc9fc2e0b6",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "The Morning Hike / Wake the Right way"
+  },
+  {
+   "table": "events",
+   "id": "9459b4ca-3395-4639-a072-dc2b6ff3feb7",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "The Lost City / Journey Across Colombia"
+  },
+  {
+   "table": "events",
+   "id": "df45d11e-6d8d-4ef9-9a3c-1477f45343da",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "The Great Oman Getaway: A Salalah Eid Jo"
+  },
+  {
+   "table": "places",
+   "id": "98e6a3f6-7ab1-46a6-8d11-69a3e4bb42d2",
+   "set": {
+    "hours_text": "Daily 10:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e265a27b-5d49-4987-ae7f-1657f4bbe052",
+   "set": {
+    "hours_text": "Daily 10:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "693c1b98-f242-4c0b-bd53-8f0cac28161f",
+   "set": {
+    "hours_text": "Mon–Thu 13:00–22:00; Fri–Sat 13:00–23:00; Sun 13:00–22:00",
+    "price_text": "From AED 199 per person"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2d2d933e-3f5e-48dc-b095-0fb95699d3fc",
+   "set": {
+    "hours_text": "Mon–Thu 15:00–23:00; Fri 13:00–23:30; Sat–Sun 10:00–23:30"
+   }
+  },
+  {
+   "table": "places",
+   "id": "143c0e0e-331b-4f73-8c0d-26da1770614c",
+   "set": {
+    "hours_text": "Mon–Fri 14:00–22:00; Sat–Sun 10:00–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412",
+   "set": {
+    "hours_text": "Daily 05:00–19:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3171b310-216b-4031-94c3-d94e7ce6bad4",
+   "set": {
+    "hours_text": "Mon–Thu 12:00–23:00; Fri–Sun 12:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a2e16499-76f5-4588-b3a9-fe6871204a24",
+   "set": {
+    "hours_text": "Daily 09:00–18:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "bcaed5a7-6760-467f-9ecd-c62ee763c61c",
+   "set": {
+    "hours_text": "Daily 06:00–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c32141ca-273a-41d5-986b-894f9da02e18",
+   "set": {
+    "hours_text": "Pool & beach daily 10:00–19:00; restaurant 09:00–19:00; Sea Lounge 12:00–20:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "81a28419-1300-4312-ac4a-7b3cec625083",
+   "set": {
+    "hours_text": "Daily 10:00–02:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e97e5546-47e4-4f24-8d40-38502045cd09",
+   "set": {
+    "end_time": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a199f0d5-9175-4abd-abd7-a9a5a5890560",
+   "set": {
+    "price_text": "From AED 99"
+   }
+  },
+  {
+   "table": "events",
+   "id": "196a9e24-0bbc-4f9c-8f5b-51e6ee2aa068",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "New Year's Eve Gala Dinner at TODA"
+  },
+  {
+   "table": "events",
+   "id": "0bb3668a-3731-401d-9376-dd0f69be3e51",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "New Year's Eve Dinner and Show at Mi Ami"
+  },
+  {
+   "table": "events",
+   "id": "be48ec09-46a4-40b8-bfb6-0cc5f654d87b",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "The Prima Ballerina Brunch – Christmas D"
+  },
+  {
+   "table": "events",
+   "id": "961bc536-fb05-48a9-8578-f3bb96e82992",
+   "set": {
+    "description": "A Christmas Eve unlimited samgyupsal barbecue with dessert at Yuraku, the restaurant at Asiana Hotel Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "191ac245-f25b-4ea8-88b6-f884a2108e38",
+   "set": {
+    "price_text": "Adults AED 200 with soft beverages; children 6–12 AED 100; under 6 free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbdbe5e7-36ee-4a53-b1fe-0d3f96196548",
+   "set": {
+    "description": "A festive brunch shared across two venues, with three courses, bottomless drinks and live entertainment through the afternoon."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ab80b706-502f-4ae1-bd95-c78d2aa45b90",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a725be55-9598-4c4a-995c-9fc1c6c859c5",
+   "set": {
+    "description": "A festive late-night Christmas Eve carvery with starters, mains, desserts and unlimited beverages."
+   }
+  },
+  {
+   "table": "events",
+   "id": "006458f2-ada1-4eca-831e-a6626ef39067",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b882f3cc-fe49-4ddb-b2dd-bbfc7f8d029c",
+   "set": {
+    "description": "A Sunday roast at UBK, the bar and kitchen at Th8 Palm, with chicken, beef or lamb, roast potatoes, Yorkshire pudding and gravy, plus one complimentary glass of hops or grapes."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6b8f714-2308-49bd-b1ca-5d1dc9766d15",
+   "set": {
+    "description": "Mat Pilates beside the horses at Crystalline Equine: the class opens with time to meet and pet the herd and ends with complimentary tea and coffee.",
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc20186f-9603-4107-a846-36cf04da94ba",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1c28649-49e2-432a-a30d-2d18533726f5",
+   "set": {
+    "description": "A festive Christmas celebration called Fiestas Navideñas, hosted by La Niña at ICD Brookfield Place."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3266102-fdd5-436b-aded-39a210ffa715",
+   "set": {
+    "description": "Ice bath sessions run by Embody Fitness at ICD Brookfield Place during the Christmas week."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8f9a939f-e586-4eef-a669-3821132afa6e",
+   "set": {
+    "category": "sport"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fea45f9-9243-4b0d-acee-a3489f9dba50",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "46f389a7-1ca9-4df4-9045-f3229723e998",
+   "set": {
+    "description": "Sharjah's licensed paragliding centre at Al Faya, with tandem paragliding flights over the desert against the Hajar Mountains, plus courses for a paragliding licence."
+   }
+  },
+  {
+   "table": "places",
+   "id": "9f6e5c32-93a4-4145-947e-d2e484ea1d77",
+   "set": {
+    "description": "Outdoor playground among trees with climbing frames, swings, ziplines and water play areas; the water areas close at 19:30."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4192b596-ca6f-43af-91a4-4588b7cd90c4",
+   "set": {
+    "kid_friendly": false
+   }
+  },
+  {
+   "table": "events",
+   "id": "230683ef-f60c-45c4-b6e7-9d7e76e6d21c",
+   "set": {
+    "description": "A double bill of two solo contemporary dance works, Knot by Afra Al Dhaheri and Dovydas Stramaitis and Just One Tile by Islam Elarabi, exploring identity, resistance, constraint and freedom."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a11443e9-f8a6-467b-910f-7fc3f8071e8d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Joke Hub - Madcat Comedy Show"
+  },
+  {
+   "table": "events",
+   "id": "c033b81c-020b-4c8d-a9bc-ff5a5120e3b7",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Hakim Jemili Spectacle in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "7680925d-366f-47af-9c77-2464fd359096",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Bohemia Presents Lost Frequencies in Dub"
+  },
+  {
+   "table": "events",
+   "id": "de895189-9e40-4401-8303-cd3c94f3783d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Candlelight: The Best of Hans Zimmer"
+  },
+  {
+   "table": "events",
+   "id": "f74db1d8-68ac-479d-a9ba-9650ff2c4bef",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Ajman FC vs Al Wasl FC"
+  },
+  {
+   "table": "events",
+   "id": "5f10766c-060c-4afd-aa88-7311525212dd",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Charles Dickens's A Christmas Carol at T"
+  },
+  {
+   "table": "events",
+   "id": "f6541dbe-3ab0-432a-8655-5b423cf460d3",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Al Ain Anime"
+  },
+  {
+   "table": "events",
+   "id": "221b67bf-ddac-457c-9095-96d512e2265d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Eve Amazonian Feast at Mama Zo"
+  },
+  {
+   "table": "events",
+   "id": "29d0e7b8-163a-4524-be4b-090f17402a4d",
+   "set": {
+    "description": "A festive four-course Amazonian menu at Mama Zonia, with festive drinks and views of the Dubai Marina skyline."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d330942-27f1-41e7-8a4e-864599f7b275",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Day Carvery"
+  },
+  {
+   "table": "events",
+   "id": "f7d12d10-1d2a-4f7d-9764-6daea3904e8e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Bioxial at Bâoli Dubai"
+  },
+  {
+   "table": "events",
+   "id": "0d4bb8c3-2932-4fd9-b2ea-780e47484f36",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Big Baby Tape in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "e1d80c5c-2057-4f81-a11c-ce3d41deb8f0",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Big Baby Tape in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "e6b385cb-ca0d-4e5b-a6fe-a743dd9b6550",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Kumar Sanu - Live in Concert"
+  },
+  {
+   "table": "events",
+   "id": "9d1925a6-a8c4-46c5-97ca-9a3320aa779f",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Aditya Gadhvi Live in Concert in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "cec7f4d3-1334-4982-8e14-2900669c6fd1",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Cavo's Global Groove Presents Afro Bros"
+  },
+  {
+   "table": "events",
+   "id": "09557645-3d7c-41c9-918f-1907fd6ff7f7",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Chai with Chandan at Emirates Theatre Du"
+  },
+  {
+   "table": "events",
+   "id": "141918f7-10ec-49db-a58b-691b83d8dc7e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Chai with Chandan at Emirates Theatre Du"
+  },
+  {
+   "table": "events",
+   "id": "3ae1fd2c-a74a-431d-b3e1-1eb0f16ec50e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Comedy Line Up at Emirates Theatre Dubai"
+  },
+  {
+   "table": "events",
+   "id": "a307a1c6-aecf-420e-ae7e-6c4fdf65bca2",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Comedy Line Up at Emirates Theatre Dubai"
+  },
+  {
+   "table": "events",
+   "id": "fbe79022-ecd9-433b-9deb-c1afe5e217eb",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Dreams of Rumi at TODA in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "a3c7e213-2007-49d4-b7ca-8be6d6caf9a8",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Engelbert Humperdinck, International Mus"
+  },
+  {
+   "table": "events",
+   "id": "a8228626-ba68-42f4-b46b-a4e58c171fe0",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Engelbert Humperdinck, International Mus"
+  },
+  {
+   "table": "events",
+   "id": "c1874534-bd29-42ab-b90a-7da53f252006",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Getting There - A Standup Comedy Show by"
+  },
+  {
+   "table": "events",
+   "id": "640a829f-8967-4a73-aca0-fe07fc15144b",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Ghayal - A Stand-Up Comedy Show by Prani"
+  },
+  {
+   "table": "events",
+   "id": "c1863446-5632-4c4e-bfa5-ddbdb4625c51",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Joke Hub - Madcat Comedy Show"
+  },
+  {
+   "table": "events",
+   "id": "77859d69-a97d-46e3-a275-a795b4f8fa7d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sooryaputhran - Five Decades of Music wi"
+  },
+  {
+   "table": "events",
+   "id": "39d784ea-58e3-4aa7-93ad-bc529f020129",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sooryaputhran - Five Decades of Music wi"
+  },
+  {
+   "table": "events",
+   "id": "ca67a85c-d7bb-4131-8817-7a11d4d212de",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sooryaputhran - Five Decades of Music wi"
+  },
+  {
+   "table": "events",
+   "id": "87224852-48fa-4d47-9bcc-14d7112f4ce1",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sooryaputhran - Five Decades of Music wi"
+  },
+  {
+   "table": "events",
+   "id": "598e1d1e-85a0-4bc9-aba3-1d737c800944",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sugar Daddy - The Play"
+  },
+  {
+   "table": "events",
+   "id": "7e7b6011-7a4b-434d-b74e-edeeb2453204",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Right On Time - Stephen Speaks Live in D"
+  },
+  {
+   "table": "events",
+   "id": "1ea73c15-d4e0-420c-a2e8-460716d4b371",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Yeng Constantino - Biyaheng Bente in Dub"
+  },
+  {
+   "table": "events",
+   "id": "68b417fa-78c8-4d4f-9d2d-81ca17b4e06d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Party at the Polo in Dubai"
+  },
+  {
+   "table": "events",
+   "id": "1f4c18ca-f89a-4069-8139-ad184f3f7b93",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Furusiyya: The Return to Origins"
+  },
+  {
+   "table": "events",
+   "id": "0838eed0-7eee-45eb-9c61-726c5519f85b",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Proposal - A Stand Up Comedy Show by Abd"
+  },
+  {
+   "table": "events",
+   "id": "30794826-5d44-4d5b-98b6-bcda1031fd07",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Silly Papa Ft. Angad Ranyal Live"
+  },
+  {
+   "table": "events",
+   "id": "19eb6d49-649c-42f5-a7d2-714268a3b1b3",
+   "set": {
+    "city": "Fujairah"
+   },
+   "expect": "Wadi Al Hayl New Year 2027 Family-Friend"
+  },
+  {
+   "table": "events",
+   "id": "8306456c-8bdc-4553-ae30-1615714f7c6c",
+   "set": {
+    "venue": "Crystalline Equine"
+   },
+   "expect": "Sunset Pegasus Pilates"
+  },
+  {
+   "table": "events",
+   "id": "af3eb621-8607-4ef1-ad8a-7da1c5849b03",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "01:30"
+   }
+  }
+ ]
+}

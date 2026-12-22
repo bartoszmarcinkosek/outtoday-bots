@@ -1,0 +1,61 @@
+{
+ "note": "Kontrola 03:07 (23.12.2026): pinezki – obiekt o tej samej nazwie w OpenStreetMap albo zatwierdzona karta z identycznym miejscem; poprawione pinezki kart z błędnym miastem (Meetup Sharjah) i Mi Amie (była w JLT).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "fb289a32-eb06-4505-bf19-02b1f8ca620b",
+   "set": {
+    "lat": 25.217827,
+    "lng": 55.282041
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d8f3320-47aa-4c78-857a-3a5b5677f5b8",
+   "set": {
+    "lat": 25.1481,
+    "lng": 55.1941
+   }
+  },
+  {
+   "table": "events",
+   "id": "b87704b8-39b2-4a4f-b8b3-94a0a7f33fb9",
+   "set": {
+    "lat": 25.27768,
+    "lng": 55.344942
+   }
+  },
+  {
+   "table": "events",
+   "id": "1907a535-e17f-47f9-bb92-68ee9539f86d",
+   "set": {
+    "lat": 24.543139,
+    "lng": 54.484797
+   }
+  },
+  {
+   "table": "events",
+   "id": "eb8dff2f-6f19-4ee5-8128-875815c53727",
+   "set": {
+    "lat": 24.922873,
+    "lng": 55.01083
+   }
+  },
+  {
+   "table": "events",
+   "id": "f7aa6cc0-c2a6-420c-9b17-faaa20b4a042",
+   "set": {
+    "lat": 25.120441,
+    "lng": 55.110753
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d29fe92a-2b6a-4cf4-9838-daa4e139c2e8",
+   "set": {
+    "lat": 25.178149,
+    "lng": 55.268213
+   }
+  }
+ ]
+}

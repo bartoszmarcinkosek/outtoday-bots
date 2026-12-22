@@ -11,3 +11,4 @@ e3557f26-9555-4308-8e86-d268b1b0f68f  # Stray Dogs Center – właściwa strona
 9daa24fd-4379-45f3-89d5-4762e20276fc  # The Club NYE – właściwa strona biletów (19.12)
 6a0d5fcf-120b-4ea8-91ef-9c2c4fd690f8  # Tridom – oficjalna strona, nazwa tylko w logo (19.12)
 b6ae539d-569f-418a-8bb5-39cfe2ed10b6  # This Room – strona główna teatru wymienia spektakl z datą 9.01 (22.12)
+d3a56160-e902-435b-be06-ead07303b81d  # Christmas Day Brunch at Aquario – hotel nie ma podstrony brunchu, strona główna to jedyny oficjalny adres (23.12)

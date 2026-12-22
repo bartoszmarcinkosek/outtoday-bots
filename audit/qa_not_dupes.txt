@@ -67,3 +67,5 @@ c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGe
 c958354f-06df-4189-a961-df61fd1ac955 df83436b-c3ca-4952-a105-75f2ca95579d  # 22.12: sala zabaw w Souk Al Bahar vs cały pasaż
 e03da23b-1528-4436-9789-367fc218f16a 2b1e16e4-994d-41be-a7c9-14352155ee4b  # 22.12: Dalma Mall vs Yas Mall
 258e8d91-7aee-464a-93ff-d755987db7fd 14885aa6-cf4b-467a-a286-91edc2f87dd4  # 22.12: Arabian Adventures – wycieczka grupowa 5 h (49 USD) vs prywatna 6 h (451 USD)
+369687bf-e998-4302-aac6-b2702fda70f4 1907a535-e17f-47f9-bb92-68ee9539f86d # 23.12: Furusiyya – dwa prawdziwe terminy (9 i 23 stycznia) na stronie biletów
+2b1e16e4-994d-41be-a7c9-14352155ee4b e03da23b-1528-4436-9789-367fc218f16a # 23.12: Leo & Loona Yas Mall ≠ Dalma Mall
