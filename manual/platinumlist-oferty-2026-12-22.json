@@ -1,0 +1,602 @@
+{
+ "note": "22.12.2026 (Bartosz: wszystko oprócz atrakcji dziś): oferty i brakujące wydarzenia z Platinumlist; dni, godziny i ceny ze stron biletów (diag_pagetext 12:22 i 12:45).",
+ "deals": [
+  {
+   "title": "Dinner in the Sky",
+   "venue": "Dinner in the Sky Dubai",
+   "area": "Al Sufouh",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 788 per person",
+   "details": "Three-course set menu with soft and hot drinks, served at a table lifted 50 metres above the ground. About one hour.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/dinner-in-the-sky",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-06-30"
+  },
+  {
+   "title": "SOCO Play & Feast",
+   "venue": "SOCO, City Centre Mirdif",
+   "area": "Mirdif",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 130 per person; Play, Feast and More AED 189",
+   "details": "One game of bowling, one Racing Bug ride, a main course and a soft drink.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/soco-play-feast-packages-at-city-centre-mirdif",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "10:00",
+   "end_time": "22:00",
+   "kid_friendly": true
+  },
+  {
+   "title": "Love by the Course Tasting Menu",
+   "venue": "ISHQ, Raffles Dubai",
+   "area": "Wafi City",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "13 courses AED 799; 19 courses AED 1,099",
+   "details": "Indian tasting menu by chef Nimish Bhatia in a 22-seat dining room, with one seating a night.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/ishq-by-chef-bhatia-love-by-the-course",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "20:00",
+   "end_time": "23:00"
+  },
+  {
+   "title": "Romantic Dinner for Two",
+   "venue": "Bebek Restaurant & Lounge",
+   "area": "Jumeirah 3",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 250 per couple; premium grill AED 300 per couple",
+   "details": "Turkish sharing dinner for two with starters, mains, dessert and two drinks.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "18:00",
+   "end_time": "03:00"
+  },
+  {
+   "title": "All-Inclusive Daycation",
+   "venue": "Rixos The Palm Dubai",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "day_pass",
+   "price_text": "AED 599 adult; AED 299.50 child 3-11",
+   "details": "Buffet breakfast and lunch, drinks, pool, beach and kids club access.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/all-inclusive-daycation-rixos-the-palm-dubai",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "09:00",
+   "end_time": "18:00",
+   "kid_friendly": true
+  },
+  {
+   "title": "All-Inclusive Après-Sun",
+   "venue": "Rixos The Palm Dubai",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "day_pass",
+   "price_text": "AED 599 adult; AED 299.50 child 3-11",
+   "details": "Buffet lunch and dinner, drinks, kids club, and pool and beach access until 18:00.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/all-inclusive-apres-sun-rixos-the-palm-dubai",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "21:00",
+   "kid_friendly": true
+  },
+  {
+   "title": "A Taste of Winter Set Menu",
+   "venue": "Maiden Shanghai, FIVE Palm Jumeirah",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 250 per person",
+   "details": "Festive Chinese set menu with a welcome drink and views of Dubai Marina, for lunch or dinner in December.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/a-taste-of-winter-at-maiden-shanghai",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30"
+  },
+  {
+   "title": "Creek Cruise with Unlimited Pizza",
+   "venue": "Creek Cruise Dubai, Al Seef",
+   "area": "Al Seef",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 125 adult; AED 100 child 3-11",
+   "details": "One-hour dhow cruise on Dubai Creek with unlimited freshly baked pizza, soft drinks and water.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/creek-sightseeing-cruise-with-unlimited-pizza",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "start_time": "10:00",
+   "end_time": "17:00",
+   "kid_friendly": true
+  },
+  {
+   "title": "Brunch for Two at DOORS",
+   "venue": "DOORS, Dubai Mall",
+   "area": "Downtown Dubai",
+   "city": "Dubai",
+   "deal_type": "brunch",
+   "price_text": "From AED 190 per couple",
+   "details": "Two dishes, a dessert and coffee, tea or a mocktail. No alcohol is served.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/doors-dubai-mall",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-28",
+   "start_time": "14:00",
+   "end_time": "17:00"
+  },
+  {
+   "title": "Body Sculpt & Breakfast",
+   "venue": "African Queen, J1 Beach",
+   "area": "Jumeirah 1",
+   "city": "Dubai",
+   "deal_type": "breakfast",
+   "price_text": "AED 268 per person",
+   "details": "One-hour Body Sculpt class by the sea, followed by a breakfast dish and a drink. Mats, water and towels are included.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/body-sculpt-breakfast-at-african-queen",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-27",
+   "days_of_week": [
+    2,
+    6
+   ],
+   "start_time": "09:00"
+  },
+  {
+   "title": "Naughty Noodles Saturday Brunch",
+   "venue": "Maiden Shanghai, FIVE Palm Jumeirah",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "brunch",
+   "price_text": "From AED 350 per person",
+   "details": "Party brunch with Chinese dishes, free-flowing drinks for 3.5 hours and access to the after-party.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/naughty-noodles-brunch",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-27",
+   "days_of_week": [
+    6
+   ]
+  },
+  {
+   "title": "Call of the Jungle Brunch",
+   "venue": "African Queen, J1 Beach",
+   "area": "Jumeirah 1",
+   "city": "Dubai",
+   "deal_type": "brunch",
+   "price_text": "Non-alcoholic AED 450; house AED 580; premium AED 690; champagne AED 850",
+   "details": "Three-course Saturday brunch with a live DJ in a jungle-themed setting.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/call-of-the-jungle",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-27",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "17:00"
+  },
+  {
+   "title": "Dinner at East & Seaboard",
+   "venue": "East & Seaboard, Aloft Palm Jumeirah",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 99 adult; AED 55 child 6-12",
+   "details": "International dinner at the hotel's all-day restaurant with sea-view seating.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/dinner-at-east-seaboard-restaurant-aloft-palm-jumeirah",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-05-31",
+   "kid_friendly": true
+  },
+  {
+   "title": "Steak Saturdays",
+   "venue": "Bull & Bear, Waldorf Astoria DIFC",
+   "area": "DIFC",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 200 per person",
+   "details": "Two courses, a side and a glass of bubbly, with views of the Burj Khalifa.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/steak-saturdays-at-bull-bear-waldorf-astoria-difc",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-27",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00"
+  },
+  {
+   "title": "Pranzo d'Affari Business Lunch",
+   "venue": "Paparazzi Tuscan Restaurant, Paramount Hotel Midtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 125; with a glass of wine AED 185",
+   "details": "Three-course Italian business lunch with water and an espresso or tea.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/pranzo-daffari-at-paparazzi-tuscan-restaruant",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    3,
+    4,
+    5
+   ],
+   "start_time": "12:30",
+   "end_time": "14:30"
+  },
+  {
+   "title": "Cinematic Dinner Buffet",
+   "venue": "The Stage Restaurant, Paramount Hotel Dubai",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 85 child 6-12; under 6s eat free",
+   "details": "International buffet with live cooking stations in a movie-themed dining room.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/cinematic-dinner-buffet",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "18:30",
+   "end_time": "22:30",
+   "kid_friendly": true
+  },
+  {
+   "title": "Unconventional Omakase",
+   "venue": "TERO, Dubai Hills Business Park",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 648 per person",
+   "details": "Six-course tasting menu by chef Reif Othman at a 12-seat chef's table. Seatings at 18:00 and 20:00, ages 21 and above.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/tero-unconventional-omakase",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "18:00",
+   "area": "Dubai Hills"
+  },
+  {
+   "title": "Afternoon Tea at Plato's",
+   "venue": "Plato's, Atlantis The Palm",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 240 per person",
+   "details": "Finger sandwiches, scones with clotted cream and pastries, with unlimited tea and coffee in the hotel lobby lounge.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/afternoon-tea-at-platos-atlantis-the-palm",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "start_time": "14:00"
+  },
+  {
+   "title": "Persian Set Menu Lunch",
+   "venue": "Ariana's Persian Kitchen, Atlantis The Royal",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "deal_type": "lunch",
+   "price_text": "AED 270 per person",
+   "details": "Three-course Persian lunch by chef Ariana Bundy.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/arianas-persian-kitchen-at-atlantis-the-royal-dubai",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "15:00"
+  },
+  {
+   "title": "Breakfast Buffet at Giardino",
+   "venue": "Giardino, Palazzo Versace Dubai",
+   "area": "Al Jaddaf",
+   "city": "Dubai",
+   "deal_type": "breakfast",
+   "price_text": "AED 200 adult; AED 100 child 5-11",
+   "details": "Breakfast buffet in the hotel's jungle-themed restaurant, with water and soft drinks.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/giardino-breakfast-buffet",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "06:30",
+   "end_time": "11:00",
+   "kid_friendly": true
+  },
+  {
+   "title": "Ocean Feast Dinner Buffet",
+   "venue": "Giardino, Palazzo Versace Dubai",
+   "area": "Al Jaddaf",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "From AED 200 per person",
+   "details": "Saturday seafood buffet with water and soft drinks.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/giardino-ocean-feast-dinner-buffet",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "19:00",
+   "end_time": "23:00"
+  },
+  {
+   "title": "3-Course Italian Set Menu",
+   "venue": "Vanitas, Palazzo Versace Dubai",
+   "area": "Al Jaddaf",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "From AED 200 per person",
+   "details": "Three-course Italian menu with soft drinks, for lunch from 12:00 or dinner from 18:00.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/vanitas-3-course-set-menu",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "23:00"
+  },
+  {
+   "title": "3-Course Persian Sharing Menu",
+   "venue": "Enigma, Palazzo Versace Dubai",
+   "area": "Al Jaddaf",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 450 per person",
+   "details": "Three-course Persian sharing menu with soft drinks, for lunch from 12:00 or dinner from 18:00. For two or more guests.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/enigma-3-course-sharing-style-set-menu",
+   "source_name": "Platinumlist",
+   "valid_until": "2026-12-30",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "23:00"
+  },
+  {
+   "title": "Mi Amie Dinner & Show",
+   "venue": "Mi Amie, Jumeirah Emirates Towers",
+   "area": "Trade Centre",
+   "city": "Dubai",
+   "deal_type": "dinner",
+   "price_text": "AED 345 per person",
+   "details": "Three-course dinner with a glass of wine and a DJ. The live stage show runs Thursday to Saturday.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/mi-amie-dinner-show-experience",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-30",
+   "days_of_week": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "19:00",
+   "end_time": "00:00"
+  },
+  {
+   "title": "M.O.R.O.N.S Stand-Up Comedy Sundays",
+   "venue": "The Blacksmith Bar & Eatery Business Bay",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "deal_type": "night_out",
+   "price_text": "AED 99 including one house drink",
+   "details": "Weekly stand-up night by Mad Cat Comedy with a changing line-up of UAE comedians. Ages 21 and above.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/morons-by-mad-cat-comedy",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-01-31",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "20:00",
+   "end_time": "22:30"
+  },
+  {
+   "title": "SANA Sundays Brunch",
+   "venue": "SANA, Jumeirah Mina Al Salam",
+   "area": "Umm Suqeim",
+   "city": "Dubai",
+   "deal_type": "brunch",
+   "price_text": "Non-alcoholic AED 330; house AED 430; premium AED 630; child 7-12 AED 150",
+   "details": "Uzbek and Middle Eastern sharing menu with live Uzbek musicians, a DJ and children's entertainment.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/sana-sunday-brunch",
+   "source_name": "Platinumlist",
+   "valid_until": "2027-02-28",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "12:00",
+   "end_time": "16:00",
+   "kid_friendly": true
+  }
+ ],
+ "events": [
+  {
+   "title": "Animenia Abu Dhabi 2027",
+   "venue": "Manarat Al Saadiyat",
+   "city": "Abu Dhabi",
+   "category": "festivals",
+   "start_date": "2027-01-27",
+   "price_text": "From AED 100",
+   "description": "Anime festival with stage shows, voice-actor guests, gaming, cosplay, artists and official merchandise.",
+   "url": "https://abu-dhabi.platinumlist.net/event-tickets/animenia-abu-dhabi",
+   "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/animenia-abu-dhabi",
+   "source_name": "Platinumlist",
+   "start_time": "16:00",
+   "end_time": "00:00",
+   "end_date": "2027-01-31"
+  },
+  {
+   "title": "Under The Stars New Year's Eve at Zabeel Park",
+   "venue": "Zabeel Park Amphitheatre",
+   "city": "Dubai",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "price_text": "From AED 30 (park entry AED 5 extra)",
+   "description": "New Year's Eve dance party beside the Dubai Frame, with a view of the fireworks and food stalls. Children are welcome.",
+   "url": "https://dubai.platinumlist.net/event-tickets/110136/under-the-stars-new-years-eve-in-dubai",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/110136/under-the-stars-new-years-eve-in-dubai",
+   "source_name": "Platinumlist",
+   "start_time": "20:30",
+   "end_time": "00:30",
+   "kid_friendly": true
+  },
+  {
+   "title": "Furusiyya: The Return to Origins",
+   "venue": "Abu Dhabi Royal Equestrian Arts, Al Jubail Island",
+   "city": "Abu Dhabi",
+   "category": "culture",
+   "start_date": "2027-01-23",
+   "price_text": "From AED 150",
+   "description": "Equestrian performance by the riders and horses of Abu Dhabi Royal Equestrian Arts.",
+   "url": "https://abu-dhabi.platinumlist.net/event-tickets/furusiyya-the-return-to-origins",
+   "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/furusiyya-the-return-to-origins",
+   "source_name": "Platinumlist",
+   "start_time": "18:00"
+  },
+  {
+   "title": "Imaginary Art Show at KRASOTA",
+   "venue": "KRASOTA Dubai, Downtown Dubai",
+   "city": "Dubai",
+   "category": "food",
+   "start_date": "2027-01-31",
+   "price_text": "AED 1,500 per person",
+   "description": "Two-hour dinner show for 20 guests, with eight courses matched to projections of famous artworks.",
+   "url": "https://dubai.platinumlist.net/event-tickets/imaginary-art-show-in-krasota-restaurant",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/imaginary-art-show-in-krasota-restaurant",
+   "source_name": "Platinumlist"
+  },
+  {
+   "title": "Imaginary Future Show at KRASOTA",
+   "venue": "KRASOTA Dubai, Downtown Dubai",
+   "city": "Dubai",
+   "category": "food",
+   "start_date": "2027-01-27",
+   "price_text": "AED 1,500 per person",
+   "description": "Dinner show for 20 guests, with eight courses matched to projected visions of the future.",
+   "url": "https://dubai.platinumlist.net/event-tickets/imaginary-future-show-in-krasota-restaurant",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/imaginary-future-show-in-krasota-restaurant",
+   "source_name": "Platinumlist",
+   "end_date": "2027-01-28"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "eb61c118-42a8-42e3-90ef-5619d068a6bc",
+   "expect": "Frost",
+   "set": {
+    "price_text": "AED 3,000 adult; AED 1,500 child 3-11",
+    "start_time": "18:00",
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8001ecc3-8eb9-4192-a069-0f2b6b143ba9",
+   "expect": "MiMi",
+   "set": {
+    "price_text": "AED 175 per person",
+    "start_time": "13:00",
+    "end_time": "17:00",
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "369687bf-e998-4302-aac6-b2702fda70f4",
+   "expect": "Furusiyya",
+   "set": {
+    "price_text": "From AED 150",
+    "start_time": "18:00",
+    "category": "culture",
+    "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/furusiyya-the-return-to-origins",
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/furusiyya-the-return-to-origins",
+    "status": "pending"
+   }
+  }
+ ]
+}
