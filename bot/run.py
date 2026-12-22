@@ -364,7 +364,7 @@ def _naive_utc(s: str, shown) -> bool:
     return d.tzinfo is None and (d.hour * 60 + d.minute + 240) % 1440 == h * 60 + m
 
 
-def apply_structured(item: dict, structured: list | None) -> str | None:
+def apply_structured(item: dict, structured: list | None, page_text: str | None = None) -> str | None:
     """Poprawia datę/godzinę wpisu według danych strukturalnych strony. Zwraca opis zmiany albo None."""
     hits = [x for x in (structured or []) if titles_match(x["name"], item["title"])]
     if len(hits) != 1 or not item.get("start_date"):   # kilka terminów o tym samym tytule: nie zgadujemy
@@ -382,6 +382,11 @@ def apply_structured(item: dict, structured: list | None) -> str | None:
     # 15.12.2026 (Al Majaz Amphitheatre: strona 21:00, w danych 17:00 bez strefy = UTC): dane bez strefy, które są dokładnie
     # 4 h wcześniejsze niż godzina odczytana z widocznego tekstu, to UTC – zostaje godzina ze strony.
     if hm and _naive_utc(hits[0]["start"], item.get("start_time")):
+        hm = None
+    # 22.12.2026 (wtorek, Platinumlist: Rock Bottom, Cavo, Bad Weather – karty z godziną „Doors”): dane strukturalne sprzedawcy
+    # podają czas otwarcia drzwi; gdy widoczny tekst ma „Doors: HH:MM” = ta godzina i osobne „Start: HH:MM”, zostaje godzina Start.
+    if hm and page_text and re.search(rf"\bdoors?(?:\s+open)?\s*:?\s*{re.escape(hm)}", page_text, re.I) \
+            and re.search(r"\bstart\s*:?\s*\d{1,2}:\d{2}", page_text, re.I):
         hm = None
     if d == item["start_date"] and hm and item.get("start_time") != hm:
         ch.append(f"godzina {item.get('start_time')} -> {hm}")
@@ -1318,7 +1323,7 @@ def main() -> int:
                             item, why = check_item(raw, page_norm, link_urls, src, page["final_url"])
                             if item:
                                 try:
-                                    fix = apply_structured(item, page.get("structured"))
+                                    fix = apply_structured(item, page.get("structured"), text)
                                     if fix:
                                         print(f"   [dane strony] {item['title']}: {fix}")
                                 except Exception as e:

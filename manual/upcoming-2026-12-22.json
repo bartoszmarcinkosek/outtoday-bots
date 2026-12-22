@@ -1,0 +1,32 @@
+{
+ "note": "Wtorek 22.12.2026 – kontrola 30 dni (diag_upcoming: 80 pozycji, 80 stron otwartych przeglądarką botów diag_fetch_ids) i pełna kontrola bazy (diag_va0-3, CHECK). Zmiany tylko tam, gdzie strona organizatora/sprzedawcy podaje inaczej: Kanpai start 20:00 (strona: 8:00 PM start), Al Marmoom cena od 450 AED, UAE Modern Sailing Heat 2 – DIMC: 19.03.2027 w DOSC. RAK Triathlon (Visit RAK, 15.01) ukryty – zawody to 16.01 (RAK Tri 113) i 17.01 (RAK Triathlon) z premieronline. Midnight Fireworks Countdown (Jais) odrzucone – to część karty RAKNYE festival (ten sam dzień i miejsce).",
+ "reject_event_ids": [
+  "e66786a2-20cf-4823-9340-4afc7150f5b9"
+ ],
+ "hide_event_ids": [
+  "ab010786-ca07-46b8-80d3-72a844b7b626"
+ ],
+ "hide_deal_ids": [],
+ "update_event_ids": [
+  {
+   "id": "42bd96e9-178c-4c4b-b8f3-8728f1f46e8f",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "id": "45f0c797-54f5-4460-bdd3-9a8c3d8b8b04",
+   "set": {
+    "price_text": "From AED 450"
+   }
+  },
+  {
+   "id": "df208256-9d8c-4504-919c-126c41a6b390",
+   "set": {
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-19",
+    "venue": "Dubai Offshore Sailing Club"
+   }
+  }
+ ]
+}

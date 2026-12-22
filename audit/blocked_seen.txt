@@ -58,3 +58,4 @@
 2026-12-19 | The Courtyard Playhouse | HTTP 403, 272 znaków (pusta lub błąd)
 2026-12-19 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-12-19 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
+2026-12-22 | platinumlist_dxb | karty z godziną „Doors” zamiast „Start” i tytułem z „in Dubai” (Cavo, Rock Bottom, Bad Weather, Real Madrid gala) – reguła z 1.12 wciąż niewdrożona w bocie list
