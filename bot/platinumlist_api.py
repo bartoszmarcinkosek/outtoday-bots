@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import html
 import os
 import re
 import sys
@@ -89,6 +90,32 @@ def price_of(ev: dict) -> tuple[str | None, int | None]:
     return None, None
 
 
+_VSTOP = {"dubai", "abu", "dhabi", "hotel", "resort", "the", "and", "park", "palm", "jumeirah", "club", "beach", "restaurant", "centre", "center", "sharjah", "zabeel"}
+
+
+def same_venue(a: str | None, b: str | None) -> bool:
+    """True także wtedy, gdy któregoś lokalu nie znamy (wtedy ostrożnie: duplikat)."""
+    ta, tb = ({w for w in re.findall(r"[a-z0-9]+", (x or "").lower()) if len(w) > 2} - _VSTOP for x in (a, b))
+    return not ta or not tb or bool(ta & tb)
+
+
+def describe(ev: dict) -> str | None:
+    """Krótki opis: teaser, a gdy go brak (bramka wymaga 40 znaków) – pierwsze zdania opisu z API, do 260 znaków."""
+    t = (ev.get("text_teaser") or "").strip()
+    if len(t) >= 40:
+        return t[:400]
+    d = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", ev.get("description") or "")))
+    d = re.sub(r"^\s*(more info|[-.\s,])+", "", d, flags=re.I).strip()
+    out = ""
+    for sent in re.split(r"(?<=[.!?])\s+", d):
+        if out and len(out) + len(sent) > 260:
+            break
+        out = f"{out} {sent}".strip()
+        if len(out) >= 90:
+            break
+    return out[:400] if len(out) >= 40 else (t or None)
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -107,7 +134,7 @@ def main() -> int:
     uae = [e for e in evs if city_of(e)]
     print(f"Platinumlist API: {len(evs)} pozycji, w ZEA {len(uae)}")
 
-    existing = db.get("events", {"select": "id,title,start_date,start_time,price_text,url,official_url,bot_key,status",
+    existing = db.get("events", {"select": "id,title,venue,start_date,start_time,price_text,url,official_url,bot_key,status",
                                  "start_date": f"gte.{today}", "limit": "10000"})
     by_slug: dict[str, list[dict]] = {}
     for e in existing:
@@ -158,14 +185,16 @@ def main() -> int:
         ed = dt.datetime.fromtimestamp(en, TZ).date().isoformat() if multi else sd
         # kilkudniowe: ta sama nazwa w okolicy tych dat (±45 dni) = duplikat, bo inne źródło mogło podać inny pierwszy dzień
         lo, hi = ((sdt.date() - dt.timedelta(days=45)).isoformat(), (dt.date.fromisoformat(ed) + dt.timedelta(days=45)).isoformat()) if multi else (sd, sd)
-        if any(lo <= e["start_date"] <= hi and titles_match(e["title"], title) for e in existing):
+        # 22.12.2026: podobny tytuł w INNYM lokalu to nie duplikat („Under The Stars” w Zabeel Park i w Jumeirah Zabeel Saray);
+        # karta wchodzi jako pending, a ostatecznie decyduje bramka jakości
+        venue = (((ev.get("venues") or {}).get("data") or [{}])[0].get("name") or "").strip() or None
+        if any(lo <= e["start_date"] <= hi and titles_match(e["title"], title) and same_venue(e.get("venue"), venue) for e in existing):
             stats["duplikaty"] += 1
             continue
-        venue = (((ev.get("venues") or {}).get("data") or [{}])[0].get("name") or "").strip() or None
         edt = dt.datetime.fromtimestamp(en, TZ) if en else None
         gaps = [g for g, ok in (("price", bool(price)), ("venue", bool(venue))) if not ok]
         item = {
-            "title": title[:200], "description": (ev.get("text_teaser") or "").strip()[:400] or None, "category": category(ev),
+            "title": title[:200], "description": describe(ev), "category": category(ev),
             "start_date": sd, "end_date": edt.date().isoformat() if edt and edt.date().isoformat() != sd else None,
             "start_time": stime, "end_time": edt.strftime("%H:%M") if edt and edt.date().isoformat() == sd else None,
             "venue": venue, "city": city_of(ev), "price_text": price, "price_min_aed": pmin, "is_free": False,
@@ -181,7 +210,7 @@ def main() -> int:
             except Exception as e:
                 print(f"    błąd zapisu: {str(e)[:150]}")
                 continue
-        existing.append({"title": title, "start_date": sd})
+        existing.append({"title": title, "start_date": sd, "venue": venue})
         keys.add(bk)
         stats["nowe"] += 1
     print("Platinumlist API:", stats)

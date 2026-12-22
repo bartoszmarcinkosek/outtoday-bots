@@ -58,3 +58,6 @@ c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad aaa878a7-b89d-4cbf-91b2-279e869058ea # McGe
 c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad 0fe5641c-65fb-4753-904c-2bccec839fd8 # McGettigan's JLT ≠ Ibn Battuta Gate (18.12)
 96c757b8-10d1-4bc7-bcd6-c7a675235f16 fa0f4c3a-aa69-4b04-a9b8-aa0b01ba11ca  # 18.12: festyn sylwestrowy w JLT Park vs impreza w pubie McGettigan's JLT – różne wydarzenia
 4c52fa46-ce1e-4975-8883-1a02fe0ebd29 120c36b4-3e48-4ee5-8dd8-4d164a6491ef  # 21.12: Christmas Eve Dinner – Vista (bufet) vs Mejhana (à la carte), dwie restauracje Ajman Saray, obie na stronie hotelu
+1907a535-e17f-47f9-bb92-68ee9539f86d 369687bf-e998-4302-aac6-b2702fda70f4  # 22.12: Furusiyya – dwa prawdziwe terminy na stronie biletów: 9.01 i 23.01.2027
+2a9be1a0-fb9c-45b3-a687-ff3ce2951943 96c757b8-10d1-4bc7-bcd6-c7a675235f16  # 22.12: Under The Stars w Zabeel Park vs Sylwester w JLT Park
+14170977-e53b-478f-b9e9-9bb1fb399cd4 b6cc2108-6c5c-4a56-bba9-3b04dbb3682f  # 22.12: Bisou Bisou w FIVE LUXE JBR vs Naughty Noodles w FIVE Palm Jumeirah

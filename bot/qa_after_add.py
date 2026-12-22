@@ -411,6 +411,10 @@ for e in {x["id"]: x for x in events}.values():
         for o in db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}):
             # 17.12.2026: „Sotto La Neve – Christmas Dinner at L'Olivo” 25.12 i „Sotto La Neve Christmas Eve Dinner” 24.12 – ten sam bilet,
             # tytuły zbyt różne dla titles_match → wystarczy wspólne nietypowe słowo tytułu (tylko strony pojedynczego wydarzenia).
+            # 22.12.2026: druga karta z datą, która już minęła, to wcześniejszy termin tego samego spektaklu (Furusiyya 12.12 → 9.01,
+            # Sooryaputhran 3.12 → 26.12 przełożony), a nie błąd – nie zatrzymuj nowego terminu
+            if o["start_date"] < __import__("datetime").date.today().isoformat():
+                continue
             if o["id"] != e["id"] and o["start_date"] != e["start_date"] and (R.titles_match(o["title"], e["title"]) or (
                     e["id"] in GATE_IDS and re.search(r"/event-tickets/|/event/\d+/|/m/\d+", e["official_url"]) and (_twords(o["title"], e.get("venue")) & _twords(e["title"], e.get("venue"))))) \
                     and frozenset((o["id"], e["id"])) not in NOT_DUPES:

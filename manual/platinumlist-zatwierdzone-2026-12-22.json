@@ -1,0 +1,69 @@
+{
+ "note": "22.12.2026: ręczne zatwierdzenie po sprawdzeniu strony biletów – fałszywe alarmy bramki (inna data tego samego spektaklu, inny lokal) i 5 kart bez opisu.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "1fea45f9-9243-4b0d-acee-a3489f9dba50",
+   "expect": "First Breakfast",
+   "set": {
+    "description": "New Year's Day at LOAM: breakfast from 7:30 or brunch from 11:00, with a buffet, sharing plates, a live music duo and children's activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4938faaf-74d6-46ea-aae1-2d16db04d1e8",
+   "expect": "Emerald Isle",
+   "set": {
+    "description": "Irish dance and music show for St Patrick's Day, performed live by the Dance of the Emerald Isle company."
+   }
+  },
+  {
+   "table": "events",
+   "id": "91210d69-8e50-4564-a94b-dac5a77d91db",
+   "expect": "Christmas Day Brunch",
+   "set": {
+    "description": "Christmas Day brunch at LOAM with carved turkey, dishes cooked to order, a saxophone and violin duo, and children's activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f7aa6cc0-c2a6-420c-9b17-faaa20b4a042",
+   "expect": "UBK",
+   "set": {
+    "description": "Festive Christmas Day buffet at UBK with turkey clubs, beef stew, lamb biryani and desserts, plus live entertainment and a visit from Santa.",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3588333-ae26-43d2-9e9d-fc1a7c8d0dcf",
+   "expect": "House Boat",
+   "set": {
+    "description": "Five-hour New Year's Eve cruise with a buffet, soft drinks and views of the fireworks. Boarding is at 20:00 and the boat sails at 21:00.",
+    "start_time": "20:00"
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "2a9be1a0-fb9c-45b3-a687-ff3ce2951943",
+  "1907a535-e17f-47f9-bb92-68ee9539f86d",
+  "369687bf-e998-4302-aac6-b2702fda70f4",
+  "ce15268e-c0f2-467c-8c7c-321f2f2158be",
+  "6a570b8e-0aa8-4140-85b7-df86a13fe8d7",
+  "14170977-e53b-478f-b9e9-9bb1fb399cd4",
+  "1fea45f9-9243-4b0d-acee-a3489f9dba50",
+  "91210d69-8e50-4564-a94b-dac5a77d91db",
+  "f7aa6cc0-c2a6-420c-9b17-faaa20b4a042",
+  "4938faaf-74d6-46ea-aae1-2d16db04d1e8",
+  "a3588333-ae26-43d2-9e9d-fc1a7c8d0dcf"
+ ],
+ "fix_by_title": [
+  {
+   "title": "Barrio Fiesta 2027 at Zabeel Park",
+   "start_date": "2027-01-30",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
