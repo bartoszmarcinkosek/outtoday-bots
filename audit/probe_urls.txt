@@ -1,2 +1,10 @@
-Dubai | wdining | https://www.marriott.com/en-gb/hotels/dxbtp-w-dubai-the-palm/dining/
-Ajman | fairfest | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/festive-season.html
+# wtorek 22.12
+Abu Dhabi | cinemaspace_lb | https://letterboxd.com/cinemaspacead/
+Abu Dhabi | cinemaspace_org | https://cinemaspace.org
+Abu Dhabi | cinemaspace_mas | https://manaratalsaadiyat.ae/en/seeanddo/cinemaspace/
+Abu Dhabi | mas_weekly | https://manaratalsaadiyat.ae/en/seeanddo/weeklyschedule
+Abu Dhabi | etihad_arena | https://www.etihadarena.ae/en/events
+Dubai | dubai_opera | https://www.dubaiopera.com/whats-on
+Abu Dhabi | yas_events | https://www.yasisland.com/en/events
+Dubai | visitdubai_cal | https://www.visitdubai.com/en/festivals-and-events/dubai-events-calendar
+Dubai | expo_city | https://www.expocitydubai.com/en/things-to-do/whats-on/
