@@ -385,4 +385,7 @@ export const PHOTO_OFF = new Set<string>([
   'f3ee836f-ff11-48c2-b875-00118f0a8f9e', // Narnia: The Magician's Nephew – AI 2026-12-21: Card is a film screening at a cinema, not an art gallery visit. (było culture-1)
   'f7d12d10-1d2a-4f7d-9764-6daea3904e8e', // Bioxial at Bâoli Dubai – AI 2026-12-21: Night club scene for an afternoon 14:00 set (było dj-2)
   'c6d8e265-859e-4b7e-bdfb-c4c4744fa772', // Jake Paul vs. Cédric Doumbé - Public Weigh-Ins – AI 2026-12-21: Football stadium shown for a boxing event at an indoor arena. (było sport-1)
+  '19c82e7b-972f-49df-be49-e848ab3fbd08', // New Year's Eve 2027 at Rock Bottom Café – AI 2026-12-22: Rock concert picture for a Latin-themed dance party with a Dubai fireworks view (było rock-1)
+  '66efaf5c-6602-4510-bb8c-f47b52e96ea5', // New Year Gala Dinner – Under The Stars at Jumeirah Zabeel Saray – AI 2026-12-22: Skyline appears to be another city's harbour, not Palm Jumeirah or a Dubai hotel venue. (było nye-40)
+  'af3eb621-8607-4ef1-ad8a-7da1c5849b03', // Festive Village and Motown New Year's Eve – AI 2026-12-22: Waterfront and sea setting doesn't fit an inland golf club in DAMAC Hills. (było nye-3)
 ]);
