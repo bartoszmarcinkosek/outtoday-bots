@@ -1,11 +1,15 @@
 """10.12.2026 (Bartosz: „co zrobić, żeby te błędy się nie pojawiały”): godziny otwarcia NOWYCH miejsc z Google Maps (Places API, regularOpeningHours).
 Bez AI. Tylko gdy wszystkie znaczące słowa naszej nazwy są w nazwie z Google i miejsce działa (OPERATIONAL). Wycieczki (daytrips) pomijamy.
-Wynik: manual/hours-google-<data>.json (update_place_ids: hours_text + hours) -> manual-add. Sprawdzone karty w audit/hours_google_tried.txt."""
+Wynik: manual/hours-google-<data>.json (update_place_ids: hours_text + hours) -> manual-add. Sprawdzone karty w audit/hours_google_tried.txt.
+22.12.2026 (Bartosz: „na zawsze”): OFICJALNA STRONA WYGRYWA Z GOOGLE – bot/hours_official.py. Karta z linkiem: godziny z Google wchodzą tylko,
+gdy strona ich nie zaprzecza; „24h” dodatkowo wymaga strony, którą da się przeczytać. Sprzeczność -> audit/content_issues.txt (open).
+RECHECK=1: nic nie ustawia, tylko porównuje zatwierdzone karty z godzinami z Google z ich stronami."""
 import json, os, sys, datetime as dt
 import requests
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R  # noqa: E402
 import geocode as G  # noqa: E402
+import hours_official as HO  # noqa: E402
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 TRIED = os.path.join(ROOT, "audit", "hours_google_tried.txt")
@@ -13,7 +17,50 @@ MAX = int(os.environ.get("MAX") or 60)
 D = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
 tried = {l.split("|")[0].strip() for l in open(TRIED, encoding="utf-8")} if os.path.exists(TRIED) else set()
-rows = [r for r in db.get("places", {"select": "id,name,city,category,hours_text", "status": "eq.approved", "limit": "5000"})
+ISSUES = os.path.join(ROOT, "audit", "content_issues.txt")
+# strona z godzinami z szablonu innego obiektu (fałszywy alarm, claude/kontrola-jakosci.md 19.12.2026)
+BAD_PAGE = {"36de4b7e-8ae2-4208-8178-9dc9a1198a59"}  # Al Adwani Tower
+BR = R.Browser().__enter__()
+
+
+def official(r, hours):
+    """(wolno ustawić?, powód, godziny ze strony)"""
+    u = (r.get("official_url") or "").strip()
+    if r["id"] in BAD_PAGE or not u or "instagram.com" in u or "google." in u or "facebook.com" in u:
+        return True, "brak strony", ""
+    try:
+        if not R.robots_allows(u)[0]:
+            txt = ""
+        else:
+            p = BR.fetch(u)
+            txt = (p.get("full_text") or p.get("text") or "") if int(p.get("status") or 0) < 400 else ""
+    except Exception:  # noqa: BLE001
+        txt = ""
+    ok, why, found = HO.verdict(txt, hours)
+    if why == "strona nieczytelna" and not all(v == [["00:00", "24:00"]] for v in hours.values()):
+        ok = True   # zwykłe godziny przy zablokowanej stronie zostają; samo „24h” nie
+    return ok, why, found
+
+
+def issue(r, found, ht):
+    old = open(ISSUES, encoding="utf-8").read() if os.path.exists(ISSUES) else ""
+    if any(r["id"] in l and "| hours_text |" in l and l.rstrip().endswith("open") for l in old.splitlines()):
+        return
+    with open(ISSUES, "a", encoding="utf-8") as f:
+        f.write(("" if not old or old.endswith("\n") else "\n") + f"{dt.date.today().isoformat()} | place | {r['id']} | {r['name'].replace('|', ' ')} | hours_text | Google: {ht}; official page: {found} (official page wins). | open\n")
+
+
+if os.environ.get("RECHECK") == "1":
+    al = [r for r in db.get("places", {"select": "id,name,city,hours_text,hours,official_url", "status": "eq.approved", "limit": "5000"})
+          if r.get("hours") and r.get("official_url") and (r["id"] in tried or (r.get("hours_text") or "") == "Open 24 hours")]
+    print(f"HR|do porównania: {len(al)}")
+    for r in al:
+        ok, why, found = official(r, r["hours"])
+        print(f"HR|{'OK' if ok else 'BAD'}|{r['id']}|{r['name'][:50]}|{r.get('hours_text')}|{why}|{found}", flush=True)
+        if not ok and found:
+            issue(r, found, r.get("hours_text"))
+    BR.__exit__(); sys.exit(0)
+rows = [r for r in db.get("places", {"select": "id,name,city,category,hours_text,hours,official_url", "status": "eq.approved", "limit": "5000"})
         if not (r.get("hours_text") or "").strip() and r.get("category") != "daytrips" and r["city"] in G.CITY and r["id"] not in tried][:MAX]
 print(f"HG|bez godzin, nowe do sprawdzenia: {len(rows)}")
 
@@ -62,8 +109,15 @@ for r in rows:
     h, t = conv(p["regularOpeningHours"].get("periods") or [])
     if not h:
         continue
+    ok, why, found = official(r, h)
+    if not ok:
+        print(f"HG|CONFLICT|{r['name'][:50]}|Google: {t}|{why}|{found}")
+        if found:
+            issue(r, found, t)
+        continue
     upd.append({"id": r["id"], "set": {"hours_text": t[:160], "hours": h}})
     print(f"HG|SET|{r['name'][:50]}|{gname[:40]}|{t}")
+BR.__exit__()
 if log:
     with open(TRIED, "a", encoding="utf-8") as f:
         f.write("\n".join(log) + "\n")

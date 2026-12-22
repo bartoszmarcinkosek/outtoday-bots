@@ -45,3 +45,6 @@ Plakat, ulotka albo wiadomość, która pochodzi od samego organizatora, lokalu 
 jego telefon, wiadomość podpisana przez organizatora), jest potwierdzeniem – dodajemy bez szukania strony.
 Dane tylko z plakatu (bez dopisków z przewodników). Gdy brak strony wydarzenia, official_url = oficjalny profil organizatora
 (Instagram/strona). Przewodniki i agregatory (WOW-RAK, Time Out, What's On itd.) nadal są tylko wskazówką.
+
+## Godziny otwarcia: oficjalna strona zawsze wygrywa (Bartosz 22.12.2026, na stałe)
+Godziny z Google Maps wchodzą tylko, gdy oficjalna strona karty ich nie zaprzecza. „Open 24 hours” z Google wymaga strony, którą da się przeczytać i która nie podaje innych godzin; inaczej karta zostaje bez godzin. Sprzeczność trafia do audit/content_issues.txt i wygrywa strona. Kod: bot/hours_official.py.

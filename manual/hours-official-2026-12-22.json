@@ -1,0 +1,64 @@
+{
+ "note": "22.12 Bartosz: Flamingo Beach nie jest 24h – oficjalna strona 6:00–20:00, okolica Al Nadiyah. Abra: strona podaje kursy od 6:00.",
+ "update_place_ids": [
+  {
+   "id": "e0e95d4f-8153-4afb-950c-a76f1f0dacaf",
+   "set": {
+    "hours_text": "Daily 06:00–20:00",
+    "hours": {
+     "0": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "1": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "2": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "3": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "4": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "5": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ],
+     "6": [
+      [
+       "06:00",
+       "20:00"
+      ]
+     ]
+    },
+    "area": "Al Nadiyah",
+    "description": "Free public beach between Ras Al Khaimah city and Al Hamra Village, recognisable by two giant flamingo statues at the entrance. Calm, shallow water good for small children, plus kayaking, paddleboarding, a floodlit beach-volleyball court, cafés and easy parking."
+   }
+  },
+  {
+   "id": "af6a20cd-bb08-432f-ae0e-9ade4bc49454",
+   "set": {
+    "hours_text": "Daily from 06:00",
+    "hours": {}
+   }
+  }
+ ]
+}

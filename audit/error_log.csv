@@ -161,3 +161,5 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 22.12.2026;zdjęcie basenu przy samej plaży;IG 25minutestotulum;6de03fcb-2932-4a60-8b26-302b832aaf54;Dog-Friendly Sunday: basen -> plaża;photos.ts: NO_POOL + basen odpada, gdy opis mówi o samej plaży (HAS_POOL = wyjątki)
 22.12.2026;zdjęcie basenu przy samej plaży;;ebc311e1-e523-4911-8dac-1a5474024016;The Palm Escape: basen -> plaża;photos.ts: NO_POOL + basen odpada, gdy opis mówi o samej plaży (HAS_POOL = wyjątki)
 22.12.2026;zdjęcie basenu przy samej plaży;;6af47a26-4956-4f2e-8419-762633c38632;Watersports Bab Al Nojoum: basen -> kajaki i SUP;photos.ts: NO_POOL + basen odpada, gdy opis mówi o samej plaży (HAS_POOL = wyjątki)
+22.12.2026;godziny z Google sprzeczne z oficjalną stroną;Google Maps (hours_google);e0e95d4f;Flamingo Beach: 24h -> 06:00–20:00, okolica Al Nadiyah;bot/hours_official.py: oficjalna strona wygrywa z Google
+22.12.2026;godziny z Google sprzeczne z oficjalną stroną;Google Maps (hours_google);af6a20cd;Abra Creek Crossing: 24h -> od 06:00;bot/hours_official.py: oficjalna strona wygrywa z Google
