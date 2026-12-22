@@ -1,0 +1,16 @@
+name: Opinie ze sklepów (tylko odczyt)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pyjwt cryptography requests google-auth
+      - run: python3 .github/scripts/reviews.py
+        env:
+          ISS: ${{ secrets.ASC_ISSUER_ID }}
+          KID: ${{ secrets.ASC_KEY_ID }}
+          P8: ${{ secrets.ASC_API_KEY_P8 }}
+          SA: ${{ secrets.GOOGLE_PLAY_SA_JSON }}
