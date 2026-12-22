@@ -404,4 +404,5 @@ export const PHOTO_OFF = new Set<string>([
   '599b708b-da52-42d2-bfb9-76bb005a54ed', // New Year's Eve 2027: Al Wasl Dhow Cruise Dubai Marina – AI 2026-12-22: Skyline looks like a different city's famous harbour, not Dubai Marina (było nye-40)
   '9edc8a49-de3e-4851-8157-8c407c1f1474', // New Year's Eve Yacht Dinner Cruise with Midnight Countdown in Dubai Ma – AI 2026-12-22: Appears to be another city's harbour skyline, not Dubai Marina, and shows no yacht. (było nye-40)
   'cd1947d9-9feb-4d0b-b36a-d525df322ae5', // Le Reveillon: New Year's Eve Dinner aboard Lady Nara with Burj Khalifa – AI 2026-12-22: Skyline looks like Hong Kong harbour, not Dubai, so it does not fit this Dubai card. (było nye-40)
+  '98d24b59-41ca-483d-9437-6a663116e0d7', // Party at the Polo – AI 2026-12-22: Night bar interior for a Saturday afternoon polo deal at a resort field (było night_out-50)
 ]);

@@ -13809,6 +13809,11 @@
 "photo": "lm_al_majaz-2",
 "verdict": "OK"
 },
+"98d24b59-41ca-483d-9437-6a663116e0d7": {
+"date": "2026-12-22",
+"photo": "night_out-50",
+"verdict": "BAD"
+},
 "98d9eee1-be83-4fce-bd8f-814b357ce945": {
 "date": "2026-12-13",
 "photo": "ladies_night-1",
@@ -20512,6 +20517,11 @@
 "e4199c6c-729f-4a7c-b247-aba6baa10d60": {
 "date": "2026-11-30",
 "photo": "theatre-3",
+"verdict": "OK"
+},
+"e4272b85-4b75-472c-a7df-cba02ddbb7f3": {
+"date": "2026-12-22",
+"photo": "comedy-60",
 "verdict": "OK"
 },
 "e42eae0e-7797-4d47-b935-ac096bc6454c": {
