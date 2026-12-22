@@ -109,10 +109,8 @@ def main() -> int:
                                  "start_date": f"gte.{today}", "limit": "10000"})
     by_slug: dict[str, list[dict]] = {}
     for e in existing:
-        for u in (e.get("url"), e.get("official_url")):
-            s = slug(u or "") if "platinumlist" in (u or "") else None
-            if s:
-                by_slug.setdefault(s, []).append(e)
+        for s in {slug(u) for u in (e.get("url"), e.get("official_url")) if u and "platinumlist" in u} - {None}:
+            by_slug.setdefault(s, []).append(e)
     keys = {e.get("bot_key") for e in existing}
 
     stats = {"single": 0, "nowe": 0, "uzup_godzina": 0, "uzup_cena": 0, "pominiete_ciagle": 0, "duplikaty": 0}
