@@ -1,5 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:06 Dubaj – nadpisywane po każdym przebiegu
-PA|event|8001ecc3-8eb9-4192-a069-0f2b6b143ba9|Dubai|food|-|Christmas By The Pool at MiMi's Pool Club|MiMi's Pool Club (FIVE Jumeirah Village)
+# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:07 Dubaj – nadpisywane po każdym przebiegu
 PA|event|d7858bfc-24ce-4cb8-87cc-9e263205665f|Al Ain|food|-|Poolside New Year Brunch|Aloft Al Ain
 PA|deal|005ee031-55c0-478f-bc68-7970b5b636e5|Dubai|dinner|-|Love by the Course Tasting Menu|ISHQ, Raffles Dubai · Wafi City
 PA|deal|1e1e3638-abf6-45fd-bfbb-220c6ed23026|Dubai|dinner|-|Ocean Feast Dinner Buffet|Giardino, Palazzo Versace Dubai · Al Jaddaf
