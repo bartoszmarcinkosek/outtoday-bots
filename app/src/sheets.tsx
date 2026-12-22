@@ -327,6 +327,9 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
     count('report', reason, item.city);
   };
   const isTicketing = /platinumlist|feverup|eventbrite|sevenrooms/i.test(item.officialUrl ?? '');
+  // 22.12.2026 (Bartosz „Robić”): miejsce ze stroną oficjalną dostaje drugi przycisk „Tickets”, gdy bilety są na Platinumlist (pole places.url).
+  // Tylko Platinumlist – pole url bywało dawniej używane do innych adresów.
+  const ticketUrl = !isTicketing && /^https:\/\/([a-z-]+\.)?platinumlist\.net\//i.test(item.place?.url ?? '') ? item.place!.url! : null;
   const digits = (item.phone ?? '').replace(/[^\d+]/g, '');
   const facts: [string, string | null][] = [
     // 10.12.2026 (Bartosz 9.12 „ok”): miejsce bez godzin – zamiast pustego pola uczciwa informacja (bez „Open now / Closed”)
@@ -409,6 +412,9 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
       )}
       {!!item.officialUrl && (
         <BigButton label={linkLabel(item.officialUrl!, isTicketing)} icon={linkIcon(item.officialUrl!)} onPress={() => { open(item.officialUrl!); count('item', `${isTicketing ? 'tickets' : 'official'}:${item.kind}:${item.catKey ?? ''}`, item.city); }} />
+      )}
+      {!!ticketUrl && (
+        <BigButton quiet label={linkLabel(ticketUrl, true)} icon="ticket-outline" onPress={() => { open(ticketUrl); count('item', `tickets:${item.kind}:${item.catKey ?? ''}`, item.city); }} />
       )}
       {!!props.nearby?.length && (
         <View style={{ marginTop: 8 }}>

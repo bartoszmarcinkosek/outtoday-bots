@@ -89,7 +89,7 @@ def main() -> int:
                 skipped += 1
                 continue
             row = {k: pl[k] for k in ("name", "description", "category", "area", "city", "hours_text", "price_text",
-                                      "is_free", "official_url", "kid_friendly", "is_indoor", "lat", "lng") if k in pl and pl[k] not in (None, "")}
+                                      "is_free", "official_url", "url", "kid_friendly", "is_indoor", "lat", "lng") if k in pl and pl[k] not in (None, "")}
             row.update({"status": "pending",  # 12.12.2026: zawsze ukryte do sprawdzenia zdjęcia i linku (approve_place_ids)
                         "source_name": pl.get("source_name") or "Zrzut ekranu"})
             db.insert("places", row)

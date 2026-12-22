@@ -46,6 +46,16 @@ jobs:
         run: |
           A=(); if [ "$IN_DRY" = "true" ]; then A+=(--dry-run); fi
           python bot/platinumlist_deals.py "${A[@]}"
+      - name: Linki do biletów przy miejscach
+        if: ${{ !cancelled() }}
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          PLATINUMLIST_API_KEY: ${{ secrets.PLATINUMLIST_API_KEY }}
+          IN_DRY: ${{ inputs.dry_run || 'false' }}
+        run: |
+          A=(); if [ "$IN_DRY" = "true" ]; then A+=(--dry-run); fi
+          python bot/platinumlist_tickets.py "${A[@]}"
       - name: Kontrola jakości nowych ofert
         if: ${{ !inputs.dry_run }}
         env:

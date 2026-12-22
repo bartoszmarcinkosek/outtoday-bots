@@ -4,7 +4,7 @@ API podaje nazwę, lokal i datę końca, ale dni i godziny są tylko na stronie 
 cena dziecka. Dlatego dla NOWEJ oferty bot czyta stronę biletu; dni, godziny i cena muszą mieć cytat ze strony (H.check_offer).
 Koszt: tylko nowe oferty, ułamek centa za sztukę, najwyżej MAX_NEW dziennie.
 Istniejące oferty z Platinumlist: przedłuża valid_until, gdy sprzedaż przedłużono; ukrywa (pending) te, których API już nie sprzedaje.
-Pomija: atrakcje, karnety i członkostwa, pozycje bez ceny / wyprzedane, wydarzenia jednorazowe (te bierze platinumlist_api.py).
+Atrakcje: tylko posiłki i wejścia na basen (reszta to miejsca i wycieczki). Pomija: karnety i członkostwa, pozycje bez ceny / wyprzedane, wydarzenia jednorazowe (te bierze platinumlist_api.py).
 Nowe karty: pending; id w PL_DEALS_FILE → krok kontroli jakości w workflow wypuszcza tylko te, które przejdą.
 
 Uruchomienie: python bot/platinumlist_deals.py [--dry-run]
@@ -29,6 +29,8 @@ RETRY_DAYS = 21               # odrzuconą ofertę sprawdzamy ponownie po 3 tygo
 SKIP = re.compile(r"membership|season card|gift card|voucher|iftar|suhoor|horse|desert safari|city tour|cruise ship|combo", re.I)
 SKIP_TYPES = re.compile(r"season cards|exhibitions|museum", re.I)
 ONE_TIME = re.compile(r"christmas|new year|\bnye\b|boxing day|thanksgiving|valentine|easter", re.I)
+ATTR_OK = re.compile(r"pool and beach access|dining selection|brunches", re.I)
+ATTR_NO = re.compile(r"safari|cruise|boat|sightseeing|outdoor|must-see|horse|tours|museum", re.I)
 H.OFFER_RULES += """
 THIS PAGE is a ticket page for ONE offer sold to the public. Report exactly that one offer (never other products on the page), also when it is
 a dinner, lunch or breakfast set menu, a buffet or a weekly comedy/live night (deal_type "night_out").
@@ -38,7 +40,7 @@ H.plain_meal = lambda *_a, **_k: False  # płatny bilet na konkretne menu to ofe
 
 
 def ongoing(ev: dict, now_ts: float) -> bool:
-    if ev.get("is_attraction") or ev.get("is_online") or ev.get("status") != "on sale":
+    if ev.get("is_online") or ev.get("status") != "on sale":
         return False
     st, en = ev.get("start") or 0, ev.get("end") or 0
     types = " ".join(t.get("name", "") for t in (ev.get("event_types") or {}).get("data", []))
@@ -47,6 +49,9 @@ def ongoing(ev: dict, now_ts: float) -> bool:
         return False
     if not P.price_of(ev)[0]:
         return False
+    # atrakcje to miejsca i wycieczki (nie Deals) – poza posiłkami w restauracjach i wejściami na basen
+    if ev.get("is_attraction"):
+        return bool(ATTR_OK.search(types)) and not ATTR_NO.search(types)
     # to samo rozróżnienie co w platinumlist_api: krótkie serie przed startem (musicale, festiwale) to wydarzenia
     return en - st > P.MAX_RUN or bool(P.OFFER_TYPES.search(types + " " + name))
 

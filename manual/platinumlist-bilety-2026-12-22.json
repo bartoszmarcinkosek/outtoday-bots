@@ -1,0 +1,488 @@
+{
+ "note": "22.12.2026: bilety Platinumlist (pole url) przy istniejących miejscach – drugi przycisk „Tickets” w apce.",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "09c8188c-807c-435d-b7ac-a34261df1f3e",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/3d-blacklight-minigolf-tickets"
+   }
+  },
+  {
+   "table": "places",
+   "id": "04e99c0b-3477-47f3-bd64-c5dfd02f20e8",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/arte-museum-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e3eca934-9908-485c-b09c-f6a8794b2eb4",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/adrenark-adventure-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "25754f45-2a0b-4f5d-8910-8df08b26f181",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/air-maniax-arabian-center-inflatable-and-adventure-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6c46cf95-a9a4-428a-a360-4e711d731b86",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/air-maniax-yas-mall-inflatable-and-adventure-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8f9d6d1c-82fb-434e-8665-291eefc4bec3",
+   "set": {
+    "url": "https://al-ain.platinumlist.net/event-tickets/al-ain-adventure"
+   }
+  },
+  {
+   "table": "places",
+   "id": "312b1add-e8e3-4120-b977-2e498cd1f706",
+   "set": {
+    "url": "https://al-ain.platinumlist.net/event-tickets/al-ain-museum"
+   }
+  },
+  {
+   "table": "places",
+   "id": "da4fc01a-0663-49d2-a88c-2c894f561b44",
+   "set": {
+    "url": "https://al-ain.platinumlist.net/event-tickets/al-ain-zoo-tickets"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f2f8661e-e422-40ba-954c-ee6696014361",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/al-shindagha-museum-entry-ticket"
+   }
+  },
+  {
+   "table": "places",
+   "id": "aa4b050c-3877-4f8c-abdc-84095aac8b78",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/at-the-top"
+   }
+  },
+  {
+   "table": "places",
+   "id": "0565de41-a83d-4569-9be0-5c193a44e867",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/aquaventure-atlantis"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cdd0ecf9-167f-4496-af14-a321e456da31",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/aventura-park-forest-explorer"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4b0c69d2-2b7e-47eb-affd-621b2dc9434f",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/bungee-at-yas-bay"
+   }
+  },
+  {
+   "table": "places",
+   "id": "54e309c9-2bb2-410c-8a54-a4b837c53233",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/butterfly-garden"
+   }
+  },
+  {
+   "table": "places",
+   "id": "aa1a26b0-f5a1-4c72-bd7e-e7bf84f751b3",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/deep-dive-dubai-sunken-city-walk"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1c4f028d-767c-4116-9a9b-2da9bdca7a37",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dolphin-seal-show-dubai-dolphinarium"
+   }
+  },
+  {
+   "table": "places",
+   "id": "71c37e11-3779-4357-911c-a055a8922963",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dubai-crocodile-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a84abb36-855c-4c44-82f3-b479742db7d6",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dubai-frame"
+   }
+  },
+  {
+   "table": "places",
+   "id": "025ebe0a-f446-4c70-9b48-b6cda9281ee0",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dubai-ice-rink"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8ab657e2-4ea7-4a45-b43d-ba2959bd95bc",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dubai-miracle-garden"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7f4ff6b3-df04-441e-9b41-7517bf797f5e",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/emirates-park-zoo-tickets"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e24df8df-cea2-4b76-a925-f050ef0bedf4",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/aladdin-the-magic-vault-escape-room-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "78299e3b-ef73-4b65-8b02-9f191a0acd30",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/emirati-hospitality-experience"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a13edbd7-b203-45a0-ab36-83d0cc32a86f",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/fear-factory-abu-dhabi-ultimate-haunted-escape-room"
+   }
+  },
+  {
+   "table": "places",
+   "id": "95939f8f-a172-4094-8564-487af1df7291",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "9437b695-b01a-43da-be3b-5a9a12ab022c",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/event-tickets/flipped-park-sharjah"
+   }
+  },
+  {
+   "table": "places",
+   "id": "dc3730bc-05e3-41fa-963b-2e0841331fa7",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/global-village"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c9c61846-029b-40d4-90b4-b67a79ff9046",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/guggenheim-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "b3dfb4d3-b321-490d-8397-b3cbdae1b1cc",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/tandem-skydive-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "250c06a7-ca9b-41bd-9408-14d33564288b",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/hello-park-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c36b6d8e-3006-45ee-9092-bdf428694f65",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/house-of-hype-dubai-mall"
+   }
+  },
+  {
+   "table": "places",
+   "id": "23c73ebe-f4af-42e2-a8c9-72edea907191",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/img-worlds-of-adventure"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cdf4fbbe-ac8f-49c9-aeb8-ee0a3bf0d23a",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/kidzania-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4ee068b4-f40f-4abd-82a2-8b2150cc23ca",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/kids-hq-kids-soft-play-area-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "17dec9ff-1a43-4d26-bcc6-e88dcabd7ca6",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/leo-loona-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2b1e16e4-994d-41be-a7c9-14352155ee4b",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/leoloona-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "edd558ef-711a-4c49-a8d1-bfb234930711",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/lost-chambers-aquarium"
+   }
+  },
+  {
+   "table": "places",
+   "id": "58999e62-eda0-41cb-9903-216f41cdec90",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/louvre-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "961ddc5a-39d0-4573-b3aa-8548d7f78317",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/madame-tussauds-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4420ab76-c2f4-42fc-98f3-e11b5f318919",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/museum-of-candy"
+   }
+  },
+  {
+   "table": "places",
+   "id": "de1043d3-3289-427a-ba82-320a33ca7749",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/natural-history-museum-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "90896003-e9b8-43f6-b2b0-c6d81afdf9d2",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/no-grip-dxb-worlds-first-two-level-drift-karting-arena"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f60d18e2-b1ae-443d-a044-79ae4fa203ad",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/oktopus-park-by-we-play"
+   }
+  },
+  {
+   "table": "places",
+   "id": "5f8a93a2-e318-4584-ae55-83abaf6526e9",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/prison-island-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "90610ecf-6323-4759-a374-674d70ea5a32",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/event-tickets/prison-island-sharjah"
+   }
+  },
+  {
+   "table": "places",
+   "id": "9f6ca0c0-8c15-4ee8-9d43-9a60dd384793",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-hosn"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cdcb1b26-9d36-4222-9f3b-ae520d8cf31a",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cfc63a0e-28a8-46f9-b61c-373349c7fa2c",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/real-madrid-world-dubai-parks-and-resorts"
+   }
+  },
+  {
+   "table": "places",
+   "id": "55dd86da-2fb2-48b7-9141-b63e35145d8f",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/ski-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "803e077f-381c-41c7-ac44-72872369fa8c",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/snow-park-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "500ae51f-a795-40c6-91f8-d6cae6cddead",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/street-maniax-al-quoz-trampoline-and-adventure-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "472012cd-8f69-4328-9df2-be5311ebc0a6",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/switch-bowling-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "bed7b43d-841c-40b1-8a20-6bba8be3ba5a",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "61b89c3a-2991-43b9-9d39-494e3ae63dd2",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/the-green-planet-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6538789c-305c-4a2d-95b3-6f4162df1627",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/the-national-aquarium-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "05afd3c9-3271-40a9-b1bc-df1003a7d530",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/the-storm-coaster"
+   }
+  },
+  {
+   "table": "places",
+   "id": "799e8577-5e2c-4ad6-bc4a-7cc6519efbd4",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/the-view-at-the-palm"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6bec31a0-ff01-4832-9b59-e9f02a1ff839",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/topgolf-dubai"
+   }
+  },
+  {
+   "table": "places",
+   "id": "0946a6d5-c5ea-4843-ac7e-ec0fa0dd179d",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/warner-bros-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "81c2d09e-95f8-4625-b9f6-ac476fa79584",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/xline-dubai-marina"
+   }
+  },
+  {
+   "table": "places",
+   "id": "48650433-0c3e-4ebc-83b8-0ca52867957f",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/yas-marina-circuit-driving-experience-caterham-seven-express"
+   }
+  },
+  {
+   "table": "places",
+   "id": "960a8f9a-ee13-47c3-adea-eefc99baab78",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/zayed-national-museum"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4e72a832-7977-4ac5-bf22-c2d352033660",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/etihad-tower-observation-deck-entrance-ticket"
+   }
+  },
+  {
+   "table": "places",
+   "id": "13631161-9f0b-489e-b0a3-d6c716b86344",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/wild-wadi-waterpark"
+   }
+  },
+  {
+   "table": "places",
+   "id": "58f40a05-9870-4c7c-9fac-9a54f8099d1e",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/sea-world-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1a2d2e9a-7fc2-48a4-b72d-871f719838c5",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi"
+   }
+  },
+  {
+   "table": "places",
+   "id": "afbca3d2-8884-4107-aff2-05404e23cf70",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/aya-a-trip-to-a-beautiful-universe"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a5c2cfb0-573d-483f-aec6-e3327f2d447c",
+   "set": {
+    "url": "https://dubai.platinumlist.net/event-tickets/dubai-safari-park"
+   }
+  },
+  {
+   "table": "places",
+   "id": "38fad926-5ca3-4a6f-88ab-fcf3fe94b0bc",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends"
+   }
+  }
+ ]
+}
