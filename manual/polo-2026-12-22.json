@@ -1,0 +1,22 @@
+{
+ "note": "22.12: Party at the Polo ma tylko jeden kolejny termin (23.01.2027), nie co sobotę – oferta zdjęta, karta wydarzenia zatwierdzona. The Comedy Lab: oferta bez godziny, a w apce są już karty kolejnych wtorków z madcatcomedy.com.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "8f9a939f-e586-4eef-a669-3821132afa6e",
+   "expect": "Polo",
+   "set": {
+    "start_time": "13:30",
+    "price_text": "From AED 390",
+    "description": "Afternoon of polo at Al Habtoor Polo Resort with a field-side brunch and live entertainment."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "8f9a939f-e586-4eef-a669-3821132afa6e"
+ ],
+ "reject_deal_ids": [
+  "98d24b59-41ca-483d-9437-6a663116e0d7",
+  "e4272b85-4b75-472c-a7df-cba02ddbb7f3"
+ ]
+}

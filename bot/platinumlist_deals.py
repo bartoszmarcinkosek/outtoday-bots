@@ -51,6 +51,25 @@ def ongoing(ev: dict, now_ts: float) -> bool:
     return en - st > P.MAX_RUN or bool(P.OFFER_TYPES.search(types + " " + name))
 
 
+def few_dates(key: str, ev: dict, now_ts: float) -> list[tuple[int, int]] | None:
+    """Pojedyncze terminy zamiast oferty co tydzień („Party at the Polo”: 28.11, 5.12, 23.01 – strona mówi tylko „Saturday”).
+    Zwraca przyszłe terminy (start, koniec), gdy to NIE jest stała oferta; None = oferta albo nie da się ocenić.
+    API oddaje najwyżej ok. 20 terminów, od najstarszych – przy pełnej liście nie zgadujemy."""
+    try:
+        r = P.requests.get(f"{P.API}/{ev['id']}", headers={"Api-Key": key}, timeout=60,
+                           params={"scope": "affiliate.show.events", "include": "event_shows"})
+        shows = (r.json()["data"].get("event_shows") or {}).get("data") or []
+    except Exception:  # noqa: BLE001
+        return None
+    if not shows or len(shows) >= 20:
+        return None
+    days = sorted({dt.datetime.fromtimestamp(x["start"], P.TZ).date() for x in shows})
+    gaps = [(b - a).days for a, b in zip(days, days[1:])]
+    if len(days) >= 3 and max(gaps) <= 15:
+        return None
+    return sorted((x["start"], x.get("end") or 0) for x in shows if x["start"] > now_ts and not x.get("is_sold_out"))
+
+
 def ticket_text(txt: str) -> str:
     """Tylko opis tej oferty: bez menu serwisu i bez cen innych produktów („You might also like”)."""
     i = txt.find("Add to favourites")
@@ -117,6 +136,23 @@ def main() -> int:
         with R.Browser() as br:
             for e in todo[:MAX_NEW]:
                 url = re.sub(r"/(?:aed|usd)/", "/", e["url"])
+                dates = few_dates(key, e, now.timestamp())
+                if dates is not None:  # to wydarzenie w wybrane dni: najbliższy termin jako karta wydarzenia (pending → nocna kontrola)
+                    if not dates:
+                        print(f"  x {e['name'][:60]}: brak kolejnych terminów")
+                        continue
+                    sdt = dt.datetime.fromtimestamp(dates[0][0], P.TZ)
+                    bk = f"platinumlist:{e['id']}:{sdt.date().isoformat()}"
+                    print(f"  > wybrane terminy, nie oferta: {e['name'][:60]} | {sdt:%Y-%m-%d %H:%M}")
+                    if not a.dry_run and not db.get("events", {"select": "id", "bot_key": f"eq.{bk}"}):
+                        pr, pmin = P.price_of(e)
+                        ven = (((e.get("venues") or {}).get("data") or [{}])[0].get("name") or "").strip()
+                        it = {"title": e["name"].strip()[:200], "description": P.describe(e), "category": P.category(e), "start_date": sdt.date().isoformat(),
+                              "start_time": sdt.strftime("%H:%M"), "venue": ven, "city": P.city_of(e), "price_text": pr, "price_min_aed": pmin, "is_free": False,
+                              "url": url, "official_url": url, "source_name": P.SOURCE, "source_url": url, "status": "pending", "bot_key": bk,
+                              "last_seen_at": now.isoformat(), "evidence": {"page": url, "api": "Platinumlist API v7", "event_id": e["id"]}}
+                        db.insert("events", {k: v for k, v in it.items() if v not in (None, "")} | {"gaps": []})
+                    continue
                 venue = (((e.get("venues") or {}).get("data") or [{}])[0].get("name") or "").strip()
                 try:
                     page = br.fetch(url)
