@@ -289,7 +289,7 @@ def group_texts(kind, items, rng):
 # ------------------------------------------------------------------ budowa
 
 def color_start(state):
-    return state.get("next_color", 0) % 5
+    return (state.get("next_color", 0) + int(os.environ.get("SOCIAL_COLOR_SHIFT", "0"))) % 5
 
 
 def build(kind, today, out, do_verify=True, do_sr=True):
@@ -300,15 +300,21 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if kind == "app":
         return build_app(today, out, state)
     cands, rng = select(kind, snap, pm, today)
-    cands = [c for c in cands if c["id"] not in used] or cands
+    only = [x for x in os.environ.get("SOCIAL_ONLY", "").split(",") if x]   # ręcznie wybrane pozycje (np. podział posta)
+    if only:
+        byid = {c["id"]: c for c in cands}; cands = [byid[i] for i in only if i in byid]
+    else:
+        cands = [c for c in cands if c["id"] not in used] or cands
     print(f"{kind}: {len(cands)} kandydatów, {fmt_range(*rng)}")
     items, rejected = [], []
     import random
     rnd = random.Random(today.toordinal())   # przy równej ocenie co tydzień inna kolejność
     for c in cands: c["score"] += rnd.random() * 0.9
-    pool = sorted(cands, key=lambda x: -x["score"])
+    pool = list(cands) if only else sorted(cands, key=lambda x: -x["score"])
     tries = 0
-    while len(items) < 6 and pool and tries < 16:
+    while only and pool:   # podział: dokładnie te pozycje, w tej kolejności
+        x = pool.pop(0); x["check"] = "sprawdzone przy pierwszej wersji"; items.append(x)
+    while not only and len(items) < 6 and pool and tries < 16:
         trial = pick(items + pool, n=6, max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye"))
         new = [x for x in trial if x not in items]
         if not new: break
@@ -324,7 +330,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if len(items) < 3:
         print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
         return None
-    items = spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye")))
+    items = items if only else spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye")))
     # zdjęcia x4 + kontrola ostrości
     hi = os.path.join(out, "hi"); os.makedirs(hi, exist_ok=True)
     import sr

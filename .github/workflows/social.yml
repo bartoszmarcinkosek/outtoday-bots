@@ -6,7 +6,7 @@ name: Posty social (budowa, zatwierdzanie, publikacja)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "build / poll / meta-check", type: string, default: poll }
+      mode: { description: "build / poll / meta-check / split", type: string, default: poll }
       kind: { description: "auto / weekend / free / deals / app", type: string, default: auto }
       date: { description: "data ZEA (RRRR-MM-DD), puste = dziś", type: string, default: "" }
       test: { description: "1 = próba: mail tylko na skrzynkę OutToday, bez publikacji", type: string, default: "0" }
@@ -65,12 +65,12 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q requests pillow opencv-python-headless numpy
-          if [ "${{ inputs.mode }}" = "build" ] || [ "${{ steps.q.outputs.heavy }}" = "1" ]; then
+          if [ "${{ inputs.mode }}" = "build" ] || [ "${{ inputs.mode }}" = "split" ] || [ "${{ steps.q.outputs.heavy }}" = "1" ]; then
             pip install -q torch --index-url https://download.pytorch.org/whl/cpu
             pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null
           fi
       - name: Cache wag Real-ESRGAN
-        if: inputs.mode == 'build' || steps.q.outputs.heavy == '1'
+        if: inputs.mode == 'build' || inputs.mode == 'split' || steps.q.outputs.heavy == '1'
         uses: actions/cache@v4
         with: { path: /tmp/RealESRGAN_x4plus.pth, key: esrgan-x4plus-v1 }
       - name: Uruchomienie
