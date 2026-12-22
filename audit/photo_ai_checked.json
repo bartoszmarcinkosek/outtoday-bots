@@ -8179,6 +8179,11 @@
 "photo": "books-1",
 "verdict": "OK"
 },
+"599b708b-da52-42d2-bfb9-76bb005a54ed": {
+"date": "2026-12-22",
+"photo": "nye-40",
+"verdict": "BAD"
+},
 "599d77ab-e1dc-4e6f-9ae8-30f50ec3136a": {
 "date": "2026-12-15",
 "photo": "family-50",
@@ -14304,6 +14309,11 @@
 "photo": "xmas-52",
 "verdict": "OK"
 },
+"9edc8a49-de3e-4851-8157-8c407c1f1474": {
+"date": "2026-12-22",
+"photo": "nye-40",
+"verdict": "BAD"
+},
 "9f1f34ba-09c1-47c5-b4a7-7ef2a00a99cd": {
 "date": "2026-12-19",
 "photo": "indian_dance-60",
@@ -15572,7 +15582,7 @@
 "ac25028a-fcd8-4e36-987a-778722e6860c": {
 "date": "2026-12-22",
 "photo": "xmas-109",
-"verdict": "OK"
+"verdict": "WEAK"
 },
 "ac2649ae-50ae-45a7-b90d-268198854411": {
 "date": "2026-12-19",
@@ -21807,7 +21817,7 @@
 "f1c0df95-76fa-4f1f-b261-a4134b4e4587": {
 "date": "2026-12-22",
 "photo": "nye-40",
-"verdict": "BAD"
+"verdict": "OK"
 },
 "f1dc1093-1a99-41be-8453-e055cb542028": {
 "date": "2026-12-08",

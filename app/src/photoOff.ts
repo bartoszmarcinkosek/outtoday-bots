@@ -400,7 +400,8 @@ export const PHOTO_OFF = new Set<string>([
   '1907a535-e17f-47f9-bb92-68ee9539f86d', // Furusiyya: The Return to Origins – AI 2026-12-22: Art gallery viewing does not match an equestrian horse performance. (było culture-1)
   'd7858bfc-24ce-4cb8-87cc-9e263205665f', // Poolside New Year Brunch – AI 2026-12-22: Night formal gala, not a daytime poolside brunch in Al Ain (było nye-50)
   'efd08310-7e96-46ed-bd6e-c0ca774e799b', // DJ Opening (Licensed Area Stage, 14:00) – AI 2026-12-22: Clearly night scene for a 14:00 afternoon opening set (było dj-2)
-  '5547b822-1af6-4c91-84eb-23939dfe9e89', // New Year's Eve 2027: Desert Party Oasis Palm Desert Safari in Dubai – AI 2026-12-22: Shows a city skyline over water, not a desert camp in Dubai; it looks like another city. (było nye-40)
-  'cd1947d9-9feb-4d0b-b36a-d525df322ae5', // Le Reveillon: New Year's Eve Dinner aboard Lady Nara with Burj Khalifa – AI 2026-12-22: Skyline looks like Hong Kong's harbour, not Dubai or the Burj Khalifa. (było nye-40)
-  'f1c0df95-76fa-4f1f-b261-a4134b4e4587', // New Year's Eve gala dinner at The Stage – AI 2026-12-22: Shows an outdoor harbour skyline that doesn't look like Dubai; the card is an indoor restaurant dinner. (było nye-40)
+  '5547b822-1af6-4c91-84eb-23939dfe9e89', // New Year's Eve 2027: Desert Party Oasis Palm Desert Safari in Dubai – AI 2026-12-22: Shows a city skyline over water, not a desert camp in Dubai; it looks like another city's harbour. (było nye-40)
+  '599b708b-da52-42d2-bfb9-76bb005a54ed', // New Year's Eve 2027: Al Wasl Dhow Cruise Dubai Marina – AI 2026-12-22: Skyline looks like a different city's famous harbour, not Dubai Marina (było nye-40)
+  '9edc8a49-de3e-4851-8157-8c407c1f1474', // New Year's Eve Yacht Dinner Cruise with Midnight Countdown in Dubai Ma – AI 2026-12-22: Appears to be another city's harbour skyline, not Dubai Marina, and shows no yacht. (było nye-40)
+  'cd1947d9-9feb-4d0b-b36a-d525df322ae5', // Le Reveillon: New Year's Eve Dinner aboard Lady Nara with Burj Khalifa – AI 2026-12-22: Skyline looks like Hong Kong harbour, not Dubai, so it does not fit this Dubai card. (było nye-40)
 ]);
