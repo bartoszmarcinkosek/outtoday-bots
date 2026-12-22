@@ -696,7 +696,7 @@
 },
 "070c11fe-7bad-463f-beb0-663e0e56cb5b": {
 "date": "2026-12-22",
-"photo": "concert-50",
+"photo": "comedy-3",
 "verdict": "OK"
 },
 "0727d0e8-5f58-4dcf-9628-5568a43ff424": {
@@ -4069,6 +4069,11 @@
 "photo": "lm_p_emirates_bio_farm-31",
 "verdict": "OK"
 },
+"2ae3aae1-1aad-45b2-ba0b-0a6790962742": {
+"date": "2026-12-22",
+"photo": "night_out-4",
+"verdict": "OK"
+},
 "2af49482-f25d-4c51-95fc-23495c049970": {
 "date": "2026-12-19",
 "photo": "xmas-114",
@@ -4475,8 +4480,8 @@
 "verdict": "OK"
 },
 "2f2e7ded-f534-417a-9e23-18f38fd8822c": {
-"date": "2026-12-21",
-"photo": "concert-7",
+"date": "2026-12-22",
+"photo": "night_out-4",
 "verdict": "OK"
 },
 "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7": {
@@ -5775,8 +5780,8 @@
 "verdict": "OK"
 },
 "3d6d4acd-e0c5-4d4d-a8db-88d6784f0d86": {
-"date": "2026-12-21",
-"photo": "concert-51",
+"date": "2026-12-22",
+"photo": "jazz-1",
 "verdict": "OK"
 },
 "3d8b7f6a-3d9a-4cb4-ac4b-9d1a2e655118": {
@@ -6390,8 +6395,8 @@
 "verdict": "OK"
 },
 "433a8d30-1ea8-4553-a208-afea9aedb8d1": {
-"date": "2026-12-21",
-"photo": "concert-51",
+"date": "2026-12-22",
+"photo": "night_out-4",
 "verdict": "OK"
 },
 "435ad0b5-b06f-4cc2-9bef-b26e83dbbe5a": {
@@ -6896,7 +6901,7 @@
 },
 "4938faaf-74d6-46ea-aae1-2d16db04d1e8": {
 "date": "2026-12-22",
-"photo": "concert-2",
+"photo": "night_out-4",
 "verdict": "OK"
 },
 "4939e0cc-987b-41a0-8d44-e4a7a82eb22a": {
@@ -7416,7 +7421,7 @@
 },
 "4fff9944-85db-431a-a2b6-fb69500d2820": {
 "date": "2026-12-22",
-"photo": "food-1",
+"photo": "food-5",
 "verdict": "OK"
 },
 "500ae51f-a795-40c6-91f8-d6cae6cddead": {
@@ -9571,7 +9576,7 @@
 },
 "67e84a0c-86a6-4798-b6c5-427ab45f79aa": {
 "date": "2026-12-22",
-"photo": "concert-7",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "67ec2bf9-8759-4e83-a45a-9651be3352ef": {
@@ -10316,7 +10321,7 @@
 },
 "707c7eb9-48c9-4667-8c37-a9ca0828031b": {
 "date": "2026-12-22",
-"photo": "concert-2",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "709fdb38-1644-4d38-ac3f-815ed48ce9dc": {
@@ -12099,6 +12104,11 @@
 "photo": "xmas-61",
 "verdict": "OK"
 },
+"845e74a0-fdd7-4dd8-a7aa-ceb41648cb9e": {
+"date": "2026-12-22",
+"photo": "night_out-4",
+"verdict": "OK"
+},
 "8460a3b9-7b58-4ef7-98eb-5362fe8c326f": {
 "date": "2026-12-19",
 "photo": "heritage-1",
@@ -12931,7 +12941,7 @@
 },
 "8d77f850-71f5-4a34-a038-f385b6c34bf1": {
 "date": "2026-12-22",
-"photo": "culture-2",
+"photo": "theatre-40",
 "verdict": "OK"
 },
 "8d8ea3ec-b8a4-4f63-acf9-6d5fb50bda4e": {
@@ -14006,7 +14016,7 @@
 },
 "9a5d7ece-c4b6-494c-a68c-a4ec6af745ef": {
 "date": "2026-12-22",
-"photo": "concert-1",
+"photo": "dj-41",
 "verdict": "OK"
 },
 "9a70bb1a-b52f-4351-bb59-c1bdf2ab6be8": {
@@ -14086,7 +14096,7 @@
 },
 "9b156a1c-3755-49b6-8582-6025dd0df603": {
 "date": "2026-12-22",
-"photo": "concert-7",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "9b18e923-9827-4878-9058-66826431da2c": {
@@ -19206,7 +19216,7 @@
 },
 "d323c719-f6a0-4f5f-aee0-ad649af5cbcb": {
 "date": "2026-12-22",
-"photo": "concert-6",
+"photo": "dj-41",
 "verdict": "OK"
 },
 "d3266102-fdd5-436b-aded-39a210ffa715": {
@@ -20555,8 +20565,8 @@
 "verdict": "OK"
 },
 "e2b977b4-dfce-4a7c-b222-c2ce0e08eecb": {
-"date": "2026-12-21",
-"photo": "family-1",
+"date": "2026-12-22",
+"photo": "workshop-81",
 "verdict": "OK"
 },
 "e2bbfeae-f8f0-4a40-89cc-4330976389ad": {
@@ -21780,8 +21790,8 @@
 "verdict": "BAD"
 },
 "ef4fd48d-3c9a-4531-8a02-7de9f7570fb9": {
-"date": "2026-12-21",
-"photo": "concert-51",
+"date": "2026-12-22",
+"photo": "night_out-4",
 "verdict": "OK"
 },
 "ef6c7c02-dccb-4bea-955a-99bda4e54181": {
@@ -22101,7 +22111,7 @@
 },
 "f30f9c85-447d-45d6-916d-feaf8de50675": {
 "date": "2026-12-22",
-"photo": "dj-41",
+"photo": "dj-1",
 "verdict": "OK"
 },
 "f3171b67-9c46-44c6-be9e-af66445d6e1c": {
