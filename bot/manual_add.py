@@ -283,6 +283,10 @@ def main() -> int:
         for i in data.get("hide_deal_ids", []):
             db.update("deals", {"id": i}, {"status": "pending"})
             print(f"~ deal ukryty do potwierdzenia: {i}")
+        # "hide_place_ids": [...] – ukryj miejsce (pending), np. ta sama rzecz jest już wydarzeniem (22.12.2026)
+        for i in data.get("hide_place_ids", []):
+            db.update("places", {"id": i}, {"status": "pending"})
+            print(f"HIDE|places|{i}")
         # "hide_event_ids": [...] – ukryj (pending): data niepotwierdzona u organizatora; nie odrzuca na stałe (27.11.2026)
         for i in data.get("hide_event_ids", []):
             db.update("events", {"id": i}, {"status": "pending"})
