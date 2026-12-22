@@ -1731,3 +1731,18 @@
 2026-12-23 | place | 143c0e0e-331b-4f73-8c0d-26da1770614c | Wild Paint House | src:time | Card says daily 10:00–22:00, but page lists weekday opening at 14:00. [strona: „MON : 14:00-22:00 TUE : 14:00-22:00 WED : 14:00-22:00”] | open
 2026-12-23 | place | 1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412 | JSR Equestrian Club | src:time | Card hours run to 22:00 with a midday break; page lists stable hours as 5 AM to 7 PM daily. [strona: „Stable Hours: Daily 5:00 AM to 7:00 PM”] | open
 2026-12-23 | place | a3a705d9-1645-479f-8ab5-c57e78a05a33 | Battleworld RAK | src:status | Page says the Ras Al Khaimah location is under renovation, contradicting the card's listed opening hours. [strona: „The location is under renovation”] | open
+2026-12-22 | place | 09c8188c-807c-435d-b7ac-a34261df1f3e | 3D Blacklight Minigolf Dubai | hours_text | Google: Daily 11:30–23:30; official page: 11:30–23:30 (official page wins). | open
+2026-12-22 | place | 0f77e92b-9d77-4535-800f-94829d109a40 | Bounce X | hours_text | Google: Mon–Thu 10:00–22:00; Fri–Sun 10:00–24:00; official page: 11:00–21:00 (official page wins). | open
+2026-12-22 | place | 144270c5-7967-4861-a46f-fa475c80d4d5 | BOUNCE Dubai | hours_text | Google: Mon–Fri 12:00–21:00; Sat 10:00–21:00; Sun 10:00–20:00; official page: 11:00–21:00 (official page wins). | open
+2026-12-22 | place | 1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412 | JSR Equestrian Club | hours_text | Google: Mon–Sat 06:00–11:00, 15:00–22:00; Sun 06:00–11:30, 15:00–22:00; official page: 05:00–19:00 (official page wins). | open
+2026-12-22 | place | 3171b310-216b-4031-94c3-d94e7ce6bad4 | Gen Z Alpha Kids Entertainment | hours_text | Google: Daily 12:00–23:30; official page: 12:00–23:00, 12:00–00:00 (official page wins). | open
+2026-12-22 | place | 46587602-910e-4c3f-b44b-28de4cf4a668 | Peaksy | hours_text | Google: Mon–Fri 12:00–02:00; Sat–Sun 10:00–02:00; official page: 08:30–15:00, 12:00–02:00, 10:00–02:00, 16:00–02:00, 00:00–02:00 (official page wins). | open
+2026-12-22 | place | 5352d472-2228-4715-9d1b-a7b78f7cbbfe | miniBOUNCE Springs Souk | hours_text | Google: Daily 10:00–22:00; official page: 11:00–21:00 (official page wins). | open
+2026-12-22 | place | 63ba8acf-16cc-4d38-87e4-393c088932fb | Kai Beach Saadiyat | hours_text | Google: Daily 07:00–19:00; official page: 07:00–10:00, 07:00–11:00 (official page wins). | open
+2026-12-22 | place | 66abb49d-fe05-45e5-a392-a3b162b37810 | Souq Al Qattara | hours_text | Google: Daily 09:00–20:00; official page: 09:00–20:00 (official page wins). | open
+2026-12-22 | place | 7299424b-dbab-43fd-917a-ed3c45a013d1 | BOUNCE Khalifa City | hours_text | Google: Mon–Thu 10:00–22:00; Fri–Sat 10:00–24:00; Sun 10:00–22:00; official page: 11:00–21:00 (official page wins). | open
+2026-12-22 | place | 81a28419-1300-4312-ac4a-7b3cec625083 | Super Bowling Ras Al Khaimah | hours_text | Google: Daily 10:00–04:00; official page: 10:00–02:00 (official page wins). | open
+2026-12-22 | place | a2e16499-76f5-4588-b3a9-fe6871204a24 | Splash 'n' Party | hours_text | Google: Mon–Thu 09:00–20:00; Fri–Sun 09:00–21:00; official page: 09:00–18:00 (official page wins). | open
+2026-12-22 | place | bcaed5a7-6760-467f-9ecd-c62ee763c61c | M11 Equestrian Club | hours_text | Google: Daily 06:30–10:00, 15:00–22:00; official page: 06:00–22:00 (official page wins). | open
+2026-12-22 | place | c32141ca-273a-41d5-986b-894f9da02e18 | Drift Beach Dubai | hours_text | Google: Daily 09:00–20:00; official page: 09:00–19:00, 10:00–19:00, 12:00–20:00 (official page wins). | open
+2026-12-22 | place | db06b863-1813-4fb9-b476-f7c895f27fcf | LEGOLAND Dubai | hours_text | Google: Mon–Thu 10:00–18:00; Fri–Sun 10:00–19:00; official page: 11:00–20:00 (official page wins). | open
