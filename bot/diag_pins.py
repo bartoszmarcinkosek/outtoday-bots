@@ -8,6 +8,11 @@ db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].
 PREFIXES = ("zzzzzzzz",)
 NAMES = ('nikki beach', 'obelisk', 'five palm', 'five luxe', 'al maya', 'emirates towers', 'monkey bar', 'tap house', 'frisky fox', 'polo & equestrian', 'polo bar', 'els club', 'emirates golf club', 'cove rotana', 'green planet', 'mall of uaq', 'xva', 'anantara mina', 'souq al mina', 'jlt park', 'shangri-la dubai', 'al qana', 'jumeirah golf estates', 'aura skypool', 'grand millennium dubai', 'the club, abu dhabi', 'saadiyat nights', 'kalba stadium', 'hamdan bin rashid', 'khorfakkan art', 'hamriyah studios', 'shuwaiheen', 'al madam art', 'buffalo wings', 'the workshop dubai', 'efie gallery', 'urban bar', 'ranches restaurant', 'petshop megastore', 'shakhbout city', 'umm al emarat')
 COORD = (0.0, 0.0)
+# 23.12.2026: nazwy miejsc można podać w audit/pin_names.txt (jedna w linii) – bez zmiany tego pliku
+_pf = os.path.join(os.path.dirname(__file__), "..", "audit", "pin_names.txt")
+if os.path.exists(_pf):
+    _n = tuple(l.strip().lower() for l in open(_pf, encoding="utf-8") if l.strip() and not l.startswith("#"))
+    NAMES = _n or NAMES
 
 for t in ("places", "events", "deals"):
     rows = db.get(t, {"select": "*", "status": "eq.approved", "limit": "9000"})
