@@ -1,8 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:09 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-22 13:20 Dubaj – nadpisywane po każdym przebiegu
 PA|event|d7858bfc-24ce-4cb8-87cc-9e263205665f|Al Ain|food|-|Poolside New Year Brunch|Aloft Al Ain
-PA|deal|005ee031-55c0-478f-bc68-7970b5b636e5|Dubai|dinner|-|Love by the Course Tasting Menu|ISHQ, Raffles Dubai · Wafi City
 PA|deal|1e1e3638-abf6-45fd-bfbb-220c6ed23026|Dubai|dinner|-|Ocean Feast Dinner Buffet|Giardino, Palazzo Versace Dubai · Al Jaddaf
 PA|deal|33f6adf0-6e27-489d-8aa1-91fa59c2aa0c|Dubai|dinner|-|A Taste of Winter Set Menu|Maiden Shanghai, FIVE Palm Jumeirah
-PA|deal|630a77d4-400e-41ef-82b7-c054800cb3cc|Dubai|brunch|-|Brunch for Two at DOORS|DOORS, Dubai Mall · Downtown Dubai
-PA|deal|b39d78d6-9889-4683-80d9-81a225a917d9|Dubai|lunch|-|Steak Saturdays|Bull & Bear, Waldorf Astoria DIFC
-PA|deal|e5c35799-f317-49e9-a4f2-8e874a7cc017|Dubai|dinner|-|Unconventional Omakase|TERO, Dubai Hills Business Park
