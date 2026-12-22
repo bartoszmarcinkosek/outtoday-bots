@@ -1,0 +1,33 @@
+{
+ "note": "Wtorek 22.12: zatwierdzenie 15 kart z missing-2026-12-22.json (sprawdzone na stronach Platinumlist / Visit Dubai / prasa+IG organizatora). Odrzucone r\u00f3wnoleg\u0142e kopie z bota Platinumlist (pending, z godzin\u0105 Doors zamiast Start lub tytu\u0142em 'in Dubai') \u2013 ten sam koncert/impreza tego samego dnia.",
+ "approve_event_ids": [
+  "df07e02d-f001-4448-89c1-367720f60a8b",
+  "af3eb621-8607-4ef1-ad8a-7da1c5849b03",
+  "3325109c-66d7-47f1-92b1-3a457d1d69d4",
+  "870a2549-8454-45d9-806c-acd7d0ef559b",
+  "19c82e7b-972f-49df-be49-e848ab3fbd08",
+  "66efaf5c-6602-4510-bb8c-f47b52e96ea5",
+  "7836ec71-dafe-4536-a5f6-747f5da9cc00",
+  "070c11fe-7bad-463f-beb0-663e0e56cb5b",
+  "11ed3072-1831-4e47-948d-cd236c00864d",
+  "5542d4ec-0180-426c-977a-8ea07b72c6ad",
+  "8fc49f4c-b5f2-4dfe-b3ae-ac1ca6525c95",
+  "d323c719-f6a0-4f5f-aee0-ad649af5cbcb",
+  "46548ff3-b555-4024-9ba6-38ce2992eb6f",
+  "707c7eb9-48c9-4667-8c37-a9ca0828031b",
+  "9b156a1c-3755-49b6-8582-6025dd0df603"
+ ],
+ "reject_event_ids": [
+  "17269afc-de48-4b34-a2b5-ec1fec921255",
+  "282481c5-9948-4a0d-8a42-b56642b87ddd",
+  "c832fcd1-8c9d-4682-8016-7da566f00c0a",
+  "ab86f462-96a5-4c28-9d74-6f9c26075c8d",
+  "bccf27d9-f5a1-4802-b5e5-3454ab4c4749",
+  "4d4ff7ed-0f37-43cf-8703-cd463eb07911",
+  "2a2661ba-19f1-4d96-9ca6-9d34c95ab083",
+  "552fe89a-9de8-4d41-96f6-faf7d81c1138",
+  "43aafa02-3f67-4076-ae96-902ded4caf5a",
+  "d2f1a417-682a-47ff-9a03-6b2517216c77",
+  "d4c28528-00d5-492a-8cdd-4e59a29b019c"
+ ]
+}
