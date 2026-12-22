@@ -16,7 +16,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
-NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks|says|states|mentions|presents|invites|does not|doesn['’]t|has no)\b"
+NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(gives|lists|shows|marks|says|states|mentions|presents|invites|does not|doesn['’]t|has no)\b"
             # 20.12.2026 03:07 (część I): notatki, których wzorzec nie znał (9 kart z Instagrama i stron): „The page presents it as…”,
             # „The page also mentions…”, „The caption also lists…”, „The post invites followers…”, „Booking is done online.”,
             # „(Further) details are on the event page.”, „…with an Instagram post sharing what attendees need to know…”
@@ -59,7 +59,17 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also )?(gives|lists|shows|marks
             r"|\bregistrations?( for [^.;,]{1,40})? (is|are) (now |currently |already )?open\b"
             r"|\blisted (for [^.;,]{1,30} )?on (premier ?online|platinumlist|meetup|eventbrite|fever|q-?tickets|hopasports)\b"
             r"|\btickets? (is|are) sold (via|through) (a|an|the) [^.;]{0,40}\b(link|button|page)\b"
-            r"|^\s*priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?\.?\s*$|(?<=[.!?] )priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?(?=\.)")
+            r"|^\s*priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?\.?\s*$|(?<=[.!?] )priced (at|from) (aed ?)?\d[\d,.]*( ?aed)?(?=\.)"
+            # 23.12.2026 03:07 (część I): notatki 8. dzień (9 kart: Instagram, Platinumlist Dubai, Visit Sharjah): „The post only gives
+            # opening hours.”, „Guests can book by DM or by calling 04 275 9989.”, „A separate 3 PM to 11 PM option with a buffet is listed
+            # for the same day.”, „Guests can get 20% off when booking before December 20, 2026.” (po terminie), „Check conditions and book
+            # via the official website.”, „Tickets start at AED 99.”, „A Pilates class offered on Platinumlist Dubai over a run of dates…”
+            r"|\b(guests|visitors|diners|you) can (book|reserve)( a table| tickets| a spot)? (by|via|through) (dm|direct message|whatsapp|phone|calling|email|the link)\b"
+            r"|\b(is|are) listed for the same (day|date|night|evening)\b"
+            r"|\b\d{1,2} ?% off (when|if|for) (you )?book(ing|ings|ed)?( made)? (before|by|until)\b"
+            r"|\bbook (via|through|on) the official (web)?site\b"
+            r"|\btickets? (start|begin)s? (at|from) (aed ?)?\d"
+            r"|\b(offered|available|sold|listed) on platinumlist\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -79,7 +89,7 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|w
 # 22.12.2026 03:07 (część I): dopisek o cenie albo zapisach na końcu zdania – „…at Mleiha in Sharjah, priced from 850 AED.”,
 # „…for 2026-2027, priced at 300 AED.”, „…returns on Saturday 18 December 2027, with registrations now open.”, „…at Yas Links in
 # Abu Dhabi, with registration of interest open for the 2027 edition.” – wypada sam dopisek, zdanie zostaje.
-PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
+PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
