@@ -445,15 +445,16 @@
 2026-12-22 | event | 19c82e7b-972f-49df-be49-e848ab3fbd08 | New Year's Eve 2027 at Rock Bottom Café | got rock-1 | AI: Rock concert picture for a Latin-themed dance party with a Dubai fireworks view
 2026-12-22 | event | 66efaf5c-6602-4510-bb8c-f47b52e96ea5 | New Year Gala Dinner – Under The Stars at Jumeirah Zabeel Saray | got nye-40 | AI: Skyline appears to be another city's harbour, not Palm Jumeirah or a Dubai hotel venue.
 2026-12-22 | event | af3eb621-8607-4ef1-ad8a-7da1c5849b03 | Festive Village and Motown New Year's Eve | got nye-3 | AI: Waterfront and sea setting doesn't fit an inland golf club in DAMAC Hills.
-2026-12-22 | event | 8001ecc3-8eb9-4192-a069-0f2b6b143ba9 | Christmas By The Pool at MiMi's Pool Club | got xmas-109 | AI: Card is an afternoon poolside party; photo is an evening indoor dinner setting.
-2026-12-22 | event | b309643e-9030-43e1-99b4-8280800a4fa7 | Animenia Abu Dhabi 2027 | got festivals-3 | AI: Clearly night scene for a 16:00 daytime festival start
-2026-12-22 | event | d7858bfc-24ce-4cb8-87cc-9e263205665f | Poolside New Year Brunch | got nye-50 | AI: Night indoor party shown for a daytime poolside brunch in Al Ain.
-2026-12-22 | event | efd08310-7e96-46ed-bd6e-c0ca774e799b | DJ Opening (Licensed Area Stage, 14:00) | got dj-2 | AI: Clearly night scene for a 14:00 afternoon event
-2026-12-22 | deal | 005ee031-55c0-478f-bc68-7970b5b636e5 | Love by the Course Tasting Menu | got dinner-1 | AI: Steak and pasta suggest Western dining, not an Indian tasting menu in an indoor dining room.
-2026-12-22 | deal | 1e1e3638-abf6-45fd-bfbb-220c6ed23026 | Ocean Feast Dinner Buffet | got dinner-5 | AI: Card is a seafood buffet; the photo shows kebabs and mezze, not seafood.
-2026-12-22 | deal | 292f0caa-5851-4ce7-84e2-258a37170ddd | Creek Cruise with Unlimited Pizza | got italian-1 | AI: Shows Dubai Marina at sunset, not Dubai Creek at 10:00 lunch.
-2026-12-22 | deal | 33f6adf0-6e27-489d-8aa1-91fa59c2aa0c | A Taste of Winter Set Menu | got dinner-4 | AI: Western steakhouse meal shown for a Chinese festive set menu.
-2026-12-22 | deal | 630a77d4-400e-41ef-82b7-c054800cb3cc | Brunch for Two at DOORS | got brunch-62 | AI: Evening party scene, but the card is a 14:00 daytime brunch.
-2026-12-22 | deal | b39d78d6-9889-4683-80d9-81a225a917d9 | Steak Saturdays | got lunch-50 | AI: Card is a steak deal, but the photo shows fish and salad dishes, not steak.
-2026-12-22 | deal | c742575a-f918-4b0d-b998-78de47b7c5c4 | Persian Set Menu Lunch | got lunch-4 | AI: Wrong cuisine: a Persian set menu should not show a generic healthy salad bowl
-2026-12-22 | deal | e5c35799-f317-49e9-a4f2-8e874a7cc017 | Unconventional Omakase | got dinner-4 | AI: Steak dinner shown for a Japanese-style omakase tasting menu
+2026-12-22 | deal | 292f0caa-5851-4ce7-84e2-258a37170ddd | Creek Cruise with Unlimited Pizza | got italian-1 | AI WEAK: Shows Dubai Marina at sunset, not the Creek, and evening light doesn't fit a 10:00 cruise.
+2026-12-22 | event | 18fa6cbc-fff4-4b16-b457-04fcd3295147 | GCC Elite Investors Dinner in Dubai | got dinner-50 | AI: Evening beach scene doesn't match a 16:30 indoor-style networking pitch dinner at a hotel
+2026-12-22 | event | 8001ecc3-8eb9-4192-a069-0f2b6b143ba9 | Christmas By The Pool at MiMi's Pool Club | got xmas-109 | AI: Card is an afternoon poolside party; photo is an evening indoor dinner setting
+2026-12-22 | event | b309643e-9030-43e1-99b4-8280800a4fa7 | Animenia Abu Dhabi 2027 | got festivals-3 | AI: Clearly night festival picture for a 16:00 daytime anime festival
+2026-12-22 | deal | 005ee031-55c0-478f-bc68-7970b5b636e5 | Love by the Course Tasting Menu | got dinner-1 | AI: Shows Western steak and pasta on a terrace, but the card is an Indian tasting menu in an indoor dining room.
+2026-12-22 | deal | 1e1e3638-abf6-45fd-bfbb-220c6ed23026 | Ocean Feast Dinner Buffet | got dinner-5 | AI: Shows Middle Eastern grill and mezze, not a seafood buffet at an Italian-style venue.
+2026-12-22 | deal | 33f6adf0-6e27-489d-8aa1-91fa59c2aa0c | A Taste of Winter Set Menu | got dinner-4 | AI: Steakhouse dinner shown for a Chinese festive set menu; wrong cuisine.
+2026-12-22 | deal | 630a77d4-400e-41ef-82b7-c054800cb3cc | Brunch for Two at DOORS | got brunch-62 | AI: Clearly a night party scene, but the card is a daytime 14:00 brunch deal.
+2026-12-22 | deal | b39d78d6-9889-4683-80d9-81a225a917d9 | Steak Saturdays | got lunch-50 | AI: Card is a steak deal, but the photo shows fish and salad, not steak.
+2026-12-22 | deal | e5c35799-f317-49e9-a4f2-8e874a7cc017 | Unconventional Omakase | got dinner-4 | AI: Steak dinner shown for a Japanese omakase tasting menu, which should show sushi or similar.
+2026-12-22 | event | 1907a535-e17f-47f9-bb92-68ee9539f86d | Furusiyya: The Return to Origins | got culture-1 | AI: Art gallery viewing does not match an equestrian horse performance.
+2026-12-22 | event | d7858bfc-24ce-4cb8-87cc-9e263205665f | Poolside New Year Brunch | got nye-50 | AI: Night formal gala, not a daytime poolside brunch in Al Ain
+2026-12-22 | event | efd08310-7e96-46ed-bd6e-c0ca774e799b | DJ Opening (Licensed Area Stage, 14:00) | got dj-2 | AI: Clearly night scene for a 14:00 afternoon opening set
