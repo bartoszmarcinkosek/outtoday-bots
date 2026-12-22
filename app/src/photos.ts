@@ -1811,7 +1811,7 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   ['005ee031-55c0-478f-bc68-7970b5b636e5', ['food-5']],  // menu degustacyjne w sali (22.12, oferty Platinumlist)
   ['b39d78d6-9889-4683-80d9-81a225a917d9', ['dinner-4']],  // steki w restauracji (22.12, oferty Platinumlist)
-  ['e5c35799-f317-49e9-a4f2-8e874a7cc017', ['sushi-1']],  // omakase (22.12, oferty Platinumlist)
+  ['e5c35799-f317-49e9-a4f2-8e874a7cc017', ['food-5']],  // menu degustacyjne (22.12, oferty Platinumlist)
   ['630a77d4-400e-41ef-82b7-c054800cb3cc', ['lunch-2']],  // dzienny brunch bez alkoholu (22.12, oferty Platinumlist)
   ['292f0caa-5851-4ce7-84e2-258a37170ddd', ['lm_creek-30']],  // rejs po Dubai Creek (22.12, oferty Platinumlist)
   ['afef8904-9a5e-4230-8fba-d0cdcfcd6082', ['bowling-90']],  // kręgle i jedzenie w SOCO (22.12, oferty Platinumlist)
