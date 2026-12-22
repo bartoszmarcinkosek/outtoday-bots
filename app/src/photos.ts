@@ -1762,8 +1762,8 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/barbossa/i, /^deal:(brunch|lunch|dinner)/, ['dinner-13']],
   [/hutong/i, /^deal:(lunch|dinner)/, ['brunch-53', 'lunch-5']],
   [/pizza ?express|bussola/i, /^deal:(brunch|lunch|dinner)/, ['dinner-12', 'italian-2']],
-  // tester A 23.12: Animenia (festiwal anime) bez „meet & greet” dostawała scenę EDM z laserami (festivals-3)
-  [/\banimenia\b/i, /^event/, ['comiccon-1']],
+  // tester A 23.12: Animenia (festiwal anime) bez „meet & greet” dostawała scenę EDM z laserami (festivals-3); tester B: „Al Ain Anime” (park) → arabski festiwal z fajerwerkami
+  [/\banime(nia)?\b/i, /^event/, ['comiccon-1']],
   // tester A 23.12: Furusiyya (pokaz jeździecki ADREA) dostawała galerię obrazów / rzeźbę (culture-1/2)
   [/furusiyya/i, /^event/, ['dressage-1', 'horseshow-1']],
   // tester A 23.12: wieczory DJ w Cavo (Soul of Cavo, Eden Presents, Global Groove) dostawały wielką scenę koncertową / wokalistę
@@ -1819,6 +1819,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['f7d12d10-1d2a-4f7d-9764-6daea3904e8e', ['dj-41']],  // Bioxial at Bâoli (DJ set) – gitarzysta akustyczny (tester B 23.12)
+  ['76dfdbff-75c8-4abc-ae82-045cdc4ec8ed', ['night_out-8']],  // Ladies-Only Winter Bonfire Night (plaża, UAQ) – kobieta przy barze z barmanem; ognisko na plaży (tester B 23.12)
   ['070c11fe-7bad-463f-beb0-663e0e56cb5b', ['comedy-3']],  // Bad Weather: True Crime Edition – komediowy kryminał z improwizacją, nie scena plenerowa (tester A 23.12)
   ['8d77f850-71f5-4a34-a038-f385b6c34bf1', ['theatre-40']],  // Lungs (sztuka, The Junction) – rzeźba w galerii (tester A 23.12)
   ['f3ee836f-ff11-48c2-b875-00118f0a8f9e', ['cinema_indoor-1']],  // Narnia: The Magician's Nephew (Reel Cinemas) – mężczyźni w galerii (tester A 23.12)

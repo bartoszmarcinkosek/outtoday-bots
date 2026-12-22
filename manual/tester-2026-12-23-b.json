@@ -1,0 +1,37 @@
+{
+ "note": "Tester B 23.12.2026: 140 kart (74 nowe + 66 najdawniej oglądanych, głównie oferty). Odrzucona oferta 'darmowy deser przy wydatku 150 AED' (zwykła promocja menu). Miejsca ofert: Sushi Night (jeden lokal), Pool Access (Radisson Blu Canal View). Poprawka po bramce QA z części A: karta McGettigan's JLT 26.12 jako późny set (rano jest osobna karta brunchu).",
+ "approve_event_ids": [
+  {
+   "id": "a203eb35-07b3-4960-b427-38288e33e6ff",
+   "set": {
+    "title": "St. Stephen's Day Late Session at McGettigan's JLT",
+    "start_time": "23:00",
+    "description": "Late live music at McGettigan's JLT on St. Stephen's Day with Brass Tacks and Matt Grieves, after the day's brunch session."
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {
+   "id": "25ef8003-7154-44fb-8847-26dd44ab099a",
+   "set": {
+    "venue": "Big Easy Bar & Grill, The Els Club"
+   }
+  },
+  {
+   "id": "a199f0d5-9175-4abd-abd7-a9a5a5890560",
+   "set": {
+    "venue": "Fire Lake Grill House, Radisson Blu Hotel Dubai Canal View"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "34193650-a28c-48c9-968e-ca1593a16da9"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": [],
+ "update_event_ids": []
+}
