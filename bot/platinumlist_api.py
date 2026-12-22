@@ -275,7 +275,12 @@ def date_check(db, uae: list[dict], existing: list[dict], now: dt.datetime, dry:
             if e in good:
                 continue
             api = ", ".join(sorted({a.isoformat() if a == b else f"{a.isoformat()}..{b.isoformat()}" for a, b, _ in rs}))[:120]
-            if good:
+            _d0 = dt.date.fromisoformat(e["start_date"])
+            # API bywa wpisane z błędnym rokiem (4 sylwestry 31.12.2026 mają w API 31.12.2027) – ten sam dzień i miesiąc, inny rok
+            # albo różnica ponad 200 dni: nic nie zmieniamy, tylko zgłaszamy
+            if any((a.month, a.day) == (_d0.month, _d0.day) for a, _, _ in rs) or min(abs((a - _d0).days) for a, _, _ in rs) > 200:
+                todo.append(("DATE_CHECK", e, None, api + " (rok w API?)"))
+            elif good:
                 todo.append(("DATE_REJECT", e, {"status": "rejected"}, api))
             elif len(rs) == 1 and rs[0][0] == rs[0][1] and rs[0][0] >= today:
                 # ta sama impreza może już mieć kartę z dobrą datą pod innym linkiem (strona organizatora) – wtedy bez drugiej kopii
