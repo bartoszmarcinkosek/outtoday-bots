@@ -2634,5 +2634,17 @@
    "note": "17.12.2026 (kontrola czwartkowa): wydarzenia z datami (25.12, 31.12; diag_pagetext 200)",
    "default_venue": "RIVA Beach Club"
   }
- ]
+ ],
+ "trump_golf_dubai_festive": {
+  "id": "trump_golf_dubai_festive",
+  "name": "Trump International Golf Club Dubai – festive & events",
+  "city": "Dubai",
+  "single_venue": true,
+  "urls": [
+   "https://www.trumpgolfdubai.com/festive-celebrations"
+  ],
+  "trusted": true,
+  "note": "22.12.2026 (wtorek, braki): Motown New Year's Eve był tylko w Visit Dubai",
+  "default_venue": "Trump International Golf Club, DAMAC Hills"
+ }
 }
