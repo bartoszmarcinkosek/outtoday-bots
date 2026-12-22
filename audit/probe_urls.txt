@@ -1,3 +1,7 @@
-# wtorek 22.12 tura 3
-Dubai | pinkfloyd | https://dubai.platinumlist.net/event-tickets/110654/the-australian-pink-floyd-show-in-dubai
-Dubai | hekayat | https://www.etihadarena.ae/en/events
+# wtorek 22.12 tura 4
+Al Ain | anime | https://www.dmt.gov.ae/en/aam/Media-Centre/Events/Anime-World
+Al Ain | coffee | https://www.dmt.gov.ae/en/aam/Media-Centre/Events/Coffee-and-Chocolate-Event
+Al Ain | ai | https://www.dmt.gov.ae/en/aam/Media-Centre/Events/Al-Ain-AI
+Al Ain | retro | https://www.dmt.gov.ae/en/aam/Media-Centre/Events/Al-Ain-Retro-Event
+Dubai | barrio | https://dubai.platinumlist.net/event-tickets/barrio-fiesta
+Sharjah | shjnye | https://discovershurooq.ae/events/nye-fireworks/
