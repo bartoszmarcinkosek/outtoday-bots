@@ -19,7 +19,7 @@ PAGE = "https://outtodayapp.github.io/social-review.html"
 G = "https://graph.facebook.com/v22.0"
 H = lambda: {"apikey": KEY, "Authorization": f"Bearer {KEY}"}  # noqa: E731
 PUBLISH_FROM, PUBLISH_UNTIL = 17, 21   # ZEA
-KIND_PL = {"weekend": "This weekend in the UAE (czw)", "nye": "New Year's Eve & weekend (wt 29.12)", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
+KIND_PL = {"weekend": "This weekend in the UAE (czw)", "nye": "New Year's Eve & weekend (wt 29.12)", "xmas": "Christmas & Boxing Day feasts (czw 24.12)", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
 
 
 # ------------------------------------------------------------------ Storage
@@ -145,6 +145,15 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     return st
 
 
+def replace(day, kind):
+    """Podmiana posta danego dnia na inny rodzaj (ta sama publikacja, nowa wersja, nowy mail)."""
+    pid = next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
+    st = get_state(pid); os.environ["SOCIAL_COVER"] = st.get("cover") or "text"
+    os.environ["SOCIAL_COLOR_SHIFT"] = "1" if day > P.uae_today() else "0"   # ten sam kolor co poprzednia wersja (czw = następny po środzie)
+    build(kind, day, version=st["version"] + 1, pid=pid, note=f"Zmiana posta na: {KIND_PL.get(kind, kind)}")
+    for k in ("SOCIAL_COVER", "SOCIAL_COLOR_SHIFT"): os.environ.pop(k, None)
+
+
 def split(src_day):
     """Podział posta na dwa (Bartosz 22.12): pierwsza połowa pozycji zostaje w dniu src_day (nowa wersja), druga idzie dzień później."""
     pid = f"{src_day.isoformat()}-weekend"; st = get_state(pid)
@@ -182,7 +191,7 @@ def wait_ready(cid, tries=40):
 
 
 def music(ig, kind):
-    q = {"weekend": "upbeat", "nye": "party", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
+    q = {"weekend": "upbeat", "nye": "party", "xmas": "christmas", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
     try:
         j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
         a = (j.get("audio") or [None])[0]
@@ -336,7 +345,7 @@ def handle(st):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -347,6 +356,8 @@ if __name__ == "__main__":
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
         if not kind: print(f"{today}: nie ma posta."); sys.exit(0)
         build(kind, today)
+    elif a.mode == "replace":
+        replace(P.d(a.date), a.kind)
     elif a.mode == "split":
         split(P.d(a.date))
     elif a.mode == "meta-check":
