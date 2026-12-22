@@ -414,7 +414,8 @@ def screenshot(path, full_path):
 
 
 # Wyjątki świąteczne (decyzje Bartosza): None = tego dnia bez posta
-SPECIAL = {dt.date(2026, 12, 29): "nye",   # Sylwester w czwartek → post sylwestrowo-weekendowy we wtorek 29.12
+SPECIAL = {dt.date(2026, 12, 23): "weekend", dt.date(2026, 12, 24): None,   # pierwszy post weekendowy w środę 23.12 zamiast czw (Bartosz 22.12)
+           dt.date(2026, 12, 29): "nye",   # Sylwester w czwartek → post sylwestrowo-weekendowy we wtorek 29.12
            dt.date(2026, 12, 31): None}
 
 
