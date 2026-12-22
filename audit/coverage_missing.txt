@@ -1,10 +1,11 @@
-# 2026-12-20 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
+# 2026-12-23 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
 # rodzaj | miasto | nazwa | url
 place | Ajman | Masfout Hiking Routes Safety | https://visit-ajman.ae/en/destinations/masfout/masfout-hiking-routes-safety/
 place | Abu Dhabi | Desert safaris and camping Al Ain 2548 | https://visitabudhabi.ae/en/things-to-do/adventure/desert/desert-safari
 place | Abu Dhabi | Go dune bashing on a desert safari | https://visitabudhabi.ae/en/things-to-do/adventure/desert/dune-bashing
 place | Abu Dhabi | Ride record-breaking rollercoasters | https://visitabudhabi.ae/en/things-to-do/adventure/theme-parks/ferrari-world-abudhabi
 place | Ras Al Khaimah | Fly Zone | https://visitrasalkhaimah.com/discover/activities/fly-zone/
+place | Ras Al Khaimah | Zaki Salon | https://visitrasalkhaimah.com/discover/activities/zaki-salon/
 place | Sharjah | Zerzura | https://www.visitsharjah.com/activities/adventure/zerzura/
 place | Sharjah | Emirates Fine Arts Society | https://www.visitsharjah.com/activities/arts/emirates-fine-arts-society/
 place | Sharjah | Cultural Square | https://www.visitsharjah.com/activities/culture/cultural-square/
@@ -14,123 +15,91 @@ place | Sharjah | Bait Khalid Bin Ibrahim | https://www.visitsharjah.com/activit
 place | Sharjah | Majlis Al Midfa | https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/
 place | Sharjah | Al Rafisah Hiking Trail | https://www.visitsharjah.com/activities/hiking-trails/al-rafisah-hiking-trail/
 place | Dubai | Ain Dubai | ref:dubai:ain-dubai
-event | Dubai | Calvin Harris At Ushuaia Dubai Harbour Experience In Dubai | https://dubai.platinumlist.net/event-tickets/110781/calvin-harris-at-ushuaia-dubai-harbour-experience-in-dubai
-event | Dubai | New Year Eve - Celebrate 2027 Above the City | https://dubai.platinumlist.net/event-tickets/new-yearseve-celebrate-above-the-city
 event | Dubai | Dubai Ice Rink | https://dubai.platinumlist.net/event-tickets/dubai-ice-rink
 event | Dubai | KidsZone Indoor Soft Play & Party Venue | https://dubai.platinumlist.net/event-tickets/kidszone-indoor-soft-play-party-venue
 event | Dubai | Deep Dive Dubai Surface Snorkeling Experience | https://dubai.platinumlist.net/event-tickets/deep-dive-dubai
-event | Dubai | New Year's Eve Party 2027 Featuring Clean Bandit at Rixos Premium Dubai, JBR | https://dubai.platinumlist.net/event-tickets/110679/new-years-eve-party-2027-at-rixos-premium-dubai-jbr
-event | Dubai | New Year's Eve at Marsa Boulevard | https://dubai.platinumlist.net/event-tickets/110865/new-years-eve-at-marsa-boulevard
-event | Dubai | New Year's Eve 2027 at Rock Bottom Café | https://dubai.platinumlist.net/event-tickets/110891/new-years-eve-2027-at-rock-bottom-cafe
-event | Dubai | New Year Gala Dinner - Under The Stars at Jumeirah Zabeel Saray | https://dubai.platinumlist.net/event-tickets/110762/new-year-gala-dinner-under-the-stars-at-jumeirah-zabeel-saray
-event | Dubai | Italian Night 360: Volare, Caruso & O Sole Mio Live at TODA in Dubai | https://dubai.platinumlist.net/event-tickets/110719/italian-night-360-volare-caruso-o-sole-mio-live-at-toda-in-dubai
-event | Dubai | Diana Arbenina and Night Snipers Live at The Agenda | https://dubai.platinumlist.net/event-tickets/110853/diana-arbenina-and-night-snipers-live-at-the-agenda
-event | Dubai | Dreams Of Rumi At Toda In Dubai | https://dubai.platinumlist.net/event-tickets/110721/dreams-of-rumi-at-toda-in-dubai
-event | Dubai | Beyond the Magic: Hisaishi and Miyazaki at TODA in Dubai | https://dubai.platinumlist.net/event-tickets/110723/beyond-the-magic-hisaishi-and-miyazaki-at-toda-in-dubai
-event | Dubai | Cavo's Global Groove Presents Afro Bros in Dubai | https://dubai.platinumlist.net/event-tickets/110928/cavos-global-groove-presents-afro-bros-in-dubai
-event | Dubai | Rat Pack -Swingin At The Sands | https://dubai.platinumlist.net/event-tickets/rat-pack-swingin-at-the-sands
-event | Dubai | Visiting Morozko – New Year Fairy Tale at ToDA in Dubai | https://dubai.platinumlist.net/event-tickets/morozko-v-gostiax-u-morozko-at-toda-in-dubai
-event | Dubai | Coco Makmak stand-up at Jafza One Convention Centre | https://dubai.platinumlist.net/event-tickets/110564/coco-makmak-stand-up-at-jafza-one-convention-centre
-event | Dubai | Bad Weather: True Crime Edition at The Junction in Dubai | https://dubai.platinumlist.net/event-tickets/110895/bad-weather-true-crime-edition-at-the-junction-in-dubai
-event | Dubai | Morons By Mad Cat Comedy | https://dubai.platinumlist.net/event-tickets/morons-by-mad-cat-comedy
-event | Dubai | Drop Day by Drop District in Dubai | https://dubai.platinumlist.net/event-tickets/110836/drop-day-by-drop-district
+event | Dubai | Majid Al Mohandis Live in Dubai | https://dubai.platinumlist.net/event-tickets/110907/majid-al-mohandis-live-in-dubai
+event | Dubai | Songs of Good Old Cinema in Dubai | https://dubai.platinumlist.net/event-tickets/110841/songs-of-good-old-cinema-in-dubai
+event | Dubai | Samaa Festival Dubai 2027 | https://dubai.platinumlist.net/event-tickets/110973/samaa-festival-dubai-2027
+event | Dubai | A Romantic Dinner for Two at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge
 event | Dubai | Traditional Emirati Cooking Class & Bedouin Dinner | https://dubai.platinumlist.net/event-tickets/traditional-emirati-cooking-class-bedouin-dinner
 event | Dubai | Dinner at East & Seaboard Restaurant - Aloft Palm Jumeirah | https://dubai.platinumlist.net/event-tickets/dinner-at-east-seaboard-restaurant-aloft-palm-jumeirah
 event | Dubai | Steak Saturdays at Bull & Bear, Waldorf Astoria DIFC | https://dubai.platinumlist.net/event-tickets/steak-saturdays-at-bull-bear-waldorf-astoria-difc
 event | Dubai | Fluid & Fabulous – Ladies' Day at Fluid | https://dubai.platinumlist.net/event-tickets/fluid-pool-beach-club
-event | Dubai | A Romantic Dinner for Two at Bebek Restaurant & Lounge | https://dubai.platinumlist.net/event-tickets/a-romantic-dinner-for-two-at-bebek-restaurant-lounge
-event | Dubai | The White Legacy · Real Madrid Foundation Gala Dinner (Dubai) | https://dubai.platinumlist.net/event-tickets/110661/the-white-legacy-real-madrid-foundation-gala-dinner-dubai
-event | Dubai | GCC Elite Investors Dinner in Dubai | https://dubai.platinumlist.net/event-tickets/110950/gcc-elite-investors-dinner
 event | Dubai | Paris Paradis Dubai – Dinner Show & Live Cabaret Experience | https://dubai.platinumlist.net/event-tickets/paris-paradis-cabaret-show-with-dinner
-event | Dubai | Dubai Latin Festival Avani Ibn Battuta Hotel | https://dubai.platinumlist.net/event-tickets/dubai-latin-festival
-event | Dubai | Flava Showcase by Timati at Be Beach Dubai with Philchansky and DALI | https://dubai.platinumlist.net/event-tickets/110892/flava-showcase-by-timati-at-be-beach-dubai-with-philchansky-and-dali
-event | Dubai | Soul of Cavo Presents Koda Prague Live in Dubai | https://dubai.platinumlist.net/event-tickets/110961/soul-of-cavo-presents-koda-prague-live-in-dubai
-event | Dubai | Cavo's Global Groove Presents JXL in Dubai | https://dubai.platinumlist.net/event-tickets/110930/cavos-global-groove-presents-jxl-in-dubai
-event | Dubai | Soul of Cavo presents Romy Janssen live in Dubai | https://dubai.platinumlist.net/event-tickets/110940/soul-of-cavo-presents-romy-janssen-live-in-dubai
-event | Dubai | Soul of Cavo Presents Dali Live in Dubai | https://dubai.platinumlist.net/event-tickets/110938/soul-of-cavo-presents-dali-live-in-dubai
-event | Dubai | Eden Presents Smemo at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/110934/eden-presents-smemo-at-cavo-in-dubai
-event | Dubai | Eden Presents D'Maselle at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/110933/eden-presents-dmaselle-at-cavo-in-dubai
-event | Dubai | Eden Presents Montaigne at Cavo in Dubai | https://dubai.platinumlist.net/event-tickets/110932/eden-presents-montaigne-at-cavo-in-dubai
-event | Dubai | Cavo's Global Groove Presents Johnny 500 in Dubai | https://dubai.platinumlist.net/event-tickets/110931/cavos-global-groove-presents-johnny-500-in-dubai
-event | Dubai | Cavo's Global Groove Presents BigKid in Dubai | https://dubai.platinumlist.net/event-tickets/110929/cavos-global-groove-presents-bigkid-in-dubai
+event | Dubai | MORONS by Mad Cat Comedy | https://dubai.platinumlist.net/event-tickets/morons-by-mad-cat-comedy
+event | Dubai | Neil Simon's Fools in Dubai | https://dubai.platinumlist.net/event-tickets/111041/neil-simons-fools-in-dubai
+event | Dubai | Not This Again Ft. Kanan Gill Live in Dubai | https://dubai.platinumlist.net/event-tickets/110686/not-this-again-ft-kanan-gill-live-in-dubai
 event | Dubai | 60 Min Group Yoga Session at Sohum Wellness Sanctuary | https://dubai.platinumlist.net/event-tickets/60-min-group-yoga-session
-event | Dubai | Sunset Pegasus Pilates | https://dubai.platinumlist.net/event-tickets/sunset-pegasus-pilates
 event | Abu Dhabi | Teamlab Phenomena Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/teamlab-phenomena-abu-dhabi
-event | Abu Dhabi | Yas Island Multi-Park Tickets – Ferrari World Abu Dhabi, Yas Waterworld, Warner  | https://abu-dhabi.platinumlist.net/event-tickets/107272/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world
 event | Abu Dhabi | Ferrari World Tickets, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/ferrari-world-abu-dhabi
 event | Abu Dhabi | Guggenheim Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/guggenheim-abu-dhabi
 event | Abu Dhabi | Bungee At Yas Bay | https://abu-dhabi.platinumlist.net/event-tickets/bungee-at-yas-bay
 event | Abu Dhabi | Qasr Al Watan | https://abu-dhabi.platinumlist.net/event-tickets/qasr-al-watan
+event | Abu Dhabi | Yas Island Multi-Park Tickets – Ferrari World Abu Dhabi, Yas Waterworld, Warner  | https://abu-dhabi.platinumlist.net/event-tickets/107272/yas-island-theme-parks-ferrari-world-abu-dhabi-yas-waterworld-warner-bros-world
 event | Abu Dhabi | Yas Waterworld Yas Island, Abu Dhabi | https://abu-dhabi.platinumlist.net/event-tickets/yas-waterworld-abu-dhabi
-event | Abu Dhabi | KidsZone Indoor Soft Play & Party Venue | https://dubai.platinumlist.net/event-tickets/kidszone-indoor-soft-play-party-venue
-event | Abu Dhabi | Equestrian Horse Ride at Al Forsan | https://abu-dhabi.platinumlist.net/event-tickets/equestrian-horse-ride-at-al-forsan
 event | Abu Dhabi | Etihad Tower Observation Deck with Afternoon Tea | https://abu-dhabi.platinumlist.net/event-tickets/etihad-tower-observation-deck-afternoon-tea
+event | Abu Dhabi | Equestrian Horse Ride at Al Forsan | https://abu-dhabi.platinumlist.net/event-tickets/equestrian-horse-ride-at-al-forsan
+event | Sharjah | Mleiha Stargazing | https://sharjah.platinumlist.net/event-tickets/mleiha-stargazing
+event | Sharjah | Al Montazah Amusement Park - Island of Legends | https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends
 event | Sharjah | Mleiha Panorama Lounge (Non Exclusive) | https://sharjah.platinumlist.net/event-tickets/mleiha-panorama-lounge
 event | Sharjah | Mleiha Overnight Camping - Panoramic Lounge | https://sharjah.platinumlist.net/event-tickets/mleiha-overnight-camping
-event | Sharjah | Mleiha Stargazing | https://sharjah.platinumlist.net/event-tickets/mleiha-stargazing
 event | Sharjah | Mleiha Archaeological Center | https://sharjah.platinumlist.net/event-tickets/museum-of-mleiha
+event | Sharjah | Prison Island Sharjah - 2 and 3 Hours Experience | https://sharjah.platinumlist.net/event-tickets/prison-island-sharjah
 event | Sharjah | Flipped Popup Sharjah | https://sharjah.platinumlist.net/event-tickets/flipped-popup-sharjah
-event | Sharjah | Ground Zero - Laser Tag Arena Sharjah | https://sharjah.platinumlist.net/event-tickets/ground-zero-laser-tag-arena-sharjah
-event | Sharjah | Al Montazah Amusement Park - Island of Legends | https://sharjah.platinumlist.net/event-tickets/al-montazah-amusement-park-island-of-legends
-event | Sharjah | Mleiha Sandsurfer Sandboarding & SUV | https://sharjah.platinumlist.net/event-tickets/sandsurfer-2-hours-sandboarding-suv
 event | Sharjah | Flipped Park Sharjah | https://sharjah.platinumlist.net/event-tickets/flipped-park-sharjah
-event | Dubai | EXCLUSIVE NAJRAN KABEER LIVE IN ABU DHABI Indian Islamic Centre Abu Dhabi BOOK N | https://events.q-tickets.com/uae/eventdetails/6591682480/najran-kabeer-live-in-abu-dhabi
+event | Sharjah | Ground Zero - Laser Tag Arena Sharjah | https://sharjah.platinumlist.net/event-tickets/ground-zero-laser-tag-arena-sharjah
 event | Dubai | BHAVAA SAURABH BHOSALE SPECIALS Sheikh Rashid Auditorium - Indian High School BO | https://events.q-tickets.com/uae/eventdetails/6585972100/bhavaa-saurabh-bhosale-specials
 event | Dubai | Exclusive HEARTS OF VEERAMANI 28-03-2027 DUBAI FOLKLORE THEATRE, DUBAI, UAE BOOK | https://events.q-tickets.com/uae/eventdetails/6510595084/hearts-of-veeramani
-event | Dubai | ABRA BOATS 19-03-2026 TO 01-01-2027 DUBAI HARBOUR MARINA & PALM JUMERIAH BOOK NO | https://events.q-tickets.com/uae/eventdetails/6436740836/abra-boats
-event | Dubai | TREE NATURE RESORT 29-05-2026 TO 01-03-2027 TREE NATURE RESORT BOOK NOW | https://events.q-tickets.com/uae/eventdetails/6461295470/tree-nature-resort
 event | Dubai | Aventura Parks - Aventura Parks | https://feverup.com/m/788193
 event | Dubai | Chaos Karts Dubai: The Immersive Karting Experience - Active Games | https://feverup.com/m/147816
 event | Dubai | No Grip DXB Drift Karts - Al Ghurair Warehouse Complex | https://feverup.com/m/598014
-event | Dubai | Quiz Room: UAE’s First Immersive Game Show Experience - Dubai - Quiz Room Dubai | https://feverup.com/m/405895
+event | Dubai | Hyper Tag: The Future of Laser Tag - Active Games | https://feverup.com/m/498560
 event | Dubai | 336725 | https://feverup.com/m/336725
 event | Dubai | 336724 | https://feverup.com/m/336724
-event | Dubai | 802123 | https://feverup.com/m/802123
-event | Dubai | 336720 | https://feverup.com/m/336720
 event | Dubai | 336723 | https://feverup.com/m/336723
+event | Dubai | Recap Festival 2027 at El Gouna - Red Sea - El Gouna | https://feverup.com/m/810679
 event | Dubai | 520840 | https://feverup.com/m/520840
 event | Dubai | 133866 | https://feverup.com/m/133866
 event | Dubai | Plaza Premium Lounge Dubai - Plaza Premium Lounge Dubai | https://feverup.com/m/133830
 event | Dubai | 140653 | https://feverup.com/m/140653
 event | Dubai | 137704 | https://feverup.com/m/137704
-event | Dubai | Ski Dubai: Ski Slope - 2 hour or full day access - Ski Dubai | https://feverup.com/m/111928
-event | Dubai | 500270 | https://feverup.com/m/500270
+event | Dubai | Quiz Room: UAE’s First Immersive Game Show Experience - Dubai - Quiz Room Dubai | https://feverup.com/m/405895
 event | Dubai | ‘Before We Disappear’, Digital Documentary Exhibition by Poliforma - Kanvas, Dub | https://feverup.com/m/804457
-event | Dubai | 528885 | https://feverup.com/m/528885
+event | Dubai | 520842 | https://feverup.com/m/520842
 event | Dubai | Dinner Tales: Seven Paintings - Sofitel Dubai Downtown | https://feverup.com/m/369071
+event | Dubai | 528885 | https://feverup.com/m/528885
 event | Dubai | Golden Hours - Room 44 Dubai | https://feverup.com/m/543798
 event | Dubai | Dubai Ice Rink: Beat the Heat with Indoor Ice Skating - Dubai Mall | https://feverup.com/m/114590
+event | Dubai | Ski Dubai: Ski Slope - 2 hour or full day access - Ski Dubai | https://feverup.com/m/111928
 event | Dubai | iFly Dubai Indoor Skydiving - iFly Dubai | https://feverup.com/m/111929
-event | Dubai | Atlas Village - Dolphin Experiences - Atlantis The Palm | https://feverup.com/m/135855
-event | Dubai | Snorkeling at Deep Dive Dubai - Deep Dive Dubai | https://feverup.com/m/133849
-event | Dubai | P+US presents MAU P & BELTRAN live in El Gouna - El Gouna | https://feverup.com/m/857751
 event | Dubai | 500274 | https://feverup.com/m/500274
 event | Dubai | Dubai Play DXB - Virtual Reality park Dubai Mall | https://feverup.com/m/134077
 event | Dubai | Atlantis Aquaventure - Atlantis The Palm | https://feverup.com/m/173750
-event | Dubai | Hyper Tag: The Future of Laser Tag - Active Games | https://feverup.com/m/498560
 event | Dubai | Pac-Man: The Live Immersive Experience - Active Games | https://feverup.com/m/298751
 event | Dubai | 766265 | https://feverup.com/m/766265
 event | Dubai | 660811 | https://feverup.com/m/660811
 event | Dubai | 2-Hour Dubai Sea Escape, Swim, Tan & Sightseeing - Sea Escape DXB | https://feverup.com/m/178443
-event | Dubai | The Dubai Fountain Show and Lake Ride - The Dubai Fountain | https://feverup.com/m/133760
 event | Dubai | Dubai Murder Mystery: Solve the case! - Roxy Cinemas The Beach JBR | https://feverup.com/m/487795
 event | Dubai | Secrets of Old Dubai: Sand Whispers Outdoor Exploration Game - Al Fahidi Fort | https://feverup.com/m/643274
 event | Dubai | Game Space - Video Gaming Lounge in Dubai - Airport Terminal 3 | https://feverup.com/m/173765
-event | Dubai | 520842 | https://feverup.com/m/520842
+event | Dubai | 135770 | https://feverup.com/m/135770
+event | Dubai | 336720 | https://feverup.com/m/336720
 event | Dubai | 336689 | https://feverup.com/m/336689
 event | Dubai | 336721 | https://feverup.com/m/336721
+event | Dubai | 802123 | https://feverup.com/m/802123
 event | Dubai | 336722 | https://feverup.com/m/336722
-event | Abu Dhabi | - 20% 5 5 Chaos Karts Dubai: The Immersive Karting Experience | https://feverup.com/m/147816
+event | Abu Dhabi | - 20% 4 4 Chaos Karts Dubai: The Immersive Karting Experience | https://feverup.com/m/147816
 event | Abu Dhabi | Hyper Tag: The Future of Laser Tag - Dubai | https://feverup.com/m/498560
-event | Abu Dhabi | - 20% 9 9 Pac-Man: The Live Immersive Experience | https://feverup.com/m/298751
+event | Abu Dhabi | - 20% 8 8 Pac-Man: The Live Immersive Experience | https://feverup.com/m/298751
 event | Abu Dhabi | Quiz Room: UAE’s First Immersive Game Show Experience - Abu Dhabi - Quiz Room Ab | https://feverup.com/m/554043
 event | Abu Dhabi | 336719 | https://feverup.com/m/336719
 event | Abu Dhabi | 336728 | https://feverup.com/m/336728
 event | Abu Dhabi | 137990 | https://feverup.com/m/137990
 event | Abu Dhabi | 336730 | https://feverup.com/m/336730
 event | Abu Dhabi | 336726 | https://feverup.com/m/336726
-event | Abu Dhabi | 336729 | https://feverup.com/m/336729
 event | Abu Dhabi | 336727 | https://feverup.com/m/336727
+event | Abu Dhabi | 336729 | https://feverup.com/m/336729
 event | Abu Dhabi | Louvre Abu Dhabi: Skip The Line - Louvre Abu Dhabi | https://feverup.com/m/118699
 event | Abu Dhabi | Etihad Tower Observation Deck - Etihad Towers | https://feverup.com/m/135771
 event | Abu Dhabi | Qasr Al Hosn: Fast Track - Qasr Al Hosn | https://feverup.com/m/137702
@@ -143,10 +112,46 @@ event | Abu Dhabi | 122992 | https://feverup.com/m/122992
 event | Abu Dhabi | Abu Dhabi: Day Trip from Dubai with Sheikh Zayed Mosque and Ferrari World - Shei | https://feverup.com/m/135827
 event | Abu Dhabi | 122994 | https://feverup.com/m/122994
 event | Abu Dhabi | Pixoul Gaming Hub - Story Mode (10 Virtual Games) - Pixoul Gaming | https://feverup.com/m/135796
+event | Abu Dhabi | Recap Festival 2027 at El Gouna - Red Sea - El Gouna | https://feverup.com/m/810679
 event | Abu Dhabi | Abu Dhabi: Premium Day Trip from Dubai with Sheikh Zayed Mosque and Gulf Coast - | https://feverup.com/m/135851
 event | Abu Dhabi | 135772 | https://feverup.com/m/135772
 event | Abu Dhabi | 126381 | https://feverup.com/m/126381
 event | Abu Dhabi | 336731 | https://feverup.com/m/336731
-event | Ras Al Khaimah | Rising Sun Hot Air Balloon Ride In Ras Al Khaimah | https://rak.platinumlist.net/event-tickets/rising-sun-hot-air-balloon-ride-in-ras-al-khaimah
 event | Ras Al Khaimah | Experience Aerobatic Flight In Ras Al Khaimah | https://rak.platinumlist.net/event-tickets/experience-aerobatic-flight-in-ras-al-khaimah
+event | Ras Al Khaimah | Rising Sun Hot Air Balloon Ride In Ras Al Khaimah | https://rak.platinumlist.net/event-tickets/rising-sun-hot-air-balloon-ride-in-ras-al-khaimah
 event | Ras Al Khaimah | Flipped Park Ras Al Khaimah | https://rak.platinumlist.net/event-tickets/flipped-park-ras-al-khaimah
+event | Fujairah | Dive & Snorkel Trips in Fujairah | https://fujairah.platinumlist.net/event-tickets/dive-snorkel-trips-in-fujairah
+event | Dubai | Pub Crawls In Dubai Nightlife Tours Tickets 1695069120369 | https://www.eventbrite.com/e/pub-crawls-in-dubai-nightlife-tours-tickets-1695069120369
+event | Dubai | The Neon Countdown New Years Eve 2026 Party At Silk Lantern Jebel Ali Tickets 2006829728741 | https://www.eventbrite.com/e/the-neon-countdown-new-years-eve-2026-party-at-silk-lantern-jebel-ali-tickets-2006829728741
+event | Dubai | New Year Party Aed 199 Unlimited Tickets 2006833366622 | https://www.eventbrite.co.uk/e/new-year-party-aed-199-unlimited-tickets-2006833366622
+event | Dubai | Yogalates Under The Gate December 30Th The Square Terrace At Difc Tickets 2005497924278 | https://www.eventbrite.com/e/yogalates-under-the-gate-december-30th-the-square-terrace-at-difc-tickets-2005497924278
+event | Dubai | Meet Top Students Free Counselling Mentorship Event Tickets 2005675652869 | https://www.eventbrite.com/e/meet-top-students-free-counselling-mentorship-event-tickets-2005675652869
+event | Dubai | Pepper Productions Pet Carnival 2027 The Beach Edition Tickets 2006737113727 | https://www.eventbrite.com/e/pepper-productions-pet-carnival-2027-the-beach-edition-tickets-2006737113727
+event | Dubai | Gerald Gardner Revisited An Evening With Professor Ronald Hutton Tickets 2003610741664 | https://www.eventbrite.co.uk/e/gerald-gardner-revisited-an-evening-with-professor-ronald-hutton-tickets-2003610741664
+event | Dubai | 2027 Visions Workshop Tickets 2004867440484 | https://www.eventbrite.com/e/2027-visions-workshop-tickets-2004867440484
+event | Dubai | Makaton Signed Nursery Rhymes And Songs Tickets 1988315596473 | https://www.eventbrite.co.uk/e/makaton-signed-nursery-rhymes-and-songs-tickets-1988315596473
+event | Dubai | Communicate With Clients Managing Challenging Conversations Direct Care Tickets 2003679743049 | https://www.eventbrite.com.au/e/communicate-with-clients-managing-challenging-conversations-direct-care-tickets-2003679743049
+event | Dubai | The 1911 Triangle Shirtwaist Factory Fire In Ny Film History Livestream Tickets 1606367260719 | https://www.eventbrite.com/e/the-1911-triangle-shirtwaist-factory-fire-in-ny-film-history-livestream-tickets-1606367260719
+event | Dubai | Billets Formation Prevention De La Violence Conjugale Formule Hybride 2004815864218 | https://www.eventbrite.ca/e/billets-formation-prevention-de-la-violence-conjugale-formule-hybride-2004815864218
+event | Dubai | Off Script Xmas After Hours Tickets 2006527334271 | https://www.eventbrite.com/e/off-script-xmas-after-hours-tickets-2006527334271
+event | Abu Dhabi | 5Th Urdu Festival By Cultural Carwaan Tickets 2004722008493 | https://www.eventbrite.com/e/5th-urdu-festival-by-cultural-carwaan-tickets-2004722008493
+event | Abu Dhabi | Abu Dhabi Study Your Bachelor At Ie Tickets 2005631042438 | https://www.eventbrite.com/e/abu-dhabi-study-your-bachelor-at-ie-tickets-2005631042438
+event | Abu Dhabi | Canadian Aesthetic Diploma In Uae Registration 1999195814498 | https://www.eventbrite.ca/e/canadian-aesthetic-diploma-in-uae-registration-1999195814498
+event | Abu Dhabi | Literacy Lead Session 2 Assessment Intervention Developing Practice Tickets 2005504945278 | https://www.eventbrite.co.uk/e/literacy-lead-session-2-assessment-intervention-developing-practice-tickets-2005504945278
+event | Abu Dhabi | Independent Schools Show Abu Dhabi 2027 Tickets 2006368112033 | https://www.eventbrite.co.uk/e/independent-schools-show-abu-dhabi-2027-tickets-2006368112033
+event | Abu Dhabi | Gerald Gardner Revisited An Evening With Professor Ronald Hutton Tickets 2003610741664 | https://www.eventbrite.co.uk/e/gerald-gardner-revisited-an-evening-with-professor-ronald-hutton-tickets-2003610741664
+event | Abu Dhabi | 2027 Visions Workshop Tickets 2004867440484 | https://www.eventbrite.com/e/2027-visions-workshop-tickets-2004867440484
+event | Abu Dhabi | Makaton Signed Nursery Rhymes And Songs Tickets 1988315596473 | https://www.eventbrite.co.uk/e/makaton-signed-nursery-rhymes-and-songs-tickets-1988315596473
+event | Abu Dhabi | Freelancing With Adhd Workshop Tickets 2004943869084 | https://www.eventbrite.co.uk/e/freelancing-with-adhd-workshop-tickets-2004943869084
+event | Abu Dhabi | Communicate With Clients Managing Challenging Conversations Direct Care Tickets 2003679743049 | https://www.eventbrite.com.au/e/communicate-with-clients-managing-challenging-conversations-direct-care-tickets-2003679743049
+event | Abu Dhabi | The 1911 Triangle Shirtwaist Factory Fire In Ny Film History Livestream Tickets 1606367260719 | https://www.eventbrite.com/e/the-1911-triangle-shirtwaist-factory-fire-in-ny-film-history-livestream-tickets-1606367260719
+event | Abu Dhabi | Learn Bitcoin In Abu Dhabi Tickets 2007521616195 | https://www.eventbrite.com/e/learn-bitcoin-in-abu-dhabi-tickets-2007521616195
+event | Sharjah | Mandarin Coffee Weekly Language Exchange In Khorfakkan Tickets 2004118916629 | https://www.eventbrite.com/e/mandarin-coffee-weekly-language-exchange-in-khorfakkan-tickets-2004118916629
+event | Sharjah | Patch Time Home Between Memory And Anticipation Film Screening Programme Tickets 2007557819480 | https://www.eventbrite.com/e/patch-time-home-between-memory-and-anticipation-film-screening-programme-tickets-2007557819480
+event | Sharjah | Xposure Festival 2027 Tickets 1982947144288 | https://www.eventbrite.co.uk/e/xposure-festival-2027-tickets-1982947144288
+event | Sharjah | Gerald Gardner Revisited An Evening With Professor Ronald Hutton Tickets 2003610741664 | https://www.eventbrite.co.uk/e/gerald-gardner-revisited-an-evening-with-professor-ronald-hutton-tickets-2003610741664
+event | Sharjah | 2027 Visions Workshop Tickets 2004867440484 | https://www.eventbrite.com/e/2027-visions-workshop-tickets-2004867440484
+event | Sharjah | Makaton Signed Nursery Rhymes And Songs Tickets 1988315596473 | https://www.eventbrite.co.uk/e/makaton-signed-nursery-rhymes-and-songs-tickets-1988315596473
+event | Sharjah | Freelancing With Adhd Workshop Tickets 2004943869084 | https://www.eventbrite.co.uk/e/freelancing-with-adhd-workshop-tickets-2004943869084
+event | Sharjah | Communicate With Clients Managing Challenging Conversations Direct Care Tickets 2003679743049 | https://www.eventbrite.com.au/e/communicate-with-clients-managing-challenging-conversations-direct-care-tickets-2003679743049
+event | Sharjah | The 1911 Triangle Shirtwaist Factory Fire In Ny Film History Livestream Tickets 1606367260719 | https://www.eventbrite.com/e/the-1911-triangle-shirtwaist-factory-fire-in-ny-film-history-livestream-tickets-1606367260719
