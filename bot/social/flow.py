@@ -411,7 +411,7 @@ def do_grid():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -427,6 +427,10 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "status":   # tylko odczyt
+        for i in active_ids():
+            x = get_state(i) or {}
+            print("STAN", i, x.get("date"), hour_of(x) if x else "", x.get("status"), "v", x.get("version"), x.get("format") or x.get("cover"), x.get("decided_by") or "")
     elif a.mode == "setformat":   # SOCIAL_FORMATS="pid=reel,pid=carousel" – tylko zmiana formatu w stanie, bez przebudowy i maili
         for kv in os.environ.get("SOCIAL_FORMATS", "").split(","):
             if "=" not in kv: continue
