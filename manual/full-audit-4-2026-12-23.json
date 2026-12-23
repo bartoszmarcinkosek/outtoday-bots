@@ -1,0 +1,13 @@
+{
+ "note": "23.12.2026: zła data z posta – Dubai Opera i sprzedawca biletów podają 30.01.2027; prawidłowa karta 0949e1a1 zostaje.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "bbd7ca59-bb53-44d7-8a52-68b7007bd1eb",
+   "expect": "Australian Pink Floyd",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

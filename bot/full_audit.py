@@ -228,7 +228,7 @@ def ig():
         if not h:
             [no(x, "brak konta") for x in xs]; continue
         posts, err = {}, ""
-        for lim in (25, 12):
+        for lim in ((50, 25, 12) if PART == "ig_nightly" else (25, 12)):
             resp = requests.get(f"{G}/{me}", params={"fields": f"business_discovery.username({h}){{media.limit({lim}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}", "access_token": tok}, timeout=60)
             r = resp.json()
             if "error" not in r:
