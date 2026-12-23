@@ -167,6 +167,8 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
           "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "photos": man.get("photos", []), "variant": man.get("variant"),
           "hour": P.SERIES.get(pid, {}).get("hour", PUBLISH_FROM)}
+    old = get_state(pid) if version > 1 else None
+    if old and old.get("format"): st["format"] = old["format"]   # rolka zostaje rolką w nowej wersji
     set_state(st)
     if os.environ.get("SOCIAL_NOMAIL") != "1": mail(st, note)
     return st
