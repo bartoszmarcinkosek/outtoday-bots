@@ -1,0 +1,24 @@
+{
+  "note": "Tester A 24.12.2026: 140 kart (53 miejsca bez odznaki + 87 nowych/najbliższych). Odrzucone: przycinanie drzew ghaf (komunikat gminy, bez miejsca i godziny), kurs fotografii dla nastolatków jako oferta (pakiet 4 zajęć), Sharjah's Week of the Stars bez miejsca (= mecz Night of the Stars), druga karta Emirates Park Zoo z tego samego reela, 2 z 3 kart Elf w Cinema Akil 25hours (połączone 29–31.12). Poprawione: How We Got Here (opis = tekst strony o dojeździe, improv, start 20:00), Yahabibi (spektakl komediowy, Sheikh Rashid Hall), sylwester 'NYE 2027' w Al Wathba, miejsca ofert.",
+  "update_event_ids": [
+    {"id": "33835e8e-7aa4-488d-867b-1d5be991b5cb", "set": {"start_time": "20:00", "category": "music", "venue": "The Junction, Alserkal Avenue", "description": "An interactive improvised comedy show with Basel Yafi and Nikita Menshov, built on real stories shared by the audience. No script and no rehearsed scenes. Doors open at 7:30 PM, the show starts at 8 PM."}},
+    {"id": "255bceb5-926d-4711-8831-ed56a2bf8fdb", "set": {"title": "Yahabibi La Taqul Li Wala Aqul Lak – Arabic Comedy Play", "venue": "Sheikh Rashid Hall, Dubai World Trade Centre", "category": "culture", "description": "An Arabic social comedy play about relationships and everyday life, mixing humour, romance and unexpected twists. With Abdulaziz Al-Musallam, Tariq Al-Ali, Mohammed Al-Hamli, Abdullah Al-Khudr and Abdulmohsen Al-Omar. Organised by Frogy Art Production Center."}},
+    {"id": "81f44852-56b1-4eb8-a9de-0d63a11aad16", "set": {"title": "New Year's Eve Celebrations at Sheikh Zayed Festival", "venue": "Sheikh Zayed Festival, Al Wathba"}},
+    {"id": "42e7c370-0c7c-4f0f-b422-3777490ad656", "set": {"start_date": "2026-12-29", "end_date": "2026-12-31", "start_time": null, "description": "Christmas screenings of the film Elf at Cinema Akil's 25hours location: 29 December at 9:15 PM, 30 December at 7 PM and 31 December at 9:15 PM."}}
+  ],
+  "reject_event_ids": ["102081aa-d8a7-49a9-a726-1ca837a9571b", "812b1802-9c53-4828-b7bf-f2c8f04ef41b", "cb7da5f0-f839-4f76-9a86-dffd46f5d323", "dc15d5da-a0b1-42fb-af80-c37262c53148", "e33a7077-e992-4c41-acb5-b6e2b9b57728"],
+  "update_deal_ids": [
+    {"id": "2f2d98b2-bd0b-43a3-ba51-6f811274d14f", "set": {"venue": "Anantara Mina Al Arab Ras Al Khaimah"}},
+    {"id": "9fab7c4a-ee3f-46a8-9c35-39d501b85f8c", "set": {"venue": "City Social, Grosvenor House Dubai"}},
+    {"id": "7f78bf28-9f09-42d6-9888-2a3d18a23287", "set": {"venue": "The Rage Oasis, Liwa"}}
+  ],
+  "reject_deal_ids": ["e196807d-77f5-452f-a978-92e45532f550"],
+  "update_place_ids": [
+    {"id": "3af3f91f-58dd-4791-a612-2df9891e29b9", "set": {"official_url": "https://visitrasalkhaimah.com/discover/attractions/al-rams-corniche/"}},
+    {"id": "80c65771-d49f-43e2-bd7f-c019f655678e", "set": {"name": "Al Sharia Rest Area (Hatta)", "area": "Al Sharia, Hatta (near Masfout)", "city": "Dubai"}}
+  ],
+  "reject_places": [],
+  "verified_place_ids": ["5c569953-230f-439e-8067-da075b712612", "c66cf6fd-4904-43fe-8663-ad059b22b591", "3af3f91f-58dd-4791-a612-2df9891e29b9"],
+  "checked_place_ids": [{"id": "80c65771-d49f-43e2-bd7f-c019f655678e", "date": "2026-12-24"}],
+  "fix_ids": []
+}

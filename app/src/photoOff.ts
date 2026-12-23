@@ -419,4 +419,7 @@ export const PHOTO_OFF = new Set<string>([
   'cedbda44-ae6f-46b9-9f2a-f9d90db71b9f', // Winter Bonanza Prize Draw – AI 2026-12-23: Shows an art class, not a mall prize draw festival campaign. (było painting-50)
   '801172d9-def5-4431-98a7-78e847b069df', // DXB Winter Festival Day Line-up – AI 2026-12-23: Clearly night scene for a daytime line-up starting at 14:00 (było festivals-1)
   'e196807d-77f5-452f-a978-92e45532f550', // Nikon Photography Classes – AI 2026-12-23: Office meeting, not a teen photography class; no cameras or learning setting. (było classes-2)
+  '19eb6d49-649c-42f5-a7d2-714268a3b1b3', // Wadi Al Hayl New Year Family Hike – wędrówka w wadi, a dostawała piknik nad morzem z latawcem (tester A 24.12)
+  'a524ca3b-0f5e-4430-8692-ba4fd603b7da', // SB17 Opening Week Programme – otwarcie biennale sztuki, a dostawało arabski festiwal z fajerwerkami (tester A 24.12)
+  '7f78bf28-9f09-42d6-9888-2a3d18a23287', // Ladies' Day at The Rage Oasis (Liwa, z Awqaf) – a dostawał kobietę z koktajlem przy barze (tester A 24.12)
 ]);
