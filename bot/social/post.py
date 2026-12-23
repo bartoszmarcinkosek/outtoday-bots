@@ -79,6 +79,30 @@ def photo_for(pm, kind, rid):
     return p if os.path.exists(p) else None
 
 
+def photo_group(path):
+    """Pula zdjęć tego samego tematu: brunch-40.jpg → wszystkie brunch-*.jpg."""
+    import glob
+    pre = re.sub(r"-\d+$", "", os.path.splitext(os.path.basename(path))[0])
+    return sorted(glob.glob(os.path.join(PHOTOS, pre + "-*.jpg")) + glob.glob(os.path.join(PHOTOS, pre + ".jpg")))
+
+
+def unique_photos(items, recent, check=None):
+    """ZASADA Bartosza (23.12): w jednym poście żadne zdjęcie dwa razy; między postami rotacja
+    (zdjęcie z ostatnich postów zamieniane na inne z tej samej puli). Pozycja bez wolnego zdjęcia wypada."""
+    used, out = set(), []
+    for x in items:
+        opts = [x["photo"]] + [q for q in photo_group(x["photo"]) if q != x["photo"]]
+        fresh = [q for q in opts if q not in used and os.path.basename(q) not in recent]
+        stale = [q for q in opts if q not in used and q not in fresh]
+        for q in fresh + stale:
+            if q != x["photo"] and check and not check(q): continue
+            if q != x["photo"]: print(f"  zdjęcie: {os.path.basename(x['photo'])} → {os.path.basename(q)} ({x['title'][:40]})")
+            x["photo"] = q; used.add(q); out.append(x); break
+        else:
+            print(f"  ODRZ (brak wolnego zdjęcia) {x['title'][:50]}")
+    return out
+
+
 def spread_free(items):
     """Zasada Bartosza: darmowe na początku / końcu / w środku."""
     free = [x for x in items if x["free"]]; paid = [x for x in items if not x["free"]]
@@ -304,17 +328,20 @@ def group_texts(kind, items, rng):
 
 # ------------------------------------------------------------------ budowa
 
+RECENT = set(); COVER_SRC = []
+
+
 def cover_photo(items, pool, hi, do_verify, do_sr):
     """Zdjęcie na okładkę spoza pozycji posta (Bartosz 22.12: w czwartek nie może być 2x to samo zdjęcie)."""
-    used = {x["photo"] for x in items}
+    used = {x["photo"] for x in items} | {os.path.join(PHOTOS, r) for r in RECENT}
     import sr
-    for c in pool[:12]:
-        if c["photo"] in used: continue
+    for c in pool[:20]:
+        if c["photo"] in used or any(c["photo"] == x["photo"] for x in items): continue
         if do_verify and not photo_ok(c["photo"])[0]: continue
         dst = os.path.join(hi, "cover_" + os.path.basename(c["photo"]))
         (sr.upscale if do_sr else shutil.copy)(c["photo"], dst)
         if not do_sr or sr.sharpness(dst) >= float(os.environ.get("MIN_SHARP", "25")):
-            print("  okładka:", c["title"][:50]); return dst
+            print("  okładka:", c["title"][:50]); COVER_SRC[:] = [c["photo"]]; return dst
     return items[0]["hi"]
 
 
@@ -361,6 +388,12 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
         return None
     items = items if only else spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye")))
+    # każde zdjęcie raz w poście + rotacja między postami
+    RECENT.clear(); RECENT.update(state.get("recent_photos", [])); COVER_SRC.clear()
+    RECENT.update(x for x in os.environ.get("SOCIAL_AVOID", "").split(",") if x)   # zdjęcia postów jeszcze nieopublikowanych
+    items = unique_photos(items, RECENT, (lambda q: photo_ok(q)[0]) if do_verify else None)
+    if len(items) < 3:
+        print("Za mało pozycji z różnymi zdjęciami – post nie wychodzi."); return None
     # zdjęcia x4 + kontrola ostrości
     hi = os.path.join(out, "hi"); os.makedirs(hi, exist_ok=True)
     import sr
@@ -418,6 +451,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     files["stories"].append(R.story(col(0), "OUTTODAY", ["All of this", "and more", "in one app."], ["Events, places, brunches & deals", "across all seven emirates."], os.path.join(out, "story_end.jpg")))
     cap = captions(kind, items, rng)
     man = {"kind": kind, "date": today.isoformat(), "range": [rng[0].isoformat(), rng[1].isoformat()], "color_index": c0, "cover": style,
+           "photos": [os.path.basename(x["photo"]) for x in items] + ([os.path.basename(COVER_SRC[0])] if COVER_SRC else []),
            "items": [{k: v for k, v in x.items() if k not in ("photo",)} for x in items], "rejected": [{k: v for k, v in x.items() if k in ("title", "city", "url", "check")} for x in rejected],
            "files": files, "captions": cap, "groups": group_texts(kind, items, rng), "colors_used": 1}
     json.dump(man, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1, ensure_ascii=False)

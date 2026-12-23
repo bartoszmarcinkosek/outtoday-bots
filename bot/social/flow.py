@@ -129,6 +129,13 @@ def mail(st, note=""):
 
 def build(kind, today, exclude=None, version=1, pid=None, note=""):
     out = f"/tmp/social/{today.isoformat()}-{kind}-v{version}"
+    me = pid or f"{today.isoformat()}-{kind}"
+    avoid = []
+    for i in active_ids():   # zdjęcia innych postów w toku – rotacja, żeby nie powtarzać dzień po dniu
+        if i != me and not i.endswith("test"):
+            o = get_state(i) or {}
+            if o.get("status") in ("pending", "approved", "published", "publishing"): avoid += o.get("photos", [])
+    os.environ["SOCIAL_AVOID"] = ",".join(avoid)
     if exclude:
         st0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
         st0.setdefault("used_ids", []).extend(exclude); os.makedirs(os.path.dirname(P.STATE), exist_ok=True)
@@ -140,7 +147,7 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     bucket("social", True); bucket("social-state", False)
     urls = upload_dir(man, out, f"{pid}-v{version}-{secrets.token_hex(6)}")
     st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
-          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "variant": man.get("variant")}
+          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "photos": man.get("photos", []), "variant": man.get("variant")}
     set_state(st); mail(st, note)
     return st
 
@@ -152,6 +159,16 @@ def replace(day, kind):
     os.environ["SOCIAL_COLOR_SHIFT"] = "1" if day > P.uae_today() else "0"   # ten sam kolor co poprzednia wersja (czw = następny po środzie)
     build(kind, day, version=st["version"] + 1, pid=pid, note=f"Zmiana posta na: {KIND_PL.get(kind, kind)}")
     for k in ("SOCIAL_COVER", "SOCIAL_COLOR_SHIFT"): os.environ.pop(k, None)
+
+
+def rephoto(day):
+    """Ten sam post (te same pozycje), tylko zdjęcia bez powtórek – nowa wersja i mail."""
+    pid = next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
+    st = get_state(pid)
+    os.environ["SOCIAL_ONLY"] = ",".join(x["id"] for x in st["items"]); os.environ["SOCIAL_COVER"] = st.get("cover") or "text"
+    os.environ["SOCIAL_COLOR_SHIFT"] = "1" if day > P.uae_today() else "0"
+    build(st["kind"], day, version=st["version"] + 1, pid=pid, note="Poprawione zdjęcia: każde tylko raz w poście")
+    for k in ("SOCIAL_ONLY", "SOCIAL_COVER", "SOCIAL_COLOR_SHIFT"): os.environ.pop(k, None)
 
 
 def split(src_day):
@@ -327,6 +344,7 @@ def handle(st):
             order = ["text", "photo", "reel"]; cur = st.get("cover", "text")
             s0["next_format"] = order[(order.index(cur) + 1) % 3] if cur in order else "text"
         s0.setdefault("used_ids", []).extend(x["id"] for x in st["items"]); s0["used_ids"] = s0["used_ids"][-120:]
+        s0.setdefault("recent_photos", []).extend(st.get("photos", [])); s0["recent_photos"] = s0["recent_photos"][-80:]   # rotacja zdjęć
         json.dump(s0, open(P.STATE, "w"), indent=1)
         print("publikacja:", st.get("result") or st.get("error"))
         return st["status"] == "published"
@@ -345,7 +363,7 @@ def handle(st):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -356,6 +374,8 @@ if __name__ == "__main__":
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
         if not kind: print(f"{today}: nie ma posta."); sys.exit(0)
         build(kind, today)
+    elif a.mode == "rephoto":
+        rephoto(P.d(a.date))
     elif a.mode == "replace":
         replace(P.d(a.date), a.kind)
     elif a.mode == "split":
