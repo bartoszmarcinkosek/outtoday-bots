@@ -20,7 +20,7 @@ with R.Browser() as br:
         txt = re.sub(r"\s+", " ", p.get("full_text") or p.get("text") or "")
         print(f"PS|{name}|{p.get('status')}|{p.get('final_url', url)}|{len(txt)}")
         links = list(dict.fromkeys(h for _t, h in (p.get("links") or []) if h and OFL.search(h.split("?")[0].split("/", 3)[-1] if h.count("/") >= 3 else "")))
-        print(f"PL|{name}|{' '.join(links[:40])}")
+        print(f"PL|{name}|{' '.join(links[:120])}")
         for i in range(0, min(len(txt), MAX), 500):
             print(f"PT|{name}|{txt[i:i+500]}")
         time.sleep(2)
