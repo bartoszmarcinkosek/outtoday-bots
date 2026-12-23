@@ -56,6 +56,9 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             # presale access is open.”, „A triathlon in Ras Al Khaimah listed for 2027 on Premier Online.”, „Tickets are sold via a Find
             # Tickets link.”, „Priced at 850 AED.” – zapisy, sprzedawca i cena nie są opisem wydarzenia (cena jest w polu karty)
             r"|\b(has|have) (not|yet to) (yet )?(publish|announce|release|confirm|share|disclose)(ed|d)?\b"
+            # 23.12.2026 11:07 (część I): urwane zdanie po czyszczeniu ceny – „…part of the DIMC race calendar. It on the page.” (DIMC,
+            # wyścig dhow 2.01; z „It is listed as free on the page.” zostało samo „It on the page.”) – wypada całe zdanie, także pełna wersja
+            r"|\b(it|this) on the (page|listing|site|website)\b|\blisted as [\w -]{1,25} on the (page|listing|site|website)\b"
             r"|\bregistrations?( for [^.;,]{1,40})? (is|are) (now |currently |already )?open\b"
             r"|\blisted (for [^.;,]{1,30} )?on (premier ?online|platinumlist|meetup|eventbrite|fever|q-?tickets|hopasports)\b"
             r"|\btickets? (is|are) sold (via|through) (a|an|the) [^.;]{0,40}\b(link|button|page)\b"

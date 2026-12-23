@@ -1819,6 +1819,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['1782be09-6d47-4126-a433-1437c3d1941e', ['lm_yas_marina_circuit-11']],  // Emirates Drift Championship (Yas Marina Circuit) – prawdziwy tor Yas Marina z samochodami na starcie; rally-1 (buggy na wydmach) odrzucone przez kontrolę zdjęć (kontrola 23.12)
+  ['1a5b63b7-f4f9-49d1-ab1a-320af752f354', ['sports_bar-60']],  // Cooper's Boxing Day Brunch (pub Cooper's, Park Rotana, Abu Zabi, 12:00–16:00) – znajomi przy stole w pubie za dnia; brunch-62 (scena nocna) odrzucone przez kontrolę zdjęć (kontrola 23.12)
   ['0a09cde8-e451-4867-847e-44820ca8f07e', ['bowling-1']],  // Yallah Bowling Sunday 9pm at Dubai Bowling Centre – kule przy torze, bez napisów (kontrola 23.12)
   ['7689b24a-c8f1-44cc-9add-40c029ac8881', ['sailing-2']],  // UAE Modern Sailing Championship - Heat 1 (DOSC) – nowoczesne żaglówki regatowe na tle Dubaju, jak Heat 2 (kontrola 23.12)
   ['717cf559-e114-4e9a-a867-8fdc9fc2e0b6', ['lm_p_mushrif_park-1']],  // The Morning Hike – Wake the Right way – poranny marsz w Mushrif Park; prawdziwe zdjęcie tego parku (kontrola 23.12)
