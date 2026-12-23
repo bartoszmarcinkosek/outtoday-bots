@@ -1082,3 +1082,5 @@ theatre-62 | akrobatka na szarfach w świetle reflektorów, cyrk/scena
 valentine-70 | romantyczny stolik z różami i kartką z sercem w restauracji
 xmas-104 | choinka na plaży, czerwone parasole, morze
 xmas-117 | świąteczna podwieczorna etażerka z ciastkami, herbata, choinka w lobby
+showjumping-70 | skoki przez przeszkody: jeździec na gniadym koniu nad przeszkodą, z przodu młode amazonki w kaskach, flagi i palmy (skoki, dzień)
+showjumping-71 | jeździec w kasku skacze gniadym koniem przez biało-niebieską przeszkodę, palmy, flaga, widzowie (skoki, dzień)

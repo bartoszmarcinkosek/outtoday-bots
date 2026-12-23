@@ -1,0 +1,14 @@
+{
+  "note": "Tester B 24.12.2026: 140 kart (wydarzenia świąteczne i sylwestrowe 24–31.12). Bramka QA po połowie A słusznie złapała 2 duplikaty: sylwester w Al Wathba (= 54f9ab91) i Al Sharia Rest Area przypisany do Ajmanu (= 5e2c568a Sharia Rest Area, Hatta) – oba odrzucone. Tytuł 'New Year's Eve 2027' przy Banan Beach poprawiony; zdjęcie bufetu z owocami morza przy koktajlach i DJ (Spritz@The Ritz) → ikonka.",
+  "update_event_ids": [
+    {"id": "627678d5-8a6c-4425-9391-7fc43f811279", "set": {"title": "New Year's Eve at Banan Beach"}}
+  ],
+  "reject_event_ids": ["81f44852-56b1-4eb8-a9de-0d63a11aad16"],
+  "update_deal_ids": [],
+  "reject_deal_ids": [],
+  "update_place_ids": [],
+  "reject_places": ["80c65771-d49f-43e2-bd7f-c019f655678e"],
+  "verified_place_ids": [],
+  "checked_place_ids": [],
+  "fix_ids": []
+}

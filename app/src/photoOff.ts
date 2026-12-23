@@ -422,4 +422,5 @@ export const PHOTO_OFF = new Set<string>([
   '19eb6d49-649c-42f5-a7d2-714268a3b1b3', // Wadi Al Hayl New Year Family Hike – wędrówka w wadi, a dostawała piknik nad morzem z latawcem (tester A 24.12)
   'a524ca3b-0f5e-4430-8692-ba4fd603b7da', // SB17 Opening Week Programme – otwarcie biennale sztuki, a dostawało arabski festiwal z fajerwerkami (tester A 24.12)
   '7f78bf28-9f09-42d6-9888-2a3d18a23287', // Ladies' Day at The Rage Oasis (Liwa, z Awqaf) – a dostawał kobietę z koktajlem przy barze (tester A 24.12)
+  '14668f0a-ed52-422c-a9fe-8f77777c9afe', // Spritz@The Ritz After Brunch (Sorso) – koktajle i DJ, a dostawało bufet z owocami morza (tester B 24.12)
 ]);
