@@ -362,6 +362,9 @@ def handle(st):
         build(st["kind"], P.d(st["date"]), exclude=excl, version=st["version"] + 1, pid=st["id"], note=f"Nowa wersja po uwadze: „{st['note']}”")
         return True
     if st["status"] == "approved" and today == st["date"] and hour_of(st) <= now.hour < until(st):
+        s_prev = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
+        if st["items"] and all(x["id"] in s_prev.get("used_ids", []) for x in st["items"]):   # bezpiecznik: te pozycje już raz wyszły
+            st["status"] = "published"; set_state(st); print("BEZPIECZNIK: post już był opublikowany – nie publikuję drugi raz", st["id"]); return True
         st["status"] = "publishing"; set_state(st)
         try:
             res = publish(st); st["status"] = "published"; st["result"] = res
