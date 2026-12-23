@@ -95,7 +95,7 @@ def tok_warn():
             'inaczej posty przestaną wychodzić.</p>')
 
 
-def mail(st, note=""):
+def mail(st, note="", tag=""):
     from digest import send
     import html as h
     t = token(st["id"]); u = st["urls"]
@@ -110,7 +110,7 @@ def mail(st, note=""):
     groups = "".join(f"<p><b>{k}</b><br><pre style='white-space:pre-wrap;font-family:inherit'>{h.escape(v)}</pre></p>" for k, v in (st.get("groups") or {}).items())
     btn = lambda a, lbl, c: f'<a href="{PAGE}?a={a}&t={t}" style="display:inline-block;padding:14px 22px;border-radius:12px;background:{c};color:#fff;text-decoration:none;font-weight:600;margin-right:8px">{lbl}</a>'  # noqa: E731
     body = f"""<div style="font-family:Arial,sans-serif;max-width:820px">
-<h2>{P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · wersja {st['version']}</h2>
+<h2>{tag + ' · ' if tag else ''}{P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · wersja {st['version']}</h2>
 {f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
 {tok_warn()}
 <p>Publikacja <b>{pub_day(st['date'])} o {st.get('hour', 17)}:00 ZEA</b> ({st.get('hour', 17) - 3}:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzić można do tego dnia do {until(st)}:00 ZEA (po {st.get('hour', 17)}:00 → wychodzi od razu). Decyduje pierwszy klik (Bartosz albo Julka).</p>
@@ -127,7 +127,7 @@ def mail(st, note=""):
     if test:   # 20.12: próby NIE wysyłają maili (Bartosz dostał 4) – podgląd tylko w Storage
         print("podgląd maila:", put("social", f"_test/{st['id']}-v{st['version']}.html", body.encode(), "text/html")); return
     os.environ["MAIL_TO"] = os.environ["MAIL_USER"] if test else (os.environ.get("SOCIAL_MAIL_TO") or os.environ.get("MAIL_TO", ""))
-    send(("[PRÓBA] " if test else "") + f"OutToday post do zatwierdzenia: {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · {P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
+    send(("[PRÓBA] " if test else "") + f"OutToday {tag + ' ' if tag else ''}post do zatwierdzenia: {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · {P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
 
 
 # ------------------------------------------------------------------ budowa
@@ -380,7 +380,7 @@ def handle(st):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -396,6 +396,11 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "resend":   # ponowne maile wszystkich postów w toku, ponumerowane w kolejności publikacji
+        sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
+        sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour", 17)))
+        for k, x in enumerate(sts, 1):
+            mail(x, "Ponownie wysłane – zatwierdzajcie z tego maila.", tag=f"{k}/{len(sts)}"); print("wysłany", k, x["id"])
     elif a.mode == "grid":   # podgląd siatki profilu: okładki postów w toku w kolejności publikacji (najnowszy u góry z lewej)
         from PIL import Image
         import io
