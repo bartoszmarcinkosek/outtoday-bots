@@ -1827,6 +1827,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['06216f4b-ca85-4ae9-a680-b2f0f80aba41', ['workshop-50']],  // COBA warsztat w glinie – 23.12
   ['d35a80ae-32d7-45e9-b418-9b64c0ba0140', ['nye-50']],  // Rib & Herb Sylwester – 23.12, obejrzane
   ['6fb68f75-820a-4adb-8ffa-621f43c74757', ['theatre-1']],  // Wonder Workshop (pokaz magii) – 23.12, obejrzane
   ['06736ae9-6300-4c58-b5f7-a5e328b03535', ['xmas-106']],  // Lil' Chef: Build Your Own Gingerbread House – pierniki i kakao; po przetasowaniu puli dostawało choinkę nocą na placu (przegląd środowy 23.12)
