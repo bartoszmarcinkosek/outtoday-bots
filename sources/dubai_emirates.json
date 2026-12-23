@@ -1543,7 +1543,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--dubai/art-and-culture/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--dubai/art-and-culture/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "meetup_dubai_dance",
@@ -1584,7 +1585,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--dubai/community-and-environment/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--dubai/community-and-environment/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "meetup_sharjah_social",
@@ -1637,7 +1639,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/social-activities/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/social-activities/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "meetup_rasalkhaimah_hobbies",
@@ -1648,7 +1651,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/sports-and-hobbies/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/sports-and-hobbies/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "meetup_rasalkhaimah_outdoor",
@@ -1659,7 +1663,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/outdoor-activities/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/outdoor-activities/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "meetup_rasalkhaimah_fitness",
@@ -1670,7 +1675,8 @@
     "https://www.meetup.com/find/?source=EVENTS"
    ],
    "trusted": false,
-   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/)."
+   "note": "19.12.2026: automatyczna naprawa 12.12 wskazała ogólną stronę meetup.com/find (zła), przywrócono stary adres (404 – do decyzji, brak potwierdzonej strony kategorii). Adres naprawiony automatycznie 2026-12-19 (stary: https://www.meetup.com/find/ae--ras-al-khaimah/health-and-wellbeing/). 24.12.2026 (kontrola jakości): WYŁĄCZONE – adres ogólny meetup.com/find pokazuje wydarzenia z okolicy serwera bota (26 kart z Arizony jako Ras Al Khaimah); włączyć dopiero z potwierdzonym adresem kategorii dla miasta.",
+   "disabled": true
   },
   {
    "id": "wo_mcgettigan_s_ajman_ajman",

@@ -36,6 +36,11 @@ def sane(old: str, new: str) -> bool:
         return False
     if BAD.search(urlparse(new).path):
         return False
+    # 24.12.2026 (kontrola jakości, część I): naprawa dwa razy (12.12 i 19.12) wpisała źródłom Meetup ogólną stronę
+    # meetup.com/find/?source=EVENTS – bez miasta Meetup pokazuje wydarzenia z okolicy serwera (Arizona, Iowa). Strona wyszukiwarki
+    # bez kraju i miasta w ścieżce nigdy nie jest poprawnym adresem źródła.
+    if re.search(r"meetup\.com/find/?$", new.split("?")[0], re.I):
+        return False
     return not any(int(y) < dt.date.today().year for y in re.findall(r"20\d\d", urlparse(new).path))
 
 
