@@ -1,0 +1,538 @@
+{
+ "note": "23.12.2026: pełny przegląd jakości – część 2 (m.in. darmowe miejsca oznaczone jako płatne, duplikaty).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "506f30a1-035f-49da-b31a-ddc5b4473496",
+   "expect": "Dude, We Forgot Christmas!",
+   "set": {
+    "kid_friendly": false,
+    "description": "A seasonal comedy show where performers create silly moments and surprises on the spot for the audience. Ages 12 and up."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5547b822-1af6-4c91-84eb-23939dfe9e89",
+   "expect": "New Year's Eve Desert Party at Oasis Pal",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "59f9dcf3-c022-48cf-9935-a22510ef2b12",
+   "expect": "Dinosaurs: The Immersive Odyssey",
+   "set": {
+    "start_time": "10:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6be90a3e-c1f1-4bf5-9d07-e6ef47bf0f66",
+   "expect": "Dubai Burger Championship 2027",
+   "set": {
+    "description": "A burger festival and championship where visitors try burgers from international and local brands, enjoy live music and DJs, and visit a Kids & Family Fun Zone. Pet-friendly."
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b037976-37ea-4dad-84ed-34162e3b59f3",
+   "expect": "ODARA - Under the Sky of Paris",
+   "set": {
+    "end_time": "21:10"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59898f02-3d59-4f81-8b48-f23694fac762",
+   "expect": "World Poetry Day",
+   "set": {
+    "description": "World Poetry Day event at the Poetry House in Sharjah, from the Sharjah Department of Culture."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a524ca3b-0f5e-4430-8692-ba4fd603b7da",
+   "expect": "SB17 Opening Week Programme",
+   "set": {
+    "description": "Opening week programme of Sharjah Biennial 17, titled 'What remains, sits restive'. Registration is open for the programme."
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd7e85c9-fe1d-4024-8324-351e768557b0",
+   "expect": "Winter Flavours by the Beach",
+   "set": {
+    "description": "A beachside food destination for food lovers at Sharjah Ladies Club, open daily over the winter season."
+   }
+  },
+  {
+   "table": "events",
+   "id": "29c95efd-475c-49fe-bd77-699c1d0b2417",
+   "expect": "The Light Village",
+   "set": {
+    "description": "An outdoor hub with food, shopping, entertainment, light installations and a play zone for kids. Open Sunday to Wednesday 5:00 PM to midnight and Thursday to Saturday 5:00 PM to 1:00 AM."
+   }
+  },
+  {
+   "table": "places",
+   "id": "e3eca934-9908-485c-b09c-f6a8794b2eb4",
+   "expect": "Adrenark Adventure",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "d3b712b6-1cdd-46f2-af20-8b12e1d18959",
+   "expect": "Al Bateen Beach",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d",
+   "expect": "BAPS Hindu Mandir Abu Dhabi",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1ab96352-f255-42cc-b579-0218d32582f0",
+   "expect": "Cultural Foundation",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "d3419435-7245-42e9-b2de-0b4fe252027b",
+   "expect": "Quiz Room Abu Dhabi",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "8aa7b28a-869c-4bf4-b6cf-55292c39e289",
+   "expect": "Abu Dhabi Heritage Village",
+   "set": {
+    "hours_text": "Sat–Thu 09:00–16:00; Fri 07:30–12:00 and 15:00–21:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3339794c-db3e-47f2-b468-97e4c0882334",
+   "expect": "Emirates Palace, Corniche and Lulu Islan",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "ca5e557b-876b-4dae-bd9c-f2033dc534e6",
+   "expect": "Kayaking the Eastern Mangroves",
+   "set": {
+    "description": "Guided kayak tours from the Eastern Mangroves promenade through the calm channels of Abu Dhabi's mangrove forest, where you may spot herons, flamingos and turtles. Tours run daily through the year."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c9c61846-029b-40d4-90b4-b67a79ff9046",
+   "expect": "Guggenheim Abu Dhabi",
+   "set": {
+    "description": "Frank Gehry's new museum of modern and contemporary art on Saadiyat Island, the largest in the Guggenheim network, open to the public since 11 December 2026. Galleries are grouped by theme around a central atrium; book tickets online in advance."
+   }
+  },
+  {
+   "table": "places",
+   "id": "806bae58-0da8-45c8-b6bc-68e1ab847d91",
+   "expect": "Kayaking at Louvre Abu Dhabi",
+   "set": {
+    "hours_text": "Tue–Sun 05:30–12:00, 15:00–19:00",
+    "description": "A kayaking activity offered at Louvre Abu Dhabi, letting visitors view the museum from the water of the Arabian Gulf. It runs Tuesday to Sunday."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c9fb3e53-ee5f-4165-9c05-f3e730a4d1f3",
+   "expect": "Yas Island boat tour (45 minutes)",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "9967112a-fa50-4267-aa32-d1ce0c0a7d33",
+   "expect": "Khalifa International Bowling Centre",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "8ead27c7-57f8-420c-a1f3-42caa9e23add",
+   "expect": "Strikers Bowling",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "bead590d-98c5-45e4-bbdb-62d0a5b1aac2",
+   "expect": "Findout Escape Rooms",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "ae2d12fb-82ba-4dff-9a87-2ae55f0400b7",
+   "expect": "Ajman Museum",
+   "set": {
+    "hours_text": "Sat–Thu 8 am – 8 pm, closed Fridays and public holidays"
+   }
+  },
+  {
+   "table": "places",
+   "id": "42991db7-1337-4788-9ce2-77cf86d9430a",
+   "expect": "Ajman Murals",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "209f2772-a8c0-4396-970e-0781e659d2e1",
+   "expect": "Ajman Gold Souq",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7d51caef-5faf-4bfe-8954-b1e8cd72a1ce",
+   "expect": "Aamnah Bint Ahmad Al Ghurair Mosque",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "76c48ce2-e52b-4172-9c41-8a7f38548d0a",
+   "expect": "Al Zorah Public Beach",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c36e20ec-ecb3-452f-9fa6-1e4eb381a298",
+   "expect": "Ajman Secret Beach",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "935bd4dd-f2a9-44e5-aa24-d7a7fe54a590",
+   "expect": "Muzaira'a Dam",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "9b835d60-638f-43e4-819b-68b6a8035ad4",
+   "expect": "Louvre Museum Abu Dhabi And Grand Mosque",
+   "set": {
+    "hours_text": "7 hours"
+   }
+  },
+  {
+   "table": "places",
+   "id": "45aaab6f-5f3e-488d-874d-ffeb5227f53d",
+   "expect": "La Perle",
+   "set": {
+    "description": "La Perle is a theatrical show at Al Habtoor City in Dubai. Dining options at the venue include La Selva by Neera, Sora by Neera, World Cut Steakhouse, Il Pastaio, Le Patio and Babiole."
+   }
+  },
+  {
+   "table": "places",
+   "id": "9607c763-7c89-4e14-aab5-1fdd67254db9",
+   "expect": "Al Seef",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f7f75857-1095-4133-8787-02828f39e290",
+   "expect": "Children City",
+   "set": {
+    "name": "Children's City"
+   }
+  },
+  {
+   "table": "places",
+   "id": "19424f79-d459-449f-a229-597c80bf1cc0",
+   "expect": "Creek Harbour Viewing Deck",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "bb8b1aba-fa99-4dd3-a5fc-cf659173f327",
+   "expect": "Dubai Hills Splash Park",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "57a86448-20fa-471e-b872-2c18d9da4ef2",
+   "expect": "Sunseeker Superyacht Experience with Gou",
+   "set": {
+    "name": "Sunseeker Superyacht Experience with Gourmet Dining, Premium Drinks & Live Music"
+   }
+  },
+  {
+   "table": "places",
+   "id": "396c8a4e-3e8f-47f2-b957-bb49f0b1ed5a",
+   "expect": "Souk Madinat Jumeirah",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "08996438-89c6-450d-a522-60a38401ac89",
+   "expect": "Cove Beach",
+   "set": {
+    "description": "COVEBEACH is a luxury party beach club in Dubai on the Arabian Gulf shore, known for its contemporary art and Mediterranean-inspired dining at Sierra by COVEBEACH. Visitors can use private cabanas, pools, a Rosé Lounge with views of Ain Dubai, and a beach deck, with resident DJs hosting parties."
+   }
+  },
+  {
+   "table": "places",
+   "id": "7d276953-3e82-49d9-aa8f-5a0747eba1bc",
+   "expect": "Spice Souk",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "81fd2050-50e1-499e-a43f-b2d67b99fd9b",
+   "expect": "The Beach at JBR",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c4720d7d-304a-4d2d-be61-5ed7c61fac20",
+   "expect": "Fujairah Fish Market",
+   "set": {
+    "hours_text": "Mon–Thu 07:30–12:30, 16:30–22:00; Fri 07:30–11:00, 16:30–22:00; Sat–Sun 07:30–12:30, 16:30–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c96cb8d8-780a-4364-836f-a4bbd542ae42",
+   "expect": "Hindu Temple Dubai",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "00094ba9-3913-4671-8c6e-f189b9680b83",
+   "expect": "Al Bidya Mosque",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2d58a344-44f7-421f-b594-ac8f8081cdff",
+   "expect": "Musical Road",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7780c71c-6ab1-4222-8cbd-94059d1e36e0",
+   "expect": "Fujairah Sea View (Dibba coast)",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f6602545-1d80-438b-b9db-5090dda9e092",
+   "expect": "Creative Hands Pottery Studio",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "7b9d5eb7-b579-4cef-a795-7e3f384e16ce",
+   "expect": "Al Qawasim Corniche",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "393cd622-5465-482a-851f-5d347cba5bc2",
+   "expect": "Jebel Jais",
+   "set": {
+    "hours_text": "Partly open since Tue 8 Dec 2026 – advance booking only"
+   }
+  },
+  {
+   "table": "places",
+   "id": "801b5a23-8788-4f99-83ae-857c77f11243",
+   "expect": "Jais Viewing Deck Park",
+   "set": {
+    "description": "Visitors take in mountain roads, deep valleys and villages from seven viewing decks with binoculars."
+   }
+  },
+  {
+   "table": "places",
+   "id": "184f7149-e3e9-4cbd-af50-20d1bec7686f",
+   "expect": "Kuwaiti Souq",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "854b43dc-4779-4b74-b3bc-a8ffae3da5e6",
+   "expect": "Al Khor Kayak (Al Rafisah Dam)",
+   "set": {
+    "description": "Kayaks, pedal boats and donut boats on the lake of Al Rafisah Dam in the Hajar Mountains near Khor Fakkan. Fish and birds in the water; gazelles on the slopes."
+   }
+  },
+  {
+   "table": "places",
+   "id": "399ca660-8212-4945-8d2e-ded124ecb20a",
+   "expect": "UAE Pygmy Zoo",
+   "set": {
+    "hours_text": "Sat–Thu 10:00–22:00, Friday 14:00–23:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4a2fd5c4-71d4-451b-ac74-8ab8bd8fd5d4",
+   "expect": "Yamaha 90 CC Quad Bike Desert Self Drive",
+   "set": {
+    "description": "Drive your own Yamaha 90 CC quad bike for 30 minutes through desert dunes, with helmet, goggles and gloves provided. The package also includes camel riding, soft drinks and water, and shared hotel pickup in Dubai. Single rider only."
+   }
+  },
+  {
+   "table": "places",
+   "id": "f06c5bac-7f05-4886-9789-c6c9af6c83ed",
+   "expect": "Masaar Skate Park",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f689bf1e-e392-402f-bbf0-3229381faf2c",
+   "expect": "Palma Bowling Club",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "777260ac-730d-47f3-b7cc-97ded031156e",
+   "expect": "Umm Al Quwain Corniche",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "events",
+   "id": "15aa4902-9279-441c-8bd8-4ef50bae8815",
+   "expect": "Overnight Desert Glamping Experience at ",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "8938f143-4222-4989-aad0-8364f44e1d99",
+   "expect": "Winter Wonderland at Mall of UAQ",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "236d0e8a-654a-4207-b80d-ecb9bce126b1",
+   "expect": "Fun Works Yas Mall",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "39e1a1cc-0f97-4e80-9968-4da5ff1f7523",
+   "expect": "Santa and Friends at Mall of UAQ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d61c9c4f-6036-4b99-84ff-8fcaad46c151",
+   "expect": "Enchanted Gardens",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2795fca9-944b-46cb-a2a8-38c432aa11bc",
+   "expect": "Overnight Desert Glamping Experience at ",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

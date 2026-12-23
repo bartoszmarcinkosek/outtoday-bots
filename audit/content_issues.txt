@@ -1762,3 +1762,41 @@
 2026-12-23 | deal | 359ff761-7e15-4ada-b646-e5c5d84f2835 | Premium Afternoon Tea Experience | deal_type | Afternoon tea is filed as brunch; it is not a brunch offer. | open
 2026-12-23 | deal | 9375615a-2871-475d-b5ae-6f47da9e7331 | Pool & Beach Day Pass | days_of_week | Lists Mon-Thu only, but the price and details also cover weekend and holiday rates. | open
 2026-12-23 | deal | e196807d-77f5-452f-a978-92e45532f550 | Nikon Photography Classes | deal_type | A registration-only teen photography course is not a night out; it is not a reason to go out. | open
+2026-12-23 | deal | f476a5b0-4ade-4ba5-9170-2c65d29e60c0 | Ladies' Night at Murphy's Sports Bar | details | pełny przegląd: Details only describe the bar; nothing about the ladies' night offer or the two free drinks. | open
+2026-12-23 | deal | 98b2f096-2198-41d6-9fcb-9faffc681e14 | Çay at Kiyi – Turkish Tea & Baklava | deal_type | pełny przegląd: Marked as lunch, but it is late-afternoon tea and baklava, 17:00–19:00. | open
+2026-12-23 | deal | 19dbe27c-5945-456b-aeff-b3a25ea1b959 | Breakfast & Swim | price_text | pełny przegląd: Two different per-person prices, AED 189 and AED 210, with no explanation of the difference. | open
+2026-12-23 | deal | 00b20b36-973d-47c5-8cf4-6db4429e09fd | Cocktail Night | details | pełny przegląd: Text only describes the venue; doesn't say what Cocktail Night offers or what AED 38 buys. | open
+2026-12-23 | deal | a84e2b07-e986-4081-b2a5-349e38c34067 | Nutcracker Colour and Hot Cocoa Workshop | deal_type | pełny przegląd: A daytime-style nutcracker decorating and hot chocolate workshop is labelled as a night out. | open
+2026-12-23 | deal | 33f6adf0-6e27-489d-8aa1-91fa59c2aa0c | A Taste of Winter Set Menu | valid_until | pełny przegląd: Details say the set menu is for December, but valid_until is 28 February 2027. | open
+2026-12-23 | deal | 2108cecb-04f2-4d15-a248-f9b72a766e17 | Soluna Beach-Front Single Sun Lounger | area | pełny przegląd: Area says Palm Jumeirah, but the venue says Grand Millennium Business Bay. | open
+2026-12-23 | deal | e196807d-77f5-452f-a978-92e45532f550 | Nikon Photography Classes | deal_type | pełny przegląd: A registration-only teen course on Saturday mornings is listed as a night out deal. | open
+2026-12-23 | event | cedbda44-ae6f-46b9-9f2a-f9d90db71b9f | Winter Bonanza Prize Draw | category | pełny przegląd: A mall prize draw is a shopping promotion, not a festival or outing. | open
+2026-12-23 | event | f5f369db-c87a-49a7-995a-75e7fbc56915 | New Year's Eve Brunch at Art Lounge | price_min_aed | pełny przegląd: Minimum price is AED 390, but price text shows only AED 490. | open
+2026-12-23 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | description | pełny przegląd: Placeholder-like text: never says what Book an Easel is or what visitors do. | open
+2026-12-23 | event | 153e7cc1-3102-4931-8577-80a87c10fae8 | Satsuki Yukino Meet & Greet at Animenia Abu Dhabi 2027 | start_time | pełny przegląd: Card shows 19:30–21:30 for both days, but description says second day's session is afternoon. | open
+2026-12-23 | event | 759ed932-7237-4f18-90a1-dc8c5efb505d | Mina, Between Us | description | pełny przegląd: Description starts with "It includes", never saying what the event is; opening seems cut. | open
+2026-12-23 | event | ce79fd6b-7668-4bcf-ab83-3b43585776b0 | Junior Climbers Program | start_date | pełny przegląd: Summer 2027 dates look implausibly early; they fit four Monday–Friday weeks of 2026, already past. | open
+2026-12-23 | event | e7326733-6e4a-49e1-ae6e-e1a635991be6 | Festive Lunch & Dinner at Carine | start_time | pełny przegląd: Start time 19:00 contradicts the Christmas Day lunch in the title and description. | open
+2026-12-23 | event | 47f90db9-5be0-445b-b283-d642e1bec42b | Dubai Basketball vs Vienna | price_min_aed | pełny przegląd: Minimum price is AED 15, but price text says AED 20. | open
+2026-12-23 | event | e9854a01-5716-4062-b9be-47698de4d3d8 | Burj2Burj Half Marathon | price_min_aed | pełny przegląd: Minimum price is AED 260, but price text says AED 350. | open
+2026-12-23 | event | 8306456c-8bdc-4553-ae30-1615714f7c6c | Sunset Pegasus Pilates | end_time | pełny przegląd: Description says 90-minute class, but 17:30–18:30 is only 60 minutes. | open
+2026-12-23 | event | 801172d9-def5-4431-98a7-78e847b069df | DXB Winter Festival Day Line-up | description | pełny przegląd: "DJs Erez Ozturk" is wrong English: plural "DJs" with only one name. | open
+2026-12-23 | event | b1fbfa71-34fc-4ef0-bff8-71db5644859f | Arabian Travel Market 2027 | category | pełny przegląd: Business-to-business travel trade show, not a festival or a leisure outing. | open
+2026-12-23 | event | 0bc51fa0-7a08-4398-bce0-8c918e91457f | IMAGINARY Dubai Show in KRASOTA Restaurant | description | pełny przegląd: Text says show runs 12 December to 30 January, but card dates are 29–30 January. | open
+2026-12-23 | event | 4ec2586c-289b-4312-874f-df74ba097d4a | Max Amini | category | pełny przegląd: Listed as music, but the description says it is a comedy show. | open
+2026-12-23 | event | 40fbda4c-f963-4402-8465-757c39b869c6 | Gaurav Kapoor: BUNTY Reloaded | category | pełny przegląd: Listed as music, but the description says it is a live comedy show. | open
+2026-12-23 | event | 6595f378-3353-4753-96b7-3f26ae69706a | Christmas Day Brunch at Arabian Ranches Golf Club | price_text | pełny przegląd: Garbled: AED 575 has no label; child discount and free-dining terms are jumbled together. | open
+2026-12-23 | event | 63f23df9-efe2-4f3f-9bdb-989fb3ac97ad | Weekend Workshops: Acrylic Painting | start_date | pełny przegląd: Titled "Weekend Workshops", but 23 December 2026 is a Wednesday. | open
+2026-12-23 | event | 33835e8e-7aa4-488d-867b-1d5be991b5cb | How We Got Here Vol 2 at The Junction in Dubai | description | pełny przegląd: Description is only driving directions to Al Serkal Avenue and says nothing about the event. | open
+2026-12-23 | event | c0a60172-2f64-4b36-a936-32f74e37506a | Community Run at The Ripe Market | price_min_aed | pełny przegląd: Price text says AED 156, but minimum price says 116. | open
+2026-12-23 | event | e8815575-87fd-40c9-b96d-27d372ece11a | New Year's Eve at Vice in Dubai | price_text | pełny przegląd: Price text says from AED 100, but minimum price is AED 949. | open
+2026-12-23 | place | 627ead3a-2b48-4d7e-8c65-24a0ec5c7778 | Friday Market Musaffah | hours_text | pełny przegląd: Named Friday Market, but hours say it is closed on Fridays. | open
+2026-12-23 | place | 399d3568-9333-4054-bd64-88fa284346bb | Al Zorah Marina | hours_text | pełny przegląd: Marina with dining and entertainment shown closed weekends; these look like office hours. | open
+2026-12-23 | place | c66cf6fd-4904-43fe-8663-ad059b22b591 | Sci Fi Land Al Ain | hours_text | pełny przegląd: Monday opening at 01:30 looks wrong for a family centre; other days open 10:00 or 14:00. | open
+2026-12-23 | place | 780e9451-0c40-410d-9f8e-320bf6188513 | Dubai Municipality Museum | hours_text | pełny przegląd: Friday and Sunday appear with two different hours, and Sunday is also listed as closed. | open
+2026-12-23 | place | 24ccbd19-81b3-4d21-8020-57758e9c4fb3 | Dubai Full-Day Tour with Burj Khalifa | hours_text | pełny przegląd: Says 9 hours, but 8:00 AM to 6:30 PM is 10.5 hours. | open
+2026-12-23 | place | 57a86448-20fa-471e-b872-2c18d9da4ef2 | Sunseeker Superyacht Experience with Gourmet Dining, Premium Drinks & Live | hours_text | pełny przegląd: Hours say 4 hours, but description says a 3-hour cruise. | open
+2026-12-23 | place | dcd760a1-8d20-454c-8dce-575df5660692 | Luxury Canal Dhow Cruise with La Perle Show | hours_text | pełny przegląd: Cruise listed 7:00–9:30 PM (2.5 hours), but description says 90 minutes. | open
+2026-12-23 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | hours_text | pełny przegląd: Hours say daily from 11:00, but description says open from 4pm. | open
+2026-12-23 | place | e10437ec-7d18-4ab5-9eae-abf201b41e2b | Al Madam Buried Village | hours_text | pełny przegląd: Recommends sunrise, but hours start at 09:00; Sunday closure is odd for an abandoned village. | open
+2026-12-23 | place | 077b5fc0-6a4c-4b99-bd23-8cd0436992b5 | Souq Al Rolla | hours_text | pełny przegląd: Friday opening at 03:00 is implausible for a souq; likely an afternoon time mistyped. | open
