@@ -412,7 +412,7 @@ def do_grid():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status", "same"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status", "same", "setstatus"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -428,6 +428,11 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "setstatus":   # SOCIAL_STATUS="pid=published" – naprawa stanu
+        for kv in os.environ.get("SOCIAL_STATUS", "").split(","):
+            if "=" not in kv: continue
+            pid, v = kv.split("=", 1); x = get_state(pid)
+            if x: x["status"] = v; set_state(x); print("stan", pid, v)
     elif a.mode == "status":   # tylko odczyt
         for i in active_ids():
             x = get_state(i) or {}
@@ -473,7 +478,8 @@ if __name__ == "__main__":
             if not y or [i["id"] for i in y["items"]] != [i["id"] for i in x["items"]] or y.get("photos") != ph:
                 set_state(x); print("RÓŻNICA – zostaje stara wersja", pid); continue
             y.update(captions=x["captions"], groups=x.get("groups"), color_index=x.get("color_index", 0), decided_by=x.get("decided_by"),
-                     status="approved" if x["status"] in ("approved", "published") else x["status"])
+                     status=x["status"])   # opublikowany zostaje opublikowany (inaczej poll wrzuciłby go drugi raz)
+            if x.get("result"): y["result"] = x["result"]
             if x.get("format"): y["format"] = x["format"]
             set_state(y); print("GOTOWE", pid, "v", y["version"], y["status"], y.get("format"), y["cover"])
         do_grid()
