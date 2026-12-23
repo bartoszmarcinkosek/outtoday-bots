@@ -1,0 +1,75 @@
+{
+ "note": "Przegląd dzienny 23.12.2026: odczyt zwrotny (Trellis 16:30 wg Premier Online 'Time 04:30 pm'), samozatwierdzone (Musandam = Oman, ogólne spotkania Meetup, kino bez seansów, zwykłe menu i bufety z Platinumlist), spójność (pisownia miejsc, pinezka DOSC, oczywisty duplikat brunchu VeraVersilia).",
+ "reject_event_ids": [
+  "32fa45a2-3b79-4c95-ba58-668ea8dd95f1",
+  "d3a77605-25a9-42eb-865a-c4d6e8648694",
+  "852a42a5-e415-4af5-ad4e-27e21f79154b",
+  "95f425a3-2315-4823-8144-48a4eb3d4cba",
+  "f3ee836f-ff11-48c2-b875-00118f0a8f9e",
+  "200ab751-7539-402f-96da-79335402a4ec",
+  "75934a92-683a-4d39-96a8-59e3cf7f8796",
+  "72bb4479-aa22-4b87-8195-44f9bc5d70ce",
+  "bee46dbf-cbd6-4d74-9cb4-01b813927b47"
+ ],
+ "reject_deal_ids": [
+  "005ee031-55c0-478f-bc68-7970b5b636e5",
+  "36ba0a32-1603-4995-8cc5-c3c759f988ce",
+  "59120872-b7f1-440e-ae20-f74c74e17912",
+  "8d4eccc8-64ee-4f81-9463-aca581276c34",
+  "9a340a4d-7a8b-454a-9f95-d8db5d9b8e30",
+  "a57ebc69-70bd-4bbd-9e7e-3f866112a5e0",
+  "c742575a-f918-4b0d-b998-78de47b7c5c4",
+  "ccc654be-24a8-4583-9359-6411bc7ce7ab",
+  "e5c35799-f317-49e9-a4f2-8e874a7cc017",
+  "f28c1f97-cb7b-4cac-a391-fd356ff3fac1"
+ ],
+ "update_event_ids": [
+  {
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "id": "84370809-a3dd-403c-876d-06675aceada4",
+   "set": {
+    "category": "sport",
+    "description": "A night match of Sharjah's Week of the Stars at Sharjah Football Stadium, where football legends play in teams led by star captains."
+   }
+  },
+  {
+   "id": "11ed3072-1831-4e47-948d-cd236c00864d",
+   "set": {
+    "venue": "Be Beach Dubai"
+   }
+  },
+  {
+   "id": "3835c75a-1acd-41fb-93b6-baec4241e8a3",
+   "set": {
+    "venue": "Mövenpick Resort Al Marjan Island"
+   }
+  },
+  {
+   "id": "46f95621-bb8d-44b2-8a7b-66a49866940f",
+   "set": {
+    "venue": "TODA"
+   }
+  },
+  {
+   "id": "717cf559-e114-4e9a-a867-8fdc9fc2e0b6",
+   "set": {
+    "venue": "Mushrif Park"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "df208256-9d8c-4504-919c-126c41a6b390",
+   "set": {
+    "lat": 25.17489,
+    "lng": 55.217292
+   }
+  }
+ ]
+}

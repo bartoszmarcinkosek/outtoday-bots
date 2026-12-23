@@ -400,3 +400,35 @@ CAME_BACK 5be894f5-4339-404e-8233-44a87e3e12fd  # 22.12: odrzucony ff2b0206 to d
 CAME_BACK 910c75e4-53c5-44d1-af82-330171c3afc8  # 22.12: brunch wigilijny Josette z oficjalnego konta ICD Brookfield Place – inna karta niż zdjęta kolacja
 PIN_MISMATCH 635ec3c5-cb6e-4e2f-8713-8caebc18ffc9  # 22.12: Aljada to duża dzielnica, 2.8 km między punktami w porządku
 PIN_SHARED a093b9bf-f430-478e-ac6e-996ecf477410  # 22.12: kilka kart w tym samym resorcie Th8 Palm – wspólna pinezka poprawna
+CAME_BACK 070c11fe-7bad-463f-beb0-663e0e56cb5b  # 23.12: rejected one was the parallel Platinumlist copy (missing-2026-12-22-b)
+CAME_BACK 11ed3072-1831-4e47-948d-cd236c00864d  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 19c82e7b-972f-49df-be49-e848ab3fbd08  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 2a9be1a0-fb9c-45b3-a687-ff3ce2951943  # 23.12: different event (Zabeel Park), rejected one was a copy of the Zabeel Saray gala
+CAME_BACK 46548ff3-b555-4024-9ba6-38ce2992eb6f  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 5542d4ec-0180-426c-977a-8ea07b72c6ad  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 66efaf5c-6602-4510-bb8c-f47b52e96ea5  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 707c7eb9-48c9-4667-8c37-a9ca0828031b  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 7836ec71-dafe-4536-a5f6-747f5da9cc00  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 870a2549-8454-45d9-806c-acd7d0ef559b  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 8fc49f4c-b5f2-4dfe-b3ae-ac1ca6525c95  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK 9b156a1c-3755-49b6-8582-6025dd0df603  # 23.12: rejected one was the parallel Platinumlist copy
+CAME_BACK a203eb35-07b3-4960-b427-38288e33e6ff  # 23.12: tester merged DJ Jono card into this one
+CAME_BACK d323c719-f6a0-4f5f-aee0-ad649af5cbcb  # 23.12: different artist (BigKid vs Afro Bros, which had a wrong date)
+PRICE_SAYS_FREE 00915a4e-a43c-460b-93c5-7e0c0fdbb6e1  # 23.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 02b696b6-120f-4908-ac28-28571de98328  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 0bf7966e-9c36-46e4-a901-049a445b100e  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 10af397c-7a45-48b8-aae7-ec1ea8104b04  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 394b8013-aa54-4031-8001-49ca9fc4f952  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 5c6dcd0c-3dd6-451f-ab49-ca7a7e93781f  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 62df8372-2be1-47ec-b88b-a03a5807028d  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 71b202af-7af1-4881-ae20-1a44e3296ac8  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 8278c3d9-f120-425a-bb9a-16802a7a2594  # 23.12: Meetup standard text
+PRICE_SAYS_FREE 8fcb77d7-980b-4262-aa83-8e773398ec47  # 23.12: Meetup standard text
+PRICE_SAYS_FREE b47f79df-5a0a-45f7-b69c-790e4862037c  # 23.12: Meetup standard text
+PRICE_SAYS_FREE c3f73395-a367-4f76-8beb-0ae5957fcbd0  # 23.12: Meetup standard text
+PRICE_SAYS_FREE cf77e8f0-a584-4bc3-b904-16695eea483c  # 23.12: Meetup standard text
+PRICE_SAYS_FREE dad42931-763b-4a6b-a352-94c280c5b912  # 23.12: Meetup standard text
+PRICE_SAYS_FREE e9de134c-d929-4c46-bb8c-432060889647  # 23.12: Meetup standard text
+PRICE_SAYS_FREE f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9  # 23.12: Meetup standard text
+PRICE_SAYS_FREE fff70059-21e3-445d-be01-9de6b7d56732  # 23.12: Meetup standard text
+VENUE_VARIANT 75934a92-683a-4d39-96a8-59e3cf7f8796  # 23.12: duplicate card rejected
