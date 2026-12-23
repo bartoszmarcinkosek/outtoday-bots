@@ -1,0 +1,187 @@
+{
+ "note": "Kontrola 03:07 (24.12.2026), część I: 26 czekających kart z Arizony (USA) zapisanych jako Ras Al Khaimah – źródło „Meetup Ras Al Khaimah” miało ogólny adres meetup.com/find. Nie były widoczne w apce; odrzucone, żeby nie wracały do kontroli.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ec007bf8-f462-4687-89f5-b0ca24b3e5eb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "00f9745c-7169-4968-a699-5228ceed88c5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d79c8fb3-50d8-4dc3-9261-ea535cac9788",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3d3a6179-a6a3-414a-a166-88f016dcb971",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f6228cde-21bb-4c6d-9257-755cca3adbb6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "94f83c04-3dc3-4b92-a66b-ee37e5042563",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "434f7b06-22ce-40fb-8a41-1307f8e3930a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "533fe57c-cfdb-4231-a0de-038b52056fa6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3104968b-613e-4f21-9147-053537c0efcc",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e09e8a37-16b6-4990-b151-e663b21e6b89",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf9288e4-bcb7-41ad-8bc6-017554ec284f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65561b7d-d389-4c6a-a831-61a726d11cf2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5f7990e-ea4e-4705-928b-ab8f080a4386",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "971875b1-0fc2-4892-8f4b-975a2b469af1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ad2abac-236a-42c9-af6d-4e89ad9917fe",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ace2a145-a7bc-4250-af1d-4732f1f41a09",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c12f66fd-eb5f-40c9-8d3a-272b9e34dd4d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cd1fdf46-cf51-4cac-8108-dfed46eda7f1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5c577a3-2d46-4e9b-89bf-571b82b2876e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c81288a-8f13-46ba-9b8d-084df801e0f1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "96d55454-ca4a-4658-b383-4b0358802c49",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ccb50100-1d99-4cbf-a726-bb5ee89d973a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "03e9b6d3-a7a3-409e-8345-62ff830894d3",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fe7a906f-7dd0-4864-ae1b-67e31b9132c1",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2bad7ed-74b1-4d04-953e-d08e4c26b14a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "466dc41c-1062-42a1-8d09-e45fa081c916",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
