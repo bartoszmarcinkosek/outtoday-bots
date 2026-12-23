@@ -140,6 +140,8 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
         if i != me and not i.endswith("test"):
             o = get_state(i) or {}
             if o.get("status") in ("pending", "approved", "published", "publishing"): avoid += o.get("photos", [])
+    covers = dict(kv.split("=", 1) for kv in os.environ.get("SOCIAL_COVERS", "").split(",") if "=" in kv)
+    avoid += [c + ".jpg" for k, c in covers.items()]   # zdjęcia zarezerwowane na okładki serii – nie do pozycji
     os.environ["SOCIAL_AVOID"] = ",".join(avoid)
     aids = []
     for i in active_ids():   # pozycje innych postów w toku – żeby seria nie powtarzała wydarzeń
@@ -426,6 +428,8 @@ if __name__ == "__main__":
         sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour") or 17))
         os.environ["SOCIAL_NOMAIL"] = "1"
         for k, x in enumerate(sts):
+            cv = dict(kv.split("=", 1) for kv in os.environ.get("SOCIAL_COVERS", "").split(",") if "=" in kv).get(x["id"])
+            os.environ["SOCIAL_PHOTOS"] = f"cover={cv}" if cv else ""
             os.environ.update(SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER="framephoto",
                               SOCIAL_TILE="xgreen" if k % 2 == 0 else "xred", SOCIAL_PIDSEL=x["id"])
             P.SERIES.get(x["id"], {}).pop("tile", None); P.SERIES.get(x["id"], {}).pop("fmt", None)
