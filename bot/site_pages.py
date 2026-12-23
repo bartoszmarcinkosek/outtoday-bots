@@ -62,6 +62,20 @@ def store_text(h: str) -> str:
 HEAD_STYLE = ('<main>\n  <style>.getapp{padding:14px 16px;gap:16px;margin-bottom:20px}.getapp img{width:64px;height:64px;border-radius:14px}'
               '.getapp div{font-size:15px}.getapp b{font-size:32px;font-weight:900;letter-spacing:-0.5px;line-height:1.1;margin-bottom:2px}'
               '.getapp .soon{font-size:14px}@media(max-width:480px){.getapp{gap:12px;padding:12px}.getapp img{width:52px;height:52px}.getapp b{font-size:26px}.getapp div{font-size:13px}.getapp .soon{font-size:12px;max-width:56px;text-align:center}}</style>')
+AFF_REF = "mzjhmgi"  # 24.12.2026: linki Platinumlist z kodem partnerskim; ta sama reguła co app/src/affiliate.ts
+
+
+def aff(url):
+    if not AFF_REF or not re.match(r"https?://(?:(?!queue\.)[a-z0-9-]+\.)?platinumlist\.net/(?!aff(?:[/?]|$))", url, re.I):
+        return url
+    from urllib.parse import quote
+    return f"https://platinumlist.net/aff/?ref={AFF_REF}&link=" + (quote(url, safe="") if re.search(r"[?&#]", url) else url)
+
+
+def rel_of(url):
+    return "sponsored noopener" if aff(url) != url else "noopener"
+
+
 GETAPP = (" ".join(f'<a href="{u}">{n}</a>' for n, u in (("Google Play", PLAY_URL), ("App Store", APPSTORE_URL)) if u)
           or '<span class="soon">Coming soon</span>')
 today = dt.datetime.now(dt.timezone(dt.timedelta(hours=4))).date().isoformat()
@@ -393,7 +407,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
                 .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(theme(cat)["label"] if cat else "OutToday"))  # 5.12: te same nazwy kategorii co w apce
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
                 .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
-                .replace("{{OFFICIAL}}", f'<a class="btn ghost" href="{e(off)}" target="_blank" rel="noopener">Official page &amp; tickets</a>' if off.startswith("http") else ""))
+                .replace("{{OFFICIAL}}", f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">Official page &amp; tickets</a>' if off.startswith("http") else ""))
         # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
         url_ = f"{SITE}/e/{kind}-{x['id']}.html"
         img_url = f"{SITE}/img/{img}" if img else f"{SITE}/img/og-default.jpg"
@@ -579,7 +593,7 @@ def row_card(x, kind="event"):
     else:
         sub = x.get("venue") or ""  # 5.12 Bartosz: za dużo tekstu – tylko miejsce i krótka cena
         acc = f'<span class="acc" style="color:{t["accent"]}">{e(short_price(x.get("price_text")) or t["label"])}</span>'
-    href = f"e/{kind}-{x['id']}.html" if kind != "place" or f"place-{x['id']}.html" in keep else (x.get("official_url") or "#")
+    href = f"e/{kind}-{x['id']}.html" if kind != "place" or f"place-{x['id']}.html" in keep else (aff(x.get("official_url") or "") or "#")
     return f'<a class="rw" {style_vars(cat)} href="{e(href)}">{pic_of(img, EMO.get(cat, "✨"))}<span><b>{e(title)}</b><small>{e(sub)}</small>{acc}</span></a>'
 
 
@@ -789,7 +803,7 @@ def place_card(x: dict) -> str:
         used.add(img)
     pic = f'<img src="img/{img}" alt="" loading="lazy">' if img else f'<span class="noimg">{EMO.get(cat, "📍")}</span>'
     sub = " · ".join(v for v in (x.get("area"), x.get("price_text") or ("Free" if x.get("is_free") else "")) if v)
-    href = f"e/place-{x['id']}.html" if f"place-{x['id']}.html" in keep else (x.get("official_url") or "#")
+    href = f"e/place-{x['id']}.html" if f"place-{x['id']}.html" in keep else (aff(x.get("official_url") or "") or "#")
     return (f'<a class="ev" data-k="{e(cat)}" {style_vars(cat)} href="{e(href)}">{pic}<span><span class="pills"><span class="pill">{e(theme(cat)["label"])}</span></span>'
             f'<b>{e(x["name"])}</b><small>{e(sub)}</small></span></a>')
 

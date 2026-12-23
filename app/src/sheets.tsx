@@ -1,3 +1,4 @@
+import { affiliateUrl } from './affiliate';
 import { Ionicons } from '@expo/vector-icons';
 import * as Calendar from 'expo-calendar/legacy';
 import React, { useEffect, useRef, useState } from 'react';
@@ -202,7 +203,7 @@ export function CalendarSheet(props: { visible: boolean; onClose: () => void; se
 // ---------- Szczegóły ----------
 
 function open(url: string) {
-  Linking.openURL(url).catch(() => undefined);
+  Linking.openURL(affiliateUrl(url)).catch(() => undefined);
 }
 
 // Przypomnienie na dzień, który użytkownik wybrał w kalendarzu „Pick a date” (zgłoszenie testerki 27.11.2026:
