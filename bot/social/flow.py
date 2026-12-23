@@ -253,6 +253,11 @@ def token_days():
 
 def meta_check():
     print("token ważny jeszcze dni:", token_days())
+    try:
+        dd = gget("debug_token", input_token=os.environ["META_TOKEN"].strip()).get("data", {})
+        print("token:", {k: dd.get(k) for k in ("type", "is_valid", "expires_at", "data_access_expires_at", "issued_at")}, "teraz:", int(time.time()))
+    except Exception as e:
+        print("token: debug błąd", e)
     try: print("aplikacja:", gget("app", fields="id,name,link"))
     except Exception as e: print("aplikacja: błąd", e)
     try: print("użytkownik:", gget("me", fields="id,name"))
