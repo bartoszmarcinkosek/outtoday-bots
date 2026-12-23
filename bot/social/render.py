@@ -258,6 +258,8 @@ def reel(intro, items, path, cover_path):
         ls, fs = fit_lines(od, t, RW - 260, 86, 60, 3); lh = int(fs * 1.17)
         nl = sum(1 for tt in (wn, wh, pr) if tt)
         yy = 1400 - (100 + len(ls) * lh + 20 + nl * 56)   # cały tekst kończy się na 1400 px (nad podpisem TikToka/IG)
+        bh = 100 + len(ls) * lh + 20 + nl * 56   # półprzezroczyste tło pod tekstem – czytelne na jasnym zdjęciu
+        od.rounded_rectangle([50, yy - 30, RW - 130, yy + bh + 20], 36, fill=NAVY + (175,))
         fch = sans(34, "SemiBold"); tw = od.textlength(cat, font=fch); cc = PAL[CYCLE[n % 5]]
         od.rounded_rectangle([80, yy, 80 + tw + 48, yy + 62], 31, fill=light(cc, .8)); od.text((104, yy + 9), cat, font=fch, fill=NAVY); yy += 100
         for ln in ls: od.text((80, yy), ln, font=serif(fs), fill=CREAM); yy += lh
@@ -265,6 +267,7 @@ def reel(intro, items, path, cover_path):
         for tt in (wn, wh, pr):
             if tt: od.text((80, yy), tt[:42], font=sans(40, "Regular"), fill=(210, 216, 232)); yy += 56
         idx = f"{n + 1} / {len(items)}"
+        iw = od.textlength(idx, font=sans(32, "SemiBold")); od.rounded_rectangle([176, 266, 200 + iw, 320], 27, fill=NAVY + (190,))
         od.text((188, 276), idx, font=sans(32, "SemiBold"), fill=CREAM)
         logo(o, 80, 250, 84)
         oa = np.array(o); a = oa[..., 3:].astype(np.float32) / 255; oc = cv2.cvtColor(oa[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32)
