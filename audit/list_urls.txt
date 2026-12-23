@@ -1,0 +1,6 @@
+fever-dxb | feverup\.com/m/\d+ | https://feverup.com/en/dubai/things-to-do?page={p} | 12
+fever-auh | feverup\.com/m/\d+ | https://feverup.com/en/abu-dhabi/things-to-do?page={p} | 8
+fever-rak | feverup\.com/m/\d+ | https://feverup.com/en/ras-al-khaimah/things-to-do?page={p} | 3
+tiqets-dxb | tiqets\.com/en/.*-(p|e|l)\d+/? | https://www.tiqets.com/en/dubai-attractions-c60005/?page={p} | 12
+tiqets-auh | tiqets\.com/en/.*-(p|e|l)\d+/? | https://www.tiqets.com/en/abu-dhabi-attractions-c60013/?page={p} | 6
+aa | arabian-adventures\.com/ae/english/ | https://www.arabian-adventures.com/ae/english/?x={p} | 1
