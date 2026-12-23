@@ -363,7 +363,7 @@ def handle(st):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -374,6 +374,14 @@ if __name__ == "__main__":
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
         if not kind: print(f"{today}: nie ma posta."); sys.exit(0)
         build(kind, today)
+    elif a.mode == "music-check":   # tylko odczyt: co zwraca biblioteka muzyki Instagrama
+        ig = ids()[0]
+        for q in ("christmas", "upbeat", "chill", "happy", "party"):
+            try:
+                j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
+                print(q, "->", [f"{a.get('title')} – {a.get('display_artist')}" for a in (j.get("audio") or [])[:5]])
+            except Exception as e:
+                print(q, "BŁĄD", str(e)[:300])
     elif a.mode == "rephoto":
         rephoto(P.d(a.date))
     elif a.mode == "replace":
