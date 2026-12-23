@@ -27,7 +27,7 @@ the card's doors time when the source has doors and a later start; times that fi
 a start date in the past for a series that still runs; a package shorter than the time window; "NYE 2027" for 31 December 2026; vendor fees; an early-bird price that has ended when the card gives the normal price;
 is_free false with "Free to join on Meetup…"; official company hotlines' hours; a missing year; Al Qana = Abu Dhabi; Al Mamzer Beach Park = Dubai; Khor Fakkan, Kalba, Dibba Al Hisn = Sharjah; Al Ain is its own city;
 Al Dhafra, Liwa and Sir Bani Yas = Abu Dhabi. days_of_week: 0 = Sunday … 6 = Saturday."""
-USD = """CURRENCY: many hotel sites show "from" amounts in USD (or behind a currency selector). If the card says AED but the amount on the source is in another currency, that IS a problem. Never convert currencies; take the AED amount written in the text, or say there is none."""
+USD = """CURRENCY: many hotel sites show "from" amounts in USD (or behind a currency selector). If the card says AED but the amount on the source is in another currency, that IS a problem. BUT ticket shops (e.g. Platinumlist) show visitors USD while the real price is in AED: 1 USD = 3.6725 AED. If the card's AED amount equals the source's USD amount × 3.6725 within 4%, the card is RIGHT (not a problem). It is WRONG only when the card's AED number is the same number as the USD one, or matches neither. If you must correct a price and no AED amount is written, set price_text to null; never write a converted amount."""
 
 R1 = f"""You compare one card of OutToday (an app with events, deals and places in the UAE) with its official source: a web page, or an Instagram post (caption and images). Today is {TODAY}.
 Check every filled field against the source: title, dates, weekdays, start and end time, venue, city, price, free or paid, whether it still runs, whether it is over / cancelled / postponed / sold out / permanently closed, and whether the description says anything the source contradicts.
@@ -95,12 +95,7 @@ def load(t):
     q = {"select": COLS[t], "status": "eq.approved", "order": "id"}
     if t == "events":
         q["or"] = f"(end_date.gte.{TODAY},and(end_date.is.null,start_date.gte.{TODAY}))"
-    out = []
-    for off in range(0, 6000, 1000):
-        rows = db.get(t, {**q, "limit": "1000", "offset": str(off)})
-        out += rows
-        if len(rows) < 1000:
-            break
+    out = db.get(t, {**q, "limit": "6000"})  # DB.get sam stronicuje
     return [{**x, "_t": t} for x in out]
 
 
@@ -117,8 +112,10 @@ def judge(x, src):
     try:
         a = ask(HAIKU, R1, mk(24000), 1500)
         out["h"] = a
-        if a.get("match") == "other" or a.get("problems") or a.get("missing"):
-            out["s"] = ask(SONNET, R2, mk(11000, f"JUNIOR CHECKER SAID: {json.dumps(a, ensure_ascii=False)[:1500]}\n"), 1200)
+        miss = [m for m in a.get("missing") or [] if x["_t"] != "places" and m.get("field") in ("start_time", "price_text", "days_of_week") and not slim(x).get(m["field"])]
+        a["missing"] = miss
+        if a.get("match") == "other" or a.get("problems") or miss:
+            out["s"] = ask(SONNET, R2, mk(9000, f"JUNIOR CHECKER SAID: {json.dumps(a, ensure_ascii=False)[:1500]}\n"), 1200)
     except Exception as e:  # noqa: BLE001
         out["err"] = f"{type(e).__name__}: {str(e)[:120]}"
     return out
@@ -153,7 +150,7 @@ def www(t):
             ld = " ".join(re.findall(r'(?is)<script[^>]+ld\+json[^>]*>(.*?)</script>', r.text))[:3000]
             s = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", r.text)
             s = re.sub(r"\s+", " ", re.sub(r"(?s)<[^>]+>", " ", s))
-            s = R.Browser.CCY_LIST.sub("[currency selector - amount NOT in AED]", s)
+            s = R.Browser.CCY_LIST.sub("[currency selector: the next amount may be AED or USD]", s)
             return u, r.status_code, (s + (f" [structured data] {ld}" if ld else "")) if r.status_code == 200 else ""
         except Exception:  # noqa: BLE001
             return u, 0, ""

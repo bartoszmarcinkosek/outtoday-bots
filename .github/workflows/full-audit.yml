@@ -24,7 +24,7 @@ jobs:
         env:
           PART: ${{ matrix.part }}
           LIMIT: ${{ inputs.limit }}
-          MAX_USD: ${{ matrix.part == 'events' && '3' || matrix.part == 'cards' && '2.5' || matrix.part == 'places' && '1.5' || '2' }}
+          MAX_USD: ${{ matrix.part == 'events' && '3.5' || matrix.part == 'cards' && '2.5' || matrix.part == 'places' && '2.5' || '2.2' }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
