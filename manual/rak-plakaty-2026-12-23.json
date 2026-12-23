@@ -1,0 +1,93 @@
+{
+ "note": "23.12.2026: plakaty z RAK przesłane przez Bartosza – 2 brakujące wydarzenia i uzupełnienia wg oficjalnych plakatów.",
+ "events": [
+  {
+   "title": "The Great New Year's Eve Soirée 2027",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "end_time": "03:00",
+   "venue": "Rib & Herb Restobar, Mina Al Arab (Building 10)",
+   "city": "Ras Al Khaimah",
+   "price_text": "AED 250 with soft drinks; AED 350 with house beverages; children 5–12 AED 150; under 5 free",
+   "price_min_aed": 250,
+   "kid_friendly": true,
+   "registration_required": true,
+   "description": "New Year's Eve dinner with a live barbecue buffet, live music and a DJ. Packages run from 8 PM to midnight, followed by an indoor after-party until 3 AM.",
+   "status": "approved",
+   "source_name": "Rib & Herb Restobar (official poster)"
+  },
+  {
+   "title": "The Wonder Workshop: Live Magic Show",
+   "category": "community",
+   "start_date": "2026-12-28",
+   "start_time": "17:00",
+   "venue": "RAK Nature's Treasures",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "description": "Live magic show followed by a workshop at RAK Nature's Treasures, a farm and natural history museum with animals, gems and fossils.",
+   "status": "approved",
+   "source_name": "RAK Nature's Treasures (official poster)",
+   "official_url": "https://visitrasalkhaimah.com/discover/attractions/rak-natures-treasures/"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2c353e91-b0f1-4cae-b290-5f257497e754",
+   "set": {
+    "venue": "The Dunes, Ras Al Khaimah",
+    "price_text": "1-day pass AED 275; 2-day pass AED 375",
+    "description": "Two-day boutique festival in the desert with DJs, organised by Groove On The Grass. Passes include shared showers and space for your own tent; tents, domes and tree houses can also be booked."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9a46996c-365a-4c4b-88bf-f8436d04c499",
+   "set": {
+    "venue": "Church Area, Al Jazirah Al Hamra",
+    "kid_friendly": true,
+    "description": "Christmas Eve carnival for families with face painting, cookie decorating, ornament making, food trucks and festive music. The tree is lit at 6 PM, and children can meet Santa and his elves in five sessions between 5:15 and 11 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "50e27972-970f-484a-b365-2f113e514ed1",
+   "set": {
+    "description": "Eight days of camel racing and camel beauty contests at the Al Sawan track, with 198 races, milking contests and heritage races. On Friday 25 December, from 2 PM, riders from different countries race the camels themselves."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4192b596-ca6f-43af-91a4-4588b7cd90c4",
+   "set": {
+    "price_text": "Non-alcoholic package AED 79; regular AED 129; premium AED 179",
+    "price_min_aed": 79
+   }
+  },
+  {
+   "table": "events",
+   "id": "0b4959e9-884b-41e5-aee7-59a18f3373a6",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cad3aed3-e3c6-44b0-9e7c-b1059c639252",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4ba8e519-65fa-458b-b142-5f1200df2d52",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "23:00"
+   }
+  }
+ ]
+}
