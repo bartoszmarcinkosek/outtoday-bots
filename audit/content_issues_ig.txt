@@ -371,3 +371,4 @@
 2026-12-20 | event | 91d91833-dd20-4695-9116-be8985890187 | A Board Game Adventure Winter Camp | src:date | post @louvreabudhabi podaje datę 2026-12-21, karta 2026-12-14 [https://www.instagram.com/reel/DhH48MuqQ69/] | fixed
 2026-12-21 | event | b34c51a5-7a13-430e-9742-1655ff835ebb | Nitro Circus | src:date | post @liwafest podaje datę 2026-12-26, karta 2026-12-19 [https://www.instagram.com/reel/DhMA3PJTrDc/] | false
 2026-12-22 | event | 303a7418-8ea3-47bf-af64-ee4ff14d0ee8 | Sur La Croisette: New Year's Eve with Roger Sanchez at Bâoli | src:time | post @baoli.dubai podaje godzinę 22:00, karta 20:00 [https://www.instagram.com/reel/DhM-Cf5gk_j/] | false
+2026-12-23 | event | 9edc8a49-de3e-4851-8157-8c407c1f1474 | New Year's Eve Yacht Dinner Cruise with Midnight Countdown in Dubai Marina | src:time | post @prime52dxb podaje godzinę 20:00, karta 21:45 [https://www.instagram.com/p/DhN7XIml06j/] | open
