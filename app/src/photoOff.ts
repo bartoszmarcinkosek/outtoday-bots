@@ -423,4 +423,10 @@ export const PHOTO_OFF = new Set<string>([
   'a524ca3b-0f5e-4430-8692-ba4fd603b7da', // SB17 Opening Week Programme – otwarcie biennale sztuki, a dostawało arabski festiwal z fajerwerkami (tester A 24.12)
   '7f78bf28-9f09-42d6-9888-2a3d18a23287', // Ladies' Day at The Rage Oasis (Liwa, z Awqaf) – a dostawał kobietę z koktajlem przy barze (tester A 24.12)
   '14668f0a-ed52-422c-a9fe-8f77777c9afe', // Spritz@The Ritz After Brunch (Sorso) – koktajle i DJ, a dostawało bufet z owocami morza (tester B 24.12)
+  '2c862b2b-28e6-43cc-8aa0-782d1bfabeda', // Amer M Live Music Evening – AI 2026-12-23: Bright daytime outdoor terrace, but the event is an 8pm indoor immersive hall show (było lm_madinat-32)
+  '7c46bdd1-c31e-4e31-8a2c-1871041f03c1', // Irenee in the Booth – AI 2026-12-23: Event starts at 14:00 in the afternoon, but the photo is clearly a night scene. (było dj-2)
+  '8c737d71-fdfc-4206-98e1-af90dce853dc', // St. Stephen's Day Sporting Line-up – AI 2026-12-23: Card is a 16:00 pub screening of live matches, not an outdoor night football game. (było sport-51)
+  '94bb9760-f0b9-4f29-82b7-7a104197bcb7', // Arkadyan in the Booth – AI 2026-12-23: The event starts at 14:00, an afternoon item, but the photo is clearly a night scene. (było dj-1)
+  'c28a84cc-d328-481f-8612-c27282899900', // Samm & Ajna in the Booth – AI 2026-12-23: Night club lighting clashes with an afternoon 14:00 DJ set (było dj-41)
+  'f4f25b31-3282-412f-952c-c9b707afc898', // Christmas Day Brunch at Majdolin – AI 2026-12-23: Champagne is shown on a card in Sharjah, where alcohol is not allowed. (było xmas-51)
 ]);

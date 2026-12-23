@@ -493,3 +493,9 @@
 2026-12-23 | place | 4b0c69d2-2b7e-47eb-affd-621b2dc9434f | Bungee at Yas Bay | got lm_yas-3 | AI WEAK: Fits Yas Bay's setting, but shows a golf course rather than anything about bungee jumping.
 2026-12-23 | place | 6165dfd1-2db2-4166-b984-41df957d1bf1 | Corniche promenade and parks | got lm_corniche-31 | AI WEAK: Shows a beach, not the Corniche promenade or parks; foreground is mostly bare sand.
 2026-12-23 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | got lm_al_majaz-1 | AI WEAK: Shows city towers at night, not the waterfront or boats
+2026-12-23 | event | 2c862b2b-28e6-43cc-8aa0-782d1bfabeda | Amer M Live Music Evening | got lm_madinat-32 | AI: Bright daytime outdoor terrace, but the event is an 8pm indoor immersive hall show
+2026-12-23 | event | 7c46bdd1-c31e-4e31-8a2c-1871041f03c1 | Irenee in the Booth | got dj-2 | AI: Event starts at 14:00 in the afternoon, but the photo is clearly a night scene.
+2026-12-23 | event | 8c737d71-fdfc-4206-98e1-af90dce853dc | St. Stephen's Day Sporting Line-up | got sport-51 | AI: Card is a 16:00 pub screening of live matches, not an outdoor night football game.
+2026-12-23 | event | 94bb9760-f0b9-4f29-82b7-7a104197bcb7 | Arkadyan in the Booth | got dj-1 | AI: The event starts at 14:00, an afternoon item, but the photo is clearly a night scene.
+2026-12-23 | event | c28a84cc-d328-481f-8612-c27282899900 | Samm & Ajna in the Booth | got dj-41 | AI: Night club lighting clashes with an afternoon 14:00 DJ set
+2026-12-23 | event | f4f25b31-3282-412f-952c-c9b707afc898 | Christmas Day Brunch at Majdolin | got xmas-51 | AI: Champagne is shown on a card in Sharjah, where alcohol is not allowed.
