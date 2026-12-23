@@ -439,7 +439,7 @@ if __name__ == "__main__":
     elif a.mode == "status":   # tylko odczyt
         for i in active_ids():
             x = get_state(i) or {}
-            print("STAN", i, x.get("date"), hour_of(x) if x else "", x.get("status"), "v", x.get("version"), x.get("format") or x.get("cover"), x.get("decided_by") or "")
+            print("STAN", i, x.get("date"), hour_of(x) if x else "", x.get("status"), "v", x.get("version"), x.get("format") or x.get("cover"), x.get("decided_by") or "", "REEL", (x.get("urls") or {}).get("reel"), "TIKTOK", ((x.get("captions") or {}).get("tiktok") or "").replace("\n", " ")[:300])
     elif a.mode == "setformat":   # SOCIAL_FORMATS="pid=reel,pid=carousel" – tylko zmiana formatu w stanie, bez przebudowy i maili
         for kv in os.environ.get("SOCIAL_FORMATS", "").split(","):
             if "=" not in kv: continue
