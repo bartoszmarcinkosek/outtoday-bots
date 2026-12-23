@@ -342,7 +342,15 @@ def cover_photo(items, pool, hi, do_verify, do_sr):
         (sr.upscale if do_sr else shutil.copy)(c["photo"], dst)
         if not do_sr or sr.sharpness(dst) >= float(os.environ.get("MIN_SHARP", "25")):
             print("  okładka:", c["title"][:50]); COVER_SRC[:] = [c["photo"]]; return dst
-    return items[0]["hi"]
+    # brak innej pozycji – wolne zdjęcie z tej samej puli tematycznej (nigdy to samo co w poście)
+    qs = [q for x in items for q in photo_group(x["photo"])]
+    if R.FESTIVE: qs = sorted(set(qs) | set(photo_group(os.path.join(PHOTOS, "xmas-1.jpg"))) | set(photo_group(os.path.join(PHOTOS, "santa-1.jpg"))), key=lambda q: ("xmas" not in q and "santa" not in q, q))
+    for q in qs:
+        if q in used or (do_verify and not photo_ok(q)[0]): continue
+        dst = os.path.join(hi, "cover_" + os.path.basename(q))
+        (sr.upscale if do_sr else shutil.copy)(q, dst)
+        print("  okładka (z puli):", os.path.basename(q)); COVER_SRC[:] = [q]; return dst
+    raise SystemExit("Brak wolnego zdjęcia na okładkę – post nie wychodzi (zasada: bez powtórek).")
 
 
 def color_start(state):
