@@ -37,8 +37,13 @@ for e in uae:
     elif e.get("is_attraction"): g = "8 atrakcja nie dodana"
     elif single: g = "9 wydarzenie nie dodane"
     else: g = "A oferta ciagla nie dodana"
+    m = ""
+    if g[0] in "23":
+        c = [r for r in ok if (r["t"] == "events") == (g[0] == "2") and (R.titles_match(r["nm"], n) or (g[0] == "3" and len(W(r["nm"])) >= 2 and W(r["nm"]) <= W(n + " " + v)))]
+        has = any("platinumlist" in (r.get(u) or "") for r in c for u in ("url", "official_url"))
+        m = "|" + ("PL" if has else "BEZ_PL") + "|" + " // ".join(r["t"][0] + ":" + r["id"][:8] + ":" + r["nm"][:40] for r in c[:3])
     cnt[g] += 1
-    if g[0] in "3456789A": out.append(f"PX|{g}|{n[:80]}|{ty[:60]}|{d(st)}..{d(en)}|{P.price_of(e)[0]}|{P.city_of(e)}|{e.get('url')}")
+    if g[0] in "23456789A": out.append(f"PX|{g}|{n[:80]}|{ty[:60]}|{d(st)}..{d(en)}|{P.price_of(e)[0]}|{P.city_of(e)}|{e.get('url')}{m}")
 print("PG|razem", len(uae), "atrakcje", sum(bool(e.get("is_attraction")) for e in uae))
 for k, c in sorted(cnt.items()): print(f"PG|{k}|{c}")
 for x in sorted(out): print(x)
