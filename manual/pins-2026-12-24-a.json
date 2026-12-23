@@ -1,0 +1,69 @@
+{
+ "note": "Kontrola 03:07 (24.12.2026), część F1: pinezki z OpenStreetMap (obiekt o tej samej nazwie) albo z innych kart tego samego miejsca; The Rage Oasis – błędna pinezka usunięta.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "06216f4b-ca85-4ae9-a680-b2f0f80aba41",
+   "set": {
+    "lat": 24.4646,
+    "lng": 54.32898
+   }
+  },
+  {
+   "table": "events",
+   "id": "42e7c370-0c7c-4f0f-b422-3777490ad656",
+   "set": {
+    "lat": 25.21948,
+    "lng": 55.28398
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7f78bf28-9f09-42d6-9888-2a3d18a23287",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "0a09cde8-e451-4867-847e-44820ca8f07e",
+   "set": {
+    "lat": 25.17511,
+    "lng": 55.25593
+   }
+  },
+  {
+   "table": "events",
+   "id": "72095547-fac4-4278-84cf-a4f9b347a872",
+   "set": {
+    "lat": 25.08771,
+    "lng": 55.15763
+   }
+  },
+  {
+   "table": "events",
+   "id": "7836ec71-dafe-4536-a5f6-747f5da9cc00",
+   "set": {
+    "lat": 25.08771,
+    "lng": 55.15763
+   }
+  },
+  {
+   "table": "events",
+   "id": "cad4be52-ee4e-4732-97f9-2c44e9fbf375",
+   "set": {
+    "lat": 25.23103,
+    "lng": 55.31841
+   }
+  },
+  {
+   "table": "places",
+   "id": "b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d",
+   "set": {
+    "lat": 24.61633,
+    "lng": 54.73146
+   }
+  }
+ ]
+}

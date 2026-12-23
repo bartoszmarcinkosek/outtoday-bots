@@ -630,3 +630,44 @@
 2026-12-23 | eaffa045-aa89-4a5e-929b-da6dfb83ad5a | desc set (opis już pełny)
 2026-12-23 | fbe79022-ecd9-433b-9deb-c1afe5e217eb | desc none (karta zdjęta)
 2026-12-23 | 940c6b4e-a7e1-4909-8475-b5c22a590227 | desc set (opis już pełny)
+2026-12-24 | 06216f4b-ca85-4ae9-a680-b2f0f80aba41 | pin set (poprawiona: Nation Towers, Corniche)
+2026-12-24 | 42e7c370-0c7c-4f0f-b422-3777490ad656 | pin set (poprawiona: 25hours One Central)
+2026-12-24 | 2108cecb-04f2-4d15-a248-f9b72a766e17 | pin none (pinezka dobra – Soluna jest na Palmie)
+2026-12-24 | fe9c6d87-34c5-49ee-a999-125d817d96e6 | pin none (pinezka dobra – Soluna jest na Palmie)
+2026-12-24 | 7f78bf28-9f09-42d6-9888-2a3d18a23287 | pin removed
+2026-12-24 | 0a09cde8-e451-4867-847e-44820ca8f07e | pin set
+2026-12-24 | 72095547-fac4-4278-84cf-a4f9b347a872 | pin set
+2026-12-24 | 7836ec71-dafe-4536-a5f6-747f5da9cc00 | pin set
+2026-12-24 | cad4be52-ee4e-4732-97f9-2c44e9fbf375 | pin set
+2026-12-24 | b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d | pin set
+2026-12-24 | 06736ae9-6300-4c58-b5f7-a5e328b03535 | pin none
+2026-12-24 | 0ed2d668-f954-47f2-962e-c0c285becb35 | pin none
+2026-12-24 | 15aa4902-9279-441c-8bd8-4ef50bae8815 | pin none
+2026-12-24 | 1fb8264f-4b5b-40bc-ba3b-643c042f2b8b | pin none
+2026-12-24 | 3d6d4acd-e0c5-4d4d-a8db-88d6784f0d86 | pin none
+2026-12-24 | 46548ff3-b555-4024-9ba6-38ce2992eb6f | pin none
+2026-12-24 | 4fbaaaf7-d901-40a6-9b80-192a3945898f | pin none
+2026-12-24 | 5531caed-f34a-4693-a9d3-f18843fca8ce | pin none
+2026-12-24 | 5542d4ec-0180-426c-977a-8ea07b72c6ad | pin none
+2026-12-24 | 599b708b-da52-42d2-bfb9-76bb005a54ed | pin none
+2026-12-24 | 59c5656d-5760-4839-9b79-baf7de066dae | pin none
+2026-12-24 | 658e5d73-36cb-472a-bd45-21c95abb58f4 | pin none
+2026-12-24 | 707c7eb9-48c9-4667-8c37-a9ca0828031b | pin none
+2026-12-24 | 8306456c-8bdc-4553-ae30-1615714f7c6c | pin none
+2026-12-24 | 88ecb3c1-633c-465c-af1d-b381622b9faa | pin none
+2026-12-24 | 8fc49f4c-b5f2-4dfe-b3ae-ac1ca6525c95 | pin none
+2026-12-24 | 9b156a1c-3755-49b6-8582-6025dd0df603 | pin none
+2026-12-24 | a11b90b5-aeec-47b5-b49a-dfda0bda22bb | pin none
+2026-12-24 | a6b8f714-2308-49bd-b1ca-5d1dc9766d15 | pin none
+2026-12-24 | d323c719-f6a0-4f5f-aee0-ad649af5cbcb | pin none
+2026-12-24 | e5d8bceb-87b4-4c45-8628-9c0c4b38e50c | pin none
+2026-12-24 | f0a53356-8ca5-4d17-8fff-0d08776677db | pin none
+2026-12-24 | 9b8ac2a9-4be8-4bb8-9630-33e113c3f8ec | pin none
+2026-12-24 | afef8904-9a5e-4230-8fba-d0cdcfcd6082 | pin none
+2026-12-24 | 2562196b-f648-40cb-84dd-930545097065 | pin none
+2026-12-24 | 258e8d91-7aee-464a-93ff-d755987db7fd | pin none
+2026-12-24 | 3e44b4fe-63db-4adc-bbeb-3152ef34c4f9 | pin none
+2026-12-24 | 635ec3c5-cb6e-4e2f-8713-8caebc18ffc9 | pin none
+2026-12-24 | 940c6b4e-a7e1-4909-8475-b5c22a590227 | pin none
+2026-12-24 | a1c997c0-7880-42a1-b3e1-0cb96c753106 | pin none
+2026-12-24 | 5c9939b9-a595-491e-892f-948f7a1165ed | desc none (opis już pełny)

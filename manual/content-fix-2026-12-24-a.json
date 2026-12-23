@@ -1,0 +1,325 @@
+{
+ "note": "Kontrola 03:07 (24.12.2026): poprawki po sprawdzeniu na stronach organizatorów, lokali i sprzedawców biletów. Zdjęte: duplikaty, wyprzedane, wystawa poza ZEA, program z ubiegłego roku, pakiet pobytu po terminie.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c3f73395-a367-4f76-8beb-0ae5957fcbd0",
+   "set": {
+    "price_text": "Free entry",
+    "is_free": true,
+    "end_time": "02:00",
+    "description": "A New Year Latin party with the Salsa Vibez Abu Dhabi group at Up & Below, Courtyard by Marriott WTC, opening with a free salsa class for beginners."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "71379c75-6733-4b18-887b-2d33435b9c8b",
+   "set": {
+    "start_time": "18:00",
+    "price_text": "AED 330 per couple"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2a9ff285-b871-43a9-95c5-ed9e3309b96e",
+   "set": {
+    "days_of_week": [
+     5,
+     6
+    ],
+    "details": "Beachside BBQ nights at Breakers with live entertainment every Friday and Saturday. In-house guests get exclusive rates. Reservations +971 50 463 7216 or fb.cove@rotana.com."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2f786510-d552-45b6-bf93-38a2b3d30cf2",
+   "set": {
+    "price_text": "50% off selected house beverages"
+   }
+  },
+  {
+   "table": "events",
+   "id": "22a08180-ba05-4d28-ad1f-afdbb0ea70e3",
+   "set": {
+    "description": "Art exhibitions and installations across Al Jazeera Al Hamra Heritage Village, with workshops, tours, performances and family-friendly creative activities. The festival opens on the evening of 22 January at 9pm; after that it runs daily from 10am to 10pm."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb12c60a-1ed9-4b1d-8315-b3afc3bedf95",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c4990c4-3c95-4a55-8403-b6103ba46045",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "14170977-e53b-478f-b9e9-9bb1fb399cd4",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "956b952f-6509-44ca-ab4b-cfd4e04184fb",
+   "set": {
+    "price_text": "Lunch AED 113 per person · dinner AED 163 per person"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c92d62a-60fa-44d2-a8de-707809669d89",
+   "set": {
+    "price_text": "Lunch AED 113 per person · dinner AED 163 per person"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45f0c797-54f5-4460-bdd3-9a8c3d8b8b04",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "02:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7383f66e-1b13-496f-9ad0-f546a9208dfc",
+   "set": {
+    "start_time": "09:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8306456c-8bdc-4553-ae30-1615714f7c6c",
+   "set": {
+    "price_text": "From AED 249",
+    "description": "A mat Pilates class at golden hour with horses grazing nearby at Crystalline Equine. The session is ground-based with no riding, and includes tea and coffee plus mats and equipment. Groups are limited to 15 guests."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f5f369db-c87a-49a7-995a-75e7fbc56915",
+   "set": {
+    "price_text": "Buffet + non-alcoholic beverages AED 390 · buffet + house beverages AED 490"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce79fd6b-7668-4bcf-ab83-3b43585776b0",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Junior Climbers"
+  },
+  {
+   "table": "events",
+   "id": "47f90db9-5be0-445b-b283-d642e1bec42b",
+   "set": {
+    "price_text": "From AED 20 · student pass AED 15"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6595f378-3353-4753-96b7-3f26ae69706a",
+   "set": {
+    "price_text": "AED 575 house package · AED 425 soft package · children 6–11 half price · 5 and under free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7eb6b0c1-ae78-4d48-8b00-1f41b21d331e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Molawa"
+  },
+  {
+   "table": "events",
+   "id": "fb564ded-b0a7-4fb4-a7a0-6fbac638451f",
+   "set": {
+    "venue": "Mother of the Nation Festival, Abu Dhabi Corniche"
+   },
+   "expect": "Local Flavours"
+  },
+  {
+   "table": "events",
+   "id": "9a32b579-f94f-48e8-bd9e-91df955461de",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "Big Easy: premium AED 995 / soft AED 535 · 261 Restaurant, Terrace & Lawn: premium AED 895 / soft AED 525 · children 5–12 AED 225"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46c7a6e8-86d3-49e2-9d7c-fdbd62326e49",
+   "set": {
+    "start_time": "21:00",
+    "end_time": "23:59"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8f7789f8-27bb-4d7c-b983-e75cc6036a12",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7d975711-093c-4e45-984f-243fa52f7139",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "96e65fb1-6ec8-406e-870a-0d68bd842f72",
+   "set": {
+    "title": "New Year's Eve Gala Dinner at Ajman Saray",
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "price_text": "AED 850 per adult incl. selected premium beverages · children 6–12 half price",
+    "description": "A poolside New Year's Eve gala dinner at Ajman Saray with a four-course set menu, a live DJ and a fireworks display at midnight."
+   },
+   "expect": "Ajman Saray NYE"
+  },
+  {
+   "table": "events",
+   "id": "ece27532-2d6c-4aa5-ae0c-857fe4f20ca5",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Family Affair at Surf Club"
+  },
+  {
+   "table": "events",
+   "id": "e2ded422-1635-4191-a08b-7a65ad50f258",
+   "set": {
+    "description": "Surf Club Dubai's weekly Friday night of R&B, hip-hop and Afrobeats on West Beach, Palm Jumeirah. On Christmas night Levier, Colione, Shortman, Shef Codes and Crown Prince are on the decks."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d8d22006-29a4-4d78-8623-eb6d5da9a984",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Ya Habibi La Taqul"
+  },
+  {
+   "table": "events",
+   "id": "255bceb5-926d-4711-8831-ed56a2bf8fdb",
+   "set": {
+    "description": "An Arabic social comedy play about relationships and everyday life, where romantic mix-ups and hidden secrets spiral into misunderstandings. With Abdulaziz Al-Musallam, Tariq Al-Ali, Mohammed Al-Hamli, Abdullah Al-Khudr and Abdulmohsen Al-Omar. There are two performances on the day, in the afternoon and in the evening."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9edc8a49-de3e-4851-8157-8c407c1f1474",
+   "set": {
+    "description": "A three-hour New Year's Eve dinner cruise by yacht around Dubai Marina, with the midnight countdown and fireworks seen from the water. Boarding opens 45 minutes before departure."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "28e118c4-3f6a-496d-a476-23413d6b9a4c",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Two-Hour Island Drinks"
+  },
+  {
+   "table": "events",
+   "id": "1ff52c90-ee9d-4ba2-947a-b6b52fb336f8",
+   "set": {
+    "description": "Secret Parties' Boxing Day night out at Gallery 7/40, a party with a Mamma Mia theme that follows the venue's Big Fat Greek brunch."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c181726c-11ee-4207-bad3-e8dbd5233273",
+   "set": {
+    "venue": "Hazza Bin Zayed Stadium",
+    "description": "A 21.1 km half marathon through Al Ain, based at Hazza Bin Zayed Stadium and part of the ADNOC Abu Dhabi Marathon series. Shorter distances down to 2.5 km are on offer as well."
+   },
+   "expect": "ADNOC Al Ain Half Marathon"
+  },
+  {
+   "table": "deals",
+   "id": "8ad7a31a-dc4e-44fe-a72f-c716f6bfd2d5",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Staycation at Hampton"
+  },
+  {
+   "table": "events",
+   "id": "1d343531-dc9f-434b-899f-fa659284a159",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Eve Dinner at T"
+  },
+  {
+   "table": "events",
+   "id": "e31d3c8d-a061-425f-b77a-b747c47073bf",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Eve Dinner at NUM"
+  },
+  {
+   "table": "events",
+   "id": "cd1947d9-9feb-4d0b-b36a-d525df322ae5",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Le Reveillon"
+  },
+  {
+   "table": "events",
+   "id": "a11b90b5-aeec-47b5-b49a-dfda0bda22bb",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Unicorn Yoga Flow"
+  },
+  {
+   "table": "events",
+   "id": "525cf1b2-a0cf-4ef9-ac4b-24312bb135f8",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Tribute to Michael Jackson"
+  },
+  {
+   "table": "deals",
+   "id": "7f78bf28-9f09-42d6-9888-2a3d18a23287",
+   "set": {
+    "valid_until": "2026-12-28",
+    "details": "A ladies' day at The Rage Oasis, the winter pop-up under the Liwa sign, held with Awqaf Abu Dhabi on Monday 28 December."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c9939b9-a595-491e-892f-948f7a1165ed",
+   "set": {
+    "venue": "Near The Meydan Hotel, Nad Al Sheba"
+   },
+   "expect": "SKECHERS Performance Run 2"
+  }
+ ]
+}
