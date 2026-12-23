@@ -1,0 +1,3276 @@
+{
+ "note": "23.12.2026: pełny przegląd jakości (karta kontra oficjalna strona, sprawdzone dwa razy) – część 1.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "00915a4e-a43c-460b-93c5-7e0c0fdbb6e1",
+   "expect": "The Master and Margarita Book Discussion",
+   "set": {
+    "city": "Dubai",
+    "venue": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "00f836b9-3e85-4e55-98e0-097a56932163",
+   "expect": "Biswa Kalyan Rath Live in Dubai 2027",
+   "set": {
+    "description": "Watch comedian Biswa Kalyan Rath, known for his Pretentious Movie Reviews, perform a new stand-up show, mainly in Hindi with some English. The show is for ages 14 and up."
+   }
+  },
+  {
+   "table": "events",
+   "id": "020d72fe-52c2-437d-8bb7-5b433b48d8fb",
+   "expect": "Bohemia Presents: Carlo the Lo, Iamduval",
+   "set": {
+    "title": "Bohemia Presents: Carlo the Lo, Duvall & Hodges",
+    "description": "Carlo the Lo, Duvall and Hodges play house music at Bohemia Beach Club on Palm Jumeirah, with open-air dancing and views of the Arabian Gulf."
+   }
+  },
+  {
+   "table": "events",
+   "id": "048a5727-3f19-4873-acc3-0cc7f5eea644",
+   "expect": "Winter Camp at the Art Studio",
+   "set": {
+    "start_time": "10:00",
+    "end_time": "15:00",
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "description": "Winter art camp for children aged 6–14 at the Manarat Al Saadiyat Art Studio with painting, drawing, sculpture and mixed media."
+   }
+  },
+  {
+   "table": "events",
+   "id": "04cd2ca5-5021-45a8-b5a9-859bde8debde",
+   "expect": "Sounds of Memory: A Musical Journey Acro",
+   "set": {
+    "start_time": "20:00",
+    "price_text": "AED 200 · AED 350 · AED 500",
+    "price_min_aed": 200
+   }
+  },
+  {
+   "table": "events",
+   "id": "055ad75a-7a32-46dd-941f-d07a8a33ee25",
+   "expect": "DREAM Dinner Show Dubai",
+   "set": {
+    "days_of_week": [
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "0a09cde8-e451-4867-847e-44820ca8f07e",
+   "expect": "Yallah Bowling Sunday 9pm at Dubai Bowli",
+   "set": {
+    "end_time": "23:00",
+    "price_text": "AED 60–80 per player, depending on group size"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0bc51fa0-7a08-4398-bce0-8c918e91457f",
+   "expect": "IMAGINARY Dubai Show in KRASOTA Restaura",
+   "set": {
+    "description": "Guests watch an immersive show about Dubai's past, present and imagined future while eating a multi-course set menu by chef Vladimir Mukhin."
+   }
+  },
+  {
+   "table": "events",
+   "id": "0bf7966e-9c36-46e4-a901-049a445b100e",
+   "expect": "Latin Jazz",
+   "set": {
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0ca9e4cc-f238-4beb-b5f1-fbbc4182d064",
+   "expect": "Swan Lake on Ice",
+   "set": {
+    "start_time": "14:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "10af397c-7a45-48b8-aae7-ec1ea8104b04",
+   "expect": "Monday Indoor Basketball",
+   "set": {
+    "end_time": "21:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "11ae35b0-df5a-4af9-8bd0-46e8ae857b74",
+   "expect": "Family Sundays at the Jameel: Traces, Th",
+   "set": {
+    "start_time": "11:00",
+    "end_time": "15:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "11fd37a8-a629-4966-8721-a7c896a20795",
+   "expect": "Arabic book club: Slowness by Milan Kund",
+   "set": {
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "120c36b4-3e48-4ee5-8dd8-4d164a6491ef",
+   "expect": "Christmas Eve Dinner at Mejhana, Ajman S",
+   "set": {
+    "price_text": "À la carte · no minimum spend",
+    "price_min_aed": null,
+    "description": "Christmas Eve dinner at the resort's Mejhana restaurant, with festive starters, traditional mains with a contemporary twist and dessert."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1451f43c-fd76-4961-845e-ac6d5f0848a3",
+   "expect": "Paint, Sip & Reconnect workshop",
+   "set": {
+    "end_time": "12:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b186001-c280-423e-856a-e1d23b2bde13",
+   "expect": "Strings & Dreams: Easter Concert - Bach ",
+   "set": {
+    "price_min_aed": 350
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b4b719d-9751-44dd-894e-bbc7056e63b9",
+   "expect": "Salsa Beginners Classes",
+   "set": {
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1cfa25d4-bf01-44fb-9e04-391b37e4fff6",
+   "expect": "Dubai Basketball vs Virtus Bologna",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f892c77-eb50-4220-be98-9dc5fa723e3b",
+   "expect": "Calvin Harris at Ushuaïa Dubai",
+   "set": {
+    "price_min_aed": 350
+   }
+  },
+  {
+   "table": "events",
+   "id": "2013cce1-d9ad-4b5b-b2e8-3844c93d7e8c",
+   "expect": "Rica Matsumoto Inoue Meet & Greet at Ani",
+   "set": {
+    "title": "Rica Matsumoto Meet & Greet at Animenia Abu Dhabi 2027",
+    "description": "Fans meet Rica Matsumoto, the original Japanese voice of Ash Ketchum in Pokémon, at the Animenia anime festival."
+   }
+  },
+  {
+   "table": "events",
+   "id": "20d1b089-a977-4fb7-bb8d-edd612891a6d",
+   "expect": "Lost Frequencies at Bohemia Beach Club",
+   "set": {
+    "description": "Belgian DJ Lost Frequencies returns to Bohemia Beach Club on Palm Jumeirah in Dubai for a night on the beachfront."
+   }
+  },
+  {
+   "table": "events",
+   "id": "22a08180-ba05-4d28-ad1f-afdbb0ea70e3",
+   "expect": "RAK Art Festival 2027",
+   "set": {
+    "start_time": "10:00",
+    "end_time": "22:00",
+    "kid_friendly": true,
+    "description": "Visitors explore art exhibitions and installations at a heritage village, with workshops, tours and performances. The programme includes family-friendly creative experiences."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2795fca9-944b-46cb-a2a8-38c432aa11bc",
+   "expect": "Overnight Desert Glamping Experience at ",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "29c95efd-475c-49fe-bd77-699c1d0b2417",
+   "expect": "The Light Village",
+   "set": {
+    "start_time": "17:00",
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "29f02bdc-4510-49a8-893b-55547f694536",
+   "expect": "Kayan Wellness Festival 2027",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b3b4e93-db64-4767-8dcb-9f7786e61c84",
+   "expect": "Ramadan Nights",
+   "set": {
+    "start_date": "2027-02-13",
+    "days_of_week": [
+     6
+    ],
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c353e91-b0f1-4cae-b290-5f257497e754",
+   "expect": "Desert Groove by Groove On The Grass 202",
+   "set": {
+    "start_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2e95a3a1-a439-4b42-b604-33f714b47d9c",
+   "expect": "New Year's Eve Gala Dinner at Fairmont A",
+   "set": {
+    "price_min_aed": 899
+   }
+  },
+  {
+   "table": "events",
+   "id": "32c260fe-62c3-48d2-900e-d7d5bb868c27",
+   "expect": "Ataya Exhibition",
+   "set": {
+    "description": "A charity exhibition by Emirates Red Crescent where visitors browse women's fashion, jewellery, accessories and home furniture from UAE and international exhibitors."
+   }
+  },
+  {
+   "table": "events",
+   "id": "339325c9-8bd3-4d05-94d5-042ab0e71726",
+   "expect": "11th Al Salam Championship - Desert Race",
+   "set": {
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "35eb6532-27ab-47ad-abe4-edd5957234bd",
+   "expect": "Storytelling Tours",
+   "set": {
+    "kid_friendly": true,
+    "start_time": "16:30",
+    "days_of_week": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "description": "Museum Educators lead storytelling tours through selected artworks at Louvre Abu Dhabi, using stories and conversation. Designed for families and young visitors."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3735b58c-5a79-41ab-9576-be1850103d24",
+   "expect": "Eid Al Adha Parade",
+   "set": {
+    "kid_friendly": true,
+    "description": "Families, friends and neighbours in Jumeirah Lakes Towers celebrate Eid Al Adha together with festive moments and family-friendly activities."
+   }
+  },
+  {
+   "table": "events",
+   "id": "375dd602-bd51-4d5c-b792-f135118771c2",
+   "expect": "Christmas Day at The Coterie",
+   "set": {
+    "price_text": "Adults AED 345 (3-course set menu) · Kids 12 & under AED 125 (2-course menu)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3822d197-30c4-42dd-ac9a-4ff4c3d659f5",
+   "expect": "Barrio Fiesta Dubai 2027",
+   "set": {
+    "start_time": "08:30",
+    "price_text": "From AED 15",
+    "price_min_aed": 15
+   }
+  },
+  {
+   "table": "events",
+   "id": "394b8013-aa54-4031-8001-49ca9fc4f952",
+   "expect": "Overcome Fear of Public Speaking – Free ",
+   "set": {
+    "end_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3d445bb8-2824-49ee-8433-3a0c24c8f57a",
+   "expect": "RAK Tri 113 + 76",
+   "set": {
+    "price_text": "From AED 250.01",
+    "price_min_aed": 250.01
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f4c7e5a-9ced-4713-8850-3cd19f9cc2cc",
+   "expect": "Christmas Day Lunch at Canvas",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b06514-30b5-4747-a3cf-899c42d3bca9",
+   "expect": "Shooq AlShawi – Knowing and Knowing",
+   "set": {
+    "days_of_week": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "description": "A solo exhibition of oil paintings by Shooq AlShawi at Hunna Art, including the triptych How Much Can Be Known."
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b6f77b-bc79-4789-a8d5-6b7e7ea4e597",
+   "expect": "Samaa Festival Dubai 2027",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "47f90db9-5be0-445b-b283-d642e1bec42b",
+   "expect": "Dubai Basketball vs Vienna",
+   "set": {
+    "start_time": "19:30",
+    "description": "Watch Dubai Basketball take on Vienna in an ABA League fixture at Coca-Cola Arena, cheering on the home side courtside or from the stands."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4ec2586c-289b-4312-874f-df74ba097d4a",
+   "expect": "Max Amini",
+   "set": {
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-29",
+    "description": "Stand-up comedian Max Amini performs an English-language show at Dubai Opera, mixing observational comedy, improvisation and exchanges with the audience."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4fbaaaf7-d901-40a6-9b80-192a3945898f",
+   "expect": "Super 3hrs Saturday Badminton Dubai @Saf",
+   "set": {
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "54f601f2-5d92-4d6f-95f5-1bc3371469ec",
+   "expect": "Dubai Kitesurf Competition - Heat 1",
+   "set": {
+    "start_date": "2027-03-27"
+   }
+  },
+  {
+   "table": "events",
+   "id": "56c582da-6cdc-4c7b-be1d-4032c15da8ae",
+   "expect": "The Middle East Car and Bike Week 2027 i",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "5854e278-9f21-4530-9bac-e3479d5ca58f",
+   "expect": "The Headliners at Headlines Dubai Marina",
+   "set": {
+    "description": "Watch a stand-up comedy show, The Headliners, from Mad Cat Comedy at Headlines in Dubai Marina."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c6dcd0c-3dd6-451f-ab49-ca7a7e93781f",
+   "expect": "Salsa Level 2 & 3 Classes",
+   "set": {
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5fcdc956-2162-45c2-a279-6e531247c461",
+   "expect": "Wild Festive Season",
+   "set": {
+    "price_text": "Activities free with park ticket · Buy 2 Get 2 Free on Safari Bundle",
+    "price_min_aed": null,
+    "start_time": "09:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6095dd32-f553-4367-925a-8122ca60db18",
+   "expect": "Palm Jumeirah Half Marathon",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "From AED 89.25",
+    "price_min_aed": 89.25
+   }
+  },
+  {
+   "table": "events",
+   "id": "60a85450-4c77-4d1e-a22c-85b56148d37b",
+   "expect": "Joke Hub - Madcat Comedy Show",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "617c271b-cf07-43a2-94b5-f7d98be74285",
+   "expect": "Candlelight: Ed Sheeran & Coldplay",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "62dd65a3-0924-4c0f-bafa-ab10df0dddaf",
+   "expect": "Cyber Run & Ride (2nd edition)",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "62df8372-2be1-47ec-b88b-a03a5807028d",
+   "expect": "Speed Interval Session (Running)",
+   "set": {
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "636cf697-c5b1-4aea-a851-994fb01f76d5",
+   "expect": "Twerk Ladies",
+   "set": {
+    "end_time": "19:00",
+    "price_text": "AED 65 per class",
+    "description": "A ladies' twerk dance class focused on muscle strengthening, toning and hip flexibility."
+   }
+  },
+  {
+   "table": "events",
+   "id": "63abdba8-f02b-4b81-8a20-a0b3e28b7b27",
+   "expect": "Candlelight: Coldplay vs. Imagine Dragon",
+   "set": {
+    "description": "Listen to a string quartet play Coldplay and Imagine Dragons songs by candlelight for 60 minutes. Ages 8+, under-16s with an adult; doors open 60 minutes before, with no late entry."
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "start_date": "2027-02-13",
+    "start_time": "20:30",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "664243fa-c0e8-424f-83a6-c81c2a6d6666",
+   "expect": "Candlelight: Queen vs. The Beatles",
+   "set": {
+    "start_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6716e368-bd44-498a-9285-3348648fe296",
+   "expect": "New Year's Eve at ANZU Beach Club & Rest",
+   "set": {
+    "price_text": "AED 950 minimum spend per person · No minimum spend for children 16 and under · Bar walk-ins AED 500 minimum spend",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "6ab13e3e-6143-41cf-a6dc-71521c68e149",
+   "expect": "Paradiso Brunch: Boxing Day Edition",
+   "set": {
+    "description": "Paradiso at FIVE LUXE JBR runs a Boxing Day edition of its brunch. Guests share a three-course menu with drinks and watch live performers."
+   }
+  },
+  {
+   "table": "events",
+   "id": "70dadc04-6fcb-49c0-b562-254898f9b88d",
+   "expect": "Christmas Day at Pepe Cucina",
+   "set": {
+    "kid_friendly": true,
+    "start_time": "13:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "715fbe2c-d0aa-4da6-a9d8-b3edc0996d69",
+   "expect": "Photographic Encounters along the Gulf C",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "start_time": "09:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "724db54b-3537-4f81-8a5e-8a6c7746a08b",
+   "expect": "Signature Afternoon Tea at Peacock Alley",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "7be597ef-6098-4f7b-b137-99ab12c908a5",
+   "expect": "Dubai Flea Market at Al Khail Gate Park",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry for visitors",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "7c8a9cff-b6d2-4a29-9f68-b041e6fa513d",
+   "expect": "Candlelight: Tribute to Queen vs ABBA",
+   "set": {
+    "start_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7cfc0770-46cc-447b-8a69-62f6e6613d1d",
+   "expect": "Traditional Dhow Sailing Race",
+   "set": {
+    "venue": "Dubai Offshore",
+    "description": "Traditional 43ft dhows race offshore in Dubai in an event organised by Dubai International Marine Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "802b33b7-6e79-4746-98bb-9bbfb6c670e2",
+   "expect": "The Folk Akhyan",
+   "set": {
+    "price_text": "AED 125",
+    "price_min_aed": 125
+   }
+  },
+  {
+   "table": "events",
+   "id": "8278c3d9-f120-425a-bb9a-16802a7a2594",
+   "expect": "Thursday Padel Tennis Social (Indoor)",
+   "set": {
+    "end_time": "21:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "83595e20-a32e-4264-9aa2-99d011c02453",
+   "expect": "Ula Christmas Day Brunch",
+   "set": {
+    "end_time": "17:00",
+    "description": "Ula, a beachfront restaurant on Palm Jumeirah, hosts a festive Christmas Day brunch. Guests enjoy a 3-course menu with unlimited drinks."
+   }
+  },
+  {
+   "table": "events",
+   "id": "84370809-a3dd-403c-876d-06675aceada4",
+   "expect": "Sharjah's Week of the Stars - Night of t",
+   "set": {
+    "description": "International football legends play an 11-a-side night match, with the two teams assembled by football media personalities Fabrizio Romano and Mohamed Saadoun Al Kuwari."
+   }
+  },
+  {
+   "table": "events",
+   "id": "848e4303-777f-4a6d-9c36-c97e96fab781",
+   "expect": "Umm Al Quwain Half Marathon 2027",
+   "set": {
+    "price_text": "From AED 78.75",
+    "price_min_aed": 78.75,
+    "description": "Runners of all levels race over multiple distances on a fast, flat, World Athletics-certified course in Umm Al Quwain."
+   }
+  },
+  {
+   "table": "events",
+   "id": "877d7b78-b10e-4bd4-9f43-201b1639b8bd",
+   "expect": "Unicorn Yogalates",
+   "set": {
+    "days_of_week": [
+     6
+    ],
+    "start_time": "09:30",
+    "end_time": "10:30",
+    "description": "Gentle yoga and Pilates beside the horses at Crystalline Equine on Saturday mornings. Ground-based with no riding, in small groups of up to 15."
+   }
+  },
+  {
+   "table": "events",
+   "id": "87ec4430-aea7-4da7-9f70-9b1bf5d23c44",
+   "expect": "Mushrif Park Run 2: 16km/10km/5km/3km",
+   "set": {
+    "start_time": "06:00",
+    "price_text": "From AED 50",
+    "price_min_aed": 50
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a6824de-44bc-4736-81ea-9ae436c952fc",
+   "expect": "Music On @ Pacha ICONS",
+   "set": {
+    "description": "Dance to Marco Carola's Music On with special guest Carl Cox at Pacha ICONS, the open-air dancefloor at Playa Pacha Beach Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8fcb77d7-980b-4262-aa83-8e773398ec47",
+   "expect": "Afrobeats Dance Class (Ladies)",
+   "set": {
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8fef9bf9-4744-4402-a799-f17f0c077358",
+   "expect": "Thursday Badminton @Sharjah Al adaa Al A",
+   "set": {
+    "end_time": "22:00",
+    "price_text": "AED 40 per person"
+   }
+  },
+  {
+   "table": "events",
+   "id": "91232efd-3a1a-41bf-8406-0840b34c509b",
+   "expect": "Thrilling Thursdays Badminton Games Duba",
+   "set": {
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9233787c-b442-4634-a17a-2dcf486c6236",
+   "expect": "Tokyo Disco: The Countdown",
+   "set": {
+    "price_text": "Minimum spend from AED 1,000 per person",
+    "price_min_aed": 1000
+   }
+  },
+  {
+   "table": "events",
+   "id": "93f490ed-757e-489a-8579-168e08029896",
+   "expect": "New Year's Eve Gala Dinner at Lava Beach",
+   "set": {
+    "price_text": null,
+    "price_min_aed": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "9636df89-5ef5-448f-acb9-10641c925cfe",
+   "expect": "Middle East Film & Comic Con 2027",
+   "set": {
+    "kid_friendly": true,
+    "start_time": "14:00",
+    "end_time": "22:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "96c757b8-10d1-4bc7-bcd6-c7a675235f16",
+   "expect": "New Year's Eve at JLT Park",
+   "set": {
+    "description": "A community New Year countdown in JLT Park with a live DJ and entertainment. Children can enjoy arcade games, arts and crafts and face painting.",
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "97b1ed68-f050-4f6b-acaf-6c7a6465617d",
+   "expect": "etisalat Market Outside the Box (MOTB)",
+   "set": {
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d8f3320-47aa-4c78-857a-3a5b5677f5b8",
+   "expect": "Sunset Hatha Yoga at Sunset Beach",
+   "set": {
+    "end_time": "17:45"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a093b9bf-f430-478e-ac6e-996ecf477410",
+   "expect": "The Grand Finale Gala - NYE at fluid, Th",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0ac9d61-4908-4370-a92e-4ebcf59c77aa",
+   "expect": "An Evening With Kyla Cobbler",
+   "set": {
+    "description": "Cork-born comedian Kyla Cobbler performs stand-up comedy, with raw storytelling and rapid-fire crowd work."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a11b90b5-aeec-47b5-b49a-dfda0bda22bb",
+   "expect": "Unicorn Yoga Flow",
+   "set": {
+    "days_of_week": [
+     6
+    ],
+    "description": "People meet and pet horses, then join a flowing yoga practice while the herd grazes alongside. Tea, coffee and mingling are included."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4a1ac7a-ce49-4086-a296-0892239cd35e",
+   "expect": "New Year's Eve Gala Dinner at Beach by F",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a7accf9a-2849-495a-a941-aeffeaa6ffce",
+   "expect": "Desert Palm X-Country Run 3: 10km/5km/3k",
+   "set": {
+    "start_time": "06:00",
+    "price_text": "AED 125 to AED 175",
+    "price_min_aed": 125,
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "a8028dfa-85b1-4636-aa86-de2b82e84615",
+   "expect": "SKECHERS Performance Night Run 3: 10km/5",
+   "set": {
+    "start_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "af670346-2f19-44f2-8ce1-cf2da360b0e3",
+   "expect": "Ramadan Nights",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "23:30",
+    "description": "A Ramadan night bazaar at Expo Centre Sharjah where visitors shop, enjoy entertainment and try food."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b46fe110-d7f8-4bd8-9d3c-cb5f4cda40bf",
+   "expect": "Ancient Egyptian Mysteries by Rasha Mans",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "b47f79df-5a0a-45f7-b69c-790e4862037c",
+   "expect": "Sunday Morning Cycling",
+   "set": {
+    "end_time": "10:00",
+    "description": "A Sunday morning group bike ride alongside Corniche Beach, organised by Abu Dhabi Cycling Group."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b57c3f5f-b840-48db-9051-277c191336e9",
+   "expect": "Deep Sessions: Year End Edition",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "02:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5d626d9-c842-4d37-bb7a-c767045e05f6",
+   "expect": "RAK Eats Festival",
+   "set": {
+    "kid_friendly": true,
+    "end_time": "00:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b693a9ba-394c-4923-86b5-c9b920f9e64a",
+   "expect": "Al Noor Island New Years Eve - By the Ba",
+   "set": {
+    "kid_friendly": true,
+    "title": "Al Noor Island New Year's Eve - By the Bay Experience"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b87704b8-39b2-4a4f-b8b3-94a0a7f33fb9",
+   "expect": "AFC Smashers Badminton",
+   "set": {
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b9b1c77b-2ddf-4a13-97be-461372c8701b",
+   "expect": "Tristar Community Run – Fujairah",
+   "set": {
+    "description": "A community run through the streets of Fujairah with 1 km, 3 km and 5 km distances. Participants get a T-shirt, bib and medal, with music and family activities at the event village."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bb75f14c-1609-4fcd-87ff-cfe8ab2e3b57",
+   "expect": "The Way Back Home - Live on Stage! in Ab",
+   "set": {
+    "description": "Families watch a live stage show based on an Oliver Jeffers tale, in which a boy flies to the moon and meets a stranded alien."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bbded16b-a5ac-40cc-a5a5-35810d611240",
+   "expect": "New Year's Eve Hollywood Glamour Party a",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "be5e4061-6614-48a7-9516-c30f68f30f02",
+   "expect": "Family Sundays at the Jameel: Appearing ",
+   "set": {
+    "start_time": "11:00",
+    "end_time": "15:00",
+    "description": "Families try scratch art, collage, transparent layering and mark-making in self-led activities inspired by Abdulrahman Al Soliman's exhibition How to Reappear."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c07ff2f5-3896-41f0-89ef-9cdce7e29009",
+   "expect": "Pietro Ceresini in Concert at House of P",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c0a60172-2f64-4b36-a936-32f74e37506a",
+   "expect": "Community Run at The Ripe Market",
+   "set": {
+    "price_text": "AED 115.50 to AED 147",
+    "price_min_aed": 115.5,
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c246fdf1-c6e6-4bb8-b0ea-50cc54ad5fe7",
+   "expect": "Christmas Day Brunch on the Terrace",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "c28436f3-123f-463b-b319-447771a8da15",
+   "expect": "Cinderella: A Holiday Pantomime",
+   "set": {
+    "price_text": "From AED 150",
+    "price_min_aed": 150,
+    "start_time": "11:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb654a0c-bd80-4659-8b8e-8bd5874f59ab",
+   "expect": "Thursday DIP Advance Badminton Session a",
+   "set": {
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce26fb89-b144-4fe0-98a2-e9d782945103",
+   "expect": "ADNOC Abu Dhabi Marathon 2027",
+   "set": {
+    "price_text": "AED 31 (2.5 km) · AED 67 (5 km) · AED 137 (10 km) · AED 280 (42.195 km)",
+    "price_min_aed": 31
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce73e439-98bc-4a44-9810-b3e5cd6a4381",
+   "expect": "SeaWorld Camp",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "description": "Children aged 7-12 explore ocean life through up-close animal encounters, interactive activities and guided visits around the theme park."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cfe4be7b-6abe-46a1-860e-0f371e1308ab",
+   "expect": "Wild Winter Camp",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "d2287925-151c-4dee-a975-244e80edd881",
+   "expect": "Hero Dubai Desert Classic",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3749133-62ef-4725-8279-6f90910adc35",
+   "expect": "Tristar Half-Marathon 21km, 10km, 5km & ",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "d50d0aeb-49cb-44c1-bd38-48b45622e7ae",
+   "expect": "Bohemia Presents Mason Collective",
+   "set": {
+    "description": "Manchester-born DJ and production trio Mason Collective play house and tech house at Bohemia Beach Club, with sea and Dubai Marina views."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d62e6fe6-4c1c-4ff5-ba46-90b8f25560ee",
+   "expect": "Cinema Under the Stars: A Christmas Caro",
+   "set": {
+    "price_text": "Free · Beanbag with popcorn AED 30",
+    "description": "Outdoor screening of a film version of Charles Dickens' story about Scrooge and the ghosts of Christmas. Viewers watch from the grass in JLT Park."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d9184e75-72e0-4f5e-9d60-081a3e55d17c",
+   "expect": "Gala Showtime Presents: Wary Nichen",
+   "set": {
+    "end_time": "20:15"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dad42931-763b-4a6b-a352-94c280c5b912",
+   "expect": "Rally Social Ride – No-Drop Group Cyclin",
+   "set": {
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd2f539e-2f1c-49c0-8973-d75e14a5c6fa",
+   "expect": "Christmas Eve at McG's",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "e08642c6-9c42-428f-bf04-fc71f11255f5",
+   "expect": "Oceanic Khorfakkan Triathlon 26/27 - Rac",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "e2b977b4-dfce-4a7c-b222-c2ce0e08eecb",
+   "expect": "Spring Arts Camp: Stories.Worlds.Wonder",
+   "set": {
+    "price_min_aed": 300,
+    "start_time": "09:00",
+    "end_time": "15:00",
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "e80420bf-e531-4194-924d-113dfbdd01fa",
+   "expect": "Christmas Day Brunch at Cinque",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "AED 599 per person · AED 750 Premium & Champagne · AED 249 per child",
+    "price_min_aed": 599
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8815575-87fd-40c9-b96d-27d372ece11a",
+   "expect": "New Year's Eve at Vice in Dubai",
+   "set": {
+    "price_min_aed": 100
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9854a01-5716-4062-b9be-47698de4d3d8",
+   "expect": "Burj2Burj Half Marathon",
+   "set": {
+    "start_time": null,
+    "price_min_aed": 350
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9de134c-d929-4c46-bb8c-432060889647",
+   "expect": "Friday Indoor Badminton",
+   "set": {
+    "end_time": "22:00",
+    "description": "Players join an indoor badminton session organised by Abu Dhabi Badminton Group."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ecce7b0e-3636-4269-925a-92ec1c735cd6",
+   "expect": "Dubai Kitesurf Competition - Heat 2",
+   "set": {
+    "start_date": "2027-03-28"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ef9e5356-f6be-4730-b28c-b6a2384690bc",
+   "expect": "Tristar Community Run 2027 - Abu Dhabi E",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f0a53356-8ca5-4d17-8fff-0d08776677db",
+   "expect": "New Year's Eve Al Wasl Dhow Cruise, Al S",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f222dea8-171a-4cb5-a415-e22a7dcf4020",
+   "expect": "Festive Season & Seafood Festival at Wat",
+   "set": {
+    "kid_friendly": true,
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "f30f9c85-447d-45d6-916d-feaf8de50675",
+   "expect": "Soul of Cavo Presents Onfaya Live in Dub",
+   "set": {
+    "end_date": "2027-01-02"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f42ee49d-2ad9-48a1-bb1f-be5cd43ffbd9",
+   "expect": "Strength & Core free Workout Session",
+   "set": {
+    "end_time": "21:30",
+    "title": "Free Strength & Core Workout Session"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fc5d2d67-4fd4-4d71-8693-c09027894d53",
+   "expect": "Eid Al Fitr Parade",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "fdbb6cb1-5c82-47c9-afcb-5c6be77ee0f1",
+   "expect": "The Motor Show Sharjah (Sharjah Motor Fe",
+   "set": {
+    "description": "Visitors see modified and performance cars on the Khorfakkan waterfront and meet motoring enthusiasts, with live music, mascots and children's entertainment for families."
+   }
+  },
+  {
+   "table": "events",
+   "id": "febcae36-c954-4fe8-9acd-06ad027d0520",
+   "expect": "New Year New Me - Vision Board Workshop",
+   "set": {
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff283f48-c0e0-45d7-9d8f-24843ed9ea93",
+   "expect": "Dubai Basketball vs Mega Basket",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "fff70059-21e3-445d-be01-9de6b7d56732",
+   "expect": "Heels & Chair (Ladies Only)",
+   "set": {
+    "end_time": "19:00",
+    "description": "A weekly ladies-only heels dance class at Universal Dance & Music Arts that also includes floor and chair dance work."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0221c596-1f02-4083-8076-17c61bdf96eb",
+   "expect": "Groove Pon di Beach",
+   "set": {
+    "price_text": "AED 265"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "03b1c0a5-7e1f-4c40-8d0c-e244eb81e554",
+   "expect": "Day pass: Yas Acres Golf & Country Club",
+   "set": {
+    "start_time": "07:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "061c4506-e354-4da4-a3ae-8192adc636e4",
+   "expect": "Business Lunch",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "15:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0787600a-db89-4e69-90d2-63250206070d",
+   "expect": "The Art of Dim Sum – dim sum making clas",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start_time": "15:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0a6451ad-048f-4981-8a68-251c46714524",
+   "expect": "Sunday Roast (Sharing)",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0bf4ed29-769c-40c3-8f16-4dc2ace35d5e",
+   "expect": "Pool & Beach Day Pass – Banyan Tree Duba",
+   "set": {
+    "start_time": "07:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0cdb6762-9276-42c1-b158-711140b347c8",
+   "expect": "Saturday Brunch",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "11e2d38b-6c08-4eef-90d2-ca39247a621a",
+   "expect": "Bay Riddims Evening",
+   "set": {
+    "price_text": "King Feast Package AED 265"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1270ebca-5097-46ce-81eb-3d300ef504ac",
+   "expect": "Wings Wednesday",
+   "set": {
+    "venue": "Spike Bar, Emirates Golf Club"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "19dbe27c-5945-456b-aeff-b3a25ea1b959",
+   "expect": "Breakfast & Swim",
+   "set": {
+    "price_text": "AED 210 per person · Children 6-11 years 50% off · Children below 6 dine complimentary",
+    "details": "Breakfast set menu at Brunello with access to the private beach and pool for outside guests."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1ccdf1d9-b172-41d7-beb3-7f986dec5cdb",
+   "expect": "LOST at Bohemia Ladies Day",
+   "set": {
+    "ladies_only": false,
+    "price_text": "Teachers' Package AED 150 · Ladies Day Package AED 250 · Gentlemen's Package AED 350 · Premium Package AED 450"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "20252afa-ce5c-4bed-842f-2cf055627802",
+   "expect": "Friday Ladies Day",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2108cecb-04f2-4d15-a248-f9b72a766e17",
+   "expect": "Soluna Beach-Front Single Sun Lounger",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "area": "Business Bay"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "22caf23c-75b3-4213-8766-9911610e3b07",
+   "expect": "Day pass: Yas Beach",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "25ef8003-7154-44fb-8847-26dd44ab099a",
+   "expect": "Sushi Night",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "28b5dcce-939d-4cf6-8c7c-2ac0c5bc4d06",
+   "expect": "VIP Beach Day Pass",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2b84633b-32a5-4df7-a838-096d382fb764",
+   "expect": "Wings Wednesday",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3a399b27-3dc6-4a9e-864a-4f7b3c663190",
+   "expect": "Pool & Beach Day Pass – Jumeirah Beach H",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "price_text": "Weekdays: sunbed AED 600 per guest (AED 400 redeemable); cabana AED 1,400 per couple (AED 800 redeemable); kids 12+ AED 400 (AED 200 redeemable) · Weekends: sunbed AED 800 per guest (AED 400 redeemable); cabana AED 1,800 per couple (AED 800 redeemable); kids 12+ AED 600 (AED 300 redeemable)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3cf6dc9f-3f71-4107-87b0-f145ed0c2a47",
+   "expect": "Brunch: Dino's Bistro Italiano",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3f272131-6b36-4f42-bd40-5df0c347d33f",
+   "expect": "The Biggest Ever",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "02:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "424e610e-2a59-46cf-bbe9-597cfdb72359",
+   "expect": "Brunchella",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4998c8e6-4c8a-4792-b20d-043630c43787",
+   "expect": "Lunch Club",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "52fd8dfb-b0b8-479d-a7df-94b320548609",
+   "expect": "Daily Happy Hour at Spike Bar",
+   "set": {
+    "price_text": "From AED 30"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5806d720-e595-490a-8be4-617cb82e2995",
+   "expect": "Pool & Beach Day Pass – Delano Dubai",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "593d9ab3-46d5-4fda-9aa3-b02c8943503e",
+   "expect": "Tapas & Tipples",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5a1c170a-ba67-4e4b-ba94-f3b690a1bf6d",
+   "expect": "Day pass: 25 Minutes to Tulum",
+   "set": {
+    "start_time": "10:00",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5e1e5d5c-f8e5-46fb-87a6-9fafc9d995ef",
+   "expect": "Happy Hour",
+   "set": {
+    "details": "Selected drinks from AED 33. Sunday to Friday 12:00 to 20:00; Saturday 16:00 to 20:00.",
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "630a77d4-400e-41ef-82b7-c054800cb3cc",
+   "expect": "Brunch for Two at DOORS",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6386e8e7-814c-428b-9809-1712fb9a5d89",
+   "expect": "Weekend Beach & Pool Pass",
+   "set": {
+    "start_time": "10:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "676a0583-cbfc-4538-88ef-0de00bbb7bf9",
+   "expect": "Ladies Night: Cool Latin Moves with Dr. ",
+   "set": {
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "680e11f2-95d7-4135-b59d-27a8a1a8a470",
+   "expect": "Golden Menu Journey",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6de5c95a-e70e-4ae8-8803-c45a9835bd4e",
+   "expect": "Moonlight Splash",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "00:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "72d18785-2276-41b8-acc4-b857a941e6dc",
+   "expect": "Italian Classics: Pasta Masterclass",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "764b12e9-e0ad-4a76-8bcb-17638b73a324",
+   "expect": "Almost Friday",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7681d2e0-b883-4548-a80d-210a8c412c04",
+   "expect": "Crafty Hour",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "deals",
+   "id": "78e3d43f-761d-4e3d-959f-63a7c27536a6",
+   "expect": "Business Lunch",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "80ee88e9-07db-4fde-9c5a-a82feb5413a1",
+   "expect": "Ladies' Night at The Overlook",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8410e9ca-0bbc-4555-a5b4-f3619c87a82b",
+   "expect": "Saturday Day Pass",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8db1fc23-dd17-4c83-9398-2095a8706251",
+   "expect": "The Big Sushi Brunch",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b22c01e2-f5c1-4f74-acef-84d0eb2a7809",
+   "expect": "Dine & Delight",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "01:00",
+    "details": "Premium cuts paired with red wine, offered as a daily dining deal."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b5a23c3f-ba61-4e83-81ff-135b1b3738df",
+   "expect": "Moules Frites",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "01:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c0b6cded-2b71-4693-af80-81c6e60d01cd",
+   "expect": "Breakup Tuesdays",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cad49a3a-a126-4082-928c-89d5f9320d40",
+   "expect": "Brunch: McCafferty's Irish Pub",
+   "set": {
+    "details": "Nellie Rua's Saturday Brunch at McCafferty's Irish Pub, Hilton Abu Dhabi Yas Island, with unlimited drinks, sharing starters, a choice of main course and live music."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cb8d4372-4eff-4bdd-bcfb-7f91802047e3",
+   "expect": "Afternoon Tea for 2",
+   "set": {
+    "start_time": "14:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "cf6fd9de-f5e0-4728-b9e8-fd505756dff6",
+   "expect": "Ladies' Night at Ting Irie",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d6b164b6-48aa-42a5-98a9-aebc5edcadc0",
+   "expect": "Happy Hour",
+   "set": {
+    "end_time": "19:00",
+    "details": "Daily happy hour on selected house beverages at a discounted price. On Saturday and Sunday it runs until 8pm."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "db744180-ce5a-406d-843a-315434e994d7",
+   "expect": "Day pass: ILIOS Beach Club",
+   "set": {
+    "price_text": "AED 100 Monday to Thursday · AED 300 Friday to Sunday"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dc257877-b091-4424-b2e6-26f90265dd65",
+   "expect": "La Dolce Vita Brunch",
+   "set": {
+    "venue": "Trattoria (Souk Madinat Jumeirah)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e064c0b0-0ec3-4693-be83-31594f0e30e1",
+   "expect": "Brunch: SUSHISAMBA",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e1d044f0-4330-4f56-9c7a-de6bf5f72e22",
+   "expect": "Farm to Beach Brunch",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e8f23d5c-af06-4dac-8de7-2a99d609a794",
+   "expect": "Ladies Night at The Mansion",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ea9bfd4a-7f96-40f8-89d9-9d9254a3946f",
+   "expect": "Throwback Sunday",
+   "set": {
+    "price_text": "AED 225"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ec586754-eca0-4c0c-8235-69264e7fb514",
+   "expect": "Happy Hour",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f21c346d-59ac-42e6-bb85-9c4372ede138",
+   "expect": "Arabic Night",
+   "set": {
+    "start_time": "18:30",
+    "end_time": "23:30"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f78d52b1-b2eb-4dbd-8ef7-670f35ac0022",
+   "expect": "Shamrock Ladies Night",
+   "set": {
+    "title": "Shamrock Ladies & Gents Night",
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fbbd6d1e-8b3f-4d60-a541-3d6d50933acc",
+   "expect": "Steak & Wine Night",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "22:00",
+    "venue": "McGettigan's Souk Madinat Jumeirah"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ff2e2b1e-512a-41c9-9bde-b10eddda9dbd",
+   "expect": "Ladies' Night",
+   "set": {
+    "venue": "Trader Vic's (Souk Madinat Jumeirah)",
+    "price_text": "AED 99 per person · AED 150 per person",
+    "details": "Wednesdays from 6 PM, ladies get 2 drinks and 1 chef bite, or 3 drinks and 2 chef bites."
+   }
+  },
+  {
+   "table": "places",
+   "id": "00567a8f-04ad-40ba-936e-14f571f3f64e",
+   "expect": "Flipped Park Ras Al Khaimah",
+   "set": {
+    "hours_text": "Mon–Thu 10:00–22:00; Fri–Sun 10:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "024df9cf-155e-4039-b7bf-1f3dc737f813",
+   "expect": "Mamsha Beach",
+   "set": {
+    "hours_text": "Daily 07:00 to sunset"
+   }
+  },
+  {
+   "table": "places",
+   "id": "0643e5ff-ee8a-4588-8602-6f6b28ea5f4a",
+   "expect": "Shimal Archaeological Site & Queen of Sh",
+   "set": {
+    "hours_text": "Access only when accompanied by a Department of Antiquities and Museums team member"
+   }
+  },
+  {
+   "table": "places",
+   "id": "09e4a6ba-100c-4e4b-bd8a-582360004fd9",
+   "expect": "Al Muntazah Ladies Park",
+   "set": {
+    "description": "Park exclusively for women and children in Fujairah, with lawns, walking paths and children's play areas."
+   }
+  },
+  {
+   "table": "places",
+   "id": "12381409-f241-4f68-9bc1-97b26ca9a1dc",
+   "expect": "Hili Ice Rink",
+   "set": {
+    "hours_text": "Tuesday–Sunday 15:00–22:00 · Closed Mondays except public holidays"
+   }
+  },
+  {
+   "table": "places",
+   "id": "125d8b6c-948a-46c8-ad12-9ac87a6ecf98",
+   "expect": "Al Qudra Lakes",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "140d60b8-0dcd-4e18-83cf-0616bf273cd1",
+   "expect": "Adventure Sports RAK",
+   "set": {
+    "description": "Water sports operator on Al Marjan Island where visitors can ride jet skis, go parasailing, try towed inflatable rides and take private boat cruises."
+   }
+  },
+  {
+   "table": "places",
+   "id": "183a94fa-18a3-4430-9979-5e97142e9e22",
+   "expect": "Kite Beach",
+   "set": {
+    "hours_text": "Beach open 24 hours daily · Shops and leisure venues 10:00–22:00 · Food outlets until midnight Thursday–Saturday"
+   }
+  },
+  {
+   "table": "places",
+   "id": "265c3b25-d417-4c4b-8e1c-67b9bc3fc9ab",
+   "expect": "Free Arabic Classes – Zayed House for Is",
+   "set": {
+    "description": "Arabic courses for non-Arabic-speaking Abu Dhabi residents at Zayed House for Islamic Culture. Learners study across four levels, in person or online, with support in English, Russian, Mandarin, Tagalog, French or Hindi."
+   }
+  },
+  {
+   "table": "places",
+   "id": "291b7b8a-1ca0-45fd-a460-5c4d49b164ad",
+   "expect": "Koala Kids Al Quoz",
+   "set": {
+    "description": "Indoor play centre with trampolines, climbing zones, role-play villages and a dedicated toddler area, suited to active children aged 1 to 8."
+   }
+  },
+  {
+   "table": "places",
+   "id": "29e413cd-a7a2-4c53-8e9a-cc73e6d71e92",
+   "expect": "Wadi Al Abadilah Trail",
+   "set": {
+    "description": "Hike a beginner-to-intermediate trail through a mountain valley near Masafi, past palm groves, freshwater streams and springs. Visitors can also camp in the area."
+   }
+  },
+  {
+   "table": "places",
+   "id": "2e0964f3-fec8-4f98-9077-5e34ed6d0954",
+   "expect": "Al Rabi Tower and Hiking Trail",
+   "set": {
+    "description": "Visit a watchtower built in 1915, 395 m above sea level, and hike the 1,600 m mountain trail for views over Khor Fakkan's beaches. Bring water; there is no shade on the way."
+   }
+  },
+  {
+   "table": "places",
+   "id": "2ff7bac1-3d7e-4500-8230-cb05a0fcba1e",
+   "expect": "Karting Town",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "32b6fa1a-9e54-4c14-b9f2-436ce6809e14",
+   "expect": "Al Wathba Cycle Track",
+   "set": {
+    "description": "Al Wathba Cycle Track is an illuminated desert cycling track near the Camel Race Track, about 40 to 50 minutes' drive from Abu Dhabi. Cyclists can ride routes of 8, 16, 20, 22 or 30 kilometres, with options for beginners and experts."
+   }
+  },
+  {
+   "table": "places",
+   "id": "39867cb3-4d3e-4a6a-8c5d-558e320a7f27",
+   "expect": "Al Gurm Corniche Park",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "3fae33f1-bb60-4e6d-8d4a-56e1f560521b",
+   "expect": "NoWayOut Escape Rooms",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "472012cd-8f69-4328-9df2-be5311ebc0a6",
+   "expect": "Switch Bowling",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "490a6521-082a-4914-a07e-50bece34890f",
+   "expect": "Hatta Dam",
+   "set": {
+    "description": "A turquoise reservoir in the Hajar Mountains where people kayak with Hatta Kayak, picnic and enjoy mountain views. Swimming and fishing are not allowed."
+   }
+  },
+  {
+   "table": "places",
+   "id": "4e7d32db-28ef-4888-b629-80cdb6b04ee9",
+   "expect": "BOUNCE Abu Dhabi",
+   "set": {
+    "hours_text": "Mon to Thu 08:00 to 22:00; Fri 08:00 to midnight; Sat 10:00 to midnight; Sun 10:00 to 22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "54e309c9-2bb2-410c-8a54-a4b837c53233",
+   "expect": "Dubai Butterfly Garden",
+   "set": {
+    "price_text": "Adults AED 70 · Children AED 50 (plus 5% VAT) · UAE residents from AED 30 with UAE PASS"
+   }
+  },
+  {
+   "table": "places",
+   "id": "6165dfd1-2db2-4166-b984-41df957d1bf1",
+   "expect": "Corniche promenade and parks",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "623aa9d3-d53d-44f0-a8bf-19738a73ad1a",
+   "expect": "Jebel Hafit Desert Park",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "693c1b98-f242-4c0b-bd53-8f0cac28161f",
+   "expect": "The Smash Room Al Quoz",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "6ba4ea87-85bf-4cad-b18d-cf2a26013195",
+   "expect": "Tiger Strikes Megaplex",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "73d17e98-e6ae-49b9-8b7a-8cc845e320c0",
+   "expect": "Phobia Escape Games Dubai",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "740c16bf-5dc4-48ca-9672-aff45a7cd73d",
+   "expect": "Waterfront Market",
+   "set": {
+    "hours_text": "Fish, fruit & veg and meat markets: 24 hours · Fish market closed Fri 12:00–14:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7616215a-5a76-4a4e-b44f-8dad4d63fa0b",
+   "expect": "Sira Khorfakkan (Shark Island)",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "778d6fd6-0fb8-4ade-aac2-909a369241d4",
+   "expect": "Central Souk (Blue Souk)",
+   "set": {
+    "hours_text": "Mon–Thu 10:00–22:00; Fri 15:00–22:00; Sat–Sun 10:00–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "78b81524-8a51-4a9c-b11b-f27d8939184e",
+   "expect": "Action Park Dubai",
+   "set": {
+    "description": "Activity park at Last Exit on the E11 in Dubai with paintball, archery, axe throwing and target shooting. Visitors can also smash objects in the Crash Room."
+   }
+  },
+  {
+   "table": "places",
+   "id": "7c4a1100-c0dd-43ef-8bf7-b587b87c80c7",
+   "expect": "Jet Ski Abu Dhabi – Waves Marine",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "7f9e5b7c-43d4-46a8-aea5-1d1d92f21096",
+   "expect": "Ajman Water Park",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "801b5a23-8788-4f99-83ae-857c77f11243",
+   "expect": "Jais Viewing Deck Park",
+   "set": {
+    "hours_text": "Daily 8am–7pm · advance booking only",
+    "description": "Visitors take in mountain roads, deep valleys and villages from seven viewing decks with binoculars. They can also watch riders flying past on the Jais Flight zipline."
+   }
+  },
+  {
+   "table": "places",
+   "id": "82f57486-d26d-4c12-8f91-a7fe30b00143",
+   "expect": "Ajman Marina",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "8b836892-5543-4fbb-a97a-98dc899ac7c1",
+   "expect": "Battleworld Al Ain",
+   "set": {
+    "description": "Virtual reality arena in Al Ain where children and adults play team games and other VR experiences."
+   }
+  },
+  {
+   "table": "places",
+   "id": "8eded69a-5eec-4176-a217-a3dc2e695a10",
+   "expect": "Flipped Abu Dhabi",
+   "set": {
+    "hours_text": "Mon–Thu 10:00–23:00; Fri–Sun 10:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "961ddc5a-39d0-4573-b3aa-8548d7f78317",
+   "expect": "Madame Tussauds Dubai",
+   "set": {
+    "price_text": "AED 165 per adult (Standard Admission)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "98b59410-440c-44e9-9c3b-576364e93a78",
+   "expect": "GoClimb Dubai",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "98e6a3f6-7ab1-46a6-8d11-69a3e4bb42d2",
+   "expect": "TR88HOUSE",
+   "set": {
+    "hours_text": "Activities daily 10:00–20:00 · House daily 10:00–24:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "9967112a-fa50-4267-aa32-d1ce0c0a7d33",
+   "expect": "Khalifa International Bowling Centre",
+   "set": {
+    "hours_text": "Daily 16:00–23:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a81e0e58-e50d-4b12-960f-e3dd1beba9c1",
+   "expect": "Masaar Track",
+   "set": {
+    "kid_friendly": false
+   }
+  },
+  {
+   "table": "places",
+   "id": "aa1a26b0-f5a1-4c72-bd7e-e7bf84f751b3",
+   "expect": "Deep Dive Dubai",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "b1c97961-338d-4257-a93d-ef7e2a9c3362",
+   "expect": "Zakher Lake",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "c938a236-246a-4614-a865-4de345f1fb92",
+   "expect": "AquaFun Dubai",
+   "set": {
+    "hours_text": "Daily 09:00–sunset",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "cbd8a965-95c5-4dda-9f33-d95384d145fc",
+   "expect": "Al Jazeera Al Hamra Heritage Village",
+   "set": {
+    "is_free": true,
+    "hours_text": "Open access; visit during daylight hours"
+   }
+  },
+  {
+   "table": "places",
+   "id": "db85aa52-461a-4c13-bead-d5175c57979a",
+   "expect": "OliOli",
+   "set": {
+    "hours_text": "Daily 10:00–19:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e6304e9c-f000-4214-b517-9e917135bda6",
+   "expect": "Al Mahara Diving Center",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "e69e086a-c09c-481c-894f-afaa54458897",
+   "expect": "Wasit Nature Reserve",
+   "set": {
+    "hours_text": "Mon–Thu 09:00–18:00; Fri 14:00–18:00; Sat 09:00–18:00; Sun closed"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e6f0f73b-fae0-45b5-920a-c2c264fd8dba",
+   "expect": "Xclusive Yachts Speed Boat Tour: Marina,",
+   "set": {
+    "hours_text": "90-minute tour"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e9164037-54df-4ad0-a1a2-5d0ab7741b53",
+   "expect": "Fujairah International Marine Club",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "edc08914-9d61-4a44-9199-a6959d0c0ce9",
+   "expect": "Ocean Dive Center",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "eff637c7-41dc-43b1-b26f-b47e39fbdc42",
+   "expect": "Escapology Sharjah",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "f696bbad-e3c1-4ea5-819b-8fb4ca6f759a",
+   "expect": "AURA Skypool",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "f94f3152-6972-4e1e-9193-146af4f72dae",
+   "expect": "Al Ain Souk",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "faf98c8d-6d06-4f5c-924b-f733da8da7aa",
+   "expect": "Ready Set Go",
+   "set": {
+    "hours_text": "Mon–Thu 10:00–20:00; Fri–Sat 10:00–22:00; Sun 09:00–21:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ec21df5b-183c-4c37-8e08-f8c22c90a576",
+   "expect": "Brunch: Altitude Brunch by Ray's Bar",
+   "set": {
+    "title": "Altitude Brunch at Ray's Bar",
+    "venue": "Ray's Bar"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1d097091-a947-4520-9265-0c2e4a5279c0",
+   "expect": "Paella Tuesday",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "42dd498f-7df8-49c9-9c22-a32253a2473a",
+   "expect": "Tuesday Ladies Night",
+   "set": {
+    "venue": "Cooper's Gastrobar"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d72504ab-2baf-4f12-837c-c99202b74250",
+   "expect": "Brunch: Ibn AlBahr",
+   "set": {
+    "details": "A Sunday brunch offered at Ibn AlBahr, a seafood restaurant on Al Reem Island in Abu Dhabi."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f5f955cd-fd5d-4d18-818b-6cf3235ce0d3",
+   "expect": "Euphoria Saturday Night",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "07ac1de7-1ac9-4c36-8f25-a56f0dd36c79",
+   "expect": "Weekday Day Pass",
+   "set": {
+    "details": "Weekday beach access passes for adults, children and families, plus cabanas. Under-18s must be accompanied."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "14291540-8df5-4984-8c7b-347592b4b620",
+   "expect": "Ladies' Night at Pacifico Tiki",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f0ffdefa-be6e-4c55-b1c7-bbb9f527dc04",
+   "expect": "Ladies' Night at Ray's Bar",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3eef09e7-4983-4101-be61-9bcf2ec35d2d",
+   "expect": "All-inclusive daycation: Rixos Marina",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a09d56dc-0a6f-4a60-80db-25443cc0a630",
+   "expect": "Brunch: The Grand Brunch at Fairmont Bab",
+   "set": {
+    "venue": "Fairmont Bab Al Bahr",
+    "title": "The Grand Brunch at Fairmont Bab Al Bahr"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2ab82a9a-d7d6-4b32-b696-efe48486304b",
+   "expect": "Mixed Grill Monday",
+   "set": {
+    "deal_type": "dinner"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3af33282-0ec1-4bda-82b0-cdd19dbea963",
+   "expect": "Mini Maniax Mornings",
+   "set": {
+    "venue": "Air Maniax Motor City"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "63764150-5349-42cb-90bb-e33b86beeb5a",
+   "expect": "Ladies Night",
+   "set": {
+    "venue": "AMOO Restaurant & Cafe"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7ccfdbde-3e5d-43c5-bae2-ef8a4926d797",
+   "expect": "Anise Saturday Family Brunch",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "359ff761-7e15-4ada-b646-e5c5d84f2835",
+   "expect": "Premium Afternoon Tea Experience",
+   "set": {
+    "details": "Three-course afternoon tea on the 122nd floor with soft drinks, tea, coffee and half a bottle of sparkling wine per person."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e6bd149a-726d-49b0-9eb3-832d7020bbab",
+   "expect": "Filipino Karaoke Night",
+   "set": {
+    "details": "Friday karaoke night with an unlimited Filipino buffet and prizes. Kids below 5 dine free."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4ef9d434-13e9-454c-a639-356c15b7b6ea",
+   "expect": "BDP Sunsets",
+   "set": {
+    "venue": "Bar Du Port"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0fc54a16-6261-409b-b3de-25b1bced7d19",
+   "expect": "Sunday Bowling and Happy Hour",
+   "set": {
+    "venue": "Brass Monkey Motor City"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "51cac061-f104-42ba-b9e8-24cdb944e02f",
+   "expect": "Cove Beach Sunbed Day Pass",
+   "set": {
+    "venue": "Cove Beach"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6c4e5bf7-9a2d-4377-a6bf-7de2eae82824",
+   "expect": "Italian Saturday Brunch",
+   "set": {
+    "venue": "Felicità"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8f67a738-0182-4f40-a615-df030075f3d7",
+   "expect": "Teppanyaki Set",
+   "set": {
+    "details": "A Teppanyaki dining set at the Izakaya restaurant in the JW Marriott Marquis Hotel Dubai, where expert chefs cook on a sizzling teppan display and guests can add a paired beverage selection. Offered on Wednesday and Sunday evenings, with advance booking required."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2bee9f5b-8eb4-430c-8930-9ac5c25ff520",
+   "expect": "Brunch After Dark",
+   "set": {
+    "details": "A Sunday evening brunch at Lucky Voice karaoke venue in the Grand Millennium Dubai, featuring sharing platters, unlimited selected house beverages, and a live DJ. Runs 7 PM to 10 PM every Sunday."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b59c9239-b060-466b-8b2f-81b900705875",
+   "expect": "Jungle Steak Duo",
+   "set": {
+    "details": "A steak platter for two carnivores, served Mondays only."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "866e2926-f22f-4b9a-9877-3cbd2e30aafe",
+   "expect": "Ladies' Night at McGettigan's Factory",
+   "set": {
+    "price_text": "Three drinks and AED 75 off food"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "ad49e5a2-c675-4e32-83e1-801daa2e3271",
+   "expect": "L'ora d'Oro Golden Hour Special - Solo A",
+   "set": {
+    "title": "L'ora d'Oro Golden Hour Special"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f59d97d8-463a-49c9-88fa-55f2ce6aca6d",
+   "expect": "Weekend Roast",
+   "set": {
+    "price_text": "AED 99 roast for one; bottle of wine with roast for AED 189"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "61b0dba9-e2f1-4be7-be5c-12c645ea995d",
+   "expect": "Tomahawk Nights",
+   "set": {
+    "details": "Two-person Australian tomahawk steak set with sides, sauces, a bottle of house wine and live entertainment."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "36272fbe-28e7-45f7-ba2e-cbf01e322848",
+   "expect": "Live DJ at ROKA",
+   "set": {
+    "details": "Live DJ sets at ROKA Business Bay in Dubai, held Thursday to Saturday from 7pm onwards."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2353a38d-fa08-4720-9c8c-0955c394276a",
+   "expect": "Friday Brunch at The Hide",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4370e0e7-8ea2-48a3-be8d-99fb0c1f4932",
+   "expect": "Steak & Wine Wednesday's",
+   "set": {
+    "title": "Steak & Wine Wednesdays"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "003c5342-f4d9-48d3-a42f-e9414c106b1f",
+   "expect": "Dutty Wine Brunch",
+   "set": {
+    "details": "Saturday wine brunch with four packages, Afro-Caribbean sharing plates and live DJs, running about 4.5 hours."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "96d5bdf1-d2eb-4881-836d-58c1f406315d",
+   "expect": "Ebisu Business Lunch",
+   "set": {
+    "details": "Weekday business lunch with signature Zuma dishes; choose the set menu or à la carte."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "01c5a3cf-4b95-435c-b9e4-1001ab72dd50",
+   "expect": "Yashoku Night Brunch",
+   "set": {
+    "details": "Yashoku Night Brunch at Zuma Dubai, a Japanese restaurant in DIFC, held every Wednesday night from 21:00.",
+    "venue": "Zuma Dubai (lounge)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e092308f-792c-4d72-81a5-3dee1bc9a630",
+   "expect": "House Beverages for AED 5 (Blissful Hour",
+   "set": {
+    "venue": "Socials Tourist Restaurant & Bar"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0b4e8b1e-8f73-49cc-8017-d3f4694996a5",
+   "expect": "Afro Oasis Ladies Day at Lumi Beach",
+   "set": {
+    "ladies_only": false
+   }
+  },
+  {
+   "table": "deals",
+   "id": "266856f8-f5c0-4231-9382-5f0ee27a117c",
+   "expect": "Sunday Brunch",
+   "set": {
+    "details": "Sunday brunch buffet at Taier Al Monal in Abu Shagara, Sharjah, running 11 am to 4 pm on Sundays. Adults pay AED 49 and children AED 24, with halwa puri and a live omelette counter."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "07897093-9908-4ffc-80f2-5ed0211379ea",
+   "expect": "Special Dawat Menu",
+   "set": {
+    "venue": "Taier Al Monal Restaurant"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "76dfdbff-75c8-4abc-ae82-045cdc4ec8ed",
+   "expect": "Ladies-Only Winter Bonfire Night",
+   "set": {
+    "venue": "Kite Beach Center"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0a17fa27-0ee0-483e-9c73-69040dc90401",
+   "expect": "New York, New Year Eve Set Menu at Brook",
+   "set": {
+    "title": "New York, New Year: New Year's Eve Set Menu at Brooklyn Chop House"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f8015d6-ab0a-44c5-a017-41f5d37afb57",
+   "expect": "St. Patrick's Brunch",
+   "set": {
+    "description": "St. Patrick's Day brunch at Cooper's in Abu Dhabi, featuring an outdoor brunch buffet on the terrace, pool access, and live entertainment by Double Shot Duo."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8518139a-45a7-4a97-93dc-123dee54b5e1",
+   "expect": "White Christmas Lunch at ILIOS",
+   "set": {
+    "venue": "ilios Restaurant, Al Hudayriyat Island"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c179c95-ab6e-4ea4-b332-4496257cc4cb",
+   "expect": "Christmas Eve with Us at Loca",
+   "set": {
+    "title": "Christmas Eve at Loca"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e97a5122-1076-49dd-b03c-af1438c36482",
+   "expect": "Elf Adventure: Winter Camp",
+   "set": {
+    "price_min_aed": 200
+   }
+  },
+  {
+   "table": "events",
+   "id": "0fd1b6da-812b-4fce-89e8-b77b66f33c50",
+   "expect": "Saadiyat Nights - Kadim AlSahir Live at ",
+   "set": {
+    "title": "Saadiyat Nights: Kadim AlSahir Live in Abu Dhabi"
+   }
+  },
+  {
+   "table": "events",
+   "id": "db99e9cf-1277-4d25-bdf7-9c2b514eed64",
+   "expect": "Christmas Eve & Christmas Day Dinner at ",
+   "set": {
+    "price_min_aed": 308
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "expect": "New Year's Eve at Salt & Sea, Fairmont A",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1deef6d4-5643-4ad7-a19e-6e4574f416ea",
+   "expect": "Al Ain International Hunting & Equestria",
+   "set": {
+    "venue": "ADNEC Centre Al Ain"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d7858bfc-24ce-4cb8-87cc-9e263205665f",
+   "expect": "Poolside New Year Brunch",
+   "set": {
+    "description": "A New Year poolside celebration with a New Year platter, two refreshing drinks and pool access. Guests are asked to book their spot in advance."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b58401cb-872b-419e-85ae-c60840f918b6",
+   "expect": "Al Ain AI",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "10f9c19d-17b7-4a06-9781-807a79d090e3",
+   "expect": "Dubai Marathon 4km Fun Run",
+   "set": {
+    "description": "A 4km family-friendly fun run on 17 January, suited to first-timers running together."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5c9939b9-a595-491e-892f-948f7a1165ed",
+   "expect": "SKECHERS Performance Run 2: 16k/10k/5k/3",
+   "set": {
+    "description": "A run in Dubai with 16km, 10km, 5km and 3km distances."
+   }
+  },
+  {
+   "table": "events",
+   "id": "57799f58-45ea-4308-8ce1-0f65efca610f",
+   "expect": "Air Maniax Winter Camp",
+   "set": {
+    "description": "A winter break camp where children enjoy inflatable activities and make new friends, held at select Air Maniax branches. Booking is done through the Air Maniax app."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c7b668c-54ac-4fc2-b3d3-d5de6b3ab605",
+   "expect": "Candlelight: Queen vs. ABBA",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4885dd9-9840-46ab-ab21-eec700034c12",
+   "expect": "Nightly: Matt Merheb & Ryan Alam at Be B",
+   "set": {
+    "price_min_aed": 125
+   }
+  },
+  {
+   "table": "events",
+   "id": "7d0bda9d-4088-495a-83d9-cfd3848903ff",
+   "expect": "New Year's Eve at Belcanto Restaurant",
+   "set": {
+    "price_min_aed": 1499
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c984e18-9810-4bf1-b213-be8ba95af98c",
+   "expect": "Winter Wonderblue Parades",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "0f6fb766-1a9e-4604-8532-41697c206fcc",
+   "expect": "Sake Cellar Dinner with Tony",
+   "set": {
+    "price_text": "AED 580++"
+   }
+  },
+  {
+   "table": "events",
+   "id": "38b0fa7b-de7f-4a16-84c7-e0e7b5894da6",
+   "expect": "Carlita at Bohemia Presents",
+   "set": {
+    "price_text": "From AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a853678c-c42f-47ec-a430-3a8935f87bc1",
+   "expect": "Bohemia Presents Beltran",
+   "set": {
+    "price_text": "Starting from AED 125"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1e6f36b6-98e2-4097-8689-aba9da107417",
+   "expect": "New Year's Eve Celebration at Boracay Ni",
+   "set": {
+    "description": "A New Year's Eve countdown party at Boracay Night Club in Asiana Hotel Dubai, with music and a midnight moment. Two-hour packages include a special buffet at AED 79, unlimited house beverages at AED 159, or both at AED 199."
+   }
+  },
+  {
+   "table": "events",
+   "id": "d417fe86-c1bc-499f-b1e7-77ff6547d29a",
+   "expect": "Christmas Day Brunch at Brunello",
+   "set": {
+    "description": "A Christmas Day brunch served at Brunello, the hotel's restaurant."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fd2022db-6cfb-4620-9fcb-8293e3db57a8",
+   "expect": "Christmas Market",
+   "set": {
+    "description": "A Christmas market held at Bâoli over three days, running each evening from 5PM to 11PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "expect": "New Year's Eve Italian Gala Dinner at Ci",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae2ca71d-5643-4e69-b6f9-a3c8a371c409",
+   "expect": "Roll Racing DXB",
+   "set": {
+    "description": "The next Roll Racing DXB session is set for 25 December at the Dubai Autodrome, where drivers can try to beat the night's fastest time. The King of Speed record is 7.52 seconds, set in an Audi R8."
+   }
+  },
+  {
+   "table": "events",
+   "id": "32d120d2-c1eb-4ec6-9e9f-715110d69841",
+   "expect": "GITEX Global 2027",
+   "set": {
+    "venue": "Dubai Exhibition Centre (DEC), Expo City Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "04017ac2-50df-4201-9ed1-0b5c2a073d8e",
+   "expect": "DXB Winter Festival Christmas Celebratio",
+   "set": {
+    "description": "A Christmas celebration evening at Dubai Festival City Mall's South Gate Entrance. Entry is ticketed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6911d4a-45b5-438b-81a3-55212a7674ba",
+   "expect": "New Year's Eve at DXB Winter Festival",
+   "set": {
+    "description": "A night to welcome the new year at DXB Winter Festival, Dubai Festival City Mall."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bc624a27-cdeb-4b82-ba04-4530d14e4d53",
+   "expect": "Morning rise gentle Yoga, Meditation and",
+   "set": {
+    "description": "A gentle early-morning yoga and meditation session with sound healing."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bbd7ca59-bb53-44d7-8a52-68b7007bd1eb",
+   "expect": "The Australian Pink Floyd Show",
+   "set": {
+    "description": "A tribute concert celebrating the music of Pink Floyd, staged at Dubai Opera to close out the year."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e86c570-fc93-465d-8a60-65c9122e52b3",
+   "expect": "Sugar Daddy - The Play",
+   "set": {
+    "description": "A social comedy play about a young man or woman who enters a relationship with a wealthy figure, exploring modern relationships built on mutual interests and material expectations. Presented by Al Qaiser Events at Dubai Opera."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4",
+   "expect": "Emaar Polo Cup (8th Edition)",
+   "set": {
+    "description": "The 8th edition of the Emaar Polo Cup at Dubai Polo & Equestrian Club."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b11a568-c7a0-49b9-b48a-5f2eb1daa670",
+   "expect": "Christmas at Garden by Kitchen6",
+   "set": {
+    "price_text": "AED 275 with soft drinks; AED 475 with house beverages; AED 675 with Champagne; kids 6–12 AED 175"
+   }
+  },
+  {
+   "table": "events",
+   "id": "abb2cd9f-21c6-455c-85ca-51ee560fc300",
+   "expect": "New Year Eve The Final Toast – Mystery o",
+   "set": {
+    "title": "New Year's Eve The Final Toast – Mystery on 8"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8af23f-4f14-4f15-a86a-1e79a7e9d553",
+   "expect": "Club Canary: New Year's Eve Party",
+   "set": {
+    "price_min_aed": 595
+   }
+  },
+  {
+   "table": "events",
+   "id": "9785246b-cdc6-41c1-a2fe-e321236d199d",
+   "expect": "Run for Your Life 2027 - Powered by Kcal",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "expect": "New Year's Eve Gala Dinner at Jumeirah B",
+   "set": {
+    "price_min_aed": 6000,
+    "description": "A New Year's Eve gala dinner with live cooking stations and international buffet, plus performances by the 12-piece Falcon Band. Guests watch the countdown and fireworks over the Jumeirah coastline."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a84237ac-f50e-479b-8e7a-0d68f3b79c95",
+   "expect": "Carnevale Viareggio New Year's Eve Masqu",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1679043c-4f47-4a3e-b1a5-81b0a098039e",
+   "expect": "La Perle New Year's Day 2027 Show",
+   "set": {
+    "description": "A New Year's Day evening show at La Perle with world-class entertainment, offered at two sessions."
+   }
+  },
+  {
+   "table": "events",
+   "id": "506f30a1-035f-49da-b31a-ddc5b4473496",
+   "expect": "Dude, We Forgot Christmas!",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8448bb4-fbc6-44bc-8af3-8b929c863ff2",
+   "expect": "Winter at LEGOLAND Dubai",
+   "set": {
+    "description": "A winter season at LEGOLAND Dubai with festive fun and family adventures, running from 12 December 2026 to 10 January 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "9d97a2ab-1bfb-41dd-95e9-c800992424a7",
+   "expect": "ABBA Reunion – A Christmas Special",
+   "set": {
+    "price_min_aed": 245
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a0ca54e-4cab-4895-9827-d922db1ff75e",
+   "expect": "Santa's Grotto Meet and Greet",
+   "set": {
+    "description": "Santa welcomes children to his Grotto for a festive meet and greet and photo, with a gingerbread to decorate included. Held at Mezzanine Bar & Kitchen in Souk Madinat Jumeirah, Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f79dace6-f3bc-44ad-8fb4-7b0f8b733de5",
+   "expect": "Christmas Day Brunch at NUMÂ",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2d2c438e-1904-4cfa-95e0-628bf563fde6",
+   "expect": "Holiday Movie Season at Reel Cinemas",
+   "set": {
+    "venue": "Reel Cinemas"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbcc943e-7d3b-4dd2-a2a5-defcc620fcfb",
+   "expect": "Home Alone (Big Screen Re-release)",
+   "set": {
+    "venue": "Reel Cinemas"
+   }
+  },
+  {
+   "table": "events",
+   "id": "52e5d4bc-72b8-4be4-acee-0c73b4d79c72",
+   "expect": "New Year’s Eve Gala Dinner at Six Senses",
+   "set": {
+    "description": "Start with canapés and live saxophone in the lobby, then head to LOAM for a gala dinner with a live trio."
+   }
+  },
+  {
+   "table": "events",
+   "id": "f7aa6cc0-c2a6-420c-9b17-faaa20b4a042",
+   "expect": "UBK Christmas Day Lunch",
+   "set": {
+    "category": "food"
+   }
+  },
+  {
+   "table": "events",
+   "id": "634e4454-eb80-4cd2-ad97-bc0ed6f2d322",
+   "expect": "Peril at the Glasshouse At The New Coven",
+   "set": {
+    "title": "Peril at the Glasshouse"
+   }
+  },
+  {
+   "table": "events",
+   "id": "83b7ee1a-6883-4db0-8e28-657bbdc7a564",
+   "expect": "House Rules with Omri (Collecting Dots) ",
+   "set": {
+    "description": "DJ Omri, founder of Collecting Dots Records, plays groove-led house music at The Penthouse on a Saturday night."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a66d7e2-e3d0-44cd-9c5d-f91fcaca56e4",
+   "expect": "Trellis Hospital Community Run (March)",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "expect": "Trellis Hospital Community Run (May)",
+   "set": {
+    "price_min_aed": 126,
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f1c0df95-76fa-4f1f-b261-a4134b4e4587",
+   "expect": "New Year's Eve gala dinner at The Stage",
+   "set": {
+    "category": "food"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0853b6c7-2b2b-4d5a-ba4d-bb4b7c9e27b8",
+   "expect": "New Year's Eve at Villamoré",
+   "set": {
+    "description": "A family New Year's Eve at Villamoré, Kempinski Hotel & Residences Palm Jumeirah. The night includes an international buffet, live performances, a live band, singer and DJ, a midnight countdown, and a magician with activities for children and adults."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8b16e469-19e3-4587-bd6d-20ed6fae7147",
+   "expect": "Christmas Brunch at ZIYA",
+   "set": {
+    "venue": "ZIYA, Anantara Downtown Dubai Hotel"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da49adf3-47fc-464e-bfa8-bcee87f3a4fe",
+   "expect": "Christmas Eve Dinner at JAZ Miramar Al A",
+   "set": {
+    "description": "A festive buffet dinner on Christmas Eve featuring seasonal favourites and treats. Up to two children aged 3–5 dine free."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fb347d5-94ea-45a3-a263-446d9173724b",
+   "expect": "Christmas Day at Radisson Blu Resort Fuj",
+   "set": {
+    "description": "Radisson Blu Resort Fujairah invites guests to celebrate Christmas Day at the resort."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b185c60-b28e-49c1-86ae-bb2c33db93b4",
+   "expect": "Guided Trip into Wadi Wurayah",
+   "set": {
+    "description": "Participants walk the trails, see the waterfall and freshwater pools, and support conservation in a UNESCO Biosphere Reserve."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8",
+   "expect": "Flames of Christmas",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ca98764b-672f-4394-8f09-13a9f7b35e5f",
+   "expect": "Moroccan New Year's Eve at Dar Zellij",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "90133797-9c5a-4ab0-bd33-0804f9987ece",
+   "expect": "Under The Stars New Year's Eve Dinner at",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "20ee1a5b-82a0-4c21-9a6e-7dd11395eb78",
+   "expect": "Winter Wonderland at RAK Mall",
+   "set": {
+    "description": "Winter Wonderland at RAK Mall in Ras Al Khaimah, a festive family event with Santa and his elves, magic and bubble shows, character mascots, and kids' workshops, face painting, balloon twisting and interactive games. Runs on weekends.",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "4192b596-ca6f-43af-91a4-4588b7cd90c4",
+   "expect": "Desi New Year's Eve Celebration 2027",
+   "set": {
+    "kid_friendly": true,
+    "description": "A Desi-style New Year's Eve party at Socials & Masala by Socials in Ras Al Khaimah. Features live DJ Nikin playing Bollywood, commercial, Punjabi and South music, with unlimited food and drinks packages, views of Al Mareedh Beach fireworks, and family-friendly dining."
+   }
+  },
+  {
+   "table": "events",
+   "id": "86d59fb9-eafd-40f8-98a1-61334cd73e93",
+   "expect": "Christmas Eve Dinner at The Frisky Fox (",
+   "set": {
+    "title": "Christmas Sessions at The Frisky Fox"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f48d357-44ba-4b0a-880c-612cdeb07bb1",
+   "expect": "Art Trip to a Petting Farm in Fili: Obse",
+   "set": {
+    "description": "An observational drawing trip to a petting farm in Fili, starting from Al Madam Art Centre."
+   }
+  },
+  {
+   "table": "events",
+   "id": "368c372a-4b60-422d-841b-744405f43284",
+   "expect": "Al Qasimia University Ramadan Majlis",
+   "set": {
+    "venue": "Al Qasimia University"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9375615a-2871-475d-b5ae-6f47da9e7331",
+   "expect": "Pool & Beach Day Pass",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c408b76-1ce5-4171-82b7-63cf8df7e71d",
+   "expect": "Christmas Eve Dinner at Nohobar and Gril",
+   "set": {
+    "price_text": "AED 275",
+    "title": "Christmas Eve Dinner at NoHo Bar & Grill",
+    "venue": "NoHo Bar & Grill, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa"
+   }
+  },
+  {
+   "table": "events",
+   "id": "78cddc2e-4f55-4eaf-a22d-efb3c111149f",
+   "expect": "Christmas Day Brunch at Nuska Beach",
+   "set": {
+    "end_date": "2026-12-25"
+   }
+  },
+  {
+   "table": "events",
+   "id": "432e14ae-087b-40f3-acb1-fe87a7d59745",
+   "expect": "The Nutcracker in KRASOTA Restaurant",
+   "set": {
+    "price_min_aed": 1600
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fe9c6d87-34c5-49ee-a999-125d817d96e6",
+   "expect": "Soluna Poolside Single Sun Lounger (Week",
+   "set": {
+    "area": "Business Bay"
+   }
+  },
+  {
+   "table": "events",
+   "id": "02dd7dac-bf8c-42fa-9eed-aa54603fdfbb",
+   "expect": "Christmas Day Feast at The Nine",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3a713a8c-f208-42b9-9b6d-410eeffed6ae",
+   "expect": "Christmas Eve Dinner, Palm Jumeirah",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "56288406-4227-405d-8f3f-37edfbba2333",
+   "expect": "Winter Camp 2026 (4 to 6 years): Abstrac",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5be894f5-4339-404e-8233-44a87e3e12fd",
+   "expect": "Kalba FC vs Baniyas FC",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "658a7575-5d81-478d-ae9f-c533110be049",
+   "expect": "Sotto La Neve Christmas Eve Dinner at Ri",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b4bc229f-33e1-4913-a890-e4e09ab9554a",
+   "expect": "Italian Christmas Eve Dinner at Cinque",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bd33c8a3-f960-4ab6-851f-024f4f5e92fb",
+   "expect": "Dubai Busking Experience at Bluewaters I",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d8a28cd6-ccf6-4c2d-a93f-b925b7c9f786",
+   "expect": "Ajman Half Marathon 2026",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e4eea02f-b906-4523-95f9-b899f4d9f3ee",
+   "expect": "Cinema Space: The Muppet Christmas Carol",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dacc3390-1591-4dc4-883b-add6e18bff02",
+   "expect": "Day pass: Al Raha Beach Resort & Spa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7cd68f25-ad1b-4f23-ac0a-588f3ce4d20b",
+   "expect": "Ladies Day with Bottomless Drinks",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "4fcba347-9f4e-4074-a100-919d6e8017ab",
+   "expect": "Wednesday Poolside Bottomless Drinks and",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c7d4631-b059-464d-85b4-ca1327e6f130",
+   "expect": "Winter World at Al Qana",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "03401f66-7e2f-4110-8123-a303db1529c1",
+   "expect": "Lost Frequencies Live at Bohemia",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3cd74ebe-8536-4d6f-a0a8-8b4bbe9b5674",
+   "expect": "Birds of Paradise New Year's Eve Celebra",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f06778f3-5905-4daf-95bb-68158636a2dc",
+   "expect": "Christmas Event",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b126253-6311-4469-baed-29c3e14ef7b0",
+   "expect": "Christmas Eve Night at Noho Bar & Grill",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7ea19ffb-9cc6-45fb-b0b6-45ca11da035a",
+   "expect": "Santa and Friends at RAK Mall",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "60c9504f-22bb-43c6-b251-1135203ccadf",
+   "expect": "Winter Wonderland",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b72273cf-59fa-4a9f-8a18-95e8f6a8e40c",
+   "expect": "Gingerbread Decorating for Kids",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "da1146ae-1bee-4928-9d98-6094151000b2",
+   "expect": "Community Run at The Ripe Market – Run 5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aa1db280-ee52-4390-8b32-cf615005f189",
+   "expect": "Christmas Day MEGA Brunch",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4e4315a7-0898-44a6-88b4-1d69f9fd4bf0",
+   "expect": "Christmas Day Buffet at Canvas Restauran",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd2fb681-53d5-4db9-8397-e57a69d91530",
+   "expect": "URBN Christmas Eve at Be Beach",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
