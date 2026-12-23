@@ -216,14 +216,18 @@ def ig():
             return None
     res, todo, n = [], [], 0
     no = lambda x, w: res.append({"id": x["id"], "t": x["_t"], "name": x.get("title") or x.get("name"), "url": x["official_url"], "nopage": w})  # noqa: E731
-    for h, xs in sorted(by.items(), key=lambda kv: -len(kv[1])):
+    ex, fut, t0 = cf.ThreadPoolExecutor(6), [], time.time()
+    soon = lambda x: x.get('start_date') if (x.get('start_date') or '') >= TODAY else TODAY if x['_t'] == 'events' else '2026-12-28'  # noqa: E731  (najpierw najbliższe wydarzenia, potem oferty)
+    for h, xs in sorted(by.items(), key=lambda kv: (min(soon(x) for x in kv[1]), -len(kv[1]))):
         n += 1
+        if time.time() - t0 > float(os.environ.get('IG_MIN') or 130) * 60:
+            [no(x, 'czas') for x in xs]; continue
         if LIMIT and len(todo) >= LIMIT:
             break
         if not h:
             [no(x, "brak konta") for x in xs]; continue
         posts, err = {}, ""
-        for lim in (50, 20):
+        for lim in (25, 12):
             resp = requests.get(f"{G}/{me}", params={"fields": f"business_discovery.username({h}){{media.limit({lim}){{caption,timestamp,permalink,media_type,media_url,thumbnail_url,children{{media_type,media_url}}}}}}", "access_token": tok}, timeout=60)
             r = resp.json()
             if "error" not in r:
@@ -235,13 +239,14 @@ def ig():
         for x in xs:
             p = posts.get(code(x["official_url"]))
             if not p:
-                no(x, err or "posta nie ma wśród 50 ostatnich"); continue
+                no(x, err or "posta nie ma wśród 25 ostatnich"); continue
             us = [c.get("media_url") for c in ((p.get("children") or {}).get("data") or []) if c.get("media_type") == "IMAGE"][:4] or [p.get("media_url") if p.get("media_type") == "IMAGE" else p.get("thumbnail_url")]
             im = [s for s in (shrink(u) for u in us if u) if s]
-            todo.append((x, [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": s}} for s in im]
+            fut.append(ex.submit(judge, x, [{"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": s}} for s in im]
                          + [{"type": "text", "text": f"SOURCE: Instagram post of @{h}, posted {p.get('timestamp', '')[:10]} (a year or month not written in the post follows from this date).\nCAPTION: {(p.get('caption') or '')[:2500]}"}]))
-    with cf.ThreadPoolExecutor(8) as ex:
-        res += list(ex.map(lambda p: judge(*p), todo))
+        if n % 20 == 0:
+            print(f"FA|ig|{n} kont|{len(fut)} kart|{(time.time() - t0) / 60:.0f} min", flush=True)
+    res += [f.result() for f in fut]
     return res
 
 
