@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cachefix  # noqa: E402
 import run as R  # noqa: E402
 
-PART = os.environ["PART"]
+PART = os.environ.get("PART", "")
 MAX_USD = float(os.environ.get("MAX_USD") or 1)
 LIMIT = int(os.environ.get("LIMIT") or 0)
 HAIKU, SONNET = "claude-haiku-5-5", "claude-sonnet-5-6"
@@ -21,6 +21,7 @@ TODAY = R.today_uae().isoformat()
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
 cl = anthropic.Anthropic(max_retries=6)
 LOCK = threading.Lock()
+SONNET_ON = True
 
 FALSE = """NOT problems (never report): details the source does not mention; small wording differences; a price that is one of several prices on the source;
 the card's doors time when the source has doors and a later start; times that fit inside the source's times; end time after midnight with end_date equal to start_date;
@@ -122,7 +123,7 @@ def judge(x, src):
         out["h"] = a
         miss = [m for m in a.get("missing") or [] if x["_t"] != "places" and m.get("field") in ("start_time", "price_text", "days_of_week") and not slim(x).get(m["field"])]
         a["missing"] = miss
-        if a.get("match") == "other" or a.get("problems") or miss:
+        if SONNET_ON and (a.get("match") == "other" or a.get("problems") or miss):
             out["s"] = ask(SONNET, R2, mk(9000, f"JUNIOR CHECKER SAID: {json.dumps(a, ensure_ascii=False)[:1500]}\n"), 1200)
     except Exception as e:  # noqa: BLE001
         out["err"] = f"{type(e).__name__}: {str(e)[:120]}"
@@ -269,10 +270,46 @@ def cards():
         return [y for r in ex.map(one, B) for y in r]
 
 
-res = cards() if PART == "cards" else ig() if PART == "ig" else www(PART)
-os.makedirs("/tmp/fa", exist_ok=True)
-json.dump(res, open(f"/tmp/fa/{PART}.json", "w", encoding="utf-8"), ensure_ascii=False)
-c = collections.Counter("err" if r.get("err") else "nopage" if r.get("nopage") else ("s:" + str((r["s"] or {}).get("action"))) if r.get("s") else ("h:" + str((r.get("h") or {}).get("match"))) if r.get("h") else "issue" for r in res)
-print(f"FA|{PART}|SUMA|{len(res)}|{dict(c)}|{cachefix.COST['usd']:.2f} USD")
-for r in [r for r in res if r.get("err")][:5]:
-    print("FA|ERR|", r["err"])
+def ig_nightly():
+    """Co noc (23.12.2026, Bartosz: „trzeba dodać do stałych reguł sprawdzania”): karty z linkiem do posta, jeszcze nieporównane z postem i plakatem –
+    najbliższe wydarzenia najpierw, sam Haiku (ok. 0,0005 USD za kartę). Zgłoszenia idą do audit/content_issues.txt (open), poprawia je kontrola treści."""
+    root = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    sf = os.path.join(root, "audit/ig_source_checked.json")
+    st = json.load(open(sf, encoding="utf-8")) if os.path.exists(sf) else {}
+    global load, SONNET_ON
+    SONNET_ON, l0 = False, load
+    old = (R.today_uae() - dt.timedelta(days=30)).isoformat()
+    todo = [x for t in ("events", "deals", "places") for x in l0(t) if re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/", x.get("official_url") or "") and st.get(x["id"], "") < old]
+    todo.sort(key=lambda x: (st.get(x["id"], ""), max(x.get("start_date") or "2026-12-28", TODAY)))
+    ids = {x["id"] for x in todo[:int(os.environ.get("IG_CARDS") or 60)]}
+    load = lambda t: [x for x in l0(t) if x["id"] in ids]  # noqa: E731
+    out, n = [], 0
+    for r in ig():
+        if r.get("nopage") in ("limit", "czas") or r.get("err"):
+            continue  # nieprzeczytane z powodu limitu – wróci następnej nocy
+        st[r["id"]] = TODAY
+        h = r.get("h") or {}
+        for q in (h.get("problems") or []) + [{"field": m["field"], "source": f"brak na karcie, źródło podaje: {m.get('value')}", "quote": m.get("quote")} for m in h.get("missing") or []]:
+            n += 1
+            c = lambda v: re.sub(r"[|\n]", "/", str(v or ""))  # noqa: E731
+            out.append(f"{TODAY} | {r['t'][:-1]} | {r['id']} | {c(r['name'])} | ig:{c(q.get('field'))} | {c(q.get('source'))[:200]} [post: „{c(q.get('quote'))[:120]}”] | open")
+    if out:
+        open(os.path.join(root, "audit/content_issues.txt"), "a", encoding="utf-8").write("\n".join(out) + "\n")
+    json.dump(st, open(sf, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    print(f"FA|ig_nightly|kart {len(ids)}|zgłoszeń {n}|{cachefix.COST['usd']:.3f} USD")
+
+
+def main():
+    if PART == "ig_nightly":
+        return ig_nightly()
+    res = cards() if PART == "cards" else ig() if PART == "ig" else www(PART)
+    os.makedirs("/tmp/fa", exist_ok=True)
+    json.dump(res, open(f"/tmp/fa/{PART}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    c = collections.Counter("err" if r.get("err") else "nopage" if r.get("nopage") else ("s:" + str((r["s"] or {}).get("action"))) if r.get("s") else ("h:" + str((r.get("h") or {}).get("match"))) if r.get("h") else "issue" for r in res)
+    print(f"FA|{PART}|SUMA|{len(res)}|{dict(c)}|{cachefix.COST['usd']:.2f} USD")
+    for r in [r for r in res if r.get("err")][:5]:
+        print("FA|ERR|", r["err"])
+
+
+if __name__ == "__main__":
+    main()

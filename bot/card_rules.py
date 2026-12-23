@@ -273,6 +273,20 @@ def clean_title(title):
 _BAD_VENUE = re.compile(r"^\s*([A-Za-z][A-Za-z ]{2,20}?)\s+\1,\s*\1\s+United Arab Emirates\s*$", re.I)
 
 
+_FREE_PLACE = re.compile(r"\b(corniche|sou[kq]|fish market|gold market|camel market|central market|friday market|mosque|masjid|public beach|promenade|dam|murals|waterfront market|"
+                         r"wadi|lakes?|flower market)\b", re.I)
+_PAID_PLACE = re.compile(r"kayak|paddle|horse|equestrian|tours?\b|cruise|safari|resort|hotel|adventure|bounce|maniax|waterpark|museum|centre\b|center\b|zip ?line|abra|boat|park\b(?!ing)|"
+                         r"tickets?|entry fee|admission|by permit|guided visits?|per (?:person|adult|child)|AED|Dhs|food hall|time out|grand mosque|jumeirah mosque|shawka", re.I)
+
+
+def free_place(name, category, price_text, desc):
+    """23.12.2026 (pełny przegląd): ok. 25 otwartych miejsc (corniche, souki, meczety, tamy) miało is_free = false bez żadnej ceny i nie było ich
+    w filtrze „Free”. True tylko dla nazw miejsc ogólnodostępnych, gdy ani cena, ani opis nie mówią o opłacie."""
+    if price_text or not _FREE_PLACE.search(name or "") or category in ("kids", "active"):
+        return False
+    return not _PAID_PLACE.search(f"{name} {desc or ''}")
+
+
 def dup_venue(v):
     """23.12.2026 (pełny przegląd): „Cooper's Gastrobar, Cooper's”, „Zuma Dubai (lounge), Zuma Dubai” – ta sama nazwa dwa razy.
     Zostaje dłuższy z dwóch PIERWSZYCH członów, gdy jeden zawiera się w drugim od początku; adres po przecinku zostaje. None = bez zmian."""
@@ -323,7 +337,7 @@ CHILD_PRICE = re.compile(
     + r"|\b" + _AED + r"[\d,.]*\s?(?:per|for|/)\s?(?:a\s)?" + _KID + r"\b"            # „AED 65 per child”
     + r"|\b" + _KID + r"\b[^.;|\n]{0,25}\b(?:eat|dine|go|enter)\s+(?:for\s+)?free\b",  # „kids 6 and under eat free”
     re.I)
-NO_KIDS = re.compile(r"adults?[- ]only|\bno (?:kids|children)\b|(?:kids|children)[^.;|\n]{0,20}\bnot (?:allowed|permitted|admitted)", re.I)
+NO_KIDS = re.compile(r"adults?[- ]only|\b(?:18|21)\s?\+|\b(?:over|above) (?:18|21)s?\b|(?:under|children under) 1\d (?:will )?not|\bno (?:kids|children)\b|(?:kids|children)[^.;|\n]{0,20}\bnot (?:allowed|permitted|admitted)", re.I)
 
 
 # 20.12.2026 03:07 (część I): 7 kart z kid_friendly = false, choć opis mówi wprost o dzieciach („A workshop for children aged 3 to 5”,
@@ -331,7 +345,10 @@ NO_KIDS = re.compile(r"adults?[- ]only|\bno (?:kids|children)\b|(?:kids|children
 CHILD_CONTENT = re.compile(
     r"\bfor (?:children|kids) aged\b|\b(?:workshop|camp|class|session|show) for (?:young |little )?(?:children|kids)\b"
     r"|\bkids['’]? (?:corner|buffet|club|activities|zone|area|menu)\b|\bchildren['’]s (?:package|menu|buffet|activities|corner)\b"
-    r"|\bactivities for (?:younger guests|children|kids|little ones)\b", re.I)
+    r"|\bactivities for (?:younger guests|children|kids|little ones)\b"
+    # 23.12.2026 (pełny przegląd: ponad 80 kart bez oznaczenia dla dzieci)
+    r"|\b(?:whole|all the) family\b|\bfamily[- ]friendly\b|\bfamily (?:day|fun|brunch|event|activities)\b|\bkids['’]? (?:run|race|rides?|package|station|arena)\b"
+    r"|\bchildren['’]s (?:fun run|ticket|area|show|workshops?)\b|\b(?:under|below)[- ]\d{1,2}s? (?:go|eat|dine|enter|are|get)?\s?(?:for )?(?:free|complimentary)\b", re.I)
 
 
 def child_price(text):

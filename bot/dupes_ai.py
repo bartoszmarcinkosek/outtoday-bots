@@ -15,7 +15,8 @@ MODEL = os.environ.get("BOT_MODEL", "claude-haiku-5-5")
 RULES = """Each numbered line shows two cards (separated by "<>") from OutToday, an app with events, deals and places in the UAE.
 Return the numbers of lines where both cards are THE SAME thing listed twice (same event at the same venue on the same or overlapping dates; same offer at the same venue; same place).
 NOT duplicates: a festival and one of its sub-events; different venues or branches; different dates/sessions of a series; a place and an activity at that place;
-two different offers at one venue; Christmas Eve vs Christmas Day; similar names of different things.
+two different offers at one venue; Christmas Eve vs Christmas Day; similar names of different things; two different parties, workshops, films or shows at one venue.
+SAME: one offer or event posted twice with other wording, another start time or price, or one card that already covers the other card's day.
 Reply with JSON only: {"dup": [numbers]}"""
 
 

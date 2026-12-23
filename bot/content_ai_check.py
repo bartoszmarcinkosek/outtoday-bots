@@ -33,6 +33,12 @@ You get cards as JSON. For each card decide whether a careful human editor would
 - not a reason to go out in the UAE: outside the UAE, online-only, shop or mall sale, a product or ticket pack, ordinary menu or everyday price with nothing special, registration/casting;
 - title problems: ALL CAPS, past year for a future date, raw website text, meaningless code, the character "|";
 - description/details: cut mid-sentence, placeholder text ("to confirm", "book online", "TBA"), promises that sound invented, text about a different item;
+- a price that cannot be right for this kind of thing in the UAE (a five-star hotel night for AED 278, a gala dinner for AED 136: probably US dollars written as AED);
+- is_free false or "paid" on an open public place without any price (corniche, souk, market, mosque, public beach, dam, viewpoint);
+- hours_text that contradicts itself or the description ("Daily" plus other hours for one day, a day listed twice, an opening time in the middle of the night, a tour length instead of hours);
+- a note about a post or page instead of a description ("link in bio", "the post says", "listed as"), or a description that never says what people do there;
+- the same venue name written twice; a social media handle as a name; broken or garbled English;
+- two cards in this list that are clearly the same thing (name the other card's title);
 - alcohol offer in Sharjah; a deal with neither price nor time; an expired valid_until.
 Do NOT report: missing optional fields, style preferences, things you cannot judge without the source page; a package shorter than the time window (e.g. "two hours of drinks" offered any time between 16:00 and 20:00 is correct); an end time after midnight with end_date equal to start_date (parties are filed on the day they start); different weekday and weekend hours explained in the text; events have no ladies_only field; "NYE 2027" in a title for 31 December 2026; kid_friendly true on a brunch, dinner or day pass that states a child price or that children eat free; is_free false on a card whose price_text is "Free to join on Meetup; venue or activity costs may apply" (set that way on purpose: joining is free, the venue or activity may cost); a place whose hours_text already says it is temporarily closed.
 Reply with JSON only: {{"issues": [{{"id": "<card id>", "field": "<field>", "problem": "<max 20 words>"}}]}} — an empty list when all cards are fine."""
@@ -72,6 +78,8 @@ def main():
         if (dt.date.fromisoformat(TODAY) - dt.date.fromisoformat(last or "2026-11-29")).days >= every:
             due.append((last or "2026-11-29", kind, x, h))
     todo = todo[:MAX_ITEMS] + [(k, x, h) for _, k, x, h in sorted(due, key=lambda t: t[0])[:RECHECK]]
+    # 23.12.2026: ten sam lokal obok siebie, żeby model widział powtórzone karty
+    todo.sort(key=lambda t: (t[0], t[1].get("city") or "", re.sub(r"\W+", "", (t[1].get("venue") or t[1].get("area") or "").lower())[:12], t[1].get("start_date") or ""))
     print(f"CX|items {len(items)} | to check {len(todo)} | risk re-check due {len(due)} (taken {min(len(due), RECHECK)})")
     if not todo:
         return

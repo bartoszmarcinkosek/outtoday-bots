@@ -159,6 +159,10 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
                     out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")
+        for r in db.get("places", {"select": "id,name,city,category,price_text,description,is_free", "status": "eq.approved", "limit": "20000"}):
+            if r.get("is_free") is not True and C.free_place(r.get("name"), r.get("category"), r.get("price_text"), r.get("description")):
+                db.update("places", {"id": r["id"]}, {"is_free": True})
+                out("AUTOFIX_FREE", "places", r, "miejsce ogólnodostępne bez opłaty – włączone „Free”")
         import hours_sync as HS   # 23.12.2026: tekst godzin poprawiony, a pole „otwarte teraz” zostawało stare (36 miejsc)
         for r in db.get("places", {"select": "id,name,city,hours_text,hours", "status": "eq.approved", "limit": "20000"}):
             _h = HS.parse(r.get("hours_text"))

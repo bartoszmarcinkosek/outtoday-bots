@@ -15,7 +15,7 @@ concurrency: instagram
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,12 +30,25 @@ jobs:
         run: |
           A=(); [ "$IN_DRY" = "true" ] && A+=(--dry-run)
           python bot/ig_time_image.py "${A[@]}" | tee /tmp/it.log
+      # 23.12.2026: karty z Instagrama porównywane z postem i plakatem (wcześniej nocna kontrola źródeł je pomijała)
+      - if: ${{ inputs.dry_run != true }}
+        continue-on-error: true
+        env:
+          PART: ig_nightly
+          IG_CARDS: "60"
+          IG_MIN: "45"
+          MAX_USD: "0.15"
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python bot/full_audit.py
       - if: ${{ inputs.dry_run != true }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "outtoday-bot"; git config user.email "bot@users.noreply.github.com"
-          git add audit/notime_checked.txt manual/ig-times-*.json 2>/dev/null || true
+          git add audit/ig_source_checked.json audit/content_issues.txt audit/notime_checked.txt manual/ig-times-*.json 2>/dev/null || true
           git diff --cached --quiet || (git commit -qm "Godziny i ceny z grafik Instagrama" && for i in 1 2 3; do git push -q && break; git pull -q --rebase -X theirs || { git rebase --abort; git pull -q --rebase -X theirs; }; sleep $((i*5)); done)
           F=$(grep -oE "IT\|FILE\|.*" /tmp/it.log | cut -d'|' -f3 || true)
           if [ -n "$F" ]; then sleep 5; gh workflow run manual-add.yml -f files="$F"; fi
