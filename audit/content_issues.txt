@@ -1,3 +1,8 @@
+# ZASADY (23.12.2026, Bartosz: „To co znalazłeś to trzeba dodać do stałych reguł sprawdzania”) – pełny opis: projekt, claude/zasady-stale-2026-12-23.md
+# pole „ig:…” = karta porównana z postem i plakatem na Instagramie (cytat „post: …”) – sprawdzaj jak „src:…”: diag_notime_ig / post oficjalnego konta, potem poprawka albo false
+# pole „src:missing” = strona podaje godzinę, cenę lub dni, których karta nie ma – sprawdź cytat i uzupełnij; „src:kids”, „src:hours” – flaga dla dzieci i godziny ze strony
+# „pełny przegląd: …” = sprawa z 23.12 bez pewnej odpowiedzi – rozstrzygnąć u źródła
+# kwota w USD zapisana jako AED jest błędem (nie szumem); poprawna to ta sama kwota × 3,67 w granicach 5%. Nigdy nie wpisuj kwoty przeliczonej.
 2026-11-29 | event | 2987faab-e28c-40da-bba5-02b6c32f7d72 | Experience the Thrill of Dragon Boating | is_free | Set to false, but the price text and description say the introductory session is free. | fixed
 2026-11-29 | event | c04207aa-92d1-4ef9-95e8-f5229f446eb1 | Emaar NYE 2027 at Burj Park | title | Title says NYE 2027, but the event is on 31 December 2026. | false
 2026-11-29 | event | c04207aa-92d1-4ef9-95e8-f5229f446eb1 | Emaar NYE 2027 at Burj Park | description | Describes the source page rather than the event, and the 'extraordinary' claim is unsupported. | fixed
