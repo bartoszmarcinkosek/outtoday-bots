@@ -1,0 +1,13 @@
+{
+ "note": "Kontrola 03:07 (24.12.2026), część B: oferta zniknęła ze strony hotelu (link 404, brak na liście ofert Elite Byblos).",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "6f2ce19b-581a-417e-8b71-671199cac60d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "British Street Food Night"
+  }
+ ]
+}
