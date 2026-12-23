@@ -388,11 +388,12 @@ if __name__ == "__main__":
     if a.mode == "build" and a.kind == "auto" and today < START and os.environ.get("SOCIAL_TEST") != "1":
         print(f"Przed startem ({START}) – bez posta."); sys.exit(0)
     if a.mode == "build":
-        ser = [k for k in P.SERIES if k.startswith(today.isoformat())] if a.kind == "auto" else []
+        ser = [k for k in P.SERIES if k.startswith(today.isoformat())] if a.kind in ("auto", "series") else []
         for k in ser:   # świąteczna seria – 3 posty na dzień
             if k in active_ids(): print(k, "już jest"); continue
             build("fest", today, pid=k)
-        kind = P.due_kind(today) if a.kind == "auto" else a.kind
+        kind = P.due_kind(today) if a.kind == "auto" else (None if a.kind == "series" else a.kind)
+        if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
     elif a.mode == "music-check":   # tylko odczyt: co zwraca biblioteka muzyki Instagrama
