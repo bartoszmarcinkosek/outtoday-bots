@@ -244,27 +244,29 @@ def reel(intro, items, path, cover_path):
     col, kicker, lines, foot = intro
     p = _ff(path)
     im = Image.new("RGBA", (RW, RH), PAL[col] + (255,)); d = ImageDraw.Draw(im)
-    logo(im, 80, 110, 84)
-    d.text((80, 760), kicker, font=sans(36, "SemiBold"), fill=light(PAL[col], .7)); y = 830
-    for ln in lines: d.text((80, y), ln, font=serif(120), fill=CREAM); y += 142
+    logo(im, 80, 250, 84)   # strefa bezpieczna TikTok/IG Reels: góra ~230 px i dół ~500 px zasłania interfejs
+    d.text((80, 700), kicker, font=sans(36, "SemiBold"), fill=light(PAL[col], .7)); y = 770
+    ls, fs = fit_lines(d, " ".join(lines), RW - 260, 116, 80, 3)
+    for ln in ls: d.text((80, y), ln, font=serif(fs), fill=CREAM); y += int(fs * 1.19)
     d.text((80, y + 40), foot, font=sans(40, "Medium"), fill=light(PAL[col], .75))
     ib = bgr(im); cv2.imwrite(cover_path, ib, [cv2.IMWRITE_JPEG_QUALITY, 95])
     for _ in range(int(1.8 * FPS)): p.stdin.write(ib.tobytes())
     prev = ib
     for n, (ph, cat, t, wn, wh, pr) in enumerate(items):
         big = bgr(cover(Image.open(ph).convert("RGB"), int(RW * 1.07), int(RH * 1.07)))
-        o = Image.new("RGBA", (RW, RH), (0, 0, 0, 0)); o.alpha_composite(grad(RW, RH, int(RH * .45), NAVY, 250)); od = ImageDraw.Draw(o)
-        ls, fs = fit_lines(od, t, RW - 160, 92, 64, 3); lh = int(fs * 1.17)
-        yy = RH - 260 - len(ls) * lh - 160
+        o = Image.new("RGBA", (RW, RH), (0, 0, 0, 0)); o.alpha_composite(grad(RW, RH, int(RH * .62), NAVY, 250)); od = ImageDraw.Draw(o)
+        ls, fs = fit_lines(od, t, RW - 260, 86, 60, 3); lh = int(fs * 1.17)
+        nl = sum(1 for tt in (wn, wh, pr) if tt)
+        yy = 1400 - (100 + len(ls) * lh + 20 + nl * 56)   # cały tekst kończy się na 1400 px (nad podpisem TikToka/IG)
         fch = sans(34, "SemiBold"); tw = od.textlength(cat, font=fch); cc = PAL[CYCLE[n % 5]]
         od.rounded_rectangle([80, yy, 80 + tw + 48, yy + 62], 31, fill=light(cc, .8)); od.text((104, yy + 9), cat, font=fch, fill=NAVY); yy += 100
         for ln in ls: od.text((80, yy), ln, font=serif(fs), fill=CREAM); yy += lh
         yy += 20
         for tt in (wn, wh, pr):
-            if tt: od.text((80, yy), tt[:48], font=sans(40, "Regular"), fill=(210, 216, 232)); yy += 56
+            if tt: od.text((80, yy), tt[:42], font=sans(40, "Regular"), fill=(210, 216, 232)); yy += 56
         idx = f"{n + 1} / {len(items)}"
-        od.text((RW - 80 - od.textlength(idx, font=sans(32, "SemiBold")), 140), idx, font=sans(32, "SemiBold"), fill=CREAM)
-        logo(o, 80, 110, 84)
+        od.text((188, 276), idx, font=sans(32, "SemiBold"), fill=CREAM)
+        logo(o, 80, 250, 84)
         oa = np.array(o); a = oa[..., 3:].astype(np.float32) / 255; oc = cv2.cvtColor(oa[..., :3], cv2.COLOR_RGB2BGR).astype(np.float32)
         N = int(2.4 * FPS); last = prev
         for i in range(N):
