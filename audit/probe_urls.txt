@@ -1,4 +1,8 @@
-Ras Al Khaimah | wellness-wednesday | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/wellness-wednesday
-Ras Al Khaimah | full-moon | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/full-moon-reset
-Ras Al Khaimah | season-unwind | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/a-season-to-unwind
-Ras Al Khaimah | ritual25 | https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/the-25-ritual
+Dubai | palm-offers | https://www.anantara.com/en/palm-dubai/offers
+Dubai | gogo | https://www.anantara.com/en/palm-dubai/offers/gogo-family-brunch
+Dubai | palm-mix | https://www.anantara.com/en/palm-dubai/offers/mixology-classes
+Al Ain | sahel | https://www.anantara.com/en/al-sahel-sir-bani-yas/offers
+Dubai | downtown | https://www.anantara.com/en/downtown-dubai/offers
+Dubai | avani | https://www.avanihotels.com/en/deira-dubai/offers
+Dubai | battuta | https://world.nh-hotels.com/en/nh-collection-dubai-ibn-battuta/offers
+Abu Dhabi | santorini | https://www.anantara.com/en/santorini-abu-dhabi/offers

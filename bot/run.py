@@ -226,7 +226,18 @@ class Browser:
         finally:
             ctx.close()
 
+    # 23.12.2026: strony Anantara/Avani/NH pokazują botom ceny „od” w USD, a obok listę wszystkich walut zaczynającą się od AED
+    # („FROM AED AUD BDT … ZMW 278”), więc 278 USD wchodziło do kart jako „AED 278”. Listę walut zamieniamy na jasny opis.
+    CCY_LIST = re.compile(r"\b(?:[A-Z]{3}\s+){12,}[A-Z]{3}\b")
+
     def fetch(self, url: str) -> dict:
+        p = self._fetch(url)
+        for k in ("text", "full_text"):
+            if p.get(k):
+                p[k] = self.CCY_LIST.sub("[currency selector - amount NOT in AED]", p[k])
+        return p
+
+    def _fetch(self, url: str) -> dict:
         """Jak _fetch, ale w trybie paczki drugie przejście bierze stronę z pamięci (bez ponownego pobierania)."""
         memo = self.__dict__.setdefault("_memo", {})
         if BATCH["mode"] == "use" and url in memo:
