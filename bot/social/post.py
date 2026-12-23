@@ -466,13 +466,15 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     kick, big, sub = {
         "nye": (f"NEW YEAR'S EVE & WEEKEND · {rs.upper()}", ["New Year's Eve", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
         "fest": (SER.get("kick", ""), SER.get("big", ["", ""]), f"{len(items)} picks, checked with the organisers."),
-        "mix": (f"MERRY CHRISTMAS · {rs.upper()}", ["Christmas", "& this weekend."], f"{len(items)} picks, checked with the organisers."),
+        "mix": (f"MERRY CHRISTMAS · {rs.upper()}", ["Your festive", "weekend."] if today.day == 24 else ["Christmas", "& this weekend."], f"{len(items)} picks, checked with the organisers."),
         "xmas": (f"MERRY CHRISTMAS · {rs.upper()}", ["Christmas feasts", "& brunches."], f"{len(items)} picks, checked with the organisers."),
         "weekend": (f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
         "free": (f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], "No ticket needed."),
         "deals": ("BRUNCHES & DEALS THIS WEEKEND", ["Your weekend", "brunch, sorted."], f"{len(items)} brunches"),
     }[kind]
-    if style == "reel":
+    if style == "framephoto" or (R.FESTIVE and style == "text" and os.environ.get("SOCIAL_FESTIVE_PHOTO") == "1"):
+        cover = R.card_cover(col(0), cover_photo(items, pool, hi, do_verify, do_sr), kick, big, cities, os.path.join(out, "01_cover.jpg"))
+    elif style == "reel":
         cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     elif style == "photo":
         cover = R.card_photo(cover_photo(items, pool, hi, do_verify, do_sr), kick, " ".join(big), f"{len(items)} picks · {cities}", os.path.join(out, "01_cover.jpg"))

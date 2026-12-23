@@ -160,7 +160,8 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
           "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "photos": man.get("photos", []), "variant": man.get("variant"),
           "hour": P.SERIES.get(pid, {}).get("hour", PUBLISH_FROM)}
-    set_state(st); mail(st, note)
+    set_state(st)
+    if os.environ.get("SOCIAL_NOMAIL") != "1": mail(st, note)
     return st
 
 
@@ -274,7 +275,7 @@ def publish(st):
     ig = ids()[0]; u = dict(st["urls"]); cap = st["captions"]; res = {}
     fmt = st.get("cover")   # na zmianę: text / photo → karuzela, reel → sama rolka (Bartosz 22.12)
     if fmt == "reel": u.pop("carousel", None)
-    elif fmt in ("text", "photo"): u.pop("reel", None)
+    elif fmt in ("text", "photo", "framephoto"): u.pop("reel", None)
     if u.get("carousel"):
         kids = [gpost(f"{ig}/media", image_url=x, is_carousel_item="true")["id"] for x in u["carousel"]]
         cid = gpost(f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap["instagram"])["id"]
@@ -379,8 +380,27 @@ def handle(st):
     return st["status"] in ("pending", "approved", "rejected", "publishing")
 
 
+def do_grid():
+    """Podgląd siatki profilu: okładki postów w toku w kolejności publikacji (najnowszy u góry z lewej)."""
+    from PIL import Image
+    import io
+    sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
+    sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved", "published")], key=lambda x: (x["date"], x.get("hour", 17)))
+    tiles = []
+    for x in sts:
+        u = x["urls"].get("reel_cover") if x.get("cover") == "reel" else (x["urls"].get("carousel") or [None])[0]
+        if u: tiles.append((x, Image.open(io.BytesIO(requests.get(u, timeout=60).content)).convert("RGB").resize((360, 480))))
+        print(x["id"], x["date"], x.get("hour"), x.get("cover"), x["status"], u)
+    tiles = tiles[::-1]; rows = (len(tiles) + 2) // 3
+    g = Image.new("RGB", (3 * 360 + 8, rows * 480 + 4 * (rows - 1)), "white")
+    for k, (_, im) in enumerate(tiles): g.paste(im, ((k % 3) * 364, (k // 3) * 484))
+    b = io.BytesIO(); g.save(b, "JPEG", quality=88)
+    name = f"_grid/grid-{secrets.token_hex(6)}.jpg"; bucket("social", True); put("social", name, b.getvalue(), "image/jpeg")
+    print("SIATKA:", f"{SB}/storage/v1/object/public/social/{name}")
+
+
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -401,22 +421,19 @@ if __name__ == "__main__":
         sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour", 17)))
         for k, x in enumerate(sts, 1):
             mail(x, "Ponownie wysłane – zatwierdzajcie z tego maila.", tag=f"{k}/{len(sts)}"); print("wysłany", k, x["id"])
-    elif a.mode == "grid":   # podgląd siatki profilu: okładki postów w toku w kolejności publikacji (najnowszy u góry z lewej)
-        from PIL import Image
-        import io
+    elif a.mode == "recover":   # wszystkie posty w toku na nowo (te same pozycje), okładka ze zdjęciem w ramce, kolory na przemian, BEZ maili
         sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
-        sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved", "published")], key=lambda x: (x["date"], x.get("hour", 17)))
-        tiles = []
-        for x in sts:
-            u = x["urls"].get("reel_cover") if x.get("cover") == "reel" else (x["urls"].get("carousel") or [None])[0]
-            if u: tiles.append((x, Image.open(io.BytesIO(requests.get(u, timeout=60).content)).convert("RGB").resize((360, 480))))
-            print(x["id"], x["date"], x.get("hour"), x.get("cover"), x["status"], u)
-        tiles = tiles[::-1]; rows = (len(tiles) + 2) // 3
-        g = Image.new("RGB", (3 * 360 + 8, rows * 480 + 4 * (rows - 1)), "white")
-        for k, (_, im) in enumerate(tiles): g.paste(im, ((k % 3) * 364, (k // 3) * 484))
-        b = io.BytesIO(); g.save(b, "JPEG", quality=88)
-        name = f"_grid/grid-{secrets.token_hex(6)}.jpg"; bucket("social", True); put("social", name, b.getvalue(), "image/jpeg")
-        print("SIATKA:", f"{SB}/storage/v1/object/public/social/{name}")
+        sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour") or 17))
+        os.environ["SOCIAL_NOMAIL"] = "1"
+        for k, x in enumerate(sts):
+            os.environ.update(SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER="framephoto",
+                              SOCIAL_TILE="xgreen" if k % 2 == 0 else "xred", SOCIAL_PIDSEL=x["id"])
+            P.SERIES.get(x["id"], {}).pop("tile", None); P.SERIES.get(x["id"], {}).pop("fmt", None)
+            build(x["kind"], P.d(x["date"]), version=x["version"] + 1, pid=x["id"]); print("przebudowany", k + 1, x["id"])
+        os.environ.pop("SOCIAL_NOMAIL")
+        do_grid()
+    elif a.mode == "grid":
+        do_grid()
     elif a.mode == "music-check":   # tylko odczyt: co zwraca biblioteka muzyki Instagrama
         ig = ids()[0]
         for q in ("christmas", "upbeat", "chill", "happy", "party"):

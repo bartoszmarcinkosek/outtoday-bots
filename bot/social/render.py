@@ -161,6 +161,23 @@ def card_frame(col, photo, cat, title, when, where, price, idx, path, free=False
     return save(img, path)
 
 
+def card_cover(col, photo, kicker, lines, foot, path):
+    """Okładka świąteczna (Bartosz 23.12: „mają być zdjęcia”): duże zdjęcie w kolorowej ramce + napis pod spodem."""
+    c = PAL[col]; img = Image.new("RGB", (W, H), c); d = ImageDraw.Draw(img)
+    pw, ph = W - 120, 860
+    pim = cover(Image.open(photo).convert("RGB"), pw, ph)
+    m = Image.new("L", (pw, ph), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, pw, ph], 36, fill=255)
+    img.paste(pim, (60, 60), m)
+    logo(img, 90, 90, 72)
+    y = 960
+    d.text((80, y), kicker, font=sans(30, "SemiBold"), fill=light(c, .72)); y += 56
+    txt = " ".join(lines); ls, fs = fit_lines(d, txt, W - 160, 88, 60, 2)
+    for ln in ls: d.text((80, y), ln, font=serif(fs), fill=CREAM); y += int(fs * 1.16)
+    d.text((80, H - 96), foot, font=sans(28, "Medium"), fill=light(c, .72))
+    t = "Swipe →"; d.text((W - 80 - d.textlength(t, font=sans(28, "SemiBold")), H - 96), t, font=sans(28, "SemiBold"), fill=CREAM)
+    return save(img, path)
+
+
 def card_end(col, path, line1="All of this and more", line2="in the OutToday app."):
     c = PAL[col]; img = Image.new("RGB", (W, H), NAVY); d = ImageDraw.Draw(img)
     logo(img, (W - 200) // 2, 380, 200)
