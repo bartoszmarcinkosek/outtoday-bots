@@ -110,7 +110,7 @@ def mail(st, note=""):
     groups = "".join(f"<p><b>{k}</b><br><pre style='white-space:pre-wrap;font-family:inherit'>{h.escape(v)}</pre></p>" for k, v in (st.get("groups") or {}).items())
     btn = lambda a, lbl, c: f'<a href="{PAGE}?a={a}&t={t}" style="display:inline-block;padding:14px 22px;border-radius:12px;background:{c};color:#fff;text-decoration:none;font-weight:600;margin-right:8px">{lbl}</a>'  # noqa: E731
     body = f"""<div style="font-family:Arial,sans-serif;max-width:820px">
-<h2>{KIND_PL.get(st['kind'], st['kind'])} · wersja {st['version']}</h2>
+<h2>{P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · wersja {st['version']}</h2>
 {f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
 {tok_warn()}
 <p>Publikacja <b>{pub_day(st['date'])} o {st.get('hour', 17)}:00 ZEA</b> ({st.get('hour', 17) - 3}:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzić można do tego dnia do {until(st)}:00 ZEA (po {st.get('hour', 17)}:00 → wychodzi od razu). Decyduje pierwszy klik (Bartosz albo Julka).</p>
@@ -127,7 +127,7 @@ def mail(st, note=""):
     if test:   # 20.12: próby NIE wysyłają maili (Bartosz dostał 4) – podgląd tylko w Storage
         print("podgląd maila:", put("social", f"_test/{st['id']}-v{st['version']}.html", body.encode(), "text/html")); return
     os.environ["MAIL_TO"] = os.environ["MAIL_USER"] if test else (os.environ.get("SOCIAL_MAIL_TO") or os.environ.get("MAIL_TO", ""))
-    send(("[PRÓBA] " if test else "") + f"OutToday post do zatwierdzenia: {KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
+    send(("[PRÓBA] " if test else "") + f"OutToday post do zatwierdzenia: {pub_day(st['date'])} {st.get('hour', 17)}:00 ZEA · {P.SERIES.get(st['id'], {}).get('head') or KIND_PL.get(st['kind'], st['kind'])} · v{st['version']}", body, "Otwórz w widoku HTML, żeby zobaczyć podgląd i przyciski.")
 
 
 # ------------------------------------------------------------------ budowa
