@@ -433,7 +433,8 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     # każde zdjęcie raz w poście + rotacja między postami
     RECENT.clear(); RECENT.update(state.get("recent_photos", [])); COVER_SRC.clear()
     RECENT.update(x for x in os.environ.get("SOCIAL_AVOID", "").split(",") if x)   # zdjęcia postów jeszcze nieopublikowanych
-    items = unique_photos(items, RECENT, (lambda q: photo_ok(q)[0]) if do_verify else None)
+    if os.environ.get("SOCIAL_KEEP") != "1":   # SOCIAL_KEEP: przebudowa z DOKŁADNIE tymi samymi zdjęciami
+        items = unique_photos(items, RECENT, (lambda q: photo_ok(q)[0]) if do_verify else None)
     if len(items) < 3:
         print("Za mało pozycji z różnymi zdjęciami – post nie wychodzi."); return None
     # zdjęcia x4 + kontrola ostrości

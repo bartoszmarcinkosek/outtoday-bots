@@ -83,10 +83,9 @@ GOLD = (226, 186, 104)
 
 
 def snow(img):
-    """Złota ramka + śnieżynki i gwiazdki w rogach – nie zasłaniają tekstu ani zdjęcia."""
+    """(Bez złotej ramki – Bartosz 23.12 13:20) Śnieżynki i gwiazdki w rogach – nie zasłaniają tekstu ani zdjęcia."""
     import random, math
     img = img.convert("RGBA"); w, h = img.size; lay = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(lay)
-    d.rounded_rectangle([22, 22, w - 23, h - 23], 34, outline=GOLD + (230,), width=4)
     rnd = random.Random(w * 7 + h)
     oy = 170 if h > 1500 else 0   # relacja: pod licznikiem slajdów
     spots = [(w - 90, 110 + oy), (w - 200, 62 + oy), (w - 140, 205 + oy), (w - 290, 130 + oy), (w - 380, 60 + oy)]

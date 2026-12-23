@@ -339,7 +339,8 @@ def uae_now():
 
 
 def poll():
-    act = active_ids(); keep = []
+    # w kolejności publikacji (gdy dwa posty czekają naraz, wcześniejszy wychodzi pierwszy – układ kolorów na profilu)
+    act = sorted(active_ids(), key=lambda i: (lambda x: (x.get("date", ""), hour_of(x) if x else 0))(get_state(i) or {})); keep = []
     for pid in act:
         st = get_state(pid)
         if st and handle(st): keep.append(pid)
@@ -411,7 +412,7 @@ def do_grid():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status", "same"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -459,6 +460,22 @@ if __name__ == "__main__":
             P.SERIES.get(x["id"], {}).pop("tile", None); P.SERIES.get(x["id"], {}).pop("fmt", None)
             build(x["kind"], P.d(x["date"]), version=x["version"] + 1, pid=x["id"]); print("przebudowany", k + 1, x["id"])
         os.environ.pop("SOCIAL_NOMAIL")
+        do_grid()
+    elif a.mode == "same":   # SOCIAL_SAME="pid=xred,pid=xgreen": ta sama treść, zdjęcia, opis i zatwierdzenie – tylko nowy wygląd (Bartosz 23.12: bez złotej ramki)
+        os.environ.update(SOCIAL_NOMAIL="1", SOCIAL_KEEP="1")
+        for kv in os.environ.get("SOCIAL_SAME", "").split(","):
+            pid, tile = kv.split("=", 1); x = get_state(pid); ph = x.get("photos", []); n = len(x["items"])
+            over = [f"{it['id']}={p.rsplit('.', 1)[0]}" for it, p in zip(x["items"], ph)]
+            if x.get("cover") == "framephoto": over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
+            os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=x.get("cover") or "text", SOCIAL_TILE=tile)
+            P.SERIES.get(pid, {}).pop("tile", None); P.SERIES.get(pid, {}).pop("fmt", None)
+            y = build(x["kind"], P.d(x["date"]), version=x["version"] + 1, pid=pid)
+            if not y or [i["id"] for i in y["items"]] != [i["id"] for i in x["items"]] or y.get("photos") != ph:
+                set_state(x); print("RÓŻNICA – zostaje stara wersja", pid); continue
+            y.update(captions=x["captions"], groups=x.get("groups"), color_index=x.get("color_index", 0), decided_by=x.get("decided_by"),
+                     status="approved" if x["status"] in ("approved", "published") else x["status"])
+            if x.get("format"): y["format"] = x["format"]
+            set_state(y); print("GOTOWE", pid, "v", y["version"], y["status"], y.get("format"), y["cover"])
         do_grid()
     elif a.mode == "grid":
         do_grid()
