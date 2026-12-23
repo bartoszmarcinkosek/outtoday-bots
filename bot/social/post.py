@@ -413,6 +413,8 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if len(items) < 3:
         print("Za mało ostrych zdjęć – post nie wychodzi."); return None
     c0 = color_start(state); col = lambda k: R.CYCLE[(c0 + k) % 5]  # noqa: E731
+    R.FESTIVE = kind == "xmas"
+    if kind == "xmas": col = lambda k: ("xred", "xgreen")[k % 2]  # noqa: E731
     files = {}
     rs = fmt_range(*rng); cities = " · ".join(dict.fromkeys(x["city"] for x in items))
     # okładka NA PRZEMIAN: napis / zdjęcie (Bartosz 22.12 – żeby kafelki na profilu nie były monotonne)
@@ -420,7 +422,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     style = os.environ.get("SOCIAL_COVER") or state.get("next_format") or state.get("next_cover", "text")
     kick, big, sub = {
         "nye": (f"NEW YEAR'S EVE & WEEKEND · {rs.upper()}", ["New Year's Eve", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
-        "xmas": (f"CHRISTMAS & BOXING DAY · {rs.upper()}", ["Christmas feasts", "& brunches."], f"{len(items)} picks, checked with the organisers."),
+        "xmas": (f"MERRY CHRISTMAS · {rs.upper()}", ["Christmas feasts", "& brunches."], f"{len(items)} picks, checked with the organisers."),
         "weekend": (f"THIS WEEKEND · {rs.upper()}", ["This weekend", "in the UAE."], f"{len(items)} picks, checked with the organisers."),
         "free": (f"FREE THIS WEEK · {rs.upper()}", ["Free things", "to do this week."], "No ticket needed."),
         "deals": ("BRUNCHES & DEALS THIS WEEKEND", ["Your weekend", "brunch, sorted."], f"{len(items)} brunches"),
@@ -433,7 +435,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     files["carousel"] = [cover]
     for i, x in enumerate(items):
-        files["carousel"].append(R.card_frame(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
+        files["carousel"].append(R.card_frame(col(i + 1) if kind in ("deals", "xmas") else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], "Christmas" if kind == "xmas" else R.CAT_LABEL.get(x["cat"], x["cat"].title()), x["title"],
                                               x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"{i + 2:02d}_item.jpg"), free=x["free"]))
     files["carousel"].append(R.card_end(col(0), os.path.join(out, f"{len(items) + 2:02d}_app.jpg")))
     if True:   # rolka zawsze (TikTok, podgląd); na Instagram idzie tylko w formacie „reel” (wtedy bez karuzeli)
@@ -446,7 +448,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     # relacja = kilka slajdów (decyzja Bartosza 20.12): okładka → po jednym wydarzeniu → apka
     files["stories"] = [files.pop("story")]
     for i, x in enumerate(items):
-        files["stories"].append(R.story_item(col(i + 1) if kind == "deals" else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"].title()),
+        files["stories"].append(R.story_item(col(i + 1) if kind in ("deals", "xmas") else R.CAT_COL.get(x["cat"], col(i + 1)), x["hi"], "Christmas" if kind == "xmas" else R.CAT_LABEL.get(x["cat"], x["cat"].title()),
                                              x["title"], x["when"], x["where"], x["price"], f"{i + 1} / {len(items)}", os.path.join(out, f"story_{i + 1:02d}.jpg"), free=x["free"]))
     files["stories"].append(R.story(col(0), "OUTTODAY", ["All of this", "and more", "in one app."], ["Events, places, brunches & deals", "across all seven emirates."], os.path.join(out, "story_end.jpg")))
     cap = captions(kind, items, rng)

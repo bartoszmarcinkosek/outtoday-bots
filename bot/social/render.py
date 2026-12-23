@@ -9,7 +9,7 @@ FD = os.path.join(ROOT, "app/assets/fonts/")
 AS = os.path.join(HERE, "assets/")
 NAVY = (17, 33, 65)
 CREAM = (247, 245, 250)
-PAL = {"purple": (132, 102, 179), "blue": (62, 122, 157), "terracotta": (185, 88, 61), "green": (66, 126, 114), "pink": (190, 77, 123)}
+PAL = {"xred": (150, 28, 40), "xgreen": (22, 84, 58), "purple": (132, 102, 179), "blue": (62, 122, 157), "terracotta": (185, 88, 61), "green": (66, 126, 114), "pink": (190, 77, 123)}
 CYCLE = ["purple", "blue", "terracotta", "green", "pink"]
 CAT_COL = {"music": "purple", "festivals": "pink", "food": "terracotta", "sport": "green", "family": "blue", "culture": "purple",
            "nightlife": "blue", "classes": "green", "market": "terracotta", "community": "blue", "nature": "green",
@@ -78,7 +78,35 @@ def grad(w, h, h0, color, a1=245):
     return g
 
 
+FESTIVE = False   # świąteczny wygląd (Bartosz 23.12: „ma być bardziej świątecznie”)
+GOLD = (226, 186, 104)
+
+
+def snow(img):
+    """Złota ramka + śnieżynki i gwiazdki w rogach – nie zasłaniają tekstu ani zdjęcia."""
+    import random, math
+    img = img.convert("RGBA"); w, h = img.size; lay = Image.new("RGBA", (w, h)); d = ImageDraw.Draw(lay)
+    d.rounded_rectangle([22, 22, w - 23, h - 23], 34, outline=GOLD + (230,), width=4)
+    rnd = random.Random(w * 7 + h)
+    oy = 170 if h > 1500 else 0   # relacja: pod licznikiem slajdów
+    spots = [(w - 90, 110 + oy), (w - 200, 62 + oy), (w - 140, 205 + oy), (w - 290, 130 + oy), (w - 380, 60 + oy)]
+    for (x, y) in spots:
+        r = rnd.randint(14, 30); a = rnd.randint(150, 220)
+        for k in range(6):
+            ang = math.pi / 3 * k; x2, y2 = x + r * math.cos(ang), y + r * math.sin(ang)
+            d.line([x, y, x2, y2], fill=(255, 255, 255, a), width=3)
+            for f in (0.55,):
+                bx, by = x + r * f * math.cos(ang), y + r * f * math.sin(ang)
+                for s2 in (-1, 1):
+                    a2 = ang + s2 * math.pi / 4; d.line([bx, by, bx + r * .35 * math.cos(a2), by + r * .35 * math.sin(a2)], fill=(255, 255, 255, a), width=2)
+    for _ in range(14):
+        x, y = rnd.randint(w // 2, w - 40), rnd.randint(36, 260) + oy
+        r = rnd.randint(3, 6); d.ellipse([x - r, y - r, x + r, y + r], fill=GOLD + (200,))
+    img.alpha_composite(lay); return img
+
+
 def save(img, path):
+    if FESTIVE: img = snow(img)
     img.convert("RGB").save(path, quality=95, subsampling=0)
     return path
 
