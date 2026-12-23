@@ -1827,6 +1827,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['06736ae9-6300-4c58-b5f7-a5e328b03535', ['xmas-106']],  // Lil' Chef: Build Your Own Gingerbread House – pierniki i kakao; po przetasowaniu puli dostawało choinkę nocą na placu (przegląd środowy 23.12)
+  ['a3dbd7fd-6b76-46fc-8483-1dfc59a657bb', ['xmas-74']],  // Christmas Holiday Celebrations at Emirates Park Zoo – Mikołaj w saniach w ogrodzie, rodziny; dostawało toast szampanem na dachu (przegląd środowy 23.12)
+  ['f06778f3-5905-4daf-95bb-68158636a2dc', ['xmas-101']],  // Christmas Event, Fujairah Mall – choinka w atrium centrum handlowego (przegląd środowy 23.12)
+  ['ba4e6946-49b1-4931-b545-f2245ce20e73', ['xmas-98']],  // Qabila Christmas Edition, Be Beach – bombki; dostawało pierniki z kakao (przegląd środowy 23.12)
   ['01a1359f-d35d-47a7-8bbd-3e1d0fd17be5', ['showjumping-70']],  // Sharjah Nation Cup CSIOY – młodzi jeźdźcy przy parkurze (GPT 21.12, obejrzane)
   ['26682a7f-b9ac-46f5-8ec1-a34533c1eef1', ['basketball-70']],  // Dubai Basketball Festive Bundle – piłka w czapce Mikołaja, boisko (GPT 21.12, obejrzane)
   ['4aa22a9d-019e-4dbf-ba28-650af8170a1a', ['calligraphy-70']],  // An Introduction to Arabic Calligraphy (House of Wisdom) – lekcja kaligrafii (GPT 21.12, obejrzane)

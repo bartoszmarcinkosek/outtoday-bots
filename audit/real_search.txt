@@ -1,11 +1,11 @@
-# 16.12 – miejsca z ogólnym obrazem rodzaju (środowy przegląd)
-lm_p_ras_al_khor | Ras Al Khor Wildlife Sanctuary flamingos Dubai
-lm_p_al_majaz_waterfront | Al Majaz Waterfront Sharjah Khalid Lagoon
-lm_p_house_of_wisdom | House of Wisdom Sharjah library
-lm_p_teamlab_phenomena | teamLab Phenomena Abu Dhabi
-lm_p_umm_al_emarat_park | Umm Al Emarat Park Abu Dhabi
-lm_p_souk_qaryat_al_beri | Souk Qaryat Al Beri Abu Dhabi
-lm_p_sharjah_maritime_museum | Sharjah Maritime Museum
-lm_p_jameel_arts_centre | Jameel Arts Centre Dubai
-lm_p_quranic_park | Quranic Park Dubai
-lm_p_dubai_balloon | The Dubai Balloon Atlantis Palm
+# 23.12 – miejsca z ogólnym obrazem rodzaju (środowy przegląd)
+lm_p_al_mazraa_fort | Al Mazraa Fort Ras Al Khaimah
+lm_p_awhala_fort | Awhala Fort Fujairah
+lm_p_dibba_al_hisn_fort | Dibba Al Hisn Fort Sharjah
+lm_p_hisn_khor_fakkan | Hisn Khor Fakkan fort
+lm_p_fili_fort | Fili Fort Sharjah
+lm_p_sakamkam_fort | Sakamkam Fort Fujairah
+lm_p_bait_mohammed_bin_khalifa | Bait Mohammed bin Khalifa Al Ain
+lm_p_al_murabbaa_tower | Al Murabbaa Watchtower Ajman
+lm_p_kuwaiti_souq | Kuwaiti Souq Ras Al Khaimah
+lm_p_al_rams_museum | Al Rams Ras Al Khaimah heritage
