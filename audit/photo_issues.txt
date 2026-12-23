@@ -483,3 +483,13 @@
 2026-12-23 | event | cedbda44-ae6f-46b9-9f2a-f9d90db71b9f | Winter Bonanza Prize Draw | got painting-50 | AI: Shows an art class, not a mall prize draw festival campaign.
 2026-12-23 | event | 801172d9-def5-4431-98a7-78e847b069df | DXB Winter Festival Day Line-up | got festivals-1 | AI: Clearly night scene for a daytime line-up starting at 14:00
 2026-12-23 | deal | e196807d-77f5-452f-a978-92e45532f550 | Nikon Photography Classes | got classes-2 | AI: Office meeting, not a teen photography class; no cameras or learning setting.
+2026-12-23 | event | 609ceee2-f37a-415b-a91c-49b1656f89fc | Winter Spectacular | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a merchandise shop interior rather than the park or the family event itself
+2026-12-23 | event | 8188a04d-4db0-42f2-a89d-6b14a46123bd | Festive Season at Souk Madinat Jumeirah | got xmas-120 | AI WEAK: Festive and on theme, but shows a table setting detail rather than the Souk Madinat venue.
+2026-12-23 | event | ba7af9d5-2873-46e0-80a1-61dc5bab7062 | Christmas Day Beach BBQ with Santa Arrival | got santa-40 | AI WEAK: Indoor lobby setting doesn't match a beach club BBQ; Santa and Christmas theme do fit.
+2026-12-23 | place | 0946a6d5-c5ea-4843-ac7e-ec0fa0dd179d | Warner Bros. World Abu Dhabi | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a shop interior rather than the park or venue itself
+2026-12-23 | place | 1eaf3cf4-0c02-4938-aebe-531f1b9b26c0 | Mohammed Bin Salem Mosque | got lm_p_mohammed_bin_salem_mosque-1 | AI WEAK: Reads as an abandoned house ruin, not a mosque; shows a doorway detail rather than the place
+2026-12-23 | place | 375fbfce-ebd0-4bf1-93fb-c7c790883122 | Gold Souk | got lm_p_gold_souk-30 | AI WEAK: Shows a single shop display case, not the souk lanes or market itself
+2026-12-23 | place | 46a345ab-300e-4dc0-8c8b-687baf2ce0b0 | Souk Al Jami | got lm_p_souk_al_jami-30 | AI WEAK: Shows a single shop interior rather than the souk or market lane itself.
+2026-12-23 | place | 4b0c69d2-2b7e-47eb-affd-621b2dc9434f | Bungee at Yas Bay | got lm_yas-3 | AI WEAK: Fits Yas Bay's setting, but shows a golf course rather than anything about bungee jumping.
+2026-12-23 | place | 6165dfd1-2db2-4166-b984-41df957d1bf1 | Corniche promenade and parks | got lm_corniche-31 | AI WEAK: Shows a beach, not the Corniche promenade or parks; foreground is mostly bare sand.
+2026-12-23 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | got lm_al_majaz-1 | AI WEAK: Shows city towers at night, not the waterfront or boats
