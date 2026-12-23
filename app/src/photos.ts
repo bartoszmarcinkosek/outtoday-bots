@@ -756,6 +756,8 @@ const CITY_ONLY = new Map<number, string>([
 // tylko dla kart, których tytuł/miejsce do nich pasuje. Inaczej każda „night out” miała karaoke, każda kolacja
 // – kuchnię indyjską albo teppanyaki, każdy day pass – basen wśród wydm (tester 27.11).
 const ONLY_IF = new Map<string, RegExp>([
+  // GPT 21.12: piłka w czapce Mikołaja – tylko karty świąteczne
+  ['basketball-70', /festive|christmas|holiday|santa|xmas/i],
   // 14.12 GPT święta w stylu ZEA – tylko gdy karta pasuje do sceny
   ['xmas-103', /market|bazaar|\bfair\b|village|souk|stalls?\b|winter wonderland/i],
   ['xmas-108', /carol|choir|sing/i],
@@ -1776,6 +1778,8 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/premier league.*screening|matchday screening/i, /^event/, ['sportscreen-80', 'happy_hour-10']],
   // przegląd środowy 23.12: sylwester na Liwa Village / Al Wathba (Sheikh Zayed Festival) dostawał fajerwerki nad wieżowcami
   [/new year'?s eve.*(liwa village|al wathba|sheikh zayed festival)/i, /^event/, ['festivals-1']],
+  // GPT 21.12: lekcja kaligrafii arabskiej (dawniej akwarela z puli „painting”)
+  [/calligraph(y|ic)/i, /^event:(?!music)/, ['calligraphy-70']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
@@ -1823,6 +1827,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['01a1359f-d35d-47a7-8bbd-3e1d0fd17be5', ['showjumping-70']],  // Sharjah Nation Cup CSIOY – młodzi jeźdźcy przy parkurze (GPT 21.12, obejrzane)
+  ['26682a7f-b9ac-46f5-8ec1-a34533c1eef1', ['basketball-70']],  // Dubai Basketball Festive Bundle – piłka w czapce Mikołaja, boisko (GPT 21.12, obejrzane)
+  ['4aa22a9d-019e-4dbf-ba28-650af8170a1a', ['calligraphy-70']],  // An Introduction to Arabic Calligraphy (House of Wisdom) – lekcja kaligrafii (GPT 21.12, obejrzane)
   ['a117ad59-0ac9-4e3c-b150-07c3f7fe4897', ['nye-2']],  // NYE Dinner with Fireworks Views at Movie Club – kolacja sylwestrowa z fajerwerkami za oknem; było kino (przegląd środowy 23.12)
   ['52b0d5b4-4c91-46c8-813a-622e593750cc', ['cinema-50']],  // Family Festive Movie Night (The Hills Club) – seans pod gwiazdami na trawie; było kino w sali (przegląd środowy 23.12)
   ['41b6f77b-bc79-4789-a8d5-6b7e7ea4e597', ['concert-50']],  // Samaa Festival (poezja, qawwali, Creek Park) – scena plenerowa nocą; było EDM z laserami (przegląd środowy 23.12)
@@ -1832,7 +1839,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6391351e-74d6-498c-8073-98aed8f900e8', ['xmas-104']],  // Christmas Beach Day at Sole Mio – choinka na plaży; były pierniczki (przegląd środowy 23.12)
   ['8f9a939f-e586-4eef-a669-3821132afa6e', ['horseshow-1']],  // Party at the Polo (Al Habtoor Polo) – koń na terenie pokazów z namiotami; był stadion piłkarski (przegląd środowy 23.12)
   ['6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4', ['horseshow-1']],  // Emaar Polo Cup (photoOff) – koń na terenie pokazów z namiotami zamiast stadionu piłkarskiego (przegląd środowy 23.12)
-  ['3bfbd8e3-5d79-43d2-8ee2-35e83d678303', ['showjumping-1']],  // Sharjah Nation Cup Show Jumping (photoOff) – skoki przez przeszkody (przegląd środowy 23.12)
+  ['3bfbd8e3-5d79-43d2-8ee2-35e83d678303', ['showjumping-71']],  // Sharjah Nation Cup CSIO4* (photoOff) – skoki przez przeszkody (GPT 21.12, obejrzane) (przegląd środowy 23.12)
   ['d0233388-6bc4-464e-9d14-6157697a1e94', ['rugby-1']],  // Dubai 7s (photoOff) – mecz rugby (przegląd środowy 23.12)
   ['56288406-4227-405d-8f3f-37edfbba2333', ['kids_art-80']],  // Tashkeel Winter Camp 4–6: Abstract Clay (photoOff) – dzieci na zajęciach plastycznych (przegląd środowy 23.12)
   ['165d0514-27a9-4c2f-a760-0a82385433e9', ['kids-51']],  // Tashkeel Winter Camp 4–6: Playful Typography (photoOff) – dziecięce rękodzieło przy stole (przegląd środowy 23.12)
@@ -1840,7 +1847,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['19c82e7b-972f-49df-be49-e848ab3fbd08', ['dj-41']],  // NYE at Rock Bottom Café (photoOff) – impreza w klubie z DJ-em (przegląd środowy 23.12)
   ['38590d1d-9a57-436c-9f33-81b847e4d0c7', ['xmas-6']],  // Enchanted Gardens at House of Wisdom (photoOff) – choinka na dziedzińcu z łukami o zmierzchu (przegląd środowy 23.12)
   ['d61c9c4f-6036-4b99-84ff-8fcaad46c151', ['xmas-6']],  // Enchanted Gardens (House of Wisdom) – jak wyżej; był latawiec w parku (przegląd środowy 23.12)
-  ['52c9c6b7-1eea-4e92-9d2d-cda09b98fa21', ['cropfarm-1']],  // The Wheat Festival, Mleiha (photoOff) – uprawy na pustyni za dnia (przegląd środowy 23.12)
+  ['52c9c6b7-1eea-4e92-9d2d-cda09b98fa21', ['wheat_festival-70']],  // The Wheat Festival, Mleiha (photoOff) – pole pszenicy, chleb, rodziny za dnia, góry (GPT 21.12, obejrzane) (przegląd środowy 23.12)
   ['b1c28649-49e2-432a-a30d-2d18533726f5', ['xmas-121']],  // Fiestas Navidenas at La Nina (photoOff) – świąteczny stół z winem, bez kuchni lewantyńskiej (przegląd środowy 23.12)
   ['aa7623ee-42f8-4e33-9d57-f803f9805b44', ['brunch-8']],  // Martin Go Live at McGettigans JLT 15:00 (photoOff) – zespół na żywo za dnia przy stołach (przegląd środowy 23.12)
   ['368c372a-4b60-422d-841b-744405f43284', ['books-1']],  // Al Qasimia University Ramadan Majlis (photoOff) – arabska kawa i daktyle przy książce (przegląd środowy 23.12)
