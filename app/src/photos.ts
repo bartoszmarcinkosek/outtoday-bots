@@ -1827,6 +1827,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['d4701192-1c92-49d6-b028-d272e5a84d3c', ['dinner-7']],  // Spice Up Your Lunch – kuchnia indyjska, 23.12
+  ['2f2d98b2-bd0b-43a3-ba51-6f811274d14f', ['day_pass-1']],  // Pool & Beach Day Pass Anantara Mina – 23.12, obejrzane
+  ['7562aa4a-ac33-4f38-b67c-619570a91e7f', ['day_pass-2']],  // Island Day Pass InterContinental RAK (infinity) – 23.12, obejrzane
+  ['72a3df45-be4a-4b33-aec3-20bfa3c7809e', ['happy_hour-61']],  // Golden Hour at Beach House – 23.12, obejrzane
+  ['341ededa-4f16-411b-9432-5b529b1f6757', ['lunch-50']],  // Three-Course Lunch at Sea Breeze – 23.12, obejrzane
+  ['31f3b28f-9465-42b9-ba53-caa8e94ff750', ['afternoon_tea-51']],  // Mangrove Afternoon Tea – 23.12, obejrzane
+  ['0dbf51a9-7773-4c64-927f-0167583f67fd', ['dinner-5']],  // Flavours to Share – 23.12, obejrzane
+  ['2b294ae9-b6a1-432a-90ae-1f99b7ff3fec', ['italian-2']],  // From Italy to the World – 23.12, obejrzane
+  ['31e5ae88-6b5f-4be4-8af1-8617cc528a93', ['yoga-1']],  // Full Moon Reset – joga o zmierzchu – 23.12, obejrzane
   ['06216f4b-ca85-4ae9-a680-b2f0f80aba41', ['workshop-50']],  // COBA warsztat w glinie – 23.12
   ['d35a80ae-32d7-45e9-b418-9b64c0ba0140', ['nye-50']],  // Rib & Herb Sylwester – 23.12, obejrzane
   ['6fb68f75-820a-4adb-8ffa-621f43c74757', ['theatre-1']],  // Wonder Workshop (pokaz magii) – 23.12, obejrzane
