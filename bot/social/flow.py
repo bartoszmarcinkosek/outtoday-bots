@@ -415,7 +415,7 @@ def do_grid():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status", "same", "setstatus"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat", "status", "same", "setstatus", "reelfile"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -431,6 +431,19 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "reelfile":   # SOCIAL_SAME="pid=kolor": tylko plik rolki (np. na TikToka) z tych samych pozycji i zdjęć; stan posta bez zmian
+        for kv in os.environ.get("SOCIAL_SAME", "").split(","):
+            pid, tile = kv.split("=", 1); x = get_state(pid); ph = x.get("photos", []); n = len(x["items"])
+            over = [f"{it['id']}={p.rsplit('.', 1)[0]}" for it, p in zip(x["items"], ph)]
+            if x.get("cover") == "framephoto" and len(ph) > n: over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
+            os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=x.get("cover") or "text", SOCIAL_TILE=tile,
+                              SOCIAL_PID=pid, SOCIAL_AVOID="", SOCIAL_AVOID_IDS="")
+            P.SERIES.get(pid, {}).pop("tile", None); P.SERIES.get(pid, {}).pop("fmt", None)
+            out = f"/tmp/social/reelfile-{pid}"; man = P.build(x["kind"], P.d(x["date"]), out)
+            if not man: print("BRAK", pid); continue
+            name = f"_tiktok/{pid}-{secrets.token_hex(4)}.mp4"; bucket("social", True)
+            put("social", name, open(os.path.join(out, "reel.mp4"), "rb").read(), "video/mp4")
+            print("ROLKA", pid, f"/storage/v1/object/public/social/{name}", "TIKTOK", ((x.get("captions") or {}).get("tiktok") or "").replace("\n", " "))
     elif a.mode == "setstatus":   # SOCIAL_STATUS="pid=published" – naprawa stanu
         for kv in os.environ.get("SOCIAL_STATUS", "").split(","):
             if "=" not in kv: continue
