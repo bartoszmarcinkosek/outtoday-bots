@@ -14,6 +14,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'lm_jebel_jais-31',  // 23.12: czerwona tablica z napisem i kodem QR zamiast góry
   'nye-40',  // 22.12.2026: panorama Hongkongu przy kartach z ZEA – kontrola AI odrzuciła ją 11 razy, więc zdjęcie znika na stałe
   'xmas-60',  // przegląd 16.12: ludzie w płaszczach i szalikach, europejski jarmark – nie klimat ZEA
   'lm_qasr_al_watan-1',  // przegląd 16.12: wymyślony budynek (AI) zamiast Qasr Al Watan; jest prawdziwe zdjęcie -11
@@ -1017,7 +1018,8 @@ const SKYLINE_FILES = new Set(['nye-4', 'nye-40', 'dinner-40', 'night_out-60', '
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
 // przegląd 16.12: nocne i zachodowe zdjęcia świąteczne (gala, choinka nocą, taras o zachodzie) przy brunchach i lunchach
-const NIGHT = new Set(['xmas-9', 'xmas-102', 'xmas-52', 'xmas-70', 'xmas-72', 'xmas-73', 'xmas-118', 'xmas-122', 'nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
+const NIGHT = new Set(['brunch-51', 'brunch-62',  // 23.12 (pełny przegląd): wieczorna sala przy brunchach w południe – 12 kart
+  'xmas-9', 'xmas-102', 'xmas-52', 'xmas-70', 'xmas-72', 'xmas-73', 'xmas-118', 'xmas-122', 'nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
@@ -1098,6 +1100,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // tester A 30.11: nowe prawdziwe zdjęcia choinek w lobby (xmas-5, xmas-30…35) trafiały do Christmas Day Brunch – posiłek dostaje tylko stół (xmas-1, xmas-2)
   // tester B 30.11: to samo dla posiłku z kategorii family (Christmas Day Family Brunch, Orthodox Christmas Brunch dostawały choinkę w lobby);
   // xmas-31 (panettone na bufecie) to zdjęcie posiłku – tylko dla posiłków, nie dla zapalania choinki
+  // 23.12 (pełny przegląd): fajerwerki nad wodą przy kolacji sylwestrowej w restauracji lub klubie golfowym – posiłek dostaje stół albo salę (nye-2, nye-50)
+  if (['nye-1', 'nye-3', 'nye-4', 'nye-40', 'nye-51', 'nye-52'].includes(n) && /\b(dinner|brunch|lunch|feast|buffet|gala|course)\b/i.test(item.rawTitle ?? item.title)) return false;
   const meal = item.catKey === 'food' || /\b(brunch|dinner|lunch|feast|buffet|roast)\b/i.test(item.rawTitle ?? item.title);
   if (/^xmas-\d+$/.test(n) && meal && !['xmas-1', 'xmas-2', 'xmas-8', 'xmas-9', 'xmas-70', 'xmas-51', 'xmas-61', 'xmas-73', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-114', 'xmas-117', 'xmas-121', 'xmas-122', 'xmas-123'].includes(n)) return false;
   // 2.12 przegląd: bufet świąteczny (xmas-8) i kolacja na tarasie (xmas-9) dostawały zapalanie choinki, pokazy i imprezy – tylko posiłki
@@ -1423,7 +1427,6 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['4c4a9c34-af64-4fb4-9b45-8c7363e2e9dc', ['heritage']],  // Al Qassimi Palace
   ['f7d6be1c-457f-4831-a515-a36caca9c573', ['lakes']],  // Al Wathba Salt Lake
   ['635ec3c5-cb6e-4e2f-8713-8caebc18ffc9', ['attractions']],  // Aljada
-  ['551d09b7-ba1e-4155-ad44-10d8f07e4816', ['ruins']],  // Bida Bint Saud
   ['669abeb1-02b9-4e8a-bd14-31374f125189', ['mosque']],  // Bin Sultan Mosque
   ['635a9ea0-7107-41e8-b2a4-b8cf1ac1aae5', ['kids_indoor']],  // Brown Bear Magic Cafe & Shop
   ['bf16f379-af00-4a1f-b387-144fcc038538', ['beaches']],  // Dalma Island
@@ -1454,8 +1457,6 @@ const PHOTO_FALLBACK = new Map<string, string[]>([
   ['6e59028c-fcb7-4638-9b76-717e02cc9506', ['cropfarm']],  // UAE Flower Farm
   ['b906d314-29d1-4c92-9fb9-207ed16d003b', ['fort']],  // Umm Al Quwain Fort and Museum
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['skydive']],  // Yas SkyDive Arena
-  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner-3']],  // ISSEI Skybar & Restaurant · Ceviche Thursdays – owoce morza; pula 'dinner' dawała dinner-6 (Florencja, wyłączone) – tester A 8.12
-  ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['food']],  // c.taste · Filipino Night
   ['ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3', ['dinner']],  // The Blacksmith Bar & Eatery Business Bay · Got the Schnitz
   ['25040f74-214b-4087-9f4f-e9441d7709a6', ['night_out']],  // Bâoli Dubai · House of Baoli Sunday
   ['3246299e-1824-4d31-bbef-7fa818bcecbc', ['dinner']],  // Italian Night at Zest
@@ -1827,6 +1828,35 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['6b809406-c274-4e92-b5d3-9272ab1eb94b', ['nye-50']],  // Redroof New Year's Party – Welcome 2027 – pełny przegląd 23.12
+  ['9c6bcb3e-2aeb-4cb1-a278-764d30b2552d', ['nye-50']],  // New Year's Eve: Midnight Sparkle – pełny przegląd 23.12
+  ['bbded16b-a5ac-40cc-a5a5-35810d611240', ['nye-50']],  // New Year's Eve Hollywood Glamour Party at carine – pełny przegląd 23.12
+  ['6dad460f-926a-4df8-99fb-b24499e65dd1', ['nye-50']],  // Pawsa – New Year's Eve at Pacha ICONS – pełny przegląd 23.12
+  ['41b2b41b-d3d5-4541-b11d-b944a0750e04', ['kids-51']],  // Once Upon a Winter Camp – pełny przegląd 23.12
+  ['4b7b1083-c107-40ee-bf61-a05d87842112', ['tennis_dd-80']],  // Mubadala Abu Dhabi Open 2027 – pełny przegląd 23.12
+  ['6c02735f-bcf9-45a8-81ab-538e30b6b0c3', ['market-51']],  // Winter District – pełny przegląd 23.12
+  ['87ec4430-aea7-4da7-9f70-9b1bf5d23c44', ['running-2']],  // Mushrif Park Run 2: 16km/10km/5km/3km – pełny przegląd 23.12
+  ['22a08180-ba05-4d28-ad1f-afdbb0ea70e3', ['lm_jazeera_hamra-2']],  // RAK Art Festival 2027 – pełny przegląd 23.12
+  ['551d09b7-ba1e-4155-ad44-10d8f07e4816', ['lm_p_bida_bint_saud-1']],  // Bida Bint Saud – pełny przegląd 23.12
+  ['6f902435-3e5d-4862-96ab-68cf5e5b2028', ['lm_p_fujairah_museum-2']],  // Fujairah Museum – pełny przegląd 23.12
+  ['9f6ca0c0-8c15-4ee8-9d43-9a60dd384793', ['lm_p_qasr_al_hosn_fort_museum-1']],  // Qasr Al Hosn fort museum – pełny przegląd 23.12
+  ['02296d61-46d8-4ca4-b7d5-530f2d52123a', ['happy_hour-52']],  // Classic Tuesday – pełny przegląd 23.12
+  ['b9a428e6-7609-4013-a0ad-9274507404cf', ['happy_hour-80']],  // Cinq à Sept – pełny przegląd 23.12
+  ['20252afa-ce5c-4bed-842f-2cf055627802', ['day_pass-60']],  // Friday Ladies Day – pełny przegląd 23.12
+  ['266856f8-f5c0-4231-9382-5f0ee27a117c', ['brunch-2']],  // Sunday Brunch – pełny przegląd 23.12
+  ['2722f929-e94c-4023-b2d4-9d8d58b63086', ['sports_bar-60']],  // The Smashsmith Burger – pełny przegląd 23.12
+  ['34afcfb7-aa38-4410-8ff9-fcc85146a9cd', ['night_out-51']],  // Saturday After Party Packages – pełny przegląd 23.12
+  ['353cccee-b691-4633-9fc0-b680af15904f', ['dinner-10']],  // Ceviche Thursdays – pełny przegląd 23.12
+  ['682470c3-83e2-4ea0-8057-1e3699edac20', ['brunch-53']],  // Gyoza & G&T Tuesdays – pełny przegląd 23.12
+  ['71379c75-6733-4b18-887b-2d33435b9c8b', ['night_out-6']],  // Greek Tuesdays – pełny przegląd 23.12
+  ['77f7c07c-3ee8-4c38-a89a-47cad9a3ee80', ['brunch-64']],  // Hinky Dinks Brunch – pełny przegląd 23.12
+  ['7f779286-80bc-4f67-b66d-7d3caf365c42', ['day_pass-60']],  // Pool Day Pass – pełny przegląd 23.12
+  ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['dinner-83']],  // Filipino Night – pełny przegląd 23.12
+  ['9acac3e0-eec9-4431-a16d-a3602e58dbdf', ['padel-3']],  // Padel & Pilates Sunday Morning – pełny przegląd 23.12
+  ['eeae370c-8560-4f37-8b4b-859e88e6a810', ['staycation-6']],  // 36 Hours Staycation Escape with AED 120 F&B Cashback – pełny przegląd 23.12
+  ['1eecc209-8703-40f3-881a-f3ddbf5bc924', ['brunch-8']],  // Mama's Boxing Day Brunch – pełny przegląd 23.12
+  ['5bf0e530-c9dc-4fc6-9b55-e328e7b115b6', ['brunch-51']],  // Sundown Society Brunch – pełny przegląd 23.12
+  ['cbb95765-48b7-4d84-9d56-687256a2d2c4', ['brunch-51']],  // Friday Night Brunch – pełny przegląd 23.12
   ['d4701192-1c92-49d6-b028-d272e5a84d3c', ['dinner-7']],  // Spice Up Your Lunch – kuchnia indyjska, 23.12
   ['2f2d98b2-bd0b-43a3-ba51-6f811274d14f', ['day_pass-1']],  // Pool & Beach Day Pass Anantara Mina – 23.12, obejrzane
   ['7562aa4a-ac33-4f38-b67c-619570a91e7f', ['day_pass-2']],  // Island Day Pass InterContinental RAK (infinity) – 23.12, obejrzane
@@ -2030,7 +2060,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c8bea190-842a-409c-bf9e-b3da266f4a50', ['concert-50']],  // Evanescence – Abu Dhabi Grand Prix After-Race Concert – koncert, a dostawał pusty tor (przegląd 16.12)
   ['9bc841dc-87f5-46f5-954b-ce5d1a586216', ['breakfast-82']],  // Galette des Rois at BOTA – wypieki (przegląd 16.12)
   ['53d08a90-0ea6-49c2-9187-5d9816598609', ['orchestra-80']],  // TREES - Sam Green x UAE National Orchestra – sala The Red Theater, a dostawała plener (przegląd 16.12)
-  ['8a53c6de-bc2a-4acb-ba74-02ee0496a41a', ['dinner-11']],  // Filipino Night – azjatycki bufet zamiast arabskiego (przegląd 16.12)
   ['8e3cb3c7-3629-4d39-a650-d2a0e512771d', ['breakfast-33']],  // Morning Matcha Club – matcha (przegląd 16.12)
   ['bd7ee7f1-b427-4d57-9bce-91d700a59c40', ['food-4']],  // Street Food Night – uliczne jedzenie (przegląd 16.12)
   ['6e1de641-7a84-4087-8657-6fdecae0dc51', ['lm_grand_mosque-14']],  // Private Abu Dhabi City Tour – wycieczka po Abu Zabi – prawdziwe zdjęcie (przegląd 16.12)
@@ -2535,7 +2564,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['8cf75e32-13fc-47aa-b6fb-257113df429a', ['lunch-1']],  // Business Lunch Vera Versilia – lunch biznesowy (30.11 – karty z ikonką)
   ['2f8edaef-3b8b-4cf6-9ab6-4072c081cc56', ['night_out-6']],  // Shisha With Mezzeh – lounge z sziszą (30.11 – karty z ikonką)
   ['66b82941-e9c1-480c-adab-a243b3956a18', ['happy_hour-8']],  // Overlook Wine & Charcuterie – wino i deska (30.11 – karty z ikonką)
-  ['71379c75-6733-4b18-887b-2d33435b9c8b', ['lunch-6']],  // Greek Tuesdays – śródziemnomorski stół nad morzem (30.11 – karty z ikonką)
   ['72d18785-2276-41b8-acc4-b857a941e6dc', ['cooking-1']],  // Pasta Masterclass – lepienie makaronu (30.11 – karty z ikonką)
   ['96ca965a-d0fd-446b-8bdb-e2488c61363d', ['salsa_ladies-2']],  // Salsa Social – 19.12: prawdziwe zdjęcie wieczoru salsy (Unsplash) zamiast ogólnej pary dance-1
   ['972d4364-1e7a-477f-bdd7-75d3587aebe2', ['dinner-3']],  // Dine & Drink Ajman Beach Hotel – kolacja nad plażą (30.11 – karty z ikonką)
@@ -2592,7 +2620,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e1ef4108-d4ce-4a86-aadc-5df16bb3e96e', ['lm_coca_cola_arena_in-1']],  // Hala Mohanlal w Coca-Cola Arena – wnętrze areny (30.11 – karty z ikonką)
   ['fbc3ed68-a33d-43d9-9f1d-6087cf1f74a9', ['dj-2']],  // Indo Warehouse NYE Penthouse – DJ nocą (30.11 – karty z ikonką)
   ['18eedfd2-442c-4824-a7db-5f9916b651da', ['nightlife-3']],  // White Party Drift Beach – impreza na tarasie nad plażą (30.11 – karty z ikonką)
-  ['4b7b1083-c107-40ee-bf61-a05d87842112', ['tennis-1']],  // Mubadala Abu Dhabi Open – tenis (30.11 – karty z ikonką)
   ['65218c05-781f-4ab2-ba26-94ec7ea196da', ['darts-1']],  // Dubai Darts Masters – rzutki (30.11 – karty z ikonką)
   ['70ef0326-940c-4ccb-91aa-883935546df5', ['happy_hour-10']],  // Beşiktaş vs Galatasaray w sports barze – kibice w pubie (30.11 – karty z ikonką)
   ['7fb85e90-64cf-4c12-a7f7-4119a023f247', ['padel-1']],  // Padel Social – padel (30.11 – karty z ikonką)
@@ -2891,7 +2918,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ffb2129b-f61c-4224-91c1-caf353821a91', ['lm_yas_marina_circuit-1']],  // Marina Hop 2027, Yas Marina – widok Yas Marina z hotelem nad mariną (strona nie podaje formatu wydarzenia)
   ['a237fb4f-27f4-4b75-b6dd-4f973118c4aa', ['music-2']],  // Poorangalude Pooram 2026, Meydan – duża plenerowa scena festiwalowa o zmierzchu (festiwal kultury Kerali pod gołym niebem)
   // 14.12 kontrola 03:07 (część G): karty bez zdjęcia z audit/photo_missing.txt – obejrzane na arkuszach
-  ['1eecc209-8703-40f3-881a-f3ddbf5bc924', ['brunch-51']],  // Mama's Boxing Day Brunch (Mama Shelter, Business Bay) – znajomi przy stole w restauracji, bez morza
   ['a7a9c498-4041-4e70-a96c-c332940af079', ['bjj-1']],  // ACBJJ 24 in Dubai – walka jiu-jitsu w kimonach na macie (Unsplash)
   ['b2f0745b-220d-433e-9634-9e2efcc7c886', ['taekwondo-1']],  // Fujairah Open Taekwondo Championship – walka taekwondo w ochraniaczach (Unsplash)
   ['c181726c-11ee-4207-bad3-e8dbd5233273', ['green_run-60']],  // ADNOC Al Ain Half Marathon – biegacze na drodze wśród palm, bez morza i panoramy Dubaju
@@ -2912,7 +2938,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['51d7ebe3-3cfa-4d51-9ddb-e3c47c865d9a', ['nightlife-1']],  // Champagne Table Towers (The Guild, DIFC) – bar w środku, nie ognisko na plaży (tester B 17.12)
   ['53df6990-176a-4b3a-b540-b05fe87fadb6', ['brunch-6']],  // London Social Garden Brunch – ogród w dzień, nie wieczorna sala (tester B 17.12)
   ['59b0e89e-b4bc-4d64-9fa3-f3043f66a2dc', ['dinner-10']],  // Back at Six (Akira Back) – kuchnia japońska, nie stek z makaronem (tester B 17.12)
-  ['5bf0e530-c9dc-4fc6-9b55-e328e7b115b6', ['brunch-51']],  // Sundown Society Brunch – wieczór 17–23, nie deserowy bufet (tester B 17.12)
   ['5c4f584a-85d2-4309-aaff-be2bb70884b0', ['brunch-6']],  // Saturday Brunch Sheraton Jumeirah Beach – dzień, basen i plaża, nie wieczór (tester B 17.12)
   ['5cbd986d-06e1-41bf-a1b6-af01955c5189', ['dinner-12']],  // 2 For 1 Wednesdays (PizzaExpress) – pizza, nie ognisko na plaży (tester B 17.12)
   ['5d45b2e2-d621-48f7-8f7a-fe6449824ba6', ['brunch-53']],  // Set Business Lunch (Hutong) – dim sum, nie ryba z warzywami (tester B 17.12)
