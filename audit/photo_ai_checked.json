@@ -1524,6 +1524,11 @@
 "photo": "sportscreen-80",
 "verdict": "OK"
 },
+"102081aa-d8a7-49a9-a726-1ca837a9571b": {
+"date": "2026-12-23",
+"photo": "community-1",
+"verdict": "BAD"
+},
 "10411df7-fe38-40e4-8e86-9dd7218d6d84": {
 "date": "2026-12-19",
 "photo": "lm_p_al_dhaid_fort-1",
@@ -2273,6 +2278,11 @@
 "date": "2026-12-19",
 "photo": "lm_p_heart_of_sharjah-2",
 "verdict": "OK"
+},
+"1782be09-6d47-4126-a433-1437c3d1941e": {
+"date": "2026-12-23",
+"photo": "rally-1",
+"verdict": "BAD"
 },
 "1793a44c-baa7-4415-addf-fc7e031bac37": {
 "date": "2026-12-19",
@@ -3647,6 +3657,11 @@
 "25598ce2-747d-40f2-bcdd-6e2c972f912e": {
 "date": "2026-12-19",
 "photo": "parks-50",
+"verdict": "OK"
+},
+"255bceb5-926d-4711-8831-ed56a2bf8fdb": {
+"date": "2026-12-23",
+"photo": "concert-51",
 "verdict": "OK"
 },
 "2562196b-f648-40cb-84dd-930545097065": {
@@ -9964,6 +9979,11 @@
 "photo": "ladies_night-2",
 "verdict": "OK"
 },
+"6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4": {
+"date": "2026-12-23",
+"photo": "sport-1",
+"verdict": "BAD"
+},
 "6a193f33-350b-47d8-922f-e61ed4285020": {
 "date": "2026-12-06",
 "photo": "lm_etihad_arena_in-1",
@@ -15720,8 +15740,8 @@
 "verdict": "BAD"
 },
 "a853678c-c42f-47ec-a430-3a8935f87bc1": {
-"date": "2026-12-22",
-"photo": "concert-50",
+"date": "2026-12-23",
+"photo": "dj-51",
 "verdict": "OK"
 },
 "a89ad2c6-7996-4329-bea7-639c7f9e7b02": {
@@ -19154,6 +19174,11 @@
 "photo": "staycation-1",
 "verdict": "OK"
 },
+"cedbda44-ae6f-46b9-9f2a-f9d90db71b9f": {
+"date": "2026-12-23",
+"photo": "painting-50",
+"verdict": "BAD"
+},
 "cef27ea0-4bed-4741-aff0-7eab48bbfac5": {
 "date": "2026-12-06",
 "photo": "dj-1",
@@ -20010,8 +20035,8 @@
 "verdict": "OK"
 },
 "d7971988-77c0-48b6-88a0-ac7edf493357": {
-"date": "2026-12-22",
-"photo": "lm_coca_cola_arena_in-5",
+"date": "2026-12-23",
+"photo": "arabic-1",
 "verdict": "OK"
 },
 "d7b28115-6a1d-4e37-9b57-6ab65f001e90": {
