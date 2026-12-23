@@ -161,20 +161,27 @@ def card_frame(col, photo, cat, title, when, where, price, idx, path, free=False
     return save(img, path)
 
 
-def card_cover(col, photo, kicker, lines, foot, path):
-    """Okładka świąteczna (Bartosz 23.12: „mają być zdjęcia”): duże zdjęcie w kolorowej ramce + napis pod spodem."""
+def card_cover(col, photo, kicker, lines, foot, path, info=()):
+    """Okładka świąteczna ze zdjęciem – układ jak slajdy wydarzeń (Bartosz 23.12: „tego typu są ok – wielkość zdjęcia, napis, więcej info”)."""
     c = PAL[col]; img = Image.new("RGB", (W, H), c); d = ImageDraw.Draw(img)
-    pw, ph = W - 120, 860
+    pw, ph = W - 120, 760
     pim = cover(Image.open(photo).convert("RGB"), pw, ph)
     m = Image.new("L", (pw, ph), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, pw, ph], 36, fill=255)
     img.paste(pim, (60, 60), m)
     logo(img, 90, 90, 72)
-    y = 960
-    d.text((80, y), kicker, font=sans(30, "SemiBold"), fill=light(c, .72)); y += 56
-    txt = " ".join(lines); ls, fs = fit_lines(d, txt, W - 160, 88, 60, 2)
-    for ln in ls: d.text((80, y), ln, font=serif(fs), fill=CREAM); y += int(fs * 1.16)
-    d.text((80, H - 96), foot, font=sans(28, "Medium"), fill=light(c, .72))
-    t = "Swipe →"; d.text((W - 80 - d.textlength(t, font=sans(28, "SemiBold")), H - 96), t, font=sans(28, "SemiBold"), fill=CREAM)
+    y = 850
+    d.text((80, y), kicker, font=sans(28, "SemiBold"), fill=light(c, .72)); y += 46
+    ls, fs = fit_lines(d, " ".join(lines), W - 160, 66, 50, 2)
+    for ln in ls: d.text((80, y), ln, font=serif(fs), fill=CREAM); y += int(fs * 1.18)
+    y += 14
+    fi = sans(32, "Regular")
+    for t in list(info)[:3]:
+        t = "• " + t
+        while d.textlength(t, font=fi) > W - 160 and len(t) > 10: t = t[:-2]
+        if t != "• " + t[2:]: pass
+        d.text((80, y), t, font=fi, fill=light(c, .8)); y += 46
+    d.text((80, H - 84), foot, font=sans(26, "Medium"), fill=light(c, .72))
+    t = "Swipe →"; d.text((W - 80 - d.textlength(t, font=sans(26, "SemiBold")), H - 84), t, font=sans(26, "SemiBold"), fill=CREAM)
     return save(img, path)
 
 

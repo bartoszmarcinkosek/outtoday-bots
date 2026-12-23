@@ -473,7 +473,8 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         "deals": ("BRUNCHES & DEALS THIS WEEKEND", ["Your weekend", "brunch, sorted."], f"{len(items)} brunches"),
     }[kind]
     if style == "framephoto" or (R.FESTIVE and style == "text" and os.environ.get("SOCIAL_FESTIVE_PHOTO") == "1"):
-        cover = R.card_cover(col(0), cover_photo(items, pool, hi, do_verify, do_sr), kick, big, cities, os.path.join(out, "01_cover.jpg"))
+        cover = R.card_cover(col(0), cover_photo(items, pool, hi, do_verify, do_sr), kick, big, cities, os.path.join(out, "01_cover.jpg"),
+                             info=[f"{x['title'][:38]}{'…' if len(x['title']) > 38 else ''}" for x in items[:3]])
     elif style == "reel":
         cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     elif style == "photo":

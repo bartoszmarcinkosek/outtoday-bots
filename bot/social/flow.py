@@ -439,7 +439,9 @@ if __name__ == "__main__":
         sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
         sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour") or 17))
         os.environ["SOCIAL_NOMAIL"] = "1"
+        only_p = [p for p in os.environ.get("SOCIAL_RECOVER_ONLY", "").split(",") if p]
         for k, x in enumerate(sts):
+            if only_p and x["id"] not in only_p: continue   # tylko wybrane posty (kolor wg pozycji w kolejności)
             cv = dict(kv.split("=", 1) for kv in os.environ.get("SOCIAL_COVERS", "").split(",") if "=" in kv).get(x["id"])
             os.environ["SOCIAL_PHOTOS"] = f"cover={cv}" if cv and cv != "text" else ""
             os.environ.update(SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER="text" if cv == "text" else "framephoto",
