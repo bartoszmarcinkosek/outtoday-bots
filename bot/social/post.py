@@ -543,7 +543,7 @@ def screenshot(path, full_path):
 # okładki-kolory czerwony/zielony na przemian (szachownica na profilu). tile: kolor okładki; fmt: text = karuzela, reel = sama rolka.
 SERIES = {   # Bartosz 23.12 10:12: 6 kafelków – dziś 3 i jutro 3 (14/17/21 dziś, 12/17/21 jutro), kolory na przemian:
              # śr14 ziel., śr17 czerw. (2026-12-23-weekend), śr21 ziel., czw12 czerw., czw17 ziel. (2026-12-24-weekend), czw21 czerw.
-    "2026-12-23-am":  dict(hour=14, win=("2026-12-23", "2026-12-23"), tile="xgreen", fmt="text", food=True,
+    "2026-12-23-am":  dict(hour=15, win=("2026-12-23", "2026-12-23"), tile="xgreen", fmt="text", food=True,
                            kick="TODAY · 23 DEC", big=["Christmas week", "in the UAE."], head="Christmas week in the UAE – what's on today"),
     "2026-12-23-eve": dict(hour=21, win=("2026-12-24", "2026-12-24"), tile="xgreen", fmt="text", food=True,
                            kick="TOMORROW · CHRISTMAS EVE", big=["Christmas Eve", "plans."], head="Christmas Eve plans in the UAE – tomorrow"),
