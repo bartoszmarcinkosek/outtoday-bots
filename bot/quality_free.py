@@ -127,7 +127,7 @@ for p in db.get("places", {"select": "id,name,city,lat,lng,area,description,hour
 if os.environ.get("AUTOFIX", "1") != "0":
     try:
         import card_rules as C
-        for _t, _f, _cols in (("events", "description", "id,title,city,start_date,end_date"), ("deals", "details", "id,title,city")):
+        for _t, _f, _cols in (("events", "description", "id,title,city,start_date,end_date,venue,price_min_aed"), ("deals", "details", "id,title,city,venue")):
             for r in db.get(_t, {"select": f"{_cols},price_text,kid_friendly,{_f}", "status": "eq.approved", "limit": "20000"}):
                 if _t == "events" and (r.get("end_date") or r["start_date"]) < T:
                     continue
@@ -148,6 +148,14 @@ if os.environ.get("AUTOFIX", "1") != "0":
                 elif C.bare_price(r.get("price_text")):   # 22.12.2026: sama liczba bez waluty („162” z przelicznika walut) – pole czyszczone
                     db.update(_t, {"id": r["id"]}, {"price_text": None})
                     out("AUTOFIX_PRICE", _t, r, f"cena bez waluty usunięta: {r['price_text']}")
+                _v = C.dup_venue(r.get("venue"))   # 23.12.2026: „Zuma Dubai (lounge), Zuma Dubai”
+                if _v:
+                    db.update(_t, {"id": r["id"]}, {"venue": _v})
+                    out("AUTOFIX_VENUE", _t, r, f"nazwa dwa razy: {r['venue']} → {_v}")
+                _m = C.price_min_fix(r.get("price_text"), r.get("price_min_aed"))   # 23.12.2026: kwota do filtra inna niż w tekście (USD jako AED)
+                if _m:
+                    db.update(_t, {"id": r["id"]}, {"price_min_aed": _m})
+                    out("AUTOFIX_PRICE", _t, r, f"cena do filtra: {r['price_min_aed']} → {_m:g} ({r['price_text'][:40]})")
                 if not r.get("kid_friendly") and C.child_price(f"{r.get('price_text') or ''} ; {r.get(_f) or ''}"):
                     db.update(_t, {"id": r["id"]}, {"kid_friendly": True})
                     out("AUTOFIX_KID", _t, r, "kid_friendly włączone – karta podaje cenę dla dzieci")

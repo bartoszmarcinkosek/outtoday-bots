@@ -273,8 +273,34 @@ def clean_title(title):
 _BAD_VENUE = re.compile(r"^\s*([A-Za-z][A-Za-z ]{2,20}?)\s+\1,\s*\1\s+United Arab Emirates\s*$", re.I)
 
 
+def dup_venue(v):
+    """23.12.2026 (pełny przegląd): „Cooper's Gastrobar, Cooper's”, „Zuma Dubai (lounge), Zuma Dubai” – ta sama nazwa dwa razy.
+    Zostaje dłuższy z dwóch PIERWSZYCH członów, gdy jeden zawiera się w drugim od początku; adres po przecinku zostaje. None = bez zmian."""
+    p = [x.strip() for x in (v or "").split(",")]
+    n = lambda x: re.sub(r"[^a-z0-9]", "", x.lower())  # noqa: E731
+    if len(p) >= 2 and len(n(p[0])) >= 4 and len(n(p[1])) >= 4 and (n(p[0]).startswith(n(p[1])) or n(p[1]).startswith(n(p[0]))):
+        if re.match(r"(?:al|liwa)\b", p[1], re.I) or n(p[1]) in ("dubai", "abudhabi", "sharjah", "ajman", "fujairah", "alain", "rasalkhaimah", "ummalquwain"):
+            return None
+        return ", ".join([p[0] if len(p[0]) >= len(p[1]) else p[1]] + p[2:])
+    return None
+
+
+def price_min_fix(text, cur):
+    """23.12.2026: price_min_aed (filtr ceny) niezgodne z tekstem ceny (735 USD przy „From AED 6,000”). Tylko pewny zapis: tekst zaczyna się od
+    „AED X” / „From AED X”, a zapisana kwota nie występuje w tekście. Zwraca X albo None."""
+    if cur is None or not text:
+        return None
+    nums = [float(a.replace(",", "")) for a in re.findall(r"\d[\d,]*(?:\.\d+)?", text)]
+    m = re.match(r"\s*(?:prices? )?(?:starting )?(?:from )?(?:just )?AED\s?(\d[\d,]*(?:\.\d+)?)", text, re.I)
+    if not m or any(abs(float(cur) - x) < 1 for x in nums):
+        return None
+    return float(m.group(1).replace(",", ""))
+
+
 def fix_venue(venue, city):
-    """Meetup bez adresu daje „Dubai Dubai, Dubai United Arab Emirates” – zwraca czytelny tekst albo None."""
+    """Najpierw podwojona nazwa (dup_venue). Meetup bez adresu daje „Dubai Dubai, Dubai United Arab Emirates” – zwraca czytelny tekst albo None."""
+    if dup_venue(venue):
+        return dup_venue(venue)
     if venue and _BAD_VENUE.match(venue):
         return f"{city or _BAD_VENUE.match(venue).group(1).strip()} – meeting point shared by the organiser"
     return None
