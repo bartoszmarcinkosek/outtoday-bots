@@ -412,4 +412,5 @@ export const PHOTO_OFF = new Set<string>([
   '165d0514-27a9-4c2f-a760-0a82385433e9', // Winter Camp 2026 (4 to 6 years): Playful Typography – AI 2026-12-22: Shows a soft-play hall, not an art workshop or creative studio like Tashkeel. (było kids-1)
   '56288406-4227-405d-8f3f-37edfbba2333', // Winter Camp 2026 (4 to 6 years): Abstract Clay Structure – AI 2026-12-22: Soft-play hall shown for a clay art workshop at Tashkeel, not a clay studio. (było kids-1)
   '7689b24a-c8f1-44cc-9add-40c029ac8881', // UAE Modern Sailing Championship - Heat 1 – AI 2026-12-22: Tennis photo for a sailing championship event; wrong sport. (było sport-3)
+  '1a5b63b7-f4f9-49d1-ab1a-320af752f354', // Cooper's Boxing Day Brunch – AI 2026-12-23: Night-time scene for a noon Boxing Day brunch, a daytime item (było brunch-62)
 ]);
