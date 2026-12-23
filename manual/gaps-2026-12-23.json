@@ -1,0 +1,20 @@
+{
+ "note": "Środowe szukanie luk 23.12 (GAP Ajman ladies). Potwierdzone na oficjalnej stronie Fairmont Ajman. Salsa & Sip i Glam Hour już w bazie (pending/rejected) – pominięte.",
+ "deals": [
+  {
+   "title": "Ladies Pool Day at Fairmont Ajman",
+   "deal_type": "day_pass",
+   "venue": "Fairmont Ajman",
+   "area": "Ajman Corniche",
+   "city": "Ajman",
+   "official_url": "https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/ladies-pool-day.html",
+   "days_of_week": [3, 5],
+   "start_time": "11:00",
+   "end_time": "18:00",
+   "price_text": "AED 119 per lady, includes 3 hours of free-flowing house drinks",
+   "details": "Pool day for ladies every Wednesday and Friday with three hours of house drinks included and 15% off à la carte food.",
+   "status": "approved",
+   "source_name": "fairmont.com"
+  }
+ ]
+}
