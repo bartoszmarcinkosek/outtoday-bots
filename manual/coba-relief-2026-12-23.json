@@ -1,0 +1,5 @@
+{"note":"23.12.2026: plakat COBA / Kattan Atelier (przesłany przez Bartosza); poprawka tytułu i opisu.",
+ "events":[{"title":"Clay Relief Workshop with Kattan Atelier","category":"classes","start_date":"2026-12-26","start_time":"17:00","end_time":"20:00","venue":"COBA, Nation Towers Mall, 1st floor","city":"Abu Dhabi","price_text":"AED 300","price_min_aed":300,"registration_required":true,"kid_friendly":false,"description":"Three-hour, hands-on workshop on relief carving in clay. Materials and guidance are provided, and you make your own piece. Ages 15 and up; book ahead.","status":"approved","source_name":"COBA / Kattan Atelier (official poster)"}],
+ "fix_ids":[
+  {"table":"events","id":"d35a80ae-32d7-45e9-b418-9b64c0ba0140","expect":"The Great New Year's Eve Soirée 2027","set":{"title":"The Great New Year's Eve Soirée"}},
+  {"table":"events","id":"369687bf-e998-4302-aac6-b2702fda70f4","set":{"description":"Equestrian performance about heritage and the bond between horse and rider, by the riders and horses of Abu Dhabi Royal Equestrian Arts."}}]}
