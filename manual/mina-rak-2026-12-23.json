@@ -1,0 +1,236 @@
+{
+ "note": "23.12.2026: oferty Mina Al Arab (RAK) ze stron hoteli; poprawka kwot w USD zapisanych jako AED.",
+ "deals": [
+  {
+   "deal_type": "day_pass",
+   "title": "Pool & Beach Day Pass at Anantara Mina",
+   "details": "All-day access to the resort pool and beach from Sunday to Thursday, with credit to spend at Beach House.",
+   "venue": "Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "price_text": "AED 250 per adult, incl. AED 200 food and drink credit · children under 11 free",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/pool-and-beach-day-pass",
+   "kid_friendly": true,
+   "source_name": "Anantara Mina (official site)"
+  },
+  {
+   "deal_type": "day_pass",
+   "title": "Island Day Pass at InterContinental Ras Al Khaimah",
+   "details": "Infinity pool and private beach access from 8 AM until sunset. The full price can be spent on food and drinks.",
+   "venue": "InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "Weekdays AED 150 · weekends AED 250 · public holidays AED 300, fully redeemable · children 5–12 half price",
+   "official_url": "https://icrasalkhaimah.com/en/offers/resort-day-pass/",
+   "kid_friendly": true,
+   "source_name": "InterContinental Ras Al Khaimah (official site)",
+   "start_time": "08:00"
+  },
+  {
+   "deal_type": "happy_hour",
+   "title": "Golden Hour at Beach House",
+   "details": "Sunset drinks by the sea, with half-price selected drinks and cocktails every day.",
+   "venue": "Beach House, Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "50% off selected drinks and cocktails",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/golden-hour",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "16:00",
+   "end_time": "19:00"
+  },
+  {
+   "deal_type": "lunch",
+   "title": "Spice Up Your Lunch",
+   "details": "Three-course Indian set lunch with a mocktail of the day.",
+   "venue": "Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "AED 150 per person",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/spiced-up-your-lunch",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "12:30",
+   "end_time": "15:30"
+  },
+  {
+   "deal_type": "lunch",
+   "title": "Three-Course Lunch at Sea Breeze",
+   "details": "Three-course lunch menu served with a mocktail of the day.",
+   "venue": "Sea Breeze, Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "AED 195 per person",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/three-course-lunch-menu",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "12:30",
+   "end_time": "15:30"
+  },
+  {
+   "deal_type": "lunch",
+   "title": "Mangrove Afternoon Tea",
+   "details": "Afternoon tea for two overlooking the mangroves. An Arabic-style version is served at the same price.",
+   "venue": "Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "price_text": "AED 390 for two · AED 500 with two glasses of Prosecco",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/mangrove-afternoon-tea",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "14:00",
+   "end_time": "18:00"
+  },
+  {
+   "deal_type": "dinner",
+   "title": "Flavours to Share",
+   "details": "Family-style dinner with a different menu each night: Arabic on Sunday, Mexican on Monday, roast on Tuesday, seafood on Wednesday and Indian on Thursday.",
+   "venue": "Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "price_text": "AED 210 per person",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/flavours-to-share",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "18:30",
+   "end_time": "22:30"
+  },
+  {
+   "deal_type": "dinner",
+   "title": "From Italy to the World",
+   "details": "Family-style weekend dinner: Italian dishes on Friday and international favourites on Saturday.",
+   "venue": "Sea Breeze, Anantara Mina Al Arab Ras Al Khaimah",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    5,
+    6
+   ],
+   "price_text": "AED 210 per person",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/from-italy-to-the-world",
+   "kid_friendly": false,
+   "source_name": "Anantara Mina (official site)",
+   "start_time": "18:30",
+   "end_time": "22:30"
+  }
+ ],
+ "events": [
+  {
+   "title": "Full Moon Reset",
+   "category": "classes",
+   "start_date": "2026-12-24",
+   "start_time": "17:30",
+   "venue": "Anantara Mina Ras Al Khaimah Resort",
+   "city": "Ras Al Khaimah",
+   "price_text": "AED 99 per person",
+   "price_min_aed": 99,
+   "registration_required": true,
+   "description": "An evening of yoga and meditation under the full moon at the resort in Mina Al Arab.",
+   "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/full-moon-reset",
+   "source_name": "Anantara Mina (official site)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "d8c223c7-68d8-4d91-8feb-d4386b4b82f1",
+   "expect": "Spoons of the Season",
+   "set": {
+    "price_min_aed": 750
+   }
+  },
+  {
+   "table": "events",
+   "id": "03695aff-5615-457c-bc59-0ec1aa542541",
+   "expect": "Under the Mistletoe Sky",
+   "set": {
+    "price_min_aed": 3200
+   }
+  },
+  {
+   "table": "events",
+   "id": "3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8",
+   "expect": "Flames of Christmas",
+   "set": {
+    "price_min_aed": 395
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae3c7f6d-2b87-4650-9b1c-910c19d971f9",
+   "expect": "A Celebration to Share at Mekong",
+   "set": {
+    "price_min_aed": 595
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1622ff0e-ec6f-4d3f-bc8b-e8a40f6f29fb",
+   "expect": "UAE & GCC Staycation Special",
+   "set": {
+    "price_text": "18% off for UAE and GCC residents, breakfast included · extra 10% for Minor DISCOVERY members",
+    "official_url": "https://www.anantara.com/en/mina-al-arab-ras-al-khaimah/offers/uae-and-gcc-residents-special"
+   }
+  }
+ ]
+}

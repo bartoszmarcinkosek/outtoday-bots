@@ -134,7 +134,7 @@ def main() -> int:
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in (
                 "title", "name", "venue", "area", "city", "category", "deal_type", "price_text", "is_free", "kid_friendly", "ladies_only",
                 "start_date", "end_date", "start_time", "end_time", "days_of_week", "description", "details", "hours_text", "valid_until", "official_url", "url",
-                "is_indoor")}  # 21.12.2026: is_indoor (filtr „pod dachem”) było po cichu pomijane
+                "is_indoor", "price_min_aed")}  # 21.12.2026: is_indoor; 23.12.2026: price_min_aed (kwota w USD zapisana jako AED)
             _skip = [k for k in (r.get("set") or {}) if k not in fix and k not in ("status", "lat", "lng")]
             if _skip:  # żadne pole nie znika już bez śladu
                 print(f"FIX|SKIP|{r['table']}|{r['id']}|pola nieobsługiwane: {','.join(_skip)}")
