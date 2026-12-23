@@ -417,4 +417,6 @@ export const PHOTO_OFF = new Set<string>([
   '1782be09-6d47-4126-a433-1437c3d1941e', // Emirates Drift Championship – AI 2026-12-23: Desert dune buggy rally, not a drift championship on a circuit at Yas Marina. (było rally-1)
   '6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4', // Emaar Polo Cup (8th Edition) – AI 2026-12-23: Polo event shown with a football stadium, not polo grounds or horses. (było sport-1)
   'cedbda44-ae6f-46b9-9f2a-f9d90db71b9f', // Winter Bonanza Prize Draw – AI 2026-12-23: Shows an art class, not a mall prize draw festival campaign. (było painting-50)
+  '801172d9-def5-4431-98a7-78e847b069df', // DXB Winter Festival Day Line-up – AI 2026-12-23: Clearly night scene for a daytime line-up starting at 14:00 (było festivals-1)
+  'e196807d-77f5-452f-a978-92e45532f550', // Nikon Photography Classes – AI 2026-12-23: Office meeting, not a teen photography class; no cameras or learning setting. (było classes-2)
 ]);
