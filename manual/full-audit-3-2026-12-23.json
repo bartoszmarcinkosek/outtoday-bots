@@ -1,0 +1,767 @@
+{
+ "note": "23.12.2026: pełny przegląd jakości – część 3: karty z Instagrama porównane z postem i plakatem.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "9f58eddf-f0b1-4324-a166-6af6ce881854",
+   "expect": "Festive Four-Hands Afternoon Tea at S Ba",
+   "set": {
+    "venue": "S Bar, SLS Dubai Hotel & Residences"
+   }
+  },
+  {
+   "table": "events",
+   "id": "79a4b0f4-ab92-4bab-bac2-3bc04f66727a",
+   "expect": "DIY Charm Bar: Build Your Home",
+   "set": {
+    "price_text": "AED 60 per item · AED 10 for each additional charm",
+    "price_min_aed": 60
+   }
+  },
+  {
+   "table": "events",
+   "id": "83275348-cee6-48a0-bcb7-35bd1e9ef5de",
+   "expect": "Festive Afternoon Tea at Camelia",
+   "set": {
+    "description": "Guests enjoy an afternoon tea with festive sweets, delicate savouries and fragrant teas at Camelia."
+   }
+  },
+  {
+   "table": "events",
+   "id": "41c62f0b-4cff-479a-98fb-add57731416c",
+   "expect": "Autostrad Live at DXB Winter Festival",
+   "set": {
+    "start_time": "21:00",
+    "price_text": "AED 75",
+    "price_min_aed": 75
+   }
+  },
+  {
+   "table": "events",
+   "id": "801172d9-def5-4431-98a7-78e847b069df",
+   "expect": "DXB Winter Festival Day Line-up",
+   "set": {
+    "description": "Watch performances across a main stage and a licensed area stage, including Alex Wesley, Leila Fabulosa, DJ Erez Ozturk, a circus show and a festive parade. A firework show is the highlight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "3ebd04ae-2a76-4403-8de7-70ef6fb39cf2",
+   "expect": "Wheely's Winter Studio",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "b35c2a6a-334a-445d-af2a-15a3b4b53a3a",
+   "expect": "CH3 Winter Camp – Junior Development Pro",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5fba2f42-002e-45e1-97c8-3c858da88a42",
+   "expect": "Las Gitanas Tuesday Pool Party",
+   "set": {
+    "start_time": "14:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f271b4fd-8e87-4e7b-9423-65d0a450e10b",
+   "expect": "Santa's Grotto Christmas Adventure at Ai",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "00a2b4e3-0abd-4a9e-a655-2ce1bff2117b",
+   "expect": "Peaksy New Year's Wonder Family Afternoo",
+   "set": {
+    "price_text": "AED 350 per child",
+    "price_min_aed": 350
+   }
+  },
+  {
+   "table": "events",
+   "id": "32c3ed6c-88c5-4f23-8faf-40d52518d1c0",
+   "expect": "Vision Board Style Journalling Workshop",
+   "set": {
+    "description": "A cosy vision board style journalling workshop run with Book Lovers Ladies Club. Attendees visualise their goals and create the first spread of a new journal."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5432f80b-909c-499a-9142-387c27ee9e01",
+   "expect": "Weekend Kids Chess Tournament",
+   "set": {
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "09886f8e-18a5-4c42-99bc-3b86ce01ebff",
+   "expect": "Learning from the Impressionists",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "19:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "20ee1a5b-82a0-4c21-9a6e-7dd11395eb78",
+   "expect": "Winter Wonderland at RAK Mall",
+   "set": {
+    "days_of_week": [
+     0,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "2ce307ae-0409-4e7c-9a8c-3916af071b97",
+   "expect": "Aflaj Across Generations (artwork by Ahm",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "21:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "323afbd0-206f-4ce3-8ba9-c2c169cdf058",
+   "expect": "Winter Funfest",
+   "set": {
+    "start_date": "2026-12-16"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4373c1f9-b24f-47bf-9650-cdbf282760e2",
+   "expect": "Bolt and Pixel Elf Hunt at d3",
+   "set": {
+    "is_free": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "4419e1a6-26fd-4d6a-a014-26e0e12aa9dc",
+   "expect": "Little Entrepreneur Market",
+   "set": {
+    "days_of_week": [
+     5,
+     6,
+     0
+    ],
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46c08848-7c0d-46a5-ad04-1755604e1928",
+   "expect": "Drone Show at Dubai Parks and Resorts",
+   "set": {
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "49dec8fa-0a52-4df7-8486-adbc7a887047",
+   "expect": "Leo & Loona Winter Camp",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "658e5d73-36cb-472a-bd45-21c95abb58f4",
+   "expect": "Sandooq Al Watan Winter Programme",
+   "set": {
+    "venue": "Ministry of Culture Cultural Centre",
+    "kid_friendly": true,
+    "start_time": "09:30",
+    "end_time": "13:00",
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "6872e726-f9ea-405b-a47c-5b6522027e2a",
+   "expect": "TR88HOUSE Winter Camp",
+   "set": {
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "description": "A winter camp with age-based programmes for children. Activities include puppet shows, crafts, laser games, trampolining, cooking and slime making."
+   }
+  },
+  {
+   "table": "events",
+   "id": "69226ee5-b83a-4514-93fa-a2581518f4bb",
+   "expect": "Season of Joy: Santa, Elves and Friends ",
+   "set": {
+    "days_of_week": [
+     0,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a0ca54e-4cab-4895-9827-d922db1ff75e",
+   "expect": "Santa's Grotto Meet and Greet",
+   "set": {
+    "venue": "Amphitheatre (Souk Madinat Jumeirah)",
+    "description": "Children meet Mr. and Mrs. Santa in their Grotto and have a photo taken. They also get a gingerbread to decorate."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8938f143-4222-4989-aad0-8364f44e1d99",
+   "expect": "Winter Wonderland at Mall of UAQ",
+   "set": {
+    "days_of_week": [
+     0,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "aa4b34a0-adf8-413b-9214-34f29a86d4bc",
+   "expect": "Santa Meet and Greet at Al Hamra Mall",
+   "set": {
+    "price_text": "Spend AED 100 or more at any retail store"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aac3a7ad-dcb0-48e8-9830-8b315a73ce24",
+   "expect": "Karen Madi: Something's Off",
+   "set": {
+    "days_of_week": [
+     0,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "description": "View Karen Madi's first solo presentation, which captures ordinary moments and explores how change, memory and faraway events find their way into everyday life."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bdae2b7a-f3b2-44aa-9bd5-3fda28c16d20",
+   "expect": "Cartoon Network Characters at Festival B",
+   "set": {
+    "end_date": "2026-12-30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd7e85c9-fe1d-4024-8324-351e768557b0",
+   "expect": "Winter Flavours by the Beach",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "ad610bfa-b30a-4e9e-b84a-c953f73936ba",
+   "expect": "Countdown at The Terrace",
+   "set": {
+    "start_time": "22:00",
+    "end_time": "01:00",
+    "price_text": "AED 275 with two drinks",
+    "price_min_aed": 275,
+    "description": "Guests see in the New Year at The Terrace with a toast, a DJ and fireworks."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5236f81c-1cdc-43f8-b616-992bc81823b3",
+   "expect": "Christmas Eve Rooftop Latin Fiesta at Lu",
+   "set": {
+    "price_text": "Soft Package: AED 250 · House Package: AED 350",
+    "price_min_aed": 250,
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "b802a370-a4b7-4ecb-be64-4d62c032dd0a",
+   "expect": "Christmas Eve Dinner with Live Music",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "AED 170 with soft drinks · AED 270 with unlimited house sips · Kids (6-12) AED 75",
+    "description": "Guests have a festive Christmas Eve dinner at Olive Tree, with live music by Singer Anouar."
+   }
+  },
+  {
+   "table": "events",
+   "id": "11d3148a-5ce6-44b7-9eed-b2913c2fbc85",
+   "expect": "New Year's Eve All You Can Eat Pan-Asian",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "2df6c2f9-543c-4d0e-b348-8786e20847a4",
+   "expect": "Christmas Eve Dinner Buffet",
+   "set": {
+    "price_text": "AED 130 per person",
+    "price_min_aed": 130,
+    "description": "Guests enjoy a festive Christmas Eve dinner buffet at Copthorne Hotel Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4cc8ff6f-cbd3-437a-b771-ad3615d34e73",
+   "expect": "Christmas Day Brunch Buffet",
+   "set": {
+    "price_text": "AED 100 per person",
+    "price_min_aed": 100
+   }
+  },
+  {
+   "table": "events",
+   "id": "af77f62f-4645-4743-893f-b0fe4f015068",
+   "expect": "New Year's Eve at McCafferty's",
+   "set": {
+    "price_text": "From AED 299",
+    "end_time": "00:30",
+    "description": "A New Year's Eve party at McCafferty's with live music, the midnight countdown, free-flowing premium drinks and signature bites."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6aad154-7904-4f44-8b20-e44fd8cda8d0",
+   "expect": "Christmas Day festive buffet lunch at PR",
+   "set": {
+    "start_time": "13:00",
+    "price_text": "From AED 350 per adult",
+    "price_min_aed": 350
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8c6f0a-7916-462a-863d-859273608d95",
+   "expect": "Santa's Visit at JAZ Miramar Al Aqah",
+   "set": {
+    "description": "Santa visits JAZ Miramar Al Aqah as part of the resort's Christmas celebrations."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5675f62-acb6-4df3-be1a-e6c95e847a75",
+   "expect": "New Year's Eve Countdown Buffet",
+   "set": {
+    "description": "See in the New Year over an international buffet beside the 20th-floor rooftop pool, with fireworks over Fujairah at midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "cc55239c-76eb-4cfe-8520-d62309224c9a",
+   "expect": "Christmas Eve Celebration at Yalumba Dub",
+   "set": {
+    "description": "Spend Christmas Eve with family over festive flavours, with live DJ entertainment and Christmas carols in the lobby.",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "5dbf3d59-4633-464f-ade1-cf3e8c97e8e6",
+   "expect": "Weekday Happy Hours",
+   "set": {
+    "price_text": "Buy 1 Get 1 on selected drinks"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6f982c20-0d3d-4ea0-8a03-cba0273469f3",
+   "expect": "Christmas Eve & Christmas Dinner Buffets",
+   "set": {
+    "title": "Christmas Eve Dinner & Christmas Day Lunch Buffets",
+    "description": "Guests enjoy a Christmas Eve dinner buffet with turkey and DJ music, or a Christmas Day lunch buffet with music, at Ayla hotels in Al Ain.",
+    "kid_friendly": true,
+    "price_text": "AED 139 at Ayla Grand Hotel · AED 119 at Ayla Hotel · AED 109 at Ayla Bawadi Hotel",
+    "price_min_aed": 109
+   }
+  },
+  {
+   "table": "events",
+   "id": "d12f6c06-7e5e-4acd-b155-af2e23624465",
+   "expect": "Christmas Eve Above the City at Level 47",
+   "set": {
+    "price_text": "AED 175 per person (soft beverages) · AED 300 per person (house beverages) · AED 99 per child (6–12 years)",
+    "price_min_aed": 175
+   }
+  },
+  {
+   "table": "events",
+   "id": "00dbe8e1-e67d-4557-8ede-bf05342e8324",
+   "expect": "House Rules with Skream",
+   "set": {
+    "description": "Weekly HOUSE RULES night at The Penthouse with guest DJ Skream playing old school garage, disco and deep techno high above the Dubai skyline."
+   }
+  },
+  {
+   "table": "events",
+   "id": "73aed5eb-02e4-4294-a244-d7350a95b6c4",
+   "expect": "Orange After Dark New Year's Eve Party",
+   "set": {
+    "price_text": "From AED 550",
+    "price_min_aed": 550
+   }
+  },
+  {
+   "table": "deals",
+   "id": "76f60db3-4579-4e85-a338-b1b87f11e87d",
+   "expect": "The Smoked Pit Caribbean BBQ Night",
+   "set": {
+    "price_text": "From AED 130 · Two-hour drinks package AED 159"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ee4faa61-75cc-4fa3-98b8-a9c2b5d3e314",
+   "expect": "Dimanche au Port",
+   "set": {
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7e5b4205-3e94-4b90-bcf6-06660ff0160a",
+   "expect": "Christmas Day Three-Course Festive Set M",
+   "set": {
+    "description": "Diners at McGettigan's sit down to a three-course festive set menu with drinks to celebrate Christmas Day."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0139e7e-6abe-4300-990d-513fcb49ed6e",
+   "expect": "New Year's Eve Countdown at Ibn AlBahr",
+   "set": {
+    "start_time": "19:30",
+    "end_time": "03:00",
+    "price_text": "From AED 495",
+    "price_min_aed": 495
+   }
+  },
+  {
+   "table": "events",
+   "id": "9f8af23f-4f14-4f15-a86a-1e79a7e9d553",
+   "expect": "Club Canary: New Year's Eve Party",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "03:00",
+    "description": "Guests dress in retro glam for a disco-themed New Year's Eve party with dancing, a three-course family-style menu and free-flowing beverages."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "6f0abb7c-a915-4157-832c-40b87a545968",
+   "expect": "Candlelight Dinner",
+   "set": {
+    "details": "Three-course set menu with a bottle of house wine for two and live acoustic music."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ece27532-2d6c-4aa5-ae0c-857fe4f20ca5",
+   "expect": "Surf Club Christmas Night",
+   "set": {
+    "title": "Family Affair at Surf Club"
+   }
+  },
+  {
+   "table": "events",
+   "id": "851f64b2-73c4-45f4-9a3f-dec3128a64cb",
+   "expect": "Premier League Matchday Screenings",
+   "set": {
+    "description": "Watch Premier League football live at this British pub. Classic British pub favourites are served in a matchday atmosphere.",
+    "end_date": "2026-12-27"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae2ca71d-5643-4e69-b6f9-a3c8a371c409",
+   "expect": "Roll Racing DXB",
+   "set": {
+    "description": "Drivers take part in roll racing at Dubai Autodrome, with their times and top speeds measured. The fastest of the night takes the King of Speed crown."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e243cabe-72dd-4d45-bd1b-6c1d5525ffb9",
+   "expect": "Presidential Guard Race – UAQ",
+   "set": {
+    "start_time": "15:30",
+    "venue": "Mangrove Park"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b2c2455-fcac-4a03-9f31-692119736196",
+   "expect": "Christmas Weekend Brunch",
+   "set": {
+    "days_of_week": [
+     6,
+     0
+    ],
+    "description": "Families and friends share brunch bites in a festive setting at Buffalo Wings & Rings, with carols and a chance to meet Santa and Chef Buffalo."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4aa22a9d-019e-4dbf-ba28-650af8170a1a",
+   "expect": "An Introduction to Arabic Calligraphy",
+   "set": {
+    "price_text": "AED 50",
+    "price_min_aed": 50
+   }
+  },
+  {
+   "table": "events",
+   "id": "e66ea535-eeb5-48ea-bcd8-bc6dacb4c1cc",
+   "expect": "PinkVenture New Year Edition",
+   "set": {
+    "city": "Ras Al Khaimah",
+    "description": "Women aged 18+ take a beginner-friendly mountain hike of 5-6 km and share a picnic in the wild. Participants can come solo or bring a friend.",
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "47982b63-25c0-43fc-a590-ba4e1f6ca3fb",
+   "expect": "The Big Easy Saturday Lunch",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "08480151-7b42-4782-9b92-63063a0bced6",
+   "expect": "Youth Korean Beginners",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "17:30",
+    "days_of_week": [
+     2,
+     4
+    ],
+    "description": "A winter Korean language course for ages 10–14. Participants learn Hangeul, practise everyday Korean conversation and explore Korean culture."
+   }
+  },
+  {
+   "table": "events",
+   "id": "56044a8f-b24b-4c5d-9b57-749c01ed23db",
+   "expect": "Youth Sejong Conversation 1B",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "18:00",
+    "days_of_week": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "description": "Children aged 10–14 practise everyday Korean conversation, discover Hangeul and explore Korean culture."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3cf8765-15c3-4e54-92b5-61b3cb0f6628",
+   "expect": "Winter Korean Language Programme",
+   "set": {
+    "kid_friendly": true,
+    "description": "Learn Korean language and culture, from Hangeul to everyday conversation. Classes are offered for both youth and adults, including young learners aged 10–14."
+   }
+  },
+  {
+   "table": "events",
+   "id": "59857ddb-7daf-465d-b064-27bba7f942a3",
+   "expect": "The Ultimate New Year's Eve Party at Ara",
+   "set": {
+    "start_time": "20:00",
+    "price_text": "From AED 259 · early bird from AED 219 before 25 December",
+    "price_min_aed": 259
+   }
+  },
+  {
+   "table": "events",
+   "id": "b7e478f2-e388-456b-82a5-3b4965560a8d",
+   "expect": "New Year's Eve Party at Lucky Voice",
+   "set": {
+    "end_time": "02:00",
+    "description": "A New Year's Eve party with DJ music, drinks and a dance floor, where guests dance and sing along to favourite songs."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e6bd149a-726d-49b0-9eb3-832d7020bbab",
+   "expect": "Filipino Karaoke Night",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "fff5a3c0-6a94-494f-a456-cd3ee2a9ebcc",
+   "expect": "Unlimited Mussels & Fries",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "76dfdbff-75c8-4abc-ae82-045cdc4ec8ed",
+   "expect": "Ladies-Only Winter Bonfire Night",
+   "set": {
+    "price_text": "AED 99 entry, includes one meal and one soft drink",
+    "venue": "Kitesurf Beach Center",
+    "valid_until": "2026-12-26",
+    "end_time": "00:00",
+    "days_of_week": [
+     6
+    ]
+   }
+  },
+  {
+   "table": "deals",
+   "id": "9f5468c7-596d-460f-a47b-6d8ea6be95f8",
+   "expect": "Bites and Bottomless Drinks",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a84e2b07-e986-4081-b2a5-349e38c34067",
+   "expect": "Nutcracker Colour and Hot Cocoa Workshop",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c412148d-a75e-484e-b1db-61d817e77e67",
+   "expect": "New Year's Eve at WAKA",
+   "set": {
+    "kid_friendly": true,
+    "description": "A New Year's Eve dinner by the sea with a four-course sharing menu, live music, fireworks views and a DJ after-party."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7bb0382-0dc9-437e-9243-8a3dd60fc5ae",
+   "expect": "New Year's Eve Rio Carnival Gala Dinner",
+   "set": {
+    "price_text": "AED 1,350 per person · AED 2,000 per person",
+    "price_min_aed": 1350
+   }
+  },
+  {
+   "table": "events",
+   "id": "95f33f07-2e7e-49ee-8a59-999b6a955c8b",
+   "expect": "Trial Class: Improv for Adults",
+   "set": {
+    "title": "Trial Classes for Adults: Improv and Musical Theatre",
+    "description": "Adults try out improv or musical theatre in trial sessions ahead of Courtyard Playhouse's six-week workshops. No previous experience is needed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f5759a0-8ad1-4c34-9d96-8ab96117f1f7",
+   "expect": "BURJ5 Run",
+   "set": {
+    "start_time": "20:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1deef6d4-5643-4ad7-a19e-6e4574f416ea",
+   "expect": "Al Ain International Hunting & Equestria",
+   "set": {
+    "description": "Visitors can explore heritage, hunting, equestrian and outdoor experiences at this exhibition at ADNEC Centre Al Ain."
+   }
+  },
+  {
+   "table": "events",
+   "id": "48ef2f21-525a-4d2d-80b8-76cd07cf83e2",
+   "expect": "You Can See Everything",
+   "set": {
+    "end_date": "2026-12-27",
+    "days_of_week": [
+     0,
+     3,
+     4,
+     6
+    ]
+   }
+  }
+ ]
+}
