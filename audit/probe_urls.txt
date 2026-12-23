@@ -1,8 +1,7 @@
-Dubai | aa-aff | https://www.arabian-adventures.com/affiliate
-Dubai | aa-aff2 | https://www.arabian-adventures.com/ae/english/affiliate-program
-Dubai | aa-home | https://www.arabian-adventures.com/ae/english/
-Dubai | virgin-t | https://tickets.virginmegastore.me/ae
-Dubai | virgin-tt | https://tradetracker.com/ae/
-Dubai | tf-aff | https://www.ticketfairy.com/features/promoters-and-sales-teams
-Dubai | prem | https://www.premieronline.com/
-Dubai | prem-about | https://www.premieronline.com/about
+Dubai | fever-dxb | https://feverup.com/en/dubai
+Dubai | fever-auh | https://feverup.com/en/abu-dhabi
+Dubai | virgin | https://tickets.virginmegastore.me/ae/all-categories
+Dubai | prem | https://www.premieronline.com/calendar
+Dubai | aa-tours | https://www.arabian-adventures.com/ae/english/dubai-tours
+Dubai | tiqets-dxb | https://www.tiqets.com/en/dubai-attractions-c60005/
+Dubai | tiqets-uae | https://www.tiqets.com/en/united-arab-emirates-attractions-z50232/
