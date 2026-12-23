@@ -1,0 +1,49 @@
+{
+ "note": "23.12.2026: ceny w USD zapisane jako AED (Anantara). Gogo Family Brunch nie ma na oficjalnej stronie – ukryty.",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "1e3742fe-e191-4045-ac9e-571627e0fb89",
+   "expect": "Gogo Family Brunch",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "25772d60-4812-4570-ae19-abb3f8ae7b89",
+   "expect": "Mixology Classes",
+   "set": {
+    "price_text": "AED 400 per person, incl. three cocktails and a snack",
+    "days_of_week": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "start_time": "12:00",
+    "end_time": "16:00",
+    "official_url": "https://www.anantara.com/en/palm-dubai/offers/mixology-classes",
+    "details": "Guided cocktail masterclass at Mekong of about 1.5 hours, with three handcrafted cocktails and a light snack. Book at least 24 hours ahead."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a3b00a62-c97b-4ee9-baee-548eab9cc3d1",
+   "expect": "Al Sahel Advance",
+   "set": {
+    "price_text": "Up to 15% off when booked in advance, breakfast for two included"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a3c8f827-10ba-42cb-ac84-257d054fa972",
+   "expect": "Urban Staycation",
+   "set": {
+    "price_text": "Discounted rates on rooms and suites"
+   }
+  }
+ ]
+}
