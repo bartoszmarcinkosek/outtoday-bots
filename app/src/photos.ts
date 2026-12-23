@@ -1752,7 +1752,7 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/splash '?n'? party/i, /^deal/, ['waterpark-93', 'waterpark-91']],
   [/\bsky ?pool\b(?!.*(aura|night))/i, /^deal:day_pass/, ['day_pass_dubai-3']],
   // dzień dla pań na basenie / plaży dostawał wieczorny bar
-  [/lad(ies|y'?s) day|ladies who drift|ladies by the pool/i, /^deal/, ['day_pass-5', 'day_pass-40', 'day_pass-1']],
+  [/lad(ies|y'?s) day|ladies who drift|ladies by the pool|ladies free entry and day pass/i, /^deal/, ['day_pass-5', 'day_pass-40', 'day_pass-1']],
   [/sharjah new year'?s eve fireworks/i, /^event/, ['fireworks-1', 'nye-3']],  // Al Majaz to środek miasta, nie wydmy
   [/emaar nye/i, /^event/, ['lm_burj_khalifa-31', 'nye-1']]  /* 11.12 Bartosz: Burj Khalifa z fontannami */,
   [/festive season at global village|festive market/i, /^event/, ['xmas-103']],  // jarmark wśród palm
@@ -1771,7 +1771,11 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   // tester A 23.12: zespoły grające w pubach McGettigan's / Bla Bla dostawały scenę stadionową z laserami (music-1, concert-7/51)
   [/^(?!.*\b(dj|quiz|bingo)\b).*@ (mcgettigan'?s|bla bla)/i, /^event:(music|festivals|nightlife)/, ['night_out-4']],
   // tester A 23.12: kolacja-pokaz z projekcjami w KRASOTA dostawała arabskie meze (food-1)
-  [/@ krasota/i, /^event/, ['food-5']],
+  [/@ krasota/i, /^event/, ['food-5']],  // przegląd środowy 23.12: koncert muzyki filmowej (zespół kameralny) dostawał salę kinową; transmisje meczów w pubie – salę kinową
+  [/songs of (good )?old cinema|film music (concert|evening)/i, /^event/, ['orchestra-80']],
+  [/premier league.*screening|matchday screening/i, /^event/, ['sportscreen-80', 'happy_hour-10']],
+  // przegląd środowy 23.12: sylwester na Liwa Village / Al Wathba (Sheikh Zayed Festival) dostawał fajerwerki nad wieżowcami
+  [/new year'?s eve.*(liwa village|al wathba|sheikh zayed festival)/i, /^event/, ['festivals-1']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
@@ -1819,6 +1823,27 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['a117ad59-0ac9-4e3c-b150-07c3f7fe4897', ['nye-2']],  // NYE Dinner with Fireworks Views at Movie Club – kolacja sylwestrowa z fajerwerkami za oknem; było kino (przegląd środowy 23.12)
+  ['52b0d5b4-4c91-46c8-813a-622e593750cc', ['cinema-50']],  // Family Festive Movie Night (The Hills Club) – seans pod gwiazdami na trawie; było kino w sali (przegląd środowy 23.12)
+  ['41b6f77b-bc79-4789-a8d5-6b7e7ea4e597', ['concert-50']],  // Samaa Festival (poezja, qawwali, Creek Park) – scena plenerowa nocą; było EDM z laserami (przegląd środowy 23.12)
+  ['e196807d-77f5-452f-a978-92e45532f550', ['classes-2']],  // Nikon Photography Classes (Teenovation) – zajęcia przy stole z prowadzącą; była impreza na dachu (przegląd środowy 23.12)
+  ['053312af-50a4-4420-9a9c-5fdebfe398b5', ['dj-51']],  // URBN Christmas Eve (DJ-e, Be Beach) – DJ na plaży o zachodzie; była choinka na plaży za dnia (przegląd środowy 23.12)
+  ['e64c3aab-6dd7-4193-ab44-7e41043a34c8', ['shelter-80']],  // Christmas Dog Walk (Stray Dogs Center UAQ) – psy ze schroniska; była choinka nocą (przegląd środowy 23.12)
+  ['6391351e-74d6-498c-8073-98aed8f900e8', ['xmas-104']],  // Christmas Beach Day at Sole Mio – choinka na plaży; były pierniczki (przegląd środowy 23.12)
+  ['8f9a939f-e586-4eef-a669-3821132afa6e', ['horseshow-1']],  // Party at the Polo (Al Habtoor Polo) – koń na terenie pokazów z namiotami; był stadion piłkarski (przegląd środowy 23.12)
+  ['6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4', ['horseshow-1']],  // Emaar Polo Cup (photoOff) – koń na terenie pokazów z namiotami zamiast stadionu piłkarskiego (przegląd środowy 23.12)
+  ['3bfbd8e3-5d79-43d2-8ee2-35e83d678303', ['showjumping-1']],  // Sharjah Nation Cup Show Jumping (photoOff) – skoki przez przeszkody (przegląd środowy 23.12)
+  ['d0233388-6bc4-464e-9d14-6157697a1e94', ['rugby-1']],  // Dubai 7s (photoOff) – mecz rugby (przegląd środowy 23.12)
+  ['56288406-4227-405d-8f3f-37edfbba2333', ['kids_art-80']],  // Tashkeel Winter Camp 4–6: Abstract Clay (photoOff) – dzieci na zajęciach plastycznych (przegląd środowy 23.12)
+  ['165d0514-27a9-4c2f-a760-0a82385433e9', ['kids-51']],  // Tashkeel Winter Camp 4–6: Playful Typography (photoOff) – dziecięce rękodzieło przy stole (przegląd środowy 23.12)
+  ['ce79fd6b-7668-4bcf-ab83-3b43585776b0', ['active-1']],  // Junior Climbers Program, Yas SkyDive Arena (photoOff) – kryta ścianka wspinaczkowa (przegląd środowy 23.12)
+  ['19c82e7b-972f-49df-be49-e848ab3fbd08', ['dj-41']],  // NYE at Rock Bottom Café (photoOff) – impreza w klubie z DJ-em (przegląd środowy 23.12)
+  ['38590d1d-9a57-436c-9f33-81b847e4d0c7', ['xmas-6']],  // Enchanted Gardens at House of Wisdom (photoOff) – choinka na dziedzińcu z łukami o zmierzchu (przegląd środowy 23.12)
+  ['d61c9c4f-6036-4b99-84ff-8fcaad46c151', ['xmas-6']],  // Enchanted Gardens (House of Wisdom) – jak wyżej; był latawiec w parku (przegląd środowy 23.12)
+  ['52c9c6b7-1eea-4e92-9d2d-cda09b98fa21', ['cropfarm-1']],  // The Wheat Festival, Mleiha (photoOff) – uprawy na pustyni za dnia (przegląd środowy 23.12)
+  ['b1c28649-49e2-432a-a30d-2d18533726f5', ['xmas-121']],  // Fiestas Navidenas at La Nina (photoOff) – świąteczny stół z winem, bez kuchni lewantyńskiej (przegląd środowy 23.12)
+  ['aa7623ee-42f8-4e33-9d57-f803f9805b44', ['brunch-8']],  // Martin Go Live at McGettigans JLT 15:00 (photoOff) – zespół na żywo za dnia przy stołach (przegląd środowy 23.12)
+  ['368c372a-4b60-422d-841b-744405f43284', ['books-1']],  // Al Qasimia University Ramadan Majlis (photoOff) – arabska kawa i daktyle przy książce (przegląd środowy 23.12)
   ['1782be09-6d47-4126-a433-1437c3d1941e', ['lm_yas_marina_circuit-11']],  // Emirates Drift Championship (Yas Marina Circuit) – prawdziwy tor Yas Marina z samochodami na starcie; rally-1 (buggy na wydmach) odrzucone przez kontrolę zdjęć (kontrola 23.12)
   ['1a5b63b7-f4f9-49d1-ab1a-320af752f354', ['sports_bar-60']],  // Cooper's Boxing Day Brunch (pub Cooper's, Park Rotana, Abu Zabi, 12:00–16:00) – znajomi przy stole w pubie za dnia; brunch-62 (scena nocna) odrzucone przez kontrolę zdjęć (kontrola 23.12)
   ['0a09cde8-e451-4867-847e-44820ca8f07e', ['bowling-1']],  // Yallah Bowling Sunday 9pm at Dubai Bowling Centre – kule przy torze, bez napisów (kontrola 23.12)
@@ -2196,7 +2221,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c7a392fa-a501-47e7-b0d4-7b40f87dfb90', ['cycling-60']],  // Al Salam Championship – Women's Race (kolarstwo) – kolarka na czele, nie tenisistka
   ['86c192f2-e168-49db-87d1-90b035957d6b', ['desert-31']],  // Rahal Desert Crossing (Western Region) – wydmy, nie stadion
   ['583b9917-73a9-4495-aab3-3d64ae48f0da', ['fitness-1']],  // Bootcamp by Lions Sports (Corniche Family Park) – trening grupowy, nie mecz piłki
-  ['e3c1de73-0ab7-4bc1-80dd-1415ecdb8853', ['rowing-1']],  // Dragon Boat Race (DIMC, Jebel Ali Beach) – wioślarze, nie mecz piłki
+  ['e3c1de73-0ab7-4bc1-80dd-1415ecdb8853', ['watersports-2']],  // Dragon Boat Race (DIMC, Jebel Ali Beach) – wiosłowanie na morzu przy plaży; rowing-1 (ergometry w hali, widoczna marka) odrzucone 23.12
   ['07a2b408-68c5-4343-9411-f0698c0a726d', ['active-80']],  // Rock Skills Introduction (Fujairah Adventures) – wspinaczka, nie gitarzysta metalowy
   ['09bfc6b6-90ce-4512-b45c-009eaee649b6', ['trail_mountain-1']],  // Hiking Skills (Fujairah Adventures) – szlak górski, nie warsztat przy stole
   ['c04bf2d2-e001-4220-92f9-c8af46615d9f', ['carshow-80']],  // The Collectors Hub at DSF Auto Season (pokaz aut) – nie scena EDM z fajerwerkami
@@ -2379,7 +2404,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   // golf: prawdziwe zdjęcie golf-2 (pole w Dubaju, bez gór); tunele do skoków: indoor_skydive-1 z Canvy (import 3:07 – do tego czasu ikonka)
   ['bc8c32c4-44c9-47d1-93d3-bd60426063d6', ['indoor_skydive-1']],  // iFLY Dubai
   ['e5e2e75a-ae07-4d56-ae38-90a9f75d30cf', ['indoor_skydive-1']],  // Yas SkyDive Arena
-  ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-72', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
+  ['a84e2b07-e986-4081-b2a5-349e38c34067', ['xmas-106', 'xmas-5']],  // Nutcracker Colour and Hot Cocoa Workshop – Aga: koło garncarskie nie pasuje; dziadki do orzechów przy choince
   ['b8ef7e38-85e6-466a-ac19-0bb4e01591e8', ['petting-80']],  // Children's Farm Sharjah – Aga: kury na pierwszym planie i panorama Dubaju; docelowo cropfarm-3 z Canvy
   ['efe471cb-e423-4700-9e8a-ca35241c09fd', ['petting-80']],  // Fili Petting Farm
   ['673192f9-469d-48f5-9598-8dfe5f8f96f9', ['shelter-80']],  // RAK Animal Welfare Centre – pies bez krat
@@ -2886,7 +2911,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['f7c35b72-6ba4-43ec-8292-3f312797555d', ['lm_jebel_jais-6']],  // Jebel Jais Sightseeing Tour – serpentyny drogi na Jebel Jais
   // 17.12.2026 (kontrola czwartkowa): nowe miejsca z Google – zdjęcia obejrzane przed zatwierdzeniem
   ['ff569a1c-f52d-48a4-8785-778c85ae3e44', ['heritage-51']],  // Sakamkam Fort and Village – kamienny fort i wioska
-  ['c16b22f9-1946-44d1-92f4-663d5516f532', ['lm_p_aqah-3']],  // Murbah Beach – pusta plaża wschodniego wybrzeża Fudżajry
+  ['c16b22f9-1946-44d1-92f4-663d5516f532', ['beaches-7']],  // Murbah Beach – ogólna plaża wschodniego wybrzeża z górami; lm_p_aqah-3 to prawdziwe zdjęcie INNEJ plaży (Al Aqah) – zmienione 23.12
   ['f20ccae5-6bc6-4815-baab-e77899402f84', ['al_jahili_park-1']],  // Al Jahili Park – park przy forcie Al Jahili (Al Ain)
   ['e28b07ef-24b1-48b4-9418-b86d663d019b', ['palm_park-1']],  // Towayya Park – palmy na trawniku
   ['5178a2f0-f43f-4d42-b0ce-2a18510951d8', ['parks-61']],  // Al Manakh Park – alejka z palmami
