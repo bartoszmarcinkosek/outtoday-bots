@@ -1,0 +1,187 @@
+{
+ "note": "Hotel Indigo Dubai Downtown – plakaty z maila 23.12.2026 (Drive). Oferty potwierdzone na hotelindigodubai.com/dining-offers. Pominięte: Neighbourhood Arabic Tea (plakat: codziennie, strona: nd–pt), NYE Orange After Dark (cena/godzina inne niż w bazie). Brunch świąteczny już był – tu tylko godzina.",
+ "deals": [
+  {
+   "title": "The Burger Social",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "20:00",
+   "price_text": "AED 89 for a burger with a side",
+   "deal_type": "lunch",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Every Saturday: choose a burger and a side for AED 89. Alcohol is available.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Sip & Tacos",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "12:00",
+   "end_time": "20:00",
+   "price_text": "AED 85 for 2 tacos",
+   "deal_type": "lunch",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Every Sunday: two tacos for AED 85. Alcohol is available.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Mussel Thursday",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    4
+   ],
+   "start_time": "13:00",
+   "end_time": "21:00",
+   "price_text": "AED 95 per 0.5 kg, AED 165 per 1 kg",
+   "deal_type": "lunch",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Every Thursday: a pot of mussels with unlimited crinkle-cut fries and a soft drink. An optional 2-hour house beverage package is AED 129.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Social Hours",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "12:00",
+   "end_time": "20:00",
+   "price_text": "Drinks from AED 42, food from AED 39",
+   "deal_type": "happy_hour",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Daily social hours with drinks from AED 42 and food from AED 39.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Lazy Breakfast",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    6
+   ],
+   "start_time": "11:00",
+   "end_time": "15:00",
+   "price_text": "AED 95 per person, AED 160 for two",
+   "deal_type": "breakfast",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Weekend lazy breakfast with unlimited breakfast, a specialty coffee or tea, a juice and water.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Business Lunch",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "start_time": "12:00",
+   "end_time": "17:00",
+   "price_text": "AED 75 for 2 courses, AED 95 for 3 courses",
+   "deal_type": "lunch",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Weekday set lunch per person, including a juice and a specialty coffee or tea.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Cheese & Grape Night",
+   "venue": "Orange Feels, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "17:00",
+   "price_text": "Cheese board AED 110, charcuterie AED 160",
+   "deal_type": "night_out",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Daily from 5 pm until late. Add a glass of wine for AED 35 or a bottle for AED 150.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  },
+  {
+   "title": "Orange Hour",
+   "venue": "Orange Feels, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "16:00",
+   "end_time": "20:00",
+   "price_text": "Cocktails AED 45",
+   "deal_type": "happy_hour",
+   "ladies_only": false,
+   "kid_friendly": false,
+   "details": "Daily happy hour at the Orange Feels bar with cocktails for AED 45.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  }
+ ],
+ "update_event_ids": [
+  {
+   "id": "0eacb940-3d8b-4558-ae0b-41158fe2b970",
+   "set": {
+    "start_time": "14:00"
+   }
+  }
+ ]
+}
