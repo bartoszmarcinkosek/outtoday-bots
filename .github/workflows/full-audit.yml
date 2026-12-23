@@ -5,6 +5,8 @@ on:
     inputs:
       parts: {type: string, default: '["events","deals","places","ig","cards"]'}
       limit: {type: string, default: ""}
+      retry: {type: string, default: ""}
+      max_usd: {type: string, default: ""}
 permissions:
   contents: read
 jobs:
@@ -24,7 +26,8 @@ jobs:
         env:
           PART: ${{ matrix.part }}
           LIMIT: ${{ inputs.limit }}
-          MAX_USD: ${{ matrix.part == 'events' && '3.5' || matrix.part == 'cards' && '2.5' || matrix.part == 'places' && '2.5' || '2.2' }}
+          RETRY: ${{ inputs.retry }}
+          MAX_USD: ${{ inputs.max_usd || matrix.part == 'events' && '3.5' || matrix.part == 'cards' && '2.5' || matrix.part == 'places' && '2.5' || '2.2' }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

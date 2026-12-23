@@ -99,6 +99,14 @@ def load(t):
     return [{**x, "_t": t} for x in out]
 
 
+ONLY = set()
+if os.environ.get("RETRY") == "1":  # druga tura: tylko karty niedokończone (audit/full_audit_ids.json)
+    _j = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "full_audit_ids.json"), encoding="utf-8"))
+    ONLY = set(_j["cards"] if PART == "cards" else _j["www"])
+    _load0 = load
+    load = lambda t: [x for x in _load0(t) if x["id"] in ONLY]  # noqa: E731
+
+
 def slim(x):
     return {k: v for k, v in x.items() if v not in (None, "", []) and k not in ("id", "_t", "source_name", "official_url")}
 
@@ -154,9 +162,13 @@ def www(t):
             return u, r.status_code, (s + (f" [structured data] {ld}" if ld else "")) if r.status_code == 200 else ""
         except Exception:  # noqa: BLE001
             return u, 0, ""
-    with cf.ThreadPoolExecutor(10) as ex:
+    with cf.ThreadPoolExecutor(1 if ONLY else 10) as ex:
         for u, st, s in ex.map(get, urls):
-            pages[u] = (st, s)
+            for _ in range(3):  # Platinumlist przy ruchu stawia w kolejce („You are in the queue”)
+                if "in the queue" not in s[:600].lower():
+                    break
+                time.sleep(20); u, st, s = get(u)
+            pages[u] = (st, "" if "in the queue" in s[:600].lower() else s)
     weak = [u for u, (st, s) in pages.items() if len(s) < 900 and not s.startswith("ROBOTS")]
     print(f"FA|{t}|kart {len(items)}|stron {len(urls)}|robots {sum(s.startswith('ROBOTS') for _, s in pages.values())}|do przeglądarki {len(weak)}", flush=True)
     t0 = time.time()
