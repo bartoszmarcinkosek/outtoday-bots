@@ -105,7 +105,7 @@ def mail(st, note="", tag=""):
     import html as h
     t = token(st["id"]); u = st["urls"]
     imgs = "".join(f'<img src="{x}" width="190" style="border-radius:10px;margin:4px">' for x in u.get("carousel", []) + ([u["image"]] if u.get("image") else []))
-    fmt_note = {"text": "Na Instagram: karuzela z okładką-napisem.", "photo": "Na Instagram: karuzela z okładką-zdjęciem.", "reel": "Na Instagram: sama rolka (wideo), bez karuzeli."}.get(st.get("cover"), "")
+    fmt_note = "Na Instagram: ROLKA (wideo z muzyką) z tą okładką, bez karuzeli." if st.get("format") == "reel" else {"text": "Na Instagram: karuzela z okładką-napisem.", "photo": "Na Instagram: karuzela z okładką-zdjęciem.", "reel": "Na Instagram: sama rolka (wideo), bez karuzeli."}.get(st.get("cover"), "")
     vids = (f"<p><b>{fmt_note}</b></p>" if fmt_note else "") + "".join(f'<p><a href="{u[k]}">▶ {lbl}</a></p>' for k, lbl in (("reel", "Rolka (Instagram/Facebook/TikTok)"),) if u.get(k))
     st_list = u.get("stories") or ([u["story"]] if u.get("story") else [])
     story = (f'<h3>Relacja – {len(st_list)} slajdów</h3><div>' + "".join(f'<img src="{x}" width="120" style="border-radius:8px;margin:3px">' for x in st_list) + "</div>") if st_list else ""
@@ -281,7 +281,9 @@ def meta_check():
 def publish(st):
     ig = ids()[0]; u = dict(st["urls"]); cap = st["captions"]; res = {}
     fmt = st.get("cover")   # na zmianę: text / photo → karuzela, reel → sama rolka (Bartosz 22.12)
-    if fmt == "reel": u.pop("carousel", None)
+    if st.get("format") == "reel":   # rolka z okładką posta (napis albo zdjęcie) – Bartosz 23.12: rolki na przemian z karuzelami
+        u["reel_cover"] = (u.get("carousel") or [u.get("reel_cover")])[0]; u.pop("carousel", None)
+    elif fmt == "reel": u.pop("carousel", None)
     elif fmt in ("text", "photo", "framephoto"): u.pop("reel", None)
     if u.get("carousel"):
         kids = [gpost(f"{ig}/media", image_url=x, is_carousel_item="true")["id"] for x in u["carousel"]]
@@ -316,7 +318,7 @@ def fb_check_or_post(st):
         return {"fb": "przyszedł sam z Instagrama"}
     ptok = gget(page, fields="access_token")["access_token"]
     u = st["urls"]; media = []
-    if st.get("cover") == "reel" or (u.get("reel") and not u.get("carousel")):
+    if st.get("cover") == "reel" or st.get("format") == "reel" or (u.get("reel") and not u.get("carousel")):
         r = requests.post(f"{G}/{page}/videos", data={"file_url": u["reel"], "description": st["captions"]["facebook"], "access_token": ptok}, timeout=300).json()
         return {"fb": r.get("id") or r.get("error", {}).get("message")}
     for x in (u.get("carousel") or ([u["image"]] if u.get("image") else [])):
@@ -407,7 +409,7 @@ def do_grid():
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid", "resend", "recover", "setformat"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -423,6 +425,11 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "setformat":   # SOCIAL_FORMATS="pid=reel,pid=carousel" – tylko zmiana formatu w stanie, bez przebudowy i maili
+        for kv in os.environ.get("SOCIAL_FORMATS", "").split(","):
+            if "=" not in kv: continue
+            pid, f = kv.split("=", 1); x = get_state(pid)
+            if x: x["format"] = f; set_state(x); print("format", pid, f)
     elif a.mode == "resend":   # ponowne maile wszystkich postów w toku, ponumerowane w kolejności publikacji
         sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
         sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour", 17)))
