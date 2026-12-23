@@ -1,7 +1,6 @@
-Dubai | fever-dxb | https://feverup.com/en/dubai
-Dubai | fever-auh | https://feverup.com/en/abu-dhabi
-Dubai | virgin | https://tickets.virginmegastore.me/ae/all-categories
-Dubai | prem | https://www.premieronline.com/calendar
-Dubai | aa-tours | https://www.arabian-adventures.com/ae/english/dubai-tours
-Dubai | tiqets-dxb | https://www.tiqets.com/en/dubai-attractions-c60005/
-Dubai | tiqets-uae | https://www.tiqets.com/en/united-arab-emirates-attractions-z50232/
+Dubai | virgin | https://tickets.virginmegastore.me/ae/events
+Dubai | fever-all | https://feverup.com/en/dubai/things-to-do
+Dubai | fever-music | https://feverup.com/en/dubai/music-events
+Dubai | fever-cand | https://feverup.com/en/dubai/candlelight
+Dubai | aa-home | https://www.arabian-adventures.com/ae/english/
+Dubai | prem27 | https://www.premieronline.com/calendar/2027/1
