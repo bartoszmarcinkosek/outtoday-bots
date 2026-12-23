@@ -1828,6 +1828,14 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['7c46bdd1-c31e-4e31-8a2c-1871041f03c1', ['dj-51']],  // Irenee in the Booth (Bâoli, 14:00) – DJ na plaży przed zachodem zamiast nocnego klubu (kontrola 24.12)
+  ['94bb9760-f0b9-4f29-82b7-7a104197bcb7', ['dj-51']],  // Arkadyan in the Booth (Bâoli, 14:00) – jw. (kontrola 24.12)
+  ['c28a84cc-d328-481f-8612-c27282899900', ['dj-51']],  // Samm & Ajna in the Booth (Bâoli, 14:00) – jw. (kontrola 24.12)
+  ['8c737d71-fdfc-4206-98e1-af90dce853dc', ['sports_bar-60']],  // St. Stephen's Day Sporting Line-up – pub z meczem na ekranach za dnia (kontrola 24.12)
+  ['c03423e1-b517-40bf-b167-fa65d3a6d9b1', ['dragonboat-1']],  // Dragon Boat Challenge 2027 – smocze łodzie zamiast stadionu (kontrola 24.12)
+  ['f4f25b31-3282-412f-952c-c9b707afc898', ['xmas-8']],  // Christmas Day Brunch at Majdolin (Szardża) – świąteczny bufet bez alkoholu (kontrola 24.12)
+  ['12feaa93-12f4-4ddf-9dae-eb55c9555307', ['balloon-1']],  // Hot Air Balloon Winter Group Offer – balony nad pustynią zamiast basenu (kontrola 24.12)
+  ['7f78bf28-9f09-42d6-9888-2a3d18a23287', ['desert-81']],  // Ladies' Day at The Rage Oasis – zimowy obóz na pustyni w Liwie o zmierzchu (kontrola 24.12)
   ['6b809406-c274-4e92-b5d3-9272ab1eb94b', ['nye-50']],  // Redroof New Year's Party – Welcome 2027 – pełny przegląd 23.12
   ['9c6bcb3e-2aeb-4cb1-a278-764d30b2552d', ['nye-50']],  // New Year's Eve: Midnight Sparkle – pełny przegląd 23.12
   ['bbded16b-a5ac-40cc-a5a5-35810d611240', ['nye-50']],  // New Year's Eve Hollywood Glamour Party at carine – pełny przegląd 23.12
