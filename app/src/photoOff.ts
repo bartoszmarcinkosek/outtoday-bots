@@ -429,4 +429,10 @@ export const PHOTO_OFF = new Set<string>([
   '94bb9760-f0b9-4f29-82b7-7a104197bcb7', // Arkadyan in the Booth – AI 2026-12-23: The event starts at 14:00, an afternoon item, but the photo is clearly a night scene. (było dj-1)
   'c28a84cc-d328-481f-8612-c27282899900', // Samm & Ajna in the Booth – AI 2026-12-23: Night club lighting clashes with an afternoon 14:00 DJ set (było dj-41)
   'f4f25b31-3282-412f-952c-c9b707afc898', // Christmas Day Brunch at Majdolin – AI 2026-12-23: Champagne is shown on a card in Sharjah, where alcohol is not allowed. (było xmas-51)
+  '4c2e9e2a-9a7b-4f78-8444-1f25f83c71d3', // Afro House Afternoon with MoBlack – AI 2026-12-23: Night club scene for a daytime afternoon beach event. (było dj-2)
+  '6f73bad6-cf31-4bab-83e2-3934e0cfb2d1', // MoBlack at Nammos Dubai – AI 2026-12-23: Night club scene, but the card describes a daytime music event (było dj-1)
+  '70cf84fc-9771-47d4-b384-036f367bca29', // Special Turkey Dish for the Festive Season – AI 2026-12-23: Card is about a festive turkey dish, but the photo shows steak and pasta instead. (było dinner-1)
+  'bd9dbf55-c1b3-4fed-9e94-b56460b3291b', // 11th Hatta Honey Festival and Fourth Hatta Agricultural Festival – AI 2026-12-23: Shows a desert safari trip, not a honey or agricultural festival. (było daytrips-61)
+  'c03423e1-b517-40bf-b167-fa65d3a6d9b1', // Hong Kong SAR 30th Anniversary Dragon Boat Challenge 2027 – AI 2026-12-23: Football stadium shown for a dragon boat race event, not water sport. (było sport-1)
+  '12feaa93-12f4-4ddf-9dae-eb55c9555307', // Hot Air Balloon Winter Group Offer for UAE Residents – AI 2026-12-23: Shows a pool day pass, not a hot air balloon flight. (było day_pass-52)
 ]);

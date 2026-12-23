@@ -1,2 +1,7 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-24 01:56 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-24 03:29 Dubaj – nadpisywane po każdym przebiegu
+PA|event|7c46bdd1-c31e-4e31-8a2c-1871041f03c1|Dubai|nightlife|-|Irenee in the Booth|Bâoli Dubai
+PA|event|8c737d71-fdfc-4206-98e1-af90dce853dc|Dubai|sport|-|St. Stephen's Day Sporting Line-up|McGettigan's JLT
+PA|event|94bb9760-f0b9-4f29-82b7-7a104197bcb7|Dubai|nightlife|-|Arkadyan in the Booth|Bâoli Dubai
+PA|event|c28a84cc-d328-481f-8612-c27282899900|Dubai|nightlife|-|Samm & Ajna in the Booth|Bâoli Dubai
+PA|event|f4f25b31-3282-412f-952c-c9b707afc898|Sharjah|food|-|Christmas Day Brunch at Majdolin|Majdolin
 PA|deal|7f78bf28-9f09-42d6-9888-2a3d18a23287|Abu Dhabi|ladies_night|-|Ladies' Day at The Rage Oasis|Liwa
