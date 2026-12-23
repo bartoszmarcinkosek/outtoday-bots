@@ -11,6 +11,7 @@ on:
       date: { description: "data ZEA (RRRR-MM-DD), puste = dziś", type: string, default: "" }
       only: { description: "id pozycji po przecinku (ręczny wybór, tryb replace)", type: string, default: "" }
       photos: { description: "ręczne zdjęcia: id=nazwa,...,cover=nazwa", type: string, default: "" }
+      extra: { description: "dodatkowe zmienne KLUCZ=wartość;KLUCZ=wartość (np. SOCIAL_PIDSEL, SOCIAL_TILE, SOCIAL_COVER_SET)", type: string, default: "" }
       test: { description: "1 = próba: mail tylko na skrzynkę OutToday, bez publikacji", type: string, default: "0" }
 permissions:
   contents: write
@@ -83,6 +84,7 @@ jobs:
           SOCIAL_ONLY: ${{ inputs.only }}
           SOCIAL_PHOTOS: ${{ inputs.photos }}
         run: |
+          IFS=';' read -ra KV <<< "${{ inputs.extra }}"; for kv in "${KV[@]}"; do case "$kv" in SOCIAL_*=*) export "$kv";; esac; done
           args="${{ inputs.mode }}"
           { [ "${{ inputs.mode }}" = "build" ] || [ "${{ inputs.mode }}" = "replace" ]; } && args="$args --kind ${{ inputs.kind }}"
           [ -n "${{ inputs.date }}" ] && args="$args --date ${{ inputs.date }}"

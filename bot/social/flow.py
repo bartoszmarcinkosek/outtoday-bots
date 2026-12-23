@@ -19,7 +19,7 @@ PAGE = "https://outtodayapp.github.io/social-review.html"
 G = "https://graph.facebook.com/v22.0"
 H = lambda: {"apikey": KEY, "Authorization": f"Bearer {KEY}"}  # noqa: E731
 PUBLISH_FROM, PUBLISH_UNTIL = 17, 21   # ZEA
-KIND_PL = {"weekend": "This weekend in the UAE (czw)", "nye": "New Year's Eve & weekend (wt 29.12)", "xmas": "Christmas & Boxing Day feasts (czw 24.12)", "mix": "Christmas & this weekend", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
+KIND_PL = {"weekend": "This weekend in the UAE (czw)", "nye": "New Year's Eve & weekend (wt 29.12)", "xmas": "Christmas & Boxing Day feasts (czw 24.12)", "mix": "Christmas & this weekend", "fest": "Świąteczny kafelek", "free": "Free this week (pon)", "deals": "Brunches & deals (śr)", "app": "Post o apce (sob)"}
 
 
 # ------------------------------------------------------------------ Storage
@@ -76,6 +76,11 @@ def token(pid):
     return make_token(KEY, "sp", pid, days=4)
 
 
+def until(st):
+    h = st.get("hour", PUBLISH_FROM)
+    return PUBLISH_UNTIL if h == PUBLISH_FROM else min(h + 3, 22)   # cron sprawdza do 21:45 ZEA
+
+
 def pub_day(iso):
     d = P.d(iso); dni = ["pon", "wt", "śr", "czw", "pt", "sob", "niedz"]
     rel = {0: "dziś", 1: "jutro"}.get((d - P.uae_today()).days, "")
@@ -108,7 +113,7 @@ def mail(st, note=""):
 <h2>{KIND_PL.get(st['kind'], st['kind'])} · wersja {st['version']}</h2>
 {f'<p style="color:#b45309"><b>{h.escape(note)}</b></p>' if note else ''}
 {tok_warn()}
-<p>Publikacja <b>{pub_day(st['date'])} o 17:00 ZEA</b> (14:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzić można do tego dnia do 21:00 ZEA (po 17:00 → wychodzi od razu). Decyduje pierwszy klik (Bartosz albo Julka).</p>
+<p>Publikacja <b>{pub_day(st['date'])} o {st.get('hour', 17)}:00 ZEA</b> ({st.get('hour', 17) - 3}:00 PL) na Instagramie i Facebooku – tylko po zatwierdzeniu. Zatwierdzić można do tego dnia do {until(st)}:00 ZEA (po {st.get('hour', 17)}:00 → wychodzi od razu). Decyduje pierwszy klik (Bartosz albo Julka).</p>
 <p>{btn('approve', '✅ Zatwierdź', '#16a34a')}{btn('reject', '✏️ Odrzuć / zmień', '#dc2626')}</p>
 <div>{imgs}</div>{vids}{story}
 <h3>Pozycje (sprawdzone u organizatora)</h3><ol>{items}</ol>
@@ -136,6 +141,12 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
             o = get_state(i) or {}
             if o.get("status") in ("pending", "approved", "published", "publishing"): avoid += o.get("photos", [])
     os.environ["SOCIAL_AVOID"] = ",".join(avoid)
+    aids = []
+    for i in active_ids():   # pozycje innych postów w toku – żeby seria nie powtarzała wydarzeń
+        if i != me and not i.endswith("test"):
+            o = get_state(i) or {}
+            if o.get("status") in ("pending", "approved", "publishing"): aids += [x["id"] for x in o.get("items", [])]
+    os.environ["SOCIAL_AVOID_IDS"] = ",".join(aids); os.environ["SOCIAL_PID"] = me
     if exclude:
         st0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
         st0.setdefault("used_ids", []).extend(exclude); os.makedirs(os.path.dirname(P.STATE), exist_ok=True)
@@ -147,15 +158,16 @@ def build(kind, today, exclude=None, version=1, pid=None, note=""):
     bucket("social", True); bucket("social-state", False)
     urls = upload_dir(man, out, f"{pid}-v{version}-{secrets.token_hex(6)}")
     st = {"id": pid, "kind": kind, "date": today.isoformat(), "version": version, "status": "pending", "urls": urls,
-          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "photos": man.get("photos", []), "variant": man.get("variant")}
+          "items": man["items"], "captions": man["captions"], "groups": man.get("groups"), "color_index": man["color_index"], "cover": man.get("cover", "text"), "photos": man.get("photos", []), "variant": man.get("variant"),
+          "hour": P.SERIES.get(pid, {}).get("hour", PUBLISH_FROM)}
     set_state(st); mail(st, note)
     return st
 
 
 def replace(day, kind):
     """Podmiana posta danego dnia na inny rodzaj (ta sama publikacja, nowa wersja, nowy mail)."""
-    pid = next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
-    st = get_state(pid); os.environ["SOCIAL_COVER"] = st.get("cover") or "text"
+    pid = os.environ.get("SOCIAL_PIDSEL") or next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
+    st = get_state(pid); os.environ["SOCIAL_COVER"] = os.environ.get("SOCIAL_COVER_SET") or st.get("cover") or "text"
     os.environ["SOCIAL_COLOR_SHIFT"] = "1" if day > P.uae_today() else "0"   # ten sam kolor co poprzednia wersja (czw = następny po środzie)
     build(kind, day, version=st["version"] + 1, pid=pid, note=f"Zmiana posta na: {KIND_PL.get(kind, kind)}")
     for k in ("SOCIAL_COVER", "SOCIAL_COLOR_SHIFT"): os.environ.pop(k, None)
@@ -208,7 +220,7 @@ def wait_ready(cid, tries=40):
 
 
 def music(ig, kind):
-    q = {"weekend": "upbeat", "nye": "party", "xmas": "christmas", "mix": "christmas", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
+    q = {"weekend": "upbeat", "nye": "party", "xmas": "christmas", "mix": "christmas", "fest": "christmas", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
     try:
         j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
         a = (j.get("audio") or [None])[0]
@@ -331,7 +343,7 @@ def handle(st):
         st["rebuilt"] = True; set_state(st)
         build(st["kind"], P.d(st["date"]), exclude=excl, version=st["version"] + 1, pid=st["id"], note=f"Nowa wersja po uwadze: „{st['note']}”")
         return True
-    if st["status"] == "approved" and today == st["date"] and PUBLISH_FROM <= now.hour < PUBLISH_UNTIL:
+    if st["status"] == "approved" and today == st["date"] and st.get("hour", PUBLISH_FROM) <= now.hour < until(st):
         st["status"] = "publishing"; set_state(st)
         try:
             res = publish(st); st["status"] = "published"; st["result"] = res
@@ -357,7 +369,7 @@ def handle(st):
             st["fb_done"] = True; set_state(st); print("facebook:", st["fb"])
             return False
         return True
-    if st["status"] in ("pending", "approved", "rejected") and (today > st["date"] or (today == st["date"] and now.hour >= PUBLISH_UNTIL)):
+    if st["status"] in ("pending", "approved", "rejected") and (today > st["date"] or (today == st["date"] and now.hour >= until(st))):
         st["status"] = "expired"; set_state(st); print("bez zatwierdzenia do 21:00 – post nie wychodzi"); return False
     return st["status"] in ("pending", "approved", "rejected", "publishing")
 
@@ -371,9 +383,13 @@ if __name__ == "__main__":
     if a.mode == "build" and a.kind == "auto" and today < START and os.environ.get("SOCIAL_TEST") != "1":
         print(f"Przed startem ({START}) – bez posta."); sys.exit(0)
     if a.mode == "build":
+        ser = [k for k in P.SERIES if k.startswith(today.isoformat())] if a.kind == "auto" else []
+        for k in ser:   # świąteczna seria – 3 posty na dzień
+            if k in active_ids(): print(k, "już jest"); continue
+            build("fest", today, pid=k)
         kind = P.due_kind(today) if a.kind == "auto" else a.kind
-        if not kind: print(f"{today}: nie ma posta."); sys.exit(0)
-        build(kind, today)
+        if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
+        if kind: build(kind, today)
     elif a.mode == "music-check":   # tylko odczyt: co zwraca biblioteka muzyki Instagrama
         ig = ids()[0]
         for q in ("christmas", "upbeat", "chill", "happy", "party"):
