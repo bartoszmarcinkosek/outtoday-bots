@@ -1827,6 +1827,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['d35a80ae-32d7-45e9-b418-9b64c0ba0140', ['nye-50']],  // Rib & Herb Sylwester – 23.12, obejrzane
+  ['6fb68f75-820a-4adb-8ffa-621f43c74757', ['theatre-1']],  // Wonder Workshop (pokaz magii) – 23.12, obejrzane
   ['06736ae9-6300-4c58-b5f7-a5e328b03535', ['xmas-106']],  // Lil' Chef: Build Your Own Gingerbread House – pierniki i kakao; po przetasowaniu puli dostawało choinkę nocą na placu (przegląd środowy 23.12)
   ['a3dbd7fd-6b76-46fc-8483-1dfc59a657bb', ['xmas-74']],  // Christmas Holiday Celebrations at Emirates Park Zoo – Mikołaj w saniach w ogrodzie, rodziny; dostawało toast szampanem na dachu (przegląd środowy 23.12)
   ['f06778f3-5905-4daf-95bb-68158636a2dc', ['xmas-101']],  // Christmas Event, Fujairah Mall – choinka w atrium centrum handlowego (przegląd środowy 23.12)
