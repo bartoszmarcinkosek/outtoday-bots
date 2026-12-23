@@ -539,16 +539,16 @@ def screenshot(path, full_path):
 
 # Świąteczna seria kafelków 24–27.12 (Bartosz 23.12): 3 posty dziennie 12:00 / 17:00 / 21:00 ZEA, krótkie (3 pozycje),
 # okładki-kolory czerwony/zielony na przemian (szachownica na profilu). tile: kolor okładki; fmt: text = karuzela, reel = sama rolka.
-SERIES = {   # Bartosz 23.12: 6 kafelków, śr–pt 23–25.12 × 2 posty, kolory na przemian (ranny zielony, 17:00 czerwony);
-             # 17:00 śr = post 2026-12-23-weekend, 17:00 czw = post 2026-12-24-weekend
-    "2026-12-23-am": dict(hour=14, win=("2026-12-23", "2026-12-23"), tile="xgreen", fmt="text", food=True,
-                          kick="TODAY · 23 DEC", big=["Christmas week", "in the UAE."], head="Christmas week in the UAE – what's on today"),
-    "2026-12-24-am": dict(hour=12, win=("2026-12-24", "2026-12-24"), tile="xgreen", fmt="text", food=True,
-                          kick="CHRISTMAS EVE · TODAY", big=["Christmas Eve", "in the UAE."], head="Christmas Eve in the UAE – today"),
-    "2026-12-25-am": dict(hour=12, win=("2026-12-25", "2026-12-25"), tile="xgreen", fmt="text", food=True,
-                          kick="MERRY CHRISTMAS · TODAY", big=["Merry", "Christmas!"], head="Merry Christmas! What's on today in the UAE"),
-    "2026-12-25-pm": dict(hour=17, win=("2026-12-26", "2026-12-26"), tile="xred", fmt="reel", food=True,
-                          kick="TOMORROW · BOXING DAY", big=["Boxing Day", "in the UAE."], head="Boxing Day in the UAE – tomorrow"),
+SERIES = {   # Bartosz 23.12 10:12: 6 kafelków – dziś 3 i jutro 3 (14/17/21 dziś, 12/17/21 jutro), kolory na przemian:
+             # śr14 ziel., śr17 czerw. (2026-12-23-weekend), śr21 ziel., czw12 czerw., czw17 ziel. (2026-12-24-weekend), czw21 czerw.
+    "2026-12-23-am":  dict(hour=14, win=("2026-12-23", "2026-12-23"), tile="xgreen", fmt="text", food=True,
+                           kick="TODAY · 23 DEC", big=["Christmas week", "in the UAE."], head="Christmas week in the UAE – what's on today"),
+    "2026-12-23-eve": dict(hour=21, win=("2026-12-24", "2026-12-24"), tile="xgreen", fmt="text", food=True,
+                           kick="TOMORROW · CHRISTMAS EVE", big=["Christmas Eve", "plans."], head="Christmas Eve plans in the UAE – tomorrow"),
+    "2026-12-24-am":  dict(hour=12, win=("2026-12-24", "2026-12-24"), tile="xred", fmt="text", food=True,
+                           kick="CHRISTMAS EVE · TODAY", big=["Christmas Eve", "in the UAE."], head="Christmas Eve in the UAE – today"),
+    "2026-12-24-eve": dict(hour=21, win=("2026-12-25", "2026-12-25"), tile="xred", fmt="text", food=True, xmas_only=True,
+                           kick="TOMORROW · CHRISTMAS DAY", big=["Christmas Day", "brunches."], head="Christmas Day brunches in the UAE – tomorrow"),
 }
 SER = {}   # bieżący wpis serii (ustawiany przez flow.py przez SOCIAL_PID)
 

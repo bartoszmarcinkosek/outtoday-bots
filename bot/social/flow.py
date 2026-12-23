@@ -175,7 +175,7 @@ def replace(day, kind):
 
 def rephoto(day):
     """Ten sam post (te same pozycje), tylko zdjęcia bez powtórek – nowa wersja i mail."""
-    pid = next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
+    pid = os.environ.get("SOCIAL_PIDSEL") or next(i for i in active_ids() if i.startswith(day.isoformat()) and not i.endswith("test"))
     st = get_state(pid)
     os.environ["SOCIAL_ONLY"] = ",".join(x["id"] for x in st["items"]); os.environ["SOCIAL_COVER"] = st.get("cover") or "text"
     os.environ["SOCIAL_COLOR_SHIFT"] = "1" if day > P.uae_today() else "0"
@@ -380,7 +380,7 @@ def handle(st):
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
+    ap = argparse.ArgumentParser(); ap.add_argument("mode", choices=["build", "poll", "meta-check", "split", "replace", "rephoto", "music-check", "grid"]); ap.add_argument("--kind", default="auto"); ap.add_argument("--date")
     a = ap.parse_args()
     # build: od 20.12 podgląd idzie DZIEŃ WCZEŚNIEJ (decyzja Bartosza) – budujemy post na jutro; --date = dzień publikacji
     today = P.d(a.date) if a.date else (P.uae_today() + dt.timedelta(days=1) if a.mode == "build" else P.uae_today())
@@ -396,6 +396,22 @@ if __name__ == "__main__":
         if kind and any(i.startswith(today.isoformat()) and i.endswith(kind) for i in active_ids()): kind = None   # już jest
         if not kind and not ser: print(f"{today}: nie ma posta."); sys.exit(0)
         if kind: build(kind, today)
+    elif a.mode == "grid":   # podgląd siatki profilu: okładki postów w toku w kolejności publikacji (najnowszy u góry z lewej)
+        from PIL import Image
+        import io
+        sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
+        sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved", "published")], key=lambda x: (x["date"], x.get("hour", 17)))
+        tiles = []
+        for x in sts:
+            u = x["urls"].get("reel_cover") if x.get("cover") == "reel" else (x["urls"].get("carousel") or [None])[0]
+            if u: tiles.append((x, Image.open(io.BytesIO(requests.get(u, timeout=60).content)).convert("RGB").resize((360, 480))))
+            print(x["id"], x["date"], x.get("hour"), x.get("cover"), x["status"], u)
+        tiles = tiles[::-1]; rows = (len(tiles) + 2) // 3
+        g = Image.new("RGB", (3 * 360 + 8, rows * 480 + 4 * (rows - 1)), "white")
+        for k, (_, im) in enumerate(tiles): g.paste(im, ((k % 3) * 364, (k // 3) * 484))
+        b = io.BytesIO(); g.save(b, "JPEG", quality=88)
+        name = f"_grid/grid-{secrets.token_hex(6)}.jpg"; bucket("social", True); put("social", name, b.getvalue(), "image/jpeg")
+        print("SIATKA:", f"{SB}/storage/v1/object/public/social/{name}")
     elif a.mode == "music-check":   # tylko odczyt: co zwraca biblioteka muzyki Instagrama
         ig = ids()[0]
         for q in ("christmas", "upbeat", "chill", "happy", "party"):
