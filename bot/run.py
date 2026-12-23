@@ -231,13 +231,13 @@ class Browser:
     CCY_LIST = re.compile(r"\b(?:[A-Z]{3}\s+){12,}[A-Z]{3}\b")
 
     def fetch(self, url: str) -> dict:
-        p = self._fetch(url)
+        p = self._fetch_memo(url)
         for k in ("text", "full_text"):
             if p.get(k):
                 p[k] = self.CCY_LIST.sub("[currency selector - amount NOT in AED]", p[k])
         return p
 
-    def _fetch(self, url: str) -> dict:
+    def _fetch_memo(self, url: str) -> dict:
         """Jak _fetch, ale w trybie paczki drugie przejście bierze stronę z pamięci (bez ponownego pobierania)."""
         memo = self.__dict__.setdefault("_memo", {})
         if BATCH["mode"] == "use" and url in memo:
