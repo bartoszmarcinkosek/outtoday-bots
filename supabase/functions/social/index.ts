@@ -56,7 +56,7 @@ async function handle(b: any): Promise<{ status: number; data: unknown }> {
   if (!id) return { status: 401, data: { error: "Link jest nieważny albo wygasł." } };
   const st = await getState(id);
   if (!st) return { status: 404, data: { error: "Nie ma takiego posta." } };
-  const view = { kind: KIND[st.kind] ?? st.kind, date: st.date, version: st.version, status: st.status, by: st.decided_by,
+  const view = { kind: KIND[st.kind] ?? st.kind, date: st.date, version: st.version, status: st.status, by: st.decided_by, hour: st.hour ?? 17, format: st.format ?? null,
     images: [...(st.urls?.carousel ?? []), ...(st.urls?.image ? [st.urls.image] : [])], reel: st.urls?.reel ?? null };
   if (b.action === "view") return { status: 200, data: view };
   if (b.action === "approve") {

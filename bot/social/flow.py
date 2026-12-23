@@ -430,6 +430,10 @@ if __name__ == "__main__":
             if "=" not in kv: continue
             pid, f = kv.split("=", 1); x = get_state(pid)
             if x: x["format"] = f; set_state(x); print("format", pid, f)
+        for i in active_ids():   # godziny publikacji w stanie = konfiguracja serii (strona zatwierdzania je pokazuje)
+            x = get_state(i)
+            if x and x.get("status") in ("pending", "approved") and x.get("hour") != hour_of(x):
+                x["hour"] = hour_of(x); set_state(x); print("godzina", i, x["hour"])
     elif a.mode == "resend":   # ponowne maile wszystkich postów w toku, ponumerowane w kolejności publikacji
         sts = [get_state(i) for i in active_ids() if not i.endswith("test")]
         sts = sorted([x for x in sts if x and x.get("status") in ("pending", "approved")], key=lambda x: (x["date"], x.get("hour", 17)))
