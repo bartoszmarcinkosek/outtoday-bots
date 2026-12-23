@@ -79,6 +79,15 @@ def photo_for(pm, kind, rid):
     return p if os.path.exists(p) else None
 
 
+HIRES = os.path.join(HERE, "assets", "hires")
+
+
+def hires(p):
+    """Oryginał w wysokiej rozdzielczości (np. zdjęcia Pexels od Julki), jeśli jest – zamiast 600 px z apki."""
+    q = os.path.join(HIRES, os.path.basename(p))
+    return q if os.path.exists(q) else p
+
+
 def photo_group(path):
     """Pula zdjęć tego samego tematu: brunch-40.jpg → wszystkie brunch-*.jpg."""
     import glob
@@ -344,11 +353,15 @@ def cover_photo(items, pool, hi, do_verify, do_sr):
     """Zdjęcie na okładkę spoza pozycji posta (Bartosz 22.12: w czwartek nie może być 2x to samo zdjęcie)."""
     used = {x["photo"] for x in items} | {os.path.join(PHOTOS, r) for r in RECENT}
     import sr
+    ov = dict(kv.split("=", 1) for kv in os.environ.get("SOCIAL_PHOTOS", "").split(",") if "=" in kv)
+    if ov.get("cover"):
+        q = os.path.join(PHOTOS, ov["cover"] + ".jpg"); dst = os.path.join(hi, "cover_" + os.path.basename(q))
+        (sr.upscale if do_sr else shutil.copy)(hires(q), dst); COVER_SRC[:] = [q]; print("  okładka (wybrana):", ov["cover"]); return dst
     for c in pool[:20]:
         if c["photo"] in used or any(c["photo"] == x["photo"] for x in items): continue
         if do_verify and not photo_ok(c["photo"])[0]: continue
         dst = os.path.join(hi, "cover_" + os.path.basename(c["photo"]))
-        (sr.upscale if do_sr else shutil.copy)(c["photo"], dst)
+        (sr.upscale if do_sr else shutil.copy)(hires(c["photo"]), dst)
         if not do_sr or sr.sharpness(dst) >= float(os.environ.get("MIN_SHARP", "25")):
             print("  okładka:", c["title"][:50]); COVER_SRC[:] = [c["photo"]]; return dst
     # brak innej pozycji – wolne zdjęcie z tej samej puli tematycznej (nigdy to samo co w poście)
@@ -357,7 +370,7 @@ def cover_photo(items, pool, hi, do_verify, do_sr):
     for q in qs:
         if q in used or (do_verify and not photo_ok(q)[0]): continue
         dst = os.path.join(hi, "cover_" + os.path.basename(q))
-        (sr.upscale if do_sr else shutil.copy)(q, dst)
+        (sr.upscale if do_sr else shutil.copy)(hires(q), dst)
         print("  okładka (z puli):", os.path.basename(q)); COVER_SRC[:] = [q]; return dst
     raise SystemExit("Brak wolnego zdjęcia na okładkę – post nie wychodzi (zasada: bez powtórek).")
 
@@ -405,6 +418,10 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         print("Za mało pewnych pozycji – post nie wychodzi."); json.dump({"kind": kind, "skip": True, "rejected": rejected}, open(os.path.join(out, "manifest.json"), "w"), default=str, indent=1)
         return None
     items = items if only else spread_free(pick(items, n=min(6, len(items)), max_free=3 if kind in ("weekend", "nye") else None, cat_cap=kind in ("weekend", "nye")))
+    # ręcznie wybrane zdjęcia (np. od Julki): SOCIAL_PHOTOS="id=nazwa,...,cover=nazwa"
+    ov = dict(kv.split("=", 1) for kv in os.environ.get("SOCIAL_PHOTOS", "").split(",") if "=" in kv)
+    for x in items:
+        if x["id"] in ov: x["photo"] = os.path.join(PHOTOS, ov[x["id"]] + ".jpg")
     # każde zdjęcie raz w poście + rotacja między postami
     RECENT.clear(); RECENT.update(state.get("recent_photos", [])); COVER_SRC.clear()
     RECENT.update(x for x in os.environ.get("SOCIAL_AVOID", "").split(",") if x)   # zdjęcia postów jeszcze nieopublikowanych
@@ -419,7 +436,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     for x in items:
         dst = os.path.join(hi, os.path.basename(x["photo"]))
         if do_sr:
-            sr.upscale(x["photo"], dst)
+            sr.upscale(hires(x["photo"]), dst)
         else:   # tylko do szybkich testów układu – nigdy w produkcji (flow.py zawsze z x4)
             shutil.copy(x["photo"], dst)
         x["hi"] = dst; x["sharp"] = round(sr.sharpness(dst), 1)

@@ -10,6 +10,7 @@ on:
       kind: { description: "auto / weekend / free / deals / app", type: string, default: auto }
       date: { description: "data ZEA (RRRR-MM-DD), puste = dziś", type: string, default: "" }
       only: { description: "id pozycji po przecinku (ręczny wybór, tryb replace)", type: string, default: "" }
+      photos: { description: "ręczne zdjęcia: id=nazwa,...,cover=nazwa", type: string, default: "" }
       test: { description: "1 = próba: mail tylko na skrzynkę OutToday, bez publikacji", type: string, default: "0" }
 permissions:
   contents: write
@@ -80,6 +81,7 @@ jobs:
           CI: "true"
           SOCIAL_TEST: ${{ inputs.test }}
           SOCIAL_ONLY: ${{ inputs.only }}
+          SOCIAL_PHOTOS: ${{ inputs.photos }}
         run: |
           args="${{ inputs.mode }}"
           { [ "${{ inputs.mode }}" = "build" ] || [ "${{ inputs.mode }}" = "replace" ]; } && args="$args --kind ${{ inputs.kind }}"
