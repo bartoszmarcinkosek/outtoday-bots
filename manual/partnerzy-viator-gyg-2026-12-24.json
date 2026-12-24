@@ -1,0 +1,122 @@
+{
+ "note": "24.12.2026: wycieczki Viator/GetYourGuide, partia 1 (zgoda Bartosza 11:14). Ceny ze stron sprzedawców.",
+ "places": [
+  {
+   "name": "Shared Evening Desert Safari in Ras Al Khaimah",
+   "category": "daytrips",
+   "area": "Pick-up in Ras Al Khaimah",
+   "city": "Ras Al Khaimah",
+   "hours_text": "4 hours",
+   "price_text": "From USD 45",
+   "description": "Ride over the dunes in a shared 4x4, stop for the sunset, then head to a desert camp for sandboarding, a short camel ride, a barbecue dinner and live shows. Pick-up is included. Alcohol and quad bikes are not, and it is not suitable for pregnant women or people with heart problems.",
+   "official_url": "https://www.getyourguide.com/ras-al-khaimah-l1404/ras-al-khaimah-half-day-desert-safari-with-dinner-t400555/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – The Dunes Camping & Safari"
+  },
+  {
+   "name": "Small-Group Wadi Hike in the Hajar Mountains",
+   "category": "daytrips",
+   "area": "Seah Saram",
+   "city": "Fujairah",
+   "hours_text": "About 6 hours",
+   "price_text": "From USD 215",
+   "description": "Follow an experienced guide along a mountain wadi trail in a group of up to 10. Technical gear is provided; bring your own water and snacks. You meet at a petrol station in Fujairah and drive on together. A moderate fitness level is needed.",
+   "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Explore-the-Hajar-Wadis-of-Fujairah/d25313-294541P1",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator"
+  },
+  {
+   "name": "Fujairah East Coast Day Tour from Dubai with Lunch",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Fujairah",
+   "hours_text": "8 hours",
+   "price_text": "From USD 109",
+   "description": "Cross the mountains from Dubai to the other coast: Al Rafisah Dam, Fujairah Fort and museum, the Sheikh Zayed Mosque, Khor Fakkan beach and Al Bidya, the oldest mosque in the UAE. Hotel pick-up, entry to the fort and museum, and lunch are included. Dress modestly for the mosques.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/fujairah-east-coast-day-tour-from-dubai-t32019/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Funtours Dubai"
+  },
+  {
+   "name": "Al Ain Day Tour from Dubai with Lunch",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Al Ain",
+   "hours_text": "10 hours",
+   "price_text": "From USD 122",
+   "description": "A full day in the garden city: the drive up Jebel Hafeet, Al Ain Oasis, Al Jahili Fort, Qasr Al Muwaiji and the camel market. Pick-up in Dubai, a driver-guide, entry tickets and lunch are included. Not suitable for wheelchair users.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/al-ain-city-tour-oasis-heritage-history-landscapes-t488225/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Guided Walk at Sheikh Zayed Grand Mosque",
+   "category": "daytrips",
+   "area": "Sheikh Zayed Grand Mosque",
+   "city": "Abu Dhabi",
+   "hours_text": "2 hours",
+   "price_text": "From USD 25",
+   "description": "Walk through the courtyard and main prayer hall with a licensed guide who explains the design, the giant carpet and the chandeliers. Arms, legs and women's hair must be covered; extra clothing is available from the guide. You make your own way to the meeting point.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-guided-walking-tour-at-sheikh-zayed-grand-mosque-t912924/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Abu Dhabi Desert Safari with Optional BBQ Dinner",
+   "category": "daytrips",
+   "area": "Pick-up in Abu Dhabi",
+   "city": "Abu Dhabi",
+   "hours_text": "4 to 6 hours",
+   "price_text": "From USD 45",
+   "description": "Dune driving, sandboarding, a camel farm visit with a short ride and a sunset stop, with hotel pick-up in Abu Dhabi. The 6-hour option adds a barbecue dinner and live shows at a desert camp. Quad biking costs extra.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-desert-safari-with-bbq-camel-ride-sandboarding-t387603/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Grand Mosque, Qasr Al Watan & Etihad Towers Tour",
+   "category": "daytrips",
+   "area": "Pick-up in Abu Dhabi",
+   "city": "Abu Dhabi",
+   "hours_text": "6 hours",
+   "price_text": "From USD 75",
+   "description": "See three Abu Dhabi landmarks in one trip: a guided visit to the Grand Mosque, the presidential palace Qasr Al Watan and the 74th-floor deck at Etihad Towers. Hotel pick-up and tickets to the palace and the deck are included. Lunch is extra, and the Louvre is a photo stop only.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/from-abu-dhabi-grand-mosque-royal-palace-and-etihad-tower-t237897/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Falcon Hospital Tour with Hotel Pick-up",
+   "category": "daytrips",
+   "area": "Pick-up in Abu Dhabi",
+   "city": "Abu Dhabi",
+   "hours_text": "About 2 hours",
+   "price_text": "From USD 101",
+   "description": "Get up close to the birds on a guided visit to Abu Dhabi's famous falcon hospital. Transport within the city, a local guide, the entrance fee and water are included. Groups have up to 12 people; the tour is not wheelchair accessible.",
+   "official_url": "https://www.viator.com/tours/Abu-Dhabi/Falcon-Hospital-Tour/d4474-435892P2",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator"
+  },
+  {
+   "name": "Dubai Luxury Car Showroom Tour",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Dubai",
+   "hours_text": "2 hours",
+   "price_text": "From USD 53",
+   "description": "Visit three or four luxury car showrooms with a driver and time for photos, in a group of up to six. Pick-up is from hotels in Dubai and the tour ends at Dubai Mall. Food and drinks are not included.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-luxury-car-showroom-tour-with-dubai-mall-drop-off-t54453/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  }
+ ]
+}
