@@ -287,7 +287,7 @@ def publish(st):
     if st.get("format") == "reel":   # rolka z okładką posta (napis albo zdjęcie) – Bartosz 23.12: rolki na przemian z karuzelami
         u["reel_cover"] = (u.get("carousel") or [u.get("reel_cover")])[0]; u.pop("carousel", None)
     elif fmt == "reel": u.pop("carousel", None)
-    elif fmt in ("text", "photo", "framephoto"): u.pop("reel", None)
+    elif fmt in ("text", "photo", "framephoto", "custom"): u.pop("reel", None)
     if u.get("carousel"):
         kids = [gpost(f"{ig}/media", image_url=x, is_carousel_item="true")["id"] for x in u["carousel"]]
         cid = gpost(f"{ig}/media", media_type="CAROUSEL", children=",".join(kids), caption=cap["instagram"])["id"]
