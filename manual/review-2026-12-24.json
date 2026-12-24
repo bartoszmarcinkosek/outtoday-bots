@@ -1,0 +1,99 @@
+{
+ "note": "Przegląd dzienny 24.12.2026: odczyt zwrotny (8 linii – wszystkie zmienione później celowo; Trellis 17:00 zostaje wg HOPASports, bot co noc ją przywraca), oferty Hotel Indigo z oficjalnej strony i Ladies Pool Day Fairmont Ajman zatwierdzone, samozatwierdzone (wyprzedaż, pakiet biletów, danie z menu, podsumowanie roku COYA, premiera filmu w kinie, odwołany szlak, klub książki, Santa w UW Mall tylko z konta fotografa, kopie bez miejsca), miasta szlaków RAK (Wadi Naqab, Yabanah, Al Marjan), rok Flipped 2027→2026, pisownia miejsc.",
+ "approve_deal_ids": [
+  "64efc20a-bd00-42c2-acd4-d9de39c7f472",
+  "3c50827f-69f1-4413-8118-852d58d7d5f8",
+  "23f21b36-5bde-4e04-bc3e-ac103a26b00b",
+  "37ea13b8-f44a-4fe8-88a5-2582216d1446",
+  "93fec02d-3a4d-433d-8249-97d69454051c",
+  "a9d79f4b-155a-47f9-8bd4-ad0eb8623a98",
+  "dcfdaf98-63d1-49d3-9f8d-ffab26edfa8c",
+  "fec097a7-4dec-4291-97b1-a7d543c60da2",
+  "a1c51c4d-a217-414e-b6c2-aefd1e6c4271"
+ ],
+ "reject_event_ids": [
+  "7723f642-b280-41a1-94e5-64d29ee10a0d",
+  "d1e78aa8-2404-4aba-aea6-8357f590109e",
+  "70cf84fc-9771-47d4-b384-036f367bca29",
+  "aa2e258e-9cb2-4cb8-b45a-4e9aedffe635",
+  "f83588ea-2485-4800-9745-41dcee4c44b9",
+  "ae1b828d-f10c-409a-9342-3e043ea69bed",
+  "d9545833-96c6-4360-bd40-81e27c0a2df8",
+  "9a5baf52-588f-462a-a50f-8bd6cfa44d6e",
+  "7b8f2ab8-0e7d-4ff1-a59e-31ef5bbda8e6",
+  "bfc40977-14ee-4b41-b551-57186254cf4d",
+  "a0b0809b-24a0-445c-aa6d-9bf580505ca2"
+ ],
+ "reject_deal_ids": [
+  "3dd5a7d9-5fb3-41d6-956c-9feb946ed531"
+ ],
+ "update_event_ids": [
+  {
+   "id": "bd9dbf55-c1b3-4fed-9e94-b56460b3291b",
+   "set": {
+    "venue": "Hatta"
+   }
+  },
+  {
+   "id": "7be6c8d4-1d76-40c0-a99c-2426a3cefa0e",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "6fb68f75-820a-4adb-8ffa-621f43c74757",
+   "set": {
+    "category": "family"
+   }
+  },
+  {
+   "id": "4a693a9c-d7d5-4883-a481-444a3ab51771",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "e8a9515e-4744-45f4-b1f9-e2de1a065f1b",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "99e92849-7f82-45a6-8a64-8a223e4748a6",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "437be6db-6bf5-4a8b-87d0-e9c01da5b574",
+   "set": {
+    "start_date": "2026-12-25",
+    "venue": "Flipped Popup, Sahara Centre"
+   }
+  },
+  {
+   "id": "57335732-3a39-413c-8d87-3e80ee077d86",
+   "set": {
+    "venue": "Al Sawan Camel Racetrack"
+   }
+  },
+  {
+   "id": "9f8c6f0a-7916-462a-863d-859273608d95",
+   "set": {
+    "venue": "Jaz Miramar Al Aqah"
+   }
+  },
+  {
+   "id": "da49adf3-47fc-464e-bfa8-bcee87f3a4fe",
+   "set": {
+    "venue": "Jaz Miramar Al Aqah"
+   }
+  },
+  {
+   "id": "d13ad0f1-acc5-4a86-b5c5-db904b9bba1f",
+   "set": {
+    "venue": "Cinema Akil, Alserkal Avenue"
+   }
+  }
+ ]
+}
