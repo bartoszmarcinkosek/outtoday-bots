@@ -3,6 +3,7 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '39c40352-d8c8-4a5c-8bb4-f47ab1b32655', // White Arabian Christmas at Troy – wieczór z zespołem, dabką i tańcem brzucha, a dostawał pierniczki na talerzu (tester A 25.12)
   '46f389a7-1ca9-4df4-9045-f3229723e998', // Sky Adventures (Szardża) – paralotnie na Al Faya, a dostawało park linowy (tester B 22.12)
   '38590d1d-9a57-436c-9f33-81b847e4d0c7', // Enchanted Gardens at House of Wisdom – świąteczne ogrody w bibliotece, a dostawały scenę EDM z fajerwerkami (tester A 22.12)
   '368c372a-4b60-422d-841b-744405f43284', // Al Qasimia University Ramadan Majlis – ramadanowy majlis z dyskusją, a dostawał grę planszową przy kawie (tester A 22.12)

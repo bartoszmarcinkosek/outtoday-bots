@@ -593,8 +593,15 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], f"cena '{e.get('price_text')}' z Q-Tickets to raczej wiek („Admission: 5+”) – sprawdź")
     # tester A 23.12.2026: rok następnego roku w tytule sylwestra 31.12 („New Year's Eve 2027: Al Wasl Dhow Cruise”, 6 kart) – czytelnik myśli, że to za rok
     _sd = str(e.get("start_date") or "")
-    if _sd[5:10] == "12-31" and re.search(r"new years?'?s? eve|\bnye\b", e["title"], re.I) and str(int(_sd[:4]) + 1) in e["title"]:
+    # tester A 25.12.2026: także bez słowa „NYE” w tytule („Under the Stars 2027 at BIBE Rooftop”, 31.12)
+    if _sd[5:10] == "12-31" and _sd[:4].isdigit() and str(int(_sd[:4]) + 1) in e["title"]:
         out("WARN", "event", e["id"], e["title"], "sylwester 31.12 z rokiem następnego roku w tytule – usuń rok z tytułu")
+    # tester A 25.12.2026: opłata startowa jeźdźców z uaeerf.ae (EntryFee AED 200) wzięta za cenę wstępu (Al Forsan National Show)
+    if "uaeerf.ae" in (e.get("official_url") or "") and re.search(r"\d", e.get("price_text") or ""):
+        out("WARN", "event", e["id"], e["title"], f"cena '{e.get('price_text')}' ze strony federacji jeździeckiej to opłata startowa jeźdźców, nie wstęp – usuń")
+    # tester A 25.12.2026: stoisko urzędu z jego usługami (Nawafith 10, Ajman Municipality) i targi kawy B2B (Coffee Connect: „Trade & Business Networking”)
+    if re.search(r"\b(discover|explore|learn about) (our|the (department|municipality|authority)'?s?) services\b|\btrade (and|&) business networking\b", f"{e['title']} {e.get('description') or ''}", re.I):
+        out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "stoisko z usługami urzędu albo targi B2B – nie powód do wyjścia; odrzuć")
     # tester A 23.12.2026: networking / pitch dla inwestorów jako wydarzenie (GCC Elite Investors Dinner) – B2B, nie wyjście dla ogółu
     if re.search(r"\binvestors? (dinner|summit|forum|networking)\b|\bpitch (presentations?|night)\b", f"{e['title']} {e.get('description') or ''}", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "spotkanie inwestorów / pitch (B2B) – nie powód do wyjścia; odrzuć")

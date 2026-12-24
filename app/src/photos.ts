@@ -1829,6 +1829,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['8a70f06a-1f6c-4363-8db9-3853a2a87890', ['cinema_indoor-90']],  // Home Alone (Alserkal) – seans filmu, a dostawał rzeźbę w galerii (tester A 25.12)
+  ['dccd688f-2b38-44bf-af7d-b6ed8dfbebaf', ['dj-41']],  // Darmon in the Booth (Bâoli) – DJ w lokalu, a dostawał scenę festiwalu z laserami (tester A 25.12)
+  ['4c2e9e2a-9a7b-4f78-8444-1f25f83c71d3', ['dj-51']],  // Afro House Afternoon with MoBlack (Nammos, plaża, popołudnie) – a dostawał nocną scenę z laserami (tester A 25.12)
   ['55b4951a-fc57-46a9-aa1c-568ba825e4fd', ['e_catamaran-40']],  // Electric Catamaran Ride by Louvre Abu Dhabi
   ['380168c2-03c6-49cb-858f-1eda754652b4', ['lm_grand_mosque-31']],  // Grand Mosque Photo Tour with a Photographer
   ['a2b354af-99b9-4e10-a2ee-4524366cf8c8', ['horseriding-50']],  // Sunset Horse Ride with Emirati Dinner

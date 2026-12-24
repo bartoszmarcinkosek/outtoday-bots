@@ -1,0 +1,130 @@
+{
+ "note": "Tester A 25.12.2026: 140 kart (60 miejsc bez odznaki – głównie wycieczki partnerskie – + 80 nowych). Odrzucone: wystawa usług gminy Ajman (Nawafith 10), targi B2B Coffee Connect Middle East, duplikaty widoczne na ekranie (4th Hatta Agricultural Festival z błędnym miejscem Al Marmoom; Echoes of the East = koncert Wael El Fashni & Mahmoud Akram), 4 z 5 kart darmowych zajęć wellness Ripe Market z jednego posta (połączone w jedną kartę 26–27.12). Poprawione: tytuły (rok 2027 w sylwestrze BIBÉ, literówka Tania Kassis, Yabanah), kategoria The Great Gatsby, miejsce Troy (Ramee Dream Hotel) i Belcanto (Dubai Opera), cena opłaty startowej jeźdźców przy skokach Al Forsan usunięta, obszar Smash Room i Flipped, pinezka rejsu z Festival City.",
+ "update_event_ids": [
+  {
+   "id": "7736e711-164f-4ea3-ac6c-ebb1028c3504",
+   "set": {
+    "title": "Free Wellness Sessions at The Ripe Market – Academy Park",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "start_time": "09:00",
+    "end_time": "17:30",
+    "is_free": true,
+    "price_text": "Free",
+    "description": "Free community wellness sessions at The Ripe Market – Academy Park over the last weekend of 2026. Saturday 26 December: Kundalini yoga with Darshan Collective and community yoga with Karma Yoga (9–10 AM), sunset yoga with Diana (4:30–5:30 PM). Sunday 27 December: sound healing and breathwork with Karma Yoga and community Pilates with Irmak from AllOut (9–10 AM). The market is open 9 AM – 9 PM."
+   }
+  },
+  {
+   "id": "39c40352-d8c8-4a5c-8bb4-f47ab1b32655",
+   "set": {
+    "venue": "Troy, Ramee Dream Hotel, Business Bay",
+    "category": "nightlife",
+    "start_time": "22:00",
+    "description": "A Christmas night of Arabic nightlife at Troy: a 7-piece live band, live singers, dabka and belly dance shows, with set-menu dinner packages. Doors 9 PM, show from 10 PM."
+   }
+  },
+  {
+   "id": "f6e64ea8-045b-481a-b208-6462cd6dee5d",
+   "set": {
+    "venue": "Belcanto, Dubai Opera"
+   }
+  },
+  {
+   "id": "db3b5a2b-b9ee-4a01-8cf0-23c5e48f57fe",
+   "set": {
+    "price_text": "",
+    "price_min_aed": null,
+    "description": "A national show jumping competition at Al Forsan Sports Resort over two days, with novice, children's and open classes from 90 cm to 130 cm. The first class starts at 9 AM."
+   }
+  },
+  {
+   "id": "7ae7671a-b378-46f8-8c3d-1b277f9eb966",
+   "set": {
+    "title": "Under the Stars NYE at BIBÉ Rooftop",
+    "venue": "BIBÉ Rooftop, JA Lake View Hotel"
+   }
+  },
+  {
+   "id": "e162da7d-d758-443c-8c6e-00443ed89331",
+   "set": {
+    "title": "Tania Kassis: The Women in My Voice",
+    "venue": "Cultural Foundation, Abu Dhabi",
+    "price_text": "From AED 225"
+   }
+  },
+  {
+   "id": "99e92849-7f82-45a6-8a64-8a223e4748a6",
+   "set": {
+    "title": "Yabanah Village Hike"
+   }
+  },
+  {
+   "id": "6bf6df54-29f4-4c1f-95b5-16dfdc81154a",
+   "set": {
+    "category": "culture"
+   }
+  },
+  {
+   "id": "437be6db-6bf5-4a8b-87d0-e9c01da5b574",
+   "set": {
+    "price_text": "AED 99"
+   }
+  },
+  {
+   "id": "f8ef27e5-19ae-4712-b045-d43055a362c4",
+   "set": {
+    "description": "A screening of Dinner in America, a punk love story, at Cinema Akil, after a zine workshop earlier the same day."
+   }
+  },
+  {
+   "id": "57335732-3a39-413c-8d87-3e80ee077d86",
+   "set": {
+    "description": "A special international camel racing day at Al Sawan Camel Racetrack in Ras Al Khaimah, part of the Sheikh Mohamed bin Zayed Al Nahyan Festival for Purebred Arabian Camel Racing. Races start at 2 PM."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "af6bab37-a909-4d53-9b2e-87a34fbcadf6",
+  "4824a40e-9ab6-4446-896d-8be5861a23e3",
+  "a11e6fac-5d0f-413c-ba1b-36f72db7bd61",
+  "d91b6e54-fc24-4f54-95f4-21fa84d20dda",
+  "12ddee99-0b28-4082-891f-d5ab6f60f0d4",
+  "2ad43056-7565-4392-9d78-fcb6eea148a9",
+  "0a515d0d-194e-4b09-abe1-ca591b4fbc5a",
+  "19a6204f-6113-495f-bd23-0fffb0b545a8"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "10c525de-a4f1-4914-a4ff-31264109894b",
+   "set": {
+    "area": "Sports Society, Mirdif"
+   }
+  },
+  {
+   "id": "34232911-ffde-4739-83b1-78cfdf785637",
+   "set": {
+    "area": "Sahara Centre, Al Nahda"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [
+  {
+   "id": "317c70b9-0004-493c-a40c-4e8ea143b382",
+   "date": "2026-12-25"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "0c0cbc07-1bf2-47cb-b6cb-ad439378d164",
+   "set": {
+    "lat": 25.2226,
+    "lng": 55.3519
+   }
+  }
+ ]
+}
