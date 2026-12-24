@@ -709,7 +709,7 @@ for p in {x["id"]: x for x in places}.values():
             out("FAIL", "place", p["id"], p["name"], f"możliwy duplikat: {o['id']} '{o['name'][:50]}'")
     # 24.12.2026: wycieczka od sprzedawcy biletów (źródło „Tour seller list”) nie ma innej strony niż bilet – kontrola ukryła 25 kart
     # (Ticket Fairy) i Yas Marina Circuit Venue Tour, gdy tylko zmieniono w nich cokolwiek.
-    _tour = (p.get("source_name") or "").startswith("Tour seller list") and re.search(r"ticketfairy\.com/event/|tiqets\.com/", p.get("official_url") or "")
+    _tour = (p.get("source_name") or "").startswith("Tour seller list") and re.search(r"ticketfairy\.com/event/|tiqets\.com/|viator\.com/tours/|getyourguide\.com/", p.get("official_url") or "")
     if not _tour:
         check_link("place", p["id"], p["name"], p.get("official_url"), False)
     elif link_state(p["official_url"]) in (404, 410):

@@ -65,7 +65,18 @@ HEAD_STYLE = ('<main>\n  <style>.getapp{padding:14px 16px;gap:16px;margin-bottom
 AFF_REF = "mzjhmgi"  # 24.12.2026: linki Platinumlist z kodem partnerskim; ta sama reguła co app/src/affiliate.ts
 
 
+# 24.12.2026: Viator i GetYourGuide – te same parametry co w app/src/affiliate.ts, etykieta outtoday-web
+AFF_PARAMS = ((r"https?://(?:www\.)?viator\.com/", "pid=P00340158&mcid=42383&medium=link&medium_version=selector&campaign=outtoday-web"),
+              (r"https?://(?:www\.)?getyourguide\.com/", "partner_id=BTTHXDR&utm_medium=online_publisher&cmp=outtoday-web"))
+
+
 def aff(url):
+    for pat, q in AFF_PARAMS:
+        if re.match(pat, url, re.I):
+            if re.search(r"[?&](?:pid|partner_id)=", url, re.I):
+                return url
+            base, _, frag = url.partition("#")
+            return base + ("&" if "?" in base else "?") + q + ("#" + frag if frag else "")
     if not AFF_REF or not re.match(r"https?://(?:(?!queue\.)[a-z0-9-]+\.)?platinumlist\.net/(?!aff(?:[/?]|$))", url, re.I):
         return url
     from urllib.parse import quote
