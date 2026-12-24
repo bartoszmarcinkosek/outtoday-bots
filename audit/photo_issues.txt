@@ -511,3 +511,5 @@
 2026-12-24 | event | 4824a40e-9ab6-4446-896d-8be5861a23e3 | Coffee Connect Middle East | got food-2 | AI: Shows a food platter, not coffee or a coffee show.
 2026-12-24 | event | a8140668-4112-4207-957e-ad59c329faa8 | Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  | got community-1 | AI: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament.
 2026-12-24 | event | d7901c08-ed95-41d7-8dd6-979112530066 | New Year's Day Party with Patch, Maamgi and Moudah | got dinner-82 | AI: Shows a dinner with a live oud musician, not a DJ nightlife party.
+2026-12-24 | place | 4172be98-ca0a-4791-8662-1802d8f4c754 | Shark Walker at Dubai Aquarium | got lm_p_dubai_aquarium_underwater_zo-3 | AI WEAK: Strong blue colour cast washes out the picture, though the aquarium subject is visible
+2026-12-24 | place | fb84c31c-3524-44e4-864d-a7585c7e5e8f | Private Hatta Safari with Honeybee Garden | got lm_p_hatta-2 | AI: Prominent text sign in the photo; it reads as a text element, not a clean place picture.

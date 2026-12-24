@@ -441,4 +441,5 @@ export const PHOTO_OFF = new Set<string>([
   '4824a40e-9ab6-4446-896d-8be5861a23e3', // Coffee Connect Middle East – AI 2026-12-24: Shows a food platter, not coffee or a coffee show. (było food-2)
   'a8140668-4112-4207-957e-ad59c329faa8', // Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  – AI 2026-12-24: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament. (było community-1)
   'd7901c08-ed95-41d7-8dd6-979112530066', // New Year's Day Party with Patch, Maamgi and Moudah – AI 2026-12-24: Shows a dinner with a live oud musician, not a DJ nightlife party. (było dinner-82)
+  'fb84c31c-3524-44e4-864d-a7585c7e5e8f', // Private Hatta Safari with Honeybee Garden – AI 2026-12-24: Prominent text sign in the photo; it reads as a text element, not a clean place picture. (było lm_p_hatta-2)
 ]);
