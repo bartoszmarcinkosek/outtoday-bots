@@ -1179,6 +1179,11 @@
 "photo": "badminton-1",
 "verdict": "OK"
 },
+"0b75cb2d-9047-4120-9fba-a25c82067e8f": {
+"date": "2026-12-24",
+"photo": "breakfast-1",
+"verdict": "OK"
+},
 "0b7653df-b4c3-47ac-aa5e-4efa941a54dc": {
 "date": "2026-11-29",
 "photo": "padel-1",
@@ -1402,6 +1407,11 @@
 "0dfbcb9e-7122-48e0-a9b9-1cceb6602d00": {
 "date": "2026-12-16",
 "photo": "gaming-1",
+"verdict": "OK"
+},
+"0e01ee42-c3b3-48ed-9d73-fb4aa829a0d7": {
+"date": "2026-12-24",
+"photo": "afternoon_tea-50",
 "verdict": "OK"
 },
 "0e10e40e-352d-431a-8a9b-945b6be18b71": {
@@ -3032,6 +3042,11 @@
 "1e0c3abc-fb2a-4df6-b335-1b86e222a7c0": {
 "date": "2026-12-23",
 "photo": "cinema_indoor-1",
+"verdict": "OK"
+},
+"1e0dee4f-54af-43e2-beb4-21a67994264d": {
+"date": "2026-12-24",
+"photo": "ray_feeding-40",
 "verdict": "OK"
 },
 "1e1e3638-abf6-45fd-bfbb-220c6ed23026": {
@@ -4672,6 +4687,11 @@
 "2de4f3c8-8a8c-4184-86fb-461e8e825278": {
 "date": "2026-12-13",
 "photo": "quiz-1",
+"verdict": "OK"
+},
+"2df50178-3dcc-4fa5-8f19-d70572727cf5": {
+"date": "2026-12-24",
+"photo": "xmas-118",
 "verdict": "OK"
 },
 "2df6c2f9-543c-4d0e-b348-8786e20847a4": {
@@ -6814,6 +6834,11 @@
 "photo": "yoga-1",
 "verdict": "OK"
 },
+"43028b95-bb42-4b76-9ca2-c1a714c0afee": {
+"date": "2026-12-24",
+"photo": "xmas-119",
+"verdict": "BAD"
+},
 "4303154b-b92d-4ace-867b-7ba74e1df98e": {
 "date": "2026-12-23",
 "photo": "quiz-2",
@@ -6873,6 +6898,11 @@
 "date": "2026-12-23",
 "photo": "xmas-107",
 "verdict": "OK"
+},
+"437be6db-6bf5-4a8b-87d0-e9c01da5b574": {
+"date": "2026-12-24",
+"photo": "xmas-119",
+"verdict": "BAD"
 },
 "438179f2-e674-4ce1-bf86-723e20a7e2d7": {
 "date": "2026-12-06",
@@ -10049,6 +10079,11 @@
 "photo": "beaches-51",
 "verdict": "OK"
 },
+"6516fccb-60a5-4eb3-9738-daf78fd77983": {
+"date": "2026-12-24",
+"photo": "lm_marina-7",
+"verdict": "OK"
+},
 "65218c05-781f-4ab2-ba26-94ec7ea196da": {
 "date": "2026-12-23",
 "photo": "darts-1",
@@ -10984,6 +11019,11 @@
 "photo": "dj-1",
 "verdict": "BAD"
 },
+"6f81797f-03c9-4e1b-8e79-f62b4394efed": {
+"date": "2026-12-24",
+"photo": "sunken_city-40",
+"verdict": "OK"
+},
 "6f89d234-72bc-4e20-a313-a80bce43db62": {
 "date": "2026-12-14",
 "photo": "sport-1",
@@ -11884,6 +11924,11 @@
 "photo": "nye-1",
 "verdict": "OK"
 },
+"78b9e36c-ae86-4563-87f6-45b5f9288398": {
+"date": "2026-12-24",
+"photo": "lm_p_jumeirah_mosque-3",
+"verdict": "OK"
+},
 "78bc3d02-bbd5-457e-a6df-168dead2b7fe": {
 "date": "2026-12-13",
 "photo": "cinema_indoor-1",
@@ -12269,6 +12314,11 @@
 "photo": "family-4",
 "verdict": "BAD"
 },
+"7c7b3b28-cc74-42e4-84ac-4b06ad3bb469": {
+"date": "2026-12-24",
+"photo": "crocodile-1",
+"verdict": "OK"
+},
 "7c7e2f5d-6ab9-4d75-822b-251726f9ed18": {
 "date": "2026-12-23",
 "photo": "camel-81",
@@ -12432,6 +12482,11 @@
 "7ea19ffb-9cc6-45fb-b0b6-45ca11da035a": {
 "date": "2026-12-19",
 "photo": "xmas-107",
+"verdict": "OK"
+},
+"7eb0dfdf-681d-4c7d-a9b0-a794d42f478e": {
+"date": "2026-12-24",
+"photo": "lm_p_mleiha_national_park-2",
 "verdict": "OK"
 },
 "7eb6b0c1-ae78-4d48-8b00-1f41b21d331e": {
@@ -12687,6 +12742,11 @@
 "80ee88e9-07db-4fde-9c5a-a82feb5413a1": {
 "date": "2026-12-23",
 "photo": "ladies_night-4",
+"verdict": "OK"
+},
+"8100aadc-67c6-4c29-9019-80ae3d2449e9": {
+"date": "2026-12-24",
+"photo": "lm_p_dubai_aquarium_underwater_zo-3",
 "verdict": "OK"
 },
 "81087e6e-2b81-42e1-a0d4-07f62253a6cc": {
@@ -15549,6 +15609,11 @@
 "photo": "santa-4",
 "verdict": "OK"
 },
+"9f8fc616-8df3-4bfb-99b3-47b0bf5af37e": {
+"date": "2026-12-24",
+"photo": "desert-51",
+"verdict": "OK"
+},
 "9f982798-215a-4d06-9757-8030d5c127b0": {
 "date": "2026-12-23",
 "photo": "comedy-2",
@@ -16292,6 +16357,11 @@
 "a635e999-b53f-440e-a807-00b0d42e8d5f": {
 "date": "2026-12-06",
 "photo": "comedy-40",
+"verdict": "OK"
+},
+"a63a7bb1-ef03-46eb-b4f7-54264bf1ffcc": {
+"date": "2026-12-24",
+"photo": "xmas-129",
 "verdict": "OK"
 },
 "a648d8e1-7225-4a4f-99cb-1d1547d2937b": {
@@ -17602,6 +17672,11 @@
 "b3dfb4d3-b321-490d-8397-b3cbdae1b1cc": {
 "date": "2026-12-23",
 "photo": "lm_p_skydive-1",
+"verdict": "OK"
+},
+"b3f4a4db-1c7c-46a1-9be5-86c8989ec9f8": {
+"date": "2026-12-24",
+"photo": "illusion_room-40",
 "verdict": "OK"
 },
 "b41276f9-cb8f-4b4c-9788-a58fbb31f136": {
@@ -19227,6 +19302,11 @@
 "c4720d7d-304a-4d2d-be61-5ed7c61fac20": {
 "date": "2026-12-23",
 "photo": "fishmarket-60",
+"verdict": "OK"
+},
+"c4785501-8088-482b-af0c-b85520ccc2bc": {
+"date": "2026-12-24",
+"photo": "parrot_show-40",
 "verdict": "OK"
 },
 "c4805ab4-8490-4129-8194-e574442c0c13": {
@@ -21434,6 +21514,11 @@
 "photo": "lm_p_kalba_bird_of_prey_centre-2",
 "verdict": "OK"
 },
+"db1048d2-4958-41be-88d1-8177f0bd3fa6": {
+"date": "2026-12-24",
+"photo": "bathhouse-40",
+"verdict": "OK"
+},
 "db20dc00-206a-4a5c-a226-7d6f7ed5cc83": {
 "date": "2026-12-14",
 "photo": "comedy-1",
@@ -21897,6 +21982,11 @@
 "e00cd200-3b83-406c-955c-8608c447e4ad": {
 "date": "2026-11-30",
 "photo": "lunch-1",
+"verdict": "OK"
+},
+"e01b9bd0-2f60-44ec-b6f7-a54e4c8e0cfb": {
+"date": "2026-12-24",
+"photo": "lm_p_zayed_national_museum-1",
 "verdict": "OK"
 },
 "e0215ea7-1ede-48a8-a370-c6598980ee35": {
@@ -22629,6 +22719,11 @@
 "photo": "festivals-1",
 "verdict": "OK"
 },
+"e72a3486-0cd7-437e-8a44-cc863269e488": {
+"date": "2026-12-24",
+"photo": "moon_kayak-40",
+"verdict": "OK"
+},
 "e7326733-6e4a-49e1-ae6e-e1a635991be6": {
 "date": "2026-12-23",
 "photo": "xmas-105",
@@ -23009,6 +23104,11 @@
 "photo": "nye-1",
 "verdict": "OK"
 },
+"eb16f061-bc07-49ea-baf0-6031c2a86bac": {
+"date": "2026-12-24",
+"photo": "pony-40",
+"verdict": "OK"
+},
 "eb28d886-0a3c-438a-a58b-8b81b696a17f": {
 "date": "2026-12-06",
 "photo": "orchestra-61",
@@ -23288,6 +23388,11 @@
 "date": "2026-12-08",
 "photo": "football-1",
 "verdict": "BAD"
+},
+"ed8e7cd7-32dc-4936-8703-26dad2ea939e": {
+"date": "2026-12-24",
+"photo": "penguin_pool-40",
+"verdict": "OK"
 },
 "ed96f967-bfb6-47a8-9ab9-bd7806fe3198": {
 "date": "2026-12-02",
@@ -23707,6 +23812,11 @@
 "f1f7ce72-18f0-4996-accf-533ef47dbcd4": {
 "date": "2026-12-23",
 "photo": "lm_p_sharjah_calligraphy_museum-1",
+"verdict": "OK"
+},
+"f2027ae9-74af-4f70-80c2-957a15c4c59d": {
+"date": "2026-12-24",
+"photo": "lm_p_mleiha_national_park-1",
 "verdict": "OK"
 },
 "f21c346d-59ac-42e6-bb85-9c4372ede138": {
@@ -24977,6 +25087,11 @@
 "fd881ceb-13a9-4bc1-88cf-e76c071ebd68": {
 "date": "2026-12-03",
 "photo": "brunch-8",
+"verdict": "OK"
+},
+"fd9c0f0f-f7d4-4241-ad31-2428ead2cf8f": {
+"date": "2026-12-24",
+"photo": "horse_stable-1",
 "verdict": "OK"
 },
 "fda35a45-b382-42e9-b0e6-3c72be059431": {

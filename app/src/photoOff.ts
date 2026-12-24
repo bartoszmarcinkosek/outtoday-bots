@@ -450,4 +450,6 @@ export const PHOTO_OFF = new Set<string>([
   '160e7330-3997-49b5-bd15-cb75852d30a2', // Dubai Opera Architecture Tour – AI 2026-12-24: Night photo for a daytime tour starting at 12 pm and 2 pm. (było lm_dubai_opera-30)
   'a2b354af-99b9-4e10-a2ee-4524366cf8c8', // Sunset Horse Ride with Emirati Dinner – AI 2026-12-24: Card is a horse ride; photo shows a dune-bashing vehicle, not horses or stables. (było daytrips-61)
   'a55b766e-dae7-46b5-b6bd-b871be993933', // Dubai Layover Tour with Burj Khalifa Ticket – AI 2026-12-24: A rural mountain landscape doesn't match a Dubai city tour with Burj Khalifa and Palm views. (było daytrips-1)
+  '43028b95-bb42-4b76-9ca2-c1a714c0afee', // Christmas Party – AI 2026-12-24: Shows alcohol (wine bottles) on a card in Sharjah, where alcohol imagery is not allowed. (było xmas-119)
+  '437be6db-6bf5-4a8b-87d0-e9c01da5b574', // Flipped Pop-up Christmas Party – AI 2026-12-24: Card is in Sharjah, where alcohol is not allowed, and a wine bottle is visible in the photo. (było xmas-119)
 ]);
