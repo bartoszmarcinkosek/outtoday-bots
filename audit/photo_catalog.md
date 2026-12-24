@@ -1084,3 +1084,11 @@ xmas-104 | choinka na plaży, czerwone parasole, morze
 xmas-117 | świąteczna podwieczorna etażerka z ciastkami, herbata, choinka w lobby
 showjumping-70 | skoki przez przeszkody: jeździec na gniadym koniu nad przeszkodą, z przodu młode amazonki w kaskach, flagi i palmy (skoki, dzień)
 showjumping-71 | jeździec w kasku skacze gniadym koniem przez biało-niebieską przeszkodę, palmy, flaga, widzowie (skoki, dzień)
+parrot_show-40 | GPT 24.12: papuga ara w locie nad sceną, kakadu, publiczność z tyłu
+illusion_room-40 | GPT 24.12: pokój iluzji w czarno-białą szachownicę, dwie osoby tyłem
+penguin_pool-40 | GPT 24.12: pingwiny białobrewe na skale przy basenie
+ray_feeding-40 | GPT 24.12: karmienie płaszczek z ręki, widok z góry
+bathhouse-40 | GPT 24.12: pusta drewniana bania z piecem, para
+moon_kayak-40 | GPT 24.12: trzy kajaki nocą przy pełni księżyca
+pony-40 | GPT 24.12: osiodłany kucyk w krytej ujeżdżalni
+sunken_city-40 | GPT 24.12: dwóch nurków w basenie z zatopionym miastem (Deep Dive Dubai)
