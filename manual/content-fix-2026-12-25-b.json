@@ -1,0 +1,47 @@
+{
+ "note": "Kontrola 03:07 (25.12.2026), część I: sześć czekających kart ze źródła UAE Weekend Lovers (Meetup) – minione wycieczki z 2026 r. z dopisanym rokiem 2027 (stare numery wydarzeń Meetup 312–314 mln). Nie były w apce.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0e080e19-b6f2-4544-84af-85941746679a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b883d38-d7f2-4947-9259-fef3285901ce",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8589a8b-58b9-40b3-b927-2a7c86bcc807",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dc5d0b22-34aa-4d60-8234-3c9d00b643ab",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7a2f6b95-6168-4a41-a73e-9f80ba1d10cd",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "49bdf6a7-123d-48ec-b3e5-9ee8ed1844ab",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
