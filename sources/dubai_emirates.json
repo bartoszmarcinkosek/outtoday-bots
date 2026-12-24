@@ -2639,6 +2639,29 @@
    "trusted": true,
    "note": "17.12.2026 (kontrola czwartkowa): wydarzenia z datami (25.12, 31.12; diag_pagetext 200)",
    "default_venue": "RIVA Beach Club"
+  },
+  {
+   "id": "wo_cheeky_monkeys_dubai",
+   "name": "Cheeky Monkeys – Monthly Fun Guide (events)",
+   "city": "Dubai",
+   "urls": [
+    "https://cheekymonkeysuae.com/events"
+   ],
+   "trusted": true,
+   "note": "24.12.2026 (kontrola czwartkowa): miesięczny program wydarzeń dla dzieci z datami (25.12, 31.12, Winter Camp do 31.12; diag_pagetext 200). Sieć 8 placów zabaw (Dubaj, Abu Zabi, Al Ain, Ajman, RAK)",
+   "hint": "Wydarzenie dla dzieci w sieci Cheeky Monkeys: miasto i lokal tylko, gdy strona podaje oddział (np. Countdown to 2027 – Downtown Dubai); wydarzenie we wszystkich oddziałach bez podanego oddziału – jedna karta w Dubaju. Pomijać oferty i pakiety na imprezy u klienta (delivered to your venue)."
+  },
+  {
+   "id": "wo_hotel_indigo_downtown_dubai",
+   "name": "Hotel Indigo Dubai Downtown – Hotel Happenings",
+   "city": "Dubai",
+   "single_venue": true,
+   "urls": [
+    "https://www.hotelindigodubai.com/happenings/hotel/"
+   ],
+   "trusted": true,
+   "note": "24.12.2026 (kontrola czwartkowa): lista wydarzeń hotelu z datami (Christmas Day 25.12 w Open Sesame, NYE 31.12 w Orange Feels; diag_pagetext 200). Pomijać jedzenie na wynos (Turkey Takeaway).",
+   "default_venue": "Hotel Indigo Dubai Downtown"
   }
  ],
  "trump_golf_dubai_festive": {
