@@ -1829,6 +1829,23 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['995c42df-991e-426a-82f2-be0ca4cd55fd', ['parasailing-40']],  // Parasailing at Al Marjan Island
+  ['26355819-5974-4c1e-b6ce-9f134a2aa348', ['beach_kayak-41']],  // Kayaking off Al Marjan Island
+  ['d47da63c-d3ad-4836-bd83-360006969b9d', ['jetski-1']],  // Jet Ski Ride in Al Jazirah Al Hamra
+  ['b23e8c3b-6a4d-4e3e-a121-b8957fc5e2f5', ['desert-34']],  // Desert Dinner at Bedouin Oasis Camp
+  ['48615c6e-22bf-402d-9b7d-81e67c0bbea5', ['microlight-40']],  // Microlight Flight over Ras Al Khaimah
+  ['439676de-ab25-4a95-9343-2805f46f8ece', ['lm_p_wadi_shawka-1']],  // Guided Wadi Shawka Hike from Dubai
+  ['769e00dc-33ac-49be-85f1-cbceda43e2f1', ['hike_rocks-40']],  // Rainbow Valley Guided Hike
+  ['e949feef-38ed-4960-b142-9047cbca0df9', ['lm_p_fujairah_fort-1']],  // Private Fujairah and Khorfakkan Sightseeing Tour
+  ['da965910-1b2b-4884-97cc-53b4badfc0b5', ['lm_p_central_souk_blue_souk-1']],  // Sharjah Half-Day City Tour
+  ['9fced74e-1f0b-473e-b962-e7417c10cc4f', ['beach_horse-40']],  // Private Beach Horse Ride in Umm Al Quwain
+  ['7af29cd0-e65c-4645-9604-e7b5bd6d8497', ['desert-3']],  // Sunset Camel Trek with BBQ Dinner and Stargazing
+  ['e454e6b3-3011-4f8e-b732-beb2f0fbd86b', ['horseriding-50']],  // Horse Ride and Stable Visit at Al Marmoom Oasis
+  ['b0aadcb3-f830-435c-95d6-db85b1c67d3f', ['jetcar-40']],  // Jet Car Ride near Burj Al Arab
+  ['5852fe77-e48b-47b1-942f-25e8492b2593', ['selfdrive_boat-40']],  // Self-Drive Boat in Dubai Creek Harbour
+  ['3cbfc10c-755d-4a1f-b89c-892e5ca9e75c', ['lm_grand_mosque-1']],  // Grand Mosque Half-Day Tour from Dubai
+  ['5a308116-1404-406f-a7eb-71951777b4f0', ['desert-51']],  // Morning Desert Safari from Abu Dhabi
+  ['4c278313-e48f-499e-8c9c-644d0c8db490', ['desert-35']],  // Overnight Desert Camp from Abu Dhabi
   ['3a48ae15-8b86-4363-add4-a1222777ddff', ['camel-80']],  // Morning Desert Safari in Ras Al Khaimah
   ['f2487856-490e-4ef9-ae8a-7db01716489d', ['lm_p_al_qawasim_corniche-2']],  // Private Deep-Sea Fishing Trip in Ras Al Khaimah
   ['38f8a313-1bd4-4c9b-a3ae-db34cbac1243', ['lm_p_wadi_shawka-2']],  // Private Desert Drive and Wadi Shawka Pools from Dubai
