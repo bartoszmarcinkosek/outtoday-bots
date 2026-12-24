@@ -1097,3 +1097,67 @@ party_bus-40 | GPT 24.12: wnętrze busa imprezowego nocą, fioletowe neony, goś
 ebike-40 | GPT 24.12: trzech rowerzystów na promenadzie nad morzem, palmy, tyłem
 sailboat-40 | GPT 24.12: biały jacht żaglowy na spokojnym morzu
 street_snacks-40 | GPT 24.12: manakisz, falafel i herbata karak na ladzie małej piekarni
+bbq_boat-40 | okrągła łódź grillowa z daszkiem na wodzie, trzy osoby (kobieta w hidżabie) przy stoliku, namorzyny w tle
+beach_horse-40 | dwoje jeźdźców na koniach idących brzegiem morza o zachodzie słońca
+beach_kayak-41 | para w kamizelkach w żółtym kajaku przy plaży z palmami i parasolami
+buggy-1 | (zdjęcie zdalne Unsplash) kilka buggy na wydmach pustyni, błękitne niebo
+camel-80 | Emiratczycy w kandurach prowadzą przystrojone wielbłądy po pustyni
+chess_hall-1 | (zdjęcie zdalne Unsplash) rzędy szachownic z zegarami szachowymi na sali turniejowej
+clear_kayak-1 | (zdjęcie zdalne Unsplash) widok z góry: kajak na przejrzystej turkusowej płyciźnie
+desert_tent-1 | (zdjęcie zdalne Unsplash) podświetlony namiot na pustyni nocą pod gwiazdami
+dinner-81 | bufet emiracki: miedziane misy z ryżem i mięsem, daktyle, ludzie w tle w sali z lampionami
+dome_tent-1 | (zdjęcie zdalne Unsplash) przezroczyste kopuły-igloo do kolacji z lampkami o zmierzchu, drzewa
+dragonboat-1 | (zdjęcie zdalne Unsplash) wyścig smoczych łodzi, załogi w czerwonych koszulkach wiosłują
+e_catamaran-40 | para na małym elektrycznym katamaranie z daszkiem na turkusowej wodzie
+efoil-1 | (zdjęcie zdalne Unsplash) pomarańczowa deska z hydroskrzydłem (efoil) na plaży
+flower_boat-40 | łódka przystrojona różowymi kwiatami na wodzie o zachodzie słońca
+flyboard-1 | (zdjęcie zdalne Unsplash) osoba unosi się nad morzem na flyboardzie ze strumieniami wody
+food_tour-40 | stolik w starym suku: samosy, chlebki, herbata karak, ręka sięga po jedzenie
+gym_circuit-1 | (zdjęcie zdalne Unsplash) trzy osoby robią wykroki z hantlami w siłowni
+hike_rocks-40 | grupa turystów z plecakami idzie skalistym wadi w górach Hadżar
+jetcar-40 | czerwony samochód-łódź (jetcar) z dwiema osobami na turkusowym morzu
+kayak_sea-1 | (zdjęcie zdalne Unsplash) widok z góry: żółte kajaki na turkusowym morzu przy plaży
+lasertag-40 | kobieta i mężczyzna w kamizelkach z pistoletami laserowymi w ciemnej sali z neonami
+legoland-1 | park Legoland: żyrafa i słoń z klocków, fioletowy zamek, palmy
+lm_al_fahidi-5 | wąska uliczka między glinianymi murami w dzielnicy Al Fahidi
+lm_burj_al_arab-31 | Burj Al Arab z oddali nad zatoką, panorama Dubaju w tle
+lm_burj_al_arab-4 | (zdjęcie zdalne Unsplash) Burj Al Arab i hotel Jumeirah z lotu ptaka, plaża
+lm_corniche-12 | (zdjęcie zdalne Unsplash) promenada Corniche z palmami, wieżowce, spacerujący mężczyzna
+lm_downtown-13 | (zdjęcie zdalne Unsplash) Burj Khalifa i Downtown Dubai o zmierzchu, światła autostrady
+lm_grand_mosque-15 | Wielki Meczet Szejka Zajida: minaret i kopuły, dziedziniec z mozaiką kwiatową
+lm_grand_mosque-30 | biały minaret i kopuły Wielkiego Meczetu od dołu, błękitne niebo
+lm_grand_mosque-31 | dziedziniec Wielkiego Meczetu z mozaiką, minaret i kopuły
+lm_marina-11 | (zdjęcie zdalne Unsplash) Dubai Marina z góry o zmierzchu, wieżowce i jachty
+lm_p_abra_creek-3 | tradycyjna abra z flagą ZEA na Dubai Creek, budynki Deiry w tle
+lm_p_ajman_museum-2 | fort-muzeum w Adżmanie z wieżą wiatrową, trawnik i palmy
+lm_p_al_ain_camel_market-1 | targ wielbłądów w Al Ain: mężczyźni przy zagrodzie z wielbłądem
+lm_p_al_ain_oasis-1 | ścieżka między glinianymi murkami i palmami daktylowymi w oazie Al Ain
+lm_p_al_ain_zoo-2 | wybieg z piaskiem i palmą w zoo Al Ain, góry w tle, odwiedzający przy barierce
+lm_p_al_qawasim_corniche-2 | tradycyjny dau przy kamiennym brzegu, wieże Ras al-Chajmy w tle
+lm_p_etihad_towers-1 | Etihad Towers z daleka nad wodą o zachodzie, pomost
+lm_p_etihad_towers-2 | Etihad Towers od dołu, mokry plac z odbiciami
+lm_p_etihad_towers-21 | Etihad Towers i hotel, fontanny i flaga ZEA
+lm_p_fujairah_fort-1 | fort Al-Fudżajra z flagą ZEA, błękitne niebo
+lm_p_hatta_heritage_village-1 | gliniane mury wioski Hatta Heritage, góry i drzewo
+lm_p_spice_souk-1 | worki z suszonymi różami, lawendą i ziołami na suku przypraw
+lm_palm-11 | (zdjęcie zdalne Unsplash) Palm Jumeirah i Atlantis z lotu ptaka we mgle
+lm_palm-12 | (zdjęcie zdalne Unsplash) Atlantis The Palm z promenady z palmami nad morzem
+lm_palm-33 | Palm Jumeirah z góry: plaże i budynki, wieżowce Marina w tle
+lm_qasr_al_watan-13 | (zdjęcie zdalne Unsplash) złote, zdobione wnętrze Qasr Al Watan z kopułą, zwiedzający
+mangrove-3 | namorzyny z lotu ptaka, kanały wodne, flamingi na płyciźnie
+mussels-1 | (zdjęcie zdalne Unsplash) garnek mul z frytkami i winem na stoliku
+parasailing-40 | kolorowy spadochron parasailingu nad turkusowym morzem, motorówka holuje
+quad_bike-2 | (zdjęcie zdalne Unsplash) samotny quad na rozległych wydmach o zachodzie
+raclette-71 | raclette zeskrobywany na talerz, wędliny, grzane wino, taras nad wodą
+sandboard-1 | (zdjęcie zdalne Unsplash) sylwetki czterech osób z deskami na szczycie wzgórza o zachodzie
+scuba-1 | (zdjęcie zdalne Unsplash) nurek z butlą i żółtymi płetwami nad dnem, bąbelki
+sealion-1 | (zdjęcie zdalne Unsplash) lew morski na skale przy basenie
+selfdrive_boat-40 | troje ludzi na małej białej motorówce z daszkiem na spokojnej wodzie
+shark-1 | (zdjęcie zdalne Unsplash) rekin i ryby w dużym akwarium
+stars_desert-1 | (zdjęcie zdalne Unsplash) Droga Mleczna nad wydmami nocą
+supercar-1 | (zdjęcie zdalne Unsplash) czarne Lamborghini zaparkowane na bruku nocą
+tow_boat-1 | (zdjęcie zdalne Unsplash) widok z góry: motorówka ciągnie osobę na wodzie
+wakesurf-40 | mężczyzna na desce wakesurf na fali za łodzią
+xmas-118 | choinka ze światłami przy basenie z pływającymi gwiazdami-lampionami, wieczór, ludzie przy stolikach
+xmas-129 | zbliżenie choinki z czerwonymi bombkami i kokardami
+xmas-96 | (zdjęcie zdalne Unsplash) pierniczki w kształcie choinek i reniferów na talerzu
