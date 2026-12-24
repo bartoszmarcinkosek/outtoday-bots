@@ -332,7 +332,8 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
   // Tylko Platinumlist – pole url bywało dawniej używane do innych adresów.
   // 24.12.2026 (Bartosz „Jasne że masz to zrobić”): to samo dla wydarzeń i ofert (events.url / deals.url).
   const rowUrl = (item.place ?? item.event ?? item.deal)?.url ?? '';
-  const ticketUrl = !isTicketing && /^https:\/\/([a-z-]+\.)?platinumlist\.net\//i.test(rowUrl) ? rowUrl : null;
+  // 24.12.2026 (Bartosz „tak”): także GetYourGuide i Viator (partnerzy z prowizją).
+  const ticketUrl = !isTicketing && /^https:\/\/(([a-z-]+\.)?platinumlist\.net|(www\.)?getyourguide\.com|(www\.)?viator\.com)\//i.test(rowUrl) ? rowUrl : null;
   const digits = (item.phone ?? '').replace(/[^\d+]/g, '');
   const facts: [string, string | null][] = [
     // 10.12.2026 (Bartosz 9.12 „ok”): miejsce bez godzin – zamiast pustego pola uczciwa informacja (bez „Open now / Closed”)

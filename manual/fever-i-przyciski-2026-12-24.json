@@ -1,0 +1,343 @@
+{
+ "note": "24.12.2026 (Bartosz „tak”): przyciski Tickets GetYourGuide, brakujące pozycje Fever ze zwykłymi linkami, linki do konkretnych koncertów, motolotnia = przycisk przy klubie (tam taniej: od AED 500), powrót koncertu YE (bilety znów w sprzedaży u Fever 23.12).",
+ "events": [
+  {
+   "title": "Candlelight: Tribute to Michael Jackson (2 January)",
+   "category": "music",
+   "start_date": "2027-01-02",
+   "start_time": "21:00",
+   "venue": "Al Majlis, Madinat Jumeirah Mina A'Salam",
+   "city": "Dubai",
+   "price_text": "From AED 150",
+   "price_min_aed": 150,
+   "description": "Live musicians play Michael Jackson's hits by candlelight in a 60-minute concert. Ages 8 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/821678",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "Candlelight: Tribute to Adele (20 February)",
+   "category": "music",
+   "start_date": "2027-02-20",
+   "start_time": "19:00",
+   "venue": "Al Majlis, Madinat Jumeirah Mina A'Salam",
+   "city": "Dubai",
+   "price_text": "From AED 150",
+   "price_min_aed": 150,
+   "description": "Adele's best-known songs, played by live musicians in a candlelit hall. The concert lasts about an hour. Ages 8 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/529486",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "Candlelight: Vivaldi's Four Seasons",
+   "category": "music",
+   "start_date": "2027-01-23",
+   "start_time": "19:00",
+   "venue": "Emirates Palace Mandarin Oriental",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 255",
+   "price_min_aed": 255,
+   "description": "Vivaldi's most famous concertos, played live by candlelight at Emirates Palace. The concert lasts 60 minutes. Ages 8 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/550177",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "Candlelight: Disney Love Songs",
+   "category": "music",
+   "start_date": "2027-01-29",
+   "start_time": "19:00",
+   "venue": "Emirates Palace Mandarin Oriental",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 245",
+   "price_min_aed": 245,
+   "description": "Romantic songs from Disney films, played live by candlelight at Emirates Palace. The concert lasts 60 minutes. Ages 5 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/867149",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "Candlelight: The Best of Hans Zimmer (29 January)",
+   "category": "music",
+   "start_date": "2027-01-29",
+   "start_time": "21:00",
+   "venue": "Emirates Palace Mandarin Oriental",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 245",
+   "price_min_aed": 245,
+   "description": "Hans Zimmer's film music, played live by candlelight at Emirates Palace in a concert of about an hour. Ages 8 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/191852",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "Candlelight: Coldplay vs. Imagine Dragons (27 March)",
+   "category": "music",
+   "start_date": "2027-03-27",
+   "start_time": "21:00",
+   "venue": "Emirates Palace Mandarin Oriental",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 245",
+   "price_min_aed": 245,
+   "description": "Coldplay and Imagine Dragons hits, arranged for live musicians and played by candlelight in a 60-minute concert. Ages 8 and over; under-16s must come with an adult.",
+   "official_url": "https://feverup.com/m/636039",
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "title": "The Jury Experience: The Deadly Boat Ride (Dubai)",
+   "category": "culture",
+   "start_date": "2027-02-06",
+   "start_time": "17:00",
+   "venue": "Dubai Knowledge Park Conference Centre",
+   "city": "Dubai",
+   "price_text": "From AED 150",
+   "price_min_aed": 150,
+   "description": "You are the jury in this courtroom show: hear the evidence, question the motives and vote on the verdict. Selected dates until 20 March, at 5 pm and 7 pm. Ages 12 and over; the case touches on domestic violence.",
+   "official_url": "https://feverup.com/m/652029",
+   "source_name": "Fever (official tickets)",
+   "end_date": "2027-03-20"
+  },
+  {
+   "title": "Dinner Tales: Seven Paintings",
+   "category": "food",
+   "start_date": "2026-12-26",
+   "start_time": "18:00",
+   "venue": "Sofitel Dubai Downtown",
+   "city": "Dubai",
+   "price_text": "From AED 335",
+   "price_min_aed": 335,
+   "description": "A two-hour dinner show with seven courses, each inspired by a different artist, from Michelangelo to Banksy. Sittings at 6 pm, 8 pm and 10 pm on selected dates until 30 December. Ages 4 and over.",
+   "official_url": "https://feverup.com/m/369071",
+   "source_name": "Fever (official tickets)",
+   "end_date": "2026-12-30"
+  }
+ ],
+ "places": [
+  {
+   "name": "Hyper Tag Laser Tag at Active Games",
+   "category": "active",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "price_text": "From AED 79",
+   "description": "Laser tag in short rounds of 20 to 40 minutes, so allow about an hour in total. Ages 5 and over; under-16s need an adult or a signed consent form. Free parking on site.",
+   "official_url": "https://feverup.com/m/498560",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "name": "Dubai Opera Architecture Tour",
+   "category": "museums",
+   "area": "Downtown Dubai",
+   "city": "Dubai",
+   "price_text": "AED 100 (adult); AED 85 (child 3-16)",
+   "description": "See the opera house beyond the stage on a 45-minute guided tour of its design and architecture. Tours usually start at 12 pm and 2 pm; pick a date when booking. Under-3s go free.",
+   "official_url": "https://feverup.com/m/133551",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Fever (official tickets)"
+  },
+  {
+   "name": "Parasailing near Burj Al Arab",
+   "category": "daytrips",
+   "area": "Umm Suqeim",
+   "city": "Dubai",
+   "hours_text": "About 1 hour",
+   "price_text": "From USD 57",
+   "description": "Take off from the boat and glide above the sea, alone or in a pair, with views of Burj Al Arab. Photos and videos are included. Two people flying together must weigh less than the operator's limit, so check before booking.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-burj-al-arab-parasailing-ice-cream-pics-and-videos-t420577/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "1607f729-cfd4-4c8f-ae41-d107a51e2faa",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-dubai-museum-of-te-future-admission-ticket-t411488/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "cf59e64c-f665-4f90-9885-2dfc466159a5",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/motiongate-dubai-ticket-at-dubai-parks-and-resorts-t118768/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "db85aa52-461a-4c13-bead-d5175c57979a",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-oliolir-children-museum-admission1-child-adult-free-t820874/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "95939f8f-a172-4094-8564-487af1df7291",
+   "set": {
+    "url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-ferrari-world-entry-ticket-with-free-shuttle-t962078/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3cc0ad93-6917-4d1f-83e7-08e67d3f2b27",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-dubai-garden-glow-entry-ticket-with-magic-park-option-t564157/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "20862435-1062-4212-9a05-d6b8760bce73",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/expo-city-terra-and-vision-combination-ticket-t1282112/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8a46d8f0-4864-49e1-a706-a21dc9c87b11",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-the-dubai-balloon-at-atlantis-t496965/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "5febcc62-4a00-4689-a738-e9c0148baced",
+   "set": {
+    "url": "https://www.getyourguide.com/ras-al-khaimah-l1404/ras-al-khaimah-scenic-microlight-adventure-over-desert-t932400/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "806bae58-0da8-45c8-b6bc-68e1ab847d91",
+   "set": {
+    "url": "https://www.getyourguide.com/abu-dhabi-l494/guided-kayak-tour-around-louvre-abu-dhabi-t518943/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1d9d15c2-2dc0-4b1e-8a47-37d8f0f0a412",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-desert-horse-riding-experience-at-jsr-equestrian-club-t1260306/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "bcaed5a7-6760-467f-9ecd-c62ee763c61c",
+   "set": {
+    "url": "https://www.getyourguide.com/dubai-l173/dubai-1hr-horse-riding-experience-at-m11-equestrian-club-t1356242/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4a86827f-b3c7-4a16-a203-6bf63adf88a0",
+   "set": {
+    "url": "https://www.getyourguide.com/ras-al-khaimah-l1404/ras-al-khaimah-house-of-pearls-tour-t397961/"
+   }
+  },
+  {
+   "table": "events",
+   "id": "628223ae-63fd-44f1-8c79-bb98d38b8179",
+   "set": {
+    "official_url": "https://feverup.com/m/504059"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c7b668c-54ac-4fc2-b3d3-d5de6b3ab605",
+   "set": {
+    "official_url": "https://feverup.com/m/503993"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2b29438e-8d4d-427d-ae48-5e9f77dc6392",
+   "set": {
+    "official_url": "https://feverup.com/m/373689"
+   }
+  },
+  {
+   "table": "events",
+   "id": "48d2c9c0-f305-43e7-9dd9-bb5654598880",
+   "set": {
+    "official_url": "https://feverup.com/m/770574"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fd01ef91-4dda-4a38-aa13-6378833719df",
+   "set": {
+    "official_url": "https://feverup.com/m/647499"
+   }
+  },
+  {
+   "table": "events",
+   "id": "435b2a06-8cb3-43a6-b7dd-3d75fef549ee",
+   "set": {
+    "official_url": "https://feverup.com/m/191852"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a936a7c2-313e-4474-b1ec-c3230b20f563",
+   "set": {
+    "official_url": "https://feverup.com/m/636039"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e2a18e3c-bd67-4fa8-80c1-59b6f241bf8e",
+   "set": {
+    "official_url": "https://feverup.com/m/741187"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c7772950-3765-42ac-b36c-ab8f13ac405f",
+   "set": {
+    "official_url": "https://feverup.com/m/691949"
+   }
+  },
+  {
+   "table": "events",
+   "id": "617c271b-cf07-43a2-94b5-f7d98be74285",
+   "set": {
+    "official_url": "https://feverup.com/m/418215"
+   }
+  },
+  {
+   "table": "events",
+   "id": "664243fa-c0e8-424f-83a6-c81c2a6d6666",
+   "set": {
+    "official_url": "https://feverup.com/m/501657"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8db7e998-c10b-457d-a428-618eff18b8a8",
+   "set": {
+    "official_url": "https://feverup.com/m/520852"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c72326a7-0d21-493e-8490-75f593fe5480",
+   "set": {
+    "official_url": "https://feverup.com/m/786155",
+    "price_text": "From AED 399",
+    "price_min_aed": 399,
+    "description": "A fitness race along Kite Beach: eight workout stations with an 800 m run between each. Race solo or in a pair, from first-timers to elite athletes. Ages 14 and over; race entry, a T-shirt and a finisher's patch are included."
+   }
+  },
+  {
+   "table": "events",
+   "id": "df86937a-776a-4acc-8f32-f1a9f9b8a653",
+   "set": {
+    "start_date": "2027-01-09",
+    "end_date": "2027-04-30",
+    "official_url": "https://feverup.com/m/804457",
+    "price_text": "AED 99"
+   }
+  }
+ ],
+ "hide_place_ids": [
+  "48615c6e-22bf-402d-9b7d-81e67c0bbea5"
+ ]
+}

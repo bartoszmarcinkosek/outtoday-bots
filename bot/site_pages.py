@@ -83,6 +83,17 @@ def aff(url):
     return f"https://platinumlist.net/aff/?ref={AFF_REF}&link=" + (quote(url, safe="") if re.search(r"[?&#]", url) else url)
 
 
+TIX = re.compile(r"https://(?:(?:[a-z-]+\.)?platinumlist\.net|(?:www\.)?getyourguide\.com|(?:www\.)?viator\.com)/", re.I)
+
+
+def tix_btn(x, off):
+    """24.12.2026: drugi przycisk „Tickets” jak w apce – gdy pole url to bilet partnera, a główny link to strona oficjalna."""
+    t = x.get("url") or ""
+    if t == off or not off.startswith("http") or not TIX.match(t) or re.search("platinumlist|feverup|eventbrite|sevenrooms|getyourguide|viator", off, re.I):
+        return ""
+    return f' <a class="btn ghost" href="{html.escape(aff(t), quote=True)}" target="_blank" rel="{rel_of(t)}">Tickets</a>'
+
+
 def rel_of(url):
     return "sponsored noopener" if aff(url) != url else "noopener"
 
@@ -278,7 +289,7 @@ def get(table: str, cols: str, extra: str = "") -> list:
 
 ev = get("events", "id,title,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,description,official_url,url",
          f"&or=(end_date.gte.{today},and(end_date.is.null,start_date.gte.{today}))")
-pl = get("places", "id,name,category,area,city,hours_text,price_text,is_free,description,official_url")
+pl = get("places", "id,name,category,area,city,hours_text,price_text,is_free,description,official_url,url")
 dl = get("deals", "id,title,deal_type,venue,area,city,price_text,details,start_time,end_time,official_url,days_of_week")
 
 LABEL = {"music": "Music & Shows", "culture": "Culture & Art", "sport": "Sport & Fitness", "food": "Food & Drinks", "festivals": "Festivals",
@@ -418,7 +429,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
                 .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(theme(cat)["label"] if cat else "OutToday"))  # 5.12: te same nazwy kategorii co w apce
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
                 .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
-                .replace("{{OFFICIAL}}", f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">Official page &amp; tickets</a>' if off.startswith("http") else ""))
+                .replace("{{OFFICIAL}}", (f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">Official page &amp; tickets</a>' if off.startswith("http") else "") + tix_btn(x, off)))
         # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
         url_ = f"{SITE}/e/{kind}-{x['id']}.html"
         img_url = f"{SITE}/img/{img}" if img else f"{SITE}/img/og-default.jpg"
