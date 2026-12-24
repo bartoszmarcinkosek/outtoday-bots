@@ -505,3 +505,6 @@
 2026-12-23 | event | bd9dbf55-c1b3-4fed-9e94-b56460b3291b | 11th Hatta Honey Festival and Fourth Hatta Agricultural Festival | got daytrips-61 | AI: Shows a desert safari trip, not a honey or agricultural festival.
 2026-12-23 | event | c03423e1-b517-40bf-b167-fa65d3a6d9b1 | Hong Kong SAR 30th Anniversary Dragon Boat Challenge 2027 | got sport-1 | AI: Football stadium shown for a dragon boat race event, not water sport.
 2026-12-23 | deal | 12feaa93-12f4-4ddf-9dae-eb55c9555307 | Hot Air Balloon Winter Group Offer for UAE Residents | got day_pass-52 | AI: Shows a pool day pass, not a hot air balloon flight.
+2026-12-24 | event | 23833923-f949-4465-8ac0-011b38fd7bb8 | Moonrise at Marsana | got nature-1 | AI: Desert dunes at sunset, but the event is a night beach experience at Marsana West Beach.
+2026-12-24 | event | 993e086f-4690-429e-8479-4556b1027ee1 | One Pulse | got sport-4 | AI: A boxing match at night doesn't match a morning multi-station fitness challenge.
+2026-12-24 | deal | a9d79f4b-155a-47f9-8bd4-ad0eb8623a98 | Mussel Thursday | got lunch-6 | AI: Sea view suggests a coastal venue, but this is an inland Downtown Dubai hotel; no mussels or fries shown.

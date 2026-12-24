@@ -435,4 +435,7 @@ export const PHOTO_OFF = new Set<string>([
   'bd9dbf55-c1b3-4fed-9e94-b56460b3291b', // 11th Hatta Honey Festival and Fourth Hatta Agricultural Festival – AI 2026-12-23: Shows a desert safari trip, not a honey or agricultural festival. (było daytrips-61)
   'c03423e1-b517-40bf-b167-fa65d3a6d9b1', // Hong Kong SAR 30th Anniversary Dragon Boat Challenge 2027 – AI 2026-12-23: Football stadium shown for a dragon boat race event, not water sport. (było sport-1)
   '12feaa93-12f4-4ddf-9dae-eb55c9555307', // Hot Air Balloon Winter Group Offer for UAE Residents – AI 2026-12-23: Shows a pool day pass, not a hot air balloon flight. (było day_pass-52)
+  '23833923-f949-4465-8ac0-011b38fd7bb8', // Moonrise at Marsana – AI 2026-12-24: Desert dunes at sunset, but the event is a night beach experience at Marsana West Beach. (było nature-1)
+  '993e086f-4690-429e-8479-4556b1027ee1', // One Pulse – AI 2026-12-24: A boxing match at night doesn't match a morning multi-station fitness challenge. (było sport-4)
+  'a9d79f4b-155a-47f9-8bd4-ad0eb8623a98', // Mussel Thursday – AI 2026-12-24: Sea view suggests a coastal venue, but this is an inland Downtown Dubai hotel; no mussels or fries shown. (było lunch-6)
 ]);
