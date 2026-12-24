@@ -1829,6 +1829,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['f49721b3-9d13-4497-a3ef-93d9cdfa644e', ['desert-80']],  // RAK safari (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['68b0d272-311d-47d0-b11b-2adfc76c5270', ['lm_p_wadi_wurayah_national_park-2']],  // Wadi Hike Hajar (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['1b7241ef-7c29-41ae-a847-fdaf96fb6892', ['lm_p_al_bidya_mosque-1']],  // East Coast (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['c1e0e705-197b-4972-9fc1-afc12732763c', ['lm_p_al_ain_camel_market-1']],  // Al Ain (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['b0217c66-5a20-41c8-a8d6-b77e4eed5a6b', ['lm_grand_mosque-15']],  // Guided Walk (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['07f704c3-da4e-4715-b3e9-95a0d9887ce0', ['desert-1']],  // AD safari (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['be1b29f5-6257-4557-9541-d662d7213844', ['lm_grand_mosque-30']],  // Mosque+Palace+Etihad (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['7c124fa2-d923-4b95-9f22-b9654b7d1994', ['falcon-1']],  // Falcon (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['48c1bc95-95d7-4cce-9201-d839872a2e2f', ['carshow-80']],  // Cars (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['61142719-cf54-4d70-a7eb-decbd6e8d14d', ['lm_corniche-13']],  // Corniche Abu Dhabi 60-Minute Sightseeing Boat Tour (wycieczki partnerskie 24.12, obejrzane)
   ['4a628b63-62cb-40cf-a129-e10e31af0086', ['lm_grand_mosque-14']],  // Epic Abu Dhabi Day Tour from Dubai with Lunch (wycieczki partnerskie 24.12, obejrzane)
   ['f41c94af-4c73-47ed-b435-ccf21aa6633d', ['dressage-1']],  // The ADREA Tour – Abu Dhabi Royal Equestrian Arts (wycieczki partnerskie 24.12, obejrzane)
