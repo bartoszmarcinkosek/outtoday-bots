@@ -1,0 +1,22 @@
+{
+ "note": "24.12.2026: poprawki po otwarciu stron biletów",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "2808b5b1-5b6d-4319-aba7-06d6848336ed",
+   "expect": "Rose Royale Dinner Cruise at Yas Bay",
+   "set": {
+    "hours_text": "2.5 hours"
+   }
+  },
+  {
+   "table": "places",
+   "id": "de4d31bf-3e5b-4982-8adc-02aa072b2098",
+   "expect": "Dubai Canal Sunset Abra Tour",
+   "set": {
+    "area": "Dubai Festival City",
+    "description": "A traditional wooden abra leaves from Dubai Festival City Mall at sunset and passes a bird sanctuary and old dhow yards, with Burj Khalifa on the skyline. Recorded commentary and refreshments are included; hotel transfers are not."
+   }
+  }
+ ]
+}
