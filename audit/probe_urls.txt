@@ -1,2 +1,2 @@
-Ajman | fairmont-ajman-offers | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers.html
-Ajman | fairmont-ajman-ladies | https://www.fairmont.com/en/hotels/ajman/fairmont-ajman/offers/ladies-pool-day.html
+Ajman | fairmont-ajman-ladies2 | https://www.fairmont.com/ajman/offers/ladies-pool-day
+Ajman | fairmont-ajman-ladies-ar | https://www.fairmont.com/ar/hotels/ajman/fairmont-ajman/offers/ladies-pool-day.html
