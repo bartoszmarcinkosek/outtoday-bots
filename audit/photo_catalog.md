@@ -1092,3 +1092,8 @@ bathhouse-40 | GPT 24.12: pusta drewniana bania z piecem, para
 moon_kayak-40 | GPT 24.12: trzy kajaki nocą przy pełni księżyca
 pony-40 | GPT 24.12: osiodłany kucyk w krytej ujeżdżalni
 sunken_city-40 | GPT 24.12: dwóch nurków w basenie z zatopionym miastem (Deep Dive Dubai)
+helicopter-40 | GPT 24.12: biały helikopter nad turkusową wodą i wyspami
+party_bus-40 | GPT 24.12: wnętrze busa imprezowego nocą, fioletowe neony, goście tyłem
+ebike-40 | GPT 24.12: trzech rowerzystów na promenadzie nad morzem, palmy, tyłem
+sailboat-40 | GPT 24.12: biały jacht żaglowy na spokojnym morzu
+street_snacks-40 | GPT 24.12: manakisz, falafel i herbata karak na ladzie małej piekarni
