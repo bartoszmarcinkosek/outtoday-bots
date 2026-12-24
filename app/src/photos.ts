@@ -1829,6 +1829,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['4264a565-c948-45d5-8b2c-7fee7b201b18', ['lasertag-40']],  // Hyper Tag
+  ['160e7330-3997-49b5-bd15-cb75852d30a2', ['lm_dubai_opera-30']],  // Dubai Opera Architecture Tour
+  ['2d04a7f3-46e0-482e-a557-bc2239354e58', ['parasailing-40']],  // Parasailing near Burj Al Arab
   ['995c42df-991e-426a-82f2-be0ca4cd55fd', ['parasailing-40']],  // Parasailing at Al Marjan Island
   ['26355819-5974-4c1e-b6ce-9f134a2aa348', ['beach_kayak-41']],  // Kayaking off Al Marjan Island
   ['d47da63c-d3ad-4836-bd83-360006969b9d', ['jetski-1']],  // Jet Ski Ride in Al Jazirah Al Hamra
