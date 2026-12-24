@@ -1829,6 +1829,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['7736e711-164f-4ea3-ac6c-ebb1028c3504', ['park_workout-1']],  // Free Wellness Sessions at The Ripe Market – Academy Park – zajęcia grupowe na trawie w parku, a dostawał ring bokserski (kontrola 25.12)
   ['64efc20a-bd00-42c2-acd4-d9de39c7f472', ['happy_hour-8']],  // Cheese & Grape Night (Hotel Indigo) – deska serów i wino, a dostawał taras z koktajlami (tester B 25.12)
   ['37ea13b8-f44a-4fe8-88a5-2582216d1446', ['food-51']],  // The Burger Social (Open Sesame) – burger z dodatkiem, a dostawał piwo i skrzydełka (tester B 25.12)
   ['a4fe42c6-9c11-4cdc-9c99-25a4d4d77e3a', ['food-51']],  // Soul Food Deal (Atlon Bar & Bistro) – danie i napoje w bistro, a dostawał plażowy lounge z ogniskiem (tester B 25.12)
@@ -1841,7 +1842,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['d1529d07-12c3-46c0-9bb3-87753244ea47', ['lm_p_etihad_towers-2']],  // Abu Dhabi Layover City Tour
   ['29f14aa0-b495-41ad-82ee-bad607833c1e', ['lm_grand_mosque-14']],  // Grand Mosque, Etihad Towers and Guggenheim Tour from Dubai
   ['6c66f483-d998-42ac-8671-e81916e96422', ['food_tour-40']],  // Private Old Dubai Food Tour with 12 Tastings
-  ['a55b766e-dae7-46b5-b6bd-b871be993933', ['lm_burj_khalifa-1']],  // Dubai Layover Tour with Burj Khalifa Ticket
+  ['a55b766e-dae7-46b5-b6bd-b871be993933', ['lm_burj_khalifa-33']],  // (25.12: -1 nie ma w paczce → ikonka; -33 obejrzane)  // Dubai Layover Tour with Burj Khalifa Ticket
   ['6fb61d3d-f398-4b16-aa17-c0ad36b3276a', ['flower_boat-40']],  // Private Flower Boat Cruise in Dubai Marina
   ['3af164f2-7143-4b3e-83ae-3a7abdef4c88', ['bbq_boat-40']],  // Self-Drive BBQ Boat in Dubai Creek Harbour
   ['07163c56-39ed-48e7-9d29-44899ec67b14', ['lm_p_hatta-2']],  // Private Hatta Mountain Tour from Dubai
@@ -1863,14 +1864,14 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['e454e6b3-3011-4f8e-b732-beb2f0fbd86b', ['horseriding-50']],  // Horse Ride and Stable Visit at Al Marmoom Oasis
   ['b0aadcb3-f830-435c-95d6-db85b1c67d3f', ['jetcar-40']],  // Jet Car Ride near Burj Al Arab
   ['5852fe77-e48b-47b1-942f-25e8492b2593', ['selfdrive_boat-40']],  // Self-Drive Boat in Dubai Creek Harbour
-  ['3cbfc10c-755d-4a1f-b89c-892e5ca9e75c', ['lm_grand_mosque-1']],  // Grand Mosque Half-Day Tour from Dubai
+  ['3cbfc10c-755d-4a1f-b89c-892e5ca9e75c', ['lm_grand_mosque-31']],  // (25.12: -1 nie ma w paczce → ikonka; -31 obejrzane)  // Grand Mosque Half-Day Tour from Dubai
   ['5a308116-1404-406f-a7eb-71951777b4f0', ['desert-51']],  // Morning Desert Safari from Abu Dhabi
   ['4c278313-e48f-499e-8c9c-644d0c8db490', ['desert-35']],  // Overnight Desert Camp from Abu Dhabi
   ['3a48ae15-8b86-4363-add4-a1222777ddff', ['camel-80']],  // Morning Desert Safari in Ras Al Khaimah
   ['f2487856-490e-4ef9-ae8a-7db01716489d', ['lm_p_al_qawasim_corniche-2']],  // Private Deep-Sea Fishing Trip in Ras Al Khaimah
   ['38f8a313-1bd4-4c9b-a3ae-db34cbac1243', ['lm_p_wadi_shawka-2']],  // Private Desert Drive and Wadi Shawka Pools from Dubai
   ['974e4dc0-a9d2-4890-9b45-258fd7743779', ['lm_p_ajman_museum-2']],  // Northern Emirates Private Day Tour from Dubai
-  ['4b36ceca-9006-4d9b-b36e-95a0c5315b6f', ['lm_louvre-1']],  // Grand Mosque and Louvre Abu Dhabi Tour
+  ['4b36ceca-9006-4d9b-b36e-95a0c5315b6f', ['lm_grand_mosque-15']],  // (25.12: lm_louvre-1 nie ma w paczce → ikonka; meczet -15 obejrzany)  // Grand Mosque and Louvre Abu Dhabi Tour
   ['92d9e250-6372-4e27-8d6d-6adf9303d977', ['lm_p_etihad_towers-21']],  // Abu Dhabi City Coach Tour with the Grand Mosque
   ['ddee5be2-2f19-4297-929a-189f666cf23f', ['lm_p_etihad_towers-1']],  // Abu Dhabi Island-Hopping Cruise
   ['9954c536-b30d-4412-8ada-3e54bc4beb95', ['jetski-1']],  // Jet Ski Ride at Radisson Blu Abu Dhabi
