@@ -1,0 +1,21 @@
+{
+ "note": "24.12.2026: pinezka Al Majlis, Mina A'Salam z istniej\u0105cej karty tego samego miejsca",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2892e654-e375-4676-84a1-06b370b9d477",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  },
+  {
+   "table": "events",
+   "id": "c2343947-c984-42cd-97a1-2a6729661c73",
+   "set": {
+    "lat": 25.135527,
+    "lng": 55.187142
+   }
+  }
+ ]
+}
