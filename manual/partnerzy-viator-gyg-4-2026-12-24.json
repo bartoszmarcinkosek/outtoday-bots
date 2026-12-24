@@ -1,0 +1,171 @@
+{
+ "note": "24.12.2026: wycieczki partia 4 (GetYourGuide/Viator); Opera i Rhino Rides przez GetYourGuide (prowizja, ta sama lub niższa cena); dubel wielbłądów Al Khayma ukryty.",
+ "places": [
+  {
+   "name": "Electric Catamaran Ride by Louvre Abu Dhabi",
+   "category": "daytrips",
+   "area": "Saadiyat Island",
+   "city": "Abu Dhabi",
+   "hours_text": "15 to 30 minutes",
+   "price_text": "From USD 57 per boat (up to 2 people)",
+   "description": "Steer a small shaded electric catamaran across the calm water beside the museum's famous dome. No boating experience is needed; you get a short briefing and safety equipment first. Children must come with an adult.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-luxury-electric-catamaran-ride-at-louvre-t1132950/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – NAMI Marine"
+  },
+  {
+   "name": "Grand Mosque Photo Tour with a Photographer",
+   "category": "daytrips",
+   "area": "Sheikh Zayed Grand Mosque",
+   "city": "Abu Dhabi",
+   "hours_text": "1 to 1.5 hours",
+   "price_text": "From USD 68",
+   "description": "A photographer walks you to the best spots at the mosque and sends all the edited photos the next day. Hotel transfers are included. Women need long, loose clothing and a headscarf. No visits during Islamic festivals.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/sheikh-zayed-grand-mosque-tour-with-photographer-t564983/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – YesTours"
+  },
+  {
+   "name": "Sunset Horse Ride with Emirati Dinner",
+   "category": "daytrips",
+   "area": "Al Wathba",
+   "city": "Abu Dhabi",
+   "hours_text": "3 hours",
+   "price_text": "From USD 109",
+   "description": "Ride out from Ebdaa Stud at sunset with a guide, look around the stables, then sit down to a traditional Emirati dinner. Groups have up to eight people. The weight limit for riders is 120 kg.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-sunset-horse-ride-emirati-traditional-dinner-t1551412/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Ebdaa Stable"
+  },
+  {
+   "name": "Abu Dhabi Layover City Tour",
+   "category": "daytrips",
+   "area": "Airport, port or hotel pick-up",
+   "city": "Abu Dhabi",
+   "hours_text": "3 to 8 hours",
+   "price_text": "From USD 79",
+   "description": "A private tour for a few free hours between flights, or any day. See the Grand Mosque, the Corniche, Emirates Palace from outside and the dates market, and adjust the plan with your guide. Airport pick-up is available.",
+   "official_url": "https://www.viator.com/tours/Abu-Dhabi/Abu-Dhabi-Private-City-Sightseeing-Tour/d4474-415902P44",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Trip Habibi Tourism"
+  },
+  {
+   "name": "Grand Mosque, Etihad Towers and Guggenheim Tour from Dubai",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Abu Dhabi",
+   "hours_text": "9 hours",
+   "price_text": "From USD 80",
+   "description": "Spend two hours at the Grand Mosque with a guide and two hours at Guggenheim Abu Dhabi, with the Etihad Towers viewpoint in between. Both entry tickets and hotel transfers from Dubai are included. Lunch is extra.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/sheikh-zayed-mosque-etihad-towers-guggenheim-museum-visit-t1567249/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – OceanAir Travels"
+  },
+  {
+   "name": "Private Old Dubai Food Tour with 12 Tastings",
+   "category": "daytrips",
+   "area": "Deira",
+   "city": "Dubai",
+   "hours_text": "3 hours",
+   "price_text": "From USD 107",
+   "description": "Eat your way through the lanes of Deira with a local guide, stopping for 12 food and drink tastings. It is a private tour that starts at Al Ras metro station. Not suitable for people with limited mobility.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/10-testing-local-food-tour-in-old-dubai-t525779/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Travel with Malik"
+  },
+  {
+   "name": "Dubai Layover Tour with Burj Khalifa Ticket",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Dubai",
+   "hours_text": "4, 8 or 12 hours",
+   "price_text": "From USD 87",
+   "description": "See old and modern Dubai in the time you have, from Al Fahidi and an abra ride to Burj Al Arab and the Palm. A guide, transfers and a Burj Khalifa ticket are included; the stops depend on the length you choose.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-layover-tour-with-durations-4-8-or-12-hrs-t683288/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Arabian City Tourism"
+  },
+  {
+   "name": "Private Flower Boat Cruise in Dubai Marina",
+   "category": "daytrips",
+   "area": "Dubai Harbour",
+   "city": "Dubai",
+   "hours_text": "1 to 2 hours",
+   "price_text": "From USD 109 per boat (up to 8 people)",
+   "description": "A private cruise for up to eight people on a boat decorated with flowers, popular for birthdays and photos. The crew, water, juices and a speaker for your music are included. There is no toilet on board.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-marina-private-cruise-with-flower-boat-mont-fleuri-t596207/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Mont Fleuri"
+  },
+  {
+   "name": "Self-Drive BBQ Boat in Dubai Creek Harbour",
+   "category": "daytrips",
+   "area": "Dubai Creek Harbour",
+   "city": "Dubai",
+   "hours_text": "1.5 hours",
+   "price_text": "From USD 160 per boat (up to 3 people)",
+   "description": "Grill your own lunch or dinner on a round boat that you steer yourself, with no licence needed. A barbecue menu, soft drinks, life jackets and a safety briefing are included. Arrive 15 minutes early.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-bbq-donut-boat-ride-on-dubai-creek-t1156363/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – BBQ-Dubai"
+  },
+  {
+   "name": "Private Hatta Mountain Tour from Dubai",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai and Sharjah",
+   "city": "Dubai",
+   "hours_text": "About 8 hours",
+   "price_text": "From USD 204 per group (up to 6)",
+   "description": "A private trip to the mountains for up to six people, with stops at Hatta Dam and the Heritage Village and time for photos. Transfers from Dubai or Sharjah are included. Lunch and kayaking cost extra.",
+   "official_url": "https://www.getyourguide.com/hatta-l2455/from-dubai-private-hatta-mountain-tour-w-heritage-village-t930234/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Dua Al Sahra"
+  },
+  {
+   "name": "Wakesurfing or Wakeboarding in Dubai Marina",
+   "category": "daytrips",
+   "area": "Dubai Marina",
+   "city": "Dubai",
+   "hours_text": "1 to 2 hours",
+   "price_text": "From USD 165 per boat (up to 5 people)",
+   "description": "Take turns behind a private boat with an instructor who adapts the lesson to your level. Beginners are welcome. Early morning is usually best, because the water is calmer.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-30-minute-wakeboard-experience-in-dubai-marina-t306173/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Xtreme Yachts"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "160e7330-3997-49b5-bd15-cb75852d30a2",
+   "set": {
+    "official_url": "https://www.getyourguide.com/dubai-l173/dubai-opera-grand-walking-tour-t458481/",
+    "price_text": "From USD 27",
+    "description": "See the opera house beyond the stage on a one-hour guided tour of its design and architecture. There is some walking and a few stairs. Under-16s must come with an adult."
+   }
+  },
+  {
+   "table": "places",
+   "id": "fe11226b-49c3-4fa9-b352-f8d682076e22",
+   "set": {
+    "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-yas-island-self-driving-guided-speedboat-tour-t404602/",
+    "price_text": "From USD 135 per boat (up to 2 people)",
+    "description": "Drive a small speedboat yourself behind a guide around Yas Island, starting from Al Bandar Marina. The tour lasts 1.5 hours and no experience is needed. Drivers must be 18 or older; not suitable for children under 3 or during pregnancy."
+   }
+  }
+ ],
+ "hide_place_ids": [
+  "2c8841e2-5d75-4ba0-82f5-da9ead473fcb"
+ ]
+}
