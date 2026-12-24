@@ -272,3 +272,17 @@ quad_bike-2 | 4oLgMhbnUOA | center
 chess_hall-1 | besxHef_Bi4 | center
 gym_circuit-1 | CTDKI038S9Q | center
 mussels-1 | GHD_ec2-L1w | center
+# 24.12.2026 – wycieczki i atrakcje z programów partnerskich (obejrzane)
+stars_desert-1 | KCEwOduK8ck | center
+desert_tent-1 | jrOZB5ZVV44 | center
+sandboard-1 | iNisY2rsBxM | center
+dome_tent-1 | kkPZmtuZiR0 | center
+shark-1 | 2ReCTE531ZQ | center
+sealion-1 | o-4tTwkP0jo | center
+supercar-1 | tvZSWcr4XQw | center
+scuba-1 | iBp-lc8NzIQ | center
+efoil-1 | mrpqUYLJ_38 | center
+clear_kayak-1 | DuPLiOh8nh0 | center
+kayak_sea-1 | EPr4Lbco5Qc | center
+tow_boat-1 | jGWUg4LrLx4 | center
+buggy-1 | y-nYxNiU10Q | center
