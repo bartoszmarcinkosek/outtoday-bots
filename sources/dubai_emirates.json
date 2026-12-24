@@ -414,7 +414,9 @@
    "urls": [
     "https://www.meetup.com/UAE-Weekend-Lovers/events/"
    ],
-   "trusted": false
+   "trusted": false,
+   "note": "25.12.2026 (kontrola jakości): WYŁĄCZONE – strona grupy podaje botowi minione wycieczki z 2026 r., a bot dopisywał im rok 2027 (10 z 10 kart: 4 weszły do apki, 6 czekało). Włączyć dopiero, gdy bot będzie brał tylko zakładkę nadchodzących wydarzeń.",
+   "disabled": true
   },
   {
    "id": "meetup_bookclubs_dxb",

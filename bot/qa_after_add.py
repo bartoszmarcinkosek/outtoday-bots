@@ -252,7 +252,8 @@ _out = out
 
 
 # 15.12.2026: powody, przy których karta na pewno nie wejdzie – nowa karta (bramka) od razu odrzucona zamiast czekać w kolejce.
-SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|minęło|już minął", re.I)
+SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|to samo co stała oferta|minęło|już minął", re.I)
+MEETUP_OLD_ID = 315000000  # 25.12.2026: numery wydarzeń Meetup sprzed ok. połowy 2026 r. (patrz reguła „stary numer wydarzenia Meetup”)
 autorej = set()
 
 
@@ -357,6 +358,18 @@ def _twords(t, v):
     return {w for w in re.findall(r"[a-z]{5,}", (t or "").lower()) if w not in _GENERIC and w not in vw}
 
 
+def _price1(t):
+    """Pierwsza liczba ceny (≥ 50), np. „AED 350 per person” → 350; brak ceny / Free → None. Do porównania dwóch kart tego samego lokalu."""
+    m = re.search(r"\d[\d,]*", (t or "").replace("\u00a0", " "))
+    n = int(m.group(0).replace(",", "")) if m else 0
+    return n if n >= 50 else None
+
+
+def _first_word(t):
+    w = re.findall(r"[a-z]{4,}", (t or "").lower()[:40])
+    return w[0] if w and (t or "").lower().lstrip().startswith(w[0]) and w[0] not in _GENERIC and w[0] not in ("live", "the", "with", "from", "candlelight", "dubai", "abu") else None
+
+
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
 SESSION_RE = re.compile(r"\s*(\(\s*\d{1,2}(\s*[–-]\s*\d{1,2})?\s*[a-z]{3,9}\.?\s*\)|\(\s*[a-z]{3,9}\s+\d{1,2}(\s*[–-]\s*\d{1,2})?\s*\)|\b\d{1,2}/\d{1,2}(/\d{2,4})?|[–-]\s*\d{1,2}\s+[a-z]{3,9}|\(?\b(day|show|session|part)\s*\d\)?|\s[–-]\s?\d{1,2}|(?<=[a-z])[–-]\s\d{1,2})\s*$", re.I)
 for e in {x["id"]: x for x in events}.values():
@@ -378,7 +391,7 @@ for e in {x["id"]: x for x in events}.values():
     if e.get("city") not in CITIES:
         out("FAIL", "event", e["id"], e["title"], f"miasto spoza listy: {e.get('city')}")
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
-    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,official_url", "status": "eq.approved", "city": f"eq.{e['city']}",
+    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,official_url,price_text", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
     # 24.12.2026 11:07 (część I): dwie karty tego samego wydarzenia z JEDNEJ partii bramki nie były ze sobą porównywane (obie czekały,
     # a porównanie brało tylko zatwierdzone) – „MoBlack at Nammos Dubai” i „Afro House Afternoon with MoBlack” (2.01, dwa posty tego
@@ -420,6 +433,27 @@ for e in {x["id"]: x for x in events}.values():
             _ov = (min(ed, _oe) - max(sd, _os)).days + 1
             if _ov * 2 >= max((ed - sd).days, (_oe - _os).days) + 1:
                 out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, podobny tytuł, nachodzące daty): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o['end_date']}")
+        # 25.12.2026 03:07 (część I): duplikaty o innym tytule z dwóch postów TEGO SAMEGO lokalu wracały 5. dzień (6 par w nocy):
+        # „Festive Dining at Marcella” / „4-Course Spanish Christmas Menu at Marcella” i „Festive Set Menu at Mika” / „Christmas Festive
+        # Menu at Mika” (24–25.12, AED 350), „Raclette Lunch at BDP Chalet” / „Dimanche au Port” (27.12, AED 295). Tytuły bez wspólnego
+        # nietypowego słowa, ale: to samo miejsce, te same dni (start i koniec) i ta sama cena (pierwsza liczba ≥ 50) = karta czeka.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and _same_venue(o.get("venue"), e.get("venue"))
+              and (o.get("end_date") or o["start_date"]) == ed.isoformat() and _price1(o.get("price_text")) and _price1(o.get("price_text")) == _price1(e.get("price_text"))
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dni i cena): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # „Kino Band” (strona areny) i „KINO Live in Concert” (Instagram areny), 6.01: wspólne słowo ma 4 litery, więc reguła słów 5-literowych
+        # go nie widziała. To samo miejsce, ten sam jeden dzień i to samo PIERWSZE słowo tytułu (4+ litery, nieogólne) = karta czeka.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and ed == sd and (o.get("end_date") or o["start_date"]) == o["start_date"]
+              and _same_venue(o.get("venue"), e.get("venue")) and _first_word(o["title"]) and _first_word(o["title"]) == _first_word(e["title"])
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i pierwsze słowo tytułu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # „Little Entrepreneur Market” w Deerfields Mall 18–27.12 i drugi raz 25–27.12 (drugi post konta): identyczny tytuł i miejsce,
+        # nachodzące daty, a wspólne dni to mniej niż połowa dłuższego terminu, więc reguła wyżej przepuszczała.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] != e["start_date"] and _nt(o["title"]) == _nt(e["title"]) and len(_nt(e["title"])) >= 10
+              and _same_venue(o.get("venue"), e.get("venue")) and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam tytuł i miejsce, nachodzące daty): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o.get('end_date')}")
     # ten sam wydarzenie dwa razy z różnymi datami: ta sama strona biletów + podobny tytuł (Lamhayab ft. Yassar Lemghari:
     # 25.12 i 9.01 – strona Platinumlist podaje tylko 25.12; tester 27.11.2026). Druga data pochodzi z błędnego odczytu.
     # 22.12.2026 03:07 (część I): Fever – „Candlelight: Tribute to Michael Jackson” i „…Adele” weszły drugi raz z datą 2.02 (strona:
@@ -662,6 +696,24 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\b(super |mega |big |flash |mid[- ]season |year[- ]end |summer |winter |clearance )?sales?\b|\d+\s?% off|\bdiscounts?\b|\bshopping festival offers?\b", e["title"], re.I) \
             and not re.search(r"book (sale|fair)|garage sale|car boot|yard sale|charity", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "promocja/wyprzedaż, nie wydarzenie")
+    # 25.12.2026 03:07 (część I): losowanie nagród w centrum handlowym („Winter Bonanza Prize Draw”) to promocja zakupowa, nie wyjście
+    if re.search(r"\b(prize|lucky|raffle) draw\b", e["title"], re.I) and not re.search(r"charity|festival|gala", e["title"], re.I):
+        out("FAIL", "event", e["id"], e["title"], "promocja/wyprzedaż, nie wydarzenie (losowanie nagród za zakupy)")
+    # 25.12.2026 03:07 (część I): źródło „UAE Weekend Lovers (Meetup)” podało MINIONE wycieczki z 2026 r. (lista grupy pokazuje też stare),
+    # a bot dopisał im rok 2027 – 4 weszły do apki, 6 czekało. Numery wydarzeń Meetup rosną z czasem: w grudniu 2026 nowe mają 316–318 mln,
+    # tamte 312–314 mln. Stary numer + data za ponad 14 dni = karta czeka na sprawdzenie roku (cykliczne mają numer literowy – nie dotyczy).
+    _mu = re.search(r"meetup\.com/[^/]+/events/(\d{9})\b", e.get("official_url") or "")
+    if _mu and int(_mu.group(1)) < MEETUP_OLD_ID and (sd - today).days > 14 and (SINCE or e["id"] in GATE_IDS):
+        out("FAIL", "event", e["id"], e["title"], f"stary numer wydarzenia Meetup ({_mu.group(1)}) przy dacie {e['start_date']} – to może być minione wydarzenie z dopisanym rokiem; sprawdź datę na stronie")
+    # 25.12.2026 03:07 (część I): cotygodniowy brunch zapisany już jako OFERTA wrócił z Platinumlist jako wydarzenie na 2 miesiące
+    # („Nautiluna Seafood Night Brunch in Marriott Marquis Dubai Creek”, drugi raz po zdjęciu) – apka pokazywała go codziennie.
+    if (ed - sd).days >= 14 and (SINCE or e["id"] in GATE_IDS):
+        for o in _city("deals", "id,title,venue", e["city"]):
+            _dt = _nt(o.get("title"))
+            if len(_dt) >= 14 and _nt(e["title"]).startswith(_dt) and _same_venue(o.get("venue"), e.get("venue")) or \
+                    (len(_dt) >= 14 and _nt(e["title"]).startswith(_dt) and _vnorm(e.get("venue")) and _vnorm(e.get("venue")) in _vnorm(o.get("venue"))):
+                out("FAIL", "event", e["id"], e["title"], f"to samo co stała oferta: {o['id']} '{(o.get('title') or '')[:50]}' – cotygodniowa oferta jest już w ofertach")
+                break
     # długie wydarzenie, które jest stałym miejscem z apki (La Perle jako miejsce i jako „wydarzenie do 31.12”, zgłoszenie 26.11.2026)
     if (ed - sd).days >= 14:
         for o in _city("places", "id,name", e["city"]):
@@ -679,6 +731,9 @@ for d in {x["id"]: x for x in deals}.values():
         out("FAIL", "deal", d["id"], d["title"], "oferta bez ceny i bez godziny")
     if d.get("city") not in CITIES:
         out("FAIL", "deal", d["id"], d["title"], f"miasto spoza listy: {d.get('city')}")
+    # 25.12.2026 03:07 (część I): „Urban Staycation” (Anantara Downtown) – pakiet noclegowy jako oferta; pobyt w hotelu to nie wyjście z domu
+    if re.search(r"\bstaycations?\b|\bstay package\b|\bovernight stay\b", d["title"], re.I) and (SINCE or d["id"] in GATE_IDS):
+        out("FAIL", "deal", d["id"], d["title"], "pakiet pobytu w hotelu (staycation) – nie oferta na wyjście (odrzuć)")
     # brak miejsca albo urwana nazwa („Dubai Marina)”): karta nie mówi, gdzie to jest (tester A 28.11 – Cargo, Crafty Fox, Nuri)
     _v = (d.get("venue") or "").strip()
     if not _v or _v.count("(") != _v.count(")"):
