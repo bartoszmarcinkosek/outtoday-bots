@@ -447,4 +447,5 @@ export const PHOTO_OFF = new Set<string>([
   '4b36ceca-9006-4d9b-b36e-95a0c5315b6f', // Grand Mosque and Louvre Abu Dhabi Tour – AI 2026-12-24: Shows a rural mountain landscape, not the Grand Mosque or Louvre Abu Dhabi in the city. (było daytrips-1)
   '3cbfc10c-755d-4a1f-b89c-892e5ca9e75c', // Grand Mosque Half-Day Tour from Dubai – AI 2026-12-24: Shows a desert mountain landscape, not the Sheikh Zayed Grand Mosque or a Dubai-to-Abu Dhabi mosque tour. (było daytrips-1)
   'da965910-1b2b-4884-97cc-53b4badfc0b5', // Sharjah Half-Day City Tour – AI 2026-12-24: Clearly night photo for a daytime half-day city tour. (było lm_p_central_souk_blue_souk-1)
+  '160e7330-3997-49b5-bd15-cb75852d30a2', // Dubai Opera Architecture Tour – AI 2026-12-24: Night photo for a daytime tour starting at 12 pm and 2 pm. (było lm_dubai_opera-30)
 ]);
