@@ -1,0 +1,69 @@
+{
+ "note": "24.12.2026: brakujące rodzaje z listy cen (Bartosz 14:48); wschód słońca w Abu Zabi: Viator USD 59 zamiast Ticket Fairy AED 250",
+ "places": [
+  {
+   "name": "Luxury Dinner Cruise on Dubai Canal",
+   "category": "daytrips",
+   "area": "Dubai Festival City",
+   "city": "Dubai",
+   "hours_text": "Boarding 6:15 PM; the cruise takes 90 minutes",
+   "price_text": "From AED 280 (adult), from AED 240 (child 3–10)",
+   "description": "Have an international buffet dinner on a glass-enclosed dhow that leaves from the Festival City waterfront, beside the Imagine show. Welcome and soft drinks are included. Choosing your seat or deck costs extra, and tickets are non-refundable.",
+   "official_url": "https://dubai.platinumlist.net/event-tickets/canal-dhow-cruise-with-transfer",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Platinumlist"
+  },
+  {
+   "name": "Yas Island Multi-Park Pass",
+   "category": "attractions",
+   "area": "Yas Island",
+   "city": "Abu Dhabi",
+   "price_text": "From USD 118",
+   "description": "One pass for two, three or four parks: Ferrari World, SeaWorld, Yas Waterworld and Warner Bros. World. You pick the parks as you go. The lowest price is for two parks in one day on selected dates; the other passes give you six days from the first visit.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-yas-island-multi-park-entry-tickets-t962101/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Miral Experiences"
+  },
+  {
+   "name": "Private Half-Day Abu Dhabi City Tour",
+   "category": "daytrips",
+   "area": "Pick-up in Abu Dhabi",
+   "city": "Abu Dhabi",
+   "hours_text": "5 hours",
+   "price_text": "From USD 134 per group (up to 4)",
+   "description": "A guide and car just for your group, with several start times to choose from. The usual stops are the Grand Mosque, Emirates Palace, the Heritage Village, the dates market and Yas Island, and you can change the plan. City hotel transfers and water are included.",
+   "official_url": "https://www.viator.com/tours/Abu-Dhabi/Private-Abu-Dhabi-Half-Day/d4474-435892P14",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Riyago Tourism"
+  },
+  {
+   "name": "Afternoon Tour of Qasr Al Watan and the Grand Mosque",
+   "category": "daytrips",
+   "area": "Pick-up in Abu Dhabi",
+   "city": "Abu Dhabi",
+   "hours_text": "5 hours; pick-up from 1 PM to 2 PM",
+   "price_text": "From AED 229 (adult), from AED 205 (child 3–11)",
+   "description": "Visit the presidential palace first, then the Grand Mosque later in the day, with a guide on a shared tour. Entry to both, water and transfers from Abu Dhabi city, Yas Island or Saadiyat are included. Dress modestly for the mosque.",
+   "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/abu-dhabi-afternoon-city-tour",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Platinumlist"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "aebaa025-27ef-41d1-9e4d-def42feb5817",
+   "expect": "Abu Dhabi Desert Sunrise Safari",
+   "set": {
+    "price_text": "From USD 59",
+    "hours_text": "3 hours",
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Private-Sunrise-Desert-Safari-Tour-from-Abu-Dhabi/d4474-12596P8",
+    "description": "Leave Abu Dhabi before dawn on a shared 4x4 trip and watch the sun rise over the dunes. Afterwards there is Arabic coffee with dates at a camp, a short camel ride and dune driving. Hotel transfers are included. Not suitable during pregnancy or with heart problems."
+   }
+  }
+ ]
+}
