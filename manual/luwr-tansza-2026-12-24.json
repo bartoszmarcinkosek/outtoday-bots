@@ -1,0 +1,16 @@
+{
+ "note": "24.12.2026: tańsza oferta tej samej wycieczki (Platinumlist, AED 294 zamiast 390)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "9b835d60-638f-43e4-819b-68b6a8035ad4",
+   "expect": "Louvre Museum Abu Dhabi And Grand Mosque Tour From Dubai",
+   "set": {
+    "price_text": "From AED 294 (adult), from AED 189 (child 3–11)",
+    "hours_text": "9–10 hours",
+    "description": "Full-day guided trip from Dubai to the Sheikh Zayed Grand Mosque, the Heritage Village and the Louvre Abu Dhabi, with a drive along the Corniche. Dubai hotel transfers are included. There is a lunch stop, but you pay for the food yourself. Dress modestly for the mosque.",
+    "official_url": "https://dubai.platinumlist.net/event-tickets/from-dubai-abu-dhabi-full-day-tour-with-qasr-al-watan-louvre-museum"
+   }
+  }
+ ]
+}
