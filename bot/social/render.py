@@ -251,7 +251,9 @@ def reel(intro, items, path, cover_path, intro_img=None):
         ib = bgr(im); cv2.imwrite(cover_path, ib, [cv2.IMWRITE_JPEG_QUALITY, 95])
         for _ in range(int(2.2 * FPS)): p.stdin.write(ib.tobytes())
         prev = ib
-        return _reel_items(p, items, prev, path)
+        tc = os.environ.get("SOCIAL_REEL_TITLE")   # np. "xgreen": po grafice-okładce jeszcze slajd z tytułem posta (Bartosz 24.12, 6/6)
+        if not tc: return _reel_items(p, items, prev, path)
+        col = tc; im = Image.new("RGBA", (RW, RH), PAL[col] + (255,)); d = ImageDraw.Draw(im); cover_path = cover_path[:-4] + "_title.jpg"
     logo(im, 80, 250, 84)   # strefa bezpieczna TikTok/IG Reels: góra ~230 px i dół ~500 px zasłania interfejs
     d.text((80, 700), kicker, font=sans(36, "SemiBold"), fill=light(PAL[col], .7)); y = 770
     ls, fs = fit_lines(d, " ".join(lines), RW - 260, 116, 80, 3)
