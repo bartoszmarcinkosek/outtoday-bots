@@ -1,0 +1,5 @@
+{
+ "note": "Przegląd dzienny 24.12.2026, poprawka po bramce QA: Elf 27.12 w Cinema Akil to inny seans niż ELF 23.12 (fałszywy alarm) – przywrócony; Ladies Pool Day Fairmont Ajman – strona oferty usunięta (404 we wszystkich językach, przekierowanie na listę ofert) – odrzucona.",
+ "approve_event_ids": [{"id": "d13ad0f1-acc5-4a86-b5c5-db904b9bba1f", "set": {"venue": "Cinema Akil, Alserkal Avenue"}}],
+ "reject_deal_ids": ["a1c51c4d-a217-414e-b6c2-aefd1e6c4271"]
+}
