@@ -1520,7 +1520,8 @@ function photoPoolFor0(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
   const pick0 = row?.id ? PHOTO_PICK.get(String(row.id)) : undefined;
-  const pickR = pick0 ? pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? [])])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; }) : [];
+  // 24.12: także zdjęcia z Unsplash schowane przez własne zdjęcia miejsca (np. lm_corniche-13) – ręczny wybór zawsze działa
+  const pickR = pick0 ? pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? []), ...REMOTE.keys()])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; }) : [];
   if (pickR.length) return pickR;  // 7.12: wybór wskazujący wyłączone zdjęcie nie kończy się ikonką
   if (row?.id && PHOTO_OFF.has(String(row.id))) return offFallback(item);
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
@@ -1828,7 +1829,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
-  ['61142719-cf54-4d70-a7eb-decbd6e8d14d', ['lm_p_etihad_towers-1']],  // Corniche Abu Dhabi 60-Minute Sightseeing Boat Tour (wycieczki partnerskie 24.12, obejrzane)
+  ['61142719-cf54-4d70-a7eb-decbd6e8d14d', ['lm_corniche-13']],  // Corniche Abu Dhabi 60-Minute Sightseeing Boat Tour (wycieczki partnerskie 24.12, obejrzane)
   ['4a628b63-62cb-40cf-a129-e10e31af0086', ['lm_grand_mosque-14']],  // Epic Abu Dhabi Day Tour from Dubai with Lunch (wycieczki partnerskie 24.12, obejrzane)
   ['f41c94af-4c73-47ed-b435-ccf21aa6633d', ['dressage-1']],  // The ADREA Tour – Abu Dhabi Royal Equestrian Arts (wycieczki partnerskie 24.12, obejrzane)
   ['b58fe3cb-d6be-412b-aa48-4e1fc6fcc21c', ['karting-1']],  // Karting at Al Forsan (wycieczki partnerskie 24.12, obejrzane)
@@ -1850,15 +1851,15 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['4172be98-ca0a-4791-8662-1802d8f4c754', ['lm_p_dubai_aquarium_underwater_zo-3']],  // Shark Walker at Dubai Aquarium (wycieczki partnerskie 24.12, obejrzane)
   ['31a2773d-c0f2-4130-9dad-0cbf3c4c47d3', ['shark-1']],  // Shark Dive at Dubai Aquarium (Certified Divers) (wycieczki partnerskie 24.12, obejrzane)
   ['039e26d1-0c4b-4833-b167-03dfda8ad3dc', ['sealion-1']],  // Sea Lion Encounter at Atlantis, The Palm (wycieczki partnerskie 24.12, obejrzane)
-  ['a82a8533-84af-4e39-901b-9d987cbfe088', ['dolphin-1']],  // Dolphin Bay at Atlantis, The Palm (wycieczki partnerskie 24.12, obejrzane)
-  ['2710faf6-8990-4371-934a-04b47885c96a', ['dolphin-2']],  // Swimming with Dolphins at Dubai Dolphinarium (wycieczki partnerskie 24.12, obejrzane)
+  ['a82a8533-84af-4e39-901b-9d987cbfe088', ['lm_palm-11']],  // Dolphin Bay at Atlantis, The Palm (wycieczki partnerskie 24.12, obejrzane)
+  ['2710faf6-8990-4371-934a-04b47885c96a', ['dolphin-80']],  // Swimming with Dolphins at Dubai Dolphinarium (wycieczki partnerskie 24.12, obejrzane)
   ['f44d4e90-5e7b-41b1-b5e0-b462f68e682c', ['balloon-20']],  // Sunrise Hot Air Balloon Flight over the Dubai Desert (wycieczki partnerskie 24.12, obejrzane)
   ['25ac09b4-0f07-4b89-bc3c-cf149a291972', ['lm_palm-33']],  // Gyrocopter Flight over Dubai Marina (wycieczki partnerskie 24.12, obejrzane)
   ['bcbbef5a-6b49-4914-a4e5-ab8dc4d164e7', ['jetski-1']],  // Jumeirah Jet Ski – 30 Minutes (wycieczki partnerskie 24.12, obejrzane)
   ['893b1750-a084-47bd-bade-5516a94e9864', ['lm_burj_al_arab-31']],  // Banana Boat, Donut Ride & Wakeboarding in Jumeirah (wycieczki partnerskie 24.12, obejrzane)
   ['d3a88177-61c2-4c81-a317-497d7125cd43', ['yacht_night-1']],  // Lotus Royale Megayacht Dinner Cruise (wycieczki partnerskie 24.12, obejrzane)
   ['91c4ac06-4956-4845-89da-8417170f7a7d', ['dhow_night-1']],  // Ocean Empress Dhow Dinner Cruise (wycieczki partnerskie 24.12, obejrzane)
-  ['b6cade2f-d43f-42c3-b737-fa2426f6c191', ['lm_marina-1']],  // Alexandra Sea Lounge Dinner Cruise (wycieczki partnerskie 24.12, obejrzane)
+  ['b6cade2f-d43f-42c3-b737-fa2426f6c191', ['lm_marina-11']],  // Alexandra Sea Lounge Dinner Cruise (wycieczki partnerskie 24.12, obejrzane)
   ['7181321c-9f50-4504-9c80-3428567208da', ['lm_dubai_frame-30']],  // Dubai City Tour with Dubai Frame, Creek, Souks & Blue Mosque (wycieczki partnerskie 24.12, obejrzane)
   ['ed3b0fa0-d9ed-460e-b00c-d325dea43b2e', ['dome_tent-1']],  // Al Marmoom Domes Desert Glamping (wycieczki partnerskie 24.12, obejrzane)
   ['e3b84bd0-faf5-4c37-b5b4-6991bf5ea3ea', ['dinner-81']],  // Emirati Cooking Class & Bedouin Dinner (wycieczki partnerskie 24.12, obejrzane)
@@ -1866,8 +1867,8 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['f5017226-0115-4c7d-b515-eb67c4c9d4ab', ['desert-83']],  // Dubai Desert Flying Dress Photo & Video Tour (wycieczki partnerskie 24.12, obejrzane)
   ['9972b275-5405-4985-987f-742091e8088f', ['lm_yas_marina_circuit-1']],  // Yas Marina Circuit Passenger Rides (wycieczki partnerskie 24.12, obejrzane)
   ['2975e280-170d-4282-949c-5664ef919d48', ['lm_grand_mosque-17']],  // Light & Peace Museum and Diya Experience (wycieczki partnerskie 24.12, obejrzane)
-  ['ba24166f-8597-4de0-97b6-778937eedcb5', ['lm_marina-12']],  // Love Boats Dubai Sightseeing Tour (wycieczki partnerskie 24.12, obejrzane)
-  ['2808b5b1-5b6d-4319-aba7-06d6848336ed', ['lm_yas-1']],  // Rose Royale Dinner Cruise at Yas Bay (wycieczki partnerskie 24.12, obejrzane)
+  ['ba24166f-8597-4de0-97b6-778937eedcb5', ['lm_palm-12']],  // Love Boats Dubai Sightseeing Tour (wycieczki partnerskie 24.12, obejrzane)
+  ['2808b5b1-5b6d-4319-aba7-06d6848336ed', ['dinner-83']],  // Rose Royale Dinner Cruise at Yas Bay (wycieczki partnerskie 24.12, obejrzane)
   ['ba1b732a-ee24-48db-a33e-a29c6105004b', ['aquarium-1']],  // Bu Tinah Dhow at The National Aquarium (wycieczki partnerskie 24.12, obejrzane)
   ['0ea11b3f-058b-4923-ae44-906fea4c9330', ['camel-81']],  // Camel Trekking from Abu Dhabi (wycieczki partnerskie 24.12, obejrzane)
   ['19df5fd5-e874-441b-9e81-d258622574c7', ['quad_bike-2']],  // Quad Biking from Abu Dhabi (wycieczki partnerskie 24.12, obejrzane)
@@ -1880,7 +1881,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['15b45ca7-bde8-4323-a216-e610ee85ddb8', ['lm_marina-6']],  // Dubai Marina Luxury Abra Cruise (wycieczki partnerskie 24.12, obejrzane)
   ['de4d31bf-3e5b-4982-8adc-02aa072b2098', ['lm_p_abra_creek-31']],  // Dubai Canal Sunset Abra Tour (wycieczki partnerskie 24.12, obejrzane)
   ['a5d49e03-6325-49e7-b59c-72e4a8951106', ['speedboat-1']],  // The Yellow Boats Dubai 99-Minute Tour (wycieczki partnerskie 24.12, obejrzane)
-  ['12123265-c29e-4be2-83b2-9747aca04cb7', ['lm_downtown-2']],  // Dubai by Night City Tour (wycieczki partnerskie 24.12, obejrzane)
+  ['12123265-c29e-4be2-83b2-9747aca04cb7', ['lm_downtown-13']],  // Dubai by Night City Tour (wycieczki partnerskie 24.12, obejrzane)
   ['63eb2a94-45ee-4074-92cc-6bd058498d5f', ['lm_al_fahidi-2']],  // Culture on Wheels – Old Dubai Trolley Tour (wycieczki partnerskie 24.12, obejrzane)
   ['591a377d-7475-4525-bc92-650c207a072e', ['nature-1']],  // Dubai Night Desert Safari with Stargazing (wycieczki partnerskie 24.12, obejrzane)
   ['95745d71-54af-4bee-98d7-bb2580ec57c2', ['supercar-1']],  // Supercar Drive with Photo & Video Shoot (wycieczki partnerskie 24.12, obejrzane)
@@ -1892,12 +1893,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['ac537318-dfd9-45a6-a39a-8750dcd052d5', ['lm_p_dhayah_fort-1']],  // Private Ras Al Khaimah & Fujairah Tour (wycieczki partnerskie 24.12, obejrzane)
   ['28d06d23-5f39-4ce9-a003-b1a7298d4889', ['scuba-1']],  // Beginner Scuba Diving in Fujairah from Dubai (wycieczki partnerskie 24.12, obejrzane)
   ['fe948880-f45c-42ae-bd82-14c7a1fe5a6f', ['rally-2']],  // Mleiha Self-Drive Dune Buggy from Dubai & Sharjah (wycieczki partnerskie 24.12, obejrzane)
-  ['c814dda9-cca1-4ff2-8ffc-98949b458cc9', ['lm_burj_al_arab-1']],  // Dubai Jetcar Ride (wycieczki partnerskie 24.12, obejrzane)
+  ['c814dda9-cca1-4ff2-8ffc-98949b458cc9', ['lm_burj_al_arab-4']],  // Dubai Jetcar Ride (wycieczki partnerskie 24.12, obejrzane)
   ['59c499bd-7f4f-4db9-9cd7-eeb9fa5ab562', ['efoil-1']],  // eFoil Surfing Lesson in Dubai (wycieczki partnerskie 24.12, obejrzane)
   ['1648dbd3-4104-433c-9387-db057e92678a', ['clear_kayak-1']],  // Clear Kayak Ride in Jumeirah (wycieczki partnerskie 24.12, obejrzane)
   ['50562b3b-48ba-4977-8f4f-320935b2ea03', ['tow_boat-1']],  // Private Speedboat Tubing in Jumeirah (wycieczki partnerskie 24.12, obejrzane)
   ['614dcf16-b0dd-4f47-905c-323917e2a086', ['lm_al_fahidi-5']],  // Secrets of Old Dubai – Outdoor Puzzle Game (wycieczki partnerskie 24.12, obejrzane)
-  ['43fe1ffb-fb35-4e77-a2d3-d12c40cda8c0', ['lm_reem-2']],  // Abu Dhabi Hidden Gems – Treasure Hunt App Tour (wycieczki partnerskie 24.12, obejrzane)
+  ['43fe1ffb-fb35-4e77-a2d3-d12c40cda8c0', ['lm_corniche-12']],  // Abu Dhabi Hidden Gems – Treasure Hunt App Tour (wycieczki partnerskie 24.12, obejrzane)
   ['fe11226b-49c3-4fa9-b352-f8d682076e22', ['mangrove-3']],  // Rhino Rides Self-Drive Speedboat in Abu Dhabi (wycieczki partnerskie 24.12, obejrzane)
   ['993e086f-4690-429e-8479-4556b1027ee1', ['gym_circuit-1']],  // One Pulse – wyzwanie fitness na 12 stacjach w hali (The Dome); było zdjęcie walki bokserskiej
   ['a8140668-4112-4207-957e-ad59c329faa8', ['chess_hall-1']],  // Al Ain Winter International Chess Festival – sala turniejowa z zegarami; chess-1/2 mają wieżowce w tle
