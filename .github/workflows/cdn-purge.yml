@@ -36,7 +36,7 @@ jobs:
           repo = os.environ["REPO"]
           cdn = f"https://cdn.jsdelivr.net/gh/{repo}@data/snapshot.json"
           def digest(d):
-              d = dict(d); gen = d.pop("generatedAt", ""); return hashlib.sha256(json.dumps(d, sort_keys=True).encode()).hexdigest()[:16], gen
+              d = dict(d); gen = d.pop("generatedAt", ""); d.pop("fullAt", None); return hashlib.sha256(json.dumps(d, sort_keys=True).encode()).hexdigest()[:16], gen
           def get_cdn():
               out = subprocess.run(["curl", "-s", "-m", "40", cdn], capture_output=True).stdout
               try: return digest(json.loads(out))

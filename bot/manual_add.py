@@ -185,7 +185,7 @@ def main() -> int:
         for r in data.get("update_deals", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("price_text", "details", "official_url", "start_time", "end_time", "days_of_week")}
             for row in db.get("deals", {"select": "id,title", "title": f"eq.{r['title']}", "venue": f"eq.{r['venue']}"}):
-                db.update("deals", {"id": row["id"]}, fix)
+                db.update("deals", {"id": row["id"]}, {**fix, "updated_at": now})
                 print(f"~ deal poprawiony: {row['title']} {fix}")
         # "approve_place_ids" / "approve_event_ids": ["uuid", ...] – przywraca do apki pozycje ukryte (pending), np. po fałszywym
         # alarmie bramki jakości (Time Out Market Dubai, 26.11.2026 – wcześniej nie było jak zatwierdzić miejsca przez plik).
@@ -280,7 +280,7 @@ def main() -> int:
         for r in data.get("update_deal_ids", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("title", "venue", "city", "details", "price_text", "deal_type", "days_of_week", "start_time", "end_time", "official_url", "valid_until")}
             if fix:
-                db.update("deals", {"id": r["id"]}, fix)
+                db.update("deals", {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"~ deal poprawiony: {r['id']} {fix}")
         # "hide_deal_ids": [...] – ukryj (pending) do potwierdzenia u lokalu; nie odrzuca na stałe (27.11.2026)
         for i in data.get("hide_deal_ids", []):
@@ -300,7 +300,7 @@ def main() -> int:
                 import hours_sync as _hs
                 fix["hours"] = _hs.parse(fix["hours_text"])
             if fix:
-                db.update("places", {"id": r["id"]}, fix)
+                db.update("places", {"id": r["id"]}, {**fix, "updated_at": now})
                 print(f"~ miejsce poprawione: {r['id']} {fix}")
         # "update_event_ids": [{"id":..., "set": {...}}] – poprawki tytułu/miejsca/opisu eventu
         for r in data.get("update_event_ids", []):
@@ -333,7 +333,7 @@ def main() -> int:
             if r.get("city"):
                 q["city"] = f"eq.{r['city']}"
             for row in db.get("places", q):
-                db.update("places", {"id": row["id"]}, fix)
+                db.update("places", {"id": row["id"]}, {**fix, "updated_at": now})
                 print(f"~ miejsce poprawione: {row['name']} {fix}")
     print(f"Dodane: {added}, już były: {skipped}")
     return 0

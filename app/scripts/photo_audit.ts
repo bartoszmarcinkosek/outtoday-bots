@@ -3,31 +3,13 @@
 import { buildItems } from '../src/logic';
 import { photoFor, photoPoolFor } from '../src/photos';
 import { PHOTO_NAMES } from '../src/photos.gen';
-import { SUPABASE_KEY, SUPABASE_URL } from '../src/config';
-
-async function all(table: string, select: string, extra = ''): Promise<any[]> {
-  const out: any[] = [];
-  for (let from = 0; ; from += 1000) {
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/${table}?select=${select}&status=eq.approved&order=id${extra}`, {
-      headers: { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}`, Range: `${from}-${from + 999}` },
-    });
-    if (!res.ok) throw new Error(`${table}: ${res.status} ${await res.text()}`);
-    const page = await res.json();
-    out.push(...page);
-    if (page.length < 1000) return out;
-  }
-}
+import { freshRaw } from './fresh'; // 24.12.2026: dane z pliku na GitHubie + tylko zmiany z bazy (limit transferu)
 
 // zdjęcia z Unsplash mają numery (900001+), zdjęcia z paczki – ścieżki plików
 const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' ? `${PHOTO_NAMES.get(p) ?? p}` : String(p).replace(/^.*\//, '').replace(/\.jpg$/, ''));
 
 (async () => {
-  const today = new Date(Date.now() + 4 * 3600 * 1000).toISOString().slice(0, 10);
-  const data: any = process.env.SAMPLE ? JSON.parse(process.env.SAMPLE) : {
-    events: (await all('events', '*')).filter((e) => (e.end_date ?? e.start_date) >= today),
-    places: await all('places', '*'),
-    deals: await all('deals', '*'),
-  };
+  const data: any = process.env.SAMPLE ? JSON.parse(process.env.SAMPLE) : await freshRaw();
   const items = buildItems(data, null);
   const days = Number(process.env.DAYS || 0);   // DAYS=2 → linie PA tylko dla pozycji dodanych w ostatnich 2 dniach (PC zawsze z całej bazy)
   const since = days ? new Date(Date.now() - days * 86400000).toISOString() : '';
