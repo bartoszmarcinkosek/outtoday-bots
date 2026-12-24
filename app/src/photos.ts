@@ -3126,6 +3126,29 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['0c0cbc07-1bf2-47cb-b6cb-ad439378d164', ['dhow_dinner-1']],  // Luxury Dinner Cruise on Dubai Canal – dhow z gośćmi
   ['2e352c24-f69b-4af4-9782-80043361078f', ['lm_p_yas_waterworld-1']],  // Yas Island Multi-Park Pass – zjeżdżalnie Yas Waterworld
   ['9acf26f9-4fd1-4f9a-85f1-62926875ad0e', ['lm_p_etihad_towers-20']],  // Private Half-Day Abu Dhabi City Tour – Etihad Towers i fontanny
+  ['f2027ae9-74af-4f70-80c2-957a15c4c59d', ['lm_p_mleiha_national_park-1']],  // Platinumlist 24.12
+  ['9f8fc616-8df3-4bfb-99b3-47b0bf5af37e', ['desert-51']],  // Platinumlist 24.12
+  ['7eb0dfdf-681d-4c7d-a9b0-a794d42f478e', ['lm_p_mleiha_national_park-2']],  // Platinumlist 24.12
+  ['e72a3486-0cd7-437e-8a44-cc863269e488', ['moon_kayak-40']],  // Platinumlist 24.12
+  ['13cf08f2-e02e-43f6-861a-69d06a26f819', ['lm_museum_future-11']],  // Platinumlist 24.12
+  ['c4785501-8088-482b-af0c-b85520ccc2bc', ['parrot_show-40']],  // Platinumlist 24.12
+  ['7886a325-a13f-410b-8027-c8e39405b9cc', ['lm_p_baps_mandir-1']],  // Platinumlist 24.12
+  ['fd9c0f0f-f7d4-4241-ad31-2428ead2cf8f', ['horse_stable-1']],  // Platinumlist 24.12
+  ['eb16f061-bc07-49ea-baf0-6031c2a86bac', ['pony-40']],  // Platinumlist 24.12
+  ['78b9e36c-ae86-4563-87f6-45b5f9288398', ['lm_p_jumeirah_mosque-3']],  // Platinumlist 24.12
+  ['b3f4a4db-1c7c-46a1-9be5-86c8989ec9f8', ['illusion_room-40']],  // Platinumlist 24.12
+  ['1e0dee4f-54af-43e2-beb4-21a67994264d', ['ray_feeding-40']],  // Platinumlist 24.12
+  ['7c7b3b28-cc74-42e4-84ac-4b06ad3bb469', ['crocodile-1']],  // Platinumlist 24.12
+  ['8100aadc-67c6-4c29-9019-80ae3d2449e9', ['lm_p_dubai_aquarium_underwater_zo-3']],  // Platinumlist 24.12
+  ['ed8e7cd7-32dc-4936-8703-26dad2ea939e', ['penguin_pool-40']],  // Platinumlist 24.12
+  ['e01b9bd0-2f60-44ec-b6f7-a54e4c8e0cfb', ['lm_p_zayed_national_museum-1']],  // Platinumlist 24.12
+  ['3f5a4807-427f-470a-ada7-e15908a269f7', ['diving-91']],  // Platinumlist 24.12
+  ['6f81797f-03c9-4e1b-8e79-f62b4394efed', ['sunken_city-40']],  // Platinumlist 24.12
+  ['6516fccb-60a5-4eb3-9738-daf78fd77983', ['lm_marina-7']],  // Platinumlist 24.12
+  ['8c229552-391a-42a5-8d86-5557d9b22595', ['yacht_marina-1']],  // Platinumlist 24.12
+  ['db1048d2-4958-41be-88d1-8177f0bd3fa6', ['bathhouse-40']],  // Platinumlist 24.12
+  ['0e01ee42-c3b3-48ed-9d73-fb4aa829a0d7', ['afternoon_tea-50']],  // Platinumlist 24.12
+  ['0b75cb2d-9047-4120-9fba-a25c82067e8f', ['breakfast-1']],  // Platinumlist 24.12
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
