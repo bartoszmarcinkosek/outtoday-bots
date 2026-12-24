@@ -1963,3 +1963,18 @@
 2026-12-24 | place | f142d53e-7c0e-48b4-aa31-280d96170a15 | Al Bataeh Public Park | is_free | Public park with no stated price is marked as paid; should be free. | open
 2026-12-24 | place | e9a11145-198d-400d-bc63-2d5dbef1fd55 | Al Ghafia Park | is_free | Municipal public park with no stated price is marked as paid; should be free. | open
 2026-12-24 | place | fe948880-f45c-42ae-bd82-14c7a1fe5a6f | Mleiha Self-Drive Dune Buggy from Dubai & Sharjah | hours_text | Gives the tour length (4 hours, 90 minutes in the desert) rather than the operating hours. | open
+2026-12-25 | deal | ff5db93a-5a73-468c-8764-22a66750b481 | Sunset Sips | title | "Sunset Sips" suggests evening, but the deal runs 12:00 to 17:00 and the details say afternoons. | open
+2026-12-25 | event | 685fbef5-64ad-4b0f-848f-bf7248e52393 | The Comedy Lab at Easy Tiger | category | Stand-up comedy show is filed under music; it belongs in a comedy or entertainment category. | open
+2026-12-25 | event | 0d76d38d-4d4d-4e20-8868-d2522cb90607 | Majid Al Mohandis & Hamad Al Ameri – New Year's Eve at Liwa Village | start_time | Start time 17:00 conflicts with the text, which says gates open at 9pm and the first act starts at 9:45pm. | open
+2026-12-25 | event | e7326733-6e4a-49e1-ae6e-e1a635991be6 | Festive Lunch & Dinner at Carine | start_time | Fixed 19:00–23:45 hours conflict with the description's Christmas Day lunch service, which falls outside that window. | open
+2026-12-25 | event | b816c707-92ee-4e84-baa9-642b549a39ed | Christmas Day Festive Feast at McCafferty's Al Furjan | description | Description only repeats the title and says nothing about what is served or included. | open
+2026-12-25 | event | 0f9dbd90-df37-43e6-b8fb-7f66da79951a | Christmas Day Family Brunch at McCafferty's Wafi | description | Description only repeats the title and says nothing about what is served or included. | open
+2026-12-25 | event | b35c2a6a-334a-445d-af2a-15a3b4b53a3a | CH3 Winter Camp – Junior Development Program (Ages 9-13) | description | Title says ages 9-13, but the description says the program is for children aged 5 to 13. | open
+2026-12-25 | event | 41b2b41b-d3d5-4541-b11d-b944a0750e04 | Once Upon a Winter Camp | venue | The same venue is written twice: "woo-hoo!" and "Woo-hoo Kids Museum" appear in one venue string. | open
+2026-12-25 | place | 33862801-8a6f-44d7-aff5-421197a97151 | Abu Dhabi Street Food Walking Tour | hours_text | "About 3 hours" is a tour length, not opening or operating hours. | open
+2026-12-25 | place | aebaa025-27ef-41d1-9e4d-def42feb5817 | Abu Dhabi Desert Sunrise Safari | hours_text | "3 hours" is a tour length; no start or pick-up times are given. | open
+2026-12-25 | place | 9acf26f9-4fd1-4f9a-85f1-62926875ad0e | Private Half-Day Abu Dhabi City Tour | hours_text | "5 hours" is a tour length, not hours or a time window. | open
+2026-12-25 | place | 0e406798-b2de-4be5-bc1b-fa50a63ece99 | Abu Dhabi Helicopter Tour | hours_text | "17-minute flight" is a tour length, not opening hours. | open
+2026-12-25 | place | 9b835d60-638f-43e4-819b-68b6a8035ad4 | Louvre Museum Abu Dhabi And Grand Mosque Tour From Dubai | hours_text | "9–10 hours" is a tour length, not opening or departure hours. | open
+2026-12-25 | place | aeb996c1-82f1-4fe4-a7f0-53e8c65a2a30 | Guided E-Bike Tour from Dubai Marina to Burj Khalifa | hours_text | "4 hours" is a tour length, not opening or departure hours. | open
+2026-12-25 | place | 188bc7f8-43da-4411-8564-b3cb37ed20ce | Small-Group Sailing Trip with Swimming Stop | hours_text | "2 hours" is a tour length with no departure or operating times. | open
