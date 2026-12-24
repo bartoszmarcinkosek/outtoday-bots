@@ -7,16 +7,19 @@ from concurrent.futures import ThreadPoolExecutor
 want = [l.strip() for l in Path("audit/fetch_pl.txt").read_text().splitlines() if l.strip()]
 evs = [e for e in P.fetch_all(os.environ["PLATINUMLIST_API_KEY"].strip()) if P.city_of(e)]
 norm = lambda s: re.sub(r"\s+", " ", s or "").strip()
-with R.Browser() as br:
-    for w in want:
-        for e in [e for e in evs if norm(e.get("name")).lower().startswith(w.lower())][:1]:
-            url = re.sub(r"/(?:aed|usd)/", "/", e["url"])
-            v = ((e.get("venues") or {}).get("data") or [{}])[0]
-            try:
-                p = br.fetch(url); t = norm(p.get("full_text") or p.get("text"))
-            except Exception as x:
-                t = "ERR " + type(x).__name__
-            i = t.find("Add to favourites"); t = t[i + 17:] if i >= 0 else t
-            j = t.find("You might also like"); t = t[:j] if j > 0 else t
-            en = dt.datetime.fromtimestamp(e["end"], P.TZ).date() if e.get("end") else ""
-            print(f"PLP|{norm(e['name'])}|{url}|{v.get('name')}|{P.price_of(e)[0]}|{e.get('status')}|do {en}|{t[:2600]}")
+def one(w):
+    for e in [e for e in evs if norm(e.get("name")).lower().startswith(w.lower())][:1]:
+        url = re.sub(r"/(?:aed|usd)/", "/", e["url"]); v = ((e.get("venues") or {}).get("data") or [{}])[0]; t = ""
+        with R.Browser() as br:  # osobna przeglądarka na wątek (Playwright sync)
+            for _ in range(3):
+                try:
+                    p = br._fetch(url); t = norm(p.get("full_text") or p.get("text"))
+                except Exception as x:
+                    t = "ERR " + type(x).__name__
+                if "in the queue" not in t[:300]: break
+        j = t.find("You might also like"); t = t[:j] if j > 0 else t
+        k = t.find(" Ticket prices "); r = re.search(r"([0-9.]+) ([0-9,]+) Ratings", t); q = re.search(r"Reviews \((\d+)\)|(\d+) Reviews", t)
+        c = t.find("circumstances ")
+        return f"PLP|{norm(e['name'])}|{url}|{v.get('name')}|{P.price_of(e)[0]}|{r and r.group(0)}|{q and q.group(0)}|CENY {t[k:k+330] if k > 0 else '-'}|OPIS {t[c+14:c+2600]}"
+with ThreadPoolExecutor(6) as ex:
+    for x in ex.map(one, want): print(x)
