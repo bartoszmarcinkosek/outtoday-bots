@@ -1831,7 +1831,7 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   ['55b4951a-fc57-46a9-aa1c-568ba825e4fd', ['e_catamaran-40']],  // Electric Catamaran Ride by Louvre Abu Dhabi
   ['380168c2-03c6-49cb-858f-1eda754652b4', ['lm_grand_mosque-31']],  // Grand Mosque Photo Tour with a Photographer
-  ['a2b354af-99b9-4e10-a2ee-4524366cf8c8', ['horse-2']],  // Sunset Horse Ride with Emirati Dinner
+  ['a2b354af-99b9-4e10-a2ee-4524366cf8c8', ['horseriding-50']],  // Sunset Horse Ride with Emirati Dinner
   ['d1529d07-12c3-46c0-9bb3-87753244ea47', ['lm_p_etihad_towers-2']],  // Abu Dhabi Layover City Tour
   ['29f14aa0-b495-41ad-82ee-bad607833c1e', ['lm_grand_mosque-14']],  // Grand Mosque, Etihad Towers and Guggenheim Tour from Dubai
   ['6c66f483-d998-42ac-8671-e81916e96422', ['food_tour-40']],  // Private Old Dubai Food Tour with 12 Tastings
