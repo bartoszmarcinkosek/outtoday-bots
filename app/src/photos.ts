@@ -1828,6 +1828,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['993e086f-4690-429e-8479-4556b1027ee1', ['gym_circuit-1']],  // One Pulse – wyzwanie fitness na 12 stacjach w hali (The Dome); było zdjęcie walki bokserskiej
+  ['a8140668-4112-4207-957e-ad59c329faa8', ['chess_hall-1']],  // Al Ain Winter International Chess Festival – sala turniejowa z zegarami; chess-1/2 mają wieżowce w tle
+  ['a9d79f4b-155a-47f9-8bd4-ad0eb8623a98', ['mussels-1']],  // Mussel Thursday (Open Sesame) – garnek małży z frytkami; było zdjęcie z widokiem morza
   ['7c46bdd1-c31e-4e31-8a2c-1871041f03c1', ['dj-51']],  // Irenee in the Booth (Bâoli, 14:00) – DJ na plaży przed zachodem zamiast nocnego klubu (kontrola 24.12)
   ['94bb9760-f0b9-4f29-82b7-7a104197bcb7', ['dj-51']],  // Arkadyan in the Booth (Bâoli, 14:00) – jw. (kontrola 24.12)
   ['c28a84cc-d328-481f-8612-c27282899900', ['dj-51']],  // Samm & Ajna in the Booth (Bâoli, 14:00) – jw. (kontrola 24.12)
