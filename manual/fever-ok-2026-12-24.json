@@ -1,0 +1,33 @@
+{
+ "note": "24.12.2026: zatwierdzenie brakujących pozycji Fever + powrót YE (Fever 23.12: Tickets on sale now).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "price_text": "From AED 1,195",
+    "price_min_aed": 1195,
+    "official_url": "https://feverup.com/m/830101"
+   },
+   "expect": "YE Live"
+  }
+ ],
+ "restore_event_ids": [
+  "c11eb3c9-3342-49a7-aeba-764329917961"
+ ],
+ "approve_event_ids": [
+  "2892e654-e375-4676-84a1-06b370b9d477",
+  "2bf99271-cafe-4873-a526-1544579d94cc",
+  "62fc78bc-2347-4cd5-8898-d859de1017e6",
+  "84938134-3b70-4e3d-b62c-5c8e05a9f3b5",
+  "c2343947-c984-42cd-97a1-2a6729661c73",
+  "e81f1484-acef-4b74-8016-4291582839bf",
+  "9b7e7905-0ed6-4209-acd8-cfa543d03a7f",
+  "027b2141-901e-4a31-b1b4-3beee0e4c309"
+ ],
+ "approve_place_ids": [
+  "4264a565-c948-45d5-8b2c-7fee7b201b18",
+  "160e7330-3997-49b5-bd15-cb75852d30a2",
+  "2d04a7f3-46e0-482e-a557-bc2239354e58"
+ ]
+}
