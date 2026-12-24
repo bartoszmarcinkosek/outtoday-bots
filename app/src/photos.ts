@@ -1829,6 +1829,17 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['55b4951a-fc57-46a9-aa1c-568ba825e4fd', ['e_catamaran-40']],  // Electric Catamaran Ride by Louvre Abu Dhabi
+  ['380168c2-03c6-49cb-858f-1eda754652b4', ['lm_grand_mosque-31']],  // Grand Mosque Photo Tour with a Photographer
+  ['a2b354af-99b9-4e10-a2ee-4524366cf8c8', ['horse-2']],  // Sunset Horse Ride with Emirati Dinner
+  ['d1529d07-12c3-46c0-9bb3-87753244ea47', ['lm_p_etihad_towers-2']],  // Abu Dhabi Layover City Tour
+  ['29f14aa0-b495-41ad-82ee-bad607833c1e', ['lm_grand_mosque-14']],  // Grand Mosque, Etihad Towers and Guggenheim Tour from Dubai
+  ['6c66f483-d998-42ac-8671-e81916e96422', ['food_tour-40']],  // Private Old Dubai Food Tour with 12 Tastings
+  ['a55b766e-dae7-46b5-b6bd-b871be993933', ['lm_burj_khalifa-1']],  // Dubai Layover Tour with Burj Khalifa Ticket
+  ['6fb61d3d-f398-4b16-aa17-c0ad36b3276a', ['flower_boat-40']],  // Private Flower Boat Cruise in Dubai Marina
+  ['3af164f2-7143-4b3e-83ae-3a7abdef4c88', ['bbq_boat-40']],  // Self-Drive BBQ Boat in Dubai Creek Harbour
+  ['07163c56-39ed-48e7-9d29-44899ec67b14', ['lm_p_hatta-2']],  // Private Hatta Mountain Tour from Dubai
+  ['6383491e-7e1c-4b04-9082-79e5b772b965', ['wakesurf-40']],  // Wakesurfing or Wakeboarding in Dubai Marina
   ['4264a565-c948-45d5-8b2c-7fee7b201b18', ['lasertag-40']],  // Hyper Tag
   ['160e7330-3997-49b5-bd15-cb75852d30a2', ['lm_dubai_opera-30']],  // Dubai Opera Architecture Tour
   ['2d04a7f3-46e0-482e-a557-bc2239354e58', ['parasailing-40']],  // Parasailing near Burj Al Arab
