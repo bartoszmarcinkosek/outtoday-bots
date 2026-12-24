@@ -1,0 +1,6 @@
+{"note": "Weekend check 24.12: 2 duplicates rejected, 2 fields filled from organiser pages",
+ "reject_event_ids": ["e405d419-b9fa-4472-8c1a-61b3a0b795d8", "a6d156c8-444f-4b17-b14a-3f0324b43455"],
+ "update_event_ids": [
+  {"id": "4d1590dc-fa4b-4cd3-96bf-652763fc8d97", "set": {"end_time": "19:00:00"}},
+  {"id": "0bf7966e-9c36-46e4-a901-049a445b100e", "set": {"price_text": "First class free"}}
+ ]}
