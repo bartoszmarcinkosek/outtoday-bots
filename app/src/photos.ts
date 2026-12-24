@@ -1830,7 +1830,7 @@ function photoPoolStrict(item: Item): number[] {
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
   ['f49721b3-9d13-4497-a3ef-93d9cdfa644e', ['desert-80']],  // RAK safari (Viator/GetYourGuide partia 1, 24.12, obejrzane)
-  ['68b0d272-311d-47d0-b11b-2adfc76c5270', ['lm_p_wadi_wurayah_national_park-2']],  // Wadi Hike Hajar (Viator/GetYourGuide partia 1, 24.12, obejrzane)
+  ['68b0d272-311d-47d0-b11b-2adfc76c5270', ['trail_mountain-1']],  // Wadi Hike Hajar (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['1b7241ef-7c29-41ae-a847-fdaf96fb6892', ['lm_p_al_bidya_mosque-1']],  // East Coast (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['c1e0e705-197b-4972-9fc1-afc12732763c', ['lm_p_al_ain_camel_market-1']],  // Al Ain (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['b0217c66-5a20-41c8-a8d6-b77e4eed5a6b', ['lm_grand_mosque-15']],  // Guided Walk (Viator/GetYourGuide partia 1, 24.12, obejrzane)
