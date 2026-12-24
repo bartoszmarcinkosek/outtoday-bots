@@ -449,7 +449,7 @@ if __name__ == "__main__":
                     dst = os.path.join(out, f"hi_{k}.jpg"); sr.upscale(P.hires(os.path.join(P.PHOTOS, p)), dst)
                     its.append((dst, it.get("cat_label") or R.CAT_LABEL.get(it.get("cat"), it.get("cat", "")), it["title"], it.get("when"), it.get("where"), it.get("price")))
                 cu = (x["urls"].get("carousel") or [None])[0] or x["urls"].get("reel_cover"); ci = None
-                if cu and x.get("cover") in ("framephoto", "photo"):
+                if cu and x.get("cover") in ("framephoto", "photo", "custom"):
                     ci = os.path.join(out, "cover_src.jpg"); open(ci, "wb").write(requests.get(cu, timeout=60).content)
                 R.reel((tile, "", [""], ""), its, os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"), intro_img=ci)
                 print("ze stanu", pid)
@@ -499,7 +499,10 @@ if __name__ == "__main__":
         for kv in os.environ.get("SOCIAL_SAME", "").split(","):
             pid, tile = kv.split("=", 1); x = get_state(pid); ph = x.get("photos", []); n = len(x["items"])
             cov = x.get("cover") or "text"
-            if ":" in tile: tile, cov, cph = tile.split(":", 2); ph = ph[:n] + [cph + ".jpg"]   # "xgreen:framephoto:xmas-106" – nowa okładka ze zdjęciem (Bartosz 24.12)
+            if ":" in tile:
+                tile, cov, cph = tile.split(":", 2)
+                if cov == "custom": os.environ["SOCIAL_COVER_IMG"] = cph; ph = ph[:n]   # cph = ścieżka grafiki w bot/social
+                else: ph = ph[:n] + [cph + ".jpg"]   # "xgreen:framephoto:xmas-106" – nowa okładka ze zdjęciem (Bartosz 24.12)
             over = [f"{it['id']}={p.rsplit('.', 1)[0]}" for it, p in zip(x["items"], ph)]
             if cov == "framephoto": over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
             os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=cov, SOCIAL_TILE=tile)

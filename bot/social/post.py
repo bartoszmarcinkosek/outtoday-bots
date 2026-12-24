@@ -476,6 +476,10 @@ def build(kind, today, out, do_verify=True, do_sr=True):
     if style == "framephoto" or (R.FESTIVE and style == "text" and os.environ.get("SOCIAL_FESTIVE_PHOTO") == "1"):
         cover = R.card_cover(col(0), cover_photo(items, pool, hi, do_verify, do_sr), kick, big, cities, os.path.join(out, "01_cover.jpg"),
                              info=[f"{x['title'][:38]}{'…' if len(x['title']) > 38 else ''}" for x in items[:3]])
+    elif style == "custom":   # gotowa grafika jako okładka (Bartosz 24.12: 6/6 = czerwone „Merry Christmas” ze zdjęciem)
+        from PIL import Image as _I
+        cover = os.path.join(out, "01_cover.jpg"); os.makedirs(out, exist_ok=True)
+        _I.open(os.path.join(os.path.dirname(__file__), os.environ["SOCIAL_COVER_IMG"])).convert("RGB").resize((1080, 1350), _I.LANCZOS).save(cover, quality=95)
     elif style == "reel":
         cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     elif style == "photo":
@@ -491,7 +495,7 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         files["reel"] = R.reel((col(0), kick, big, cities),
                                [(x["hi"], R.CAT_LABEL.get(x["cat"], x["cat"]), x["title"], x["when"], x["where"], x["price"]) for x in items],
                                os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"),
-                               intro_img=cover if style in ("framephoto", "photo") else None)
+                               intro_img=cover if style in ("framephoto", "photo", "custom") else None)
     files["story"] = R.story(col(0), {"weekend": "THIS WEEKEND", "fest": SER.get("kick", "").split(" · ")[0], "mix": "MERRY CHRISTMAS", "xmas": "CHRISTMAS & BOXING DAY", "nye": "NEW YEAR'S EVE", "free": "FREE THIS WEEK", "deals": "BRUNCHES THIS WEEKEND"}[kind] + f" · {rs.upper()}",
                              {"weekend": ["New post:", "this weekend", "in the UAE."], "xmas": ["New post:", "Christmas feasts", "& brunches."], "mix": ["New post:", "Christmas", "& this weekend."], "fest": ["New post:"] + SER.get("big", []), "nye": ["New post:", "New Year's Eve", "in the UAE."], "free": ["New post:", "free things", "to do."], "deals": ["New post:", "weekend", "brunches."]}[kind],
                              [f"{len(items)} picks · {cities}"], os.path.join(out, "story.jpg"))
