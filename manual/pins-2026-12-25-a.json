@@ -1,0 +1,93 @@
+{
+ "note": "Kontrola 03:07 (25.12.2026): pinezki – obiekt o tej samej nazwie w OpenStreetMap (hotel, zoo, meczet, przystań) zgodny z miastem karty albo inna zatwierdzona karta tego samego miejsca.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2b5201bd-75fd-4de6-af5b-fc9d4f5612df",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "events",
+   "id": "91491068-8181-4074-9a43-0e6fbeaa9ad8",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a5749c35-d0d2-4a10-9bef-d693597d62aa",
+   "set": {
+    "lat": 25.41824,
+    "lng": 55.4392
+   }
+  },
+  {
+   "table": "deals",
+   "id": "972d4364-1e7a-477f-bdd7-75d3587aebe2",
+   "set": {
+    "lat": 25.42003,
+    "lng": 55.44083
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a4b24e5b-fa87-48a8-95a4-970c05e79764",
+   "set": {
+    "lat": 25.585964,
+    "lng": 56.354902
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3c50827f-69f1-4413-8118-852d58d7d5f8",
+   "set": {
+    "lat": 25.192697,
+    "lng": 55.28677
+   }
+  },
+  {
+   "table": "deals",
+   "id": "64efc20a-bd00-42c2-acd4-d9de39c7f472",
+   "set": {
+    "lat": 25.192697,
+    "lng": 55.28677
+   }
+  },
+  {
+   "table": "places",
+   "id": "35d71acf-dbf9-4b55-a201-8ec7d3a2f883",
+   "set": {
+    "lat": 24.173251,
+    "lng": 55.735586
+   }
+  },
+  {
+   "table": "places",
+   "id": "b23e8c3b-6a4d-4e3e-a121-b8957fc5e2f5",
+   "set": {
+    "lat": 25.570573,
+    "lng": 55.834676
+   }
+  },
+  {
+   "table": "places",
+   "id": "380168c2-03c6-49cb-858f-1eda754652b4",
+   "set": {
+    "lat": 24.41245,
+    "lng": 54.47427
+   }
+  },
+  {
+   "table": "places",
+   "id": "1648dbd3-4104-433c-9387-db057e92678a",
+   "set": {
+    "lat": 25.21028,
+    "lng": 55.24448
+   }
+  }
+ ]
+}

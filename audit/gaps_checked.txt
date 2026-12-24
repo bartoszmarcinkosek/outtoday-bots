@@ -671,3 +671,51 @@
 2026-12-24 | 940c6b4e-a7e1-4909-8475-b5c22a590227 | pin none
 2026-12-24 | a1c997c0-7880-42a1-b3e1-0cb96c753106 | pin none
 2026-12-24 | 5c9939b9-a595-491e-892f-948f7a1165ed | desc none (opis już pełny)
+2026-12-25 | 2b5201bd-75fd-4de6-af5b-fc9d4f5612df | pin set
+2026-12-25 | 91491068-8181-4074-9a43-0e6fbeaa9ad8 | pin set
+2026-12-25 | a5749c35-d0d2-4a10-9bef-d693597d62aa | pin set
+2026-12-25 | 972d4364-1e7a-477f-bdd7-75d3587aebe2 | pin set
+2026-12-25 | a4b24e5b-fa87-48a8-95a4-970c05e79764 | pin set
+2026-12-25 | 3c50827f-69f1-4413-8118-852d58d7d5f8 | pin set
+2026-12-25 | 64efc20a-bd00-42c2-acd4-d9de39c7f472 | pin set
+2026-12-25 | 35d71acf-dbf9-4b55-a201-8ec7d3a2f883 | pin set
+2026-12-25 | b23e8c3b-6a4d-4e3e-a121-b8957fc5e2f5 | pin set
+2026-12-25 | 380168c2-03c6-49cb-858f-1eda754652b4 | pin set
+2026-12-25 | 1648dbd3-4104-433c-9387-db057e92678a | pin set
+2026-12-25 | a8140668-4112-4207-957e-ad59c329faa8 | pin none (OSM brak)
+2026-12-25 | c40f32ab-7d03-4cc5-b17e-75ce8cf1dd8f | pin none (OSM zwraca ulicę)
+2026-12-25 | d7901c08-ed95-41d7-8dd6-979112530066 | pin none (OSM: inny lokal)
+2026-12-25 | de53cfa4-28ff-4b8a-9723-d7d550f1c653 | pin none (OSM brak)
+2026-12-25 | 78fbd267-b2df-4983-aef2-6a26fb3cb934 | pin none (OSM brak)
+2026-12-25 | 0dbaf302-570c-42a1-be1b-9b0f3a7098b8 | pin none (strona zamknięta dla bota)
+2026-12-25 | 07163c56-39ed-48e7-9d29-44899ec67b14 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 07233364-9097-4d63-abe4-e109facd4bbd | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 07f704c3-da4e-4715-b3e9-95a0d9887ce0 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 0ea11b3f-058b-4923-ae44-906fea4c9330 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 12123265-c29e-4be2-83b2-9747aca04cb7 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 13cf08f2-e02e-43f6-861a-69d06a26f819 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 19df5fd5-e874-441b-9e81-d258622574c7 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | 1b7241ef-7c29-41ae-a847-fdaf96fb6892 | pin none (wycieczka z odbiorem z hotelu – brak jednego miejsca)
+2026-12-25 | aeb996c1-82f1-4fe4-a7f0-53e8c65a2a30 | pin none (PIN_FAR: trasa rowerowa Marina → Burj Khalifa, dwa miejsca)
+2026-12-25 | b070541c-ae01-467d-8638-1a731ef9a74b | pin ok (PIN_FAR: Nad Al Sheba 4, granica dzielnic)
+2026-12-25 | ce066a32-f5ef-42b7-bcdd-cd1dfb480f4d | pin ok (PIN_FAR: zgodna z OSM – Etihad Modern Art Gallery)
+2026-12-25 | 0f9dbd90-df37-43e6-b8fb-7f66da79951a | desc none
+2026-12-25 | 7e0f686b-aadd-4a76-8638-ac32a2cd2c80 | desc none
+2026-12-25 | b816c707-92ee-4e84-baa9-642b549a39ed | desc none
+2026-12-25 | 09078754-a3b7-45d4-a962-8061acc41901 | desc none
+2026-12-25 | 1deb9a6f-5119-4edf-bc18-3699a545cea6 | desc none
+2026-12-25 | 423f893a-426f-45fa-9589-bbc5f3c8be21 | desc none
+2026-12-25 | 43fd00af-5639-4af8-88ba-afe6e46ade58 | desc none
+2026-12-25 | 674feaa1-a560-4b3d-ad1f-75d15845500f | desc none
+2026-12-25 | b3dfb4d3-b321-490d-8397-b3cbdae1b1cc | desc none
+2026-12-25 | b46f7da9-9987-40cc-a683-ea4c2a06e8fd | desc none
+2026-12-25 | b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | desc none
+2026-12-25 | c12d510f-db70-4e8e-9ea4-0b1da3bfefd2 | desc none
+2026-12-25 | cfc63a0e-28a8-46f9-b61c-373349c7fa2c | desc none
+2026-12-25 | e120652b-48f9-450f-852e-6402f538c80e | desc none
+2026-12-25 | 0dbaf302-570c-42a1-be1b-9b0f3a7098b8 | desc none
+2026-12-25 | 0fdf9af8-fbbe-4f32-b526-b3675dce4703 | desc none
+2026-12-25 | a012a140-87d1-4905-8aa3-ada770b178b6 | desc none
+2026-12-25 | bcb6a1a8-f3e3-4f4c-8442-e28ab97f31d5 | desc none
+2026-12-25 | ec21df5b-183c-4c37-8e08-f8c22c90a576 | desc none
+2026-12-25 | ff8865df-379f-4c26-b6b6-db41135ae045 | desc none

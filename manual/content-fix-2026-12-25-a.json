@@ -1,0 +1,302 @@
+{
+ "note": "Kontrola 03:07 (25.12.2026): poprawki po sprawdzeniu na stronach organizatorów, lokali i sprzedawców biletów. Zdjęte: duplikaty, wyprzedane, minione wycieczki Meetup z rokiem 2027, losowanie w centrum handlowym, pakiet pobytu, brunch już zapisany jako oferta.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "cd7a64cd-f40a-47d2-9b3d-ce6aa862e814",
+   "expect": "KINO Live in Concert",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2b6c965-1deb-427b-9209-e4b0cf596a4c",
+   "expect": "Little Entrepreneur Market",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb50bc8a-dd48-4d1d-b37d-68de4be9e130",
+   "expect": "Spanish Christmas Menu at Marcella",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8c61865e-56e7-4ea2-a2e5-eb1eb32bc819",
+   "expect": "Christmas Festive Menu at Mika",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a7bf0174-2e35-438c-a909-f2dfbe95b8cb",
+   "expect": "Raclette Lunch at BDP Chalet",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8ef27e5-19ae-4712-b045-d43055a362c4",
+   "expect": "Punks in Love",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "874fc1ea-5386-4d38-b5e7-d95b350bb608",
+   "expect": "School Holiday Weekday Day Pass",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e5d1adae-6952-4617-a6c8-92783f326808",
+   "expect": "Nautiluna Seafood Night Brunch",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "20971442-3073-480b-b72e-2ef2cdd9d1fe",
+   "expect": "Mini Highlander Loop",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "99e92849-7f82-45a6-8a64-8a223e4748a6",
+   "expect": "Yabanah Village Hike",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e8a9515e-4744-45f4-b1f9-e2de1a065f1b",
+   "expect": "Red Wall Hike",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4a693a9c-d7d5-4883-a481-444a3ab51771",
+   "expect": "Wadi Camp & BBQ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c2343947-c984-42cd-97a1-2a6729661c73",
+   "expect": "Tribute to Michael Jackson",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "af7032b0-faaf-4a4d-ac95-755e4c6859ff",
+   "expect": "Coldplay & Imagine Dragons at Al Wadi Desert",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "375dd602-bd51-4d5c-b792-f135118771c2",
+   "expect": "Christmas Day at The Coterie",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46b1f3e0-1db8-4b4d-889c-ca6581c759b5",
+   "expect": "Logs & Embers",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8001ecc3-8eb9-4192-a069-0f2b6b143ba9",
+   "expect": "MiMi's Pool Club",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ac25028a-fcd8-4e36-987a-778722e6860c",
+   "expect": "Beachfront Brunch at Cielo",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d6f87efa-ed6c-4f48-bb93-5a115559efe2",
+   "expect": "Goose Island Tap House",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f79dace6-f3bc-44ad-8fb4-7b0f8b733de5",
+   "expect": "Christmas Day Brunch at NUM",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "322b9c46-a769-4c6a-b08b-9e059cda5717",
+   "expect": "Crescendo Brunch at The Beach House",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cedbda44-ae6f-46b9-9f2a-f9d90db71b9f",
+   "expect": "Winter Bonanza Prize Draw",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "a3c8f827-10ba-42cb-ac84-257d054fa972",
+   "expect": "Urban Staycation",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7d2627e-9404-405c-b45b-2ec6f296fbe9",
+   "expect": "Line-up (Main Stage)",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "db279a66-1bb6-4401-9d90-c66d0e93d914",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "db3b5a2b-b9ee-4a01-8cf0-23c5e48f57fe",
+   "set": {
+    "start_time": "09:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8451e674-5520-4947-ad97-37fe63e213cf",
+   "set": {
+    "start_time": "14:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "62bc8a1f-a1eb-4887-937e-61293bcc3dbe",
+   "set": {
+    "start_time": "17:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "906f652b-0686-4e18-9ba8-5aa94dde8afe",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "16d46b10-7606-45c3-9df8-eccfe55f0ca9",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8799f446-1212-429c-a0c4-0f7d01dda13c",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "23:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4264a565-c948-45d5-8b2c-7fee7b201b18",
+   "set": {
+    "price_text": "From AED 89"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f41c94af-4c73-47ed-b435-ccf21aa6633d",
+   "set": {
+    "price_text": "From AED 75"
+   }
+  },
+  {
+   "table": "places",
+   "id": "974e4dc0-a9d2-4890-9b45-258fd7743779",
+   "set": {
+    "city": "Dubai"
+   },
+   "expect": "Northern Emirates Private Day Tour"
+  },
+  {
+   "table": "places",
+   "id": "59e9ff63-c94a-4ce3-a58e-eec0e1fb92cb",
+   "set": {
+    "hours_text": "Mon–Fri 14:00–23:00; Sat–Sun 10:00–22:00"
+   }
+  },
+  {
+   "table": "places",
+   "id": "d3a88177-61c2-4c81-a317-497d7125cd43",
+   "set": {
+    "hours_text": "Daily 19:30–22:30; boarding from 18:45"
+   }
+  },
+  {
+   "table": "events",
+   "id": "990eb7c3-1265-4382-85bf-414c69e5f8bf",
+   "expect": "Rahat Fateh Ali Khan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "aeff2c7a-f475-4659-b16c-62b680b43e0d",
+   "expect": "The Jury Experience",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
