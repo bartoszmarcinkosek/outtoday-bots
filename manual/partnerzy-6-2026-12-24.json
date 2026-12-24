@@ -1,0 +1,83 @@
+{
+ "note": "24.12.2026: GYG/Viator, rodzaje których nie ma na Platinumlist (Bartosz 16:27)",
+ "places": [
+  {
+   "name": "Abu Dhabi Helicopter Tour",
+   "category": "daytrips",
+   "area": "Zayed Port",
+   "city": "Abu Dhabi",
+   "hours_text": "17-minute flight",
+   "price_text": "From USD 192",
+   "description": "See Abu Dhabi from the air on a shared flight for up to 6 people. Hotel transfers and headsets are included; front seats cost extra. The limit is 110 kg per passenger. Not suitable during pregnancy or with heart problems.",
+   "official_url": "https://www.getyourguide.com/abu-dhabi-l494/abu-dhabi-skyscrapers-and-corniche-road-helicopter-tour-t434672/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Falcon Aviation Services"
+  },
+  {
+   "name": "Dubai Parks and Resorts 2-Park Pass",
+   "category": "attractions",
+   "area": "Dubai Parks and Resorts",
+   "city": "Dubai",
+   "hours_text": "Valid for 1 day",
+   "price_text": "From USD 97",
+   "description": "Visit two parks in one day: choose from MOTIONGATE, LEGOLAND Dubai, LEGOLAND Water Park and Real Madrid World. LEGOLAND Water Park is closed on Wednesdays. Free cancellation up to 24 hours before.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-dubai-parks-and-resorts-multi-parks-pass-t118780/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Dubai Pub Crawl with Party Bus",
+   "category": "daytrips",
+   "area": "Al Habtoor City",
+   "city": "Dubai",
+   "hours_text": "Saturday 8 PM–1 AM",
+   "price_text": "From USD 61",
+   "description": "Visit four nightlife venues in one evening with party guides, a private bus with karaoke, priority entry and a shot at each stop. Other drinks and food cost extra. For ages 21 and over; bring your ID.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-pub-crawl-nightlife-tour-t430278/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Guided E-Bike Tour from Dubai Marina to Burj Khalifa",
+   "category": "daytrips",
+   "area": "Dubai Marina",
+   "city": "Dubai",
+   "hours_text": "4 hours",
+   "price_text": "From USD 69",
+   "description": "Ride an electric bike across the city with a guide, in a group of up to 8. The route passes Burj Al Arab, the Jumeirah beaches and the Tolerance Bridge and ends in Downtown. Water is included and infant seats are available.",
+   "official_url": "https://www.viator.com/tours/Dubai/Dubai-Electric-Bicycle-Tour/d828-471354P1",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator"
+  },
+  {
+   "name": "Small-Group Sailing Trip with Swimming Stop",
+   "category": "daytrips",
+   "area": "Port Rashid Marina",
+   "city": "Dubai",
+   "hours_text": "2 hours",
+   "price_text": "From USD 123",
+   "description": "Sail on a 34-foot yacht with up to 8 guests, with views of the Dubai skyline and a 30-minute stop to swim near The World islands. Paddleboard, snorkel masks, towels and soft drinks are included.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/2-hrs-sailboat-group-tour-with-burj-khalifa-skyline-views-t602186/",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide – Bliss Yachting"
+  },
+  {
+   "name": "Abu Dhabi Street Food Walking Tour",
+   "category": "daytrips",
+   "area": "Madinat Zayed",
+   "city": "Abu Dhabi",
+   "hours_text": "About 3 hours",
+   "price_text": "From USD 116",
+   "description": "Walk through one of Abu Dhabi's oldest neighbourhoods with a food guide and taste snacks at six stops. The group has up to 10 people, and water and an audio receiver are included. You need to be fit enough for a longer walk.",
+   "official_url": "https://www.viator.com/tours/Madinat-Zayed/Abu-Dhabi-Street-Food-Tour/d51315-44548P30",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Frying Pan Adventures"
+  }
+ ]
+}
