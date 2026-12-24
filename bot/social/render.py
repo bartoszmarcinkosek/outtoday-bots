@@ -239,11 +239,19 @@ def bgr(p): return cv2.cvtColor(np.array(p.convert("RGB")), cv2.COLOR_RGB2BGR)
 def ease(t): return t * t * (3 - 2 * t)
 
 
-def reel(intro, items, path, cover_path):
-    """intro = (kolor, kicker, [linie], stopka); items = [(zdjęcie, kategoria, tytuł, kiedy, gdzie, cena)]."""
+def reel(intro, items, path, cover_path, intro_img=None):
+    """intro = (kolor, kicker, [linie], stopka); items = [(zdjęcie, kategoria, tytuł, kiedy, gdzie, cena)].
+    intro_img: okładka posta (np. ze zdjęciem) – staje się pierwszą klatką, więc TikTok pokaże ją jako okładkę (Bartosz 24.12)."""
     col, kicker, lines, foot = intro
     p = _ff(path)
     im = Image.new("RGBA", (RW, RH), PAL[col] + (255,)); d = ImageDraw.Draw(im)
+    if intro_img:
+        ci = Image.open(intro_img).convert("RGB"); ci = ci.resize((RW, int(ci.height * RW / ci.width)), Image.LANCZOS)
+        im.paste(ci, (0, (RH - ci.height) // 2))
+        ib = bgr(im); cv2.imwrite(cover_path, ib, [cv2.IMWRITE_JPEG_QUALITY, 95])
+        for _ in range(int(2.2 * FPS)): p.stdin.write(ib.tobytes())
+        prev = ib
+        return _reel_items(p, items, prev, path)
     logo(im, 80, 250, 84)   # strefa bezpieczna TikTok/IG Reels: góra ~230 px i dół ~500 px zasłania interfejs
     d.text((80, 700), kicker, font=sans(36, "SemiBold"), fill=light(PAL[col], .7)); y = 770
     ls, fs = fit_lines(d, " ".join(lines), RW - 260, 116, 80, 3)
@@ -252,6 +260,10 @@ def reel(intro, items, path, cover_path):
     ib = bgr(im); cv2.imwrite(cover_path, ib, [cv2.IMWRITE_JPEG_QUALITY, 95])
     for _ in range(int(1.8 * FPS)): p.stdin.write(ib.tobytes())
     prev = ib
+    return _reel_items(p, items, prev, path)
+
+
+def _reel_items(p, items, prev, path):
     for n, (ph, cat, t, wn, wh, pr) in enumerate(items):
         big = bgr(cover(Image.open(ph).convert("RGB"), int(RW * 1.07), int(RH * 1.07)))
         o = Image.new("RGBA", (RW, RH), (0, 0, 0, 0)); o.alpha_composite(grad(RW, RH, int(RH * .62), NAVY, 250)); od = ImageDraw.Draw(o)
