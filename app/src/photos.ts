@@ -3122,6 +3122,10 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a1c997c0-7880-42a1-b3e1-0cb96c753106', ['sharjah_corniche-1']],  // Sharjah Corniche – dhow i wieżowce Szardży nad wodą
   ['f69683b4-8321-432a-a7b3-df56d8312f23', ['gallery_space-1']],  // Hamriyah Studios – jasna przestrzeń wystawowa
   ['6050a6f2-f970-43b0-9244-f9f6de654351', ['classic_car-1']],  // Sharjah Classic Cars Museum – klasyczne auto
+  ['07233364-9097-4d63-abe4-e109facd4bbd', ['lm_qasr_al_watan-13']],  // Afternoon Tour of Qasr Al Watan and the Grand Mosque – wnętrze pałacu
+  ['0c0cbc07-1bf2-47cb-b6cb-ad439378d164', ['dhow_dinner-1']],  // Luxury Dinner Cruise on Dubai Canal – dhow z gośćmi
+  ['2e352c24-f69b-4af4-9782-80043361078f', ['lm_p_yas_waterworld-1']],  // Yas Island Multi-Park Pass – zjeżdżalnie Yas Waterworld
+  ['9acf26f9-4fd1-4f9a-85f1-62926875ad0e', ['lm_p_etihad_towers-20']],  // Private Half-Day Abu Dhabi City Tour – Etihad Towers i fontanny
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
