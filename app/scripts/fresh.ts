@@ -1,12 +1,12 @@
 // 24.12.2026 (Supabase: przekroczony limit transferu 5,5 GB): Snapshot i kontrola zdjęć pobierały całą bazę (ok. 1 MB) ponad 100 razy
 // dziennie, także bez żadnej zmiany. Teraz: bierzemy ostatni plik z GitHuba (darmowy) i dociągamy z bazy tylko nowe i zmienione karty.
-// Co 3 godziny pełny odczyt – łapie poprawki zapisane bez updated_at (niektóre stare skrypty go nie ustawiają).
+// Co 6 godzin pełny odczyt – łapie poprawki zapisane bez updated_at (niektóre stare skrypty go nie ustawiają).
 import { fetchFromDb, SNAPSHOT_URLS } from '../src/api';
 import { SUPABASE_KEY, SUPABASE_URL } from '../src/config';
 
 type Row = Record<string, any>;
 export type Fresh = { events: Row[]; places: Row[]; deals: Row[]; fullAt: string };
-const FULL_EVERY_H = 3;
+const FULL_EVERY_H = 6; // Supabase liczy transfer PRZED kompresją: pełny odczyt = ok. 3,1 MB
 const today = () => new Date(Date.now() + 4 * 3600000).toISOString().slice(0, 10);
 const H = { apikey: SUPABASE_KEY, Authorization: `Bearer ${SUPABASE_KEY}` };
 
@@ -26,9 +26,9 @@ async function table(name: 'events' | 'places' | 'deals', old: Row[]): Promise<{
   const t = today();
   const flt = name === 'events' ? `&or=(end_date.gte.${t},and(end_date.is.null,start_date.gte.${t}))` : '';
   const prev = name === 'events' ? old.filter((e) => (e.end_date ?? e.start_date) >= t) : old;
-  // 300 ostatnio zmienionych kart + liczba wszystkich (kilka KB). Samo porównanie największej daty nie wystarcza:
+  // 120 ostatnio zmienionych kart + liczba wszystkich (kilka KB). Samo porównanie największej daty nie wystarcza:
   // jedna paczka poprawek ma tę samą godzinę, a plik mógł powstać w połowie jej zapisywania.
-  const top = await q(`${name}?select=id,updated_at&order=updated_at.desc.nullslast&limit=300${flt}`, { Prefer: 'count=exact' });
+  const top = await q(`${name}?select=id,updated_at&order=updated_at.desc.nullslast&limit=120${flt}`, { Prefer: 'count=exact' });
   const known = new Map(prev.map((r) => [r.id, r.updated_at ?? null]));
   if (top.total === prev.length && top.rows.every((r) => known.has(r.id) && known.get(r.id) === (r.updated_at ?? null))) return { rows: prev, changed: 0, gone: 0 };
   const now = new Map<string, string | null>();

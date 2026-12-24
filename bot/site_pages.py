@@ -275,7 +275,27 @@ def share_card(src: str | None, out: str) -> None:
     im.save(out, "JPEG", quality=72, optimize=True, progressive=True)
 
 
+_SNAP = None
+
+
+def _snap() -> dict:
+    """24.12.2026 (limit transferu Supabase): te same zatwierdzone karty z pliku apki na GitHubie; baza tylko, gdy plik jest stary albo zły."""
+    global _SNAP
+    if _SNAP is None:
+        try:
+            j = requests.get("https://raw.githubusercontent.com/bartoszmarcinkosek/outtoday-bots/data/snapshot.json", timeout=60).json()
+            age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(j["generatedAt"].replace("Z", "+00:00"))).total_seconds() / 3600
+            _SNAP = j if age < 6 and all(len(j[t]) > 100 for t in ("events", "places", "deals")) else {}
+        except Exception as e:
+            print("snapshot niedostępny:", str(e)[:100]); _SNAP = {}
+    return _SNAP
+
+
 def get(table: str, cols: str, extra: str = "") -> list:
+    rows = _snap().get(table)
+    if rows and all(c in rows[0] for c in cols.split(",")):
+        return [r for r in rows if table != "events" or (r.get("end_date") or r["start_date"]) >= today]
+    print(f"{table}: odczyt z bazy")
     out, off = [], 0
     while True:
         r = requests.get(f"{URL}/rest/v1/{table}?status=eq.approved&select={cols}{extra}&limit=1000&offset={off}", headers=H, timeout=60)

@@ -19,6 +19,7 @@ Uruchomienie lokalne: python bot/run.py --dry-run
 from __future__ import annotations
 
 import argparse
+import atexit
 import csv
 import datetime as dt
 import glob
@@ -919,6 +920,8 @@ QA_GATE_WORKFLOWS = {"Events bot", "Hotel offers (all UAE)", "Instagram (officia
 
 
 class DB:
+    moved = 0
+
     def __init__(self, url: str, key: str):
         self.base = url.rstrip("/") + "/rest/v1"
         self.h = {"apikey": key, "Content-Type": "application/json"}
@@ -950,6 +953,7 @@ class DB:
             r = self._retry(lambda: requests.get(f"{self.base}/{table}", headers={**self.h, "Range": f"{start}-{end}"},
                                                  params=p, timeout=30))
             r.raise_for_status()
+            DB.moved += len(r.content)  # 24.12.2026: licznik transferu (Supabase liczy przed kompresją)
             page = r.json()
             out += page
             if len(page) < end - start + 1:
@@ -1055,6 +1059,12 @@ class DB:
         )
         if r.status_code >= 400:
             raise RuntimeError(f"upsert {table}: {r.status_code} {r.text[:300]}")
+
+
+@atexit.register
+def _transfer_log() -> None:
+    if DB.moved > 200_000:
+        print(f"[transfer] odczyt z bazy: {DB.moved / 1e6:.1f} MB ({os.path.basename(sys.argv[0])})")
 
 
 def gate_recheck(table: str, ident: str) -> bool:
