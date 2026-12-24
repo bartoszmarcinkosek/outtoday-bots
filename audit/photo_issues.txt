@@ -512,3 +512,5 @@
 2026-12-24 | event | a8140668-4112-4207-957e-ad59c329faa8 | Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  | got community-1 | AI: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament.
 2026-12-24 | event | d7901c08-ed95-41d7-8dd6-979112530066 | New Year's Day Party with Patch, Maamgi and Moudah | got dinner-82 | AI: Shows a dinner with a live oud musician, not a DJ nightlife party.
 2026-12-24 | place | 813ae47b-e643-46a1-9abe-8e2e75f08e4b | Mleiha Archaeological Centre | got lm_p_mleiha_national_park-2 | AI WEAK: Shows an outdoor dig pit, not the indoor museum centre the card describes
+2026-12-24 | event | 795b365c-0efa-4483-998f-47c1b2334812 | The Winter Garden | got family-4 | AI: Beach and sea shown for an inland club event in a winter garden
+2026-12-24 | event | e7d2627e-9404-405c-b45b-2ec6f296fbe9 | DXB Winter Festival Today's Line-up (Main Stage) | got festivals-1 | AI: Card is a daytime item starting 15:30 at a mall stage, but the photo is clearly night.

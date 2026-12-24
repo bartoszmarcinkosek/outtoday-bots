@@ -442,4 +442,6 @@ export const PHOTO_OFF = new Set<string>([
   'a8140668-4112-4207-957e-ad59c329faa8', // Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  – AI 2026-12-24: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament. (było community-1)
   'd7901c08-ed95-41d7-8dd6-979112530066', // New Year's Day Party with Patch, Maamgi and Moudah – AI 2026-12-24: Shows a dinner with a live oud musician, not a DJ nightlife party. (było dinner-82)
   'fb84c31c-3524-44e4-864d-a7585c7e5e8f', // Private Hatta Safari with Honeybee Garden – AI 2026-12-24: Prominent text sign in the photo; it reads as a text element, not a clean place picture. (było lm_p_hatta-2)
+  '795b365c-0efa-4483-998f-47c1b2334812', // The Winter Garden – AI 2026-12-24: Beach and sea shown for an inland club event in a winter garden (było family-4)
+  'e7d2627e-9404-405c-b45b-2ec6f296fbe9', // DXB Winter Festival Today's Line-up (Main Stage) – AI 2026-12-24: Card is a daytime item starting 15:30 at a mall stage, but the photo is clearly night. (było festivals-1)
 ]);
