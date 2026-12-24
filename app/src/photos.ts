@@ -1829,6 +1829,24 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['3a48ae15-8b86-4363-add4-a1222777ddff', ['camel-80']],  // Morning Desert Safari in Ras Al Khaimah
+  ['f2487856-490e-4ef9-ae8a-7db01716489d', ['lm_p_al_qawasim_corniche-2']],  // Private Deep-Sea Fishing Trip in Ras Al Khaimah
+  ['38f8a313-1bd4-4c9b-a3ae-db34cbac1243', ['lm_p_wadi_shawka-2']],  // Private Desert Drive and Wadi Shawka Pools from Dubai
+  ['974e4dc0-a9d2-4890-9b45-258fd7743779', ['lm_p_ajman_museum-2']],  // Northern Emirates Private Day Tour from Dubai
+  ['4b36ceca-9006-4d9b-b36e-95a0c5315b6f', ['lm_louvre-1']],  // Grand Mosque and Louvre Abu Dhabi Tour
+  ['92d9e250-6372-4e27-8d6d-6adf9303d977', ['lm_p_etihad_towers-21']],  // Abu Dhabi City Coach Tour with the Grand Mosque
+  ['ddee5be2-2f19-4297-929a-189f666cf23f', ['lm_p_etihad_towers-1']],  // Abu Dhabi Island-Hopping Cruise
+  ['9954c536-b30d-4412-8ada-3e54bc4beb95', ['jetski-1']],  // Jet Ski Ride at Radisson Blu Abu Dhabi
+  ['ac972f41-49bf-45fb-87da-4130a4e79349', ['desert-81']],  // Abu Dhabi City Tour and Desert Safari in One Day
+  ['ea03824c-33b1-47c7-a2ff-294f74a77625', ['lm_p_baps_mandir-1']],  // BAPS Hindu Mandir and Grand Mosque Tour from Dubai
+  ['cb06a535-adcf-4fc5-b989-e1b4fc2e6e62', ['lm_p_abra_creek-3']],  // Old Dubai Walking Tour with Abra Ride
+  ['76fd7a41-bf68-4593-a77a-27e6fe755110', ['lm_burj_al_arab-31']],  // Jet Ski Tour to Burj Al Arab
+  ['1536ec0d-fb14-4832-b482-2afd9857b5e1', ['buggy-1']],  // Self-Drive Desert Buggy with Optional BBQ Dinner
+  ['b19960ef-be2e-4c00-803f-04a26a93263e', ['quad_bike-2']],  // Quad Bike or Buggy Ride at Al Badayer
+  ['e826c5b2-09bd-4ef6-befe-f73c2a496f58', ['lm_p_hatta_heritage_village-1']],  // Hatta Day Tour from Dubai with Kayaking
+  ['2181ff0e-1e7e-4a58-856b-63b5c11cf3fd', ['lm_p_spice_souk-1']],  // Perfume-Making Workshop and Souk Walk
+  ['b9443be5-d8ef-471a-98c7-8ce26871b5de', ['flyboard-1']],  // Flyboard Session at Dukes The Palm
+  ['35d71acf-dbf9-4b55-a201-8ec7d3a2f883', ['lm_p_al_ain_zoo-2']],  // Al Ain Zoo Safari Truck Experience
   ['f49721b3-9d13-4497-a3ef-93d9cdfa644e', ['desert-80']],  // RAK safari (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['68b0d272-311d-47d0-b11b-2adfc76c5270', ['trail_mountain-1']],  // Wadi Hike Hajar (Viator/GetYourGuide partia 1, 24.12, obejrzane)
   ['1b7241ef-7c29-41ae-a847-fdaf96fb6892', ['lm_p_al_bidya_mosque-1']],  // East Coast (Viator/GetYourGuide partia 1, 24.12, obejrzane)
