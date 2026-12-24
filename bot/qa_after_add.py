@@ -380,6 +380,11 @@ for e in {x["id"]: x for x in events}.values():
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
     near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,official_url", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
+    # 24.12.2026 11:07 (część I): dwie karty tego samego wydarzenia z JEDNEJ partii bramki nie były ze sobą porównywane (obie czekały,
+    # a porównanie brało tylko zatwierdzone) – „MoBlack at Nammos Dubai” i „Afro House Afternoon with MoBlack” (2.01, dwa posty tego
+    # samego konta) weszły razem. Druga karta z pary (wyższe id) jest porównywana także z pierwszą; pierwsza przechodzi.
+    near = near + [x for x in events if x["id"] in GATE_IDS and x["id"] < e["id"] and x.get("city") == e.get("city")
+                   and x.get("start_date") and x["id"] not in {o["id"] for o in near} and x["id"] not in autorej]
     for o in near:
         # ten sam dzień startu + podobny tytuł = duplikat; inny dzień to zwykle osobny punkt programu festiwalu
         if o["id"] != e["id"] and o["start_date"] == e["start_date"] and R.titles_match(o["title"], e["title"]) \
@@ -422,7 +427,14 @@ for e in {x["id"]: x for x in events}.values():
     # pary z dwoma prawdziwymi terminami zostają; prawdziwy drugi termin → para do audit/qa_not_dupes.txt).
     if e.get("official_url") and (re.search(r"platinumlist|virginmegastore|ticketmaster|coca-cola-arena|etihadarena|dubaiopera", e["official_url"], re.I)
                                   or ((SINCE or e["id"] in GATE_IDS) and re.search(r"feverup\.com/m/\d+", e["official_url"], re.I))):
-        for o in db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}):
+        # 24.12.2026 11:07 (część I): ten sam bilet Platinumlist bywa zapisany z numerem i bez („/event-tickets/110617/elvis-…” i
+        # „/event-tickets/elvis-…”) – porównanie całego adresu tego nie widziało („Elvis, Opera & Christmas Magic” 27.12 i 9.01).
+        _pls = re.search(r"platinumlist\.net/event-tickets/(?:\d+/)?([a-z0-9-]{6,})/?(?:[?#].*)?$", e["official_url"], re.I)
+        _same_ticket = (db.get("events", {"select": "id,title,start_date,official_url", "status": "eq.approved", "official_url": f"like.*platinumlist.net/event-tickets/*{_pls.group(1)}*", "limit": "20"})
+                        if _pls else db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}))
+        if _pls:
+            _same_ticket = [o for o in _same_ticket if re.search(r"/event-tickets/(?:\d+/)?" + re.escape(_pls.group(1)) + r"/?(?:[?#].*)?$", o.get("official_url") or "", re.I)]
+        for o in _same_ticket:
             # 17.12.2026: „Sotto La Neve – Christmas Dinner at L'Olivo” 25.12 i „Sotto La Neve Christmas Eve Dinner” 24.12 – ten sam bilet,
             # tytuły zbyt różne dla titles_match → wystarczy wspólne nietypowe słowo tytułu (tylko strony pojedynczego wydarzenia).
             # 22.12.2026: druga karta z datą, która już minęła, to wcześniejszy termin tego samego spektaklu (Furusiyya 12.12 → 9.01,

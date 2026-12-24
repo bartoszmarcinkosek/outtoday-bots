@@ -180,6 +180,8 @@ _SERIES_HOST = re.compile(r"meetup\.com|instagram\.com|facebook\.com", re.I)
 def _url_key(u):
     u = (u or "").split("?")[0].split("#")[0].rstrip("/").lower()
     u = re.sub(r"^https?://(www\.)?", "", u)
+    # 24.12.2026: ten sam bilet Platinumlist z numerem i bez numeru w adresie to jeden klucz
+    u = re.sub(r"(platinumlist\.net/event-tickets)/\d+/", r"\1/", u)
     return u if u.count("/") >= 1 and not _SERIES_HOST.search(u) else ""
 
 
