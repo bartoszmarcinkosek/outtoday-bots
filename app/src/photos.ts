@@ -1829,6 +1829,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['64efc20a-bd00-42c2-acd4-d9de39c7f472', ['happy_hour-8']],  // Cheese & Grape Night (Hotel Indigo) – deska serów i wino, a dostawał taras z koktajlami (tester B 25.12)
+  ['37ea13b8-f44a-4fe8-88a5-2582216d1446', ['food-51']],  // The Burger Social (Open Sesame) – burger z dodatkiem, a dostawał piwo i skrzydełka (tester B 25.12)
+  ['a4fe42c6-9c11-4cdc-9c99-25a4d4d77e3a', ['food-51']],  // Soul Food Deal (Atlon Bar & Bistro) – danie i napoje w bistro, a dostawał plażowy lounge z ogniskiem (tester B 25.12)
   ['8a70f06a-1f6c-4363-8db9-3853a2a87890', ['cinema_indoor-90']],  // Home Alone (Alserkal) – seans filmu, a dostawał rzeźbę w galerii (tester A 25.12)
   ['dccd688f-2b38-44bf-af7d-b6ed8dfbebaf', ['dj-41']],  // Darmon in the Booth (Bâoli) – DJ w lokalu, a dostawał scenę festiwalu z laserami (tester A 25.12)
   ['4c2e9e2a-9a7b-4f78-8444-1f25f83c71d3', ['dj-51']],  // Afro House Afternoon with MoBlack (Nammos, plaża, popołudnie) – a dostawał nocną scenę z laserami (tester A 25.12)

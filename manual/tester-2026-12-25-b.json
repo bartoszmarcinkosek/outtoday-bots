@@ -1,0 +1,33 @@
+{
+ "note": "Tester B 25.12.2026: 140 kart (miejsca bez odznaki: parki, atrakcje, wycieczki partnerskie; nowe oferty Hotel Indigo i Atlon; świąteczne lunche 25.12). Odrzucona promocja grupowa biletów na balon (pakiet biletów, nie wyjście – balon jest osobną kartą). Odznaki: BOUNCE Sharjah (własna strona bounce.ae), Blossoms Park (strona projektu Dubai Municipality). Pinezka trolley tour → SMCCU (Al Fahidi), była w Downtown.",
+ "update_event_ids": [],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [
+  "12feaa93-12f4-4ddf-9dae-eb55c9555307"
+ ],
+ "update_place_ids": [
+  {
+   "id": "b070541c-ae01-467d-8638-1a731ef9a74b",
+   "set": {
+    "official_url": "https://www.dm.gov.ae/projects/blossoms-park/"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "e150e352-5963-4d5b-8334-2df11c7f9786",
+  "b070541c-ae01-467d-8638-1a731ef9a74b"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "78b9e36c-ae86-4563-87f6-45b5f9288398",
+   "set": {
+    "lat": 25.2637,
+    "lng": 55.3003
+   }
+  }
+ ]
+}
