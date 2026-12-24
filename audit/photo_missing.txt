@@ -1,5 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-25 03:21 Dubaj – nadpisywane po każdym przebiegu
-PA|event|7736e711-164f-4ea3-ac6c-ebb1028c3504|Dubai|sport|-|Free Wellness Sessions at The Ripe Market – Academy Park|The Ripe Market – Academy Park
-PA|place|a55b766e-dae7-46b5-b6bd-b871be993933|Dubai|daytrips|-|Dubai Layover Tour with Burj Khalifa Ticket|Pick-up in Dubai
-PA|place|3cbfc10c-755d-4a1f-b89c-892e5ca9e75c|Abu Dhabi|daytrips|-|Grand Mosque Half-Day Tour from Dubai|Pick-up in Dubai
-PA|place|4b36ceca-9006-4d9b-b36e-95a0c5315b6f|Abu Dhabi|daytrips|-|Grand Mosque and Louvre Abu Dhabi Tour|Pick-up in Abu Dhabi
+# Karty bez zdjęcia (ikonka), stan 2026-12-25 03:35 Dubaj – nadpisywane po każdym przebiegu
