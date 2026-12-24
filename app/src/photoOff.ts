@@ -453,4 +453,5 @@ export const PHOTO_OFF = new Set<string>([
   'a55b766e-dae7-46b5-b6bd-b871be993933', // Dubai Layover Tour with Burj Khalifa Ticket – AI 2026-12-24: A rural mountain landscape doesn't match a Dubai city tour with Burj Khalifa and Palm views. (było daytrips-1)
   '43028b95-bb42-4b76-9ca2-c1a714c0afee', // Christmas Party – AI 2026-12-24: Shows alcohol (wine bottles) on a card in Sharjah, where alcohol imagery is not allowed. (było xmas-119)
   '437be6db-6bf5-4a8b-87d0-e9c01da5b574', // Flipped Pop-up Christmas Party – AI 2026-12-24: Card is in Sharjah, where alcohol is not allowed, and a wine bottle is visible in the photo. (było xmas-119)
+  '7736e711-164f-4ea3-ac6c-ebb1028c3504', // Free Wellness Sessions at The Ripe Market – Academy Park – AI 2026-12-24: Shows a boxing match, but the card is a free yoga and wellness event at a market. (było sport-4)
 ]);
