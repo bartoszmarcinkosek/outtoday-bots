@@ -3149,6 +3149,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['db1048d2-4958-41be-88d1-8177f0bd3fa6', ['bathhouse-40']],  // Platinumlist 24.12
   ['0e01ee42-c3b3-48ed-9d73-fb4aa829a0d7', ['afternoon_tea-50']],  // Platinumlist 24.12
   ['0b75cb2d-9047-4120-9fba-a25c82067e8f', ['breakfast-1']],  // Platinumlist 24.12
+  ['0e406798-b2de-4be5-bc1b-fa50a63ece99', ['helicopter-40']],  // GYG/Viator 24.12
+  ['188bc7f8-43da-4411-8564-b3cb37ed20ce', ['sailboat-40']],  // GYG/Viator 24.12
+  ['33862801-8a6f-44d7-aff5-421197a97151', ['street_snacks-40']],  // GYG/Viator 24.12
+  ['3dd2a88d-1f4f-4511-bc49-8eb7856ea395', ['party_bus-40']],  // GYG/Viator 24.12
+  ['aeb996c1-82f1-4fe4-a7f0-53e8c65a2a30', ['ebike-40']],  // GYG/Viator 24.12
+  ['b6ac999e-be50-44c6-bc6e-9f5f4029881f', ['lm_p_motiongate_dubai-2']],  // GYG/Viator 24.12
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
