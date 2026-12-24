@@ -269,3 +269,6 @@ neon_game-1 | ByjSBS0SPMc | center
 butterfly_leaf-1 | JHar504Vb8A | center
 golf_indoor-1 | UaJWRX_sAHc | center
 quad_bike-2 | 4oLgMhbnUOA | center
+chess_hall-1 | besxHef_Bi4 | center
+gym_circuit-1 | CTDKI038S9Q | center
+mussels-1 | GHD_ec2-L1w | center
