@@ -24,7 +24,7 @@ for arg in sys.argv[1:]:
             found = True
             fresh = (now - dt.datetime.fromisoformat(r["created_at"])).total_seconds() < 30 * 3600 if r.get("created_at") else False
             why = []
-            if r.get("lat") is None: why.append("brak pinezki")
+            if r.get("lat") is None and r.get("category") != "daytrips": why.append("brak pinezki")
             if len((r.get(text) or "").strip()) < (30 if tb == "deals" else 60): why.append("krótki opis")
             if tb == "events" and not r.get("is_free") and not (r.get("price_text") or "").strip(): why.append("brak ceny")
             held = fresh and bool(why) and not (tb == "events" and r["start_date"] <= tomorrow)

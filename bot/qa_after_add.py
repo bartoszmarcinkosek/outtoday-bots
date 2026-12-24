@@ -112,14 +112,14 @@ for e in new_ev:
 deals = db.get("deals", {"select": "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until", "id": f"in.({','.join(dl_ids)})"}) if dl_ids else []
 for e in new_dl:
     deals += db.get("deals", {"select": "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until", "title": f"eq.{e['title']}", "venue": f"eq.{e.get('venue','')}"})
-places = db.get("places", {"select": "id,name,city,official_url,status,category,description", "id": f"in.({','.join(pl_ids)})"}) if pl_ids else []
+places = db.get("places", {"select": "id,name,city,official_url,status,category,description,source_name", "id": f"in.({','.join(pl_ids)})"}) if pl_ids else []
 for p in new_pl:
-    places += db.get("places", {"select": "id,name,city,official_url,status,category,description", "name": f"eq.{p['name']}"})
+    places += db.get("places", {"select": "id,name,city,official_url,status,category,description,source_name", "name": f"eq.{p['name']}"})
 
 EV_COLS = "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text"
 if SINCE:
     events, deals, places = changed("events", EV_COLS), changed("deals", "id,title,city,venue,price_text,start_time,official_url,status,source_name,details"), \
-        changed("places", "id,name,city,official_url,status,category,description")
+        changed("places", "id,name,city,official_url,status,category,description,source_name")
     print(f"QA|INFO|tryb SINCE {SINCE}: events {len(events)}, deals {len(deals)}, places {len(places)}")
 
 # bramka: nowe pozycje z pliku czekają jako "pending" i są sprawdzane jak zatwierdzone (także link)
@@ -138,7 +138,7 @@ GATE_IDS = {i for ids in GATE.values() for i in ids}
 _have = {x["id"] for x in events + deals + places}
 for _t, _rows, _cols in (("events", events, "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text"),
                          ("deals", deals, "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until"),
-                         ("places", places, "id,name,city,official_url,status,category,description")):
+                         ("places", places, "id,name,city,official_url,status,category,description,source_name")):
     _miss = [i for i in GATE.get(_t, []) if i not in _have]
     for _k in range(0, len(_miss), 60):
         _rows += db.get(_t, {"select": _cols, "id": f"in.({','.join(_miss[_k:_k + 60])})", "status": "in.(approved,pending)"})
@@ -707,7 +707,13 @@ for p in {x["id"]: x for x in places}.values():
     for o in same:
         if o["id"] != p["id"] and frozenset((o["id"], p["id"])) not in NOT_DUPES and R.titles_match(o["name"], p["name"]):
             out("FAIL", "place", p["id"], p["name"], f"możliwy duplikat: {o['id']} '{o['name'][:50]}'")
-    check_link("place", p["id"], p["name"], p.get("official_url"), False)
+    # 24.12.2026: wycieczka od sprzedawcy biletów (źródło „Tour seller list”) nie ma innej strony niż bilet – kontrola ukryła 25 kart
+    # (Ticket Fairy) i Yas Marina Circuit Venue Tour, gdy tylko zmieniono w nich cokolwiek.
+    _tour = (p.get("source_name") or "").startswith("Tour seller list") and re.search(r"ticketfairy\.com/event/|tiqets\.com/", p.get("official_url") or "")
+    if not _tour:
+        check_link("place", p["id"], p["name"], p.get("official_url"), False)
+    elif link_state(p["official_url"]) in (404, 410):
+        out("FAIL", "place", p["id"], p["name"], f"martwy link: {p['official_url']}")
     # wycieczka szkolna (Arabian Adventures „/school-trips/”) jako miejsce dla zwiedzających – tester A 10.12.2026
     if re.search(r"/school-trips?/", p.get("official_url") or "", re.I):
         out("FAIL" if SINCE or p["id"] in GATE_IDS else "WARN", "place", p["id"], p["name"], "wycieczka szkolna (School Trips) – nie dla zwiedzających")

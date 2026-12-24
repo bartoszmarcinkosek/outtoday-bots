@@ -31,7 +31,8 @@ export function dealHeld(d: DealRow, now: Date): boolean {
 }
 
 export function placeHeld(p: PlaceRow, now: Date): boolean {
-  return fresh(p.created_at, now) && (noPin(p) || short(p.description, 60));
+  // 24.12: wycieczka z odbiorem z hotelu nie ma stałego miejsca – brak pinezki jej nie ukrywa
+  return fresh(p.created_at, now) && ((noPin(p) && p.category !== 'daytrips') || short(p.description, 60));
 }
 
 export function applyGate(data: AppData, now: Date = new Date()): AppData {

@@ -69,3 +69,11 @@ e03da23b-1528-4436-9789-367fc218f16a 2b1e16e4-994d-41be-a7c9-14352155ee4b  # 22.
 258e8d91-7aee-464a-93ff-d755987db7fd 14885aa6-cf4b-467a-a286-91edc2f87dd4  # 22.12: Arabian Adventures – wycieczka grupowa 5 h (49 USD) vs prywatna 6 h (451 USD)
 369687bf-e998-4302-aac6-b2702fda70f4 1907a535-e17f-47f9-bb92-68ee9539f86d # 23.12: Furusiyya – dwa prawdziwe terminy (9 i 23 stycznia) na stronie biletów
 2b1e16e4-994d-41be-a7c9-14352155ee4b e03da23b-1528-4436-9789-367fc218f16a # 23.12: Leo & Loona Yas Mall ≠ Dalma Mall
+15b45ca7-bde8-4323-a216-e610ee85ddb8 5aabc31c-c33e-4671-bf89-8c52f4a0c2aa  # 24.12: abra 1 h vs dhow z kolacją
+2710faf6-8990-4371-934a-04b47885c96a 1c4f028d-767c-4116-9a9b-2da9bdca7a37  # 24.12: pływanie z delfinami vs delfinarium
+3a721a90-c91a-4e6c-b967-495b71693728 4a628b63-62cb-40cf-a129-e10e31af0086  # 24.12: wycieczka do Dubaju vs do Abu Zabi
+4247aa27-4528-4b72-a8cf-a8692abec7f9 1b4873ac-c1a4-467a-9862-f87003301ced  # 24.12: kajak z przewodnikiem vs park
+45aaab6f-5f3e-488d-874d-ffeb5227f53d dcd760a1-8d20-454c-8dce-575df5660692  # 24.12: La Perle vs rejs dhow z La Perle
+7181321c-9f50-4504-9c80-3428567208da a84abb36-855c-4c44-82f3-b479742db7d6  # 24.12: wycieczka vs Dubai Frame
+ba1b732a-ee24-48db-a33e-a29c6105004b 6538789c-305c-4a2d-95b3-6f4162df1627  # 24.12: rejs łodzią ze szklanym dnem vs akwarium
+f7b20653-9acd-4c4d-939c-7520c7d6b5f7 48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8  # 24.12: buggy 2-os. vs safari prywatne

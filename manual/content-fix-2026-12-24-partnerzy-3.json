@@ -1,0 +1,405 @@
+{
+ "note": "24.12.2026: pinezki wycieczek (bez losowych punktów geokodera), 2 duplikaty wycofane, bilet Platinumlist przy istniejącej karcie rejsu",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "039e26d1-0c4b-4833-b167-03dfda8ad3dc",
+   "expect": "Sea Lion Encounter at Atlantis, The Palm",
+   "set": {
+    "lat": 25.134599,
+    "lng": 55.12207
+   }
+  },
+  {
+   "table": "places",
+   "id": "a82a8533-84af-4e39-901b-9d987cbfe088",
+   "expect": "Dolphin Bay at Atlantis, The Palm",
+   "set": {
+    "lat": 25.134599,
+    "lng": 55.12207
+   }
+  },
+  {
+   "table": "places",
+   "id": "f44d4e90-5e7b-41b1-b5e0-b462f68e682c",
+   "expect": "Sunrise Hot Air Balloon Flight over the Dubai Desert",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "bcbbef5a-6b49-4914-a4e5-ab8dc4d164e7",
+   "expect": "Jumeirah Jet Ski – 30 Minutes",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "893b1750-a084-47bd-bade-5516a94e9864",
+   "expect": "Banana Boat, Donut Ride & Wakeboarding in Jumeirah",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "d3a88177-61c2-4c81-a317-497d7125cd43",
+   "expect": "Lotus Royale Megayacht Dinner Cruise",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "91c4ac06-4956-4845-89da-8417170f7a7d",
+   "expect": "Ocean Empress Dhow Dinner Cruise",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "e3b84bd0-faf5-4c37-b5b4-6991bf5ea3ea",
+   "expect": "Emirati Cooking Class & Bedouin Dinner",
+   "set": {
+    "lat": 24.837609,
+    "lng": 55.312831
+   }
+  },
+  {
+   "table": "places",
+   "id": "a497ecfd-b9b8-4919-90c2-ee77f3effd6e",
+   "expect": "Desert Horse Riding with Buffet Dinner & Shows",
+   "set": {
+    "lat": 24.837609,
+    "lng": 55.312831
+   }
+  },
+  {
+   "table": "places",
+   "id": "f5017226-0115-4c7d-b515-eb67c4c9d4ab",
+   "expect": "Dubai Desert Flying Dress Photo & Video Tour",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "c814dda9-cca1-4ff2-8ffc-98949b458cc9",
+   "expect": "Dubai Jetcar Ride",
+   "set": {
+    "lat": 25.152263,
+    "lng": 55.198578
+   }
+  },
+  {
+   "table": "places",
+   "id": "59c499bd-7f4f-4db9-9cd7-eeb9fa5ab562",
+   "expect": "eFoil Surfing Lesson in Dubai",
+   "set": {
+    "lat": 25.092016,
+    "lng": 55.141842
+   }
+  },
+  {
+   "table": "places",
+   "id": "1648dbd3-4104-433c-9387-db057e92678a",
+   "expect": "Clear Kayak Ride in Jumeirah",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "50562b3b-48ba-4977-8f4f-320935b2ea03",
+   "expect": "Private Speedboat Tubing in Jumeirah",
+   "set": {
+    "lat": 25.152263,
+    "lng": 55.198578
+   }
+  },
+  {
+   "table": "places",
+   "id": "43fe1ffb-fb35-4e77-a2d3-d12c40cda8c0",
+   "expect": "Abu Dhabi Hidden Gems – Treasure Hunt App Tour",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "fe11226b-49c3-4fa9-b352-f8d682076e22",
+   "expect": "Rhino Rides Self-Drive Speedboat in Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "4a628b63-62cb-40cf-a129-e10e31af0086",
+   "expect": "Epic Abu Dhabi Day Tour from Dubai with Lunch",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "2808b5b1-5b6d-4319-aba7-06d6848336ed",
+   "expect": "Rose Royale Dinner Cruise at Yas Bay",
+   "set": {
+    "lat": 24.466275,
+    "lng": 54.609626
+   }
+  },
+  {
+   "table": "places",
+   "id": "fb84c31c-3524-44e4-864d-a7585c7e5e8f",
+   "expect": "Private Hatta Safari with Honeybee Garden",
+   "set": {
+    "lat": 24.806169,
+    "lng": 56.125385
+   }
+  },
+  {
+   "table": "places",
+   "id": "15b45ca7-bde8-4323-a216-e610ee85ddb8",
+   "expect": "Dubai Marina Luxury Abra Cruise",
+   "set": {
+    "lat": 25.091465,
+    "lng": 55.142778
+   }
+  },
+  {
+   "table": "places",
+   "id": "de4d31bf-3e5b-4982-8adc-02aa072b2098",
+   "expect": "Dubai Canal Sunset Abra Tour",
+   "set": {
+    "lat": 25.223108,
+    "lng": 55.348908
+   }
+  },
+  {
+   "table": "places",
+   "id": "63eb2a94-45ee-4074-92cc-6bd058498d5f",
+   "expect": "Culture on Wheels – Old Dubai Trolley Tour",
+   "set": {
+    "lat": 25.26408,
+    "lng": 55.300775
+   }
+  },
+  {
+   "table": "places",
+   "id": "591a377d-7475-4525-bc92-650c207a072e",
+   "expect": "Dubai Night Desert Safari with Stargazing",
+   "set": {
+    "lat": 24.837609,
+    "lng": 55.312831
+   }
+  },
+  {
+   "table": "places",
+   "id": "53e2d0fe-e04c-400e-ae2c-0394b127e867",
+   "expect": "Kayak & Paddle Board Rental on Palm Jumeirah",
+   "set": {
+    "lat": 25.112732,
+    "lng": 55.143896
+   }
+  },
+  {
+   "table": "places",
+   "id": "4c2579ce-0a98-4ed3-a911-f8fe79ffd0b5",
+   "expect": "Guided Quad Bike Tour in Ras Al Khaimah",
+   "set": {
+    "lat": 25.570573,
+    "lng": 55.834676
+   }
+  },
+  {
+   "table": "places",
+   "id": "feab0e93-6472-460e-9841-cb3511919ca2",
+   "expect": "Camel Trekking in Ras Al Khaimah",
+   "set": {
+    "lat": 25.570573,
+    "lng": 55.834676
+   }
+  },
+  {
+   "table": "places",
+   "id": "13cb51aa-2eba-49b1-8256-a10264adddee",
+   "expect": "Bedouin Oasis Desert Chalets for Two",
+   "set": {
+    "lat": 25.570573,
+    "lng": 55.834676
+   }
+  },
+  {
+   "table": "places",
+   "id": "f7b20653-9acd-4c4d-939c-7520c7d6b5f7",
+   "expect": "Ras Al Khaimah Buggy Safari with BBQ Dinner & Shows",
+   "set": {
+    "lat": 25.559049,
+    "lng": 55.823683
+   }
+  },
+  {
+   "table": "places",
+   "id": "fe948880-f45c-42ae-bd82-14c7a1fe5a6f",
+   "expect": "Mleiha Self-Drive Dune Buggy from Dubai & Sharjah",
+   "set": {
+    "lat": 25.099938,
+    "lng": 55.826266
+   }
+  },
+  {
+   "table": "places",
+   "id": "0ea11b3f-058b-4923-ae44-906fea4c9330",
+   "expect": "Camel Trekking from Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "19df5fd5-e874-441b-9e81-d258622574c7",
+   "expect": "Quad Biking from Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "37eeb66f-66c7-47e6-b9d3-2ebe31ad6f52",
+   "expect": "Dune Buggy from Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "aebaa025-27ef-41d1-9e4d-def42feb5817",
+   "expect": "Abu Dhabi Desert Sunrise Safari",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "ef50621d-afd5-4fd0-bc58-f66f7877567e",
+   "expect": "Private Liwa Full Day Safari",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "fc7ac805-ad45-430b-bb6d-944969763811",
+   "expect": "Al Ain Day Tour from Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "3a721a90-c91a-4e6c-b967-495b71693728",
+   "expect": "Dubai Day Tour from Abu Dhabi",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "12123265-c29e-4be2-83b2-9747aca04cb7",
+   "expect": "Dubai by Night City Tour",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "95745d71-54af-4bee-98d7-bb2580ec57c2",
+   "expect": "Supercar Drive with Photo & Video Shoot",
+   "set": {
+    "lat": null,
+    "lng": null,
+    "category": "daytrips"
+   }
+  },
+  {
+   "table": "places",
+   "id": "ac537318-dfd9-45a6-a39a-8750dcd052d5",
+   "expect": "Private Ras Al Khaimah & Fujairah Tour",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "28d06d23-5f39-4ce9-a003-b1a7298d4889",
+   "expect": "Beginner Scuba Diving in Fujairah from Dubai",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "7181321c-9f50-4504-9c80-3428567208da",
+   "expect": "Dubai City Tour with Dubai Frame, Creek, Souks & Blue Mosque",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "places",
+   "id": "61142719-cf54-4d70-a7eb-decbd6e8d14d",
+   "expect": "Corniche Abu Dhabi 60-Minute Sightseeing Boat Tour",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a5d49e03-6325-49e7-b59c-72e4a8951106",
+   "expect": "The Yellow Boats Dubai 99-Minute Tour",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "3339794c-db3e-47f2-b468-97e4c0882334",
+   "expect": "Emirates Palace, Corniche",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/60-minute-corniche-abu-dhabi-sightseeing-boat-tour"
+   }
+  }
+ ]
+}

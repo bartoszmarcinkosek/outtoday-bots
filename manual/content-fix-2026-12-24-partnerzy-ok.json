@@ -1,5 +1,5 @@
 {
-"note": "24.12.2026: wycieczki i atrakcje partnerskie \u2013 ceny, godziny i zdj\u0119cia sprawdzone",
+"note": "24.12.2026: ponowne zatwierdzenie po poprawce kontroli (linki wycieczek ze sprzedawc\u00f3w)",
 "approve_place_ids": [
 "039e26d1-0c4b-4833-b167-03dfda8ad3dc",
 "0ea11b3f-058b-4923-ae44-906fea4c9330",
@@ -32,7 +32,6 @@
 "59c499bd-7f4f-4db9-9cd7-eeb9fa5ab562",
 "59e9ff63-c94a-4ce3-a58e-eec0e1fb92cb",
 "5b8b975a-d709-4dbc-9de7-f2719c7d6ddf",
-"61142719-cf54-4d70-a7eb-decbd6e8d14d",
 "614dcf16-b0dd-4f47-905c-323917e2a086",
 "63eb2a94-45ee-4074-92cc-6bd058498d5f",
 "6fc9df31-b739-49fe-bbd2-020fb41fccd5",
@@ -46,7 +45,6 @@
 "9972b275-5405-4985-987f-742091e8088f",
 "9bdcf376-1952-443c-9d78-9804685d6e8c",
 "a497ecfd-b9b8-4919-90c2-ee77f3effd6e",
-"a5d49e03-6325-49e7-b59c-72e4a8951106",
 "a82a8533-84af-4e39-901b-9d987cbfe088",
 "ac537318-dfd9-45a6-a39a-8750dcd052d5",
 "ae22c12c-3073-4230-8c0e-926c3083d342",
@@ -71,6 +69,8 @@
 "fc7ac805-ad45-430b-bb6d-944969763811",
 "fe11226b-49c3-4fa9-b352-f8d682076e22",
 "fe948880-f45c-42ae-bd82-14c7a1fe5a6f",
-"feab0e93-6472-460e-9841-cb3511919ca2"
+"feab0e93-6472-460e-9841-cb3511919ca2",
+"45aaab6f-5f3e-488d-874d-ffeb5227f53d",
+"2af1e080-46a3-4f49-8be6-8469a140c2ab"
 ]
 }
