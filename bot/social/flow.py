@@ -6,7 +6,7 @@ Tryby:
 Stan posta: prywatny kosz „social-state”, plik <post_id>.json (status: pending/approved/rejected/published/expired).
 Decyzje zapisuje funkcja Supabase „social” (przyciski z maila → https://outtodayapp.github.io/social-review.html).
 Sekrety: SUPABASE_URL, SUPABASE_SECRET_KEY, MAIL_USER, MAIL_PASSWORD, SOCIAL_MAIL_TO, ANTHROPIC_API_KEY, META_TOKEN (publikacja), IG_USER_ID, FB_PAGE_ID."""
-import argparse, datetime as dt, json, os, secrets, sys, time
+import random, argparse, datetime as dt, json, os, secrets, sys, time
 import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -231,11 +231,23 @@ def wait_ready(cid, tries=40):
 
 
 def music(ig, kind):
-    q = {"weekend": "upbeat", "nye": "party", "xmas": "christmas", "mix": "christmas", "fest": "christmas", "free": "happy", "deals": "chill", "app": "summer"}.get(kind, "upbeat")
+    """Za każdym razem inny utwór (Bartosz 24.12: nie ciągle ta sama świąteczna muzyka) – pomijamy ostatnie 15 użytych."""
+    qs = {"weekend": ["upbeat", "feel good", "summer pop"], "nye": ["party", "celebration", "dance"],
+          "xmas": ["christmas", "holiday", "festive", "christmas jazz", "winter"], "free": ["happy", "acoustic"], "deals": ["chill", "lounge"], "app": ["summer", "upbeat"]}
+    qs["mix"] = qs["fest"] = qs["xmas"]
+    st0 = json.load(open(P.STATE)) if os.path.exists(P.STATE) else {}
+    recent = st0.get("recent_music", [])
     try:
-        j = gget("ig_audio", audio_type="music", user_id=ig, search_query=q)
-        a = (j.get("audio") or [None])[0]
-        return (a["audio_id"], f"{a.get('title')} – {a.get('display_artist')}") if a else (None, None)
+        cand = []
+        for q in random.sample(qs.get(kind, ["upbeat"]), len(qs.get(kind, ["upbeat"]))):
+            for a in gget("ig_audio", audio_type="music", user_id=ig, search_query=q).get("audio") or []:
+                t = f"{a.get('title')} – {a.get('display_artist')}"
+                if a.get("audio_id") and t not in recent and all(t != c[1] for c in cand): cand.append((a["audio_id"], t))
+            if len(cand) >= 5: break
+        if not cand: return None, None
+        a = random.choice(cand[:8])
+        st0["recent_music"] = (recent + [a[1]])[-15:]; os.makedirs(os.path.dirname(P.STATE), exist_ok=True); json.dump(st0, open(P.STATE, "w"), indent=1)
+        return a
     except Exception as e:
         print("muzyka: brak", e); return None, None
 
@@ -497,12 +509,15 @@ if __name__ == "__main__":
     elif a.mode == "same":   # SOCIAL_SAME="pid=xred,pid=xgreen": ta sama treść, zdjęcia, opis i zatwierdzenie – tylko nowy wygląd (Bartosz 23.12: bez złotej ramki)
         os.environ.update(SOCIAL_NOMAIL="1", SOCIAL_KEEP="1")
         for kv in os.environ.get("SOCIAL_SAME", "").split(","):
-            pid, tile = kv.split("=", 1); x = get_state(pid); ph = x.get("photos", []); n = len(x["items"])
-            cov = x.get("cover") or "text"
+            pid, tile = kv.split("=", 1); x = get_state(pid); ph = list(x.get("photos", [])); n = len(x["items"])
+            cov = x.get("cover") or "text"; swap = {}
+            if "+" in tile:   # "xgreen+3=xmas-114+0=xmas-9": inne zdjęcie dla pozycji (Bartosz 24.12 – bez powtórek)
+                tile, *sw = tile.split("+"); swap = {int(k): v + ".jpg" for k, v in (q.split("=", 1) for q in sw)}
             if ":" in tile:
                 tile, cov, cph = tile.split(":", 2)
                 if cov == "custom": os.environ["SOCIAL_COVER_IMG"] = cph; ph = ph[:n]   # cph = ścieżka grafiki w bot/social
                 else: ph = ph[:n] + [cph + ".jpg"]   # "xgreen:framephoto:xmas-106" – nowa okładka ze zdjęciem (Bartosz 24.12)
+            for k, v in swap.items(): ph[k] = v
             over = [f"{it['id']}={p.rsplit('.', 1)[0]}" for it, p in zip(x["items"], ph)]
             if cov == "framephoto": over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
             os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=cov, SOCIAL_TILE=tile)
@@ -514,6 +529,8 @@ if __name__ == "__main__":
                      status=x["status"])   # opublikowany zostaje opublikowany (inaczej poll wrzuciłby go drugi raz)
             if x.get("result"): y["result"] = x["result"]
             if x.get("format"): y["format"] = x["format"]
+            if os.environ.get("SOCIAL_DRY") == "1":   # tylko pliki (np. kafelki na TikToka), stan posta bez zmian
+                print("KAFELKI", pid, " ".join(y["urls"].get("carousel") or [])); continue
             set_state(y); print("GOTOWE", pid, "v", y["version"], y["status"], y.get("format"), y["cover"])
         do_grid()
     elif a.mode == "grid":

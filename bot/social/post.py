@@ -480,6 +480,8 @@ def build(kind, today, out, do_verify=True, do_sr=True):
         from PIL import Image as _I
         cover = os.path.join(out, "01_cover.jpg"); os.makedirs(out, exist_ok=True)
         _I.open(os.path.join(os.path.dirname(__file__), os.environ["SOCIAL_COVER_IMG"])).convert("RGB").resize((1080, 1350), _I.LANCZOS).save(cover, quality=95)
+        _c = _I.open(cover); _d = __import__("PIL.ImageDraw", fromlist=["x"]).Draw(_c); _f = R.sans(30, "SemiBold")
+        _d.text((1080 - 60 - _d.textlength("Swipe →", font=_f), 1350 - 90), "Swipe →", font=_f, fill=R.CREAM); _c.save(cover, quality=95)   # jak na innych okładkach
     elif style == "reel":
         cover = R.card_slogan(col(0), kick, big, [sub], cities, os.path.join(out, "01_cover.jpg"))
     elif style == "photo":
