@@ -1,0 +1,429 @@
+{
+ "note": "24.12.2026 (Bartosz „Jasne że masz to zrobić”): przycisk Tickets – link do biletu Platinumlist w polu url przy wydarzeniach, których główny link prowadzi do organizatora, lokalu albo innego sprzedawcy. Te same wydarzenia wg API (nazwa, lokal, data). Główny link bez zmian.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "201681bb-fe94-4f0c-b3e3-a83c6d8184c2",
+   "expect": "A Very Glam Christmas",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110350/a-very-glam-christmas-with-maria-krivets-mk-band-at-toda-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "67b87025-ef3f-4d6d-b4ef-7e9fb0e6ee3d",
+   "expect": "Al Jazira FC vs Al Dhafra FC",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110759/al-jazira-fc-vs-al-dhafra-fc"
+   }
+  },
+  {
+   "table": "events",
+   "id": "62176f56-cbc6-44a7-b277-02a6da2b73c7",
+   "expect": "Al Nasr FC vs Khorfakkan FC",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110756/al-nasr-fc-vs-khorfakkan-fc"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa211390-1929-4a90-bb40-ab9ca28dd718",
+   "expect": "Amr Diab Concert - Abu Dhabi",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110685/amr-diab-concert-in-abu-dhabi"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a0ac9d61-4908-4370-a92e-4ebcf59c77aa",
+   "expect": "An Evening With Kyla Cobbler",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110625/an-evening-with-kyla-cobbler-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eda71a19-b9e5-408e-9a45-0b8a1f871e50",
+   "expect": "Anjunadeep at Bohemia",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110768/anjunadeep-at-bohemia-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "32c260fe-62c3-48d2-900e-d7d5bb868c27",
+   "expect": "Ataya Exhibition",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/ataya-exhibition"
+   }
+  },
+  {
+   "table": "events",
+   "id": "020d72fe-52c2-437d-8bb7-5b433b48d8fb",
+   "expect": "Bohemia Presents: Carlo the Lo, Duvall & Hodges",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110528/bohemia-presents-carlo-the-lo-duvall-hodges-tori-levett"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cfb15007-1222-440a-a5f7-35d5bc50fb4f",
+   "expect": "East End Dubs live at Bohemia",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/bohemia-presents-east-end-dubs"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b92051f1-fc5f-4452-8857-6f830b52d6db",
+   "expect": "Shimza Live in Dubai",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110071/bohemia-presents-shimza"
+   }
+  },
+  {
+   "table": "events",
+   "id": "038c9a09-4594-4536-b4db-d5a4dc5f8854",
+   "expect": "The Bausa Live at Bohemia",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110649/bohemia-presents-presents-the-bausa-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e375ef1-5009-47dd-9b45-8221a67a96bc",
+   "expect": "Buena Vista Social Club Legacy",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/109824/buena-vista-social-club-legacy"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e80420bf-e531-4194-924d-113dfbdd01fa",
+   "expect": "Christmas Day Brunch at Cinque",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/christmas-day-brunch-at-cinque"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8451e674-5520-4947-ad97-37fe63e213cf",
+   "expect": "DXB Winter Festival 2026",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/109122/dxb-winter-festival"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b3b61c6a-f149-4ce5-bc0a-0b1e42014e36",
+   "expect": "Dubai Basketball vs Bosna BH Telecom",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110083/dubai-basketball-vs-bosna-bh-telecom"
+   }
+  },
+  {
+   "table": "events",
+   "id": "79af3e8f-6f04-44ac-87eb-f6de05d374c6",
+   "expect": "Dubai Basketball vs Fenerbahce Beko Istanbul",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110923/dubai-basketball-vs-fenerbahce-istanbul"
+   }
+  },
+  {
+   "table": "events",
+   "id": "426559e8-10c6-4dd5-a2a1-843cdc0a3e8a",
+   "expect": "Dubai Basketball vs FC Bayern Munich",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110921/dubai-basketball-vs-bayern-munich"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ff283f48-c0e0-45d7-9d8f-24843ed9ea93",
+   "expect": "Dubai Basketball vs Mega Basket",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110922/dubai-basketball-vs-mega-superbet"
+   }
+  },
+  {
+   "table": "events",
+   "id": "47f90db9-5be0-445b-b283-d642e1bec42b",
+   "expect": "Dubai Basketball vs Vienna",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110920/dubai-basketball-vs-vienna-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6c3119ff-9ea1-4443-b61e-fc3bb7086370",
+   "expect": "Ebru Gundes",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/108149/ebru-gundes-at-etihad-arena"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+   "expect": "Emaar NYE 2027 at Burj Park",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/emaar-new-years-eve"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ed026b40-ed90-446d-a7ea-066111d183aa",
+   "expect": "English Chamber Orchestra",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110778/english-chamber-orchestra-at-abu-dhabi-festival-2027"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3cf05b0e-e81e-4f72-9d40-8becaa3f565c",
+   "expect": "Face Aux Murs: Cie Hors Surface",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/106268/face-aux-murs"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b739982f-97ed-4054-abbe-5543798c1447",
+   "expect": "Flamenco Passion - The Ballet Inspired by Carmen",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/flamenco-passion"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c56fcbae-d3e6-411a-9ff6-e1167a96b7a7",
+   "expect": "Jake Paul vs. Cédric Doumbé",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/109964/jake-paul-vs-cedric-doumbe"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a672dc8d-0269-4a1a-83d2-50c372398795",
+   "expect": "Korean National Ballet",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110766/korean-national-ballet-at-abu-dhabi-festival-2027"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e6fd234-4107-4f1b-b6be-fb302f715366",
+   "expect": "LOST at Bohemia – Christmas Special",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/lost-at-bohemia-christmas-special"
+   }
+  },
+  {
+   "table": "events",
+   "id": "945dee04-52d6-483d-93c7-1b3219232ddf",
+   "expect": "Lost Frequencies Live at The Penthouse",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110362/lost-frequencies-at-the-penthouse"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4ec2586c-289b-4312-874f-df74ba097d4a",
+   "expect": "Max Amini",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/109606/max-amini-at-dubai-opera"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b7b1083-c107-40ee-bf61-a05d87842112",
+   "expect": "Mubadala Abu Dhabi Open 2027",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/mubadala-abu-dhabi-open"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8171a5a7-a737-478d-a5cf-b6fbdc813287",
+   "expect": "Naughty or Nice Christmas at The Mansion",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/naughty-or-nice-christmas-at-the-mansion"
+   }
+  },
+  {
+   "table": "events",
+   "id": "69fc3aab-0036-4669-989f-ced50c354339",
+   "expect": "Omar Al Abdallat and Mohammed Assaf Live at Al Majaz Amphitheatre",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/aed/event-tickets/109346/omar-al-abdallat-and-mohammed-assaf-live-at-al-majaz-amphitheatre"
+   }
+  },
+  {
+   "table": "events",
+   "id": "83b7ee1a-6883-4db0-8e28-657bbdc7a564",
+   "expect": "House Rules with Omri (Collecting Dots) at The Penthouse",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110364/omri-house-rules-at-the-penthouse"
+   }
+  },
+  {
+   "table": "events",
+   "id": "57ee4466-fa75-4874-80f2-7969724f504e",
+   "expect": "Paul Smith",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/107171/paul-smith-at-etihad-arena"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ba4e6946-49b1-4931-b545-f2245ce20e73",
+   "expect": "Qabila Christmas Edition",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110876/qabila-christmas-edition-kaz-james-at-be-beach-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d53f0b9b-8d96-4ce0-8bc4-b5ca0ca51761",
+   "expect": "Rivo at Be Beach",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110867/rivo-live-at-be-beach-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa4d70ce-6bf5-490a-b546-e5db4f1ce9aa",
+   "expect": "Recital: Pene Pati & Amina Edris, with Mathieu Pordoy",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110790/recital-pene-pati-amina-edris-with-mathieu-pordoy-at-abu-dhabi-festival-2027"
+   }
+  },
+  {
+   "table": "events",
+   "id": "31f3650d-5cd1-4477-828b-c9096b0535f1",
+   "expect": "Riverdance",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/riverdance"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6bdf96e4-a15d-4867-ba46-e5b5b65cdd48",
+   "expect": "Sven Väth – House Rules",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110050/sven-vath-house-rules-at-the-penthouse"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a77c8d41-a0a0-4730-ab48-732aa743a45f",
+   "expect": "Santa's Little Presents",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110349/santas-little-presents-at-toda-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a97e836-3bc4-48ab-85c3-3a36f68f7b5c",
+   "expect": "Shabab Al Ahli FC vs Al Wahda FC",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110760/shabab-al-ahli-fc-vs-al-wahda-fc"
+   }
+  },
+  {
+   "table": "events",
+   "id": "16a72710-5d54-4a67-9515-baf3355ce360",
+   "expect": "Sharjah FC vs Al Ain FC",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/aed/event-tickets/110757/sharjah-fc-vs-al-ain-fc"
+   }
+  },
+  {
+   "table": "events",
+   "id": "00dbe8e1-e67d-4557-8ede-bf05342e8324",
+   "expect": "House Rules with Skream",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110862/skream-house-rules-at-the-penthouse"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6db6f464-4bac-4987-b85b-324335384edc",
+   "expect": "Sonny Fodera at Bohemia – NYE Special Edition",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/109113/sonny-fodera-at-bohemia-nye-special-edition"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0ca9e4cc-f238-4beb-b5f1-fbbc4182d064",
+   "expect": "Swan Lake on Ice",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/swan-lake-on-ice"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0949e1a1-032a-4ef2-8f3d-694a7284f12c",
+   "expect": "The Australian Pink Floyd Show",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110654/the-australian-pink-floyd-show-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "225c93c8-6a98-49f2-8a40-91e08fd85ab7",
+   "expect": "The Golden Era of Arab Music",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110575/the-golden-era-of-arab-music-at-toda-in-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fb498157-60dc-4e48-b3f8-5d783c0c8870",
+   "expect": "Phantom of the Opera",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/phantom-of-the-opera-abu-dhabi"
+   }
+  },
+  {
+   "table": "events",
+   "id": "31ca643c-c010-460a-ac0d-63d2c7be6903",
+   "expect": "This is Michael",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/109355/this-is-michael"
+   }
+  },
+  {
+   "table": "events",
+   "id": "53410844-2e1a-4333-a904-298cc795ebb5",
+   "expect": "Tony Ann",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/107287/tony-ann-at-dubai-opera"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e8bf163-292d-4a91-b297-b691db830dfb",
+   "expect": "ToyRoom New Year's Eve at The Mansion",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/toy-room-new-years-eve-at-the-mansion"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7d975711-093c-4e45-984f-243fa52f7139",
+   "expect": "Vagabond – Prospa",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110038/vagabond-presents-prospa-at-surf-club-dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d51004c8-05ce-47e3-855a-1523ea3ee892",
+   "expect": "House Rules with WADE",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/110777/wade-house-rules-at-the-penthouse"
+   }
+  }
+ ]
+}
