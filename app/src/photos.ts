@@ -2989,6 +2989,19 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a1c997c0-7880-42a1-b3e1-0cb96c753106', ['sharjah_corniche-1']],  // Sharjah Corniche – dhow i wieżowce Szardży nad wodą
   ['f69683b4-8321-432a-a7b3-df56d8312f23', ['gallery_space-1']],  // Hamriyah Studios – jasna przestrzeń wystawowa
   ['6050a6f2-f970-43b0-9244-f9f6de654351', ['classic_car-1']],  // Sharjah Classic Cars Museum – klasyczne auto
+  ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
+  ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
+  ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
+  ['5c35be01-e4f9-464d-a164-5e6958b5c70c', ['parks-50']],  // Al Mankhool Park – alejka i trawniki z palmami (miejsce z Google 24.12)
+  ['d4196b86-38ed-43f9-b2b6-798b0811c517', ['parks-63']],  // Al Khazan Park – ścieżka spacerowa wśród palm
+  ['b070541c-ae01-467d-8638-1a731ef9a74b', ['parks-64']],  // Blossoms Park Nad Al Sheba – trawnik z palmami i zadaszeniem
+  ['e150e352-5963-4d5b-8334-2df11c7f9786', ['trampoline-1']],  // BOUNCE Sharjah – hala trampolin
+  ['e9a11145-198d-400d-bc63-2d5dbef1fd55', ['parks-61']],  // Al Ghafia Park (Szardża) – alejka z bugenwillą i minaretem, skromne stroje
+  ['f142d53e-7c0e-48b4-aa31-280d96170a15', ['palm_park-1']],  // Al Bataeh Public Park – trawnik w gaju palmowym
+  ['b773be6c-9f27-46d1-b821-7fe003267156', ['parks-62']],  // Al Aini Park (Al Ain) – piknik na trawie pod palmami, z daleka
+  ['6b58efc1-76b3-4ff4-bca6-12c851feb380', ['parks-63']],  // Al Aamerah North Public Park (Al Ain) – ścieżka wśród palm (inne miasto niż Al Khazan)
+  ['c9479a1c-02f8-40da-894e-51aa74fd7e81', ['parks-50']],  // Khuzam Family Park (RAK) – alejka i trawniki, bez ludzi z bliska (inne miasto niż Mankhool)
+  ['dcd2db5b-3045-4344-80d3-7ebd87e076a4', ['softplay-92']],  // Kidz Factory Galleria – basen z piłkami, bez dzieci (inne niż Al Jimi i Al Hamra)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
