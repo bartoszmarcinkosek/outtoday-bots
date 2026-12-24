@@ -1,0 +1,78 @@
+{
+ "note": "24.12.2026: tańsze oferty tych samych atrakcji (Bartosz 13:21, 13:56); ceny sprawdzone na stronach",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "168adf60-ab54-4adc-8de3-6072bfe295f4",
+   "expect": "Desert Safari & BBQ Dinner: Standard or Premium with Starlit Show",
+   "set": {
+    "name": "Evening Desert Safari with BBQ Dinner and Shows",
+    "price_text": "From USD 23",
+    "hours_text": "6 hours, afternoon pick-up",
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Desert-Safari-4x4-Dune-Bashing-Camel-Ride-Sand-Boarding-BBQ-Dinner/d828-237375P2",
+    "description": "A 4x4 collects you in Dubai or Sharjah for dune bashing on the red sand, sandboarding and a camel ride. The evening continues at a camp with a barbecue dinner, soft drinks and fire, tanoura and belly dance shows. Quad bikes cost extra."
+   }
+  },
+  {
+   "table": "places",
+   "id": "559f9387-ef79-4067-9fd7-d1651c643942",
+   "expect": "Desert Safari with Quad Biking, Dinner and Show",
+   "set": {
+    "price_text": "From USD 67",
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Desert-Safari-Dune-Bashing-60min-ATV-Quad-Camel-Ride-BBQ/d828-34459P40",
+    "hours_text": "7 hours 30 minutes",
+    "description": "Ride a quad bike across the dunes, go dune bashing in a 4x4, then try sandboarding and a camel ride. Dubai hotel transfers, a barbecue dinner with soft drinks and live shows are included. The lowest price is for a 25-minute ride with two people sharing a quad."
+   }
+  },
+  {
+   "table": "places",
+   "id": "be1d0d80-aa2c-4743-99b5-34e8f28b9fe1",
+   "expect": "Dubai: Half Day Morning City Tour",
+   "set": {
+    "name": "Half-Day Dubai City Tour with Abra Ride",
+    "price_text": "From USD 27",
+    "hours_text": "5 hours, including hotel transfers",
+    "official_url": "https://www.getyourguide.com/dubai-l173/dubai-half-day-city-tour-with-burj-khlaifa-optional-t62730/",
+    "description": "See old and new Dubai with a guide: the Blue Mosque, a walk in Dubai Marina, Al Fahidi, the Gold and Spice Souks and an abra across the Creek. There are photo stops at Burj Al Arab and the Museum of the Future. Hotel transfers are included."
+   }
+  },
+  {
+   "table": "places",
+   "id": "7181321c-9f50-4504-9c80-3428567208da",
+   "expect": "Dubai City Tour with Dubai Frame, Creek, Souks & Blue Mosque",
+   "set": {
+    "price_text": "From USD 63",
+    "hours_text": "6 hours, including hotel transfers",
+    "official_url": "https://www.getyourguide.com/dubai-l173/half-day-dubai-city-tour-with-dubai-frame-tickets-t160202/",
+    "description": "A shared tour of the Blue Mosque, Dubai Marina, Al Fahidi and the Gold and Spice Souks, with an abra ride on the Creek. It ends at Dubai Frame; choose the option with Frame tickets to go up. Hotel transfers and a guide are included."
+   }
+  },
+  {
+   "table": "places",
+   "id": "5a1c914c-b042-4cd5-857c-62ee84b85f25",
+   "expect": "Abu Dhabi Butterfly Gardens",
+   "set": {
+    "price_text": "From USD 30",
+    "official_url": "https://www.getyourguide.com/abu-dhabi-l494/the-butterfly-gardens-entry-ticket-t1418521/",
+    "url": "https://www.getyourguide.com/abu-dhabi-l494/the-butterfly-gardens-entry-ticket-t1418521/",
+    "description": "Climate-controlled domes with around 10,000 butterflies flying among tropical plants. The entry tickets come in a separate e-mail, sometimes only a day before the visit, so book ahead."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c9fb3e53-ee5f-4165-9c05-f3e730a4d1f3",
+   "expect": "Yas Island boat tour (45 minutes)",
+   "set": {
+    "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/45-minute-yas-experience-abu-dhabi-sightseeing-boat-tour"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a7154d06-ef1e-48b4-8172-1a32e47c3444",
+   "expect": "From Dubai: Full Day Abu Dhabi City Tour",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  }
+ ]
+}
