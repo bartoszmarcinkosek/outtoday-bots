@@ -444,4 +444,5 @@ export const PHOTO_OFF = new Set<string>([
   'fb84c31c-3524-44e4-864d-a7585c7e5e8f', // Private Hatta Safari with Honeybee Garden – AI 2026-12-24: Prominent text sign in the photo; it reads as a text element, not a clean place picture. (było lm_p_hatta-2)
   '795b365c-0efa-4483-998f-47c1b2334812', // The Winter Garden – AI 2026-12-24: Beach and sea shown for an inland club event in a winter garden (było family-4)
   'e7d2627e-9404-405c-b45b-2ec6f296fbe9', // DXB Winter Festival Today's Line-up (Main Stage) – AI 2026-12-24: Card is a daytime item starting 15:30 at a mall stage, but the photo is clearly night. (było festivals-1)
+  '4b36ceca-9006-4d9b-b36e-95a0c5315b6f', // Grand Mosque and Louvre Abu Dhabi Tour – AI 2026-12-24: Shows a rural mountain landscape, not the Grand Mosque or Louvre Abu Dhabi in the city. (było daytrips-1)
 ]);

@@ -3384,6 +3384,11 @@
 "photo": "market-2",
 "verdict": "OK"
 },
+"2181ff0e-1e7e-4a58-856b-63b5c11cf3fd": {
+"date": "2026-12-24",
+"photo": "lm_p_spice_souk-1",
+"verdict": "OK"
+},
 "219fa3ba-3a18-4090-b456-02d456c003ec": {
 "date": "2026-12-15",
 "photo": "sport-51",
@@ -5364,6 +5369,11 @@
 "photo": "running-1",
 "verdict": "OK"
 },
+"35d71acf-dbf9-4b55-a201-8ec7d3a2f883": {
+"date": "2026-12-24",
+"photo": "lm_p_al_ain_zoo-2",
+"verdict": "OK"
+},
 "35ecfe64-fc76-4a72-99a6-0698b37839df": {
 "date": "2026-12-09",
 "photo": "family-4",
@@ -5609,6 +5619,11 @@
 "photo": "xmas-74",
 "verdict": "OK"
 },
+"38f8a313-1bd4-4c9b-a3ae-db34cbac1243": {
+"date": "2026-12-24",
+"photo": "lm_p_wadi_shawka-2",
+"verdict": "OK"
+},
 "38fa12fe-5348-4763-854b-55e1c8ea1c6c": {
 "date": "2026-12-13",
 "photo": "cricket-1",
@@ -5757,6 +5772,11 @@
 "3a399b27-3dc6-4a9e-864a-4f7b3c663190": {
 "date": "2026-12-23",
 "photo": "day_pass-40",
+"verdict": "OK"
+},
+"3a48ae15-8b86-4363-add4-a1222777ddff": {
+"date": "2026-12-24",
+"photo": "camel-80",
 "verdict": "OK"
 },
 "3a5decff-9ba5-4d16-8ec5-f4dde3cc6dc8": {
@@ -7478,6 +7498,11 @@
 "date": "2026-12-06",
 "photo": "dance_ladies-60",
 "verdict": "OK"
+},
+"4b36ceca-9006-4d9b-b36e-95a0c5315b6f": {
+"date": "2026-12-24",
+"photo": "daytrips-1",
+"verdict": "BAD"
 },
 "4b441db6-b6d7-46e1-b276-b22610514aff": {
 "date": "2026-11-30",
@@ -11589,6 +11614,11 @@
 "photo": "happy_hour-7",
 "verdict": "OK"
 },
+"76fd7a41-bf68-4593-a77a-27e6fe755110": {
+"date": "2026-12-24",
+"photo": "lm_burj_al_arab-31",
+"verdict": "OK"
+},
 "77048ef4-1a3f-4d9d-885e-b7dc99bf2bae": {
 "date": "2026-12-15",
 "photo": "dj-1",
@@ -14244,6 +14274,11 @@
 "photo": "santa-40",
 "verdict": "OK"
 },
+"92d9e250-6372-4e27-8d6d-6adf9303d977": {
+"date": "2026-12-24",
+"photo": "lm_p_etihad_towers-21",
+"verdict": "OK"
+},
 "92dbae1c-0a00-429e-bac3-7328151b3142": {
 "date": "2026-12-13",
 "photo": "market-1",
@@ -14667,6 +14702,11 @@
 "97475181-92a9-43f3-b7a7-a0daf17831b1": {
 "date": "2026-12-19",
 "photo": "theatre-1",
+"verdict": "OK"
+},
+"974e4dc0-a9d2-4890-9b45-258fd7743779": {
+"date": "2026-12-24",
+"photo": "lm_p_ajman_museum-2",
 "verdict": "OK"
 },
 "975c6a5e-543b-4f68-af69-a2c64df19afb": {
@@ -16727,6 +16767,11 @@
 "ac794fbc-b35c-4ddc-bdb2-3a0367772136": {
 "date": "2026-12-15",
 "photo": "lm_p_wadi_wurayah_national_park-1",
+"verdict": "OK"
+},
+"ac972f41-49bf-45fb-87da-4130a4e79349": {
+"date": "2026-12-24",
+"photo": "desert-81",
 "verdict": "OK"
 },
 "ac9f96e9-6420-448b-ab45-8c4d1e58df76": {
@@ -19584,6 +19629,11 @@
 "photo": "xmas-114",
 "verdict": "OK"
 },
+"cb06a535-adcf-4fc5-b989-e1b4fc2e6e62": {
+"date": "2026-12-24",
+"photo": "lm_p_abra_creek-3",
+"verdict": "OK"
+},
 "cb0f3d53-4cb0-42b4-ae41-f06bc5043c83": {
 "date": "2026-12-23",
 "photo": "dj-41",
@@ -21449,6 +21499,11 @@
 "photo": "culture-1",
 "verdict": "OK"
 },
+"ddee5be2-2f19-4297-929a-189f666cf23f": {
+"date": "2026-12-24",
+"photo": "lm_p_etihad_towers-1",
+"verdict": "OK"
+},
 "ddf07980-ee04-4370-a515-dfe0af34f33d": {
 "date": "2026-12-23",
 "photo": "xmas-114",
@@ -22504,6 +22559,11 @@
 "photo": "beaches-6",
 "verdict": "OK"
 },
+"e826c5b2-09bd-4ef6-befe-f73c2a496f58": {
+"date": "2026-12-24",
+"photo": "lm_p_hatta_heritage_village-1",
+"verdict": "OK"
+},
 "e83bbd70-ece3-4362-8106-6bf5719fa50c": {
 "date": "2026-12-23",
 "photo": "happy_hour-52",
@@ -23467,6 +23527,11 @@
 "f23001bc-1590-4f8e-a9b0-a4dce922b283": {
 "date": "2026-12-13",
 "photo": "yoga-50",
+"verdict": "OK"
+},
+"f2487856-490e-4ef9-ae8a-7db01716489d": {
+"date": "2026-12-24",
+"photo": "lm_p_al_qawasim_corniche-2",
 "verdict": "OK"
 },
 "f257223a-ce2e-483a-8bde-47562e7ad794": {

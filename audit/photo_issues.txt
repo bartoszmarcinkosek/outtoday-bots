@@ -514,3 +514,4 @@
 2026-12-24 | place | 813ae47b-e643-46a1-9abe-8e2e75f08e4b | Mleiha Archaeological Centre | got lm_p_mleiha_national_park-2 | AI WEAK: Shows an outdoor dig pit, not the indoor museum centre the card describes
 2026-12-24 | event | 795b365c-0efa-4483-998f-47c1b2334812 | The Winter Garden | got family-4 | AI: Beach and sea shown for an inland club event in a winter garden
 2026-12-24 | event | e7d2627e-9404-405c-b45b-2ec6f296fbe9 | DXB Winter Festival Today's Line-up (Main Stage) | got festivals-1 | AI: Card is a daytime item starting 15:30 at a mall stage, but the photo is clearly night.
+2026-12-24 | place | 4b36ceca-9006-4d9b-b36e-95a0c5315b6f | Grand Mosque and Louvre Abu Dhabi Tour | got daytrips-1 | AI: Shows a rural mountain landscape, not the Grand Mosque or Louvre Abu Dhabi in the city.
