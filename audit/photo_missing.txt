@@ -1,3 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-24 06:33 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-24 07:23 Dubaj – nadpisywane po każdym przebiegu
 PA|event|993e086f-4690-429e-8479-4556b1027ee1|Abu Dhabi|sport|-|One Pulse|The Dome, 321Sports, Hudayriyat Island
 PA|deal|a9d79f4b-155a-47f9-8bd4-ad0eb8623a98|Dubai|lunch|-|Mussel Thursday|Open Sesame, Hotel Indigo Dubai Downtown · Business Bay
