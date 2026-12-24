@@ -1,0 +1,85 @@
+{
+ "note": "24.12.2026: przycisk Tickets (Platinumlist) dla miejsc, które już mamy. Ain Dubai pominięty – 'Coming soon', bilet nie jest w sprzedaży.",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "bc28002b-1a82-45ec-b622-a2f2b27f75ed",
+   "expect": "Al Noor Island",
+   "set": {
+    "url": "https://sharjah.platinumlist.net/aed/event-tickets/al-noor-island-sharjah"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e7830f2b-65d3-482f-b7cc-062f90da3c4f",
+   "expect": "Dubai Aquarium & Underwater Zoo",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/dubai-aquarium-underwater-zoo-penguin-cove-nursery-experience"
+   }
+  },
+  {
+   "table": "places",
+   "id": "e997c10b-a09f-484a-81b7-06d788af6014",
+   "expect": "Jubail Mangrove Park",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/jubail-mangrove-park-boardwalk-experience"
+   }
+  },
+  {
+   "table": "places",
+   "id": "45aaab6f-5f3e-488d-874d-ffeb5227f53d",
+   "expect": "La Perle",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/laperle"
+   }
+  },
+  {
+   "table": "places",
+   "id": "db06b863-1813-4fb9-b476-f7c895f27fcf",
+   "expect": "LEGOLAND Dubai",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/dubai-parks-and-resorts"
+   }
+  },
+  {
+   "table": "places",
+   "id": "b6192241-8cd4-48dd-ab9b-727e280fa61d",
+   "expect": "Sky Views Dubai",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/sky-views-edge-walk"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a2e16499-76f5-4588-b3a9-fe6871204a24",
+   "expect": "Splash 'n' Party",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/splash-n-party-at-dubai-hills"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a21dd3ee-7219-4279-be99-6eb1ada1b07f",
+   "expect": "The Dubai Fountain",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/the-dubai-fountain-lake-ride"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2af1e080-46a3-4f49-8be6-8469a140c2ab",
+   "expect": "Yas Marina Circuit Venue Tour",
+   "set": {
+    "url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/yas-marina-circuit-venue-tour"
+   }
+  },
+  {
+   "table": "places",
+   "id": "bc8c32c4-44c9-47d1-93d3-bd60426063d6",
+   "expect": "iFLY Dubai",
+   "set": {
+    "url": "https://dubai.platinumlist.net/aed/event-tickets/ifly-dubai-academy"
+   }
+  }
+ ]
+}
