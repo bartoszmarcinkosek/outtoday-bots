@@ -438,4 +438,7 @@ export const PHOTO_OFF = new Set<string>([
   '23833923-f949-4465-8ac0-011b38fd7bb8', // Moonrise at Marsana – AI 2026-12-24: Desert dunes at sunset, but the event is a night beach experience at Marsana West Beach. (było nature-1)
   '993e086f-4690-429e-8479-4556b1027ee1', // One Pulse – AI 2026-12-24: A boxing match at night doesn't match a morning multi-station fitness challenge. (było sport-4)
   'a9d79f4b-155a-47f9-8bd4-ad0eb8623a98', // Mussel Thursday – AI 2026-12-24: Sea view suggests a coastal venue, but this is an inland Downtown Dubai hotel; no mussels or fries shown. (było lunch-6)
+  '4824a40e-9ab6-4446-896d-8be5861a23e3', // Coffee Connect Middle East – AI 2026-12-24: Shows a food platter, not coffee or a coffee show. (było food-2)
+  'a8140668-4112-4207-957e-ad59c329faa8', // Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  – AI 2026-12-24: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament. (było community-1)
+  'd7901c08-ed95-41d7-8dd6-979112530066', // New Year's Day Party with Patch, Maamgi and Moudah – AI 2026-12-24: Shows a dinner with a live oud musician, not a DJ nightlife party. (było dinner-82)
 ]);

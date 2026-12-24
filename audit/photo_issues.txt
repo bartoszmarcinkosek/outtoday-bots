@@ -508,3 +508,6 @@
 2026-12-24 | event | 23833923-f949-4465-8ac0-011b38fd7bb8 | Moonrise at Marsana | got nature-1 | AI: Desert dunes at sunset, but the event is a night beach experience at Marsana West Beach.
 2026-12-24 | event | 993e086f-4690-429e-8479-4556b1027ee1 | One Pulse | got sport-4 | AI: A boxing match at night doesn't match a morning multi-station fitness challenge.
 2026-12-24 | deal | a9d79f4b-155a-47f9-8bd4-ad0eb8623a98 | Mussel Thursday | got lunch-6 | AI: Sea view suggests a coastal venue, but this is an inland Downtown Dubai hotel; no mussels or fries shown.
+2026-12-24 | event | 4824a40e-9ab6-4446-896d-8be5861a23e3 | Coffee Connect Middle East | got food-2 | AI: Shows a food platter, not coffee or a coffee show.
+2026-12-24 | event | a8140668-4112-4207-957e-ad59c329faa8 | Al Ain Winter International Chess Festival (21st Edition, Rapid Chess  | got community-1 | AI: Shows a casual hex-tile board game in a cafe, not a chess championship or tournament.
+2026-12-24 | event | d7901c08-ed95-41d7-8dd6-979112530066 | New Year's Day Party with Patch, Maamgi and Moudah | got dinner-82 | AI: Shows a dinner with a live oud musician, not a DJ nightlife party.
