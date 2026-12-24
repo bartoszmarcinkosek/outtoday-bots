@@ -1,3 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-24 15:00 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-24 15:08 Dubaj – nadpisywane po każdym przebiegu
 PA|event|e7d2627e-9404-405c-b45b-2ec6f296fbe9|Dubai|festivals|-|DXB Winter Festival Today's Line-up (Main Stage)|Dubai Festival City Mall, DXB Winter Festival
 PA|place|4b36ceca-9006-4d9b-b36e-95a0c5315b6f|Abu Dhabi|daytrips|-|Grand Mosque and Louvre Abu Dhabi Tour|Pick-up in Abu Dhabi

@@ -515,3 +515,5 @@
 2026-12-24 | event | 795b365c-0efa-4483-998f-47c1b2334812 | The Winter Garden | got family-4 | AI: Beach and sea shown for an inland club event in a winter garden
 2026-12-24 | event | e7d2627e-9404-405c-b45b-2ec6f296fbe9 | DXB Winter Festival Today's Line-up (Main Stage) | got festivals-1 | AI: Card is a daytime item starting 15:30 at a mall stage, but the photo is clearly night.
 2026-12-24 | place | 4b36ceca-9006-4d9b-b36e-95a0c5315b6f | Grand Mosque and Louvre Abu Dhabi Tour | got daytrips-1 | AI: Shows a rural mountain landscape, not the Grand Mosque or Louvre Abu Dhabi in the city.
+2026-12-24 | place | 3cbfc10c-755d-4a1f-b89c-892e5ca9e75c | Grand Mosque Half-Day Tour from Dubai | got daytrips-1 | AI: Shows a desert mountain landscape, not the Sheikh Zayed Grand Mosque or a Dubai-to-Abu Dhabi mosque tour.
+2026-12-24 | place | da965910-1b2b-4884-97cc-53b4badfc0b5 | Sharjah Half-Day City Tour | got lm_p_central_souk_blue_souk-1 | AI: Clearly night photo for a daytime half-day city tour.
