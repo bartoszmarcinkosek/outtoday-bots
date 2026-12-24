@@ -26,9 +26,11 @@ async function table(name: 'events' | 'places' | 'deals', old: Row[]): Promise<{
   const t = today();
   const flt = name === 'events' ? `&or=(end_date.gte.${t},and(end_date.is.null,start_date.gte.${t}))` : '';
   const prev = name === 'events' ? old.filter((e) => (e.end_date ?? e.start_date) >= t) : old;
-  const top = await q(`${name}?select=id,updated_at&order=updated_at.desc.nullslast&limit=1${flt}`, { Prefer: 'count=exact' });
-  const maxPrev = prev.reduce((m, r) => (r.updated_at && r.updated_at > m ? r.updated_at : m), '');
-  if (top.total === prev.length && (top.rows[0]?.updated_at ?? '') === maxPrev) return { rows: prev, changed: 0, gone: 0 };
+  // 300 ostatnio zmienionych kart + liczba wszystkich (kilka KB). Samo porównanie największej daty nie wystarcza:
+  // jedna paczka poprawek ma tę samą godzinę, a plik mógł powstać w połowie jej zapisywania.
+  const top = await q(`${name}?select=id,updated_at&order=updated_at.desc.nullslast&limit=300${flt}`, { Prefer: 'count=exact' });
+  const known = new Map(prev.map((r) => [r.id, r.updated_at ?? null]));
+  if (top.total === prev.length && top.rows.every((r) => known.has(r.id) && known.get(r.id) === (r.updated_at ?? null))) return { rows: prev, changed: 0, gone: 0 };
   const now = new Map<string, string | null>();
   for (let f = 0; ; f += 1000) {
     const p = await q(`${name}?select=id,updated_at&order=id${flt}`, { Range: `${f}-${f + 999}` });
