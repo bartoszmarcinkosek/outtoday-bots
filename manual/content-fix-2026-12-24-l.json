@@ -1,0 +1,4 @@
+{"fix_ids": [
+ {"table": "events", "id": "37687fc1-f23d-479a-97a8-34a16343715c", "set": {"status": "rejected"}},
+ {"table": "events", "id": "6f73bad6-cf31-4bab-83e2-3934e0cfb2d1", "set": {"status": "rejected"}}
+]}
