@@ -11,7 +11,8 @@ import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
-import post as P  # noqa: E402
+import post as P
+import render as R  # noqa: E402
 
 SB = os.environ.get("SUPABASE_URL", "").strip().rstrip("/")
 KEY = os.environ.get("SUPABASE_SECRET_KEY", "").strip()
@@ -440,7 +441,18 @@ if __name__ == "__main__":
                               SOCIAL_PID=pid, SOCIAL_AVOID="", SOCIAL_AVOID_IDS="")
             P.SERIES.get(pid, {}).pop("tile", None); P.SERIES.get(pid, {}).pop("fmt", None)
             out = f"/tmp/social/reelfile-{pid}"; man = P.build(x["kind"], P.d(x["date"]), out)
-            if not man: print("BRAK", pid); continue
+            if not man:   # pozycje zniknęły z danych – rolka prosto ze stanu posta (te same teksty i zdjęcia, okładka z opublikowanego posta)
+                import sr, io
+                from PIL import Image
+                os.makedirs(out, exist_ok=True); its = []
+                for k, (it, p) in enumerate(zip(x["items"], ph)):
+                    dst = os.path.join(out, f"hi_{k}.jpg"); sr.upscale(P.hires(os.path.join(P.PHOTOS, p)), dst)
+                    its.append((dst, it.get("cat_label") or R.CAT_LABEL.get(it.get("cat"), it.get("cat", "")), it["title"], it.get("when"), it.get("where"), it.get("price")))
+                cu = (x["urls"].get("carousel") or [None])[0] or x["urls"].get("reel_cover"); ci = None
+                if cu and x.get("cover") in ("framephoto", "photo"):
+                    ci = os.path.join(out, "cover_src.jpg"); open(ci, "wb").write(requests.get(cu, timeout=60).content)
+                R.reel((tile, "", [""], ""), its, os.path.join(out, "reel.mp4"), os.path.join(out, "reel_cover.jpg"), intro_img=ci)
+                print("ze stanu", pid)
             name = f"_tiktok/{pid}-{secrets.token_hex(4)}.mp4"; bucket("social", True)
             put("social", name, open(os.path.join(out, "reel.mp4"), "rb").read(), "video/mp4")
             print("ROLKA", pid, f"/storage/v1/object/public/social/{name}", "TIKTOK", ((x.get("captions") or {}).get("tiktok") or "").replace("\n", " "))
