@@ -498,12 +498,14 @@ if __name__ == "__main__":
         os.environ.update(SOCIAL_NOMAIL="1", SOCIAL_KEEP="1")
         for kv in os.environ.get("SOCIAL_SAME", "").split(","):
             pid, tile = kv.split("=", 1); x = get_state(pid); ph = x.get("photos", []); n = len(x["items"])
+            cov = x.get("cover") or "text"
+            if ":" in tile: tile, cov, cph = tile.split(":", 2); ph = ph[:n] + [cph + ".jpg"]   # "xgreen:framephoto:xmas-106" – nowa okładka ze zdjęciem (Bartosz 24.12)
             over = [f"{it['id']}={p.rsplit('.', 1)[0]}" for it, p in zip(x["items"], ph)]
-            if x.get("cover") == "framephoto": over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
-            os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=x.get("cover") or "text", SOCIAL_TILE=tile)
+            if cov == "framephoto": over.append(f"cover={ph[n].rsplit('.', 1)[0]}")
+            os.environ.update(SOCIAL_PHOTOS=",".join(over), SOCIAL_ONLY=",".join(i["id"] for i in x["items"]), SOCIAL_COVER=cov, SOCIAL_TILE=tile)
             P.SERIES.get(pid, {}).pop("tile", None); P.SERIES.get(pid, {}).pop("fmt", None)
             y = build(x["kind"], P.d(x["date"]), version=x["version"] + 1, pid=pid)
-            if not y or [i["id"] for i in y["items"]] != [i["id"] for i in x["items"]] or y.get("photos") != ph:
+            if not y or [i["id"] for i in y["items"]] != [i["id"] for i in x["items"]] or (y.get("photos") or [])[:n] != ph[:n]:
                 set_state(x); print("RÓŻNICA – zostaje stara wersja", pid); continue
             y.update(captions=x["captions"], groups=x.get("groups"), color_index=x.get("color_index", 0), decided_by=x.get("decided_by"),
                      status=x["status"])   # opublikowany zostaje opublikowany (inaczej poll wrzuciłby go drugi raz)
