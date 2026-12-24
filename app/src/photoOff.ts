@@ -455,4 +455,9 @@ export const PHOTO_OFF = new Set<string>([
   '43028b95-bb42-4b76-9ca2-c1a714c0afee', // Christmas Party – AI 2026-12-24: Shows alcohol (wine bottles) on a card in Sharjah, where alcohol imagery is not allowed. (było xmas-119)
   '437be6db-6bf5-4a8b-87d0-e9c01da5b574', // Flipped Pop-up Christmas Party – AI 2026-12-24: Card is in Sharjah, where alcohol is not allowed, and a wine bottle is visible in the photo. (było xmas-119)
   '7736e711-164f-4ea3-ac6c-ebb1028c3504', // Free Wellness Sessions at The Ripe Market – Academy Park – AI 2026-12-24: Shows a boxing match, but the card is a free yoga and wellness event at a market. (było sport-4)
+  'a4403bc8-3312-4725-9c2e-94124b096e9d', // Merry Mixology – AI 2026-12-24: Shows an art or drawing workshop, not a mixology cocktail class at a resort. (było workshop-81)
+  'f28e01fe-0d1c-47a3-9c55-631995f730ef', // Jurassic at Al Wathba – AI 2026-12-24: Beach scene for an inland desert venue; nothing dinosaur-themed or event-related. (było family-4)
+  '0b1ffbb2-a942-4869-a987-6aa1d03670d7', // 18th IDEX and 9th NAVDEX – AI 2026-12-24: An outdoor desert festival does not match a defence trade exhibition at an indoor convention centre. (było festivals-1)
+  '8f90fea2-5ecc-4a94-986f-8a584c245df1', // Kunnamkulam Perunnal Season 3 in Dubai – AI 2026-12-24: Shows a night rock or EDM concert, not a daytime traditional elephant festival at a school (było concert-6)
+  'e7017ba0-5f18-41b7-af66-686e9b3c495d', // The Hidden Table: Flamingo Room by tashas at Ras Al Khaimah Art Festiv – AI 2026-12-24: A kayaking scene doesn't fit a Mediterranean restaurant food event at a heritage village. (było mangrove-2)
 ]);
