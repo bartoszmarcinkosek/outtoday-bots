@@ -1,0 +1,80 @@
+{
+ "note": "25.12: ostatnie karty Ticket Fairy z dobrym odpowiednikiem + 2 brakujące ceny (Bartosz 21:33 „Tak”)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "de4d31bf-3e5b-4982-8adc-02aa072b2098",
+   "expect": "Dubai Canal Sunset Abra Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Sunset-of-Burj-Khalifa-60-Mins-Abra-traditional-wooden-boat-Tour/d828-24069P14",
+    "price_text": "From AED 84 (adult), from AED 67 (child 3–11)",
+    "hours_text": "1 hour, from 5 PM",
+    "description": "A traditional wooden abra leaves from Dubai Festival City Mall at sunset and sails along the Dubai Canal, with Burj Khalifa on the skyline. Recorded commentary, soft drinks and snacks are included. A hotel transfer costs extra. Not suitable during pregnancy."
+   }
+  },
+  {
+   "table": "places",
+   "id": "0f69be57-b80b-4f38-affc-4e218ce5c331",
+   "expect": "Abu Dhabi Grand Mosque & Ferrari World Tour",
+   "set": {
+    "official_url": "https://www.getyourguide.com/dubai-l173/from-dubai-sheikh-zayed-mosque-with-ferrari-world-admission-t493861/",
+    "price_text": "From USD 154",
+    "hours_text": "8 to 10 hours",
+    "description": "A day trip from Dubai: a visit to the Sheikh Zayed Grand Mosque, then about four hours at Ferrari World on Yas Island. The park ticket and transfers within Dubai are included. Dress modestly for the mosque."
+   }
+  },
+  {
+   "table": "places",
+   "id": "973e6854-386c-4e95-85f3-6c515460e536",
+   "expect": "Royal Shaheen Private Dubai Falconry Safari With Breakfast",
+   "set": {
+    "name": "Dubai Falconry Safari in the Desert Reserve",
+    "official_url": "https://www.viator.com/tours/Dubai/Small-Group-Falcon-2-Dubai-Falconry-Safari/d828-9880TIE1",
+    "price_text": "From USD 199, with breakfast USD 303; at least 2 people",
+    "hours_text": "5 hours, from about 5 AM",
+    "description": "Learn to fly a falcon from your glove in a small group, after a 4x4 wildlife drive through the Dubai Desert Conservation Reserve. Dubai hotel transfers are included. You can add breakfast at Al Maha resort. Not suitable with heart problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "19df5fd5-e874-441b-9e81-d258622574c7",
+   "expect": "Quad Biking from Abu Dhabi",
+   "set": {
+    "name": "Abu Dhabi Desert Safari with Quad Biking and BBQ",
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Desert-Safari-with-Quad-Bike/d4474-429156P4",
+    "price_text": "From USD 79 (adult), from USD 67 (child 3–9)",
+    "hours_text": "6 hours, with 30 minutes of quad biking",
+    "description": "Ride a quad bike in the Abu Dhabi desert, then go dune driving, sandboarding and camel riding before a barbecue dinner with live shows. Soft drinks and Abu Dhabi hotel transfers are included. Not suitable during pregnancy or with heart or back problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "53e2d0fe-e04c-400e-ae2c-0394b127e867",
+   "expect": "Kayak & Paddle Board Rental on Palm Jumeirah",
+   "set": {
+    "official_url": "https://www.getyourguide.com/dubai-l173/dubai-1-hour-kayaking-or-stand-up-paddle-at-dukes-the-palm-t319048/",
+    "price_text": "From USD 35",
+    "hours_text": "1 hour",
+    "description": "Take a single kayak, a double kayak or a stand-up paddle board out for an hour from Dukes The Palm. Good for beginners and families. A life jacket, a towel and a shower are included.",
+    "lat": 25.11208,
+    "lng": 55.137728
+   }
+  },
+  {
+   "table": "places",
+   "id": "09c8188c-807c-435d-b7ac-a34261df1f3e",
+   "expect": "3D Blacklight Minigolf Dubai",
+   "set": {
+    "price_text": "From AED 90"
+   }
+  },
+  {
+   "table": "places",
+   "id": "90896003-e9b8-43f6-b2b0-c6d81afdf9d2",
+   "expect": "No Grip DXB",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  }
+ ]
+}
