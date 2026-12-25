@@ -36,7 +36,9 @@ def near_city(res, city: str, lim: float = 70) -> bool:
 
 
 VAGUE = re.compile(r"^(various|multiple|online|virtual|tbc|tba|-|uae|dubai|abu dhabi|sharjah|ajman|fujairah|al ain|"
-                   r"ras al khaimah|umm al quwain|united arab emirates)\s*(region|desert|city|emirate)?\s*$|various venues|across (the )?(city|emirate|uae)", re.I)
+                   r"ras al khaimah|umm al quwain|united arab emirates)\s*(region|desert|city|emirate)?\s*$|various venues|across (the )?(city|emirate|uae)"
+                   # 26.12.2026 (kontrola jakości, część I): „Daftah, near Masafi (meeting point shared by the organiser)” dostało punkt w centrum Dubaju
+                   r"|meeting point shared by the organi[sz]er|\bpick-?up (in|from)\b", re.I)
 
 
 def km(a, b):

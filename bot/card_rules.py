@@ -6,6 +6,8 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   strip_clauses(text) – 17.12: usuwa dopiski-notatki na końcu zdania („…, listed with a new date.”, „…, listed under fitness.”).
   clean_title(t)     – 17.12: usuwa emoji z tytułu.
   fix_venue(v, city) – 17.12: zlepek adresu z Meetup („Dubai Dubai, Dubai United Arab Emirates”) → czytelny tekst.
+  26.12: bad_venue_city (emirat z tego zlepku), not_english (opis cyrylicą/po arabsku), skel (ta sama nazwa w innej transliteracji),
+  dup_venue także dla powtórzenia w dalszym członie.
   17.12 (11:07): NOTE_PAT łapie też „No date / venue / time is given…”, a strip_clauses dopisek „…, listed for 25 January 2027”.
   19.12 (11:07): strip_clauses – dopisek „listed for 02.05.2027” (data cyframi) i urwane „…, and the race starts.” (źródło: Premier Online).
   20.12: NOTE_PAT (presents / also mentions / invites, „Booking is done online”, „details are on the event page”, „an Instagram post”),
@@ -298,6 +300,20 @@ def dup_venue(v):
         if re.match(r"(?:al|liwa)\b", p[1], re.I) or n(p[1]) in ("dubai", "abudhabi", "sharjah", "ajman", "fujairah", "alain", "rasalkhaimah", "ummalquwain"):
             return None
         return ", ".join([p[0] if len(p[0]) >= len(p[1]) else p[1]] + p[2:])
+    # 26.12.2026 03:07 (część I): ta sama nazwa wraca w DALSZYM członie – „Soul St., FIVE Jumeirah Village, The Mansion, FIVE Jumeirah
+    # Village”, „woo-hoo!, X Distrikt, Dubai Festival City Mall, Woo-hoo Kids Museum” (bot Instagrama, 4 karty w 3 dni). Powtórzony człon
+    # wypada; gdy dalszy człon jest pełniejszą nazwą pierwszego (zaczyna się od niego), zastępuje pierwszy.
+    if len(p) >= 3:
+        q, ch = [p[0]], False
+        for x in p[1:]:
+            if n(x) and any(n(x) == n(y) for y in q):
+                ch = True
+            elif len(q) >= 2 and len(n(q[0])) >= 5 and n(x).startswith(n(q[0])) and not re.match(r"(?:al|liwa)\b", x, re.I):
+                q[0], ch = x, True
+            else:
+                q.append(x)
+        if ch:
+            return ", ".join(q)
     return None
 
 
@@ -318,8 +334,34 @@ def fix_venue(venue, city):
     if dup_venue(venue):
         return dup_venue(venue)
     if venue and _BAD_VENUE.match(venue):
-        return f"{city or _BAD_VENUE.match(venue).group(1).strip()} – meeting point shared by the organiser"
+        # 26.12.2026 03:07 (część I): pierwszeństwo ma emirat z adresu, nie miasto źródła – „Dubai Dubai, Dubai United Arab Emirates”
+        # ze źródła „Meetup Sharjah” dawało „Sharjah – meeting point…”, a to słowo blokowało potem poprawkę miasta wg strony Meetup.
+        return f"{bad_venue_city(venue) or city or _BAD_VENUE.match(venue).group(1).strip()} – meeting point shared by the organiser"
     return None
+
+
+_EMIRATES = {"dubai": "Dubai", "abu dhabi": "Abu Dhabi", "sharjah": "Sharjah", "ajman": "Ajman", "fujairah": "Fujairah",
+             "ras al khaimah": "Ras Al Khaimah", "umm al quwain": "Umm Al Quwain", "al ain": "Al Ain"}
+
+
+def bad_venue_city(venue):
+    """Emirat ze zlepku adresu Meetup („Dubai Dubai, Dubai United Arab Emirates” → „Dubai”) albo None."""
+    m = _BAD_VENUE.match(venue or "")
+    return _EMIRATES.get(m.group(1).strip().lower()) if m else None
+
+
+_NONLATIN = re.compile("[\u0400-\u04FF\u0600-\u06FF\u0900-\u097F\u4E00-\u9FFF]")
+
+
+def not_english(text):
+    """True, gdy ponad 30% liter opisu to cyrylica / arabski / dewanagari / chiński – opis skopiowany ze strony, nie po angielsku."""
+    t = [c for c in (text or "") if c.isalpha()]
+    return len(t) >= 20 and sum(1 for c in t if _NONLATIN.match(c)) > 0.3 * len(t)
+
+
+def skel(word):
+    """Szkielet spółgłoskowy słowa („muhandis” i „mohandis” → „mhnds”) – ta sama nazwa w innej transliteracji."""
+    return re.sub(r"(.)\1+", r"\1", re.sub(r"[aeiouy]", "", (word or "").lower()))
 
 
 _AD_REGION = re.compile(r"\b(al dhafra|liwa|ghayathi|al mirfa|al ruwais|al dhannah|sir bani yas|delma island)\b", re.I)

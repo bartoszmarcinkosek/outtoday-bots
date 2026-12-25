@@ -168,7 +168,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, bare_price, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, bare_price, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack, bad_venue_city, not_english, skel  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -179,9 +179,14 @@ for x in events:
     if _t2:
         _set["title"] = _t2
     _v2 = fix_venue(x.get("venue"), x.get("city"))
+    # 26.12.2026 03:07 (część I): zlepek adresu Meetup podaje emirat („Dubai Dubai, Dubai United Arab Emirates”) – karta ze źródła
+    # „Meetup Sharjah” dostaje ten emirat (Rally Social Ride jako Szardża, 2. raz), chyba że tytuł nazywa teren poza miastem.
+    _bc = bad_venue_city(x.get("venue"))
+    if _bc and _bc != x.get("city") and not re.search(r"\b(wadi|jebel|jabal|khor ?fakkan|kalba|dibba|masafi|shees|showka|mleiha|liwa|al hayl|al hail|hajar|hatta|fujairah|ras al khaimah|ajman|sharjah|abu dhabi|al ain)\b", x.get("title") or "", re.I):
+        _set["city"] = _bc
     if _v2:
         _set["venue"] = _v2
-    _c2 = region_city(x.get("title"), x.get("venue"), "", x.get("city"))
+    _c2 = region_city(x.get("title"), x.get("venue"), "", _set.get("city") or x.get("city"))
     if _c2:
         _set["city"] = _c2
     if _set:
@@ -359,6 +364,32 @@ def _twords(t, v):
     return {w for w in re.findall(r"[a-z]{5,}", (t or "").lower()) if w not in _GENERIC and w not in vw}
 
 
+def _tskel(t, v):
+    return {k for k in (skel(w) for w in _twords(t, v)) if len(k) >= 5}
+
+
+_OFFER_W = re.compile(r"\b(brunch|roast|ladies'? ?(?:night|day)|happy hours?|afternoon tea|business lunch|quiz night)\b", re.I)
+_OFFER_STOP = _GENERIC | set("brunch roast ladies happy hours afternoon business lunch quiz night restaurant lounge hotel resort beach club sundays saturdays fridays weekly every proper signature unlimited "
+                             "dubai sharjah ajman fujairah khaimah quwain dhabi five luxe palm jumeirah marina downtown rixos hilton marriott sofitel address vida rotana hyatt radisson sheraton anantara fairmont".split())
+
+
+def _otok(t):
+    return {w for w in re.findall(r"[a-z]{4,}", (t or "").lower()) if w not in _OFFER_STOP}
+
+
+def _ukey(u):
+    return re.sub(r"^https?://(www\.)?|/aed/|[?#].*$", lambda m: "/" if m.group(0) == "/aed/" else "", (u or "").strip().lower()).rstrip("/")
+
+
+_dealx = {}
+
+
+def _deals_full(city):
+    if city not in _dealx:
+        _dealx[city] = db.get("deals", {"select": "id,title,venue,official_url,days_of_week", "status": "eq.approved", "city": f"eq.{city}", "limit": "3000"})
+    return _dealx[city]
+
+
 def _price1(t):
     """Pierwsza liczba ceny (≥ 50), np. „AED 350 per person” → 350; brak ceny / Free → None. Do porównania dwóch kart tego samego lokalu."""
     m = re.search(r"\d[\d,]*", (t or "").replace("\u00a0", " "))
@@ -411,7 +442,10 @@ for e in {x["id"]: x for x in events}.values():
         elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and _same_venue(o.get("venue"), e.get("venue"))
               and (o.get("end_date") or o["start_date"]) == ed.isoformat()
               and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
-              and (_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
+              and ((_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
+                   # 26.12.2026 03:07 (część I): ta sama nazwa w innej transliteracji – „Majed Al Muhandis Concert” (Instagram areny)
+                   # obok „Majid Al Mohandis Live in Dubai” (Platinumlist), Coca-Cola Arena 16.01. Porównanie szkieletów spółgłoskowych (5+ znaków).
+                   or (_tskel(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _tskel(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}")))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 21.12.2026 03:07 (część I): „RAK NYE Festival and Sky Show” weszło obok „Ras Al Khaimah New Year's Eve festival (RAKNYE)” –
@@ -691,6 +725,9 @@ for e in {x["id"]: x for x in events}.values():
     if re.search(r"\b(exclusively|only) for (in-?house|hotel|resort) guests\b|\b(in-?house|hotel|resort) guests only\b|\bfor in-?house guests\b", f"{e.get('title') or ''} {e.get('description') or ''}", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "tylko dla gości hotelu – nie powód do wyjścia dla ogółu (odrzuć)")
     # brak opisu = nie wiadomo, o co chodzi (Ghostly Kisses, zgłoszenie 27.11.2026). Nowe pozycje: FAIL (ukryte do uzupełnienia), stare: WARN
+    # 26.12.2026 03:07 (część I): opis skopiowany ze strony cyrylicą („Oleg Torbosov's lecture "Salvador Dali"”, Platinumlist) – karta czeka na opis po angielsku
+    if not_english(e.get("description")) and (SINCE or e["id"] in GATE_IDS):
+        out("FAIL", "event", e["id"], e["title"], "opis nie po angielsku – napisz 1–2 zdania po angielsku ze strony organizatora")
     if len((e.get("description") or "").strip()) < 40:
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak opisu albo za krótki (<40 znaków) – dopisz 1–2 zdania ze strony organizatora")
     # promocje sklepów i centrów handlowych to nie wydarzenia (zasada właściciela; „12-Day Super Sale” w Reem Mall, 26.11.2026)
@@ -715,6 +752,25 @@ for e in {x["id"]: x for x in events}.values():
                     (len(_dt) >= 14 and _nt(e["title"]).startswith(_dt) and _vnorm(e.get("venue")) and _vnorm(e.get("venue")) in _vnorm(o.get("venue"))):
                 out("FAIL", "event", e["id"], e["title"], f"to samo co stała oferta: {o['id']} '{(o.get('title') or '')[:50]}' – cotygodniowa oferta jest już w ofertach")
                 break
+        # 26.12.2026 03:07 (część I): reguła wyżej wymaga tytułu zaczynającego się jak tytuł oferty i nie złapała powrotów z Platinumlist:
+        # „Brunch at Bisou Bisou by FIVE LUXE JBR” (oferta „Bisou Bisou Brunch”, ten sam link biletu) i „Sana Sunday Brunch in Dubai”
+        # (oferta „SANA Sundays Brunch”) – oba drugi raz. Teraz także: (a) ten sam link co zatwierdzona oferta z dniem tygodnia,
+        # (b) ten sam rodzaj oferty w obu tytułach (brunch, roast, ladies night…) + wspólne słowo nazwy + wspólne słowo miejsca.
+        else:
+            for o in _deals_full(e["city"]):
+                if not o.get("days_of_week") or frozenset((o["id"], e["id"])) in NOT_DUPES:
+                    continue
+                _mo, _me = _OFFER_W.search(o.get("title") or ""), _OFFER_W.search(e["title"])
+                _samelink = bool(e.get("official_url")) and "instagram.com" not in e["official_url"] and _ukey(o.get("official_url")) == _ukey(e["official_url"])
+                # wspólne słowo musi być nazwą LOKALU (człon miejsca oferty przed przecinkiem), nie hotelu – inaczej dwa brunche w jednym hotelu by się zlewały
+                _sameoffer = bool(_mo and _me and _mo.group(1).lower()[:5] == _me.group(1).lower()[:5]
+                                  and (_otok(o.get("title")) & _otok(e["title"]) & _otok((o.get("venue") or "").split(",")[0]) & _otok(e.get("venue"))))
+                if _samelink:   # pewne → odrzucane od razu (SURE_REJECT)
+                    out("FAIL", "event", e["id"], e["title"], f"to samo co stała oferta: {o['id']} '{(o.get('title') or '')[:50]}' – cotygodniowa oferta jest już w ofertach (ten sam link)")
+                    break
+                if _sameoffer:  # do sprawdzenia → karta czeka
+                    out("FAIL", "event", e["id"], e["title"], f"możliwy powrót stałej oferty jako wydarzenie: {o['id']} '{(o.get('title') or '')[:50]}' (ten sam rodzaj, nazwa lokalu i miejsce) – sprawdź, czy to nie cotygodniowa oferta")
+                    break
     # długie wydarzenie, które jest stałym miejscem z apki (La Perle jako miejsce i jako „wydarzenie do 31.12”, zgłoszenie 26.11.2026)
     if (ed - sd).days >= 14:
         for o in _city("places", "id,name", e["city"]):
