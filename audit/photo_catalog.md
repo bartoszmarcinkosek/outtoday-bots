@@ -1161,3 +1161,14 @@ wakesurf-40 | mężczyzna na desce wakesurf na fali za łodzią
 xmas-118 | choinka ze światłami przy basenie z pływającymi gwiazdami-lampionami, wieczór, ludzie przy stolikach
 xmas-129 | zbliżenie choinki z czerwonymi bombkami i kokardami
 xmas-96 | (zdjęcie zdalne Unsplash) pierniczki w kształcie choinek i reniferów na talerzu
+pool_dive-40 | nurkowie z instruktorem na dnie basenu
+desert_motorbike-40 | motocyklista w ochraniaczach na pomarańczowej wydmie
+jetpack-40 | osoba nad morzem z plecakiem odrzutowym (jetpack)
+escooter-40 | cztery osoby w kaskach na hulajnogach elektrycznych na promenadzie
+emirati_meal-40 | emiracki posiłek na dywanie: ryż z mięsem, chleb, daktyle, dzbanek kawy
+convertible-40 | czerwony kabriolet na drodze z palmami nad morzem
+mini_boat-40 | dwie osoby w małej pontonowej motorówce
+donut_ride-40 | dwie osoby na dmuchanym pontonie ciągniętym po morzu
+banana_boat-40 | sześć osób na żółtym dmuchanym bananie
+wakeboard-40 | osoba na desce wakeboard za motorówką
+star_camp-40 | namioty i ognisko na pustyni pod Drogą Mleczną

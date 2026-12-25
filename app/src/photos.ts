@@ -3163,6 +3163,23 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['3dd2a88d-1f4f-4511-bc49-8eb7856ea395', ['party_bus-40']],  // GYG/Viator 24.12
   ['aeb996c1-82f1-4fe4-a7f0-53e8c65a2a30', ['ebike-40']],  // GYG/Viator 24.12
   ['b6ac999e-be50-44c6-bc6e-9f5f4029881f', ['lm_p_motiongate_dubai-2']],  // GYG/Viator 24.12
+  ['2dd0c005-b1b6-4b35-abe5-6f27897ae748', ['pool_dive-40']],  // First Scuba Dive in Dubai for Beginners – 25.12, obejrzane
+  ['5a21cf14-89da-4931-a8bf-a1a8d71f99b8', ['banana_boat-40']],  // Banana Boat Ride on Al Marjan Island – 25.12, obejrzane
+  ['664fd9f6-f024-4db7-b796-ca492df0a1ff', ['scuba-1']],  // PADI Open Water Diving Course on Palm Jumeirah – 25.12, obejrzane
+  ['6f66970d-9500-4859-8272-dd940de2c3eb', ['escooter-40']],  // Guided E-Scooter Tour of Dubai Marina – 25.12, obejrzane
+  ['82b8bffb-565d-4c77-9554-7cfc151aecd0', ['jetpack-40']],  // Jetpack Flight at Palm Jumeirah – 25.12, obejrzane
+  ['9a33e95b-e24c-449a-ba78-d94fcde22b2d', ['diving-90']],  // Two Dives for Certified Divers in Fujairah, from Dubai – 25.12, obejrzane
+  ['a78c1f7c-697a-4e61-95ab-3e00e5a8f5ba', ['convertible-40']],  // Private Convertible City Tour in Dubai – 25.12, obejrzane
+  ['b35200cc-4ecf-4995-9311-5361fdab735a', ['lm_p_abra_creek-31']],  // Al Fahidi Walk with Photographer and Abra Ride – 25.12, obejrzane
+  ['b7c43a32-15ef-488a-ba8e-688092391b91', ['diving-80']],  // First Scuba Dive from the Shore in Fujairah – 25.12, obejrzane
+  ['b836cc81-01b1-4b4e-9468-f7f5fdab858e', ['daytrips-1']],  // Six Emirates in One Day: Private Tour from Dubai – 25.12, obejrzane
+  ['c712000e-81c3-4e42-a372-34910e4ade06', ['mini_boat-40']],  // Self-Drive Boat Tour past JBR, Atlantis and Burj Al Arab – 25.12, obejrzane
+  ['c94fb9e6-1080-4aae-8bd4-921d7ed62f7a', ['emirati_meal-40']],  // Emirati Meal and Cultural Talk in Al Fahidi – 25.12, obejrzane
+  ['d247e23d-5ce4-4e15-916a-9100f08d7f40', ['flyboard-1']],  // Flyboarding on Al Marjan Island – 25.12, obejrzane
+  ['da47cb63-7ff6-4165-b131-4c5718ebe11e', ['donut_ride-40']],  // Donut Ride in Ras Al Khaimah – 25.12, obejrzane
+  ['e4137e78-d6c0-4f7c-ba0d-4492dce226af', ['star_camp-40']],  // Overnight Stargazing Camp at Al Quaa – 25.12, obejrzane
+  ['ec821f45-5ed5-41df-a8af-82d8b2663a41', ['wakeboard-40']],  // Wakeboarding, Water Skiing or Kneeboarding in Ras Al Khaimah – 25.12, obejrzane
+  ['f436040d-880a-4f03-9c27-0fa376b9f1c6', ['desert_motorbike-40']],  // Desert Motorbike Tour in Al Lisaili – 25.12, obejrzane
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
