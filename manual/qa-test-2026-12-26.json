@@ -1,6 +1,6 @@
-{"note": "26.12.2026 03:07 – test nowych reguł bramki: trzy zdjęte dziś karty wracają na chwilę do pending (nie do apki), bramka ma je zatrzymać; po teście ten plik ustawia je z powrotem na rejected.",
+{"note": "26.12.2026 03:07 – test nowych reguł bramki: trzy zdjęte dziś karty wracają na chwilę do pending (nie do apki), bramka ma je zatrzymać; test zakończony (3 zatrzymane, 8 dobrych przeszło) – karty znów rejected.",
  "fix_ids": [
-  {"table": "events", "id": "0ede3e2d-33d9-4d31-9dfe-a1b2ad5a87c7", "set": {"status": "pending"}},
-  {"table": "events", "id": "5cd4e2cc-7c2a-4951-848b-b4fa51cb4010", "set": {"status": "pending"}},
-  {"table": "events", "id": "6a0ebd76-0b08-4832-b856-6d6dc9ae027c", "set": {"status": "pending"}}
+  {"table": "events", "id": "0ede3e2d-33d9-4d31-9dfe-a1b2ad5a87c7", "set": {"status": "rejected"}},
+  {"table": "events", "id": "5cd4e2cc-7c2a-4951-848b-b4fa51cb4010", "set": {"status": "rejected"}},
+  {"table": "events", "id": "6a0ebd76-0b08-4832-b856-6d6dc9ae027c", "set": {"status": "rejected"}}
  ]}
