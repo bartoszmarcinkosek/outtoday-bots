@@ -1,0 +1,279 @@
+{
+ "note": "25.12 cd.: karty bez prowizji (Ticket Fairy, Arabian Adventures, Fever, Tiqets) na tańsze oferty z ceną; 2 nowe karty",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "28d06d23-5f39-4ce9-a003-b1a7298d4889",
+   "expect": "Beginner Scuba Diving in Fujairah from Dubai",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/From-Dubai-Discovery-Scuba-Diving-trip-with-live-BBQ-lunch-in-Fujairah/d828-90773P2",
+    "price_text": "From USD 115",
+    "hours_text": "8 hours, from 9 AM",
+    "description": "Your first dive, without a certificate: an instructor explains the basics, then you dive off Dibba for 30 to 40 minutes and go snorkelling. Equipment, soft drinks and transfers from Dubai are included. For ages 12 to 45. Bring your passport."
+   }
+  },
+  {
+   "table": "places",
+   "id": "f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0",
+   "expect": "Snorkeling Trip in Fujairah with Shared Transfers from Dubai",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/From-Dubai-Snorkeling-trip-with-live-BBQ-lunch-in-Fujairah/d828-90773P1",
+    "price_text": "From USD 72",
+    "hours_text": "8 hours, from 9 AM",
+    "description": "Swim among fish in the Gulf of Oman on a day trip with transfers from Dubai. Snorkel gear, a life jacket, a safety briefing and soft drinks are included; bring your own towel and your passport. From age 8. Not suitable during pregnancy."
+   }
+  },
+  {
+   "table": "places",
+   "id": "3a721a90-c91a-4e6c-b967-495b71693728",
+   "expect": "Dubai Day Tour from Abu Dhabi",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Dubai-full-day-without-lunch-from-Abu-Dhabi/d4474-8264P178",
+    "price_text": "From USD 45 (adult), from USD 32 (child under 12)",
+    "hours_text": "Mon, Wed and Fri, 8 hours from 8:30 AM",
+    "description": "A shared day trip to Dubai: old Dubai, Jumeirah, Atlantis on the Palm and free time for shopping and lunch at Dubai Mall. Hotel transfers from Abu Dhabi, an English-speaking guide and audio in other languages are included; food is not."
+   }
+  },
+  {
+   "table": "places",
+   "id": "591a377d-7475-4525-bc92-650c207a072e",
+   "expect": "Dubai Night Desert Safari with Stargazing",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Evening-Desert-Safari-with-Camel-Ride-and-Stargazing/d828-91421P126",
+    "price_text": "From USD 65 (adult), from USD 60 (child 3–11)",
+    "hours_text": "4 to 5 hours, from 6 PM",
+    "description": "See the desert after dark: a 4x4 drive to the dunes, sandboarding, a camel ride, a falcon, animal spotting and stargazing through a telescope. Arabic coffee, dates, soft drinks and Dubai hotel transfers are included. Dinner costs extra."
+   }
+  },
+  {
+   "table": "places",
+   "id": "12123265-c29e-4be2-83b2-9747aca04cb7",
+   "expect": "Dubai by Night City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-by-Night-City-Tour-4-Hours/d828-475038P16",
+    "price_text": "From USD 49 per person (at least 2 people)",
+    "hours_text": "4 hours, from 6, 7 or 8 PM",
+    "description": "See Dubai lit up at night: a stroll in Dubai Marina, Palm Jumeirah, photo stops at Burj Al Arab and Jumeirah Mosque, then the fountain show by Burj Khalifa. A driver-guide, water and transfers are included; meals are not."
+   }
+  },
+  {
+   "table": "places",
+   "id": "4c2579ce-0a98-4ed3-a911-f8fe79ffd0b5",
+   "expect": "Guided Quad Bike Tour in Ras Al Khaimah",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Ras-al-Khaimah-Quad-Biking-Guided-Tour/d25313-105187P3",
+    "price_text": "From USD 52 (adult), from USD 45 (child 8–10); at least 2 people",
+    "hours_text": "30 minutes of riding",
+    "description": "Follow a guide through the dunes on a quad bike. A short camel ride, sandboarding and water are included. Meet at Bedouin Oasis Camp; a transfer costs extra. Not suitable during pregnancy or with heart or back problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "fe948880-f45c-42ae-bd82-14c7a1fe5a6f",
+   "expect": "Mleiha Self-Drive Dune Buggy from Dubai & Sharjah",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dune-Buggy-Safari-SELF-RIDE-Dune-Bashing-With-Private-Pickup-and-Sandboarding/d828-18950P15",
+    "price_text": "From USD 327 per buggy (up to 2 people)",
+    "hours_text": "About 2 hours, with 1 hour of driving",
+    "description": "Drive a buggy through the Mleiha desert, sandboard at Camel Rock, then take a short nature walk and a camel ride. Private transfers and drinks are included. Evening rides cost more. Not suitable during pregnancy or with heart or back problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "02e55977-223e-4659-8c1e-c5adb1b7c57f",
+   "expect": "Private Desert Sunrise and Wildlife Experience",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Private-4x4-Sunriser-Desert-Safari-with-Picnic-breakfast-and-Falcon-show/d828-2168P119",
+    "price_text": "From USD 95 per person (2 people), USD 51 (4 people)",
+    "hours_text": "About 4 hours, from 4 AM",
+    "description": "A private 4x4 trip to the dunes at sunrise, with a dune drive, sandboarding and a stop to look for gazelles and Arabian oryx. It ends at Al Qudra Lakes with a breakfast box, Arabic coffee and dates. Hotel transfers are included. From age 5."
+   }
+  },
+  {
+   "table": "places",
+   "id": "fb84c31c-3524-44e4-864d-a7585c7e5e8f",
+   "expect": "Private Hatta Safari with Honeybee Garden",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Masfoot-and-Hatta-Mountain-Tour/d828-369022P8",
+    "price_text": "From AED 330 (adult), from AED 165 (child 2–3)",
+    "hours_text": "Tue, Thu, Sat and Sun, 8 hours from 9 AM",
+    "description": "A guided day in the mountains with pick-up in Dubai: an hour at the Honeybee Garden, Hatta Dam, Masfout Museum and local farms among date palms and mango trees. Water is included; bring or buy food on the way.",
+    "name": "Hatta Mountain and Honeybee Garden Day Tour"
+   }
+  },
+  {
+   "table": "places",
+   "id": "ef50621d-afd5-4fd0-bc58-f66f7877567e",
+   "expect": "Private Liwa Full Day Safari",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Liwa-Desert-Sunset-Safari-Full-Day-tour-with-lunch-at-oasis/d4474-374254P2",
+    "price_text": "From AED 549 (adult), from AED 400 (child 3–11); at least 2 people",
+    "hours_text": "About 9 hours",
+    "description": "A day in a 4x4 from Abu Dhabi to Liwa Oasis and the huge dunes of the Empty Quarter, with a dune drive, sandboarding, a picnic at the oasis and sunset. Transfers in Abu Dhabi are included. Not suitable during pregnancy or with heart or back problems.",
+    "name": "Liwa Full Day Desert Safari"
+   }
+  },
+  {
+   "table": "places",
+   "id": "ab43538a-2985-49d2-a7f4-d614fa3d1e93",
+   "expect": "Yamaha 350 CC Quad Bike Open Desert Self Drive Experience",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Long-Self-Drive-Quadbike-with-Camel-and-Falcon/d828-333273P2",
+    "price_text": "From AED 200 (shared bike), AED 225 (own bike)",
+    "hours_text": "4 hours, with 1 hour of riding; from 7 AM",
+    "description": "Ride a quad bike across the open red dunes for an hour. Dubai transfers, sandboarding, a camel ride, a photo with a falcon and soft drinks are included. For ages 16 to 50. Not suitable during pregnancy or with heart or back problems.",
+    "name": "One-Hour Quad Bike Ride in the Dubai Desert"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1648dbd3-4104-433c-9387-db057e92678a",
+   "expect": "Clear Kayak Ride in Jumeirah",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Crystal-Clear-kayaking/d828-325442P1",
+    "price_text": "From AED 320 per kayak (up to 2 people)",
+    "hours_text": "1 hour; not on Mondays",
+    "description": "Paddle a see-through two-seat kayak and look down at the water below you. Life jackets and a waterproof speaker are included, and an instructor shows beginners how to paddle. Not suitable during pregnancy or with back or heart problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "50562b3b-48ba-4977-8f4f-320935b2ea03",
+   "expect": "Private Speedboat Tubing in Jumeirah",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/30min-Group-Tubing-on-Speedboat-in-Dubai/d828-23927P6",
+    "price_text": "From AED 1,500 per boat (up to 8 people)",
+    "hours_text": "1 hour",
+    "description": "An hour on a private speedboat for up to eight people, taking turns on the tube behind it, with Burj Al Arab in view. Photos and videos are included. Bring your Emirates ID or passport. Not suitable during pregnancy or with a spinal injury."
+   }
+  },
+  {
+   "table": "places",
+   "id": "93fb08d5-ae8a-45b1-ba47-b52365442ba1",
+   "expect": "Dubai Jet Ski: 1-Hour Burj Al Arab & Atlantis Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/1H-ride-dubai-marina-skyline/d828-118882P2",
+    "price_text": "From USD 123",
+    "hours_text": "1 hour",
+    "description": "Ride a jet ski with an instructor from Umm Suqeim past Burj Al Arab and Palm Jumeirah to Atlantis. One jet ski takes up to two people. Water, a life jacket, a locker and a shower are included. From age 16 to 65. Not suitable during pregnancy."
+   }
+  },
+  {
+   "table": "places",
+   "id": "6e1de641-7a84-4087-8657-6fdecae0dc51",
+   "expect": "Private Abu Dhabi City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Private-Abu-Dhabi-City-Guided-Tour/d828-53078P6",
+    "price_text": "From AED 611 per group (up to 6 people)",
+    "hours_text": "8 hours, from 10 AM",
+    "description": "A private guided day in Abu Dhabi with pick-up in Dubai or Abu Dhabi: the Sheikh Zayed Grand Mosque, the presidential palace and the Corniche. Transport and water are included; lunch is not. Dress modestly for the mosque."
+   }
+  },
+  {
+   "table": "places",
+   "id": "58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d",
+   "expect": "Private Al Ain City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Private-Tour-Full-Day-Al-Ain-City-Tour-From-Dubai/d828-35183P9",
+    "price_text": "From USD 186 per person (2 people), USD 100 (4 people)",
+    "hours_text": "8 hours, from 9 AM",
+    "description": "A private guided day trip from Dubai to Al Ain: the oasis, the camel market, Al Jahili Fort, the palace museum and Jebel Hafeet. Transfers from Dubai are included; food is not. Children under 13 go free."
+   }
+  },
+  {
+   "table": "places",
+   "id": "274fd266-d6b5-4455-8b1c-0c698474b871",
+   "expect": "Private Highlights of Dubai City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Full-Day-Private-Dubai-Tour/d828-53078P11",
+    "price_text": "From AED 600 per group (up to 6 people)",
+    "hours_text": "7 hours, from 9 AM",
+    "description": "A private day around Dubai by car: Jumeirah Mosque and beach, Palm Jumeirah and Atlantis, Dubai Marina, the JBR walk, Sheikh Zayed Road and Dubai Mall. Water and transfers are included; lunch is not."
+   }
+  },
+  {
+   "table": "places",
+   "id": "b6dccbb5-4245-43fc-a285-830e8a253038",
+   "expect": "Private Sightseeing Tour of the Golden City of Dubai",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-City-Tour/d828-205283P11",
+    "price_text": "From USD 140 per group (up to 6 people)",
+    "hours_text": "5 to 6 hours, from 8 AM",
+    "description": "See old and new Dubai in a private Land Cruiser with an English-speaking driver-guide: the Gold and Spice Souks, Dubai Frame, Zabeel Palace, Burj Al Arab, Palm Jumeirah and Downtown. Water and transfers are included; food and entry tickets are not."
+   }
+  },
+  {
+   "table": "places",
+   "id": "f7c52c33-b080-40f2-a4ce-0bb56a84a1f7",
+   "expect": "Private Sharjah City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Private-Tour-Sharjah-City-Highlights/d828-2168PDXB01",
+    "price_text": "From USD 92 per person (2 people), USD 51 (4 people)",
+    "hours_text": "4.5 hours, from 8 AM or 1:30 PM",
+    "description": "A private guided trip from Dubai to Sharjah: photo stops at King Faisal Mosque and Al Noor Mosque, the heritage area, Al Hisn Fort, and the Al Arsah and Al Markazi souks. Transfers are included; food is not."
+   }
+  },
+  {
+   "table": "places",
+   "id": "fc7ac805-ad45-430b-bb6d-944969763811",
+   "expect": "Al Ain Day Tour from Abu Dhabi",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Al-Ain-Day-Trip-from-Abu-Dhabi-with-Lunch/d4474-12596ALAIN",
+    "price_text": "From USD 135 (adult), from USD 115 (child under 12); at least 2 people",
+    "hours_text": "9 hours, from 8 AM; Tuesday tours are in German",
+    "description": "A guided day in the garden city: Al Ain Oasis, Al Jahili Fort, Qasr Al Muwaiji, the camel market and the drive up Jebel Hafeet. Lunch and transfers from hotels in Abu Dhabi are included. Not suitable with heart problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "4a628b63-62cb-40cf-a129-e10e31af0086",
+   "expect": "Epic Abu Dhabi Day Tour from Dubai with Lunch",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Abu-Dhabi-City-Tour-From-Dubai/d828-53078P22",
+    "price_text": "From USD 75",
+    "hours_text": "10 hours, from 9 AM",
+    "description": "A guided day trip from Dubai: the Sheikh Zayed Grand Mosque, the dates market, Heritage Village and the Corniche, with photo stops at Emirates Palace, Qasr Al Watan, the Louvre and Ferrari World. A buffet lunch and transfers are included.",
+    "name": "Abu Dhabi Day Tour from Dubai with Buffet Lunch"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2af1e080-46a3-4f49-8be6-8469a140c2ab",
+   "expect": "Yas Marina Circuit Venue Tour",
+   "set": {
+    "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/yas-marina-circuit-venue-tour",
+    "price_text": "From AED 159",
+    "hours_text": "2 hours",
+    "description": "A guided behind-the-scenes tour of the Formula 1 track on Yas Island, traveling between key points by air-conditioned coach. Stops include the Yas Racing School, the North Grandstand, pit and garage areas, and a photo on the podium with a race trophy."
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Burj Khalifa: At the Top SKY (Level 148)",
+   "category": "attractions",
+   "area": "Downtown Dubai",
+   "city": "Dubai",
+   "hours_text": "From 7 AM, about 2 hours",
+   "price_text": "From AED 399",
+   "description": "Go up to the outdoor deck on level 148 of the world's tallest building, with a guide, fast-track entry and Arabic coffee and sweets in the lounge. The ticket also covers levels 124 and 125. Bring your passport or ID.",
+   "official_url": "https://www.viator.com/tours/Dubai/At-the-Top-Burj-Khalifa-SKY-Ticket-to-Level-148-125-and-124/d828-39202BURJSKY",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Viator – At the Top Burj Khalifa"
+  },
+  {
+   "name": "Yas Marina Dhow Cruise",
+   "category": "attractions",
+   "area": "Yas Marina, Yas Island",
+   "city": "Abu Dhabi",
+   "hours_text": "1 hour; 10:30 and 11:30 AM, 3:30, 4:30 and 5:30 PM",
+   "price_text": "From USD 25 (adult), from USD 21 (child 5–11)",
+   "description": "Cruise on a traditional wooden dhow from Yas Marina past Ferrari World, the Formula 1 circuit and the Al Raha waterfront. Soft drinks are included. The boat is moored behind the W hotel.",
+   "official_url": "https://www.viator.com/tours/Abu-Dhabi/Arabian-Gulf-Cruise/d4474-107514P10",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Tour Dubai"
+  }
+ ]
+}
