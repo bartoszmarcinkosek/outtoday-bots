@@ -1,0 +1,13 @@
+{
+ "note": "Kontrola 03:07 (26.12.2026): Daftah Via Ferrata (Meetup, punkt zbiórki u organizatora) miała pinezkę w centrum Dubaju, 85 km od Daftah – usunięta; nazwa dopisana do pin_blocked.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "33f1b3db-39c0-40cf-96f6-fe4b853fd526",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}

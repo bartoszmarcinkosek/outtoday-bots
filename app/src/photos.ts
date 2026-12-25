@@ -1829,6 +1829,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['bb1cd4ab-f43d-462d-a276-884365e43259', ['market-80']],  // Weekend Beach Market at The Beach JBR – dzienny targ pod gołym niebem z ubraniami i dodatkami (kontrola 26.12)
+  ['00294580-c627-4334-afd9-98c39401d7c2', ['taekwondo-1']],  // Fujairah Martial Arts Club Championships – zawody sportów walki w hali, taekwondo jest w programie (kontrola 26.12)
+  ['33f1b3db-39c0-40cf-96f6-fe4b853fd526', ['hike_rocks-40']],  // Daftah Via Ferrata – grupa w skalistym wadi w górach Hadżar; ścianki halowe nie pasują (kontrola 26.12)
+  ['45b78dcc-f710-4f84-846e-82a05b86abd8', ['sport-51']],  // Winter Football Pitch Hire (Danat Al Ain) – wieczorny mecz na małym boisku, a dostawał salę restauracji (kontrola 26.12)
   ['66faf5f7-bb3b-4fc3-94a1-399c7fed6f84', ['fitness-1']],  // Strength & Core Free Workout Session (Al Tawar Park) – trening grupowy na trawie zamiast meczu piłki 5-osobowej (tester A 26.12)
   ['316ec5cd-d7d3-4e9b-a51e-a80df965443a', ['horse_racing-60']],  // Jebel Ali Race Meeting – dzień wyścigów za dnia, tor i trybuna (jak wcześniejsza karta Jebel Ali Racing; kontrola 25.12)
   ['7736e711-164f-4ea3-ac6c-ebb1028c3504', ['park_workout-1']],  // Free Wellness Sessions at The Ripe Market – Academy Park – zajęcia grupowe na trawie w parku, a dostawał ring bokserski (kontrola 25.12)
