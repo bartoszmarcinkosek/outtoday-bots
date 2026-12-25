@@ -2079,3 +2079,19 @@
 2026-12-25 | event | bcfbf084-61e9-41d7-a5e0-c42c8cd990e9 | Rally Social Ride – No-Drop Group Cycling | description | Description says the ride is held in Dubai, but the card's city is Sharjah. | open
 2026-12-25 | place | 974e4dc0-a9d2-4890-9b45-258fd7743779 | Northern Emirates Private Day Tour from Dubai | hours_text | "8 hours" is a tour length, not opening or departure hours. | open
 2026-12-25 | place | 34232911-ffde-4739-83b1-78cfdf785637 | Flipped Pop-Up Sharjah | hours_text | "2-hour sessions" gives a session length, not the actual times the play area is open. | open
+2026-12-26 | event | 859ca3e7-8bb2-46b4-a7c4-e2504d58d33e | Winterland at Al Qana | city | Al Qana is a waterfront development in Sharjah, not Abu Dhabi. | open
+2026-12-26 | event | 59b56405-9dc2-4be8-b397-44f8fd7806cc | Souq Al Freej (Al Barsha Pond Park) | is_free | is_free is false on a souk/market in an open park with no price stated anywhere. | open
+2026-12-26 | event | b2a5efc6-3e0e-4b08-87cd-241e36e36aaa | Christmas Cheers Brunch | kid_friendly | Unlimited-beer brunch marked kid-friendly with no child price or children-eat-free offer stated. | open
+2026-12-26 | event | d1340155-ebc4-4d8e-9f59-8485a244251b | New Year's Eve Fireworks at Dubai Frame | description | Describes the source (press reports) and tells users to check with the organiser, rather than describing the event itself. | open
+2026-12-26 | event | e6a051fe-0cd1-4e29-8fa2-01e7c1930191 | Festive Season at Global Village | description | Vague description; it never says what visitors do at Global Village during the festive season. | open
+2026-12-26 | event | f6b0aa00-c414-4001-8e9b-7a32aab3e1c8 | Hatta Festival at Leem Lake | is_free | Marked paid with no price stated, for a family festival on open public lakeside grounds. | open
+2026-12-26 | event | f5afc871-49f6-4798-8ed4-1953ec775971 | Boxing Day Vibes | description | Vague description; it never says what people actually do at the gathering. | open
+2026-12-26 | place | fc7ac805-ad45-430b-bb6d-944969763811 | Al Ain Day Tour from Abu Dhabi | city | Al Ain is its own city; the tour runs in Al Ain but is filed under Abu Dhabi. | open
+2026-12-26 | place | 3a721a90-c91a-4e6c-b967-495b71693728 | Dubai Day Tour from Abu Dhabi | city | The tour's description is about Dubai (old Dubai, Jumeirah, Dubai Mall), but it is filed under Abu Dhabi. | open
+2026-12-26 | place | 3dd2a88d-1f4f-4511-bc49-8eb7856ea395 | Dubai Pub Crawl with Party Bus | category | A nightlife pub crawl with a party bus is filed under daytrips, not nightlife or a similar category. | open
+2026-12-26 | place | 3dd2a88d-1f4f-4511-bc49-8eb7856ea395 | Dubai Pub Crawl with Party Bus | price_text | Cheaper price for women is a ladies' offer, but the card is not marked ladies_only. | open
+2026-12-26 | place | f733e6c6-f57a-4b2b-acaf-c6e606b1a9d0 | Snorkeling Trip in Fujairah with Shared Transfers from Dubai | city | Venue is in Fujairah (Dibba Rock, Snoopy Island), but the card is filed under Dubai. | open
+2026-12-26 | place | 664fd9f6-f024-4db7-b796-ca492df0a1ff | PADI Open Water Diving Course on Palm Jumeirah | hours_text | Shows only a course length (3 days), not hours or times. | open
+2026-12-26 | place | 5a21cf14-89da-4931-a8bf-a1a8d71f99b8 | Banana Boat Ride on Al Marjan Island | hours_text | Gives a ride length (10 minutes) rather than opening or operating hours. | open
+2026-12-26 | place | 4c2579ce-0a98-4ed3-a911-f8fe79ffd0b5 | Guided Quad Bike Tour in Ras Al Khaimah | hours_text | Gives a tour length (30 minutes of riding) rather than operating hours. | open
+2026-12-26 | place | fe948880-f45c-42ae-bd82-14c7a1fe5a6f | Mleiha Self-Drive Dune Buggy from Dubai & Sharjah | hours_text | Gives a tour length (about 2 hours) rather than operating hours or start times. | open
