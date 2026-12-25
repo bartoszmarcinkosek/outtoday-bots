@@ -1829,6 +1829,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['316ec5cd-d7d3-4e9b-a51e-a80df965443a', ['horse_racing-60']],  // Jebel Ali Race Meeting – dzień wyścigów za dnia, tor i trybuna (jak wcześniejsza karta Jebel Ali Racing; kontrola 25.12)
   ['7736e711-164f-4ea3-ac6c-ebb1028c3504', ['park_workout-1']],  // Free Wellness Sessions at The Ripe Market – Academy Park – zajęcia grupowe na trawie w parku, a dostawał ring bokserski (kontrola 25.12)
   ['64efc20a-bd00-42c2-acd4-d9de39c7f472', ['happy_hour-8']],  // Cheese & Grape Night (Hotel Indigo) – deska serów i wino, a dostawał taras z koktajlami (tester B 25.12)
   ['37ea13b8-f44a-4fe8-88a5-2582216d1446', ['food-51']],  // The Burger Social (Open Sesame) – burger z dodatkiem, a dostawał piwo i skrzydełka (tester B 25.12)
