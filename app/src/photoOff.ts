@@ -463,4 +463,9 @@ export const PHOTO_OFF = new Set<string>([
   '316ec5cd-d7d3-4e9b-a51e-a80df965443a', // Jebel Ali Race Meeting – AI 2026-12-25: Shows a boxing ring, not a horse racecourse for an afternoon race meeting. (było sport-4)
   '5b7ee32d-8129-4200-953b-2e89e592a25c', // IDEX and NAVDEX 2027 – AI 2026-12-25: Shows a music concert, not a defence technology exhibition at ADNEC. (było festivals-3)
   '6ff3cb45-248f-4acb-b092-8a160f83c1a7', // Abu Dhabi Autonomous Week 2027 – AI 2026-12-25: Card is a tech week at ADNEC exhibition halls; photo shows a traditional desert festival, not that (było festivals-1)
+  '0964cf72-84d1-4911-9999-c0e59c766723', // Winter with Love - Winter Stage Show – AI 2026-12-25: Daytime beach picnic, not an indoor evening stage show at a mall. (było family-4)
+  '3ec9b6b9-1e72-4a19-b6f0-ca058d9948f4', // Winter with Love - Beary Roaming – AI 2026-12-25: Bright daytime park scene doesn't match an evening mall character event (było family-1)
+  'c2716dc2-9e47-48b4-925f-09c602a52269', // Munster vs Leinster URC Rugby Match Screening – AI 2026-12-25: Card is a rugby screening, but the screen shows a football match. (było sportscreen-80)
+  'dd2fee1b-0c95-4513-867e-3069e74c3142', // BDP Sunsets with Veuve Clicquot – AI 2026-12-25: Shows a food platter, not a sunset drinks session or champagne terrace. (było food-1)
+  '45b78dcc-f710-4f84-846e-82a05b86abd8', // Winter Football Pitch Hire – AI 2026-12-25: Restaurant dining scene, not a football pitch hire at a resort. (było night_out-51)
 ]);

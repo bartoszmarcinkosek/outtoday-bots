@@ -531,3 +531,8 @@
 2026-12-25 | event | 316ec5cd-d7d3-4e9b-a51e-a80df965443a | Jebel Ali Race Meeting | got sport-4 | AI: Shows a boxing ring, not a horse racecourse for an afternoon race meeting.
 2026-12-25 | event | 5b7ee32d-8129-4200-953b-2e89e592a25c | IDEX and NAVDEX 2027 | got festivals-3 | AI: Shows a music concert, not a defence technology exhibition at ADNEC.
 2026-12-25 | event | 6ff3cb45-248f-4acb-b092-8a160f83c1a7 | Abu Dhabi Autonomous Week 2027 | got festivals-1 | AI: Card is a tech week at ADNEC exhibition halls; photo shows a traditional desert festival, not that
+2026-12-25 | event | 0964cf72-84d1-4911-9999-c0e59c766723 | Winter with Love - Winter Stage Show | got family-4 | AI: Daytime beach picnic, not an indoor evening stage show at a mall.
+2026-12-25 | event | 3ec9b6b9-1e72-4a19-b6f0-ca058d9948f4 | Winter with Love - Beary Roaming | got family-1 | AI: Bright daytime park scene doesn't match an evening mall character event
+2026-12-25 | event | c2716dc2-9e47-48b4-925f-09c602a52269 | Munster vs Leinster URC Rugby Match Screening | got sportscreen-80 | AI: Card is a rugby screening, but the screen shows a football match.
+2026-12-25 | event | dd2fee1b-0c95-4513-867e-3069e74c3142 | BDP Sunsets with Veuve Clicquot | got food-1 | AI: Shows a food platter, not a sunset drinks session or champagne terrace.
+2026-12-25 | deal | 45b78dcc-f710-4f84-846e-82a05b86abd8 | Winter Football Pitch Hire | got night_out-51 | AI: Restaurant dining scene, not a football pitch hire at a resort.
