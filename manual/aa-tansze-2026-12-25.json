@@ -1,0 +1,59 @@
+{
+ "note": "25.12: drogie karty Arabian Adventures – 3 na tańsze oferty, 2 ukryte (zgoda Bartosza 20:42)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "62f8042b-efc7-44e0-89b3-0d512354e176",
+   "expect": "Private Highlights of Abu Dhabi",
+   "set": {
+    "name": "Private Abu Dhabi Tour with Louvre and Qasr Al Watan",
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Abu-Dhabi-Full-Day-sightseeing-Tour-from-Abu-Dhabi/d4474-414868P1",
+    "price_text": "From USD 161 per person (2 people), USD 100 (4 people)",
+    "hours_text": "8 hours, from 8 or 9 AM; not on Mondays",
+    "description": "A private day with an English-speaking driver-guide: the Sheikh Zayed Grand Mosque, Qasr Al Watan and the Louvre, with photo stops at Emirates Palace and Etihad Towers. Entry tickets, transport and water are included; lunch is not. Dress modestly for the mosque."
+   }
+  },
+  {
+   "table": "places",
+   "id": "6a23182b-335e-42dd-88af-034fc675bf37",
+   "expect": "Private Authentic Dubai Food Tour",
+   "set": {
+    "name": "Old Dubai Street Food and Souks Walk",
+    "area": "Al Seef",
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Old-Town-Dubai-Creek-Souks-Historical-sites-and-Street-Food-Tour/d828-336751P1",
+    "price_text": "From AED 120 with food, AED 90 without",
+    "hours_text": "3 hours, from 9:30 AM or 5 PM",
+    "description": "Walk through old Dubai in a small group with a local guide: Al Fahidi Fort, an abra ride across the Creek and the Gold and Spice Souks. Choose the premium option if you want the street food included. Meet at Al Seef. Not suitable during pregnancy."
+   }
+  },
+  {
+   "table": "places",
+   "id": "14885aa6-cf4b-467a-a286-91edc2f87dd4",
+   "expect": "Private Traditional Dubai City Tour",
+   "set": {
+    "name": "Private Old Dubai Walking Tour",
+    "area": "Al Seef, Al Fahidi, Dubai Creek",
+    "official_url": "https://www.viator.com/tours/Dubai/Walking-Old-Dubai-Tour-With-Abra-Ride-and-Gold-Market/d828-318026P2",
+    "price_text": "From AED 70 per person (2 people), AED 80 (1 person)",
+    "hours_text": "4 hours, from 8 or 10 AM",
+    "description": "A private walk with a guide through Al Seef, the old Emirati houses and the Textile Souk, then an abra ride to the Gold and Spice Souks. Tea, coffee, soft drinks and water are included. Meet at Sharaf DG metro station. Not suitable during pregnancy or with heart or back problems."
+   }
+  },
+  {
+   "table": "places",
+   "id": "990b6527-a64a-47d5-b387-10d175500ba5",
+   "expect": "Evening Desert Safari Dubai",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "f606c77d-58cb-4f61-8da0-a1bc421d29f6",
+   "expect": "Morning Desert Adventure",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
