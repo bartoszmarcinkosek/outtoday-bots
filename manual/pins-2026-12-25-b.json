@@ -1,0 +1,61 @@
+{
+ "note": "Kontrola 11:07 (25.12.2026): pinezki wycieczek z nazwanym miejscem startu – Pier 7 (strona biletów: wejście na pokład przy Pier 7), Nemo Watersports (strona: punkt spotkania), hotel Radisson Blu Corniche i Waldorf Astoria RAK (inne karty tych hoteli), Al Marmoom Oasis i Louvre Abu Dhabi (inne karty tego miejsca), przystań Mina Rashid (OpenStreetMap).",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "d3a88177-61c2-4c81-a317-497d7125cd43",
+   "set": {
+    "lat": 25.07619,
+    "lng": 55.13878
+   }
+  },
+  {
+   "table": "places",
+   "id": "93fb08d5-ae8a-45b1-ba47-b52365442ba1",
+   "set": {
+    "lat": 25.15233,
+    "lng": 55.19859
+   }
+  },
+  {
+   "table": "places",
+   "id": "9954c536-b30d-4412-8ada-3e54bc4beb95",
+   "set": {
+    "lat": 24.462576,
+    "lng": 54.325449
+   }
+  },
+  {
+   "table": "places",
+   "id": "d47da63c-d3ad-4836-bd83-360006969b9d",
+   "set": {
+    "lat": 25.68537,
+    "lng": 55.772719
+   }
+  },
+  {
+   "table": "places",
+   "id": "e454e6b3-3011-4f8e-b732-beb2f0fbd86b",
+   "set": {
+    "lat": 24.837609,
+    "lng": 55.312831
+   }
+  },
+  {
+   "table": "places",
+   "id": "55b4951a-fc57-46a9-aa1c-568ba825e4fd",
+   "set": {
+    "lat": 24.533695,
+    "lng": 54.398137
+   }
+  },
+  {
+   "table": "places",
+   "id": "188bc7f8-43da-4411-8564-b3cb37ed20ce",
+   "set": {
+    "lat": 25.260006,
+    "lng": 55.275607
+   }
+  }
+ ]
+}

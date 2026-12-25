@@ -1,0 +1,13 @@
+{
+ "note": "Kontrola 11:07 (25.12.2026): godzina z posta oficjalnego konta @zayedfestival („Gates open from 3 PM to 2 AM”).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c905ce38-0eeb-4fb0-83b8-4a259f250d8c",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "02:00"
+   }
+  }
+ ]
+}
