@@ -3183,6 +3183,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['f436040d-880a-4f03-9c27-0fa376b9f1c6', ['desert_motorbike-40']],  // Desert Motorbike Tour in Al Lisaili – 25.12, obejrzane
   ['bb31fc36-0f72-48c2-b5a2-18a39acff371', ['lm_burj_khalifa-34']],  // Burj Khalifa Level 148 – 25.12, obejrzane
   ['bc83ceb5-6ba5-40b0-9771-f992a1fb0f0b', ['yas_dhow-40']],  // Yas Marina Dhow Cruise – 25.12, obejrzane
+  ['bca6116d-e151-4cc7-a4fa-d0343061c3b3', ['lm_burj_khalifa-35']],  // Burj Khalifa The Lounge – 25.12, obejrzane
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu
