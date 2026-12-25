@@ -477,4 +477,8 @@ export const PHOTO_OFF = new Set<string>([
   '366d6249-c482-48e5-a012-a496bb476429', // Fujairah Mall Little Merchant – AI 2026-12-25: Indoor mall children's market event shown with an outdoor seaside promenade at sunset. (było family-50)
   'ea8f62ed-97af-499a-8455-cc09f14927f5', // New Year's Day Party at Monkey Bar – AI 2026-12-25: A seated steak dinner does not match a DJ party or nightlife event. (było dinner-4)
   '49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b', // Tesla Science Show at TODA in Dubai – AI 2026-12-25: Outdoor sunset seafront for an indoor 10:30am theatre science show (było family-50)
+  '028a3bd2-b885-4327-b453-3be2b8c0bd44', // (Women Only) The Pretty Little Evening – AI 2026-12-25: Ladies-only event, but the photo shows a man prominently and men in the crowd. (było nightlife-2)
+  '792db0e9-628f-477e-81b6-72d6fd476cce', // The Roast of 2026 – AI 2026-12-25: Shows a meal, not a comedy show or stage event; matches only the word 'roast'. (było roast-1)
+  'feaf6625-3481-4a0f-91c7-867011d1f231', // Dubai AI Meetup – AI 2026-12-25: Shows an art drawing class with a child, not a tech meetup or AI talk. (było workshop-81)
+  'c17ef0c5-2b39-44a0-a869-52b5b3adccda', // 50 Shades of Blue – AI 2026-12-25: Event starts at 13:00 in the afternoon, but the photo is a clearly night-time party scene. (było dj-1)
 ]);

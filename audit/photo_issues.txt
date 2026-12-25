@@ -540,3 +540,8 @@
 2026-12-25 | event | 366d6249-c482-48e5-a012-a496bb476429 | Fujairah Mall Little Merchant | got family-50 | AI: Indoor mall children's market event shown with an outdoor seaside promenade at sunset.
 2026-12-25 | event | ea8f62ed-97af-499a-8455-cc09f14927f5 | New Year's Day Party at Monkey Bar | got dinner-4 | AI: A seated steak dinner does not match a DJ party or nightlife event.
 2026-12-25 | event | 49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b | Tesla Science Show at TODA in Dubai | got family-50 | AI: Outdoor sunset seafront for an indoor 10:30am theatre science show
+2026-12-25 | event | 494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8 | Speed Interval Session (Running) | got running-1 | AI WEAK: Running fits, but Zabeel Park is inland and the photo shows a waterfront with sea.
+2026-12-25 | event | 028a3bd2-b885-4327-b453-3be2b8c0bd44 | (Women Only) The Pretty Little Evening | got nightlife-2 | AI: Ladies-only event, but the photo shows a man prominently and men in the crowd.
+2026-12-25 | event | 792db0e9-628f-477e-81b6-72d6fd476cce | The Roast of 2026 | got roast-1 | AI: Shows a meal, not a comedy show or stage event; matches only the word 'roast'.
+2026-12-25 | event | feaf6625-3481-4a0f-91c7-867011d1f231 | Dubai AI Meetup | got workshop-81 | AI: Shows an art drawing class with a child, not a tech meetup or AI talk.
+2026-12-25 | event | c17ef0c5-2b39-44a0-a869-52b5b3adccda | 50 Shades of Blue | got dj-1 | AI: Event starts at 13:00 in the afternoon, but the photo is a clearly night-time party scene.
