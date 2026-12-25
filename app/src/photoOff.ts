@@ -473,7 +473,8 @@ export const PHOTO_OFF = new Set<string>([
   'c2716dc2-9e47-48b4-925f-09c602a52269', // Munster vs Leinster URC Rugby Match Screening – AI 2026-12-25: Card is a rugby screening, but the screen shows a football match. (było sportscreen-80)
   'dd2fee1b-0c95-4513-867e-3069e74c3142', // BDP Sunsets with Veuve Clicquot – AI 2026-12-25: Shows a food platter, not a sunset drinks session or champagne terrace. (było food-1)
   '45b78dcc-f710-4f84-846e-82a05b86abd8', // Winter Football Pitch Hire – AI 2026-12-25: Restaurant dining scene, not a football pitch hire at a resort. (było night_out-51)
-  'dc2eb26f-894e-4bc7-be09-2e6ba3707a92', // Cinema in the Park – AI 2026-12-25: Shows a beach setting, but Umm Al Emarat Park is an inland city park in Abu Dhabi. (było cinema-1)
-  '366d6249-c482-48e5-a012-a496bb476429', // Fujairah Mall Little Merchant – AI 2026-12-25: Shows an outdoor sunset promenade, not an indoor mall children's selling workshop. (było family-50)
-  '49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b', // Tesla Science Show at TODA in Dubai – AI 2026-12-25: Outdoor sunset promenade doesn't match an indoor morning theatre science show (było family-50)
+  'dc2eb26f-894e-4bc7-be09-2e6ba3707a92', // Cinema in the Park – AI 2026-12-25: Shows a beach setting, but the card is for a city park in Abu Dhabi, not a beach. (było cinema-1)
+  '366d6249-c482-48e5-a012-a496bb476429', // Fujairah Mall Little Merchant – AI 2026-12-25: Indoor mall children's market event shown with an outdoor seaside promenade at sunset. (było family-50)
+  'ea8f62ed-97af-499a-8455-cc09f14927f5', // New Year's Day Party at Monkey Bar – AI 2026-12-25: A seated steak dinner does not match a DJ party or nightlife event. (było dinner-4)
+  '49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b', // Tesla Science Show at TODA in Dubai – AI 2026-12-25: Outdoor sunset seafront for an indoor 10:30am theatre science show (było family-50)
 ]);

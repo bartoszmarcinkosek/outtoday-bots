@@ -2549,6 +2549,11 @@
 "photo": "padel-4",
 "verdict": "OK"
 },
+"1867da77-f483-4abd-b67e-a0d705458e6b": {
+"date": "2026-12-25",
+"photo": "roast-51",
+"verdict": "OK"
+},
 "186d15e3-18e4-442e-a2a4-369b972ac5e0": {
 "date": "2026-12-23",
 "photo": "xmas-123",
@@ -5548,6 +5553,11 @@
 "date": "2026-12-09",
 "photo": "family-4",
 "verdict": "BAD"
+},
+"35eea5c5-13f9-47cc-a137-e329bf752328": {
+"date": "2026-12-25",
+"photo": "concert-7",
+"verdict": "OK"
 },
 "360f78cf-d004-4d5a-b6f5-d87def359de5": {
 "date": "2026-12-23",
@@ -23543,6 +23553,11 @@
 "date": "2026-12-09",
 "photo": "xmas-73",
 "verdict": "OK"
+},
+"ea8f62ed-97af-499a-8455-cc09f14927f5": {
+"date": "2026-12-25",
+"photo": "dinner-4",
+"verdict": "BAD"
 },
 "ea90f8d8-86b3-4987-9642-3acb1aad4090": {
 "date": "2026-12-17",
