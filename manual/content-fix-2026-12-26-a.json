@@ -1,0 +1,263 @@
+{
+ "note": "Kontrola 03:07 (26.12.2026): poprawki po sprawdzeniu stron organizatorów / sprzedawców biletów / postów oficjalnych kont. Zdjęte: duplikaty (Majed Al Muhandis, Community Run 13.02, sylwester Al Wathba), karta mieszająca dwa posty (Jurassic at Al Wathba z datą sylwestra), wydarzenia zakończone wg Platinumlist (3 pokazy KRASOTA, Panjabi Hit Squad 24.12), cotygodniowe brunche będące już ofertami (SANA Sundays, Bisou Bisou), oferty po terminie. Ukryta do potwierdzenia: Ladies' Night w Murphy's (strona baru jej nie wymienia).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "start_time": "17:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b2b41b-d3d5-4541-b11d-b944a0750e04",
+   "set": {
+    "venue": "woo-hoo! Kids Museum, X Distrikt, Dubai Festival City Mall"
+   },
+   "expect": "Once Upon a Winter"
+  },
+  {
+   "table": "events",
+   "id": "5561c3e9-90bc-4d2a-814b-43056df1e829",
+   "set": {
+    "venue": "Soul St., FIVE Jumeirah Village"
+   },
+   "expect": "Charlie Sloth"
+  },
+  {
+   "table": "events",
+   "id": "6dad460f-926a-4df8-99fb-b24499e65dd1",
+   "set": {
+    "venue": "Playa Pacha, FIVE LUXE JBR"
+   },
+   "expect": "Pawsa"
+  },
+  {
+   "table": "events",
+   "id": "4bb5391f-d51c-4d01-9ab6-e91e3b9bef6f",
+   "set": {
+    "price_text": "Adults from AED 6,000 · children 5–11 from AED 3,000"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a40f71d-618f-47b2-9549-807f82cf443b",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "22:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "54f9ab91-ad77-477a-81a1-c7930dd7e462",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "02:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c905ce38-0eeb-4fb0-83b8-4a259f250d8c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f28e01fe-0d1c-47a3-9c55-631995f730ef",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3822d197-30c4-42dd-ac9a-4ff4c3d659f5",
+   "set": {
+    "start_time": "08:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3b59a557-6830-4219-b97f-e100ce067ad6",
+   "set": {
+    "start_time": "18:00",
+    "end_time": "03:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3f01a3a8-72f1-4145-91c6-94c977dd4f60",
+   "set": {
+    "start_time": "12:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "432e14ae-087b-40f3-acb1-fe87a7d59745",
+   "set": {
+    "start_date": "2027-01-03"
+   }
+  },
+  {
+   "table": "events",
+   "id": "54ccc60a-ee67-4ef3-852b-1d055ce9a70c",
+   "set": {
+    "start_date": "2026-12-28",
+    "start_time": "12:00",
+    "end_time": "13:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8316ad1c-68bd-45c9-877a-68d5cf8e786b",
+   "set": {
+    "title": "Not So Human Live at Dalma Mall"
+   },
+   "expect": "Not So Human"
+  },
+  {
+   "table": "events",
+   "id": "8f8dc89c-c774-46c2-895f-76c35a5a2bde",
+   "set": {
+    "price_text": "From AED 500",
+    "is_free": false,
+    "description": "A lecture by Oleg Torbosov on the life of Salvador Dalí: the hidden meanings of his best-known paintings, his obsession with his muse Gala, and where the art ended and the madness began. The lecture is in Russian."
+   }
+  },
+  {
+   "table": "events",
+   "id": "bcfbf084-61e9-41d7-a5e0-c42c8cd990e9",
+   "set": {
+    "city": "Dubai",
+    "venue": "Dubai – meeting point shared by the organiser"
+   },
+   "expect": "Rally Social Ride"
+  },
+  {
+   "table": "events",
+   "id": "f86ef5e2-ea2a-4386-a8be-75f85312d587",
+   "set": {
+    "price_text": "From AED 300"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a61e91c-2954-4340-a58c-c5e813acc205",
+   "set": {
+    "start_date": "2026-12-16"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a0ebd76-0b08-4832-b856-6d6dc9ae027c",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65b48f61-6e04-446f-ab7f-7d3166257f1a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0bc51fa0-7a08-4398-bce0-8c918e91457f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4fff9944-85db-431a-a2b6-fb69500d2820",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ce15268e-c0f2-467c-8c7c-321f2f2158be",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3857bc82-282d-4d74-abe0-b71d58956ec2",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0ede3e2d-33d9-4d31-9dfe-a1b2ad5a87c7",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5cd4e2cc-7c2a-4951-848b-b4fa51cb4010",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "00294580-c627-4334-afd9-98c39401d7c2",
+   "set": {
+    "description": "A three-day run of competitions for Fujairah Martial Arts Club athletes across fencing, taekwondo, judo and archery, closing out 2026."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "00b20b36-973d-47c5-8cf4-6db4429e09fd",
+   "set": {
+    "details": "Selected cocktails at AED 38 each, all day every Wednesday, at the Asian-inspired restaurant and bar on the third floor of Pier 7 with Dubai Marina views."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "bcdaa55d-3bb6-420b-9098-560555d60851",
+   "set": {
+    "venue": "Three Cuts Steakhouse & Bar (Rooftop West, Palm Jumeirah Mall)"
+   },
+   "expect": "Burgers & Beats"
+  },
+  {
+   "table": "deals",
+   "id": "1867da77-f483-4abd-b67e-a0d705458e6b",
+   "set": {
+    "start_time": "13:00",
+    "end_time": "16:00",
+    "venue": "PJ O'Reilly's, Le Royal Méridien Abu Dhabi"
+   },
+   "expect": "Sunday Unlimited Roast"
+  },
+  {
+   "table": "deals",
+   "id": "15e68ed0-f90e-4fba-b6bc-d022d2e6eda6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "1e1e3638-abf6-45fd-bfbb-220c6ed23026",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "0d51489c-d878-4df6-aefd-a28eb5daea24",
+   "set": {
+    "valid_until": "2026-12-26"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "f476a5b0-4ade-4ba5-9170-2c65d29e60c0"
+ ]
+}

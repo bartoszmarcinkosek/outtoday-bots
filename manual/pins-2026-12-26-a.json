@@ -1,0 +1,61 @@
+{
+ "note": "Kontrola 03:07 (26.12.2026): pinezki z innych zatwierdzonych kart o tej samej nazwie miejsca – Al Ain Racecourse (karta z 19.12) i The Ripe Market / Academy Park przy Dubai Police Academy (karta miejsca Ripe Market i 5 wydarzeń). Karta df811299 „The Ripe Market – Academy Park” miała pinezkę 4,5 km dalej (Al Sufouh) – poprawiona.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a3e060a2-c1a9-4f51-8d75-924d8dd9047c",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  },
+  {
+   "table": "events",
+   "id": "7b47256a-798b-4c61-b9c8-d158176abd28",
+   "set": {
+    "lat": 24.184666,
+    "lng": 55.658502
+   }
+  },
+  {
+   "table": "events",
+   "id": "dbb9523c-f182-4eb3-baa9-590a0c96b91d",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a66d7e2-e3d0-44cd-9c5d-f91fcaca56e4",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "59c5656d-5760-4839-9b79-baf7de066dae",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  },
+  {
+   "table": "events",
+   "id": "df811299-5689-4534-9c4c-f945f0074272",
+   "set": {
+    "lat": 25.124275,
+    "lng": 55.197451
+   }
+  }
+ ]
+}
