@@ -2053,3 +2053,4 @@
 2026-12-25 | deal | 51d7ebe3-3cfa-4d51-9ddb-e3c47c865d9a | Champagne Table Towers | ig:price_text | brak na karcie, źródło podaje: AED 1,000 (Petit Tower), AED 2,100 (Grand Tower), AED 3,000 (Royal Tower) [post: „The Petit Tower / 6 glasses & 30g Prunier caviar / AED 1,000”] | open
 2026-12-25 | event | 16d46b10-7606-45c3-9df8-eccfe55f0ca9 | Track Day at Dubai Autodrome | ig:start_time | brak na karcie, źródło podaje: 18:00 [post: „SIGN ON 18:00-18:30”] | fixed
 2026-12-25 | deal | bcdaa55d-3bb6-420b-9098-560555d60851 | Burgers & Beats | ig:venue | Rooftop West, Palm Jumeirah Mall [post: „Rooftop West, Palm Jumeirah Mall”] | open
+2026-12-25 | event | e1153a83-71bb-41ad-ac74-97ff19b72d68 | New Year's Eve Welcome Dinner at Links Restaurant | sample | brak linku | open
