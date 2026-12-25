@@ -1,0 +1,337 @@
+{
+ "note": "Zamiana na tańsze oferty i nowe rodzaje atrakcji 25.12 (zgoda użytkownika)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "9b835d60-638f-43e4-819b-68b6a8035ad4",
+   "expect": "Louvre Museum Abu Dhabi And Grand Mosque Tour From Dubai",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Full-day-Abu-Dhabi-City-Tour-with-Qasr-Al-Watan-And-Louvre-Museum/d828-405818P4",
+    "price_text": "From AED 235 (adult), from AED 159 (child 3–11)",
+    "hours_text": "9–10 hours; not on Mondays",
+    "description": "Full-day guided trip from Dubai to the Sheikh Zayed Grand Mosque and the Louvre Abu Dhabi. The museum ticket, a licensed guide and Dubai hotel transfers are included. Lunch is optional and costs extra. Dress modestly for the mosque."
+   }
+  },
+  {
+   "table": "places",
+   "id": "a7154d06-ef1e-48b4-8172-1a32e47c3444",
+   "expect": "From Dubai: Full Day Abu Dhabi City Tour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Full-Day-Abu-Dhabi-City-Tour-from-Dubai/d828-5570415P3",
+    "price_text": "From AED 115 (adult), from AED 100 (child 3–11)",
+    "hours_text": "8 hours",
+    "description": "Day trip from Dubai to the Sheikh Zayed Grand Mosque, Heritage Village and the dates market, with a stop at Emirates Palace and photo stops by Ferrari World, the Louvre and the Corniche. Dress modestly for the mosque."
+   }
+  },
+  {
+   "table": "places",
+   "id": "f4b75363-70f3-493e-9b67-6f51a149d49e",
+   "expect": "Morning Desert Safari Dubai with Dune Bashing, Sand Boarding & Camel Ride",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/4-Hour-Morning-Red-Sand-Safari-with-Camel-Ride-and-Sand-Boarding/d828-7231P27",
+    "price_text": "From USD 25.50",
+    "hours_text": "4 hours, morning",
+    "description": "Ride a 4x4 over the red dunes of Al Madam, about 45 minutes from Dubai, then try sandboarding and a camel ride. Dubai hotel or home transfers are included. Quad biking costs extra and there is no meal."
+   }
+  },
+  {
+   "table": "places",
+   "id": "f44d4e90-5e7b-41b1-b5e0-b462f68e682c",
+   "expect": "Sunrise Hot Air Balloon Flight over the Dubai Desert",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Hot-Air-Balloon-Ride-and-Falconry-in-Dubai-with-Breakfast/d828-217897P1",
+    "price_text": "From USD 268 (adult), from USD 248 (child 5–11)",
+    "hours_text": "Early morning, about 4 hours; 40–70 minutes in the air",
+    "area": "Dubai desert",
+    "description": "Float over the desert dunes in a hot air balloon at sunrise. Transfers within Dubai and refreshments are included. For ages 5 to 80. Not suitable during pregnancy or with heart or back problems; guests over 120 kg pay extra."
+   }
+  },
+  {
+   "table": "places",
+   "id": "a359866d-bd1a-4323-8f47-dc8de90c73ee",
+   "expect": "Dubai Hop On Hop Off Tour by Big Bus Tours",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Big-Bus-Dubai-Hop-On-Hop-Off-Tour/d828-2624HOP",
+    "price_text": "From USD 33.60 (24 hours)",
+    "hours_text": "24-hour, 48-hour or 5-day ticket",
+    "description": "See Dubai's main sights from an open-top bus with recorded commentary, getting on and off as you like on two routes. The 48-hour and 5-day tickets add the Lost World Aquarium, and the 5-day one also Dubai Frame."
+   }
+  },
+  {
+   "table": "places",
+   "id": "b0aadcb3-f830-435c-95d6-db85b1c67d3f",
+   "expect": "Jet Car Ride near Burj Al Arab",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Jet-Car-water-activity-ride-jet-ski-Car-in-Dubai/d828-450023P1",
+    "price_text": "From AED 360 per car (20 min, up to 2 people), AED 400 (30 min), AED 688 (60 min)",
+    "hours_text": "20, 30 or 60 minutes",
+    "description": "Drive a boat shaped like a sports car along the Jumeirah coast towards the Burj Al Arab, after a briefing from a guide. Water, life jackets and showers are included."
+   }
+  },
+  {
+   "table": "places",
+   "id": "3dd2a88d-1f4f-4511-bc49-8eb7856ea395",
+   "expect": "Dubai Pub Crawl with Party Bus",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Pub-Crawls-in-Dubai/d828-300809P3",
+    "price_text": "From AED 150 (women), from AED 250 (men)",
+    "hours_text": "Saturday 8 PM–1 AM",
+    "description": "Visit four nightlife venues in one evening, with a shot at each stop and a party bus with karaoke in between. Starts at The 44 in Habtoor City Hotel. Other drinks and food cost extra. For ages 21 and over; bring your ID."
+   }
+  },
+  {
+   "table": "places",
+   "id": "8c229552-391a-42a5-8d86-5557d9b22595",
+   "expect": "Shared Sunset Yacht Cruise from Dubai Harbour",
+   "set": {
+    "official_url": "https://www.viator.com/tours/Dubai/Dubai-Marina-Sunset-Yacht-Tour-with-Alcoholic-Drinks/d828-405818P17",
+    "price_text": "From AED 199 (adult), from AED 185 (child 4–10)",
+    "hours_text": "Sunset cruise at 5 PM, 2 hours",
+    "description": "Sail past Dubai Marina, Ain Dubai and either Atlantis or the Burj Al Arab at sunset on a shared yacht. Water, soft drinks and light food are included; beer and wine are sold on board. Shoes come off on the yacht."
+   }
+  },
+  {
+   "table": "places",
+   "id": "07f704c3-da4e-4715-b3e9-95a0d9887ce0",
+   "expect": "Abu Dhabi Desert Safari with Optional BBQ Dinner",
+   "set": {
+    "name": "Abu Dhabi Desert Safari with BBQ Dinner",
+    "official_url": "https://www.viator.com/tours/Abu-Dhabi/Desert-Safari-GOLD/d4474-174196P6",
+    "price_text": "From AED 140 (adult), from AED 130 (child 4–10)",
+    "hours_text": "6 to 7 hours",
+    "description": "Dune driving, sandboarding, a camel ride and a sunset photo stop, then a barbecue dinner with live shows at a desert camp. Soft drinks and Abu Dhabi hotel transfers are included. Quad biking costs extra."
+   }
+  },
+  {
+   "table": "places",
+   "id": "c814dda9-cca1-4ff2-8ffc-98949b458cc9",
+   "expect": "Dubai Jetcar Ride",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "First Scuba Dive in Dubai for Beginners",
+   "category": "active",
+   "area": "Jumeirah",
+   "city": "Dubai",
+   "hours_text": "6 hours",
+   "price_text": "From AED 365",
+   "description": "Try scuba diving without a certificate: practise the basics in a pool with an instructor, then dive in the sea. Equipment is included. From age 10. Meet at the dive centre on Al Wasl Road. Not suitable during pregnancy or with heart or back problems.",
+   "official_url": "https://www.viator.com/tours/Dubai/Discover-Scuba-Diving-in-Dubai/d828-360204P3",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Al Boom Diving"
+  },
+  {
+   "name": "PADI Open Water Diving Course on Palm Jumeirah",
+   "category": "active",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "hours_text": "3 days, not necessarily in a row",
+   "price_text": "From USD 354, plus AED 400 for online theory",
+   "description": "Earn a diving certificate recognised around the world. You study the theory online, train in shallow water and then make sea dives with an instructor. Equipment is included. For ages 10 to 45. Not suitable during pregnancy or with heart problems.",
+   "official_url": "https://www.viator.com/tours/Dubai/PADI-Open-Water-Diving-Course/d828-90773P6",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Nemo Diving Center"
+  },
+  {
+   "name": "Desert Motorbike Tour in Al Lisaili",
+   "category": "active",
+   "area": "Al Lisaili",
+   "city": "Dubai",
+   "hours_text": "2, 4 or 7 hours",
+   "price_text": "From AED 920 (2 hours), AED 1,700 (4 hours), AED 2,350 (7 hours)",
+   "description": "Ride an off-road motorbike over the dunes on a private tour with a guide. The bike, safety gear, water, tea and coffee are included. You need riding experience and must be at least 16. Tickets are non-refundable.",
+   "official_url": "https://www.viator.com/tours/Dubai/Desert-Motorbike-Tour-in-Dubai/d828-243148P2",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – MotoZone"
+  },
+  {
+   "name": "Jetpack Flight at Palm Jumeirah",
+   "category": "active",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "hours_text": "30 minutes, 10 AM–5 PM",
+   "price_text": "From USD 95",
+   "description": "Fly above the sea on a water-powered jetpack: 10 minutes of instruction and 20 minutes in the air. Meet at Dukes The Palm. For ages 17 to 55.",
+   "official_url": "https://www.viator.com/tours/Dubai/Jetpack-experience-in-Dubai/d828-40815P3",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Hydro Water Sports"
+  },
+  {
+   "name": "Al Fahidi Walk with Photographer and Abra Ride",
+   "category": "daytrips",
+   "area": "Al Fahidi",
+   "city": "Dubai",
+   "hours_text": "3 hours; not on Fridays",
+   "price_text": "From USD 45",
+   "description": "Walk the old lanes of Al Fahidi in a small group and cross the Creek by abra, while your guide takes professional photos of you. Arabic tea, dates and luqaimat are included.",
+   "official_url": "https://www.viator.com/tours/Dubai/Dubai-Al-Fahidi-Historical-District-Walking-Tour-and-Abra-Ride-with-Photography/d828-90873P28",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – ToursGuys.com"
+  },
+  {
+   "name": "Guided E-Scooter Tour of Dubai Marina",
+   "category": "active",
+   "area": "Dubai Marina",
+   "city": "Dubai",
+   "hours_text": "2 hours",
+   "price_text": "From EUR 49",
+   "description": "See Dubai Marina and the seafront by electric scooter with a guide, in a small group. Meet at Dorra Bay in Dubai Marina. From age 12.",
+   "official_url": "https://www.viator.com/tours/Dubai/The-E-scooter-Experience-Dubai-Coolest-City-Tour/d828-246880P5",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – 1001 Nights Experiences"
+  },
+  {
+   "name": "Emirati Meal and Cultural Talk in Al Fahidi",
+   "category": "daytrips",
+   "area": "Al Fahidi",
+   "city": "Dubai",
+   "hours_text": "90 minutes; breakfast, lunch or dinner",
+   "price_text": "From AED 145 (lunch), AED 160 (dinner)",
+   "description": "Sit down to a home-style Emirati meal in a wind-tower house and ask your local host anything about life, customs and religion in the UAE. Run by the Sheikh Mohammed Centre for Cultural Understanding.",
+   "official_url": "https://www.viator.com/tours/Dubai/Authentic-Emirati-Cultural-Meal-and-Talk-in-Old-Dubai/d828-20630P2",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Viator – SMCCU"
+  },
+  {
+   "name": "Private Convertible City Tour in Dubai",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Dubai",
+   "hours_text": "3 hours",
+   "price_text": "From AED 1,134 per car (up to 3 people)",
+   "description": "See Palm Jumeirah and other Dubai sights from an open-top Mustang or Camaro, with a guide at the wheel and time for photos. Pick-up is included.",
+   "official_url": "https://www.viator.com/tours/Dubai/Convertible-City-Tours-in-Dubai/d828-303944P1",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Cabrio Life Tours"
+  },
+  {
+   "name": "Self-Drive Boat Tour past JBR, Atlantis and Burj Al Arab",
+   "category": "active",
+   "area": "Dubai Harbour",
+   "city": "Dubai",
+   "hours_text": "30, 60 or 90 minutes",
+   "price_text": "From USD 48 per person",
+   "description": "Drive a small inflatable speedboat for two behind a guide's boat, with views of the Dubai coast. No licence is needed. The two of you can weigh up to 180 kg together.",
+   "official_url": "https://www.getyourguide.com/dubai-l173/dubai-self-drive-boat-tour-jbr-atlantis-burj-al-arab-t519111/",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): GetYourGuide"
+  },
+  {
+   "name": "Six Emirates in One Day: Private Tour from Dubai",
+   "category": "daytrips",
+   "area": "Pick-up in Dubai",
+   "city": "Dubai",
+   "hours_text": "8–10 hours",
+   "price_text": "From USD 125 per person (6 or more), USD 175 (2–5 people), USD 300 (1 person)",
+   "description": "Leave Dubai by private car for Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah and Fujairah, with a museum, an archaeological site, mountains and time to swim on the east coast. Pick-up and water are included; lunch is not.",
+   "official_url": "https://www.viator.com/tours/Dubai/6-Emirates-Tour-from-Dubai/d828-168050P38",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Navita Tours"
+  },
+  {
+   "name": "Donut Ride in Ras Al Khaimah",
+   "category": "active",
+   "area": "Al Jazirah Al Hamra",
+   "city": "Ras Al Khaimah",
+   "hours_text": "15 minutes",
+   "price_text": "From AED 220 per person (at least 2 people)",
+   "description": "Hold on to an inflatable ring pulled by a speedboat. Life jackets are included. Meet at the Waldorf Astoria beach. From age 6. Not suitable during pregnancy or with heart or back problems.",
+   "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Donut-Ride/d25313-119405P6",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Adventure Sports"
+  },
+  {
+   "name": "Banana Boat Ride on Al Marjan Island",
+   "category": "active",
+   "area": "Al Marjan Island",
+   "city": "Ras Al Khaimah",
+   "hours_text": "10 minutes",
+   "price_text": "From AED 200 per person (at least 4 people)",
+   "description": "Bounce over the waves on an inflatable banana pulled by a speedboat, with up to 10 people on board. Meet at the DoubleTree resort. From age 6. Not suitable during pregnancy or with heart or back problems.",
+   "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Banana-Ride/d25313-119405P5",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Adventure Sports"
+  },
+  {
+   "name": "Flyboarding on Al Marjan Island",
+   "category": "active",
+   "area": "Al Marjan Island",
+   "city": "Ras Al Khaimah",
+   "hours_text": "10 or 15 minutes",
+   "price_text": "From AED 300 (10 minutes), AED 550 (15 minutes)",
+   "description": "Rise above the sea on a board powered by water jets while an instructor controls the power. A life jacket is included; bring swimwear and a towel. Tickets are for ages 18 and over. You need to be fit.",
+   "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Flyboarding/d25313-119405P9",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Adventure Sports"
+  },
+  {
+   "name": "Wakeboarding, Water Skiing or Kneeboarding in Ras Al Khaimah",
+   "category": "active",
+   "area": "Al Jazirah Al Hamra",
+   "city": "Ras Al Khaimah",
+   "hours_text": "15 minutes",
+   "price_text": "From AED 365",
+   "description": "Pick a wakeboard, water skis or a kneeboard and ride behind a boat. Beginners are welcome and a life jacket is included. Meet at the Waldorf Astoria beach. From age 10. Not suitable during pregnancy.",
+   "official_url": "https://www.viator.com/tours/Ras-Al-Khaimah/Water-Ski-Wake-Board-Knee-Board/d25313-119405P13",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Adventure Sports"
+  },
+  {
+   "name": "First Scuba Dive from the Shore in Fujairah",
+   "category": "active",
+   "area": "Al Dana Island",
+   "city": "Fujairah",
+   "hours_text": "2 hours, at 9 AM or 2 PM",
+   "price_text": "From AED 299",
+   "description": "Learn the basics and make your first dive from the shore with an instructor. Equipment, water and underwater photos are included; transport is not. You must know how to swim. For ages 10 to 44. Not suitable during pregnancy or with heart or back problems.",
+   "official_url": "https://www.viator.com/tours/Fujairah/Discover-Scuba-Diving-in-Dubai-Palm-Jumeirah/d4473-323355P4",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Reef Oasis Diving Center"
+  },
+  {
+   "name": "Two Dives for Certified Divers in Fujairah, from Dubai",
+   "category": "active",
+   "area": "Pick-up in Dubai",
+   "city": "Fujairah",
+   "hours_text": "8 hours, from 9 AM",
+   "price_text": "From USD 115",
+   "description": "Make two dives off the Fujairah coast on a day trip with transport from Dubai. Diving equipment, a dive master and drinks are included; towels are not. You need a diving certificate.",
+   "official_url": "https://www.viator.com/tours/Dubai/Two-Dives-for-certified-divers-and-Snorkeling-with-live-BBQ-lunch/d828-90773P4",
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Nemo Diving Center"
+  },
+  {
+   "name": "Overnight Stargazing Camp at Al Quaa",
+   "category": "daytrips",
+   "area": "Al Quaa",
+   "city": "Abu Dhabi",
+   "hours_text": "Overnight, from 6 PM",
+   "price_text": "From AED 950 per person (4 people), AED 1,235 (3 people), AED 1,765 (2 people)",
+   "description": "Spend a private night under the Milky Way at Al Quaa, one of the darkest places in the UAE. Tents, dinner, breakfast and the 4x4 ride into the desert are included. These prices are for coming by your own car; a transfer costs extra, and so does entry to Emirates Observatory.",
+   "official_url": "https://www.viator.com/tours/Dubai/Al-Quaa-Stargazing-Spot-Camping-in-the-Darkest-Spot-in-UAE/d828-338441P1",
+   "kid_friendly": true,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Viator – Arabian Wanderers"
+  }
+ ]
+}
