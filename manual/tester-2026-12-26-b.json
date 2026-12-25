@@ -1,0 +1,35 @@
+{
+ "note": "Tester B 26.12.2026: 140 kart (najdawniej oglądane: oferty, wydarzenia, wycieczki partnerskie, miejsca). Poprawione: tytuł z rokiem 2027 przy sylwestrze 31.12 (Emaar NYE at Burj Park), niejasny tytuł oferty The Biggest Ever (Belgian Beer Cafe – duży kufel Stella/Hoegaarden). Odznaka Verified: Hamriyah Studios (strona Sharjah Art Foundation – miejsce otwarte tylko w czasie wystaw, godziny uzupełnione).",
+ "update_event_ids": [
+  {
+   "id": "c04207aa-92d1-4ef9-95e8-f5229f446eb1",
+   "set": {
+    "title": "Emaar New Year's Eve at Burj Park"
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {
+   "id": "3f272131-6b36-4f42-bd40-5df0c347d33f",
+   "set": {
+    "title": "The Biggest Ever – Giant Glass of Stella or Hoegaarden"
+   }
+  }
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "f69683b4-8321-432a-a7b3-df56d8312f23",
+   "set": {
+    "hours_text": "Open only during exhibitions: Sat–Thu 9:00–21:00, Fri 16:00–21:00"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "f69683b4-8321-432a-a7b3-df56d8312f23"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
