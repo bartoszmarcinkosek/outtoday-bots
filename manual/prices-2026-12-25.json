@@ -1,0 +1,29 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "613c71ad-e400-4693-bfe2-6345d35fbcf5",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 440",
+    "price_min_aed": 440.0
+   }
+  },
+  {
+   "id": "9a82e156-3ff8-4cca-9ea2-daa60286294a",
+   "set": {
+    "is_free": false,
+    "price_text": "AED 200",
+    "price_min_aed": 200.0
+   }
+  },
+  {
+   "id": "a4403bc8-3312-4725-9c2e-94124b096e9d",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 475",
+    "price_min_aed": 475.0
+   }
+  }
+ ]
+}
