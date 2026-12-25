@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-26 00:50 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-26 00:51 Dubaj – nadpisywane po każdym przebiegu
 PA|event|bb1cd4ab-f43d-462d-a276-884365e43259|Dubai|market|-|Weekend Beach Market at The Beach JBR|Bla Bla Dubai (at The Beach JBR)
 PA|event|00294580-c627-4334-afd9-98c39401d7c2|Fujairah|sport|-|Fujairah Martial Arts Club Championships (Fencing, Taekwondo, Judo, Ar|Fujairah Martial Arts Club
 PA|deal|45b78dcc-f710-4f84-846e-82a05b86abd8|Al Ain|night_out|-|Winter Football Pitch Hire|Danat Al Ain Resort
