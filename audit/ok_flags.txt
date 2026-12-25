@@ -460,3 +460,21 @@ OLD_YEAR_IN_TITLE 31672408-12c2-46e2-adf6-ddffb0a24b83  # 24.12: artwork title
 OLD_YEAR_IN_TITLE 34179561-2435-43f5-b881-43c6d9290386  # 24.12: honours 2026 publications in 2027
 OLD_YEAR_IN_TITLE 9abbce22-70b3-417d-a1e3-c9cdd6c4e43e  # 24.12: season name
 OLD_YEAR_IN_TITLE e5cc56f4-541e-4b9c-9c42-22668afb669e  # 24.12: season name
+CAME_BACK 133e5466-d794-4ab7-b8ea-594b7099eb11  # 25.12: different event (Christmas Night vs Family Affair)
+CAME_BACK 444933ab-8ff4-4c39-a64b-69eaa973b7c9  # 25.12: different venue (JA The Resort vs TODA)
+CAME_BACK 5f40673b-13de-4825-9658-e5604317cc5c  # 25.12: concrete Christmas Day line-up, old one was a generic LOST entry
+CAME_BACK dbb9523c-f182-4eb3-baa9-590a0c96b91d  # 25.12: rejected one was the poorer copy; this is the only Run 4
+CITY_IN_NAME 29f14aa0-b495-41ad-82ee-bad607833c1e  # 25.12: tour with pick-up in Dubai, city = destination
+CITY_IN_NAME 38f8a313-1bd4-4c9b-a3ae-db34cbac1243  # 25.12: tour with pick-up in Dubai, city = destination
+CITY_IN_NAME 3cbfc10c-755d-4a1f-b89c-892e5ca9e75c  # 25.12: tour with pick-up in Dubai, city = destination
+CITY_IN_NAME 439676de-ab25-4a95-9343-2805f46f8ece  # 25.12: tour with pick-up in Dubai, city = destination
+CITY_IN_NAME ea03824c-33b1-47c7-a2ff-294f74a77625  # 25.12: tour with pick-up in Dubai, city = destination
+PRICE_MISMATCH 64efc20a-bd00-42c2-acd4-d9de39c7f472  # 25.12: text prices are wine add-ons
+PRICE_MISMATCH a9d79f4b-155a-47f9-8bd4-ad0eb8623a98  # 25.12: AED 129 is the optional drinks package
+PRICE_MISMATCH 5561c3e9-90bc-4d2a-814b-43056df1e829  # 25.12: AED 799 is the dinner package, entry from 250
+PIN_MISMATCH 57335732-3a39-413c-8d87-3e80ee077d86  # 25.12: other item is past; pin left
+PIN_MISMATCH 5bdd2f12-4b53-41ff-8d75-0fe0e118529f  # 25.12: festival spread across the heritage village
+PIN_SHARED 45f0c797-54f5-4460-bdd3-9a8c3d8b8b04  # 25.12: same oasis
+PIN_SHARED 8518139a-45a7-4a97-93dc-123dee54b5e1  # 25.12: same island venue
+PIN_SHARED 1d79fab2-4fd4-4d8b-a9f3-de4be1196b25  # 25.12: Mleiha activities share one site
+PIN_SHARED 47032c64-6b28-4e5c-a369-dab7af6a2c4a  # 25.12: Al Forsan activities share one resort
