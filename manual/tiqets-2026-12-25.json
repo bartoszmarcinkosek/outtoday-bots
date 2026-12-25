@@ -1,0 +1,90 @@
+{
+ "note": "25.12: Tiqets – 4 tańsze lub brakujące ceny, 1 nowa karta; 4 powtórki ukryte (zgoda Bartosza 22:55)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "dcd760a1-8d20-454c-8dce-575df5660692",
+   "expect": "Luxury Canal Dhow Cruise with La Perle Show",
+   "set": {
+    "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-canal-luxury-dhow-cruise-with-la-perle-show-p1061305/",
+    "price_text": "From AED 495 (age 4+)",
+    "hours_text": "Cruise from 6:30 PM; about 3 hours in total",
+    "description": "A 90-minute evening dhow cruise on the Dubai Canal with a buffet dinner, soft drinks, live saxophone and a tanoura show, with views of Burj Khalifa. The price includes a Silver Pass to the La Perle acrobatic show; Gold costs a little more."
+   }
+  },
+  {
+   "table": "places",
+   "id": "aa4b050c-3877-4f8c-abdc-84095aac8b78",
+   "expect": "Burj Khalifa: At the Top",
+   "set": {
+    "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-burj-khalifa-at-the-top-level-124-125-ticket-p1111392/",
+    "price_text": "From AED 189 (levels 124 and 125)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8ab657e2-4ea7-4a45-b43d-ba2959bd95bc",
+   "expect": "Dubai Miracle Garden",
+   "set": {
+    "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-miracle-garden-p1045388/",
+    "price_text": "From AED 95 (adult), from AED 81 (child 3–11)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "56a52ac7-a4a1-44a6-bbde-06213c6520b5",
+   "expect": "PAC-MAN Live Experience",
+   "set": {
+    "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-pac-man-live-experience-dubai-entry-p1123424/",
+    "price_text": "From AED 128 (tourists, age 7+)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "38a7e1c7-f0f7-4c24-bb96-e0a89d0f8f93",
+   "expect": "The Ultimate Safari Experience & BBQ Dinner - Dubai",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8",
+   "expect": "Ras Al Khaimah Desert Safari for 6, BBQ Dinner & Shows – Private Transfers",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "24ccbd19-81b3-4d21-8020-57758e9c4fb3",
+   "expect": "Dubai Full-Day Tour with Burj Khalifa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "1009f999-2304-4d94-91e9-c337255990ba",
+   "expect": "Wadi Adventures",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "places": [
+  {
+   "name": "Burj Khalifa: The Lounge (Levels 152–154)",
+   "category": "attractions",
+   "area": "Downtown Dubai",
+   "city": "Dubai",
+   "hours_text": "Daily, entry slots from 7 AM",
+   "price_text": "From AED 769 (age 3+)",
+   "description": "Visit the highest lounge in the world, with an outdoor terrace at 585 metres. High tea with canapés, soft drinks and a welcome drink are included, as is fast-track entry to levels 124, 125 and 148.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-burj-khalifa-the-lounge-level-154-p977218/",
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Tiqets"
+  }
+ ]
+}
