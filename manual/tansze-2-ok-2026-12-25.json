@@ -1,0 +1,25 @@
+{
+ "note": "Pinezki: Burj Khalifa z istniej\u0105cej karty; Yas Marina \u2013 W Abu Dhabi (statek za hotelem)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "bb31fc36-0f72-48c2-b5a2-18a39acff371",
+   "set": {
+    "lat": 25.197404,
+    "lng": 55.276022
+   }
+  },
+  {
+   "table": "places",
+   "id": "bc83ceb5-6ba5-40b0-9771-f992a1fb0f0b",
+   "set": {
+    "lat": 24.467483,
+    "lng": 54.604431
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "bb31fc36-0f72-48c2-b5a2-18a39acff371",
+  "bc83ceb5-6ba5-40b0-9771-f992a1fb0f0b"
+ ]
+}
