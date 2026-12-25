@@ -460,4 +460,7 @@ export const PHOTO_OFF = new Set<string>([
   '0b1ffbb2-a942-4869-a987-6aa1d03670d7', // 18th IDEX and 9th NAVDEX – AI 2026-12-24: An outdoor desert festival does not match a defence trade exhibition at an indoor convention centre. (było festivals-1)
   '8f90fea2-5ecc-4a94-986f-8a584c245df1', // Kunnamkulam Perunnal Season 3 in Dubai – AI 2026-12-24: Shows a night rock or EDM concert, not a daytime traditional elephant festival at a school (było concert-6)
   'e7017ba0-5f18-41b7-af66-686e9b3c495d', // The Hidden Table: Flamingo Room by tashas at Ras Al Khaimah Art Festiv – AI 2026-12-24: A kayaking scene doesn't fit a Mediterranean restaurant food event at a heritage village. (było mangrove-2)
+  '316ec5cd-d7d3-4e9b-a51e-a80df965443a', // Jebel Ali Race Meeting – AI 2026-12-25: Shows a boxing ring, not a horse racecourse for an afternoon race meeting. (było sport-4)
+  '5b7ee32d-8129-4200-953b-2e89e592a25c', // IDEX and NAVDEX 2027 – AI 2026-12-25: Shows a music concert, not a defence technology exhibition at ADNEC. (było festivals-3)
+  '6ff3cb45-248f-4acb-b092-8a160f83c1a7', // Abu Dhabi Autonomous Week 2027 – AI 2026-12-25: Card is a tech week at ADNEC exhibition halls; photo shows a traditional desert festival, not that (było festivals-1)
 ]);
