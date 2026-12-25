@@ -78,3 +78,6 @@ e03da23b-1528-4436-9789-367fc218f16a 2b1e16e4-994d-41be-a7c9-14352155ee4b  # 22.
 ba1b732a-ee24-48db-a33e-a29c6105004b 6538789c-305c-4a2d-95b3-6f4162df1627  # 24.12: rejs łodzią ze szklanym dnem vs akwarium
 f7b20653-9acd-4c4d-939c-7520c7d6b5f7 48e6e9f1-fe39-455e-82ba-ca8cdbeb92c8  # 24.12: buggy 2-os. vs safari prywatne
 c04207aa-92d1-4ef9-95e8-f5229f446eb1 96c757b8-10d1-4bc7-bcd6-c7a675235f16 # Emaar NYE Burj Park ≠ NYE JLT Park (tester B 26.12)
+aa4b050c-3877-4f8c-abdc-84095aac8b78 bb31fc36-0f72-48c2-b5a2-18a39acff371 # Burj Khalifa: różne bilety i piętra (25.12)
+aa4b050c-3877-4f8c-abdc-84095aac8b78 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
+bb31fc36-0f72-48c2-b5a2-18a39acff371 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
