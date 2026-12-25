@@ -1172,3 +1172,4 @@ donut_ride-40 | dwie osoby na dmuchanym pontonie ciągniętym po morzu
 banana_boat-40 | sześć osób na żółtym dmuchanym bananie
 wakeboard-40 | osoba na desce wakeboard za motorówką
 star_camp-40 | namioty i ognisko na pustyni pod Drogą Mleczną
+yas_dhow-40 | drewniany dhow z zadaszonym pokładem na spokojnym morzu
