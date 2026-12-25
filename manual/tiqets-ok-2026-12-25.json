@@ -1,0 +1,16 @@
+{
+ "note": "The Lounge: zdj\u0119cie gotowe, pinezka z karty Burj Khalifa",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "bca6116d-e151-4cc7-a4fa-d0343061c3b3",
+   "set": {
+    "lat": 25.197404,
+    "lng": 55.276022
+   }
+  }
+ ],
+ "approve_place_ids": [
+  "bca6116d-e151-4cc7-a4fa-d0343061c3b3"
+ ]
+}
