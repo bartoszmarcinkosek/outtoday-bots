@@ -644,7 +644,7 @@ for e in {x["id"]: x for x in events}.values():
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
     # tester A 19.12.2026: dzień otwarty uczelni (rekrutacja), targi B2B (Arabian Travel Market), karta z ogólnej listy kalendarza bez miejsca
     # (heartofrak.com/en/calendar: Festive Treasures, A World of Wonder, Little Makers' Recycled Tree, Light On The Silk Road), impreza w Tulum (Gitano)
-    if re.search(r"\b(university|college|school|campus)\b.*\bopen day\b|\bopen day\b.*\b(university|college|campus)\b|\barabian travel market\b|^atm dubai\b", e["title"], re.I):
+    if re.search(r"\b(university|college|school|campus)\b.*\bopen day\b|\bopen day\b.*\b(university|college|campus)\b|\barabian travel market\b|^atm dubai\b|\b(idex|navdex|gulfood|arab health)\b|\bleadership\b.*\bseminar\b|\bseminar\b.*\bleadership\b", e["title"], re.I):  # tester A 26.12: IDEX/NAVDEX, seminarium AIM
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "dzień otwarty uczelni / targi branżowe – nie powód do wyjścia; odrzuć")
     if not (e.get("venue") or "").strip() and re.search(r"/(en/)?(calendar|events)/?$", e.get("official_url") or "", re.I):
         out("FAIL" if (SINCE or e["id"] in GATE_IDS) else "WARN", "event", e["id"], e["title"], "brak miejsca, a link to ogólna lista kalendarza – znajdź miejsce i stronę wydarzenia albo odrzuć")

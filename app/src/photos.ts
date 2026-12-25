@@ -1829,6 +1829,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['66faf5f7-bb3b-4fc3-94a1-399c7fed6f84', ['fitness-1']],  // Strength & Core Free Workout Session (Al Tawar Park) – trening grupowy na trawie zamiast meczu piłki 5-osobowej (tester A 26.12)
   ['316ec5cd-d7d3-4e9b-a51e-a80df965443a', ['horse_racing-60']],  // Jebel Ali Race Meeting – dzień wyścigów za dnia, tor i trybuna (jak wcześniejsza karta Jebel Ali Racing; kontrola 25.12)
   ['7736e711-164f-4ea3-ac6c-ebb1028c3504', ['park_workout-1']],  // Free Wellness Sessions at The Ripe Market – Academy Park – zajęcia grupowe na trawie w parku, a dostawał ring bokserski (kontrola 25.12)
   ['64efc20a-bd00-42c2-acd4-d9de39c7f472', ['happy_hour-8']],  // Cheese & Grape Night (Hotel Indigo) – deska serów i wino, a dostawał taras z koktajlami (tester B 25.12)

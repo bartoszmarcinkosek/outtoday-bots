@@ -3,6 +3,11 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '33f1b3db-39c0-40cf-96f6-fe4b853fd526', // Daftah Via Ferrata – wspinaczka po linach w górach, a dostawała kort tenisowy (tester A 26.12)
+  '62bc8a1f-a1eb-4887-937e-61293bcc3dbe', // Winter Festival at Al Maqam Park (Al Ain) – rodzinny festiwal gminy w parku, a dostawał scenę EDM z laserami (tester A 26.12)
+  '0964cf72-84d1-4911-9999-c0e59c766723', // Winter with Love - Winter Stage Show (Dalma Mall) – pokaz w centrum handlowym, a dostawał piknik nad morzem (tester A 26.12)
+  'bb1cd4ab-f43d-462d-a276-884365e43259', // Weekend Beach Market at The Beach JBR – stragany, a dostawał plażę z kąpiącymi się (tester A 26.12)
+  '00294580-c627-4334-afd9-98c39401d7c2', // Fujairah Martial Arts Club Championships (szermierka, taekwondo, judo, łucznictwo) – a dostawał ring bokserski (tester A 26.12)
   '2c862b2b-28e6-43cc-8aa0-782d1bfabeda', // Amer M Live Music Evening (TODA, Elvis i opera w kopule 360°) – a dostawał koncert w hali z laserami (tester B 25.12)
   '39c40352-d8c8-4a5c-8bb4-f47ab1b32655', // White Arabian Christmas at Troy – wieczór z zespołem, dabką i tańcem brzucha, a dostawał pierniczki na talerzu (tester A 25.12)
   '46f389a7-1ca9-4df4-9045-f3229723e998', // Sky Adventures (Szardża) – paralotnie na Al Faya, a dostawało park linowy (tester B 22.12)

@@ -1173,3 +1173,5 @@ banana_boat-40 | sześć osób na żółtym dmuchanym bananie
 wakeboard-40 | osoba na desce wakeboard za motorówką
 star_camp-40 | namioty i ognisko na pustyni pod Drogą Mleczną
 yas_dhow-40 | drewniany dhow z zadaszonym pokładem na spokojnym morzu
+horse_racing-60 | gonitwa koni na torze przy trybunie, goście przy stolikach na pierwszym planie, popołudnie
+salsa_ladies-2 | (zdalne, Unsplash) para tańczy blisko w przyciemnionej sali (nie dla pań)

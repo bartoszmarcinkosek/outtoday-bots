@@ -1,0 +1,95 @@
+{
+ "note": "Tester A 26.12.2026: 140 kart (24 miejsca bez odznaki – głównie wycieczki partnerskie – + 116 nowych/najdawniej oglądanych). Odrzucone: targi branżowe IDEX/NAVDEX (tylko dla branży obronnej) i Arabian Travel Market (targi B2B), seminarium przywództwa AIM (szkolenie biznesowe). Poprawione: tytuły (Christmas Eve w Troy 26.12 → Christmas Celebration, NYE 2027 w Sky Views, numer biegu Trellis → miesiąc, Random link up), miasto Daftah Via Ferrata (Dubaj → RAK), miejsca (Sana, Meydan Farriers, Leo & Loona Festival City, Al Tawar Park, Al Dhafra Book Festival, Premier Padel, Hype House Reem). Odznaka Verified: Al Towayya Park (strona gminy Al Ain).",
+ "update_event_ids": [
+  {
+   "id": "dcdbdf35-8f71-4f34-8e33-0ceac891aa97",
+   "set": {
+    "title": "Christmas Celebration at Troy in Dubai"
+   }
+  },
+  {
+   "id": "fd5c5e00-a5fd-4370-ba4d-cf283d756401",
+   "set": {
+    "title": "New Year's Eve Dinner at Sky Views Observatory"
+   }
+  },
+  {
+   "id": "dbb9523c-f182-4eb3-baa9-590a0c96b91d",
+   "set": {
+    "title": "Trellis Hospital Community Run (February)"
+   }
+  },
+  {
+   "id": "2a9c2907-b156-4b03-ac8e-066920a33935",
+   "set": {
+    "title": "AD Random Link Up – Weekly Social Meetup",
+    "venue": "Hype House Cafe, Reem Central Park"
+   }
+  },
+  {
+   "id": "66faf5f7-bb3b-4fc3-94a1-399c7fed6f84",
+   "set": {
+    "title": "Strength & Core Free Workout Session",
+    "venue": "Al Tawar Park 1, Al Qusais (near DAFZA Metro)"
+   }
+  },
+  {
+   "id": "33f1b3db-39c0-40cf-96f6-fe4b853fd526",
+   "set": {
+    "city": "Ras Al Khaimah",
+    "venue": "Daftah, near Masafi (meeting point shared by the organiser)"
+   }
+  },
+  {
+   "id": "0ede3e2d-33d9-4d31-9dfe-a1b2ad5a87c7",
+   "set": {
+    "venue": "SANA Restaurant"
+   }
+  },
+  {
+   "id": "8aa73b74-bfde-4e06-9c5f-99284270cd4e",
+   "set": {
+    "venue": "Farriers, The Meydan Hotel"
+   }
+  },
+  {
+   "id": "49dec8fa-0a52-4df7-8486-adbc7a887047",
+   "set": {
+    "venue": "Leo & Loona, Dubai Festival City Mall"
+   }
+  },
+  {
+   "id": "08da4c2c-5dcb-4630-affd-922b5ae80f6e",
+   "set": {
+    "venue": "Al Dhafra Region"
+   }
+  },
+  {
+   "id": "7747d75f-bed0-489d-b67f-0621542253f1",
+   "set": {
+    "venue": "Abu Dhabi (venue to be announced)"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "5b7ee32d-8129-4200-953b-2e89e592a25c",
+  "b1fbfa71-34fc-4ef0-bff8-71db5644859f",
+  "d6ade423-41c6-4d46-b2f4-dd77c7a192e4"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "e28b07ef-24b1-48b4-9418-b86d663d019b",
+   "set": {
+    "official_url": "https://www.dmt.gov.ae/en/aam/Media-Centre/News/Al-Ain-City-Offers-279-Public-and-Residential-Parks-to-Enhance-Community-Wellbeing"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "e28b07ef-24b1-48b4-9418-b86d663d019b"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
