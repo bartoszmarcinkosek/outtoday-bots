@@ -1,0 +1,22 @@
+{
+ "note": "Hotel Indigo Dubai Downtown – odpowiedź organizatora z 25.12.2026: Neighbourhood Arabic Tea Experience serwowana nd–pt (plakat mówił codziennie). Godzina i cena z plakatu z 23.12.",
+ "deals": [
+  {
+   "title": "Neighbourhood Arabic Tea Experience",
+   "venue": "Open Sesame, Hotel Indigo Dubai Downtown",
+   "area": "Business Bay",
+   "city": "Dubai",
+   "days_of_week": [0, 1, 2, 3, 4, 5],
+   "start_time": "13:00",
+   "end_time": "17:00",
+   "price_text": "AED 250 for two people",
+   "deal_type": "lunch",
+   "ladies_only": false,
+   "kid_friendly": true,
+   "details": "Arabic tea experience for two, served Sunday to Friday. Book at least 24 hours in advance.",
+   "official_url": "https://www.hotelindigodubai.com/dining-offers/",
+   "status": "approved",
+   "source_name": "Hotel Indigo Dubai Downtown (WhatsApp)"
+  }
+ ]
+}
