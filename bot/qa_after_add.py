@@ -290,7 +290,8 @@ def out(level, kind, ident, title, msg):  # noqa: F811 – przy FIX zatwierdzona
 SEASON_RE = re.compile(r"new year|\bnye\b|christmas|xmas|festive", re.I)
 SEASON_W = set("new year years year's eve nye christmas xmas day boxing festive season celebration celebrations gala dinner lunch brunch party "
                "edition night live music concert fireworks countdown show special at in the a an and of with on by for from to s dubai abu dhabi uae "
-               "sharjah ajman fujairah al ain ras khaimah hotel resort restaurant 2026 2027 view views beach".split())
+               "sharjah ajman fujairah al ain ras khaimah hotel resort restaurant 2026 2027 view views beach park".split())
+# tester B 26.12.2026: „Emaar New Year's Eve at Burj Park” i „New Year's Eve at JLT Park” łączyło tylko słowo „park” – karta Emaar wróciła do pending
 
 
 AREA_W = set("jlt jbr difc marina downtown palm jumeirah barsha quoz deira creek business bay yas saadiyat corniche reem maryah khalifa city "
