@@ -47,7 +47,7 @@ export function AboutSheet(props: { visible: boolean; onClose: () => void; onSug
       </Text>
       <Text style={styles.note}>
         {/* 21.12.2026 Bartosz: informacja o linkach partnerskich (Platinumlist) */}
-        Some links (e.g. to Platinumlist, Viator or GetYourGuide) may be affiliate links – we may earn a small commission at no extra cost to you.
+        Some links (e.g. to Platinumlist, Viator, GetYourGuide or Tiqets) may be affiliate links – we may earn a small commission at no extra cost to you.
       </Text>
       <Text style={styles.note}>
         Map locations: © OpenStreetMap contributors (openstreetmap.org/copyright), geocoding by Nominatim.

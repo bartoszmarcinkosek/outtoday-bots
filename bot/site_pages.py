@@ -67,13 +67,14 @@ AFF_REF = "mzjhmgi"  # 24.12.2026: linki Platinumlist z kodem partnerskim; ta sa
 
 # 24.12.2026: Viator i GetYourGuide – te same parametry co w app/src/affiliate.ts, etykieta outtoday-web
 AFF_PARAMS = ((r"https?://(?:www\.)?viator\.com/", "pid=P00340158&mcid=42383&medium=link&medium_version=selector&campaign=outtoday-web"),
-              (r"https?://(?:www\.)?getyourguide\.com/", "partner_id=BTTHXDR&utm_medium=online_publisher&cmp=outtoday-web"))
+              (r"https?://(?:www\.)?getyourguide\.com/", "partner_id=BTTHXDR&utm_medium=online_publisher&cmp=outtoday-web"),
+              (r"https?://(?:www\.)?tiqets\.com/", "partner=outtoday_advertising_services-192557"))
 
 
 def aff(url):
     for pat, q in AFF_PARAMS:
         if re.match(pat, url, re.I):
-            if re.search(r"[?&](?:pid|partner_id)=", url, re.I):
+            if re.search(r"[?&](?:pid|partner_id|partner)=", url, re.I):
                 return url
             base, _, frag = url.partition("#")
             return base + ("&" if "?" in base else "?") + q + ("#" + frag if frag else "")
@@ -83,13 +84,13 @@ def aff(url):
     return f"https://platinumlist.net/aff/?ref={AFF_REF}&link=" + (quote(url, safe="") if re.search(r"[?&#]", url) else url)
 
 
-TIX = re.compile(r"https://(?:(?:[a-z-]+\.)?platinumlist\.net|(?:www\.)?getyourguide\.com|(?:www\.)?viator\.com)/", re.I)
+TIX = re.compile(r"https://(?:(?:[a-z-]+\.)?platinumlist\.net|(?:www\.)?getyourguide\.com|(?:www\.)?viator\.com|(?:www\.)?tiqets\.com)/", re.I)
 
 
 def tix_btn(x, off):
     """24.12.2026: drugi przycisk „Tickets” jak w apce – gdy pole url to bilet partnera, a główny link to strona oficjalna."""
     t = x.get("url") or ""
-    if t == off or not off.startswith("http") or not TIX.match(t) or re.search("platinumlist|feverup|eventbrite|sevenrooms|getyourguide|viator", off, re.I):
+    if t == off or not off.startswith("http") or not TIX.match(t) or re.search("platinumlist|feverup|eventbrite|sevenrooms|getyourguide|viator|tiqets", off, re.I):
         return ""
     return f' <a class="btn ghost" href="{html.escape(aff(t), quote=True)}" target="_blank" rel="{rel_of(t)}">Tickets</a>'
 
