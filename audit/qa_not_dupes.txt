@@ -82,6 +82,8 @@ aa4b050c-3877-4f8c-abdc-84095aac8b78 bb31fc36-0f72-48c2-b5a2-18a39acff371 # Burj
 aa4b050c-3877-4f8c-abdc-84095aac8b78 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
 bb31fc36-0f72-48c2-b5a2-18a39acff371 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
 aa4b050c-3877-4f8c-abdc-84095aac8b78 bb31fc36-0f72-48c2-b5a2-18a39acff371  # 26.12: Burj Khalifa At the Top (poziomy 124–125) i At the Top SKY (poziom 148) – dwa różne bilety
-fa767b21-e9f7-45f4-9564-4d14c056f4d8 | 617c271b-cf07-43a2-94b5-f7d98be74285 | Candlelight Ed Sheeran & Coldplay 23.01 i 16.04 – dwa prawdziwe terminy (feverup.com/en/abu-dhabi/candlelight, 26.12)
-e30615ad-5730-433b-9bd9-0418893d9141 | a005484c-af78-4080-8971-3e952888672e | Sylwester w Crazy Horse – osobny program i bilet
-56b89bb9-1a81-465a-83cf-8d77cf498705 | 5ff1c22f-b701-4e84-83b4-7fc844a9b3b3 | Candlelight 21.02: dwa różne koncerty tego samego wieczoru
+fa767b21-e9f7-45f4-9564-4d14c056f4d8 617c271b-cf07-43a2-94b5-f7d98be74285 # Candlelight Ed Sheeran & Coldplay 23.01 i 16.04 – dwa prawdziwe terminy (feverup.com/en/abu-dhabi/candlelight, 26.12)
+e30615ad-5730-433b-9bd9-0418893d9141 a005484c-af78-4080-8971-3e952888672e # Sylwester w Crazy Horse – osobny program i bilet
+56b89bb9-1a81-465a-83cf-8d77cf498705 5ff1c22f-b701-4e84-83b4-7fc844a9b3b3 # Candlelight 21.02: dwa różne koncerty tego samego wieczoru
+b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5 eaffa045-aa89-4a5e-929b-da6dfb83ad5a # Sylwester: The Yellow Boats i Love Boats to dwie różne firmy (26.12)
+e7401ae4-dedf-44b5-8ec1-2404c630c4d3 64ba7299-5abe-4aea-85ed-1a051fa3d6a4 # Candlelight Michael Jackson 13.12 (był) i 2.01 – dwa terminy, strona biletu 821678 (26.12)
