@@ -435,3 +435,63 @@ e060af36-cdd7-4736-a62f-a1cf0235d92d | Fabyland Sharjah Central | 2026-12-20
 e0cfb497-1c4e-48d1-838a-5ab6a0cca41d | The Mud House Studio | 2026-12-20
 e16f6935-43aa-4087-b242-3c4665d97b21 | Total Ninja Interactive | 2026-12-20
 e24df8df-cea2-4b76-a925-f050ef0bedf4 | Escape Hunt Dubai | 2026-12-20
+10c525de-a4f1-4914-a4ff-31264109894b | The Smash Room City | 2026-12-26
+160e7330-3997-49b5-bd15-cb75852d30a2 | Dubai Opera Architecture Tour | 2026-12-26
+2710faf6-8990-4371-934a-04b47885c96a | Swimming with Dolphins at Dubai Dolphinarium | 2026-12-26
+291b7b8a-1ca0-45fd-a460-5c4d49b164ad | Koala Kids Al Quoz | 2026-12-26
+2975e280-170d-4282-949c-5664ef919d48 | Light & Peace Museum and Diya Experience | 2026-12-26
+2e352c24-f69b-4af4-9782-80043361078f | Yas Island Multi-Park Pass | 2026-12-26
+340dd853-34b2-43ca-a785-6961853b3207 | Reef Oasis Dive Club Fujairah | 2026-12-26
+3e44b4fe-63db-4adc-bbeb-3152ef34c4f9 | Adventure Park by Emaar | 2026-12-26
+4172be98-ca0a-4791-8662-1802d8f4c754 | Shark Walker at Dubai Aquarium | 2026-12-26
+4264a565-c948-45d5-8b2c-7fee7b201b18 | Hyper Tag Laser Tag at Active Games | 2026-12-26
+5b8b975a-d709-4dbc-9de7-f2719c7d6ddf | Adventure Island JBR | 2026-12-26
+5c35be01-e4f9-464d-a164-5e6958b5c70c | Al Mankhool Park | 2026-12-26
+5c76c57f-53b4-465f-b385-f60be4804edf | XPark Jr | 2026-12-26
+6b58efc1-76b3-4ff4-bca6-12c851feb380 | Al Aamerah North Public Park | 2026-12-26
+6fc9df31-b739-49fe-bbd2-020fb41fccd5 | HUSHH Games Pass | 2026-12-26
+7f5c2c36-e09c-4957-86fa-d10c741a36e2 | XPark | 2026-12-26
+8100aadc-67c6-4c29-9019-80ae3d2449e9 | Shark Trainer Encounter at Dubai Aquarium | 2026-12-26
+813ae47b-e643-46a1-9abe-8e2e75f08e4b | Mleiha Archaeological Centre | 2026-12-26
+84e491da-f83a-4da7-a2c5-87a532e821d2 | Adventure Island City Centre Deira | 2026-12-26
+85cd6b23-3408-4210-9bfc-393fd8648503 | Adventure Parx & Café | 2026-12-26
+8905b9e2-8ddd-4ccc-b8e3-a215057c2863 | PlayDXB | 2026-12-26
+9af05000-a557-40bf-ad37-99ff98aff732 | Titter Totter | 2026-12-26
+a6d16ce9-2ae0-4742-bf74-42b9ca9a6aff | Ground Zero Laser Tag Sharjah | 2026-12-26
+b070541c-ae01-467d-8638-1a731ef9a74b | Blossoms Park Nad Al Sheba | 2026-12-26
+b29ce964-6bab-435e-8fb4-6f20fb669bd4 | 360 Play Adventure Land | 2026-12-26
+b773be6c-9f27-46d1-b821-7fe003267156 | Al Aini Park | 2026-12-26
+c9479a1c-02f8-40da-894e-51aa74fd7e81 | Khuzam Family Park | 2026-12-26
+d4196b86-38ed-43f9-b2b6-798b0811c517 | Al Khazan Park | 2026-12-26
+d6bc3ac9-c50a-4221-bc32-66c6ce6e23ed | Air Maniax Al Quoz | 2026-12-26
+dcd2db5b-3045-4344-80d3-7ebd87e076a4 | Kidz Factory Galleria | 2026-12-26
+df36b7e5-578b-41ee-a942-2265fb06552e | WIKIT | 2026-12-26
+e01b9bd0-2f60-44ec-b6f7-a54e4c8e0cfb | Abu Dhabi Museums Pass: Louvre, Zayed National & Natural History | 2026-12-26
+e03da23b-1528-4436-9789-367fc218f16a | Leo & Loona Dalma Mall | 2026-12-26
+e150e352-5963-4d5b-8334-2df11c7f9786 | BOUNCE Sharjah | 2026-12-26
+e28b07ef-24b1-48b4-9418-b86d663d019b | Towayya Park | 2026-12-26
+e3eca934-9908-485c-b09c-f6a8794b2eb4 | Adrenark Adventure | 2026-12-26
+e6304e9c-f000-4214-b517-9e917135bda6 | Al Mahara Diving Center | 2026-12-26
+e6c35a82-bbc8-4dc9-8374-95b18b99b85e | Longbeach Campground | 2026-12-26
+e74f0b3a-1423-4aaf-b080-6bed0e3becb5 | Al Forsan Equestrian Centre | 2026-12-26
+e813ee5e-fb77-4ef4-94a2-f9dd6b189a21 | Magic Planet City Centre Ajman | 2026-12-26
+e9164037-54df-4ad0-a1a2-5d0ab7741b53 | Fujairah International Marine Club | 2026-12-26
+e9a11145-198d-400d-bc63-2d5dbef1fd55 | Al Ghafia Park | 2026-12-26
+ed3a789b-2bb5-486a-a207-916e328f6592 | Sharjah Golf and Shooting Club | 2026-12-26
+edc08914-9d61-4a44-9199-a6959d0c0ce9 | Ocean Dive Center | 2026-12-26
+ee98484f-e1fa-4751-acd9-b95f574f758b | Sky Zone Ibn Battuta | 2026-12-26
+eeea3b82-9350-445a-aa35-348758044c57 | Al Jaddaf Walk | 2026-12-26
+eff637c7-41dc-43b1-b26f-b47e39fbdc42 | Escapology Sharjah | 2026-12-26
+f06c5bac-7f05-4886-9789-c6c9af6c83ed | Masaar Skate Park | 2026-12-26
+f142d53e-7c0e-48b4-aa31-280d96170a15 | Al Bataeh Public Park | 2026-12-26
+f1513d21-3602-4619-bff4-df231b67d5ad | Saadiyat Cooled Walkway | 2026-12-26
+f20ccae5-6bc6-4815-baab-e77899402f84 | Al Jahili Park | 2026-12-26
+f3f6af83-3127-4197-83d0-70d198f3b4c7 | Al Qalqali Beach | 2026-12-26
+f41c94af-4c73-47ed-b435-ccf21aa6633d | The ADREA Tour – Abu Dhabi Royal Equestrian Arts | 2026-12-26
+f45115f5-0a58-4ec3-a77f-9bc6f096139e | Fili Fort | 2026-12-26
+f4b01d41-6ac2-4a7b-b3cf-278c6ce2dddf | Al Ain Central Market | 2026-12-26
+f58d82a4-826f-4f3c-8686-6a695ad36fbc | Jebel Hafeet Park | 2026-12-26
+f60d18e2-b1ae-443d-a044-79ae4fa203ad | Oktopus Park | 2026-12-26
+f6602545-1d80-438b-b9db-5090dda9e092 | Creative Hands Pottery Studio | 2026-12-26
+f689bf1e-e392-402f-bbf0-3229381faf2c | Palma Bowling Club | 2026-12-26
+f6914ccf-2e2a-4e99-8ccd-62c850b04496 | Emirates Motorplex | 2026-12-26

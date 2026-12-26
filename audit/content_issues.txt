@@ -2228,3 +2228,5 @@
 2026-12-27 | place | f7c35b72-6ba4-43ec-8292-3f312797555d | Jebel Jais Sightseeing Tour from RAK Hotels | src:missing | Card lacks the price; page clearly lists the tour at 840 AED. [strona: „All Age 840.00 AED (incl. fees)”] | open
 2026-12-27 | place | b3dfb4d3-b321-490d-8397-b3cbdae1b1cc | Skydive Dubai | src:kids | Card says kid_friendly false, but the page says the wind tunnel is suitable for all ages. [strona: „suitable for all ages and skill levels”] | open
 2026-12-27 | place | 08996438-89c6-450d-a522-60a38401ac89 | Cove Beach | src:hours | Card says daily 10:00–21:00, but the page gives the pool hours as ending at sunset. [strona: „COVEBEACH MOET POOL: 10AM Until Sunset”] | open
+2026-12-26 | place | e6c35a82-bbc8-4dc9-8374-95b18b99b85e | Longbeach Campground | hours_text | Google: Open 24 hours; official page: 08:00–00:00 (official page wins). | open
+2026-12-26 | place | e74f0b3a-1423-4aaf-b080-6bed0e3becb5 | Al Forsan Equestrian Centre | hours_text | Google: Mon–Sat 08:00–11:00, 16:00–19:30; Sun closed; official page: 10:00–23:00 (official page wins). | open
