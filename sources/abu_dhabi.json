@@ -31,13 +31,7 @@
     "https://culturalfoundation.ae/en/calendar"
    ],
    "default_venue": "Cultural Foundation, Al Hosn",
-   "follow": {
-    "link": "culturalfoundation\\.ae/en/event/",
-    "skip": "library|decoupage|drawing-and|pottery|lines-and|candle|kindergarten|brush-|club|open-studio|-tour|basic|the-art-of|ceramics|sewing|sketch-|paint-|silk-|digital-|film-month|winter-camp",
-    "max": 30,
-    "cut_after": "Similar Events"
-   },
-   "note": "26.12.2026: lista kalendarza nie pokazuje dat – daty są tylko na podstronach (follow). Wcześniej z tego powodu brakowało 11 występów na 2027.",
+   "note": "26.12.2026: robots.txt strony zabrania botom (Disallow: /) – bot jej NIE czyta. Program: Instagram @culturalfoundation (oficjalne API), Platinumlist, Ticketmaster, newsletter; nie obchodzić blokady.",
    "single_venue": false,
    "trusted": false
   },
