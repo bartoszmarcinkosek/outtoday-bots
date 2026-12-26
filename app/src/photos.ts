@@ -1830,6 +1830,9 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c22f3c96-d558-44d5-8b08-a14466d5f16c', ['holi-1']],  // Rang Barse Holi 2027 – tłum w kolorowym proszku (Unsplash, obejrzane 27.12); żadne zdjęcie z paczki nie pokazywało Holi
+  ['3a8f1073-0cd0-48dc-9bcc-d71362b2a917', ['classic_moto-1']],  // Classic Retro Moto Show – zabytkowy motocykl na zlocie (Unsplash, obejrzane 27.12); w paczce były tylko samochody i motocross
+  ['5d2a0ffe-6bd5-49fa-8adf-b29d8973690b', ['taekwondo-1']],  // Fujairah Open 2027 (PULSE) – turniej taekwondo w hali (kontrola 27.12)
   ['d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', ['lm_p_hatta-2']],  // New Year's Eve Fireworks at the Hatta Sign (sylwestry 26.12, obejrzane)
   ['37361863-94f6-44f3-a0ba-2b6509cb731b', ['nye-52']],  // New Year's Eve Beach Gala at Sandy Beach Hotel (sylwestry 26.12, obejrzane)
   ['37dd6d0d-8efa-4509-ab3e-50c3417f47d0', ['nye-50']],  // New Year's Eve at The Els Club (sylwestry 26.12, obejrzane)
