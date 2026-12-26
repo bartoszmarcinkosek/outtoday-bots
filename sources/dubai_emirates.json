@@ -2573,7 +2573,8 @@
    ],
    "trusted": true,
    "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
-   "default_venue": "Tashkeel"
+   "default_venue": "Tashkeel",
+   "hint": "Workshop pages give a Schedule block such as 'Time: 3:00 - 6:00 pm' and 'Location: Tashkeel Nad Al Sheba' (or Alserkal Avenue). Return that time as start_time and end_time and that location as the venue."
   },
   {
    "id": "fujairah_equestrian_champs",
@@ -2628,7 +2629,8 @@
    ],
    "trusted": true,
    "note": "17.12.2026 (kontrola czwartkowa): kalendarz z datami (25.12, 26.12, 31.12; diag_pagetext 200)",
-   "default_venue": "DRIFT Beach Dubai"
+   "default_venue": "DRIFT Beach Dubai",
+   "hint": "A line such as 'From 1 PM' is the start_time. In the description say what the event is (e.g. Saturday brunch with DJ sets, sunset aperitif), from the page text; never write when it starts ('starting in the early afternoon'). A daytime brunch is food, not nightlife."
   },
   {
    "id": "wo_riva_beach_club_dubai",
