@@ -483,4 +483,5 @@ export const PHOTO_OFF = new Set<string>([
   'c17ef0c5-2b39-44a0-a869-52b5b3adccda', // 50 Shades of Blue – AI 2026-12-25: Event starts at 13:00 in the afternoon, but the photo is a clearly night-time party scene. (było dj-1)
   'c22f3c96-d558-44d5-8b08-a14466d5f16c', // Rang Barse Holi 2027 - Dubai's Festival of Colours – AI 2026-12-26: Night concert scene doesn't fit a daytime Holi colour festival at Dubai Creek Park. (było festivals-3)
   '8727f6ed-21a6-4eec-9a02-f64e428a6604', // Christmas Polo Cup 2026 Final Day – AI 2026-12-26: Card is a polo event in daytime at a polo club; photo shows tennis at night. (było sport-3)
+  'd6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', // New Year's Eve Fireworks at the Hatta Sign – AI 2026-12-26: Daytime photo for a midnight fireworks event; the card needs a night picture. (było lm_p_hatta-2)
 ]);
