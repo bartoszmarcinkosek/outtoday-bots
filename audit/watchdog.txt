@@ -97,3 +97,6 @@ WD|SUMMARY|w porządku 25|uruchomione teraz 0|z błędem 0
 WD|SUMMARY|w porządku 25|uruchomione teraz 0|z błędem 0
 # 2026-12-26 07:26 Dubaj
 WD|SUMMARY|w porządku 25|uruchomione teraz 0|z błędem 0
+# 2026-12-26 16:03 Dubaj
+WD|START|inbox-digest.yml|ostatni start 33 h temu|uruchomiony
+WD|SUMMARY|w porządku 24|uruchomione teraz 1|z błędem 0
