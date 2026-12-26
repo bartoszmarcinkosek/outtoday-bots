@@ -3240,6 +3240,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['b773be6c-9f27-46d1-b821-7fe003267156', ['parks-62']],  // Al Aini Park (Al Ain) – piknik na trawie pod palmami, z daleka
   ['6b58efc1-76b3-4ff4-bca6-12c851feb380', ['parks-63']],  // Al Aamerah North Public Park (Al Ain) – ścieżka wśród palm (inne miasto niż Al Khazan)
   ['c9479a1c-02f8-40da-894e-51aa74fd7e81', ['parks-50']],  // Khuzam Family Park (RAK) – alejka i trawniki, bez ludzi z bliska (inne miasto niż Mankhool)
+  ['f1513d21-3602-4619-bff4-df231b67d5ad', ['parks-50']],  // Saadiyat Cooled Walkway (Bartosz 26.12) – zacieniona alejka wśród drzew, nie plaża Saadiyat
   ['dcd2db5b-3045-4344-80d3-7ebd87e076a4', ['softplay-92']],  // Kidz Factory Galleria – basen z piłkami, bez dzieci (inne niż Al Jimi i Al Hamra)
 ]);
 
