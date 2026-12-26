@@ -1184,3 +1184,4 @@ city_game-40 | GPT 26.12: dłonie z telefonem i notesem na promenadzie z palmami
 soap_craft-40 | GPT 26.12: dłonie wlewają mydło do drewnianej formy, suszone kwiaty
 persian_table-40 | GPT 26.12: perskie dania: ryż z berberysem, kebab, gulasz ziołowy, chleb
 vr_play-40 | GPT 26.12: dwie osoby w goglach VR w ciemnym salonie gier
+play_court-40 | GPT 26.12: pusty plac zabaw pod białymi żaglami: drewniana wieża ze zjeżdżalnią, huśtawki, wieczorne światło

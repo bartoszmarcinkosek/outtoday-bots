@@ -1,0 +1,74 @@
+{
+ "note": "26.12: karty Tiqets i Fever po obejrzeniu zdjęć; 3 zwykłe menu/bufety (reguła z 23.12) i rejs bez godziny – odrzucone",
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "598c8113-2908-487f-8da7-2cf31ee7a892",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8f7da1fc-ad9d-44ef-aa5b-b256a3d9c568",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "964b7c70-8ab4-40d7-9628-f611d67b9ca8",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2dbcc919-6a66-4170-b5e4-bbf49f24e0b6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b307b09a-e2d0-4ced-a2cf-3184a04c00d9",
+   "set": {
+    "lat": 25.11283,
+    "lng": 55.143883
+   }
+  },
+  {
+   "table": "events",
+   "id": "795c6b1c-f11a-4cc3-83ee-a81d0f871231",
+   "set": {
+    "lat": 25.07619,
+    "lng": 55.13878
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "e7401ae4-dedf-44b5-8ec1-2404c630c4d3",
+  "e30615ad-5730-433b-9bd9-0418893d9141",
+  "f6d0fb38-737f-4d3d-a2ae-ff3ed6da1344",
+  "795c6b1c-f11a-4cc3-83ee-a81d0f871231",
+  "56b89bb9-1a81-465a-83cf-8d77cf498705",
+  "5ff1c22f-b701-4e84-83b4-7fc844a9b3b3",
+  "b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5",
+  "fa767b21-e9f7-45f4-9564-4d14c056f4d8"
+ ],
+ "approve_deal_ids": [
+  "ac27dfdf-fa17-4936-ad98-78363c6bbd3e",
+  "b307b09a-e2d0-4ced-a2cf-3184a04c00d9"
+ ],
+ "approve_place_ids": [
+  "1ebed2a4-63f7-420d-b131-e7021e773949",
+  "25459daf-a56f-45cd-872b-191ea2433135",
+  "3e961148-e154-434e-bbe2-df1b11b02e0b",
+  "e199f28f-f6e5-4b0f-8dcc-9b92989c5bea",
+  "cb33f95d-2fb8-4c07-aaa2-b49794cd7c24",
+  "b68c4946-b30e-45c7-8e33-a80bfa31b3fd",
+  "7738ef59-8857-4125-a863-fe0017eed339",
+  "12575051-fbd0-405e-bb08-e3df255a3f67",
+  "748de401-0d81-4810-b5eb-3d3d15bf8a67"
+ ]
+}

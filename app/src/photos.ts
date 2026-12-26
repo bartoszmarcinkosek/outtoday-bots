@@ -3205,10 +3205,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['f6d0fb38-737f-4d3d-a2ae-ff3ed6da1344', ['play_court-40']],  // Play Area Souq Al Mina – 26.12, obejrzane
   ['b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5', ['nye-4']],  // NYE Yellow Boats – fajerwerki nad zatoką – 26.12, obejrzane
   ['795c6b1c-f11a-4cc3-83ee-a81d0f871231', ['nye-51']],  // NYE Lotus Royale – fajerwerki nad morzem, goście – 26.12, obejrzane
-  ['598c8113-2908-487f-8da7-2cf31ee7a892', ['brunch-60']],  // Gastronomy – 26.12, obejrzane
   ['ac27dfdf-fa17-4936-ad98-78363c6bbd3e', ['food-51']],  // BrewDog – 26.12, obejrzane
-  ['8f7da1fc-ad9d-44ef-aa5b-b256a3d9c568', ['dinner-11']],  // AURA lunch – 26.12, obejrzane
-  ['964b7c70-8ab4-40d7-9628-f611d67b9ca8', ['persian_table-40']],  // Ariana's – 26.12, obejrzane
   ['b307b09a-e2d0-4ced-a2cf-3184a04c00d9', ['dinner-50']],  // RIVA – stolik przy plaży – 26.12, obejrzane
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
