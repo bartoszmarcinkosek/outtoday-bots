@@ -3188,6 +3188,28 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['bb31fc36-0f72-48c2-b5a2-18a39acff371', ['lm_burj_khalifa-34']],  // Burj Khalifa Level 148 – 25.12, obejrzane
   ['bc83ceb5-6ba5-40b0-9771-f992a1fb0f0b', ['yas_dhow-40']],  // Yas Marina Dhow Cruise – 25.12, obejrzane
   ['bca6116d-e151-4cc7-a4fa-d0343061c3b3', ['lm_burj_khalifa-35']],  // Burj Khalifa The Lounge – 25.12, obejrzane
+  ['1ebed2a4-63f7-420d-b131-e7021e773949', ['paraglide-40']],  // Tandem Paragliding in Sharjah – 26.12, obejrzane
+  ['25459daf-a56f-45cd-872b-191ea2433135', ['sea_scooter-40']],  // Underwater Sea Scooter – 26.12, obejrzane
+  ['3e961148-e154-434e-bbe2-df1b11b02e0b', ['pool_dive-40']],  // Indoor Scuba Try-Out – 26.12, obejrzane
+  ['e199f28f-f6e5-4b0f-8dcc-9b92989c5bea', ['vr_play-40']],  // Play DXB – 26.12, obejrzane
+  ['cb33f95d-2fb8-4c07-aaa2-b49794cd7c24', ['crazy_golf-40']],  // Crazy Golf and Craft Beer – 26.12, obejrzane
+  ['b68c4946-b30e-45c7-8e33-a80bfa31b3fd', ['track_car-40']],  // Caterham Seven Yas – 26.12, obejrzane
+  ['7738ef59-8857-4125-a863-fe0017eed339', ['puzzle_room-40']],  // CUBE Challenges – 26.12, obejrzane
+  ['12575051-fbd0-405e-bb08-e3df255a3f67', ['city_game-40']],  // Murder Mystery JBR – 26.12, obejrzane
+  ['748de401-0d81-4810-b5eb-3d3d15bf8a67', ['soap_craft-40']],  // Soap workshop Black Bunny – 26.12, obejrzane
+  ['e7401ae4-dedf-44b5-8ec1-2404c630c4d3', ['candlelight-4']],  // Candlelight MJ 2.01 – 26.12, obejrzane
+  ['fa767b21-e9f7-45f4-9564-4d14c056f4d8', ['candlelight-1']],  // Candlelight Sheeran Coldplay 23.01 – 26.12, obejrzane
+  ['56b89bb9-1a81-465a-83cf-8d77cf498705', ['candlelight-2']],  // Candlelight MJ 21.02 – 26.12, obejrzane
+  ['5ff1c22f-b701-4e84-83b4-7fc844a9b3b3', ['candlelight-5']],  // Candlelight Zimmer 21.02 – 26.12, obejrzane
+  ['e30615ad-5730-433b-9bd9-0418893d9141', ['theatre-3']],  // NYE Crazy Horse – 26.12, obejrzane
+  ['f6d0fb38-737f-4d3d-a2ae-ff3ed6da1344', ['play_court-40']],  // Play Area Souq Al Mina – 26.12, obejrzane
+  ['b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5', ['nye-4']],  // NYE Yellow Boats – fajerwerki nad zatoką – 26.12, obejrzane
+  ['795c6b1c-f11a-4cc3-83ee-a81d0f871231', ['nye-51']],  // NYE Lotus Royale – fajerwerki nad morzem, goście – 26.12, obejrzane
+  ['598c8113-2908-487f-8da7-2cf31ee7a892', ['brunch-60']],  // Gastronomy – 26.12, obejrzane
+  ['ac27dfdf-fa17-4936-ad98-78363c6bbd3e', ['food-51']],  // BrewDog – 26.12, obejrzane
+  ['8f7da1fc-ad9d-44ef-aa5b-b256a3d9c568', ['dinner-11']],  // AURA lunch – 26.12, obejrzane
+  ['964b7c70-8ab4-40d7-9628-f611d67b9ca8', ['persian_table-40']],  // Ariana's – 26.12, obejrzane
+  ['b307b09a-e2d0-4ced-a2cf-3184a04c00d9', ['dinner-50']],  // RIVA – stolik przy plaży – 26.12, obejrzane
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu

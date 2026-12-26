@@ -9,3 +9,5 @@ for t, n in (("events", "title"), ("deals", "title"), ("places", "name")):
         if "iqets" in (r.get("source_name") or "") or "Fever" in (r.get("source_name") or ""):
             print("PN|" + "|".join(str(x) for x in (t, r["id"], r["status"], r[n], r.get("venue") or r.get("area"), r.get("lat"), r.get("gaps"))))
 for r in db.get("deals", {"select": "id,status,title,venue,price_text,created_at,official_url", "venue": "ilike.*giardino*"}): print("GI|" + "|".join(str(v) for v in r.values()))
+for x in ("*ariana*", "*gastronomy*", "*brewdog*"):
+    for r in db.get("deals", {"select": "id,status,title,venue,price_text,created_at,updated_at,valid_until,official_url", "venue": f"ilike.{x}"}): print("GI|" + "|".join(str(v) for v in r.values()))
