@@ -1,12 +1,17 @@
-"""Podgląd sylwestrów po ponownym odczycie (tylko odczyt)."""
-import json, os, sys
+"""Podpisy postów sylwestrowych (Graph API, tylko odczyt)."""
+import os, re, sys, time, requests
 sys.path.insert(0, os.path.dirname(__file__))
+from instagram import G, ig_user_id  # noqa: E402
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-F = "id,title,venue,city,status,start_date,start_time,price_text,official_url,description,lat,lng,created_at"
-for r in db.get("events", {"select": "*", "created_at": "gte.2026-12-26T09:30:00Z", "source_name": "like.*Instagram*"}): r.pop("evidence", None); print("NEW|" + json.dumps(r, ensure_ascii=False))
-KW = "manhal hutong raffles khaimah*hotel sandy els*club irie hatta barbossa bushra hunter bentley marcella siddharta coral*beach coya attiko reilly doubletree mika paramount byblos mya yalumba umbrella".split()
-for k in KW:
-    for r in db.get("events", {"select": F, "venue": f"ilike.*{k}*", "and": "(start_date.gte.2026-12-31,start_date.lte.2027-01-01)"}): r["description"] = (r["description"] or "")[:90]; print("OLD|" + k + "|" + json.dumps(r, ensure_ascii=False))
-for r in db.get("events", {"select": F, "title": "ilike.*Elite Byblos*"}) + db.get("events", {"select": F, "title": "ilike.*Hatta Sign*"}) + db.get("events", {"select": F, "title": "ilike.*Masquerade*"}): print("OLD|t|" + json.dumps(r, ensure_ascii=False))
-print("SYL-KONIEC")
+for r in db.get("events", {"select": "id,title,venue,city,status", "start_date": "eq.2026-12-31", "status": "in.(approved,pending)", "limit": "1000"}):
+    if re.search(r"els club|hutong|mya|yalumba|malibu|marcella|yas bay|ras al khaimah hotel", f"{r['title']} {r['venue']}", re.I) or not r["venue"]: print("CAP|DB|", r)
+tok = os.environ["IG_ACCESS_TOKEN"]; ig = ig_user_id(tok)
+for h in "rafflesdubai centroalmanhal sandybeachresort bentleykitchen coyadubai visit.hatta marcella.abudhabi rasalkhaimahhotel elitebybloshotel the_els_club_dubai hutongdubai mya.dubai yalumbadubai paramountmidtownhotel pjoreillysabudhabi clawbbqrak yasbayuae".split():
+    r = requests.get(f"{G}/{ig}", params={"fields": f"business_discovery.username({h}){{media.limit(25){{caption,timestamp,permalink}}}}", "access_token": tok}, timeout=40).json()
+    if "error" in r: print("CAP|", h, r["error"].get("message")); continue
+    for m in (r["business_discovery"].get("media") or {}).get("data", []):
+        c = (m.get("caption") or "").replace("\n", " / ")
+        if re.search(r"new year|nye|31 ?(st)? dec|dec(ember)? 31|jubilee", c, re.I): print(f"CAP|{h}|{m['timestamp'][:10]}|{m['permalink']}|{c[:900]}")
+    time.sleep(1)
+print("CAP-KONIEC")
