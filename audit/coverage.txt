@@ -1,5 +1,24 @@
 # Pokrycie bazy vs listy wzorcowe (bot/coverage.py) – najnowszy przebieg na górze
 
+## 2026-12-27
+places | Abu Dhabi | wzorzec 10 | mamy 8 | 80%
+places | Ajman | wzorzec 23 | mamy 22 | 96%
+places | Al Ain | wzorzec 7 | mamy 7 | 100%
+places | Dubai | wzorzec 65 | mamy 64 | 98%
+places | Ras Al Khaimah | wzorzec 18 | mamy 16 | 89%
+places | Sharjah | wzorzec 91 | mamy 83 | 91%
+events (events.q-tickets.com) | https://events.q-tickets.com/uae/events | wzorzec 8 | mamy 5 | 62%
+events (feverup.com) | https://feverup.com/en/dubai | wzorzec 63 | mamy 26 | 41%
+events (feverup.com) | https://feverup.com/en/abu-dhabi | wzorzec 52 | mamy 25 | 48%
+events (rak.platinumlist.net) | https://rak.platinumlist.net/ | wzorzec 0 | mamy 0 | 0%
+events (ajman.platinumlist.net) | https://ajman.platinumlist.net/ | wzorzec 0 | mamy 0 | 0%
+events (al-ain.platinumlist.net) | https://al-ain.platinumlist.net/ | wzorzec 0 | mamy 0 | 0%
+events (fujairah.platinumlist.net) | https://fujairah.platinumlist.net/ | wzorzec 0 | mamy 0 | 0%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--dubai/events/ | wzorzec 0 | mamy 0 | 0%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--abu-dhabi/events/ | wzorzec 0 | mamy 0 | 0%
+events (www.eventbrite.com) | https://www.eventbrite.com/d/united-arab-emirates--sharjah/events/ | wzorzec 0 | mamy 0 | 0%
+events (mapa strony www.dubaiopera.com) | https://www.dubaiopera.com/sitemap/events | wzorzec 49 | mamy 13 | 27%
+
 ## 2026-12-23
 places | Abu Dhabi | wzorzec 24 | mamy 21 | 88%
 places | Ajman | wzorzec 23 | mamy 22 | 96%
