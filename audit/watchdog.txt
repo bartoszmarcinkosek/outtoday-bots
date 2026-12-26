@@ -100,3 +100,6 @@ WD|SUMMARY|w porządku 25|uruchomione teraz 0|z błędem 0
 # 2026-12-26 16:03 Dubaj
 WD|START|inbox-digest.yml|ostatni start 33 h temu|uruchomiony
 WD|SUMMARY|w porządku 24|uruchomione teraz 1|z błędem 0
+# 2026-12-27 01:13 Dubaj
+WD|START|geo-pages.yml|ostatni start 192 h temu|uruchomiony
+WD|SUMMARY|w porządku 24|uruchomione teraz 1|z błędem 0
