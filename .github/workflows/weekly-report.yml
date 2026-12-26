@@ -34,6 +34,7 @@ jobs:
           MAIL_USER: ${{ secrets.MAIL_USER }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
+          TIQETS_API_TOKEN: ${{ secrets.TIQETS_API_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           SEND: ${{ inputs.send || '1' }}
         run: python bot/weekly_report.py

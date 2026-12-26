@@ -1,0 +1,493 @@
+{
+ "note": "26.12: oferty Tiqets i brakujące wydarzenia Fever (zgoda Bartosza 08:10)",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "edfc80ac-3063-4978-b09f-6d968407548e",
+   "expect": "The Island of Legends",
+   "set": {
+    "url": "https://www.tiqets.com/en/sharjah-attractions-c60007/tickets-for-island-of-legends-day-pass-p1104845/",
+    "price_text": "From AED 58 (2 rides), AED 105 (10 rides)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "440018e3-39f3-4a10-833b-b163332cd093",
+   "expect": "Pixoul Gaming",
+   "set": {
+    "url": "https://www.tiqets.com/en/abu-dhabi-attractions-c60013/tickets-for-abu-dhabi-pixoul-gaming-hub-p1055699/",
+    "price_text": "From AED 152 (4 VR games), AED 226 (6), AED 268 (10)",
+    "lat": 24.401028,
+    "lng": 54.500635
+   }
+  },
+  {
+   "table": "places",
+   "id": "b3ce979c-72b5-44da-8ed3-6a7b58dd2219",
+   "expect": "Terra – The Sustainability Pavilion",
+   "set": {
+    "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-expo-city-dubai-terra-entry-p1123072/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a3765a05-2911-4910-afe2-24c210dca260",
+   "expect": "RIVA Beach Club",
+   "set": {
+    "url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-riva-beach-club-pool-beach-day-pass-p1113039/",
+    "price_text": "From AED 125 (Mon–Fri), AED 175 (Sat–Sun); child AED 65 / 90",
+    "lat": 25.11283,
+    "lng": 55.143883
+   }
+  },
+  {
+   "table": "places",
+   "id": "bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf",
+   "expect": "ActionFlight – Amazing Air Adventures",
+   "set": {
+    "url": "https://www.tiqets.com/en/ras-al-khaimah-attractions-c60003/tickets-for-ras-al-khaimah-60-minute-guided-hot-air-balloon-flight-transfers-p1110093/",
+    "price_text": "AED 1,099 (balloon), AED 4,499 (20-minute aerobatic flight, age 12+)"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "c764cb19-a9e2-478b-a37c-87bc92e3f09c",
+   "expect": "Day pass: Saadiyat Beach Club",
+   "set": {
+    "official_url": "https://www.tiqets.com/en/abu-dhabi-attractions-c60013/tickets-for-saadiyat-beach-club-day-pass-p1075980/",
+    "price_text": "Ladies: Mon, Wed, Thu AED 235, Tue AED 199, Fri AED 160, Sat–Sun AED 325; gents: Mon–Thu AED 295, Fri–Sun AED 375"
+   }
+  },
+  {
+   "table": "places",
+   "id": "59c499bd-7f4f-4db9-9cd7-eeb9fa5ab562",
+   "expect": "eFoil Surfing Lesson in Dubai",
+   "set": {
+    "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-guided-e-foil-experience-p1099032/",
+    "price_text": "From AED 788",
+    "area": "Palm Jumeirah",
+    "lat": 25.138113,
+    "lng": 55.132127,
+    "description": "Learn to ride an electric hydrofoil board above the calm water at Palm Jumeirah. An instructor helps you get started, so beginners are welcome. The board, life jacket, helmet and water are included.",
+    "hours_text": "About 40 minutes"
+   }
+  },
+  {
+   "table": "places",
+   "id": "b7544932-4d70-4398-a1f1-62a1bfef54e5",
+   "expect": "Quiz Room Dubai",
+   "set": {
+    "price_text": "From AED 120 (7+ players), AED 140 (3–6 players)"
+   }
+  }
+ ],
+ "places": [
+  {
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Tandem Paragliding in Sharjah",
+   "category": "active",
+   "area": "Al Ruwaida",
+   "city": "Sharjah",
+   "lat": 25.068803,
+   "lng": 55.812373,
+   "hours_text": "Daily slots from 4 PM to 6 PM; 20 minutes",
+   "price_text": "From AED 712.50 (age 14–65)",
+   "description": "Fly over the Sharjah desert strapped to an experienced pilot, so no training is needed. The flight lasts about 20 minutes, with equipment, water, coffee and cookies included. Photos, video and transport cost extra.",
+   "official_url": "https://www.tiqets.com/en/sharjah-attractions-c60007/tickets-for-sharjah-guided-tandem-paragliding-experience-p1106926/"
+  },
+  {
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Underwater Sea Scooter Ride at Palm Jumeirah",
+   "category": "active",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "lat": 25.138113,
+   "lng": 55.132127,
+   "hours_text": "Daily; 30 minutes",
+   "price_text": "From AED 368 (age 10–60)",
+   "description": "Hold on to an iAqua electric scooter and let it pull you through the water at Palm Jumeirah. The 30-minute session starts with safety instructions. Goggles and water are included; hotel pickup is not.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-iaqua-sea-scooter-experience-p1098908/"
+  },
+  {
+   "kid_friendly": false,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Indoor Scuba Try-Out in a Dive Tank",
+   "category": "active",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "lat": 25.134192,
+   "lng": 55.226714,
+   "hours_text": "Daily, 10 AM and 2 PM",
+   "price_text": "From AED 210 (age 10–55)",
+   "description": "Try scuba diving in a 4-metre indoor tank before you go near the sea. You get a private instructor, all equipment, 30 to 45 minutes underwater, photos and videos, and a certificate. Bring swimwear and a towel.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-duba-indoor-divetank-experience-p1102461/"
+  },
+  {
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Play DXB",
+   "category": "attractions",
+   "area": "Dubai Mall, Downtown Dubai",
+   "city": "Dubai",
+   "lat": 25.195847,
+   "lng": 55.280735,
+   "hours_text": "Mon–Thu 10 AM–10 PM; Fri–Sun 10 AM–12 AM",
+   "price_text": "From AED 213 (includes AED 275 of play credit)",
+   "description": "A virtual reality and gaming park on the second floor of Dubai Mall, with VR rides, multiplayer games and arcade machines. The ticket covers entry and a card with credit to spend on the games you choose.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-play-dxb-p975755/"
+  },
+  {
+   "kid_friendly": false,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Crazy Golf and Craft Beer on Bluewaters",
+   "category": "active",
+   "area": "Bluewaters Island",
+   "city": "Dubai",
+   "lat": 25.079302,
+   "lng": 55.124209,
+   "hours_text": "Daily, start times from 3 PM to 11 PM; about 2 hours 45 minutes",
+   "price_text": "From AED 299 (age 21+)",
+   "description": "One pass for two places next to Ain Dubai: a beer tasting at BrewDog, then a round of crazy golf at Swingers with two cocktails and a food platter.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-brewdog-bluewaters-swingers-crazy-golf-dubai-adventure-pass-p1122403/"
+  },
+  {
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Tiqets",
+   "name": "Drive a Caterham Seven at Yas Marina Circuit",
+   "category": "active",
+   "area": "Yas Island",
+   "city": "Abu Dhabi",
+   "lat": 24.469941,
+   "lng": 54.605507,
+   "hours_text": "Selected dates; about 30 minutes",
+   "price_text": "From AED 380 (driver, age 19+), AED 395 (passenger, age 14+)",
+   "description": "Take a light open sports car around the Formula 1 track with an instructor beside you, or sit back while a professional drives three fast laps. Safety equipment and insurance are included. A video costs extra.",
+   "official_url": "https://www.tiqets.com/en/abu-dhabi-attractions-c60013/tickets-for-yas-marina-circuit-caterham-seven-driving-experience-p1099976/"
+  },
+  {
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Fever",
+   "name": "CUBE Challenges Abu Dhabi",
+   "category": "attractions",
+   "area": "Reem Mall, Al Reem Island",
+   "city": "Abu Dhabi",
+   "lat": 24.487796,
+   "lng": 54.39967,
+   "hours_text": "Sun–Thu 10:30 AM–10 PM; Fri–Sat 10:30 AM–12 AM",
+   "price_text": "From AED 90 (age 8–11), AED 110 (age 12+)",
+   "description": "Team up for 60 minutes of puzzles and physical games in 32 challenge rooms at Reem Mall. You need at least two players, and under-12s play with an adult. Wear sports shoes.",
+   "official_url": "https://feverup.com/m/257959"
+  },
+  {
+   "kid_friendly": false,
+   "is_indoor": false,
+   "source_name": "Tour seller list (bot): Fever",
+   "name": "Murder Mystery Walk at JBR",
+   "category": "attractions",
+   "area": "The Beach, JBR",
+   "city": "Dubai",
+   "lat": 25.07811,
+   "lng": 55.134993,
+   "hours_text": "Any time; 60 to 90 minutes",
+   "price_text": "AED 35 per phone",
+   "description": "Play detective on your phone: walk around JBR, question suspects and solve puzzles to find out who killed a travel blogger. It starts at Roxy Cinemas and runs at your own pace. For ages 14 and up, or younger with an adult.",
+   "official_url": "https://feverup.com/m/487795"
+  },
+  {
+   "kid_friendly": true,
+   "is_indoor": true,
+   "source_name": "Tour seller list (bot): Fever",
+   "name": "Make Your Own Soap, Candle or Lip Balm",
+   "category": "attractions",
+   "area": "Al Quoz",
+   "city": "Dubai",
+   "lat": 25.164007,
+   "lng": 55.23888,
+   "hours_text": "Daily 11 AM–9 PM; about 30 minutes",
+   "price_text": "From AED 89 (one craft)",
+   "description": "A short workshop at Black Bunny where you make a lipstick, lip balm, soap, body scrub or candle from natural ingredients and take it home. No experience needed, and it suits children from age 3.",
+   "official_url": "https://feverup.com/m/859560"
+  }
+ ],
+ "deals": [
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "kid_friendly": false,
+   "source_name": "Tiqets",
+   "title": "Lunch in the Sky at AURA",
+   "venue": "AURA Skypool",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "start_time": "12:00",
+   "end_time": "16:15",
+   "price_text": "AED 155 per person (age 15+)",
+   "deal_type": "lunch",
+   "details": "A three-course Pan-Asian lunch on the 50th floor of The Palm Tower, with arrivals at 12 PM or 2:15 PM. Drinks and pool access are not included.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-aura-skypool-lunch-in-the-sky-p1107926/"
+  },
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "Gastronomy Dinner Buffet",
+   "venue": "Gastronomy, Atlantis The Royal",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "start_time": "18:00",
+   "end_time": "22:00",
+   "price_text": "AED 375 adult; AED 188 child 4–11; free under 4",
+   "deal_type": "dinner",
+   "details": "An international dinner buffet with seafood, meat and desserts. Water and valet parking are included; other drinks cost extra.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-gastronomy-dinner-buffet-at-atlantis-the-royal-p1091705/"
+  },
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "kid_friendly": false,
+   "source_name": "Tiqets",
+   "title": "Persian Set Menu at Ariana's",
+   "venue": "Ariana's Persian Kitchen, Atlantis The Royal",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "start_time": "12:00",
+   "price_text": "AED 270 per person (age 12+)",
+   "deal_type": "lunch",
+   "details": "A three-course lunch of family-style Persian dishes by chef and author Ariana Bundy. The last booking is at 2:30 PM. Drinks cost extra.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-ariana-s-persian-kitchen-atlantis-the-palm-3-course-set-menu-p1102419/",
+   "end_time": "15:00"
+  },
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "Breakfast Buffet at Giardino",
+   "venue": "Giardino, Palazzo Versace Dubai",
+   "area": "Jaddaf Waterfront",
+   "city": "Dubai",
+   "start_time": "06:30",
+   "end_time": "10:30",
+   "price_text": "AED 190 adult; AED 95 child 6–11; with pool access AED 290 / AED 225",
+   "deal_type": "breakfast",
+   "details": "A breakfast buffet with live cooking stations at Palazzo Versace. You can add pool access for the day.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-buffet-breakfast-in-palazzo-versace-p1081741/"
+  },
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "Weekday Meal with Unlimited Drinks at RIVA",
+   "venue": "RIVA Beach Club",
+   "area": "Palm Jumeirah",
+   "city": "Dubai",
+   "start_time": "16:00",
+   "end_time": "22:00",
+   "price_text": "AED 250 soft drinks; AED 375 house drinks (21+); AED 125 child up to 12",
+   "deal_type": "dinner",
+   "details": "A three-course meal by the beach with unlimited drinks for three hours, Monday to Friday. You can start at any time from 4 PM to 9:55 PM.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-riva-beach-club-dubai-3-course-meal-unlimited-drinks-p1117577/"
+  },
+  {
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "kid_friendly": false,
+   "source_name": "Tiqets",
+   "title": "Beer Tasting and Two-Course Meal at BrewDog",
+   "venue": "BrewDog Bluewaters",
+   "area": "Bluewaters Island",
+   "city": "Dubai",
+   "start_time": "12:00",
+   "end_time": "00:00",
+   "price_text": "AED 199 per person (21+)",
+   "deal_type": "dinner",
+   "details": "A flight of craft beers and a two-course meal at the two-floor bar opposite Ain Dubai.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-brewdog-bluewaters-dubai-craft-beer-flight-2-course-dinner-p1124697/"
+  }
+ ],
+ "events": [
+  {
+   "is_free": false,
+   "kid_friendly": false,
+   "source_name": "Fever (official tickets)",
+   "title": "Candlelight: Tribute to Michael Jackson",
+   "category": "music",
+   "start_date": "2027-01-02",
+   "start_time": "21:00",
+   "venue": "Al Majlis, Madinat Jumeirah Mina A'Salam",
+   "city": "Dubai",
+   "price_text": "From AED 150",
+   "description": "A string quartet plays Michael Jackson hits by candlelight at Madinat Jumeirah. The concert lasts about an hour. Ages 8 and up.",
+   "official_url": "https://feverup.com/m/821678"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": false,
+   "source_name": "Fever (official tickets)",
+   "title": "Candlelight: Ed Sheeran & Coldplay (23 January)",
+   "category": "music",
+   "start_date": "2027-01-23",
+   "start_time": "21:00",
+   "venue": "Emirates Palace Mandarin Oriental",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 260",
+   "description": "Songs by Ed Sheeran and Coldplay played by a string quartet in a candlelit hall at Emirates Palace. The concert lasts about an hour. Ages 8 and up.",
+   "official_url": "https://feverup.com/m/418215"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": false,
+   "source_name": "Fever (official tickets)",
+   "title": "Candlelight: Tribute to Michael Jackson (21 February)",
+   "category": "music",
+   "start_date": "2027-02-21",
+   "start_time": "19:00",
+   "venue": "Waldorf Astoria Dubai International Financial Centre",
+   "city": "Dubai",
+   "price_text": "From AED 150; with dinner from AED 475",
+   "description": "Michael Jackson's songs played by a string ensemble by candlelight in the New York Ballroom in DIFC. The concert lasts 65 minutes, and you can add dinner. Ages 8 and up.",
+   "official_url": "https://feverup.com/m/880668"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": false,
+   "source_name": "Fever (official tickets)",
+   "title": "Candlelight: The Best of Hans Zimmer (21 February)",
+   "category": "music",
+   "start_date": "2027-02-21",
+   "start_time": "21:00",
+   "venue": "Waldorf Astoria Dubai International Financial Centre",
+   "city": "Dubai",
+   "price_text": "From AED 150; with dinner from AED 475",
+   "description": "Film music by Hans Zimmer played by candlelight in the New York Ballroom in DIFC. The concert lasts 65 minutes, and you can add dinner. Ages 8 and up.",
+   "official_url": "https://feverup.com/m/880669"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": false,
+   "source_name": "Fever (official tickets)",
+   "title": "New Year's Eve at Crazy Horse Paris",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "start_time": "21:00",
+   "venue": "Jumeirah Zabeel Saray",
+   "city": "Dubai",
+   "price_text": "From AED 1,500",
+   "description": "A New Year's Eve cabaret show with dinner, a midnight countdown and a DJ after-party on Palm Jumeirah. One bottle of champagne for every two guests is included. The dress code is chic and elegant.",
+   "official_url": "https://feverup.com/m/810084"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": true,
+   "source_name": "Fever (official tickets)",
+   "title": "Children's Play Area at Souq Al Mina",
+   "category": "family",
+   "start_date": "2026-12-26",
+   "end_date": "2027-02-14",
+   "start_time": "17:00",
+   "end_time": "00:00",
+   "days_of_week": [
+    4,
+    5,
+    6
+   ],
+   "venue": "Souq Al Mina",
+   "city": "Abu Dhabi",
+   "price_text": "From AED 10 per child; adults free",
+   "description": "A shaded playground at the Public Art Abu Dhabi Biennial, with a toddler zone, climbing and slides, sensory walls and swings. Open Friday to Sunday in 20-minute slots, for children up to 13 with an adult.",
+   "official_url": "https://feverup.com/m/860066"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "New Year's Eve Yellow Boats Fireworks Cruise",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "start_time": "22:15",
+   "venue": "The Yellow Boats, Dubai Marina Walk",
+   "city": "Dubai",
+   "price_text": "AED 699",
+   "description": "See in the New Year from a speedboat. The tour passes Ain Dubai, Palm Jumeirah and Atlantis, then stops at sea to watch the fireworks at Burj Al Arab and, in the distance, Burj Khalifa. Water and a guide are included.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-the-yellow-boats-new-years-eve-cruise-p1123554/"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "New Year's Eve Dhow Dinner Cruise on Dubai Canal",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "Dubai Canal dhow cruise, Al Jaddaf",
+   "city": "Dubai",
+   "price_text": "AED 1,800 adult; AED 1,500 child 4–11; with house drinks AED 2,200",
+   "description": "A 2.5-hour cruise on a glass-enclosed dhow with an international buffet, soft drinks, live saxophone and a tanoura show, timed for the midnight fireworks at Burj Khalifa.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-canal-new-years-eve-dhow-cruise-buffet-dinner-p1123623/"
+  },
+  {
+   "is_free": false,
+   "kid_friendly": true,
+   "source_name": "Tiqets",
+   "title": "New Year's Eve on the Lotus Royale Megayacht",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "start_time": "21:30",
+   "venue": "Lotus Royale, Dubai Marina",
+   "city": "Dubai",
+   "price_text": "From AED 1,490 adult; AED 1,341 child up to 10",
+   "description": "A New Year's Eve cruise from Dubai Marina with a buffet dinner, unlimited soft drinks and live entertainment, sailing past JBR and Palm Jumeirah before the midnight fireworks.",
+   "official_url": "https://www.tiqets.com/en/dubai-attractions-c60005/tickets-for-dubai-marina-lotus-megayacht-new-years-eve-cruise-dinner-soft-drinks-p1123422/"
+  }
+ ]
+}

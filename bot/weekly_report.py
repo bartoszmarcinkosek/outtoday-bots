@@ -76,6 +76,53 @@ def gh_runs():
     return {"wszystkie": run(f"gh api '{base}' --jq .total_count"), "nieudane": run(f"gh api '{base}&status=failure' --jq .total_count")}
 
 
+def tiqets_sales():
+    """Sprzedaż z linków Tiqets z ostatnich 7 dni (26.12.2026, zgoda Bartosza). KWOTY TYLKO DO E-MAILA:
+    repo, notes/ i logi są publiczne, więc wyniku nie wolno drukować, zapisywać ani podawać modelowi."""
+    import html
+    import requests
+    key = (os.environ.get("TIQETS_API_TOKEN") or "").strip()
+    if not key:
+        return "<h3>Sprzedaż z linków partnerskich</h3><p>Tiqets: brak klucza, nie sprawdzono.</p>"
+    try:
+        rows, page, total = [], 1, None
+        while total is None or (len(rows) < total and page < 20):
+            r = requests.get("https://api.tiqets.com/v2/reports/orders", timeout=60,
+                             headers={"Authorization": "Token " + key, "Accept": "application/json", "User-Agent": "OutToday"},
+                             params={"start_date": WEEK, "end_date": TODAY.isoformat(), "page_size": 100, "page": page})
+            r.raise_for_status()
+            j = r.json()
+            if not j.get("success"):
+                raise ValueError("success=false")
+            got = j["orders"]
+            total = (j.get("pagination") or {}).get("total") or len(got)
+            rows += got
+            page += 1
+            if not got:
+                break
+        if len(rows) < total:
+            raise ValueError("niepełna lista")
+        names, money, items = {}, {}, {}
+        for o in rows:
+            pid, cur = str(o.get("product_id")), o.get("currency") or "?"
+            if pid not in names:
+                x = requests.get(f"https://api.tiqets.com/v2/products/{pid}", timeout=60, params={"lang": "en"},
+                                 headers={"Authorization": "Token " + key, "Accept": "application/json", "User-Agent": "OutToday"})
+                names[pid] = ((x.json().get("product") or {}).get("title") if x.ok else None) or f"oferta nr {pid}"
+            m = money.setdefault(cur, [0.0, 0.0])
+            m[0] += float(o.get("sale_order_value_incl_vat") or 0)
+            m[1] += float(o.get("commission_excl_vat") or 0)
+            items[names[pid]] = items.get(names[pid], 0) + 1
+        out = f"<h3>Sprzedaż z linków partnerskich</h3><p>Tiqets, od {WEEK} do {TODAY}: zamówień {len(rows)}."
+        out += "".join(f" Wartość {a:.2f} {html.escape(c)}, prowizja {b:.2f} {html.escape(c)}." for c, (a, b) in money.items()) + "</p>"
+        if items:
+            out += "<ul>" + "".join(f"<li>{html.escape(n)}: {c}</li>" for n, c in sorted(items.items(), key=lambda t: -t[1])) + "</ul>"
+        return out + "<p>Bez zwrotów. Platinumlist, Viator i GetYourGuide trzeba sprawdzić w ich panelach.</p>"
+    except Exception as e:
+        print("Tiqets: nie udało się odczytać sprzedaży", type(e).__name__)
+        return "<h3>Sprzedaż z linków partnerskich</h3><p>Tiqets: nie udało się odczytać danych w tym tygodniu.</p>"
+
+
 def main():
     data = {}
     for name, n in (("diag_gaps", 6000), ("diag_source_found", 5000), ("diag_stats", 5000), ("diag_search0", 2500),
@@ -122,7 +169,8 @@ def main():
     if os.environ.get("SEND", "1") != "0":
         sys.path.insert(0, os.path.dirname(__file__))
         import digest
-        digest.send(f"OutToday: raport tygodniowy {TODAY}", f"<html><body>{body}</body></html>", re.sub(r"<[^>]+>", "", body))
+        mail = body + tiqets_sales()  # tylko e-mail: plik w notes/ i log niżej zostają bez kwot
+        digest.send(f"OutToday: raport tygodniowy {TODAY}", f"<html><body>{mail}</body></html>", re.sub(r"<[^>]+>", " ", mail))
     print(body[:3000])
 
 
