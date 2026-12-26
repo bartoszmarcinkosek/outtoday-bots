@@ -1,40 +1,27 @@
-"""Kalendarz Cultural Foundation (Performances) + szukanie posta po kodzie w kontach z Abu Zabi. Tylko odczyt, bez AI."""
-import json, os, re, sys, time, requests
+"""Szczegóły występów z oficjalnej strony Cultural Foundation. Tylko odczyt, bez AI."""
+import os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
-from instagram import G, ig_user_id  # noqa: E402
 from playwright.sync_api import sync_playwright
+import run as R
+S = "composed-in-the-uae journey-of-emirati-music neyra zaman-al-wasl al-malid-night kaori-and-por-sorte tiger-who-came-to-tea don-quixote-ballet khaleeji-jazz-by-boom-diwan my-first-ballet european-film-festival-2027 el-marmas the-women-in-my-voice".split()
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page()
-    for u in ("https://culturalfoundation.ae/calendar?category=Performances", "https://culturalfoundation.ae/en/calendar?category=Performances", "https://www.cobauae.com/", "https://www.instagram.com/p/DhSm56ABuLw/embed/captioned/"):
+    for s in S:
         try:
-            r = pg.goto(u, timeout=45000); pg.wait_for_timeout(6000)
-            for _ in range(8):
-                pg.mouse.wheel(0, 3000); pg.wait_for_timeout(600)
-            print("W26P|", u, r.status, pg.url); print("W26T|", re.sub(r"\s*\n\s*", " / ", pg.inner_text("body"))[:7000])
-            for h in pg.eval_on_selector_all("a", "e=>e.map(a=>a.href+' :: '+a.innerText.replace(/\\s+/g,' ').slice(0,120))"):
-                if re.search(r"calendar/|event|performance|workshop", h, re.I): print("W26L|", h[:260])
-        except Exception as e:
-            print("W26P|", u, type(e).__name__, str(e)[:100])
+            r = pg.goto("https://culturalfoundation.ae/en/event/" + s, timeout=45000); pg.wait_for_timeout(3500)
+            t = re.sub(r"\s*\n\s*", " / ", pg.inner_text("body"))
+            i = t.find("PLAN YOUR VISIT"); t = t[i+15:] if i >= 0 else t
+            print("CFD|", s, r.status, "|", t[:2300])
+            for h in pg.eval_on_selector_all("a", "e=>e.map(a=>a.href)"):
+                if re.search("platinumlist|ticketmaster|virginmega|eventbrite", h): print("CFL|", s, h)
+        except Exception as e: print("CFD|", s, type(e).__name__)
+    pg.goto("https://culturalfoundation.ae/en/calendar", timeout=45000); pg.wait_for_timeout(5000)
+    t = pg.inner_text("body"); print("CFN|", len(t), "MAX_TEXT", R.MAX_TEXT, "pozycja La Esmeralda", t.lower().find("esmeralda"), "Neyra", t.lower().find("neyra"))
+    for u in ("https://racearabian.com/en/calendar/", "https://clawbbq.com/ras-al-khaimah/", "https://www.instagram.com/p/DhVZ_Ock4u7/embed/captioned/"):
+        try:
+            r = pg.goto(u, timeout=45000); pg.wait_for_timeout(4000); print("OTH|", u, r.status, re.sub(r"\s*\n\s*", " / ", pg.inner_text("body"))[:1800])
+        except Exception as e: print("OTH|", u, type(e).__name__)
     b.close()
-CODE = "DhSm56ABuLw"
-tok = os.environ["IG_ACCESS_TOKEN"]; ig = ig_user_id(tok)
-A = [a["username"] for a in json.load(open("sources/instagram.json", encoding="utf-8"))["accounts"] if a.get("city") == "Abu Dhabi"]
-A = [x for x in ("publicartabudhabi", "culturalfoundation", "louvreabudhabi", "cobauae", "coba.uae", "coba_uae", "craft_by_sidehustle", "uaenationalorchestra", "abudhabievents", "inabudhabi", "visitabudhabi", "zayedfestival")] + A
-seen = set(); n = 0
-KEY = {"publicartabudhabi": ".", "cobauae": ".", "coba.uae": ".", "coba_uae": ".", "craft_by_sidehustle": "ladies|night", "uaenationalorchestra": ".", "louvreabudhabi": "memory", "culturalfoundation": "performance|january"}
-for h in A:
-    if h in seen: continue
-    seen.add(h); n += 1
-    if n > 170: break
-    f = f"business_discovery.username({h}){{media.limit(25){{caption,timestamp,permalink}}}}"
-    try: r = requests.get(f"{G}/{ig}", params={"fields": f, "access_token": tok}, timeout=40).json()
-    except Exception as e: print("W26|", h, type(e).__name__); continue
-    if "error" in r:
-        print(f"W26|{h}|NO|{r['error'].get('message','')[:70]}")
-        if "limit" in r["error"].get("message", ""): break
-        continue
-    for m in (r["business_discovery"].get("media") or {}).get("data", []):
-        c = (m.get("caption") or "").replace("\n", " ")
-        if CODE in m["permalink"]: print(f"W26|TRAFIONY|{h}|{m['timestamp']}|{m['permalink']}|{c[:2000]}")
-        elif h in KEY and m["timestamp"] > "2026-12-10" and re.search(KEY[h], c, re.I): print(f"W26|{h}|{m['timestamp'][:10]}|{m['permalink']}|{c[:700]}")
-print("konta", n); print("W26-KONIEC2")
+db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
+for r in db.get("events", {"select": "id,title,start_date,status,source_name,created_at", "venue": "ilike.*Cultural Foundation*", "start_date": "gte.2027-01-01"}): print("CFB|", r)
+print("CF-KONIEC3")
