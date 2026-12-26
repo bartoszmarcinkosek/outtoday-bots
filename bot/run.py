@@ -1139,6 +1139,30 @@ def titles_match(a: str, b: str) -> bool:
     return len(small) >= 3 and len(small & big) / len(small) >= 0.8
 
 
+_GENERIC_TITLE = {"new", "year", "years", "eve", "nye", "day", "christmas", "xmas", "boxing", "festive", "gala", "dinner", "lunch", "brunch", "buffet",
+                  "party", "celebration", "celebrations", "countdown", "night", "live", "music", "dj", "with", "at", "in", "on", "of", "the", "a", "an", "and", "to",
+                  "for", "by", "ladies", "happy", "hour", "quiz", "fireworks", "afterparty", "rooftop", "beach", "poolside", "terrace", "feast", "special",
+                  "2026", "2027", "2028", "exclusive", "welcome", "entertainment", "premium", "package", "under", "stars", "easter", "iftar", "suhoor", "eid",
+                  "valentine", "valentines", "halloween", "thanksgiving", "menu", "set", "evening", "show", "family", "kids", "restaurant", "hotel", "resort"}
+_GENERIC_VENUE = {"al", "the", "hotel", "hotels", "resort", "resorts", "beach", "club", "island", "by", "at", "and", "dubai", "abu", "dhabi", "sharjah", "ajman",
+                  "ras", "khaimah", "fujairah", "umm", "quwain", "ain", "uae", "restaurant", "bar", "lounge", "mall", "park", "spa", "city", "official"}
+
+
+def other_place(a: dict, b: dict) -> bool:
+    """26.12.2026: „New Year's Eve Gala Dinner” w dwóch hotelach to DWA wydarzenia. Wcześniej duplikat = tytuł + data, bez miejsca,
+    więc sylwestry i święta z kolejnych hoteli znikały jako „już jest w bazie” (np. Rixos Al Mairid i CLAW BBQ RAK).
+    Dotyczy tylko tytułów z samych ogólnych słów (poza nazwą miejsca); wspólna nazwa własna (artysta, spektakl) = nadal to samo."""
+    va, vb = a.get("venue") or "", b.get("venue") or ""
+    ta, tb = set(_tokens(va)) - _GENERIC_VENUE, set(_tokens(vb)) - _GENERIC_VENUE
+    if (set(_tokens(a.get("title") or "")) & set(_tokens(b.get("title") or ""))) - _GENERIC_TITLE:
+        return False
+    if a.get("city") and b.get("city") and a["city"] != b["city"]:
+        return True
+    # nazwa miejsca bywa w tytule drugiej karty („New Year's Eve at Zuma”)
+    na, nb = ta | (set(_tokens(a.get("title") or "")) - _GENERIC_TITLE), tb | (set(_tokens(b.get("title") or "")) - _GENERIC_TITLE)
+    return bool(ta and tb) and not (na & nb) and not titles_match(va, vb)
+
+
 def link_for_title(title: str, links: list, page_url: str) -> str | None:
     """Darmowo (bez AI): link z tej samej strony, którego tekst pasuje do tytułu eventu,
     gdy model nie podał detail_url. Bez stron ogólnych (/, /events, /whats-on) i bez strony, z której czytamy."""
@@ -1183,7 +1207,7 @@ def dedupe(accepted: list[tuple[dict, dict]]) -> list[tuple[dict, dict]]:
     kept: list[tuple[dict, dict]] = []
     for src, it in accepted:
         dup = next((i for i, (_, k) in enumerate(kept)
-                    if k["start_date"] == it["start_date"] and titles_match(k["title"], it["title"])), None)
+                    if k["start_date"] == it["start_date"] and titles_match(k["title"], it["title"]) and not other_place(k, it)), None)
         if dup is None:
             kept.append((src, it))
         elif len(it["gaps"]) < len(kept[dup][1]["gaps"]):
@@ -1419,7 +1443,7 @@ def main() -> int:
             continue
         done_keys.add(key)
         match = next((e for e in existing if e.get("bot_key") == key), None) or next(
-            (e for e in existing if e["start_date"] == it["start_date"].isoformat() and titles_match(e["title"], it["title"])), None
+            (e for e in existing if e["start_date"] == it["start_date"].isoformat() and titles_match(e["title"], it["title"]) and not other_place(e, it)), None
         ) or next((e for e in existing if same_running(e, it)), None)
         if not match:
             # 12.12.2026 (nocna kontrola: 18 kart pending z błędną datą, każda z zatwierdzonym bliźniakiem): ta sama strona

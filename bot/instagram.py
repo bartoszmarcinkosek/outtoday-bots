@@ -52,6 +52,7 @@ PSTATS: dict = {}  # konto -> [przeczytane plakaty, nowe pozycje z plakatów] �
 POSTER_STATS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "audit", "ig_poster_stats.csv")
 VENUE_STOP = {"dubai", "abu", "dhabi", "sharjah", "ajman", "ras", "al", "khaimah", "fujairah", "uae", "the", "hotel", "resort", "beach",
               "restaurant", "bar", "lounge", "club", "and", "by", "at", "spa", "island", "mall", "city", "official", "ae", "dxb", "auh"}
+MATCH = os.environ.get("IG_MATCH", "").strip()
 MAX_POSTERS = int(os.environ.get("IG_MAX_POSTERS", "200"))  # 11.12.2026 (Bartosz „tak, masz to włączyć”): 120 → 200
 # 11.12.2026: hotele wrzucają cały świąteczny program jako karuzelę (10–15 zdjęć) z opisem „Discover our festive calendar”.
 # Gdy opis wygląda na program, czytamy do CAROUSEL_MAX zdjęć karuzeli (wcześniej tylko pierwsze), nawet jeśli opis ma datę.
@@ -286,6 +287,8 @@ def main() -> int:
                 continue
             if not url or url in seen or (today - posted).days > MAX_AGE_DAYS:
                 continue
+            if MATCH and not re.search(MATCH, cap, re.I):  # IG_MATCH: przy --redo czytaj tylko posty na dany temat (tańsze)
+                continue
             h = hashlib.sha1(cap.encode()).hexdigest()
             if not a.dry_run:
                 db.upsert("bot_pages", {"url": url, "content_hash": h, "last_fetched_at": now_iso, "last_status": "instagram"}, "url")
@@ -399,7 +402,8 @@ def main() -> int:
                         why = f"src:date | post @{u} podaje datę {sd}{(' ' + st) if st else ''}, karta {e['start_date']}"
                     if why:
                         conflicts.append(f"{today.isoformat()} | event | {e['id']} | {e['title'].replace('|', '/')[:90]} | {why} [{url}] | open")
-                if any(e.get("bot_key") == key or (e["start_date"] == sd and R.titles_match(e["title"], item["title"])) for e in existing):
+                if any(e.get("bot_key") == key or (e["start_date"] == sd and R.titles_match(e["title"], item["title"])
+                                                     and not R.other_place(e, {**item, "city": item.get("city") or acc.get("city")})) for e in existing):
                     report.append((u, item["title"], "już jest w bazie"))
                     continue
                 row = R.to_row(item, src, key, now_iso)
@@ -416,7 +420,7 @@ def main() -> int:
                     except RuntimeError as e:
                         report.append((u, item["title"], "już jest w bazie" if "23505" in str(e) else f"błąd zapisu: {str(e)[:80]}"))
                         continue
-                existing.append({"title": item["title"], "start_date": sd, "bot_key": key})
+                existing.append({"title": item["title"], "start_date": sd, "bot_key": key, "venue": item.get("venue"), "city": item.get("city") or acc.get("city")})
                 added += 1
                 usage["from_poster"] = usage.get("from_poster", 0) + (1 if poster_used else 0)
                 if poster_used:

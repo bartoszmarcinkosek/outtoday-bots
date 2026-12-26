@@ -24,6 +24,10 @@ on:
         description: "Tylko te konta (po przecinku)"
         type: string
         default: ""
+      match:
+        description: "Tylko posty pasujące do wzorca (regex), np. new year|nye"
+        type: string
+        default: ""
       active:
         description: "Tylko N najaktywniejszych kont (przebieg w południe: 150; pusto = wszystkie)"
         type: string
@@ -57,6 +61,7 @@ jobs:
           SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IN_DRY: ${{ inputs.dry_run }}
+          IG_MATCH: ${{ inputs.match }}
           IN_LIMIT: ${{ inputs.limit || '700' }}
           IN_REDO: ${{ inputs.redo }}
           IN_ONLY: ${{ inputs.only }}
