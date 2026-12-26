@@ -87,3 +87,9 @@ e30615ad-5730-433b-9bd9-0418893d9141 a005484c-af78-4080-8971-3e952888672e # Sylw
 56b89bb9-1a81-465a-83cf-8d77cf498705 5ff1c22f-b701-4e84-83b4-7fc844a9b3b3 # Candlelight 21.02: dwa różne koncerty tego samego wieczoru
 b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5 eaffa045-aa89-4a5e-929b-da6dfb83ad5a # Sylwester: The Yellow Boats i Love Boats to dwie różne firmy (26.12)
 e7401ae4-dedf-44b5-8ec1-2404c630c4d3 64ba7299-5abe-4aea-85ed-1a051fa3d6a4 # Candlelight Michael Jackson 13.12 (był) i 2.01 – dwa terminy, strona biletu 821678 (26.12)
+37dd6d0d-8efa-4509-ab3e-50c3417f47d0 1e6f36b6-98e2-4097-8689-aba9da107417
+37dd6d0d-8efa-4509-ab3e-50c3417f47d0 8f7789f8-27bb-4d7c-b983-e75cc6036a12
+37dd6d0d-8efa-4509-ab3e-50c3417f47d0 9f8af23f-4f14-4f15-a86a-1e79a7e9d553
+37dd6d0d-8efa-4509-ab3e-50c3417f47d0 fbc3ed68-a33d-43d9-9f1d-6087cf1f74a9
+37dd6d0d-8efa-4509-ab3e-50c3417f47d0 a117ad59-0ac9-4e3c-b150-07c3f7fe4897
+d61a7155-facd-4272-a9c8-bfdfe5855281 fd5c5e00-a5fd-4370-ba4d-cf283d756401

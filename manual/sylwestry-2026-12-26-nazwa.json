@@ -1,0 +1,13 @@
+{
+ "note": "26.12.2026: nazwa po kontroli QA",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2c5bec8c-c6ef-44eb-b4f8-bae3782bdcad",
+   "expect": "Welcome 2027",
+   "set": {
+    "title": "New Year's Eve Buffet at Centro Al Manhal"
+   }
+  }
+ ]
+}
