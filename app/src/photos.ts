@@ -460,6 +460,7 @@ const VENUES = new Set(['lm_etihad_arena', 'lm_coca_cola_arena', 'lm_dubai_opera
 
 const RULES: [RegExp, string][] = [
   // tester A 22.12: koncerty w kopule 360° ToDA (Dreams of Rumi – sufi, Italian Night 360, Hisaishi) dostawały scenę EDM / plenerową – sala cyfrowa 360°
+  [/\bscience show\b|\blive science\b/i, 'science_show'],  // Tesla Science Show at TODA dostawał rodzinę na promenadzie (tester A 27.12)
   [/^(?![\s\S]*science)[\s\S]*\bat toda in dubai\b/i, 'immersive'],
   // tester A 22.12: szermierka (Fujairah World Cup – Junior Foil) dostawała stadion piłkarski (sport-1) → ikonka do zdjęcia 484
   [/\bfencing\b|\bfoil (world cup|fencing)|\b[ée]p[ée]e\b|\bsabre\b/i, 'fencing'],
@@ -575,7 +576,7 @@ const RULES: [RegExp, string][] = [
   [/orchestra|symphon|philharmon|quartet|classical|\bbach\b|vivaldi|handel|mozart|beethoven|chopin|tchaikovsky|young maestro|(?<!of the )opera\b|recital|\bpiano|violin/i, 'orchestra'],  // 2.12: \bpiano – „Amapiano Linkup” (impreza) dostawał salę koncertową
   [/\b(and|in) conversation\b|\bconversation with\b/i, 'talk'],  // 2.12: rozmowa z artystką (Italian Cultural Institute) dostawała scenę opery
   [/comedy based on|based on the play/i, 'theatre'],
-  [/comedy|stand[- ]?up|comedian|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
+  [/comedy|stand[- ]?up|comedian|\bthe roast of\b|el daheeh|madcat|simon brodkin|laughter factory|exesanonymous|aakash gupta|mohamed helmy|biswa kalyan|max angioni|paul chowdhry|sapan verma|varun grover|gursimran khamba|angad ranyal|bader saleh|paul de saint sernin|trevor noah|max amini|nurlan saburov|whitney cummings|chai with chandan|steve harvey|apurva in emirates/i, 'comedy'],  // znani komicy bez słowa „comedy” w tytule (przegląd 26.11)
   [/theat(re|er)|playhouse|phantom of the opera|chocolate factory|musical\b(?! night| evening| show| fire| glory)|ballet|on ice\b|\bplay\b(?! ?(&|and) feast| area| day)|pantomime|swan lake|nutcracker|kids'? show|storytelling|live on stage|puppet|magic show|(?<!nitro )circus|acrobat/i, 'theatre'],
   // transmisja meczu / wyścigu w barze sportowym to nie sala kinowa (QC 29.11) – ikonka do czasu zdjęcia
   [/(grand prix|formula ?1|\bf1\b|\bvs\.?\s|rugby|football|\bmatch\b|\bfinal\b)[\s\S]*\bscreening|screening[\s\S]*(grand prix|\bmatch\b|\bvs\.?\s|rugby|sports bar)|premier league screening|\blive premier league\b/i, 'sportscreen'],

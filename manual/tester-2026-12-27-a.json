@@ -1,0 +1,25 @@
+{
+ "note": "Tester A 27.12.2026: 140 kart (21 miejsc bez odznaki + 91 nowych + wydarzenia z najbliższych 7 dni, głównie sylwester). Odrzucone: Nawafeth 10 (pokaz usług gminy Ajman w centrum handlowym), Festive Turkey Dish Special w Al Hallab (zwykłe danie z menu), dwa oczywiste duplikaty na ekranie (A Musical Journey = ten sam koncert w Arte Museum 27.12; Not So Human Live = część Glitter, Glam & Groove w Dalma Mall). Poprawione: surowe opisy ze strony sprzedawcy (Atrangi NYE, BADBOX, Tesla Science Show, Holi, Monkey Bar), tytuły (V Gostyakh u Morozko, Al Bada, Bluewaters NYE, ucięty Sooyeon Jun), miejsce Weekly Set Lunch (Mika, Yas Marina), cena FBMA (wpisowe zawodniczek 0 AED – nie 200), kid_friendly Tesla. Odznaka Checked by OutToday: Saadiyat Cooled Walkway (Gulf News/Khaleej Times 2025–26, brak własnej strony), Souq Al Rolla (OSM: souki w Rolla w promieniu 1 km od pinezki).",
+ "update_event_ids": [
+  {"id": "0a9ef3ec-09db-4a5b-ac34-47ada55deeb9", "set": {"title": "Christmas and Opera Afternoon Concert at Arte Museum Dubai"}},
+  {"id": "6a2388b8-2a5a-4a8c-af76-0230021cca77", "set": {"description": "A family-friendly New Year's Eve party by Plush at Nalu Restaurant in Abu Dhabi, with Bollywood music, entertainment and a countdown to 2027."}},
+  {"id": "6900c010-6436-4336-babb-f7a39bd9cdf4", "set": {"title": "New Year's Eve at Bluewaters", "venue": "Bluewaters Island", "description": "Countdown to 2027 on Bluewaters Island with carnival parades, fireworks, drone and laser shows over the waterfront, plus festive entertainment and restaurants with skyline views."}},
+  {"id": "ea8f62ed-97af-499a-8455-cc09f14927f5", "set": {"description": "A New Year's Day party at Monkey Bar with DJs Patch, Maamgi and Moudah on the decks, billed as the first party of 2027."}},
+  {"id": "5067e150-0c51-40fa-8932-394a8b9d9ba1", "set": {"description": "A house music night with BADBOX at The Penthouse, the rooftop club of FIVE Palm Jumeirah."}},
+  {"id": "49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b", "set": {"kid_friendly": true, "description": "A live science show for families in TODA's 360° hall: experiments with electricity, light and sound on an interactive space adventure inspired by Nikola Tesla."}},
+  {"id": "c22f3c96-d558-44d5-8b08-a14466d5f16c", "set": {"description": "A Holi festival of colours at Dubai Creek Park on 21 March, with colour powder, music and dancing by the beach area."}},
+  {"id": "5cc2fc09-0a9b-4cf6-a6bf-dc7105dd404d", "set": {"title": "Visiting Morozko – Russian Family Show at TODA (in Russian)", "description": "A Russian-language winter fairy-tale show for families in TODA's 360° hall, with Ded Moroz and Snegurochka, on 29 and 30 December."}},
+  {"id": "235e88b1-7da7-47e9-a163-ef97c0847cdf", "set": {"title": "New Year's Eve at Al Bada Resort"}},
+  {"id": "95fc3b10-4979-43f2-9fce-d9196186f7bb", "set": {"price_text": "See the organiser's page"}}
+ ],
+ "reject_event_ids": ["ecf634bb-7291-4113-a7c8-318b116e9edc", "be11b4dc-1dc4-4b13-9dc2-35b2a9056000", "2af61c34-1d8c-4793-bede-9b3487d888b9", "8316ad1c-68bd-45c9-877a-68d5cf8e786b"],
+ "update_deal_ids": [
+  {"id": "592df821-84df-466f-8c76-55b45dbc329c", "set": {"title": "Weekly Set Lunch at Mika", "venue": "Mika, Yas Marina", "details": "A weekly-changing set lunch by Mika's chefs overlooking Yas Marina: two or three courses at a fixed price."}}
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [{"id": "f1513d21-3602-4619-bff4-df231b67d5ad", "date": "2026-12-27"}, {"id": "077b5fc0-6a4c-4b99-bd23-8cd0436992b5", "date": "2026-12-27"}],
+ "fix_ids": []
+}
