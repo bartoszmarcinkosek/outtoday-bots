@@ -3,6 +3,7 @@
 // jedna linia = 'id pozycji', // tytuł – dlaczego
 // Gdy powstanie pasujące zdjęcie albo reguła w photos.ts, linię można usunąć.
 export const PHOTO_OFF = new Set<string>([
+  '366d6249-c482-48e5-a012-a496bb476429', // Fujairah Mall Little Merchant – dzieci sprzedają swoje wyroby na stoiskach w centrum handlowym, a dostawało rodzinę na promenadzie nad morzem (tester B 27.12)
   '33f1b3db-39c0-40cf-96f6-fe4b853fd526', // Daftah Via Ferrata – wspinaczka po linach w górach, a dostawała kort tenisowy (tester A 26.12)
   '62bc8a1f-a1eb-4887-937e-61293bcc3dbe', // Winter Festival at Al Maqam Park (Al Ain) – rodzinny festiwal gminy w parku, a dostawał scenę EDM z laserami (tester A 26.12)
   '0964cf72-84d1-4911-9999-c0e59c766723', // Winter with Love - Winter Stage Show (Dalma Mall) – pokaz w centrum handlowym, a dostawał piknik nad morzem (tester A 26.12)

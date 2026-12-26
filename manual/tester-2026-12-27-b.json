@@ -1,0 +1,17 @@
+{
+ "note": "Tester B 27.12.2026: 140 kart (sylwester i Nowy Rok, oferty, najdawniej oglądane miejsca). Odrzucone: HUSHH Latino Nights bez miejsca (4e9ed1cd) – ten sam cotygodniowy wieczór jest już pełniejszą kartą 2efcf006; A Spectacular Start to 2027 (6900c010) – po poprawce tytułu bramka słusznie wskazała duplikat 'New Year's Eve Fireworks at Bluewaters'. Poprawione: Monday Waterpark Day Pass (tytuł bez miejsca → Wild Wadi), miejsce Ting Irie Ladies Night, opis i tytuł Fujairah Mall Little Merchant (zdjęcie promenady → ikonka w photoOff.ts).",
+ "update_event_ids": [
+  {"id": "366d6249-c482-48e5-a012-a496bb476429", "set": {"title": "Little Merchant Kids' Market at Fujairah Mall", "description": "Children aged 6–16 run their own mini stalls in Fujairah Mall, selling handmade creations and learning the basics of selling and money management. Participation is free; register via the QR code on the mall's poster."}}
+ ],
+ "reject_event_ids": ["4e9ed1cd-a021-4b79-9e34-60c92eea1153", "6900c010-6436-4336-babb-f7a39bd9cdf4"],
+ "update_deal_ids": [
+  {"id": "3d68af20-a22c-47f1-a748-a7faa110978e", "set": {"title": "Monday Day Pass at Wild Wadi Waterpark", "venue": "Wild Wadi Waterpark, Jumeirah", "details": "Every Monday, a day pass to Wild Wadi for AED 129 with access to 30 rides and attractions."}},
+  {"id": "2c723cde-4e6b-4ee7-8da7-1ef6b656b1b9", "set": {"venue": "Ting Irie, Souk Al Manzil, Downtown Dubai"}}
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
