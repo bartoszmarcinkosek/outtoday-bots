@@ -1175,3 +1175,12 @@ star_camp-40 | namioty i ognisko na pustyni pod Drogą Mleczną
 yas_dhow-40 | drewniany dhow z zadaszonym pokładem na spokojnym morzu
 horse_racing-60 | gonitwa koni na torze przy trybunie, goście przy stolikach na pierwszym planie, popołudnie
 salsa_ladies-2 | (zdalne, Unsplash) para tańczy blisko w przyciemnionej sali (nie dla pań)
+paraglide-40 | GPT 26.12: dwie osoby na paralotni nad pomarańczowymi wydmami, z daleka
+sea_scooter-40 | GPT 26.12: osoba w piance pod wodą trzyma mały skuter podwodny
+crazy_golf-40 | GPT 26.12: mężczyzna od tyłu gra w minigolfa przy wiatraku, girlandy świateł
+track_car-40 | GPT 26.12: zielony otwarty lekki samochód sportowy na torze, dwie osoby w kaskach
+puzzle_room-40 | GPT 26.12: trzy osoby od tyłu skaczą po świecących kolorowych płytkach (pokój wyzwań)
+city_game-40 | GPT 26.12: dłonie z telefonem i notesem na promenadzie z palmami nad morzem
+soap_craft-40 | GPT 26.12: dłonie wlewają mydło do drewnianej formy, suszone kwiaty
+persian_table-40 | GPT 26.12: perskie dania: ryż z berberysem, kebab, gulasz ziołowy, chleb
+vr_play-40 | GPT 26.12: dwie osoby w goglach VR w ciemnym salonie gier
