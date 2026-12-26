@@ -1145,7 +1145,7 @@ _GENERIC_TITLE = {"new", "year", "years", "eve", "nye", "day", "christmas", "xma
                   "2026", "2027", "2028", "exclusive", "welcome", "entertainment", "premium", "package", "under", "stars", "easter", "iftar", "suhoor", "eid",
                   "valentine", "valentines", "halloween", "thanksgiving", "menu", "set", "evening", "show", "family", "kids", "restaurant", "hotel", "resort"}
 _GENERIC_VENUE = {"al", "the", "hotel", "hotels", "resort", "resorts", "beach", "club", "island", "by", "at", "and", "dubai", "abu", "dhabi", "sharjah", "ajman",
-                  "ras", "khaimah", "fujairah", "umm", "quwain", "ain", "uae", "restaurant", "bar", "lounge", "mall", "park", "spa", "city", "official"}
+                  "ras", "khaimah", "fujairah", "umm", "quwain", "ain", "uae", "restaurant", "bar", "lounge", "mall", "park", "spa", "city", "official", "bay", "sky", "views", "view", "marina", "palm", "yas", "saadiyat"}
 
 
 def other_place(a: dict, b: dict) -> bool:
@@ -1154,13 +1154,17 @@ def other_place(a: dict, b: dict) -> bool:
     Dotyczy tylko tytułów z samych ogólnych słów (poza nazwą miejsca); wspólna nazwa własna (artysta, spektakl) = nadal to samo."""
     va, vb = a.get("venue") or "", b.get("venue") or ""
     ta, tb = set(_tokens(va)) - _GENERIC_VENUE, set(_tokens(vb)) - _GENERIC_VENUE
-    if (set(_tokens(a.get("title") or "")) & set(_tokens(b.get("title") or ""))) - _GENERIC_TITLE:
+    own = (set(_tokens(a.get("title") or "")) & set(_tokens(b.get("title") or ""))) - _GENERIC_TITLE - _GENERIC_VENUE
+    # święta: jedno wspólne słowo („club”, „dark”, „sky”) to za mało – potrzebne dwa (np. „Katy Perry”)
+    holiday = all(re.search(r"new year|nye|christmas|xmas|boxing day", x.get("title") or "", re.I) for x in (a, b))
+    if len(own) >= (2 if holiday else 1):
         return False
     if a.get("city") and b.get("city") and a["city"] != b["city"]:
         return True
     # nazwa miejsca bywa w tytule drugiej karty („New Year's Eve at Zuma”)
-    na, nb = ta | (set(_tokens(a.get("title") or "")) - _GENERIC_TITLE), tb | (set(_tokens(b.get("title") or "")) - _GENERIC_TITLE)
-    return bool(ta and tb) and not (na & nb) and not titles_match(va, vb)
+    gen = _GENERIC_TITLE | _GENERIC_VENUE | {"after", "dark", "sky", "views", "golden"}
+    na, nb = ta | (set(_tokens(a.get("title") or "")) - gen), tb | (set(_tokens(b.get("title") or "")) - gen)
+    return bool(va and vb) and not (na & nb) and not titles_match(va, vb)
 
 
 def link_for_title(title: str, links: list, page_url: str) -> str | None:

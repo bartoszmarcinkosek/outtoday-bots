@@ -1,0 +1,226 @@
+{
+ "note": "26.12.2026: sylwestry zgubione przez błąd duplikatów – dane z oficjalnych postów",
+ "events": [
+  {
+   "title": "New Year's Eve Poolside Gala at Ras Al Khaimah Hotel",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "Ras Al Khaimah Hotel",
+   "city": "Ras Al Khaimah",
+   "description": "Poolside dinner with live cooking stations, live music, tannoura and fire shows, a DJ, henna and face painting, then the countdown.",
+   "official_url": "https://www.instagram.com/p/DhDWgEZDcLD/",
+   "source_name": "Ras Al Khaimah Hotel (official Instagram)",
+   "registration_required": true,
+   "price_text": "AED 225 per person; AED 899 for two with room and breakfast"
+  },
+  {
+   "title": "New Year's Eve at The Els Club",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "261 Terrace & Lawn, The Els Club",
+   "city": "Dubai",
+   "description": "Dinner, drinks, live entertainment and dancing on the terrace and lawn of the golf club until 1 AM. Book a table in advance.",
+   "official_url": "https://www.instagram.com/p/DhVMYm4CBvn/",
+   "source_name": "The Els Club Dubai (official Instagram)",
+   "registration_required": true,
+   "start_time": "20:00",
+   "end_time": "01:00",
+   "price_text": "Packages – see the official page"
+  },
+  {
+   "title": "New Year's Eve Dark Brunch at Hutong",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "Hutong Dubai, Gate Building 6, DIFC",
+   "city": "Dubai",
+   "description": "Late-night brunch of Northern Chinese dishes with flowing drinks and live entertainment in DIFC, ending just before midnight.",
+   "official_url": "https://www.instagram.com/p/Dg2Yt53BP6H/",
+   "source_name": "Hutong Dubai (official Instagram)",
+   "registration_required": true,
+   "start_time": "21:00",
+   "end_time": "23:45",
+   "price_text": "Packages from AED 578"
+  },
+  {
+   "title": "MYA's Grand Opera New Year's Eve",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "MYA Dubai",
+   "city": "Dubai",
+   "description": "Nine-course dinner with live entertainment, a raffle and a front-row view of the Burj Khalifa fireworks. Reserve a table in advance.",
+   "official_url": "https://www.instagram.com/p/Dg2eCWPCK6N/",
+   "source_name": "MYA Dubai (official Instagram)",
+   "registration_required": true,
+   "price_text": "Price on request"
+  },
+  {
+   "title": "Yalumba New Year's Eve Masquerade Ball",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "Yalumba Dubai",
+   "city": "Dubai",
+   "description": "Put on a mask for a night of live jazz, a big buffet and sparkling wine, with DJ Kennedy playing until midnight.",
+   "official_url": "https://www.instagram.com/p/DfWj64hEiRd/",
+   "source_name": "Yalumba Dubai (official Instagram)",
+   "registration_required": true,
+   "start_time": "20:00",
+   "end_time": "00:00",
+   "price_text": "AED 439 non-alcoholic; AED 599 standard; AED 739 premium; children 6–12 AED 195"
+  },
+  {
+   "title": "New Year's Eve at Malibu Sky",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "Malibu Sky, Paramount Hotel Midtown",
+   "city": "Dubai",
+   "description": "Live performances, DJ sets and dinner on the 64th floor, with a view of the Burj Khalifa fireworks. Book in advance.",
+   "official_url": "https://www.instagram.com/reel/DhQY3TEhF_1/",
+   "source_name": "Paramount Hotel Midtown (official Instagram)",
+   "registration_required": true,
+   "start_time": "21:00",
+   "price_text": "Packages from AED 5,300 for two"
+  },
+  {
+   "title": "COYA's Golden Incan New Year's Eve",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "COYA Dubai",
+   "city": "Dubai",
+   "description": "Latin American dining with dancers and music. The early dinner seating from 6:30 to 7:30 PM welcomes children; the late party starts at 9 PM.",
+   "official_url": "https://www.instagram.com/reel/DgPk62cuG-3/",
+   "source_name": "COYA Dubai (official Instagram)",
+   "registration_required": true,
+   "start_time": "18:30",
+   "price_text": "À la carte; Pisco Bar minimum spend AED 600 per person"
+  },
+  {
+   "title": "Yas Bay New Year's Eve Fireworks",
+   "category": "festivals",
+   "start_date": "2026-12-31",
+   "venue": "Yas Bay Waterfront",
+   "city": "Abu Dhabi",
+   "description": "Two fireworks displays over the water on 31 December, at 9 PM and at midnight. Good spots along the promenade fill up early.",
+   "official_url": "https://www.instagram.com/p/DhP8beEnFDY/",
+   "source_name": "Yas Bay (official Instagram)",
+   "registration_required": false,
+   "start_time": "21:00",
+   "is_free": true,
+   "kid_friendly": true
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "436dd32a-e8bc-4dd5-9cfa-4206af459fa9",
+   "expect": "Gala",
+   "set": {
+    "title": "New Year's Eve Gala Dinner at Raffles Dubai",
+    "end_time": "02:00",
+    "description": "Champagne reception in the garden, an international buffet in the ballroom with live music, and midnight fireworks viewed from the garden.",
+    "price_text": "AED 595 with soft drinks; AED 795 with house drinks; children 6–11 AED 275"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2c5bec8c-c6ef-44eb-b4f8-bae3782bdcad",
+   "expect": "Welcome",
+   "set": {
+    "end_time": "00:30",
+    "description": "Buffet of Arabic mixed grills, tandoori dishes, roast turkey, live shawarma and festive desserts at c.taste, the hotel's restaurant.",
+    "price_text": "AED 99 with soft drinks; AED 159 with open bar"
+   }
+  },
+  {
+   "table": "events",
+   "id": "37361863-94f6-44f3-a0ba-2b6509cb731b",
+   "expect": "Beachfront",
+   "set": {
+    "title": "New Year's Eve Beach Gala at Sandy Beach Hotel",
+    "description": "Beachfront dinner opposite Snoopy Island with live cooking stations, entertainment and a midnight celebration. The buffet opens at 9 PM.",
+    "price_text": "AED 350 per adult; AED 175 per child under 12 (plus taxes)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "97b8c72b-2b6b-4abe-bb6a-2e6792e4b945",
+   "expect": "Live DJ",
+   "set": {
+    "title": "New Year's Eve at Bentley Kitchen",
+    "description": "À la carte dinner, cocktails and a live DJ until the countdown at Bentley Kitchen in The Galleria on Al Maryah Island. Book by phone.",
+    "price_text": "À la carte menu"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ae9378d3-ff57-4d1d-bbd8-235999bcc73a",
+   "expect": "Lunch",
+   "set": {
+    "title": "New Year's Day Lunch at COYA Dubai",
+    "description": "Start the year with a Peruvian lunch menu made for the day, cocktails and a lively room. The drinks package is optional.",
+    "price_text": "AED 245 per person; drinks package AED 180"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7",
+   "expect": "Hatta",
+   "set": {
+    "is_free": true,
+    "description": "Midnight fireworks above the Hatta Sign with the mountains behind it. Come early with the family to find a good viewing spot."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e664b75-bfc0-4f24-80b8-d820b75df084",
+   "expect": "Marcella",
+   "set": {
+    "description": "Four courses of sharing plates with paired wines on the Yas Bay waterfront, and a glass of cava at midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "42f7a872-7c70-4255-8371-d349ed58e1a1",
+   "expect": "Zodiac",
+   "set": {
+    "start_date": "2026-12-31",
+    "venue": "Zodiac Rooftop Lounge, Elite Byblos Hotel"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9447ae97-148c-431b-847e-69e3ccdf8272",
+   "expect": "Dinner",
+   "set": {
+    "title": "New Year's Eve BBQ Dinner at PJ O'Reilly's",
+    "end_time": "00:00",
+    "price_text": "AED 349 with soft drinks; AED 499 with house drinks; children 6–12 AED 175"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c97c383a-99ca-41ec-8718-688bbd674c7c",
+   "expect": "Gala",
+   "set": {
+    "title": "New Year's Eve Gala Dinner at Bistro 1550",
+    "price_text": "AED 149 with soft drinks; AED 199 with house drinks"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f488d127-8b71-4460-b2ea-6b3eda02a056",
+   "expect": "Golden",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5de062a-2aec-415a-8bb9-56fbaf69187e",
+   "expect": "Claw",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "00:00"
+   }
+  }
+ ]
+}
