@@ -1,0 +1,33 @@
+{
+ "note": "26.12.2026: zatwierdzenie po obejrzeniu zdjęć; źródła: oficjalna strona CF, oficjalne Instagramy, plakaty",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "3fb0bde9-a330-4c5e-a1d4-c5ad4ede9d52",
+   "expect": "Desert Safari",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "bf33062f-0a31-4553-a410-88e03ad14936",
+  "b04ab64f-ebbb-4670-922e-150f8dd570d9",
+  "c5de062a-2aec-415a-8bb9-56fbaf69187e",
+  "f099844c-5130-417a-8cf6-068e5f2e65ee",
+  "f522d99e-6167-4276-8183-73929ff367b7",
+  "7003543e-a19a-4c3f-8892-f79f3ac71202",
+  "91becfc9-5d67-4d67-9b68-b5ef08fa6149",
+  "39f9830e-8f34-4972-8a38-314d287c3e70",
+  "6b70c579-fac4-4bcf-b86b-bd8c563df634",
+  "5f0fc146-3eb7-4f69-8d8c-7b5c808b3a41",
+  "c5aff138-51c1-487d-b6f9-14563e9d693f",
+  "c979469b-4334-42ed-a60b-a06da00ffb66",
+  "25c656a6-620f-4ff5-8b42-92a5ba39510d",
+  "fbc174b2-4652-4b02-b64b-25f05a1f96c2"
+ ],
+ "approve_place_ids": [
+  "3fb0bde9-a330-4c5e-a1d4-c5ad4ede9d52"
+ ]
+}

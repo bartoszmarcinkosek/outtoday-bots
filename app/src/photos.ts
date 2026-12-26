@@ -1829,6 +1829,17 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['bf33062f-0a31-4553-a410-88e03ad14936', ['orchestra-80']],  // Composed in the UAE – orkiestra (WhatsApp + Cultural Foundation 26.12)
+  ['c979469b-4334-42ed-a60b-a06da00ffb66', ['concert-8']],  // Journey of Emirati Music – muzycy na scenie amfiteatru (WhatsApp + Cultural Foundation 26.12)
+  ['25c656a6-620f-4ff5-8b42-92a5ba39510d', ['orchestra-80']],  // Zaman Al Wasl – orkiestra (WhatsApp + Cultural Foundation 26.12)
+  ['91becfc9-5d67-4d67-9b68-b5ef08fa6149', ['heritage-1']],  // Al Malid Night – tradycja emiracka, nie koncert z laserami (WhatsApp + Cultural Foundation 26.12)
+  ['fbc174b2-4652-4b02-b64b-25f05a1f96c2', ['theatre-1']],  // Kaori and Por Sorte – taniec współczesny (WhatsApp + Cultural Foundation 26.12)
+  ['6b70c579-fac4-4bcf-b86b-bd8c563df634', ['theatre-40']],  // The Tiger Who Came to Tea – spektakl dla dzieci (WhatsApp + Cultural Foundation 26.12)
+  ['7003543e-a19a-4c3f-8892-f79f3ac71202', ['theatre-81']],  // Don Quixote – hiszpańskie stroje (WhatsApp + Cultural Foundation 26.12)
+  ['b04ab64f-ebbb-4670-922e-150f8dd570d9', ['theatre-50']],  // Sleeping Beauty – balet (WhatsApp + Cultural Foundation 26.12)
+  ['c5de062a-2aec-415a-8bb9-56fbaf69187e', ['nightlife-2']],  // NYE Claw BBQ – impreza (WhatsApp + Cultural Foundation 26.12)
+  ['f522d99e-6167-4276-8183-73929ff367b7', ['concert-7']],  // INNA w Rixos Al Mairid – występ wokalistki (WhatsApp + Cultural Foundation 26.12)
+  ['39f9830e-8f34-4972-8a38-314d287c3e70', ['market-2']],  // Al Rams Heritage Market – wieczorny targ (WhatsApp + Cultural Foundation 26.12)
   ['c17ef0c5-2b39-44a0-a869-52b5b3adccda', ['brunch-1']],  // 50 Shades of Blue (DRIFT Beach) – sobotni brunch nad morzem w dzień; karta w kategorii nightlife dostawała ikonkę (kontrola 26.12, 11:07)
   ['bb1cd4ab-f43d-462d-a276-884365e43259', ['market-80']],  // Weekend Beach Market at The Beach JBR – dzienny targ pod gołym niebem z ubraniami i dodatkami (kontrola 26.12)
   ['00294580-c627-4334-afd9-98c39401d7c2', ['taekwondo-1']],  // Fujairah Martial Arts Club Championships – zawody sportów walki w hali, taekwondo jest w programie (kontrola 26.12)
