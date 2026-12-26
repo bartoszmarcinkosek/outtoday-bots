@@ -16,3 +16,4 @@
 2026-12-24 | bez pinezki 142 (stare 136) | krótki opis 32 (stare 32) | miejsca bez godzin 123 (stare 123)
 2026-12-25 | bez pinezki 220 (stare 128) | krótki opis 29 (stare 29) | miejsca bez godzin 148 (stare 123)
 2026-12-26 | bez pinezki 206 (stare 195) | krótki opis 29 (stare 27) | miejsca bez godzin 147 (stare 147)
+2026-12-27 | bez pinezki 186 (stare 177) | krótki opis 28 (stare 26) | miejsca bez godzin 148 (stare 147)
