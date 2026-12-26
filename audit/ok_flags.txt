@@ -478,3 +478,33 @@ PIN_SHARED 45f0c797-54f5-4460-bdd3-9a8c3d8b8b04  # 25.12: same oasis
 PIN_SHARED 8518139a-45a7-4a97-93dc-123dee54b5e1  # 25.12: same island venue
 PIN_SHARED 1d79fab2-4fd4-4d8b-a9f3-de4be1196b25  # 25.12: Mleiha activities share one site
 PIN_SHARED 47032c64-6b28-4e5c-a369-dab7af6a2c4a  # 25.12: Al Forsan activities share one resort
+PRICE_SAYS_FREE 01e686a0-e8d3-4428-bb83-c3a79797a3e9  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 1cdd1e1e-d1c3-46b0-b247-8f091668a6b8  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 66faf5f7-bb3b-4fc3-94a1-399c7fed6f84  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 8c756b59-f69e-4996-a6b8-475d1f367f08  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE c6bad711-e2b3-4000-8b0c-6e3829bf6a7a  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE d28aae90-b7c8-44f0-bc32-8459ddc39946  # 26.12: Meetup standard text, venue/activity costs may apply – not free
+CUT_TEXT 014e7de9-41e7-40e7-b06e-96c485f47bcd  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 34b37da6-b555-43f5-818d-36c972598e45  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 40ec1c27-8c7b-499d-bcd7-f3b132727ed2  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 5067e150-0c51-40fa-8932-394a8b9d9ba1  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 5547b822-1af6-4c91-84eb-23939dfe9e89  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 599b708b-da52-42d2-bfb9-76bb005a54ed  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 5f0908ac-84ca-4f76-8018-9fdb04f0ec61  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 67e84a0c-86a6-4798-b6c5-427ab45f79aa  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 7ae7671a-b378-46f8-8c3d-1b277f9eb966  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 8d77f850-71f5-4a34-a038-f385b6c34bf1  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT 9a5d7ece-c4b6-494c-a68c-a4ec6af745ef  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT a505ba65-4e9b-4a1d-82a9-a3d6c95f974b  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT dcdbdf35-8f71-4f34-8e33-0ceac891aa97  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT e0809015-86dc-4c74-bdc8-c94ef182a902  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT ef72edaa-c4cc-430d-8e1c-6d1ab77c6600  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT f0a53356-8ca5-4d17-8fff-0d08776677db  # 26.12: complete phrase, only the final full stop missing
+CUT_TEXT f30f9c85-447d-45d6-916d-feaf8de50675  # 26.12: complete phrase, only the final full stop missing
+GEO_OTHER_EMIRATE c6eb4e25-9a3e-4f6b-a385-7ab0af70e1d5  # 26.12: Hatta is Dubai
+GEO_OTHER_EMIRATE fb84c31c-3524-44e4-864d-a7585c7e5e8f  # 26.12: Hatta is Dubai
+LONG_EVENT 09361ae3-9946-47c0-ab7e-ef01cdb82356  # 26.12: exhibition at 421
+LONG_EVENT 0d6a6845-801b-4f1c-baef-d48afd5fd4cb  # 26.12: exhibition at 421
+PIN_MISMATCH c32141ca-273a-41d5-986b-894f9da02e18  # 26.12: place pin right (Royal Mirage); event pins fixed

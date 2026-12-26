@@ -1,0 +1,58 @@
+{
+ "note": "Przegląd dzienny 26.12.2026: odczyt zwrotny (1 linia – is_free wykładu zmienione później celowo przez kontrolę treści, bez zmian); oferty oczekujące (herbata arabska w Open Sesame od hotelu Hotel Indigo i lunch zestawowy Mika z oficjalnego konta – zatwierdzone; reszta ukryta celowo do potwierdzenia u lokalu); samozatwierdzone (wieczór 'Pretty Little Evening' bez miejsca, Dubai AI Meetup bez miejsca, AD Random Link Up – ogólne spotkania towarzyskie; przejazd rowerowy bez miejsca zbiórki; zapisy firmowe do maratonu; branżowe śniadanie marketingowe i ATM Travel Tech (targi B2B, wróciło po odrzuceniu ATM 2027); ogólny wpis Cinema Space bez seansu; wynajem boiska po zwykłej cenie – odrzucone; kategoria brunchu Meydan, nazwy miejsc Nawafeth 10 i Al Maqam Park); spójność (pinezki dwóch wydarzeń DRIFT Beach przeniesione na miejsce przy One&Only Royal Mirage).",
+ "approve_deal_ids": [
+  "0c08b128-921c-4184-af0e-5a6b10eaf962",
+  "592df821-84df-466f-8c76-55b45dbc329c"
+ ],
+ "reject_event_ids": [
+  "028a3bd2-b885-4327-b453-3be2b8c0bd44",
+  "feaf6625-3481-4a0f-91c7-867011d1f231",
+  "2a9c2907-b156-4b03-ac8e-066920a33935",
+  "bcfbf084-61e9-41d7-a5e0-c42c8cd990e9",
+  "bacb8a85-fe2d-4a29-9313-25e029117397",
+  "9d5dcc4f-5827-4491-adef-4268b7bee4a7",
+  "9b0ee786-b0c7-4338-b59b-0c68d3f339b9",
+  "d2675882-4b1c-4480-b04f-16f1d775ba2c"
+ ],
+ "reject_deal_ids": [
+  "45b78dcc-f710-4f84-846e-82a05b86abd8"
+ ],
+ "update_event_ids": [
+  {
+   "id": "8aa73b74-bfde-4e06-9c5f-99284270cd4e",
+   "set": {
+    "category": "food"
+   }
+  },
+  {
+   "id": "ecf634bb-7291-4113-a7c8-318b116e9edc",
+   "set": {
+    "venue": "City Centre Ajman"
+   }
+  },
+  {
+   "id": "62bc8a1f-a1eb-4887-937e-61293bcc3dbe",
+   "set": {
+    "venue": "Al Maqam Park"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "3b53d7b1-8b5c-4bca-90f1-fcb12c370c0b",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "events",
+   "id": "c17ef0c5-2b39-44a0-a869-52b5b3adccda",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  }
+ ]
+}
