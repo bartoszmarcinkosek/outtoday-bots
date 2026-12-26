@@ -2189,3 +2189,10 @@
 2026-12-26 | place | 0f69be57-b80b-4f38-affc-4e218ce5c331 | Abu Dhabi Grand Mosque & Ferrari World Tour | price_text | Price is in US dollars (USD 154) on a listing that otherwise uses AED. | open
 2026-12-26 | place | 0f69be57-b80b-4f38-affc-4e218ce5c331 | Abu Dhabi Grand Mosque & Ferrari World Tour | hours_text | "8 to 10 hours" is a tour length, not opening hours. | open
 2026-12-26 | place | 1ebed2a4-63f7-420d-b131-e7021e773949 | Tandem Paragliding in Sharjah | hours_text | Hours text gives a flight length (20 minutes) instead of opening hours; the time slots are the only real hours. | open
+2026-12-27 | deal | 7fde142f-2d72-45ec-8ae9-3c4119b46b0b | Skyline Thursdays | details | Details list 17 and 24 December as upcoming dates, but both have already passed as of 27 December 2026. | open
+2026-12-27 | event | b7dd2f84-befd-4b24-b392-5a33368bf5d2 | Mother of the Nation Festival (MOTN) | is_free | is_free is false with no price_text, though the festival is on the open Abu Dhabi Corniche and the description states no admission price. | open
+2026-12-27 | event | ca1bd774-a10b-4dd9-aac9-6388120a8873 | Book an Easel | description | Description never says what people do; it only says the activity runs through late December. | open
+2026-12-27 | event | cb0f3d53-4cb0-42b4-ae41-f06bc5043c83 | Cavo's Global Groove Presents DJ 359 | start_date | Description says 'Global Groove Tuesday night', but 2026-12-29 falls on a Monday. | open
+2026-12-27 | event | a084a6a7-07c8-4e17-8bc5-f79d3ec3bc94 | Drone Shows at Global Village | description | Description is generic filler and never says what visitors will see or do at the drone shows. | open
+2026-12-27 | event | 16954434-c3ff-4186-abb6-76c08c590bcb | Library Circles: Rend Beiruti | description | Description only restates the dates and never says what the Library Circles programme involves. | open
+2026-12-27 | place | f1513d21-3602-4619-bff4-df231b67d5ad | Saadiyat Cooled Walkway | is_free | Open public outdoor walkway marked as paid with no price stated; should be free. | open
