@@ -1,0 +1,22 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "6c4e31f9-d78b-493e-83c8-14091e59970f",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "18:00",
+    "venue": "Tashkeel Nad Al Sheba"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c17ef0c5-2b39-44a0-a869-52b5b3adccda",
+   "set": {
+    "description": "A Saturday brunch at DRIFT's Sea Lounge with French-inspired dining, signature cocktails and live DJ sets. Guests are invited to dress in shades of blue.",
+    "price_text": "AED 380 soft, AED 495 house, AED 645 premium package",
+    "venue": "Sea Lounge, DRIFT Beach Dubai"
+   }
+  }
+ ]
+}

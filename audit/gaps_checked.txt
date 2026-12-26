@@ -779,3 +779,24 @@
 2026-12-26 | a7ec0b70-ed20-4e5c-84eb-662f58221e4d | desc none
 2026-12-26 | 8aa73b74-bfde-4e06-9c5f-99284270cd4e | desc none (opis już pełny)
 2026-12-26 | 33f1b3db-39c0-40cf-96f6-fe4b853fd526 | pin removed
+2026-12-26 | f2027ae9-74af-4f70-80c2-957a15c4c59d | pin set
+2026-12-26 | 9f8fc616-8df3-4bfb-99b3-47b0bf5af37e | pin set
+2026-12-26 | 7eb0dfdf-681d-4c7d-a9b0-a794d42f478e | pin set
+2026-12-26 | 893b1750-a084-47bd-bade-5516a94e9864 | pin none (adres strony niejednoznaczny: Jumeirah 3 / Umm Suqeim 2)
+2026-12-26 | bcbbef5a-6b49-4914-a4e5-ab8dc4d164e7 | pin none (adres strony niejednoznaczny: Jumeirah 3 / Umm Suqeim 2)
+2026-12-26 | 2181ff0e-1e7e-4a58-856b-63b5c11cf3fd | pin none (strona 403)
+2026-12-26 | 28d06d23-5f39-4ce9-a003-b1a7298d4889 | pin none (strona 403)
+2026-12-26 | 68b0d272-311d-47d0-b11b-2adfc76c5270 | pin none (strona 403)
+2026-12-26 | 6c66f483-d998-42ac-8671-e81916e96422 | pin none (strona 403)
+2026-12-26 | 769e00dc-33ac-49be-85f1-cbceda43e2f1 | pin none (strona 403)
+2026-12-26 | 9fced74e-1f0b-473e-b962-e7417c10cc4f | pin none (strona 403)
+2026-12-26 | cb06a535-adcf-4fc5-b989-e1b4fc2e6e62 | pin none (strona 403)
+2026-12-26 | ef50621d-afd5-4fd0-bc58-f66f7877567e | pin none (strona 403)
+2026-12-26 | f2487856-490e-4ef9-ae8a-7db01716489d | pin none (strona 403)
+2026-12-26 | f44d4e90-5e7b-41b1-b5e0-b462f68e682c | pin none (strona 403)
+2026-12-26 | 1536ec0d-fb14-4832-b482-2afd9857b5e1 | pin none (strona 403)
+2026-12-26 | 43fe1ffb-fb35-4e77-a2d3-d12c40cda8c0 | pin none (dowolne miejsce w mieście)
+2026-12-26 | e4828e41-31e7-4af1-bbb7-7f468db4c027 | pin none (wycieczka po kilku miejscach)
+2026-12-26 | 3a48ae15-8b86-4363-add4-a1222777ddff | pin none (odbiór z hotelu, strona 403)
+2026-12-26 | f49721b3-9d13-4497-a3ef-93d9cdfa644e | pin none (odbiór z hotelu, strona 403)
+2026-12-26 | d1529d07-12c3-46c0-9bb3-87753244ea47 | pin none (odbiór z lotniska/hotelu, strona 403)

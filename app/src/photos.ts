@@ -1829,6 +1829,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c17ef0c5-2b39-44a0-a869-52b5b3adccda', ['brunch-1']],  // 50 Shades of Blue (DRIFT Beach) – sobotni brunch nad morzem w dzień; karta w kategorii nightlife dostawała ikonkę (kontrola 26.12, 11:07)
   ['bb1cd4ab-f43d-462d-a276-884365e43259', ['market-80']],  // Weekend Beach Market at The Beach JBR – dzienny targ pod gołym niebem z ubraniami i dodatkami (kontrola 26.12)
   ['00294580-c627-4334-afd9-98c39401d7c2', ['taekwondo-1']],  // Fujairah Martial Arts Club Championships – zawody sportów walki w hali, taekwondo jest w programie (kontrola 26.12)
   ['33f1b3db-39c0-40cf-96f6-fe4b853fd526', ['hike_rocks-40']],  // Daftah Via Ferrata – grupa w skalistym wadi w górach Hadżar; ścianki halowe nie pasują (kontrola 26.12)

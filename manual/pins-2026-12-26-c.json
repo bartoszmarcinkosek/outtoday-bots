@@ -1,0 +1,28 @@
+{
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "f2027ae9-74af-4f70-80c2-957a15c4c59d",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "9f8fc616-8df3-4bfb-99b3-47b0bf5af37e",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "7eb0dfdf-681d-4c7d-a9b0-a794d42f478e",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  }
+ ]
+}
