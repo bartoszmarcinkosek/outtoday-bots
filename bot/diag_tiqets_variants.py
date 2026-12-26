@@ -4,7 +4,7 @@ import requests
 H = {"Authorization": "Token " + os.environ["TIQETS_API_TOKEN"].strip(), "User-Agent": "OutToday", "Accept": "application/json"}
 out = {}
 for i in open("audit/tiqets_ids.txt").read().split():
-    for path in ("checkout_information", "variants", "availability"):
+    for path in ("availability",):
         r = requests.get(f"https://api.tiqets.com/v2/products/{i}/{path}", headers=H, params={"currency": "AED", "lang": "en"}, timeout=60)
         print("TQ|", i, path, r.status_code)
         if r.ok: out[f"{i}/{path}"] = r.json()
