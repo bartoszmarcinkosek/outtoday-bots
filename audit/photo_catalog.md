@@ -1185,3 +1185,4 @@ soap_craft-40 | GPT 26.12: dłonie wlewają mydło do drewnianej formy, suszone 
 persian_table-40 | GPT 26.12: perskie dania: ryż z berberysem, kebab, gulasz ziołowy, chleb
 vr_play-40 | GPT 26.12: dwie osoby w goglach VR w ciemnym salonie gier
 play_court-40 | GPT 26.12: pusty plac zabaw pod białymi żaglami: drewniana wieża ze zjeżdżalnią, huśtawki, wieczorne światło
+lm_burj_khalifa-35 | prawdziwe zdjęcie: Burj Khalifa nocą od dołu, oświetlone palmy na pierwszym planie
