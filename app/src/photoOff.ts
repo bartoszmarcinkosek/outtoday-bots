@@ -485,4 +485,9 @@ export const PHOTO_OFF = new Set<string>([
   'c22f3c96-d558-44d5-8b08-a14466d5f16c', // Rang Barse Holi 2027 - Dubai's Festival of Colours – AI 2026-12-26: Night concert scene doesn't fit a daytime Holi colour festival at Dubai Creek Park. (było festivals-3)
   '8727f6ed-21a6-4eec-9a02-f64e428a6604', // Christmas Polo Cup 2026 Final Day – AI 2026-12-26: Card is a polo event in daytime at a polo club; photo shows tennis at night. (było sport-3)
   'd6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', // New Year's Eve Fireworks at the Hatta Sign – AI 2026-12-26: Daytime photo for a midnight fireworks event; the card needs a night picture. (było lm_p_hatta-2)
+  'd1812f38-6b9e-4ee5-bef2-3e67d237eeaf', // Qabila New Year's Day Global Night – AI 2026-12-26: A candlelit dinner doesn't match a beach club New Year's nightlife event with a headliner. (było dinner-1)
+  '3a8f1073-0cd0-48dc-9bcc-d71362b2a917', // Classic Retro Moto Show – AI 2026-12-26: Night festival scene for a morning motorcycle show in a park; wrong event type and time. (było festivals-1)
+  'b13f3be3-a3a8-496a-aff6-c3cdffe75d32', // RAKArt Art Festival 2027 – AI 2026-12-26: Shows a music concert, but the card is an art festival with paintings and sculpture. (było festivals-3)
+  '5d2a0ffe-6bd5-49fa-8adf-b29d8973690b', // Fujairah Open 2027 (PULSE) – AI 2026-12-26: Shows padel, but the card is a taekwondo tournament at a martial arts club. (było sport-50)
+  '6de79aa1-80e4-4789-a9cb-342e0dd79590', // Marsana Sunset Waves – AI 2026-12-26: Card is a beach sunset event, but the photo shows inland desert dunes with no sea or beach. (było nature-1)
 ]);

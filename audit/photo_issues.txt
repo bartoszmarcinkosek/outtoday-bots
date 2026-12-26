@@ -548,3 +548,8 @@
 2026-12-26 | event | c22f3c96-d558-44d5-8b08-a14466d5f16c | Rang Barse Holi 2027 - Dubai's Festival of Colours | got festivals-3 | AI: Night concert scene doesn't fit a daytime Holi colour festival at Dubai Creek Park.
 2026-12-26 | event | 8727f6ed-21a6-4eec-9a02-f64e428a6604 | Christmas Polo Cup 2026 Final Day | got sport-3 | AI: Card is a polo event in daytime at a polo club; photo shows tennis at night.
 2026-12-26 | event | d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7 | New Year's Eve Fireworks at the Hatta Sign | got lm_p_hatta-2 | AI: Daytime photo for a midnight fireworks event; the card needs a night picture.
+2026-12-26 | event | d1812f38-6b9e-4ee5-bef2-3e67d237eeaf | Qabila New Year's Day Global Night | got dinner-1 | AI: A candlelit dinner doesn't match a beach club New Year's nightlife event with a headliner.
+2026-12-26 | event | 3a8f1073-0cd0-48dc-9bcc-d71362b2a917 | Classic Retro Moto Show | got festivals-1 | AI: Night festival scene for a morning motorcycle show in a park; wrong event type and time.
+2026-12-26 | event | b13f3be3-a3a8-496a-aff6-c3cdffe75d32 | RAKArt Art Festival 2027 | got festivals-3 | AI: Shows a music concert, but the card is an art festival with paintings and sculpture.
+2026-12-26 | event | 5d2a0ffe-6bd5-49fa-8adf-b29d8973690b | Fujairah Open 2027 (PULSE) | got sport-50 | AI: Shows padel, but the card is a taekwondo tournament at a martial arts club.
+2026-12-26 | event | 6de79aa1-80e4-4789-a9cb-342e0dd79590 | Marsana Sunset Waves | got nature-1 | AI: Card is a beach sunset event, but the photo shows inland desert dunes with no sea or beach.
