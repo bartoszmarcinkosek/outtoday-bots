@@ -1,27 +1,18 @@
-"""Szczegóły występów z oficjalnej strony Cultural Foundation. Tylko odczyt, bez AI."""
-import os, re, sys
+"""Pinezka toru wielbłądów i slajdy posta CLAW (tylko odczyt, bez AI)."""
+import base64, io, os, re, sys, requests
 sys.path.insert(0, os.path.dirname(__file__))
-from playwright.sync_api import sync_playwright
-import run as R
-S = "composed-in-the-uae journey-of-emirati-music neyra zaman-al-wasl al-malid-night kaori-and-por-sorte tiger-who-came-to-tea don-quixote-ballet khaleeji-jazz-by-boom-diwan my-first-ballet european-film-festival-2027 el-marmas the-women-in-my-voice".split()
-with sync_playwright() as p:
-    b = p.chromium.launch(); pg = b.new_page()
-    for s in S:
-        try:
-            r = pg.goto("https://culturalfoundation.ae/en/event/" + s, timeout=45000); pg.wait_for_timeout(3500)
-            t = re.sub(r"\s*\n\s*", " / ", pg.inner_text("body"))
-            i = t.find("PLAN YOUR VISIT"); t = t[i+15:] if i >= 0 else t
-            print("CFD|", s, r.status, "|", t[:2300])
-            for h in pg.eval_on_selector_all("a", "e=>e.map(a=>a.href)"):
-                if re.search("platinumlist|ticketmaster|virginmega|eventbrite", h): print("CFL|", s, h)
-        except Exception as e: print("CFD|", s, type(e).__name__)
-    pg.goto("https://culturalfoundation.ae/en/calendar", timeout=45000); pg.wait_for_timeout(5000)
-    t = pg.inner_text("body"); print("CFN|", len(t), "MAX_TEXT", R.MAX_TEXT, "pozycja La Esmeralda", t.lower().find("esmeralda"), "Neyra", t.lower().find("neyra"))
-    for u in ("https://racearabian.com/en/calendar/", "https://clawbbq.com/ras-al-khaimah/", "https://www.instagram.com/p/DhVZ_Ock4u7/embed/captioned/"):
-        try:
-            r = pg.goto(u, timeout=45000); pg.wait_for_timeout(4000); print("OTH|", u, r.status, re.sub(r"\s*\n\s*", " / ", pg.inner_text("body"))[:1800])
-        except Exception as e: print("OTH|", u, type(e).__name__)
-    b.close()
-db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-for r in db.get("events", {"select": "id,title,start_date,status,source_name,created_at", "venue": "ilike.*Cultural Foundation*", "start_date": "gte.2027-01-01"}): print("CFB|", r)
-print("CF-KONIEC3")
+from instagram import G, ig_user_id  # noqa: E402
+tok = os.environ["IG_ACCESS_TOKEN"]; ig = ig_user_id(tok)
+r = requests.get("https://maps.app.goo.gl/wC524wi18xTAJw417", timeout=30, headers={"User-Agent": "Mozilla/5.0"})
+print("MAP|", r.url[:300], re.findall(r"@?(2[45]\.\d{4,}),(5[56]\.\d{4,})", r.url + r.text)[:3], re.findall(r"!3d(2\d\.\d+)!4d(5\d\.\d+)", r.url + r.text)[:3])
+j = requests.get(f"{G}/{ig}", params={"fields": "business_discovery.username(clawbbqrak){media.limit(12){permalink,media_type,media_url,children{media_url,media_type}}}", "access_token": tok}, timeout=40).json()
+from PIL import Image
+for m in (j.get("business_discovery", {}).get("media") or {}).get("data", []):
+    if "DhVZ_Ock4u7" in m["permalink"]:
+        us = [c.get("media_url") for c in (m.get("children") or {}).get("data", []) if c.get("media_type") == "IMAGE"] or [m.get("media_url")]
+        print("IMGN|", len(us), m["media_type"])
+        for i, u in enumerate([u for u in us if u][:5]):
+            im = Image.open(io.BytesIO(requests.get(u, timeout=40).content)).convert("RGB"); im.thumbnail((620, 780)); o = io.BytesIO(); im.save(o, "JPEG", quality=55)
+            s = base64.b64encode(o.getvalue()).decode()
+            for k in range(0, len(s), 8000): print(f"IMG|{i}|{s[k:k+8000]}|")
+print(str(j)[:200] if "error" in j else ""); print("CLAW-KONIEC")
