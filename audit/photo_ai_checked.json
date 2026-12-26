@@ -4009,6 +4009,11 @@
 "photo": "brunch-5",
 "verdict": "OK"
 },
+"25c656a6-620f-4ff5-8b42-92a5ba39510d": {
+"date": "2026-12-26",
+"photo": "orchestra-80",
+"verdict": "OK"
+},
 "25ef8003-7154-44fb-8847-26dd44ab099a": {
 "date": "2026-12-23",
 "photo": "dinner-10",
@@ -6014,6 +6019,11 @@
 "photo": "dinner-7",
 "verdict": "OK"
 },
+"39f9830e-8f34-4972-8a38-314d287c3e70": {
+"date": "2026-12-26",
+"photo": "market-2",
+"verdict": "OK"
+},
 "3a07322e-04f1-41bc-99c4-20e7e0b30b3d": {
 "date": "2026-12-23",
 "photo": "happy_hour-7",
@@ -6672,6 +6682,11 @@
 "3faaaf33-9ac5-4b31-8e59-1e09422a9b98": {
 "date": "2026-12-23",
 "photo": "running-1",
+"verdict": "OK"
+},
+"3fb0bde9-a330-4c5e-a1d4-c5ad4ede9d52": {
+"date": "2026-12-26",
+"photo": "daytrips-61",
 "verdict": "OK"
 },
 "3fb0e436-c677-4741-b1b3-6906ae4f8abb": {
@@ -9784,6 +9799,11 @@
 "photo": "festivals-1",
 "verdict": "OK"
 },
+"5f0fc146-3eb7-4f69-8d8c-7b5c808b3a41": {
+"date": "2026-12-26",
+"photo": "jazz-1",
+"verdict": "OK"
+},
 "5f163a9b-63a5-4961-962e-fb8cffca631f": {
 "date": "2026-12-23",
 "photo": "kids-4",
@@ -11049,6 +11069,11 @@
 "photo": "parks-63",
 "verdict": "OK"
 },
+"6b70c579-fac4-4bcf-b86b-bd8c563df634": {
+"date": "2026-12-26",
+"photo": "theatre-40",
+"verdict": "OK"
+},
 "6b795e9c-ea91-4b8e-a632-a21a20c62031": {
 "date": "2026-12-23",
 "photo": "lm_p_sharjah_aquarium-1",
@@ -11443,6 +11468,11 @@
 "date": "2026-12-25",
 "photo": "festivals-1",
 "verdict": "BAD"
+},
+"7003543e-a19a-4c3f-8892-f79f3ac71202": {
+"date": "2026-12-26",
+"photo": "theatre-81",
+"verdict": "OK"
 },
 "700b433d-a2a9-40cf-8d87-c636239259f2": {
 "date": "2026-12-23",
@@ -14829,6 +14859,11 @@
 "photo": "yoga-51",
 "verdict": "OK"
 },
+"91becfc9-5d67-4d67-9b68-b5ef08fa6149": {
+"date": "2026-12-26",
+"photo": "heritage-1",
+"verdict": "OK"
+},
 "91bf68aa-e0b5-4746-8442-08d02ec46606": {
 "date": "2026-12-23",
 "photo": "painting-1",
@@ -17879,6 +17914,11 @@
 "photo": "museums-1",
 "verdict": "OK"
 },
+"b04ab64f-ebbb-4670-922e-150f8dd570d9": {
+"date": "2026-12-26",
+"photo": "theatre-50",
+"verdict": "OK"
+},
 "b04b87b9-69fa-4d9e-a97a-01d5da0c4add": {
 "date": "2026-12-19",
 "photo": "nightlife-61",
@@ -19434,6 +19474,11 @@
 "photo": "comedy-50",
 "verdict": "OK"
 },
+"bf33062f-0a31-4553-a410-88e03ad14936": {
+"date": "2026-12-26",
+"photo": "orchestra-80",
+"verdict": "OK"
+},
 "bf4c29e8-1999-45f0-8ea6-51dd1bed4ebf": {
 "date": "2026-12-23",
 "photo": "flying-1",
@@ -20039,6 +20084,11 @@
 "photo": "candlelight-4",
 "verdict": "OK"
 },
+"c5aff138-51c1-487d-b6f9-14563e9d693f": {
+"date": "2026-12-26",
+"photo": "cinema_indoor-2",
+"verdict": "OK"
+},
 "c5b81fcd-3cca-4966-b97d-2270170a70ae": {
 "date": "2026-12-15",
 "photo": "culture-1",
@@ -20067,6 +20117,11 @@
 "c5cf693f-84c1-4c5b-b49f-0c7406713381": {
 "date": "2026-12-23",
 "photo": "lm_p_dubai_desert_conservation_re-1",
+"verdict": "OK"
+},
+"c5de062a-2aec-415a-8bb9-56fbaf69187e": {
+"date": "2026-12-26",
+"photo": "nightlife-2",
 "verdict": "OK"
 },
 "c5e5af7b-3751-44c9-852a-e910420091c1": {
@@ -20442,6 +20497,11 @@
 "c96cb8d8-780a-4364-836f-a4bbd542ae42": {
 "date": "2026-11-30",
 "photo": "lm_p_hindu_temple_dubai-1",
+"verdict": "OK"
+},
+"c979469b-4334-42ed-a60b-a06da00ffb66": {
+"date": "2026-12-26",
+"photo": "concert-8",
 "verdict": "OK"
 },
 "c9c61846-029b-40d4-90b4-b67a79ff9046": {
@@ -24484,6 +24544,11 @@
 "photo": "skatepark-80",
 "verdict": "OK"
 },
+"f099844c-5130-417a-8cf6-068e5f2e65ee": {
+"date": "2026-12-26",
+"photo": "jazz-1",
+"verdict": "OK"
+},
 "f0a53356-8ca5-4d17-8fff-0d08776677db": {
 "date": "2026-12-23",
 "photo": "nye-50",
@@ -24952,6 +25017,11 @@
 "f51e86da-b2fe-4e8a-ae97-47d6afafbcf4": {
 "date": "2026-12-23",
 "photo": "nye-4",
+"verdict": "OK"
+},
+"f522d99e-6167-4276-8183-73929ff367b7": {
+"date": "2026-12-26",
+"photo": "concert-7",
 "verdict": "OK"
 },
 "f52ed232-185e-4584-95df-8ed850409ac7": {
@@ -25682,6 +25752,11 @@
 "fbbd6d1e-8b3f-4d60-a541-3d6d50933acc": {
 "date": "2026-12-23",
 "photo": "dinner-35",
+"verdict": "OK"
+},
+"fbc174b2-4652-4b02-b64b-25f05a1f96c2": {
+"date": "2026-12-26",
+"photo": "theatre-1",
 "verdict": "OK"
 },
 "fbcc943e-7d3b-4dd2-a2a5-defcc620fcfb": {
