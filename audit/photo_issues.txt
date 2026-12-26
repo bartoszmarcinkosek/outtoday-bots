@@ -553,3 +553,5 @@
 2026-12-26 | event | b13f3be3-a3a8-496a-aff6-c3cdffe75d32 | RAKArt Art Festival 2027 | got festivals-3 | AI: Shows a music concert, but the card is an art festival with paintings and sculpture.
 2026-12-26 | event | 5d2a0ffe-6bd5-49fa-8adf-b29d8973690b | Fujairah Open 2027 (PULSE) | got sport-50 | AI: Shows padel, but the card is a taekwondo tournament at a martial arts club.
 2026-12-26 | event | 6de79aa1-80e4-4789-a9cb-342e0dd79590 | Marsana Sunset Waves | got nature-1 | AI: Card is a beach sunset event, but the photo shows inland desert dunes with no sea or beach.
+2026-12-26 | event | a19b67b0-f8f8-49ed-b6c8-645a65842997 | Latin Jazz | got jazz-1 | AI: Shows a live jazz performance by men, not a ladies-only dance class.
+2026-12-26 | event | 7d4c634f-afd1-45c9-9f9f-b29d879ab9aa | BIOXAL At Euphoria | got concert-50 | AI: Clearly night picture for a 14:00 daytime event.
