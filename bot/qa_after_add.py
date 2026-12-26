@@ -457,6 +457,20 @@ for e in {x["id"]: x for x in events}.values():
               and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam link, miejsce, dzień i godzina): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 27.12.2026 03:07 (część I): ten sam post Instagrama dawał dwie karty tego samego wydarzenia pod innym tytułem – „New Year's Day
+        # Party at Monkey Bar” i „New Year's Day Party with Patch, Maamgi and Moudah” (1.01), dwa koncerty w Arte Museum (27.12); reguła
+        # z 21.12 pomijała linki Instagrama i wymagała godziny. Ten sam post + to samo miejsce + ten sam dzień startu i końca = druga
+        # karta tego samego. Post z kilkoma lokalami (Marcella i Hunter & Barrel) albo z kilkoma terminami (miesięczny program klubu)
+        # przechodzi, bo różni się miejsce albo dzień.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"]
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", e.get("official_url") or "")
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", o.get("official_url") or "")
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", e["official_url"]).group(1)
+              == re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", o["official_url"]).group(1)
+              and _same_venue(o.get("venue"), e.get("venue")) and (o.get("end_date") or o["start_date"]) == ed.isoformat()
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])  # kolacja 19:00 i after-party 23:00 z jednego posta to dwie karty
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam post Instagrama, miejsce i dzień): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
         # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
         # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu

@@ -524,6 +524,7 @@
    "id": "nyuad_public_programs",
    "name": "NYU Abu Dhabi Public Programs",
    "city": "Abu Dhabi",
+   "hint": "Skip events marked 'By Invitation' (closed academic workshops and conferences); return only events open to the public.",
    "single_venue": false,
    "urls": [
     "https://publicprograms.nyuad.nyu.edu/en/events.html"

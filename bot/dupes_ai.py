@@ -24,8 +24,22 @@ def main():
     lines = [l.strip() for l in sys.stdin if re.match(r"D[123]\|", l)]
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {}
     todo = []
+    # 27.12.2026 03:07 (kontrola jakości, część I): pary sprawdzone ręcznie jako RÓŻNE (audit/dup_ok.txt, not_dups.txt,
+    # qa_not_dupes.txt) wracały co noc jako DUP| – dwa rejsy sylwestrowe z jednej przystani 3 noce z rzędu, Leo & Loona,
+    # dwie kręgielnie, Burj Khalifa At the Top / SKY. Ocena AI zapisana w dupes_judged.json nie znała tych plików.
+    ok = set()
+    for fn in ("dup_ok.txt", "not_dups.txt", "qa_not_dupes.txt"):
+        try:
+            for ln in open(os.path.join(ROOT, "audit", fn), encoding="utf-8"):
+                m = re.match(r"\s*([0-9a-f]{8})[0-9a-f-]*\s+([0-9a-f]{8})[0-9a-f-]*", ln)
+                if m:
+                    ok.add(frozenset(m.groups()))
+        except OSError:
+            pass
     for l in lines:
         ids = sorted(re.findall(r"#([0-9a-f-]{36})", l))
+        if len(ids) == 2 and frozenset(i[:8] for i in ids) in ok:
+            continue
         if len(ids) == 2:
             k = "|".join(ids)
             if k in state:

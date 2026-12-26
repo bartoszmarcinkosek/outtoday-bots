@@ -28,3 +28,11 @@ f2fae414 7c8a9cff # Candlelight – dwa programy
 794dbdc3 c65947bc # 23.12: Dubai Bowling Centre ≠ Dubai International Bowling Centre (dwie kręgielnie)
 9edc8a49 a505ba65 # 24.12: dwa różne rejsy sylwestrowe z tej samej przystani (Yacht od AED 799 i Sapphire od AED 1299)
 9edc8a49 a505ba65 # dwa różne rejsy sylwestrowe (inne godziny i ceny)
+0bf12b17 7c124fa2 # 27.12: Abu Dhabi Falcon Hospital (miejsce) i wycieczka z odbiorem z hotelu (Viator) – dwie różne karty
+dcd2db5b eae703e6 # 27.12: Kidz Factory – Galleria i Dalma Mall to dwa oddziały
+168adf60 e0da0c0e # 27.12: dwa różne safari (Viator i Platinumlist, inni organizatorzy i ceny)
+3af164f2 5852fe77 # 27.12: łódź z grillem i zwykła łódź do samodzielnego pływania – dwa różne produkty
+5aabc31c 6516fccb # 27.12: dwa różne rejsy dhow w Marinie (inne strony biletów, godziny i ceny)
+76fd7a41 93fb08d5 # 27.12: dwie różne wycieczki skuterem (GetYourGuide i Viator, inni organizatorzy)
+aa4b050c bb31fc36 # 27.12: Burj Khalifa At the Top i At the Top SKY – dwa bilety
+6e664b75 931f1001 # 27.12: sylwester w Marcella i w Hunter & Barrel – dwie restauracje z jednego posta

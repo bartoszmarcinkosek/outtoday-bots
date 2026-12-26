@@ -1,0 +1,253 @@
+{
+ "note": "Kontrola 03:07 (27.12.2026): poprawki po sprawdzeniu stron organizatorów / sprzedawców biletów / postów oficjalnych kont. Zdjęte: duplikaty (Vagabond – Yulia Niko, BADBOX w The Penthouse, Jazz to Havana, impreza noworoczna w Monkey Bar, koncert w Arte Museum, MINT Market, Sunday Roast w PJ O'Reilly's), Candlelight Michael Jackson (Fever: brak biletów), warsztat NYUAD tylko na zaproszenie, oferty jednorazowe po terminie (Boxing Day Brunch, Winter Bonfire Night), miejsce Kite Surf Beach Center wpisane w Dubaju (to ośrodek w Umm Al Quwain, który ma już własną kartę).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "6d9ced08-ef6c-4241-9fff-ab47c4c389a1",
+   "set": {
+    "start_time": "13:00"
+   },
+   "expect": "ROKA"
+  },
+  {
+   "table": "events",
+   "id": "6dc76779-2d12-45f4-a2bd-6ff2f0c7ec84",
+   "set": {
+    "start_time": "20:00"
+   },
+   "expect": "Valencia"
+  },
+  {
+   "table": "events",
+   "id": "88f96f8d-24fb-4cf2-b5d7-83c11e362f3f",
+   "set": {
+    "start_time": "21:00",
+    "price_text": "From AED 100"
+   },
+   "expect": "Olympiacos"
+  },
+  {
+   "table": "events",
+   "id": "792db0e9-628f-477e-81b6-72d6fd476cce",
+   "set": {
+    "price_text": "Free entry with online RSVP",
+    "is_free": true,
+    "end_time": "23:30",
+    "description": "MadCat Comedy's roast of the year 2026, Abu Dhabi edition, with comedian Miqdaad D on stage at Easy Tiger in Al Ain Palace Hotel."
+   },
+   "expect": "Roast of 2026"
+  },
+  {
+   "table": "events",
+   "id": "73aed5eb-02e4-4294-a244-d7350a95b6c4",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "From AED 550 · kids 6–12 AED 225 · under 6 free",
+    "description": "A New Year's Eve party at Orange Feels Bar & Lounge with live food stations, DJ entertainment, crackers and festive props, and the Burj Khalifa countdown shown live on TV. An after-party runs from midnight until 3 AM."
+   },
+   "expect": "Orange After Dark"
+  },
+  {
+   "table": "events",
+   "id": "96e65fb1-6ec8-406e-870a-0d68bd842f72",
+   "set": {
+    "kid_friendly": true
+   },
+   "expect": "Ajman Saray"
+  },
+  {
+   "table": "events",
+   "id": "02c64c07-4c73-444d-bd42-32d016ce370b",
+   "set": {
+    "kid_friendly": true
+   },
+   "expect": "Sharjah New Year"
+  },
+  {
+   "table": "events",
+   "id": "5d2a0ffe-6bd5-49fa-8adf-b29d8973690b",
+   "set": {
+    "description": "Fujairah Open 2027 is a five-day taekwondo tournament at Fujairah Martial Arts Club, held under the theme PULSE."
+   },
+   "expect": "Fujairah Open"
+  },
+  {
+   "table": "events",
+   "id": "abcf3de2-a196-4c71-9e0a-6a9e48ec95b2",
+   "set": {
+    "description": "The Stray Dogs Center's weekly adoption day returns after a one-week holiday break, giving families a chance to meet rescue dogs looking for a home."
+   },
+   "expect": "Stray Dogs"
+  },
+  {
+   "table": "events",
+   "id": "765e055f-36c4-425d-a92d-a973f8ff3266",
+   "set": {
+    "description": "A New Year's Eve countdown in the Licensed Area of DXB Winter Festival, with drinks and company as the year turns."
+   },
+   "expect": "Licensed Area"
+  },
+  {
+   "table": "events",
+   "id": "9470b6e8-1522-4115-8528-5a4412e56858",
+   "set": {
+    "description": "A New Year's Eve seafood feast by the water at Ibn AlBahr on Al Reem Island. Perla Farhat & the Band perform live on stage, with DJ El Bash on the decks."
+   },
+   "expect": "Seafood Feast"
+  },
+  {
+   "table": "events",
+   "id": "2be586b3-114f-4955-820a-fb78cc680d94",
+   "set": {
+    "description": "A special edition of the Family Affair party on the first Friday of the year, with DJs Makten, Mister Levier, Sonya, Kenrick Chance and Moky playing R&B, hip-hop and Afrobeats."
+   },
+   "expect": "Family Affair"
+  },
+  {
+   "table": "events",
+   "id": "6a17b5e5-b7cb-4438-b8de-7ab695cfbfb4",
+   "set": {
+    "description": "Ten teams compete for the Emaar Polo Cup, now in its 8th edition, at Dubai Polo & Equestrian Club."
+   },
+   "expect": "Emaar Polo Cup"
+  },
+  {
+   "table": "events",
+   "id": "4452d812-28f3-4e9c-8e72-04231db92a1a",
+   "set": {
+    "title": "Season of Joy at Al Wahda Mall",
+    "description": "A family programme at Al Wahda Mall with a Ring Toss Challenge, Kid's Craft Corner, Balloon Pop Challenge and a Games Zone."
+   },
+   "expect": "Season of Joy"
+  },
+  {
+   "table": "events",
+   "id": "5cca8dcb-3ea3-4d51-b77d-846d3e64251d",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Vagabond"
+  },
+  {
+   "table": "events",
+   "id": "9b7870ca-c082-44d4-98b8-d95c61126ad7",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Mariobadbox"
+  },
+  {
+   "table": "events",
+   "id": "222c25d2-9448-4da8-ab5f-4b7ecb437454",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Jazz to Havana"
+  },
+  {
+   "table": "events",
+   "id": "e7401ae4-dedf-44b5-8ec1-2404c630c4d3",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Candlelight"
+  },
+  {
+   "table": "events",
+   "id": "ea8f62ed-97af-499a-8455-cc09f14927f5",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "New Year's Day Party at Monkey Bar"
+  },
+  {
+   "table": "events",
+   "id": "ba3f987c-5f1d-4c73-b531-e04f5b02bf68",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Christmas Piano and Vocal"
+  },
+  {
+   "table": "events",
+   "id": "4fe2237f-6a29-4f27-abd5-95c98a5f33f3",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Festive Market by MINT"
+  },
+  {
+   "table": "events",
+   "id": "a9e9ccf6-14e1-439b-8ee3-4fa770d2c0df",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Conformal Probability"
+  },
+  {
+   "table": "deals",
+   "id": "1867da77-f483-4abd-b67e-a0d705458e6b",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Sunday Unlimited Roast"
+  },
+  {
+   "table": "deals",
+   "id": "0d51489c-d878-4df6-aefd-a28eb5daea24",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Boxing Day Brunch"
+  },
+  {
+   "table": "deals",
+   "id": "76dfdbff-75c8-4abc-ae82-045cdc4ec8ed",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Winter Bonfire"
+  },
+  {
+   "table": "deals",
+   "id": "ef22d9d8-cf64-42b8-b0ad-8a73d7f77dd1",
+   "set": {
+    "valid_until": null
+   },
+   "expect": "House Rules"
+  },
+  {
+   "table": "deals",
+   "id": "7fde142f-2d72-45ec-8ae9-3c4119b46b0b",
+   "set": {
+    "details": "Thursday club night at The Penthouse, FIVE Palm Jumeirah, with headline DJs from 10PM."
+   },
+   "expect": "Skyline Thursdays"
+  },
+  {
+   "table": "deals",
+   "id": "359ff761-7e15-4ada-b646-e5c5d84f2835",
+   "set": {
+    "deal_type": "lunch"
+   },
+   "expect": "Premium Afternoon Tea"
+  },
+  {
+   "table": "places",
+   "id": "3567cc60-6fb0-43f0-b247-74b0abb6f9e1",
+   "set": {
+    "price_text": "From AED 900",
+    "kid_friendly": true
+   },
+   "expect": "Sunset desert safari"
+  },
+  {
+   "table": "places",
+   "id": "7b9fc27a-6bd8-4831-ba0e-16c221d4f20e",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Kite Surf Beach Center"
+  }
+ ]
+}
