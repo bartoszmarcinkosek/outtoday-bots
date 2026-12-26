@@ -1,0 +1,50 @@
+{
+ "note": "26.12.2026: sylwestry – pinezki i zatwierdzenie po obejrzeniu zdjęć",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0d2a3987-9a5e-4b44-88e0-9ccb32bde5fc",
+   "expect": "New Year's Eve Poo",
+   "set": {
+    "lat": 25.769184,
+    "lng": 55.938551
+   }
+  },
+  {
+   "table": "events",
+   "id": "436dd32a-e8bc-4dd5-9cfa-4206af459fa9",
+   "expect": "New Year's Eve Gal",
+   "set": {
+    "lat": 25.22793,
+    "lng": 55.320481
+   }
+  },
+  {
+   "table": "events",
+   "id": "b1714eeb-622e-4d97-8bee-7eabfbe31806",
+   "expect": "MYA's Grand Opera ",
+   "set": {
+    "lat": 25.197044,
+    "lng": 55.278952,
+    "venue": "MYA Dubai, The Dubai Mall"
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "0d2a3987-9a5e-4b44-88e0-9ccb32bde5fc",
+  "ecaf2368-5264-48fa-83f8-d0391bc8a97d",
+  "436dd32a-e8bc-4dd5-9cfa-4206af459fa9",
+  "195d1401-aa27-4142-a0c2-2a7525369df9",
+  "2c5bec8c-c6ef-44eb-b4f8-bae3782bdcad",
+  "37361863-94f6-44f3-a0ba-2b6509cb731b",
+  "37dd6d0d-8efa-4509-ab3e-50c3417f47d0",
+  "5f3c50cb-9e87-46db-8b7f-14b2b5377551",
+  "97b8c72b-2b6b-4abe-bb6a-2e6792e4b945",
+  "b1714eeb-622e-4d97-8bee-7eabfbe31806",
+  "b8f1872e-e051-43df-a188-30bed2c50a1b",
+  "d61a7155-facd-4272-a9c8-bfdfe5855281",
+  "d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7",
+  "6e664b75-bfc0-4f24-80b8-d820b75df084",
+  "ae9378d3-ff57-4d1d-bbd8-235999bcc73a"
+ ]
+}

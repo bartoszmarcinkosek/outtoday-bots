@@ -1829,6 +1829,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', ['lm_p_hatta-2']],  // New Year's Eve Fireworks at the Hatta Sign (sylwestry 26.12, obejrzane)
+  ['37361863-94f6-44f3-a0ba-2b6509cb731b', ['nye-52']],  // New Year's Eve Beach Gala at Sandy Beach Hotel (sylwestry 26.12, obejrzane)
+  ['37dd6d0d-8efa-4509-ab3e-50c3417f47d0', ['nye-50']],  // New Year's Eve at The Els Club (sylwestry 26.12, obejrzane)
+  ['b1714eeb-622e-4d97-8bee-7eabfbe31806', ['nye-2']],  // MYA's Grand Opera New Year's Eve (sylwestry 26.12, obejrzane)
+  ['195d1401-aa27-4142-a0c2-2a7525369df9', ['nye-50']],  // Yalumba New Year's Eve Masquerade Ball (sylwestry 26.12, obejrzane)
+  ['97b8c72b-2b6b-4abe-bb6a-2e6792e4b945', ['nye_italian-60']],  // New Year's Eve at Bentley Kitchen (sylwestry 26.12, obejrzane)
+  ['b8f1872e-e051-43df-a188-30bed2c50a1b', ['nye-50']],  // COYA's Golden Incan New Year's Eve (sylwestry 26.12, obejrzane)
+  ['a9226ff2-5ee5-4422-b307-378b2ce257a2', ['nye_italian-60']],  // New Year's Eve Canapé Party (sylwestry 26.12, obejrzane)
+  ['ae9378d3-ff57-4d1d-bbd8-235999bcc73a', ['brunch-51']],  // New Year's Day Lunch at COYA Dubai (sylwestry 26.12, obejrzane)
   ['bf33062f-0a31-4553-a410-88e03ad14936', ['orchestra-80']],  // Composed in the UAE – orkiestra (WhatsApp + Cultural Foundation 26.12)
   ['c979469b-4334-42ed-a60b-a06da00ffb66', ['concert-8']],  // Journey of Emirati Music – muzycy na scenie amfiteatru (WhatsApp + Cultural Foundation 26.12)
   ['25c656a6-620f-4ff5-8b42-92a5ba39510d', ['orchestra-80']],  // Zaman Al Wasl – orkiestra (WhatsApp + Cultural Foundation 26.12)
