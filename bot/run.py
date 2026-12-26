@@ -1200,6 +1200,26 @@ DAILY_HOSTS = ("platinumlist", "feverup", "eventbrite", "meetup.com", "hopasport
                "coca-cola-arena", "etihadarena", "virginmegastore")
 
 
+def follow_links(links: list, base: str, follow: dict, known: list[str]) -> list[str]:
+    """Podstrony wydarzeń z kalendarza bez dat (źródło z polem "follow": {"link", "skip", "max", "cut_after"})."""
+    out: list[str] = []
+    for _, u in links:
+        u = urljoin(base, u or "").split("#")[0].split("?")[0]
+        if re.search(follow["link"], u) and not (follow.get("skip") and re.search(follow["skip"], u)) and u not in known and u not in out:
+            out.append(u)
+    return out[:int(follow.get("max", 30))]
+
+
+def cut_page(page: dict, marker: str) -> dict:
+    """Ucina „podobne wydarzenia” pod treścią: bez cudzych dat i bez fałszywych zmian strony."""
+    page = dict(page)
+    for k in ("text", "full_text"):
+        t = page.get(k) or ""
+        i = t.find(marker)
+        page[k] = t[:i] if i > 200 else t
+    return page
+
+
 def is_daily(src: dict, url: str) -> bool:
     return bool(src.get("daily")) or any(h in url.lower() for h in DAILY_HOSTS)
 
@@ -1284,7 +1304,9 @@ def main() -> int:
             for src in sources:
                 if len(accepted) >= args.max_items:
                     break
-                for url in src["urls"]:
+                # 26.12.2026: kalendarze, które na liście nie podają dat (np. Cultural Foundation) – "follow" dokłada podstrony wydarzeń
+                urls, follow = list(src["urls"]), src.get("follow") or {}
+                for url in urls:
                     log = {"source": src["name"], "url": url, "status": "", "found": 0, "kept": 0}
                     source_log.append(log)
                     # Oszczędność: codziennie tylko sprzedawcy biletów i duże hale; reszta co RECHECK_DAYS dni.
@@ -1317,6 +1339,10 @@ def main() -> int:
                             log["status"] = f"błąd pobierania: {type(e).__name__}"
                             print(f"- {src['name']}: {log['status']} {e}")
                             continue
+                        if follow and url in src["urls"]:
+                            urls += follow_links(page["links"], page["final_url"], follow, urls)
+                        elif follow.get("cut_after"):
+                            page = cut_page(page, follow["cut_after"])
                         text = page["text"] or ""
                         log["status"] = f"HTTP {page['status']}, {len(text)} znaków"
                         print(f"- {src['name']}: {log['status']}")
