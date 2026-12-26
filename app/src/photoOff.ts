@@ -481,4 +481,5 @@ export const PHOTO_OFF = new Set<string>([
   '792db0e9-628f-477e-81b6-72d6fd476cce', // The Roast of 2026 – AI 2026-12-25: Shows a meal, not a comedy show or stage event; matches only the word 'roast'. (było roast-1)
   'feaf6625-3481-4a0f-91c7-867011d1f231', // Dubai AI Meetup – AI 2026-12-25: Shows an art drawing class with a child, not a tech meetup or AI talk. (było workshop-81)
   'c17ef0c5-2b39-44a0-a869-52b5b3adccda', // 50 Shades of Blue – AI 2026-12-25: Event starts at 13:00 in the afternoon, but the photo is a clearly night-time party scene. (było dj-1)
+  'c22f3c96-d558-44d5-8b08-a14466d5f16c', // Rang Barse Holi 2027 - Dubai's Festival of Colours – AI 2026-12-26: Night concert scene doesn't fit a daytime Holi colour festival at Dubai Creek Park. (było festivals-3)
 ]);
