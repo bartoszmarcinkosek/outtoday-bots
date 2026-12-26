@@ -81,3 +81,4 @@ c04207aa-92d1-4ef9-95e8-f5229f446eb1 96c757b8-10d1-4bc7-bcd6-c7a675235f16 # Emaa
 aa4b050c-3877-4f8c-abdc-84095aac8b78 bb31fc36-0f72-48c2-b5a2-18a39acff371 # Burj Khalifa: różne bilety i piętra (25.12)
 aa4b050c-3877-4f8c-abdc-84095aac8b78 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
 bb31fc36-0f72-48c2-b5a2-18a39acff371 bca6116d-e151-4cc7-a4fa-d0343061c3b3 # Burj Khalifa: różne bilety i piętra (25.12)
+aa4b050c-3877-4f8c-abdc-84095aac8b78 bb31fc36-0f72-48c2-b5a2-18a39acff371  # 26.12: Burj Khalifa At the Top (poziomy 124–125) i At the Top SKY (poziom 148) – dwa różne bilety
