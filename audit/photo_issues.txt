@@ -546,3 +546,4 @@
 2026-12-25 | event | feaf6625-3481-4a0f-91c7-867011d1f231 | Dubai AI Meetup | got workshop-81 | AI: Shows an art drawing class with a child, not a tech meetup or AI talk.
 2026-12-25 | event | c17ef0c5-2b39-44a0-a869-52b5b3adccda | 50 Shades of Blue | got dj-1 | AI: Event starts at 13:00 in the afternoon, but the photo is a clearly night-time party scene.
 2026-12-26 | event | c22f3c96-d558-44d5-8b08-a14466d5f16c | Rang Barse Holi 2027 - Dubai's Festival of Colours | got festivals-3 | AI: Night concert scene doesn't fit a daytime Holi colour festival at Dubai Creek Park.
+2026-12-26 | event | 8727f6ed-21a6-4eec-9a02-f64e428a6604 | Christmas Polo Cup 2026 Final Day | got sport-3 | AI: Card is a polo event in daytime at a polo club; photo shows tennis at night.
