@@ -1,0 +1,262 @@
+{
+ "note": "26.12.2026: paczki WhatsApp od Bartosza + oficjalny kalendarz Cultural Foundation",
+ "events": [
+  {
+   "title": "Composed in the UAE: Eid Al Faraj & Ibrahim Jumaa",
+   "category": "music",
+   "start_date": "2027-01-15",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "The UAE National Orchestra's Arabic ensemble, with chorus and soloists, plays 16 well-loved songs by two early Emirati composers. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/composed-in-the-uae",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "From AED 100",
+   "price_min_aed": 100
+  },
+  {
+   "title": "Journey of Emirati Music: Echoes of the Emirates",
+   "category": "music",
+   "start_date": "2027-01-15",
+   "venue": "Al Hosn Amphitheatre, Al Hosn Festival",
+   "city": "Abu Dhabi",
+   "description": "Five Emirati artists sing traditional melodies, poetry and new songs at the open-air Al Hosn Amphitheatre, as part of Al Hosn Festival. Check the schedule for concert nights. Ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/journey-of-emirati-music",
+   "source_name": "Cultural Foundation (official site)",
+   "end_date": "2027-01-30",
+   "is_free": true
+  },
+  {
+   "title": "neYRA: Lithuanian Folk Meets Jazz",
+   "category": "music",
+   "start_date": "2027-02-05",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "Singer Veronika ChiChi and pianist Dmitrij Golovanov turn old Lithuanian folk songs into live jazz with plenty of improvisation. In the amphitheatre, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/neyra",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "AED 75",
+   "price_min_aed": 75
+  },
+  {
+   "title": "Zaman Al Wasl: A Night of Arabic Classics",
+   "category": "music",
+   "start_date": "2027-02-19",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "The UAE National Orchestra plays favourites from the golden age of Arabic song, including Umm Kulthum, Sayed Darwish and Mohamed Abdel Wahab. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/zaman-al-wasl",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "21:00",
+   "price_text": "Tickets not on sale yet"
+  },
+  {
+   "title": "Al Malid Night",
+   "category": "music",
+   "start_date": "2027-02-26",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "An evening of Al Malid, the Emirati tradition of devotional poetry and group chanting in praise of the Prophet Muhammad. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/al-malid-night",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "21:00",
+   "is_free": true
+  },
+  {
+   "title": "Kaori and Por Sorte: Bolshoi Theatre School in Brazil",
+   "category": "music",
+   "start_date": "2027-04-09",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "Eighteen young dancers from the Bolshoi's school in Brazil perform two contemporary pieces by Brazilian choreographers. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/kaori-and-por-sorte",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "Tickets not on sale yet"
+  },
+  {
+   "title": "The Tiger Who Came to Tea – Live on Stage",
+   "category": "music",
+   "start_date": "2027-04-16",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "Judith Kerr's picture book comes to the stage: a hungry tiger joins Sophie for tea and eats everything in the house. Songs and audience fun for children from age 2.",
+   "official_url": "https://culturalfoundation.ae/en/event/tiger-who-came-to-tea",
+   "source_name": "Cultural Foundation (official site)",
+   "end_date": "2027-04-17",
+   "price_text": "Tickets not on sale yet",
+   "kid_friendly": true
+  },
+  {
+   "title": "Don Quixote Ballet",
+   "category": "music",
+   "start_date": "2027-04-24",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "Soloists from leading Russian theatres, including the Bolshoi and Mariinsky, dance the lively story of Kitri and Basilio in sunny Spain. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/don-quixote-ballet",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "Tickets not on sale yet"
+  },
+  {
+   "title": "My First Ballet: The Sleeping Beauty",
+   "category": "music",
+   "start_date": "2027-04-25",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "A gentle introduction to ballet for families, with Tchaikovsky's music and soloists from leading Russian theatres telling Princess Aurora's story. Ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/my-first-ballet",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "Tickets not on sale yet",
+   "kid_friendly": true
+  },
+  {
+   "title": "Khaleeji Jazz by Boom Diwan",
+   "category": "music",
+   "start_date": "2027-05-01",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "Boom Diwan mixes driving Gulf rhythms with modern jazz, joined by New York drummer Elé Howell and bassist Rashaan Carter. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/khaleeji-jazz-by-boom-diwan",
+   "source_name": "Cultural Foundation (official site)",
+   "start_time": "20:00",
+   "price_text": "Tickets not on sale yet"
+  },
+  {
+   "title": "European Film Festival 2027",
+   "category": "culture",
+   "start_date": "2027-05-24",
+   "venue": "Cultural Foundation",
+   "city": "Abu Dhabi",
+   "description": "A week of films from across Europe, from award winners to new directors, organised by the EU Delegation to the UAE. In the auditorium, ages 6 and up.",
+   "official_url": "https://culturalfoundation.ae/en/event/european-film-festival-2027",
+   "source_name": "Cultural Foundation (official site)",
+   "end_date": "2027-05-30",
+   "price_text": "Tickets not on sale yet"
+  },
+  {
+   "title": "RAK Night Market (29–31 Jan)",
+   "category": "festivals",
+   "start_date": "2027-01-29",
+   "end_date": "2027-01-31",
+   "start_time": "17:00",
+   "end_time": "23:00",
+   "venue": "Outdoor area, RAK Exhibition Center",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "description": "Last weekend of the winter season at the RAK Exhibition Center: food stalls, local shopping and family entertainment every Friday, Saturday and Sunday evening.",
+   "official_url": "https://www.instagram.com/p/DhKPOO5IoR0/",
+   "source_name": "RAK Expo Centre (official Instagram)"
+  },
+  {
+   "title": "One Night, Endless Celebrations with INNA",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "end_date": "2027-01-01",
+   "venue": "Rixos Al Mairid Ras Al Khaimah",
+   "city": "Ras Al Khaimah",
+   "price_text": "AED 5,499 for two adults (UAE residents, one-night stay)",
+   "description": "New Year's Eve stay with a gala dinner, a live show by INNA, fireworks, an after-party and brunch on 1 January. The price is for UAE residents with a valid Emirates ID.",
+   "official_url": "https://www.instagram.com/p/DhAX1A1CLZ_/",
+   "registration_required": true,
+   "source_name": "Rixos Al Mairid (official poster)"
+  },
+  {
+   "title": "New Year's Eve Bash at Claw BBQ",
+   "category": "nightlife",
+   "start_date": "2026-12-31",
+   "venue": "CLAW BBQ RAK, Hampton by Hilton Marjan Island",
+   "city": "Ras Al Khaimah",
+   "price_text": "Packages from AED 800",
+   "description": "Buffet dinner, unlimited drinks and live entertainment to welcome 2027 on Al Marjan Island, home of the RAK fireworks. Book ahead by phone or WhatsApp.",
+   "official_url": "https://www.instagram.com/p/DhVZ_Ock4u7/",
+   "registration_required": true,
+   "source_name": "CLAW BBQ RAK (official Instagram)"
+  },
+  {
+   "title": "Al Rams Heritage Market",
+   "category": "culture",
+   "start_date": "2026-12-19",
+   "end_date": "2026-12-31",
+   "start_time": "16:00",
+   "venue": "Al Rams",
+   "city": "Ras Al Khaimah",
+   "kid_friendly": true,
+   "description": "Daily market in the old fishing village of Al Rams with home-cooked Emirati food, traditional crafts and customs, and activities for children. Runs until 31 December.",
+   "official_url": "https://www.instagram.com/reel/DhKNabuBiWz/",
+   "source_name": "Al Rams association (Instagram @rak_guide_tour)"
+  }
+ ],
+ "places": [
+  {
+   "name": "Evening Desert Safari with Dinner and Shows in RAK",
+   "category": "daytrips",
+   "area": "Ras Al Khaimah desert",
+   "city": "Ras Al Khaimah",
+   "description": "Dune drive by jeep, then a desert camp with sandboarding, a short camel ride, henna, buffet dinner, and tanura, belly dance and fire shows. Transport is included. Quad bikes cost extra.",
+   "hours_text": "4:30–8 PM",
+   "price_text": "AED 190 per person",
+   "official_url": "https://www.instagram.com/rak_guide_tour/",
+   "source_name": "RAK guide (official poster)"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "50e27972-970f-484a-b365-2f113e514ed1",
+   "expect": "Camel",
+   "set": {
+    "start_time": "07:00",
+    "end_time": "17:00",
+    "lat": 25.643886,
+    "lng": 55.903029,
+    "official_url": "https://www.instagram.com/reel/DhX5fP9ozuk/",
+    "description": "Camel races, beauty contests, milking contests and heritage races at the Al Sawan track, with 198 races over eight days. Races run from 7 to 9 AM and from 2 to 5 PM."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e78b6a4c-4779-4460-b75a-6051b41f2ef4",
+   "expect": "Camel",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2395ff7-cc03-4efa-9042-90dadaaded56",
+   "expect": "CLAWmas",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6affe879-b4d1-49db-a08e-4c435239f759",
+   "expect": "Clawmas",
+   "set": {
+    "official_url": "https://www.instagram.com/p/DhLGjkwzluU/"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8a7091f2-e76c-4529-9179-98575bed4f2c",
+   "expect": "Al Sawan",
+   "set": {
+    "lat": 25.643886,
+    "lng": 55.903029
+   }
+  },
+  {
+   "table": "events",
+   "id": "e162da7d-d758-443c-8c6e-00443ed89331",
+   "expect": "Tania Kassis",
+   "set": {
+    "price_text": "From AED 225 · 10% off if booked before 1 January"
+   }
+  }
+ ]
+}
