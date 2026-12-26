@@ -286,3 +286,5 @@ clear_kayak-1 | DuPLiOh8nh0 | center
 kayak_sea-1 | EPr4Lbco5Qc | center
 tow_boat-1 | jGWUg4LrLx4 | center
 buggy-1 | y-nYxNiU10Q | center
+holi-1 | TfNbFqafA-Q | center
+classic_moto-1 | YoNMie5MvEc | center
