@@ -495,3 +495,15 @@ f60d18e2-b1ae-443d-a044-79ae4fa203ad | Oktopus Park | 2026-12-26
 f6602545-1d80-438b-b9db-5090dda9e092 | Creative Hands Pottery Studio | 2026-12-26
 f689bf1e-e392-402f-bbf0-3229381faf2c | Palma Bowling Club | 2026-12-26
 f6914ccf-2e2a-4e99-8ccd-62c850b04496 | Emirates Motorplex | 2026-12-26
+f696bbad-e3c1-4ea5-819b-8fb4ca6f759a | AURA Skypool | 2026-12-27
+f6e54a8b-47b4-46aa-8bd5-03f41d0a1006 | Flag Island | 2026-12-27
+f6f82581-1066-45d8-9bac-e8bec673978a | Loco Bear | 2026-12-27
+f7f75857-1095-4133-8787-02828f39e290 | Children's City | 2026-12-27
+f9bf76f8-2009-4686-b37d-9fd23b13a0e9 | The Galleria Ice Rink | 2026-12-27
+fa2d33bd-387e-4118-bfda-845fd09302e0 | Dubai Opera | 2026-12-27
+fc418f0f-427e-4341-9df2-248ee55ae24d | Al Taiba Heritage Museum | 2026-12-27
+fcc206c1-36ea-4691-922e-f7c7295b7437 | Wheeplay | 2026-12-27
+fef3afc2-3a13-4e08-8e5b-ae4e17e2a75c | Total Ninja Silicon Central | 2026-12-27
+ff569a1c-f52d-48a4-8785-778c85ae3e44 | Sakamkam Fort and Village | 2026-12-27
+ff5caadf-6c96-4642-890b-9436ffbea108 | Old Bazaar Umm Al Quwain | 2026-12-27
+ffd64392-81f3-4cce-a4da-99f50aa5b86c | Cheeky Monkeys Arabian Ranches 2 | 2026-12-27
