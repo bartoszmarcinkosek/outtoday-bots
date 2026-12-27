@@ -1,6 +1,13 @@
-Cinema Akil | cinemaakil | skin of light
-Abu Dhabi Culture | abudhabiculture | camp
-Aloft Al Ain | aloftalain | drunch
-Green Planet | thegreenplanetdubai | caroll
-Bluewaters | bluewatersdubai | parade
-Orange Wheels | orangewheelsuae | chef
+UB | umbrellabeach.fuj | 2027
+UB2 | umbrellabeach.fuj | ألعاب
+UB3 | umbrellabeach.fuj | firework
+FFAA | fujairahfineartsacademy | شارع
+FLAM | flamingo_resort | crab
+IC | intercontinentalfujairah | new year
+JAZ | jazmiramaralaqah | new year
+RAD | radissonblufujairah | new year
+AJ | visitajman | new year
+AJ2 | visitajman | رأس السنة
+AJM | ajmanmun | رأس السنة
+IAU | iauaq | carnival
+FUJ | fujairah_tourism | مناطحة
