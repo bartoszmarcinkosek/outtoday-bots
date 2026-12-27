@@ -1,0 +1,103 @@
+{
+ "note": "28.12.2026 małe emiraty: nowe karty ze stron i postów organizatorów",
+ "events": [
+  {
+   "title": "Fujairah New Year's Eve Fireworks at Umbrella Beach",
+   "description": "Fujairah welcomes 2027 with a New Year countdown and fireworks over the sea, launched off Umbrella Beach and from Fujairah Corniche. The Umbrella Bazaar market is open on the beach at the same time.",
+   "category": "festivals",
+   "start_date": "2026-12-31",
+   "venue": "Umbrella Beach",
+   "city": "Fujairah",
+   "is_free": true,
+   "kid_friendly": true,
+   "official_url": "https://www.instagram.com/p/DhACDhskdGF/",
+   "source_name": "Umbrella Beach (official Instagram)"
+  },
+  {
+   "title": "Around the World New Year's Eve Gala at JAZ Miramar Al Aqah",
+   "description": "An Around the World themed gala dinner by the sea with live entertainment, fireworks and an after-party at Bliss Fun Pub. Booking is needed: +971 9 244 9994.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "JAZ Miramar Al Aqah Beach Resort",
+   "city": "Fujairah",
+   "price_text": "From AED 850 per adult",
+   "official_url": "https://www.instagram.com/p/DhamW7eJS57/",
+   "source_name": "JAZ Miramar Al Aqah (official Instagram)"
+  },
+  {
+   "title": "Grand Carnival New Year's Eve Gala at InterContinental Fujairah",
+   "description": "A New Year's Eve gala at InterContinental Fujairah Resort in Al Aqah, with midnight fireworks. Booking is needed: +971 9 209 9999.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "venue": "InterContinental Fujairah Resort",
+   "city": "Fujairah",
+   "price_text": "AED 1,199 per adult; AED 599 per child",
+   "official_url": "https://www.instagram.com/p/DfR52o0CGp7/",
+   "source_name": "InterContinental Fujairah Resort (official)"
+  },
+  {
+   "title": "Biggest Family New Year's Eve 2027 at Ajman Beach Hotel",
+   "description": "A family New Year's Eve party on the hotel lawns with three DJs (Sash, Helen and Kips) and fireworks at midnight. Food and soft drinks are included. Doors open at 8:30 PM.",
+   "category": "family",
+   "start_date": "2026-12-31",
+   "start_time": "21:00",
+   "end_time": "02:00",
+   "venue": "Ajman Beach Hotel",
+   "city": "Ajman",
+   "price_text": "From AED 99 per child, AED 299 per adult (plus 5% VAT)",
+   "kid_friendly": true,
+   "official_url": "https://events.q-tickets.com/uae/eventdetails/6577977568/biggest-family-new-years-eve-2027",
+   "source_name": "Q-Tickets"
+  },
+  {
+   "title": "Fujairah Artists Street Forum 2027",
+   "description": "The third edition of the Fujairah Fine Arts Academy's forum brings artists from around the world to Umbrella Beach to work, exchange ideas and meet the public.",
+   "category": "culture",
+   "start_date": "2027-01-15",
+   "end_date": "2027-01-23",
+   "venue": "Umbrella Beach",
+   "city": "Fujairah",
+   "price_text": "Artist participation fee: AED 2,000",
+   "official_url": "https://www.ffaa-fuj.com/home/events/195/forum",
+   "source_name": "Fujairah Fine Arts Academy"
+  },
+  {
+   "title": "Umm Al Quwain Carnival 2027",
+   "description": "Two days of culture by the Indian Association Umm Al Quwain: classic cars and motorcycles, indoor arts, a tug-of-war championship, and on Sunday a carnival procession at 3:30 PM and an International Cultural Showcase from 4 PM.",
+   "category": "festivals",
+   "start_date": "2027-01-30",
+   "end_date": "2027-01-31",
+   "venue": "Indian Association Umm Al Quwain",
+   "city": "Umm Al Quwain",
+   "kid_friendly": true,
+   "official_url": "https://inimfest.com/umm-al-quwain-carnival-2027",
+   "source_name": "iNiM Fest / Indian Association UAQ"
+  }
+ ],
+ "places": [
+  {
+   "name": "Night Crab Hunting at Flamingo Beach Hotel",
+   "description": "An evening boat trip to the mangrove islands of Umm Al Quwain, where a guide helps you look for blue crabs in shallow water with lights and spears. Dinner is part of the usual package. Book with the hotel and ask about the time and price.",
+   "category": "active",
+   "city": "Umm Al Quwain",
+   "hours_text": "Evenings, by booking",
+   "price_text": "Ask the hotel for the current price",
+   "is_indoor": false,
+   "official_url": "https://www.instagram.com/flamingo_resort/",
+   "source_name": "Flamingo Beach Hotel"
+  },
+  {
+   "name": "Fujairah Bull Butting",
+   "description": "A Friday tradition in Fujairah for more than 70 years: two bulls lock horns in a fenced ring near the Corniche while local families and visitors watch. Fujairah Tourism describes it as bloodless. Not held in Ramadan. Check the time with Fujairah Tourism: +971 9 223 1554.",
+   "category": "attractions",
+   "city": "Fujairah",
+   "hours_text": "Fridays, usually late afternoon – confirm first",
+   "is_indoor": false,
+   "official_url": "https://tourism.fujairah.ae/destinations/bullfighting",
+   "source_name": "Fujairah Tourism",
+   "area": "Fujairah Corniche",
+   "is_free": true
+  }
+ ]
+}
