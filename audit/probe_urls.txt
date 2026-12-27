@@ -1,13 +1,9 @@
-Fujairah | FW | https://aktubot.com/whats-on/fujairah-new-years-eve-fireworks-2027
-Fujairah | AS | https://aktubot.com/whats-on/fujairah-artists-street-forum-2027
-Fujairah | FORUM | https://www.ffaa-fuj.com/home/events/195/forum
-Fujairah | UB | https://www.umbrella-beach.com/
-Ajman | QT | https://events.q-tickets.com/uae/eventdetails/6577977568/biggest-family-new-years-eve-2027
-Ajman | MASF | https://www.premieronline.com/event/masfout_trail_run_2027_8532
-Umm Al Quwain | FLAM | https://www.flamingoresort.ae/
-Umm Al Quwain | FLAM2 | https://flamingoresort.ae/crab-hunting/
-Umm Al Quwain | AVT | https://www.avtravels.ae/crabhunting
-Umm Al Quwain | AKUAQ | https://aktubot.com/whats-on/umm-al-quwain
-Ajman | AKAJ | https://aktubot.com/whats-on/ajman
-Fujairah | PARTY2 | https://dubaifastliving.com/new-year-party-fujairah/
-Ajman | WOW | https://wow-ajman.com/events/
+Umm Al Quwain | FL1 | https://flamingobeachhotel.wa.profitroom.com
+Umm Al Quwain | FL2 | https://www.flamingobeachhotel.ae/
+Ajman | COR | https://wow-ajman.com/events/new-years-eve-fireworks-ajman-corniche/
+Ajman | UPC | https://wow-ajman.com/upcoming-events-in-ajman/
+Umm Al Quwain | WIN | https://aktubot.com/whats-on/winter-district-umm-al-quwain-2026
+Umm Al Quwain | DFLUAQ | https://dubaifastliving.com/new-year-umm-al-quwain/
+Fujairah | DFLFUJ | https://dubaifastliving.com/new-year-fujairah/
+Ajman | DFLAJ | https://dubaifastliving.com/new-year-ajman/
+Fujairah | END | https://www.umbrella-beach.com/events
