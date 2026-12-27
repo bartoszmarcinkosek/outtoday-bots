@@ -508,3 +508,24 @@ GEO_OTHER_EMIRATE fb84c31c-3524-44e4-864d-a7585c7e5e8f  # 26.12: Hatta is Dubai
 LONG_EVENT 09361ae3-9946-47c0-ab7e-ef01cdb82356  # 26.12: exhibition at 421
 LONG_EVENT 0d6a6845-801b-4f1c-baef-d48afd5fd4cb  # 26.12: exhibition at 421
 PIN_MISMATCH c32141ca-273a-41d5-986b-894f9da02e18  # 26.12: place pin right (Royal Mirage); event pins fixed
+PRICE_SAYS_FREE 00915a4e-a43c-460b-93c5-7e0c0fdbb6e1  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 01e686a0-e8d3-4428-bb83-c3a79797a3e9  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 02b696b6-120f-4908-ac28-28571de98328  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 10af397c-7a45-48b8-aae7-ec1ea8104b04  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 1cdd1e1e-d1c3-46b0-b247-8f091668a6b8  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 394b8013-aa54-4031-8001-49ca9fc4f952  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 3a5a03fc-5af7-4476-9130-73a3fd22923a  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 5413617a-27ab-4bdb-8c00-57faf8e9c336  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 5612525e-869c-4531-ab12-9e1ed6b9ca9a  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 66faf5f7-bb3b-4fc3-94a1-399c7fed6f84  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 71b202af-7af1-4881-ae20-1a44e3296ac8  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 735bcb29-051d-4d8a-b2ae-969cddb8b6f1  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 7be6c8d4-1d76-40c0-a99c-2426a3cefa0e  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 8c756b59-f69e-4996-a6b8-475d1f367f08  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE 8fcb77d7-980b-4262-aa83-8e773398ec47  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE b47f79df-5a0a-45f7-b69c-790e4862037c  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE c49a5b28-38df-4a56-b459-4cb598743c66  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE c6bad711-e2b3-4000-8b0c-6e3829bf6a7a  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+PRICE_SAYS_FREE cf77e8f0-a584-4bc3-b904-16695eea483c  # 27.12: Meetup standard text, venue/activity costs may apply – not free
+CAME_BACK b13f3be3-a3a8-496a-aff6-c3cdffe75d32  # 27.12: official @visitrasalkhaimah listing with dates; the rejected 18.11 entry was an earlier undated version
