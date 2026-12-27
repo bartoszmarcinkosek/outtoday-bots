@@ -1,0 +1,24 @@
+{
+ "note": "Tester A 28.12.2026: 140 kart (26 miejsc bez odznaki, 37 nowych, wydarzenia z najbliższych 7 dni). Odrzucone: Festive Roasted Turkey Special at Al Hallab (zwykłe danie z menu – drugi raz, 27.12 odrzucona podobna karta), Festive Seasonal Menu Specials at Hutong (menu), A Shared Vision (RAK, bez miejsca, link do ogólnego kalendarza heartofrak). Poprawione: tytuły z surowym tekstem Meetup (badminton Szardża ×2, Latin Jazz), sylwester Cove Beach bez 2027 w tytule, Laguna Restaurant (cena wielkimi literami, ucięty opis), miejsca: Ladies' Night Dinner = CÉ LA VI (post celavidubai), Wheely's First Winter = Orange Wheels w 3 galeriach AD, Night of the Stars (Szardża). Checked by OutToday: Lake Park i Al Zafranah Park (OSM, pinezka zgodna, brak własnej strony – link dmt.gov.ae ogólny), Hamriyah Heritage Village (Sharjah24 2025–26, Sharjah Heritage Days).",
+ "update_event_ids": [
+  {"id": "bec4c19e-8223-4f0a-87e4-59839103b5fb", "set": {"title": "Tuesday Badminton at GenKi sportZ Sharjah", "price_text": "AED 40 per person"}},
+  {"id": "c2306a68-f50d-46a7-90a4-b4bf418f0dd9", "set": {"title": "Thursday Badminton at Al Adaa Al Aali Sports (GenKi), Sharjah", "price_text": "AED 40 per person"}},
+  {"id": "133670ef-3b6d-490a-86cc-f7dce508f984", "set": {"title": "New Year's Eve at Cove Beach JBR", "venue": "Cove Beach, La Vie – JBR"}},
+  {"id": "8af7a5ff-b341-4ae1-9afa-3c1d331bcac0", "set": {"price_text": "AED 999 per couple", "description": "A New Year's Eve gala dinner at Laguna Restaurant, Millennium Atria Business Bay, to welcome 2027. Tables are reserved by phone."}},
+  {"id": "a19b67b0-f8f8-49ed-b6c8-645a65842997", "set": {"title": "Latin Jazz Dance Class (Ladies)"}},
+  {"id": "b98ab279-cf7f-48d8-9cea-abc74205f643", "set": {"venue": "Sharjah – venue on the Platinumlist ticket page", "description": "The Night of the Stars football match of Sharjah Week of the Stars 2027: football legends in teams led by Fabrizio Romano and Mohamed Saadon Al Kuwari. Tickets on Platinumlist."}},
+  {"id": "8bf7bf45-ce66-4803-b6bc-35589a8ea949", "set": {"venue": "Orange Wheels – Reem Mall, Al Wahda Mall, Al Raha Mall"}}
+ ],
+ "reject_event_ids": ["c8ba515c-ec23-46dd-b240-409f940c83ea", "c319c53c-fc0f-471d-989f-75ce105ea036", "22502c9b-6824-4801-a4d0-30c98bd2f91d"],
+ "update_deal_ids": [
+  {"id": "983dcd45-e6bc-49af-92f4-b3c2edfa717f", "set": {"title": "Ladies' Night Dinner at CÉ LA VI", "venue": "CÉ LA VI, Address Sky View (Level 54)"}}
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {"id": "19424f79-d459-449f-a229-597c80bf1cc0", "set": {"name": "The Viewing Point – Creek Harbour Viewing Deck"}}
+ ],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [{"id": "2645f6d8-90ee-4660-b9c1-f0df00c39461", "date": "2026-12-28"}, {"id": "cb23a700-966c-4982-af1f-559f301e92d3", "date": "2026-12-28"}, {"id": "888d0ba6-5a0e-4034-92ac-fb12b9b673d1", "date": "2026-12-28"}],
+ "fix_ids": []
+}

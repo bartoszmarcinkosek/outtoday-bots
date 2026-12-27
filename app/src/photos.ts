@@ -464,6 +464,8 @@ const RULES: [RegExp, string][] = [
   [/\bscience show\b|\blive science\b/i, 'science_show'],  // Tesla Science Show at TODA dostawał rodzinę na promenadzie (tester A 27.12)
   [/^(?![\s\S]*science)[\s\S]*\bat toda in dubai\b/i, 'immersive'],
   // tester A 22.12: szermierka (Fujairah World Cup – Junior Foil) dostawała stadion piłkarski (sport-1) → ikonka do zdjęcia 484
+  // tester 28.12: postacie z kreskówek / maskotki (Cartoon Network at Festival Bay) dostawały latawiec w parku – ikonka do czasu zdjęcia 485
+  [/cartoon network|character meet|meet (?:&|and) greet (?:with )?(?:the |your )?(?:favou?rite )?characters|mascots? (?:show|parade|meet)/i, 'mascots'],
   [/\bfencing\b|\bfoil (world cup|fencing)|\b[ée]p[ée]e\b|\bsabre\b/i, 'fencing'],
   // 1.12: turniej golfowy w klubie jeździecko-golfowym (Al Ain Equestrian, Shooting & Golf Club … Open) dostawał konia
   // tester A 2.12: turnieje EGF – damski turniej dostawał golfistę (mężczyznę), juniorski dorosłego → ikonki do zdjęć 460–461
@@ -507,7 +509,7 @@ const RULES: [RegExp, string][] = [
   [/dolphin/i, 'dolphin'],  // delfinarium to nie rekiny w akwarium (przegląd 27.11)
   [/aquarium|sea ?world|underwater zoo/i, 'aquarium'],
   [/\bzoo\b|safari park|sharjah safari|crocodile|wildlife park|green planet|butterfly garden/i, 'zoo'],
-  [/water ?park|waterworld|aquaventure|wild wadi|aqua ?park|laguna|montazah/i, 'waterpark'],
+  [/water ?park|waterworld|aquaventure|wild wadi|aqua ?park|montazah/i, 'waterpark'],  // tester 28.12: bez „laguna” – Laguna Restaurant (Millennium Atria) przy gali sylwestrowej dostawał leżaki przy basenie
   // taras widokowy w wieżowcu (panorama miasta); górskie punkty widokowe (Jais, Hafeet, Hatta) dostają zdjęcie gór, nie miasta
   [/^(?!.*\b(jais|jebel|jabal|mountain|hatta|hafeet|wadi|khor ?fakkan)\b).*(observation deck|sky views|at the top|the view at|\bview(ing)? deck)/i, 'viewpoint'],
   [/\bmosque\b/i, 'mosque'],
@@ -737,7 +739,7 @@ const SKYLINE_ZONES: Record<string, Set<string> | null> = {
 };
 
 // Gdy wpis pasuje do tych rodzajów, a zdjęcia jeszcze nie ma: lepiej ikonka niż obce zdjęcie z kategorii.
-const NO_FALLBACK = new Set(['rugby', 'fencing', 'comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
+const NO_FALLBACK = new Set(['rugby', 'mascots', 'fencing', 'comiccon', 'golf_ladies', 'golf_kids', 'running_kids', 'football_kids', 'speedboat', 'dressage', 'droneshow', 'chess', 'folklore', 'showjumping', 'karting', 'shelter', 'orchestra', 'dolphin', 'zipline', 'skydive', 'balloon', 'ropes', 'waxmuseum', 'lm_sharjah_mosque', 'lm_khalifa_mosque', 'lm_al_majaz', 'butterfly', 'crocodile', 'rainforest', 'immersive', 'santa', 'horseriding', 'ruins', 'carols', 'facepaint', 'sport_ladies', 'sailing', 'obstacle', 'bodybuilding', 'dance_ladies', 'afternoon_tea', 'fort', 'cropfarm', 'pearl', 'boat', 'mangrove', 'cinema_indoor', 'sportscreen', 'legoland', 'trampoline', 'lakes', 'rally', 'carshow', 'aquafit', 'painting', 'cooking', 'workshop', 'aquarium', 'zoo', 'waterpark', 'viewpoint', 'mosque', 'farm', 'bungee', 'flying', 'watersports', 'heritage', 'dance', 'snow', 'ice_rink', 'tennis', 'trail_mountain', 'walking_tour', 'choir', 'surfpark', 'roast', 'indoor_skydive', 'diving', 'kitesurf', 'science', 'awards', 'boatshow', 'italian', 'lm_guggenheim', 'mtb', 'adventure_pass', 'tennis_dd', 'lm_p_coffee_museum', 'lm_p_smccu', 'darts', 'lightfest', 'badminton', 'fashionshow']);
 
 // Pojedyncze pliki z widokiem konkretnego miasta w ogólnej puli (running-2 ma Burj Khalifę): tylko dla tego miasta.
 // (Sharjah Half Marathon i bieg w Abu Zabi dostawały panoramę Dubaju – tester 26.11)
@@ -1875,6 +1877,8 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['4452d812-28f3-4e9c-8e72-04231db92a1a', ['kids_indoor-1']],  // Season of Joy at Al Wahda Mall – gry i rękodzieło w galerii, a dostawał piknik z latawcem (tester A 28.12)
+  ['8af7a5ff-b341-4ae1-9afa-3c1d331bcac0', ['nye-50']],  // NYE Gala Dinner at Laguna Restaurant – gala w hotelu, było: leżaki przy basenie (tester A 28.12)
   ['8451e674-5520-4947-ad97-37fe63e213cf', ['xmas-103']],  // DXB Winter Festival – zimowy jarmark między palmami (27.12, obejrzane)
   ['8217cb6c-c4c4-4712-bd84-ecea10a29b4e', ['brunch-50']],  // New Year Brunch, Al Maya Island 10:00 – stół przy basenie w dzień (27.12, obejrzane)
   ['69c87953-8300-40f0-9122-4d85fd438067', ['market-80']],  // Drop Day, Safa Park – targ z ubraniami w dzień (27.12, obejrzane)
