@@ -1830,6 +1830,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8', ['running-50']],  // Speed Interval Session (Running), Zabeel Park 31.12 19:30 – wieczorny bieg w mieście (ten sam cykl co 122d9553); karta była bez zdjęcia
   ['c22f3c96-d558-44d5-8b08-a14466d5f16c', ['holi-1']],  // Rang Barse Holi 2027 – tłum w kolorowym proszku (Unsplash, obejrzane 27.12); żadne zdjęcie z paczki nie pokazywało Holi
   ['3a8f1073-0cd0-48dc-9bcc-d71362b2a917', ['classic_moto-1']],  // Classic Retro Moto Show – zabytkowy motocykl na zlocie (Unsplash, obejrzane 27.12); w paczce były tylko samochody i motocross
   ['5d2a0ffe-6bd5-49fa-8adf-b29d8973690b', ['taekwondo-1']],  // Fujairah Open 2027 (PULSE) – turniej taekwondo w hali (kontrola 27.12)
