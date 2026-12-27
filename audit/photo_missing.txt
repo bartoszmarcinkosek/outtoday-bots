@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-28 03:41 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-28 03:43 Dubaj – nadpisywane po każdym przebiegu
 PA|event|a2d25277-cd45-4086-ba11-371ba706616c|Abu Dhabi|food|-|New Year's Day Lunch at Shang Palace|Shang Palace
 PA|event|dcb3e870-ba37-4328-81b2-11975f99b2d0|Dubai|sport|-|Yibir Caves Hike (loop)|Yibir Caves
 PA|event|90201da4-9e99-4ab5-a08b-eb0c2af02df0|Sharjah|sport|-|Sharjah Week of the Stars 2027|
