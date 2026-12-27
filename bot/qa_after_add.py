@@ -368,6 +368,31 @@ def _tskel(t, v):
     return {k for k in (skel(w) for w in _twords(t, v)) if len(k) >= 5}
 
 
+def _near_word(t1, t2, v):
+    """28.12.2026 03:07 (część I): ta sama nazwa z literówką – „BIOXAL At Euphoria” (strona lokalu) i „Bioxial in the Booth” (Instagram),
+    Bâoli 30.01, ta sama godzina. Dwa nietypowe słowa tytułów (6+ liter) różniące się jedną–dwiema literami (podobieństwo ≥ 0,88)."""
+    import difflib
+    for a in _twords(t1, v):
+        for b in _twords(t2, v):
+            if a != b and len(a) >= 6 and len(b) >= 6 and difflib.SequenceMatcher(None, a, b).ratio() >= 0.88:
+                return True
+    return False
+
+
+def _occasion(t):
+    """Okazja z tytułu: sylwester / Nowy Rok / Wigilia / Boże Narodzenie (ogólne „festive” to nie okazja – w jednym miejscu bywa ich kilka)."""
+    t = (t or "").lower().replace("’", "'")
+    if re.search(r"new year'?s? day", t):
+        return "nyd"
+    if re.search(r"new year|\bnye\b|countdown to 20\d\d", t):
+        return "nye"
+    if re.search(r"christmas eve", t):
+        return "xeve"
+    if re.search(r"christmas day", t):
+        return "xday"
+    return None
+
+
 _OFFER_W = re.compile(r"\b(brunch|roast|ladies'? ?(?:night|day)|happy hours?|afternoon tea|business lunch|quiz night)\b", re.I)
 _OFFER_STOP = _GENERIC | set("brunch roast ladies happy hours afternoon business lunch quiz night restaurant lounge hotel resort beach club sundays saturdays fridays weekly every proper signature unlimited "
                              "dubai sharjah ajman fujairah khaimah quwain dhabi five luxe palm jumeirah marina downtown rixos hilton marriott sofitel address vida rotana hyatt radisson sheraton anantara fairmont".split())
@@ -445,7 +470,8 @@ for e in {x["id"]: x for x in events}.values():
               and ((_twords(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _twords(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
                    # 26.12.2026 03:07 (część I): ta sama nazwa w innej transliteracji – „Majed Al Muhandis Concert” (Instagram areny)
                    # obok „Majid Al Mohandis Live in Dubai” (Platinumlist), Coca-Cola Arena 16.01. Porównanie szkieletów spółgłoskowych (5+ znaków).
-                   or (_tskel(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _tskel(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}")))
+                   or (_tskel(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _tskel(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
+                   or _near_word(o["title"], e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))  # 28.12.2026: Bioxal / Bioxial
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 21.12.2026 03:07 (część I): „RAK NYE Festival and Sky Show” weszło obok „Ras Al Khaimah New Year's Eve festival (RAKNYE)” –
@@ -471,6 +497,21 @@ for e in {x["id"]: x for x in events}.values():
               and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])  # kolacja 19:00 i after-party 23:00 z jednego posta to dwie karty
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam post Instagrama, miejsce i dzień): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 28.12.2026 03:07 (część I): sylwester tego samego lokalu wchodził dwa razy pod tytułami z samych słów świątecznych –
+        # „New Year's Eve at COVEBEACH” i „New Year's Eve at Cove Beach JBR” (dwa posty konta, 31.12, 19:00) oraz „New Year 2027” i
+        # „New Year's Eve at Banan Beach” (ta sama strona, obie bez godziny). Reguły wyżej tego nie widzą: tytuły nie mają wspólnego
+        # nietypowego słowa, a reguła tego samego linku wymagała godziny. Teraz: to samo miejsce + ten sam jeden dzień + ta sama okazja
+        # (sylwester / Nowy Rok / Wigilia / Boże Narodzenie) i ALBO ta sama godzina na obu kartach, ALBO ten sam link (nie Instagram)
+        # bez sprzecznej godziny = karta czeka. Kolacja 20:00 i after-party 23:00 przechodzą; dwie restauracje hotelu mają inne miejsce.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and ed == sd
+              and (o.get("end_date") or o["start_date"]) == o["start_date"] and _same_venue(o.get("venue"), e.get("venue"))
+              and _occasion(e["title"]) and _occasion(o["title"]) == _occasion(e["title"])
+              and ((o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5])
+                   or (e.get("official_url") and "instagram.com" not in e["official_url"]
+                       and (o.get("official_url") or "").rstrip("/") == e["official_url"].rstrip("/")
+                       and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])))
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i okazja): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
         # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
         # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu

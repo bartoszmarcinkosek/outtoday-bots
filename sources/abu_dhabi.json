@@ -524,7 +524,7 @@
    "id": "nyuad_public_programs",
    "name": "NYU Abu Dhabi Public Programs",
    "city": "Abu Dhabi",
-   "hint": "Skip events marked 'By Invitation' (closed academic workshops and conferences); return only events open to the public.",
+   "hint": "Skip events marked 'By Invitation' (closed academic workshops and conferences); return only events open to the public. For a festival night with several acts, start_time is the time in the event header (e.g. 'Fri, Jan 29 @ 7pm'), never one act's set time, and the venue is 'The Arts Center at NYU Abu Dhabi' unless every act plays in the same hall.",
    "single_venue": false,
    "urls": [
     "https://publicprograms.nyuad.nyu.edu/en/events.html"

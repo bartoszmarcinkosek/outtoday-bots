@@ -1,0 +1,26 @@
+{
+ "note": "28.12.2026 03:07 – test nowych reguł bramki (część I): trzy zdjęte duplikaty wracają na chwilę do pending; po teście ten plik ustawia je z powrotem na rejected.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "79846732-04ce-43c0-a344-3c8118ec23be",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "133670ef-3b6d-490a-86cc-f7dce508f984",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b41276f9-cb8f-4b4c-9788-a58fbb31f136",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}

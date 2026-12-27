@@ -74,7 +74,13 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             r"|\b\d{1,2} ?% off (when|if|for) (you )?book(ing|ings|ed)?( made)? (before|by|until)\b"
             r"|\bbook (via|through|on) the official (web)?site\b"
             r"|\btickets? (start|begin)s? (at|from) (aed ?)?\d"
-            r"|\b(offered|available|sold|listed) on platinumlist\b")
+            r"|\b(offered|available|sold|listed) on platinumlist\b"
+            # 28.12.2026 03:07 (część I): notatki, których wzorzec nie znał (6 kart: Meetup, strona klubu Al Ain, Instagram) – „The listing
+            # describes it as free.”, „The listing asks people to check the description…”, „It is the next home fixture on the club's
+            # fixtures page.”, „Tickets are booked through the link in the festival's bio.”, „Tables are reserved by phone.”
+            r"|\bthe (page|post|caption|listing) (describes it as|asks (people|guests|attendees|members|you|everyone))\b"
+            r"|\bon the club['’]s fixtures page\b"
+            r"|\b(tickets?|tables?|seats|places|spots|bookings?) (are|is|can be) (booked|reserved|sold|made|taken) (through|via|by|on|over) (the |a )?(link in [^.!?]{0,40}\bbio|phone|whatsapp|dm|direct message)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -94,11 +100,13 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|w
 # 22.12.2026 03:07 (część I): dopisek o cenie albo zapisach na końcu zdania – „…at Mleiha in Sharjah, priced from 850 AED.”,
 # „…for 2026-2027, priced at 300 AED.”, „…returns on Saturday 18 December 2027, with registrations now open.”, „…at Yas Links in
 # Abu Dhabi, with registration of interest open for the 2027 edition.” – wypada sam dopisek, zdanie zostaje.
-PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
+PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:guests are advised to book\b|(?:with )?tickets (?:are )?(?:booked|sold) (?:through|via) (?:the )?[\w'’ -]{2,40}?(?=\s*[.!?])|described as (?:a|an|the)\b|priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
 # 18.12.2026 (przegląd paczki danych przed premierą): 34 opisy miały zdania o stronie źródłowej, których NOTE_PAT nie znał.
+# 28.12.2026 03:07 (część I): PROMO_CLAUSE wycina też „…, and guests are advised to book early by phone”, „…, with tickets booked
+# through the beach club / sold through the events page” i „…, described as a thrilling start to 2027”.
 # NOTE_FLAG tylko zgłasza (QF|NOTE) – zdanie często niesie fakt (godzinę, datę sprzedaży), więc poprawia się je ręcznie, nie wycina.
 NOTE_FLAG = re.compile(r"\bthe (page|post|caption|listing|homepage) (invites|frames|notes|announces|bills|describes|promises)\b|\bper the (page|post|listing)\b"
                        r"|\b(is|are) listed (as|on|by|under|with)\b|\blisted (on|by) [\w' .-]{2,40}?(calendar|line-?up|bill|page|website)\b"

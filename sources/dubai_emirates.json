@@ -2642,7 +2642,8 @@
    ],
    "trusted": true,
    "note": "17.12.2026 (kontrola czwartkowa): wydarzenia z datami (25.12, 31.12; diag_pagetext 200)",
-   "default_venue": "RIVA Beach Club"
+   "default_venue": "RIVA Beach Club",
+   "hint": "The page lists several promotions one after another. Each promotion has its own heading, date, time and package prices: take start_time, end_time and price_text ONLY from the block of that promotion (the lines right under its heading), never from a neighbouring block. If the block lists a kids' package price, include it in price_text."
   },
   {
    "id": "wo_cheeky_monkeys_dubai",
