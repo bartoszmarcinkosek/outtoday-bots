@@ -1877,6 +1877,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['6fdc57bf-59f0-42fa-b457-94a77570b3ee', ['lm_p_bull_butting-1']],  // Fujairah Bull Butting – prawdziwe zdjęcie z areny (Commons, 28.12, obejrzane)
+  ['50e770ca-5193-4162-807d-687cd7bafd93', ['lm_p_uaq_mangrove-3']],  // Night Crab Hunting UAQ – prawdziwe mangrowce UAQ, było: ścianka wspinaczkowa (28.12)
+  ['dc1faecc-53ae-4f52-8830-7fd4cc4d590c', ['painting-51']],  // Fujairah Artists Street Forum – malowanie, było: hala targowa (28.12)
+  ['40905661-5aea-4e31-9a11-db4bf127bff6', ['culture-6']],  // Umm Al Quwain Carnival – tańce ludowe, było: scena koncertowa (28.12)
   ['4452d812-28f3-4e9c-8e72-04231db92a1a', ['kids_indoor-1']],  // Season of Joy at Al Wahda Mall – gry i rękodzieło w galerii, a dostawał piknik z latawcem (tester A 28.12)
   ['8af7a5ff-b341-4ae1-9afa-3c1d331bcac0', ['nye-50']],  // NYE Gala Dinner at Laguna Restaurant – gala w hotelu, było: leżaki przy basenie (tester A 28.12)
   ['8451e674-5520-4947-ad97-37fe63e213cf', ['xmas-103']],  // DXB Winter Festival – zimowy jarmark między palmami (27.12, obejrzane)
