@@ -493,4 +493,5 @@ export const PHOTO_OFF = new Set<string>([
   'a19b67b0-f8f8-49ed-b6c8-645a65842997', // Latin Jazz – AI 2026-12-26: Shows a live jazz performance by men, not a ladies-only dance class. (było jazz-1)
   '7d4c634f-afd1-45c9-9f9f-b29d879ab9aa', // BIOXAL At Euphoria – AI 2026-12-26: Clearly night picture for a 14:00 daytime event. (było concert-50)
   'd1021c0d-92a7-4fe8-8aaa-c2456cbfdd68', // Season of Joy: Ring Toss Challenge, Kid's Craft Corner, Balloon Pop Ch – AI 2026-12-27: Office or studio meeting scene doesn't match a children's games and craft event at a mall. (było workshop-80)
+  '494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8', // Speed Interval Session (Running) – AI 2026-12-27: Shows a seafront with water, but Zabeel Park is an inland park venue. (było running-1)
 ]);
