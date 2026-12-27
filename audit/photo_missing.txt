@@ -1,1 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-28 00:43 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-28 02:28 Dubaj – nadpisywane po każdym przebiegu
+PA|event|90201da4-9e99-4ab5-a08b-eb0c2af02df0|Sharjah|sport|-|Sharjah Week of the Stars 2027|
+PA|event|3a834aa9-3002-42bf-b47f-360d33c32dfb|Al Ain|sport|-|Arabian Saluki Championship 2000m Qualifying Race|
