@@ -1,0 +1,8 @@
+{
+ "note": "27.12.2026 wieczór: pewne błędy z kontroli treści. Troy – Wigilia z błędną datą 24.01 (już minęła); Season of Joy – druga karta tego samego programu; RIVA – pon.–pt. wg treści karty; Moto Show – wstęp do parku AED 3 wg postu.",
+ "reject_event_ids": ["d502a13b-0d54-4f36-87b4-61f7d5070b4c", "d1021c0d-92a7-4fe8-8aaa-c2456cbfdd68"],
+ "fix_ids": [
+  {"table": "events", "id": "3a8f1073-0cd0-48dc-9bcc-d71362b2a917", "expect": "Classic Retro Moto Show", "set": {"price_text": "AED 3 park entry", "is_free": false}},
+  {"table": "deals", "id": "b307b09a-e2d0-4ced-a2cf-3184a04c00d9", "expect": "RIVA", "set": {"days_of_week": [1, 2, 3, 4, 5]}}
+ ]
+}
