@@ -19,7 +19,7 @@ const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' 
   try { PASSED = new Set(require('fs').readFileSync('../audit/pending_passed.txt', 'utf8').split('\n').map((s: string) => s.trim()).filter(Boolean)); } catch { /* brak pliku */ }
   const clean = (s: unknown) => String(s ?? '').replace(/[|\n]/g, ' ').slice(0, 70);
   for (const i of items) {
-    const p = photoFor(i) as unknown as string | null;
+    const p = (photoPoolFor(i).length ? photoFor(i) : null) as unknown as string | null;  // 27.12: karta ze zdjęciem emiratu (cityNet) dalej liczy się jako „bez zdjęcia”
     const name = nameOf(p);
     count[name] = (count[name] ?? 0) + 1;
     const row: any = i.event ?? i.deal ?? i.place ?? {};
@@ -44,7 +44,7 @@ const nameOf = (p: unknown): string => (p == null ? '-' : typeof p === 'number' 
     const covered = items.filter((i) => ((seen[((i.event ?? i.deal ?? i.place ?? {}) as any).id] ?? '') >= cut)).length;
     console.log(`PS|cards ${total}|seen7d ${covered}|todo ${rows.length}`);
     for (const { i, row } of rows.slice(0, Number(process.env.PICK || 140))) {
-      const p = photoFor(i) as unknown as string | null;
+      const p = (photoPoolFor(i).length ? photoFor(i) : null) as unknown as string | null;  // 27.12: karta ze zdjęciem emiratu (cityNet) dalej liczy się jako „bez zdjęcia”
       const name = nameOf(p);
       const d = [row.start_date, row.end_date].filter(Boolean).join('..');
       const price = row.is_free ? 'FREE' : clean(row.price_text ?? row.price_min_aed ?? '');

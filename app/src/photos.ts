@@ -5,6 +5,7 @@
 // 5) sąsiednie karty dostają różne wersje, gdy jest z czego wybierać.
 import { Item } from './logic';
 import { PHOTO_OFF } from './photoOff';
+import { PHOTO_SERIES } from './photoSeries.gen';
 import { PHOTO_REVIEWED_AT } from './photoReview';
 import { PHOTO_CITY, PHOTO_CREDIT, PHOTO_FILES, PHOTO_NAMES, PHOTO_URL } from './photos.gen';
 import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
@@ -627,6 +628,8 @@ const RULES: [RegExp, string][] = [
   [/\b(yas|tower) links\b|\bels club\b|\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b[\s\S]*\b(creek|hills|ranches|links|club)\b|\b(dubai creek|dubai hills|arabian ranches)\b[\s\S]*\b(junior|senior|seniors|ladies|men'?s|amateur) (amateur )?open\b/i, 'golf'],
   // parada zabytkowych aut (Route 71 / Masar 71 Rally) – nie buggy na wydmach (tester A 27.11)
   [/classic cars?|vintage cars?|old cars?|masar 71|route 71/i, 'carshow'],
+  [/dragon ?boat/i, 'dragonboat'],  // 27.12: był ring bokserski / stadion
+  [/drift (championship|challenge|series|battle|cup)|drifting (championship|show)/i, 'motorsport'],  // 27.12: drift na torze, nie buggy na wydmach
   [/desert challenge|\brally\b|\bbaja\b|dakar rally|rally dakar|off-?road|dune bash|drift(?! beach)/i, 'rally'],
   [/car show|motor show|auto show|car and bike|bike week|custom show|car meet/i, 'carshow'],
   [/nitro circus|motocross|freestyle ?mx/i, 'rally'],  // pokaz motocross, nie bolid F1 (przegląd 27.11)
@@ -789,7 +792,7 @@ const ONLY_IF = new Map<string, RegExp>([
   ['daytrips-81', /^(?![\s\S]*hatta)/i],  // tester B 13.12: górzyste wybrzeże z morzem nie przy Hatta (góry, bez morza) – Hatta Cultural Nights, Hatta Winter
   // tester A 6.12: stadion piłkarski (sport-1) przy biegu w parku i pokazie walki bokserskiej w pubie; wyścig konny (horse-1) przy przejażdżce konnej;
   // Mikołaj w saniach z rodzinami (xmas-74) przy afterparty 21+
-  ['sport-1', /^(?![\s\S]*(meydan|racecourse))[\s\S]*(football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby)/i],
+  ['sport-1', /^(?![\s\S]*(meydan|racecourse|dragon ?boat|sailing|regatta|rowing|swim|dhow))[\s\S]*(football|soccer|\bfc\b|\bvs\.?\b|league|\bcup\b|stadium|derby)/i],
   // tester A 9.12: drugi wpis 'horse-1' niżej (nie polo) nadpisywał ten w Mapie – warunki połączone
   ['horse-1', /^(?![\s\S]*\bpolo\b)[\s\S]*(rac(e|es|ing)|derby|jockey|racecourse|meydan|endurance|\bcup\b|classic|stakes)/i],
   ['xmas-74', /santa|famil|kids|child|grotto|toy|festive season|elf|elves/i],
@@ -1019,7 +1022,8 @@ const SKYLINE_FILES = new Set(['nye-4', 'nye-40', 'dinner-40', 'night_out-60', '
 // lm_saadiyat-4 i lm_yas-1 pokazują wymyślone budynki (na Yas – ta sama „czasza” co fałszywa Etihad Arena)
 // (DISABLED jest zdefiniowane na górze pliku – używa go też blok startowy)
 // przegląd 16.12: nocne i zachodowe zdjęcia świąteczne (gala, choinka nocą, taras o zachodzie) przy brunchach i lunchach
-const NIGHT = new Set(['brunch-51', 'brunch-62',  // 23.12 (pełny przegląd): wieczorna sala przy brunchach w południe – 12 kart
+const NIGHT = new Set(['dj-1', 'dj-2', 'dj-41', 'nightlife-61',  // 27.12: nocny klub przy imprezach o 14:00
+  'brunch-51', 'brunch-62',  // 23.12 (pełny przegląd): wieczorna sala przy brunchach w południe – 12 kart
   'xmas-9', 'xmas-102', 'xmas-52', 'xmas-70', 'xmas-72', 'xmas-73', 'xmas-118', 'xmas-122', 'nationalday-1', 'boxing-1', 'desert-34', 'desert-35', 'lm_dubai_opera-32', 'lm_burj_khalifa-30', 'lm_burj_khalifa-31', 'lm_burj_khalifa-35', 'lm_ain_dubai-32', 'lm_dubai_frame-31', 'lm_dubai_opera-30', 'lm_dubai_opera-31', 'desert-33', 'xmas-34', 'lm_p_la_perle-31', 'nightlife-61', 'sport-1', 'football-80', 'sport_ladies-1', 'tennis-1', 'cricket-2', 'dinner-1', 'dinner-2', 'dinner-4', 'dinner-5', 'dinner-9', 'night_out-1', 'night_out-2', 'night_out-3', 'night_out-4',
   'night_out-5', 'night_out-6', 'ladies_night-1', 'ladies_night-2', 'ladies_night-3', 'ladies_night-5', 'ladies_night-7', 'ladies_night-8',
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
@@ -1207,7 +1211,9 @@ function pool(item: Item): number[] {
   if (item.kind === 'deal') {
     const t = item.rawTitle ?? item.title;
     // 2.12: warsztat czekolady w hotelu (Chocolate Creation Experience, Mövenpick Al Marjan) dostawał leżak przy basenie
-    const k = /chocolate (creation|making|workshop|experience|class)/i.test(t) ? 'chocolate'
+    // 27.12: wynajem boiska dostawał salę restauracji
+    const k = /\bpitch\b.*\b(hire|rental|booking|rent)\b|\b(hire|rental|rent|book)\b.*\b(football )?pitch\b/i.test(t) ? 'football'
+      : /chocolate (creation|making|workshop|experience|class)/i.test(t) ? 'chocolate'
       : /kids zone|soft play|play area|hours? of play|play (&|and) pamper/i.test(t) ? 'kids'
       : /horse ?rid(e|ing)/i.test(t) ? 'horseriding' : /water ?park/i.test(`${t} ${item.where ?? ''}`) ? 'waterpark'
       // tester A 28.11: roast → ikonka do zdjęcia (dostawał bowl z awokado, rybę, fontannę czekolady); wings/burgery → pub; owoce morza; azjatycki brunch
@@ -1280,7 +1286,8 @@ function pool(item: Item): number[] {
         : /\byoga\b/i.test(tt) ? 'yoga'
         : /fight|boxing(?! day)|\bmma\b|combat|\bvs\.? .*(paul|fury|joshua)|\b(paul|fury|joshua) vs\b/i.test(tt) ? 'fight' : '';
       if (sk && PHOTO_FILES[sk]?.length) keys = [sk];
-    } else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
+    } else if (item.catKey === 'nightlife' && dayHour(item) && /\bbrunch\b/i.test(item.description ?? '') && PHOTO_FILES.brunch?.length) keys = ['brunch'];  // 27.12: brunch w dzień zapisany jako nightlife
+    else if (item.catKey === 'nightlife' && !/bingo|quiz|comedy|karaoke/i.test(item.rawTitle ?? item.title)) keys = ['nightlife', 'dj'];
   }
   // 29.11 (Bartosz: „robić”): wydarzenia bez rodzaju w tytule – ręcznie dobrane ogólne zdjęcia po rodzaju (sprawdzone na planszy)
   if (!keys && item.kind === 'event') {
@@ -1503,6 +1510,9 @@ export function photoPoolFor(item: Item): number[] {
   const txt = `${item.rawTitle ?? item.title} ${item.where ?? ''} ${item.event?.venue ?? ''} ${item.deal?.venue ?? ''}`;
   const fit = ok.filter((f) => allowed(f, item, txt));
   if (fit.length) return fit;
+  // 27.12: gdy żadne zdjęcie kategorii nie pasuje, NIE bierzemy dowolnego (ring bokserski przy smoczych łodziach i wyścigach konnych) –
+  // wydarzenie i oferta pokazują zdjęcie swojego emiratu (cityNet), a nocna kontrola dobiera właściwe.
+  if (item.kind !== 'place') return [];
   return ok.length ? ok : pool;
 }
 
@@ -1517,6 +1527,27 @@ function offFallback(item: Item): number[] {
   return pool.filter((f) => allowed(f, item, txt));
 }
 
+/** Plik po nazwie („running-50”), także spośród schowanych i zdalnych; wyłączone pomija. */
+function byName(nm: string): number[] {
+  if (DISABLED.has(nm)) return [];
+  const b = nm.replace(/-\d+$/, '');
+  return [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? []), ...REMOTE.keys()])].filter((f) => PHOTO_NAMES.get(f) === nm).slice(0, 1);
+}
+/** To samo co norm() w scripts/gen-series.py. */
+const seriesNorm = (s?: string | null) => (s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]+/g, ' ').trim();
+/** Wydarzenie zaczyna się w dzień (6:00–15:59). */
+function dayHour(item: Item): boolean {
+  const h = Number(String(item.event?.start_time ?? '').slice(0, 2) || -1);
+  return h >= 6 && h < 16;
+}
+// 27.12: ostatnia deska ratunku zamiast ikonki – prawdziwe zdjęcie emiratu, w którym jest karta (obejrzane). Nocna kontrola dalej widzi taką kartę
+// jako „bez zdjęcia” (photo_audit.ts) i dobiera właściwe.
+const CITY_NET: Record<string, string[]> = {
+  Dubai: ['lm_downtown-32', 'lm_downtown-30'], 'Abu Dhabi': ['lm_corniche-30', 'lm_corniche-31'], 'Al Ain': ['lm_p_al_ain_oasis-1'], Sharjah: ['lm_p_heart_of_sharjah-2'],
+  Ajman: ['lm_p_marsa_ajman-1'], 'Ras Al Khaimah': ['lm_marjan-31'], Fujairah: ['lm_p_fujairah_fort-1'], 'Umm Al Quwain': ['lm_p_uaq_mangrove-1'],
+};
+export const cityNet = (item: Item): number[] => (CITY_NET[String(item.city)] ?? []).flatMap(byName);
+
 function photoPoolFor0(item: Item): number[] {
   const row: any = item.event ?? item.deal ?? item.place;
   // 30.11 (Bartosz: „chcę mieć problem rozwiązany już”): ręcznie wybrane, obejrzane zdjęcie (PHOTO_PICK) wygrywa także z photoOff.
@@ -1524,7 +1555,21 @@ function photoPoolFor0(item: Item): number[] {
   // 24.12: także zdjęcia z Unsplash schowane przez własne zdjęcia miejsca (np. lm_corniche-13) – ręczny wybór zawsze działa
   const pickR = pick0 ? pick0.flatMap((nm) => { const b = nm.replace(/-\d+$/, ''); return /-\d+$/.test(nm) ? [...new Set([...(ORIG_FILES[b] ?? []), ...(PHOTO_FILES[b] ?? []), ...REMOTE.keys()])].filter((f) => PHOTO_NAMES.get(f) === nm && !DISABLED.has(nm)).slice(0, 1) : [...(PHOTO_FILES[nm] ?? [])]; }) : [];
   if (pickR.length) return pickR;  // 7.12: wybór wskazujący wyłączone zdjęcie nie kończy się ikonką
+  // 27.12 (Bartosz „Tak”): kolejny termin tego samego wydarzenia (ten sam tytuł, miejsce i miasto, nowe id) dziedziczy zdjęcie wybrane ręcznie.
+  // Wpisy robi app/scripts/gen-series.py z PHOTO_PICK. Nocne zdjęcie nie przechodzi na termin w dzień.
+  if (item.event && !pick0) {
+    const e: any = item.event;
+    const s = PHOTO_SERIES.get(`${seriesNorm(e.title)}|${seriesNorm(e.venue)}|${e.city}`);
+    const sf = s ? s.flatMap((nm) => /-\d+$/.test(nm) ? byName(nm) : [...(PHOTO_FILES[nm] ?? [])]).filter((f) => !DISABLED.has(PHOTO_NAMES.get(f) ?? '') && !(NIGHT.has(PHOTO_NAMES.get(f) ?? '') && dayHour(item))) : [];
+    if (sf.length) return sf;
+  }
   if (row?.id && PHOTO_OFF.has(String(row.id))) return offFallback(item);
+  // 27.12: DJ grający w dzień (14:00) – plaża albo taras, nie nocny klub z laserami
+  if (item.event && /^(music|nightlife)$/.test(String(item.catKey)) && dayHour(item) && /\bdjs?\b|in the booth|day ?party|afro house/i.test(`${item.rawTitle ?? item.title} ${item.event.description ?? ''}`)
+    && !/brunch|orchestra|\bband\b/i.test(`${item.rawTitle ?? item.title} ${item.event.description ?? ''}`)) {
+    const df = ['dj-51', 'dj-50'].flatMap(byName).filter((f) => allowed(f, item, '', true));
+    if (df.length) return df;
+  }
   // 29.11 (Bartosz: „Można dopasować do nich AI?”): miejsce-AKTYWNOŚĆ bez własnego zdjęcia dostaje zdjęcie tej aktywności (AI),
   // bo pokazuje, co się tam robi, a nie udaje budynku. Muzea, forty, souki, oazy i zabytki dalej tylko z prawdziwym zdjęciem albo ikonką.
   if (item.kind === 'place') {
@@ -1830,6 +1875,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['8451e674-5520-4947-ad97-37fe63e213cf', ['xmas-103']],  // DXB Winter Festival – zimowy jarmark między palmami (27.12, obejrzane)
+  ['8217cb6c-c4c4-4712-bd84-ecea10a29b4e', ['brunch-50']],  // New Year Brunch, Al Maya Island 10:00 – stół przy basenie w dzień (27.12, obejrzane)
+  ['69c87953-8300-40f0-9122-4d85fd438067', ['market-80']],  // Drop Day, Safa Park – targ z ubraniami w dzień (27.12, obejrzane)
+  ['3822d197-30c4-42dd-ac9a-4ff4c3d659f5', ['parks-50']],  // Barrio Fiesta, Zabeel Park 08:30 – park w dzień (27.12, obejrzane)
+  ['b22c01e2-f5c1-4f74-acef-84d0eb2a7809', ['dinner-4']],  // Dine & Delight – stek i czerwone wino (27.12, obejrzane)
+  ['ecfd5337-f2de-41dd-a0f9-0d1f8b0951a3', ['dinner-40']],  // Got the Schnitz – talerz z sałatą (jak dotąd) (27.12, obejrzane)
+  ['3f77985a-d517-4e7c-a728-a451c81400cd', ['brunch-50']],  // Lazy Sunday, Mama Zonia od 13:00 – posiłek w dzień (27.12, obejrzane)
   ['494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8', ['running-50']],  // Speed Interval Session (Running), Zabeel Park 31.12 19:30 – wieczorny bieg w mieście (ten sam cykl co 122d9553); karta była bez zdjęcia
   ['c22f3c96-d558-44d5-8b08-a14466d5f16c', ['holi-1']],  // Rang Barse Holi 2027 – tłum w kolorowym proszku (Unsplash, obejrzane 27.12); żadne zdjęcie z paczki nie pokazywało Holi
   ['3a8f1073-0cd0-48dc-9bcc-d71362b2a917', ['classic_moto-1']],  // Classic Retro Moto Show – zabytkowy motocykl na zlocie (Unsplash, obejrzane 27.12); w paczce były tylko samochody i motocross
@@ -2284,7 +2336,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['956b952f-6509-44ca-ab4b-cfd4e04184fb', ['dinner-10']],  // Christmas Day at AKA Sushi – japońskie menu, nie indyk
   ['4011658a-70ad-43fd-936f-b9b1a9dc5134', ['theatre-1']],  // Christmas Eve with Joe Labero – Illusion Show – pokaz iluzji na scenie, nie choinka
   ['5c5ea8b1-5ebd-4fe1-b430-c261233d1773', ['painting-50']],  // Explore Vision 2027 (Dubai Ladies Art Club) – kobiety malują, a dostawało stół z mężczyzną w kandurze (było workshop-80, tester A 21.12)
-  ['69c87953-8300-40f0-9122-4d85fd438067', ['market-3']],  // Drop Day by Drop District – dzienny targ marek w Safa Park, a dostawał nocną scenę EDM (było festivals-3, tester A 21.12)
   ['d4e9e09d-a3dc-4dc7-8659-24ebfa9cccb6', ['market-2']],  // Business Stars – stoiska młodych przedsiębiorców wieczorem, a dostawało grę planszową (było community-1, tester A 21.12)
   ['c65f778e-2564-4359-9199-9249925efbdc', ['nye-52']],  // DJ SAV – New Year Dance Party (Palma Beach UAQ) – sylwester na plaży, a dostawał parę tańczącą salsę (było dance-1, tester A 21.12)
   // 15.12.2026 przegląd przed premierą: arkusze Home (7 dni) i Places – złe albo powtarzające się zdjęcia, nowe obejrzane
@@ -2662,7 +2713,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['7fe756c4-5c98-4b84-b79b-71a44db3af00', ['immersive-2']],  // Imaginary Dubai Show Krasota – sala z projekcjami (30.11)
   ['703e2d61-6a1f-45a0-a569-0a3cf2e8f135', ['theatre-1']],  // Dreamspeak w The Junction – scena teatru (30.11)
   ['78a1213a-3f5f-4d10-b6e6-786f60b1d3ec', ['nye-1']],  // Dubai Shopping Festival – fajerwerki nad Dubajem (30.11)
-  ['8451e674-5520-4947-ad97-37fe63e213cf', ['festivals-2']],  // DXB Winter Festival – nocny festiwal z lampionami (30.11)
   ['8c9142dc-3708-4669-a54b-d3f75c3ffe92', ['talk-1']],  // Why Do I Love Like This? – prelekcja (30.11)
   ['96e65fb1-6ec8-406e-870a-0d68bd842f72', ['nye-2']],  // Ajman Saray NYE – stół sylwestrowy, fajerwerki (30.11)
   ['a69070cb-11f7-4ffb-948d-af4bfdf290e1', ['theatre-2']],  // Miraculous Live Stage Show – musical na scenie (30.11)
@@ -3316,7 +3366,7 @@ export function photoForUnique(item: Item, used: Map<string, number>, taken: Set
   const had = used.get(item.key);
   if (had !== undefined) return had;
   const p = photoPoolFor(item);
-  if (!p.length) return null;
+  if (!p.length) return item.kind === 'place' ? null : cityNet(item)[0] ?? null;
   const start = hash(item.key) % p.length;
   let pick: number | null = null;
   for (let k = 0; k < p.length && pick === null; k++) if (!taken.has(p[(start + k) % p.length])) pick = p[(start + k) % p.length];
@@ -3339,7 +3389,7 @@ export function photoForUnique(item: Item, used: Map<string, number>, taken: Set
 
 export function photoFor(item: Item, avoid?: number | null): number | null {
   const p = photoPoolFor(item);
-  if (!p.length) return null;
+  if (!p.length) return item.kind === 'place' ? null : cityNet(item)[0] ?? null;
   let i = hash(item.key) % p.length;
   if (p.length > 1 && p[i] === avoid) i = (i + 1) % p.length;
   if (p[i] === avoid && avoid != null) {

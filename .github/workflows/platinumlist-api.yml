@@ -69,3 +69,7 @@ jobs:
           if [ "$N" = "0" ]; then echo "Brak nowych ofert."; exit 0; fi
           python -c "import json;d=json.load(open('/tmp/pl_deals.json'));json.dump({'update_event_ids':[],'update_deal_ids':[{'id':i} for i in d['deals']],'update_place_ids':[]},open('manual/_qa_tmp.json','w'))"
           python bot/qa_after_add.py
+      # 27.12.2026: API odpowiadało 403, a przebieg był zielony i nikt tego nie zauważył. Brak pełnej listy = przebieg czerwony.
+      - name: Czy API oddało pełną listę
+        if: ${{ !cancelled() }}
+        run: test -f /tmp/platinumlist_all.json || { echo "::error::Platinumlist API nie oddało pełnej listy (klucz albo blokada)"; exit 1; }
