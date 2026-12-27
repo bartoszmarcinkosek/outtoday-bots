@@ -824,3 +824,12 @@
 2026-12-27 | ac972f41-49bf-45fb-87da-4130a4e79349 | pin none
 2026-12-27 | aebaa025-27ef-41d1-9e4d-def42feb5817 | pin none
 2026-12-27 | 2228105e-a2f1-47ad-bf73-9100a2439bb5 | desc none
+2026-12-27 | 3fb0bde9-a330-4c5e-a1d4-c5ad4ede9d52 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | be1b29f5-6257-4557-9541-d662d7213844 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | c1e0e705-197b-4972-9fc1-afc12732763c | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | da965910-1b2b-4884-97cc-53b4badfc0b5 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | e826c5b2-09bd-4ef6-befe-f73c2a496f58 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | e949feef-38ed-4960-b142-9047cbca0df9 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | ea03824c-33b1-47c7-a2ff-294f74a77625 | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | f5017226-0115-4c7d-b515-eb67c4c9d4ab | pin none (wycieczka z odbiorem, bez stałego miejsca)
+2026-12-27 | fc7ac805-ad45-430b-bb6d-944969763811 | pin none (wycieczka z odbiorem, bez stałego miejsca)
