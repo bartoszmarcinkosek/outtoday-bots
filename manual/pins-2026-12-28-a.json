@@ -1,0 +1,13 @@
+{
+ "note": "28.12.2026 03:07: pinezka z kodu plus (57R2+3H7) w adresie na stronie wydarzenia Meetup – Al Safa Sports Hall, Al Wasl.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "515ee291-2667-443f-be0e-672c1498db25",
+   "set": {
+    "lat": 25.19016,
+    "lng": 55.25142
+   }
+  }
+ ]
+}
