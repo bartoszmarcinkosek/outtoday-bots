@@ -1877,6 +1877,11 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['a2d25277-cd45-4086-ba11-371ba706616c', ['lunch-5']],  // New Year's Day Lunch at Shang Palace – chiński lunch (dim sum, herbata), w dzień
+  ['dcb3e870-ba37-4328-81b2-11975f99b2d0', ['hike_rocks-40']],  // Yibir Caves Hike (loop) – grupa na skalistym szlaku w górach
+  ['90201da4-9e99-4ab5-a08b-eb0c2af02df0', ['football-1']],  // Sharjah Week of the Stars 2027 – mecz piłkarski na stadionie
+  ['3a834aa9-3002-42bf-b47f-360d33c32dfb', ['saluki-1']],  // Arabian Saluki Championship – wyścig chartów saluki na pustyni
+  ['f06d08d9-bb8b-45e1-b7c0-d16b0397e97b', ['lunch-2']],  // Business Lunch at Da Vinci's – włoski lunch (makaron), bez morza (hotel przy lotnisku)
   ['6fdc57bf-59f0-42fa-b457-94a77570b3ee', ['lm_p_bull_butting-1']],  // Fujairah Bull Butting – prawdziwe zdjęcie z areny (Commons, 28.12, obejrzane)
   ['50e770ca-5193-4162-807d-687cd7bafd93', ['lm_p_uaq_mangrove-3']],  // Night Crab Hunting UAQ – prawdziwe mangrowce UAQ, było: ścianka wspinaczkowa (28.12)
   ['dc1faecc-53ae-4f52-8830-7fd4cc4d590c', ['painting-51']],  // Fujairah Artists Street Forum – malowanie, było: hala targowa (28.12)
