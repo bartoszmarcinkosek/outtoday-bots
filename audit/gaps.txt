@@ -9,3 +9,6 @@
 2027-01-01 | Ajman | brak wydarzeń 1 i 2 stycznia
 2026-12-20 | Ajman | zero wydarzeń w kulturze, rodzinie, muzyce, nightlife
 2026-12-20 | Umm Al Quwain | zero w kulturze, muzyce, nightlife, sporcie; tylko 2–4 wydarzeń dziennie
+2027-01-03 | Umm Al Quwain | brak wydarzeń 3–9 stycznia (7 dni z rzędu)
+2027-01-01 | Ajman | brak wydarzeń 1–6 stycznia (6 dni)
+2027-01-03 | Al Ain | brak wydarzeń 3–7 stycznia (5 dni)
