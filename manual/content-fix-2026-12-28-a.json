@@ -1,0 +1,232 @@
+{
+ "note": "Kontrola 03:07 (28.12.2026): poprawki po sprawdzeniu stron organizatorów i postów oficjalnych kont. Zdjęte duplikaty: druga karta sylwestra w Banan Beach (ten sam link), druga karta sylwestra w Cove Beach (dwa posty tego samego konta), Bioxal w Bâoli (strona lokalu + post).",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "08c9f620-0bc1-47ba-85d9-df8a7fe2964d",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "price_text": "Soft AED 499 · house AED 799 · sparkling AED 899 · kids 7–12 AED 399"
+   },
+   "expect": "Riva"
+  },
+  {
+   "table": "events",
+   "id": "9c6bcb3e-2aeb-4cb1-a278-764d30b2552d",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "AED 1,200 (members AED 1,100) · children 5–12 AED 500",
+    "description": "An open-air New Year's Eve gala on the lawn at Emirates Golf Club with live tribute acts to ABBA, Taylor Swift, Katy Perry and Teddy Swims, a fire dance and laser show, and a midnight countdown."
+   },
+   "expect": "Midnight Sparkle"
+  },
+  {
+   "table": "events",
+   "id": "2b00c7b3-d20e-4574-9361-9076394139a9",
+   "set": {
+    "start_time": "19:00",
+    "venue": "The Arts Center at NYU Abu Dhabi",
+    "description": "Three bands on two stages at The Arts Center: Sami Galbi opens on the East Plaza, followed by desert blues guitarist Bombino and Ibibio Sound Machine in The Red Theater."
+   },
+   "expect": "Tamaas"
+  },
+  {
+   "table": "events",
+   "id": "37e5a85f-06ee-41d3-b080-8e24fdeb38fc",
+   "set": {
+    "price_text": "From AED 85"
+   },
+   "expect": "Dopamine"
+  },
+  {
+   "table": "events",
+   "id": "e0b320e2-62d6-4364-a70f-c416e037a749",
+   "set": {
+    "start_time": "19:45",
+    "description": "Al Ain host Ajman in the ADNOC Pro League at Hazza bin Zayed Stadium, the club's home ground in Al Ain."
+   },
+   "expect": "Al Ain vs Ajman"
+  },
+  {
+   "table": "events",
+   "id": "5413617a-27ab-4bdb-8c00-57faf8e9c336",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry for guests",
+    "venue": "Desert Voices Toastmasters Club, Business Tower, BurJuman",
+    "description": "A Toastmasters club meeting open to guests, focused on practising public speaking and building confidence in front of an audience. It takes place in the Business Tower next to BurJuman mall."
+   },
+   "expect": "Conquer Inner Fear"
+  },
+  {
+   "table": "events",
+   "id": "4f3e9962-9842-4140-b4a9-ab9ab131b2fe",
+   "set": {
+    "end_time": "00:00",
+    "kid_friendly": true,
+    "price_text": "Premium AED 299 · Classic AED 199 · kids 6–12 AED 99",
+    "description": "A New Year's Eve dinner party in the garden with unlimited BBQ food and drinks, with indoor and outdoor seating. Premium, Classic and kids' packages are offered."
+   },
+   "expect": "BBQ Night"
+  },
+  {
+   "table": "events",
+   "id": "54f473e3-a81f-47b3-9239-bae23bb4b10c",
+   "set": {
+    "start_time": "16:00",
+    "end_time": "22:00",
+    "description": "A cultural festival at Al Dhafra Fort celebrating the heritage, customs and traditions of the Al Dhafra region, with experiences that bring generations together."
+   },
+   "expect": "Erth Al Dhafra"
+  },
+  {
+   "table": "events",
+   "id": "16954434-c3ff-4186-abb6-76c08c590bcb",
+   "set": {
+    "description": "A research display by writer and urbanist Rend Beiruti on the baqala, Dubai's neighbourhood grocery store, tracing through photographs, maps and archival documents how it has shaped and followed the city's growth."
+   },
+   "expect": "Library Circles"
+  },
+  {
+   "table": "events",
+   "id": "c94b94bf-a2c8-401b-8a7f-d36016048557",
+   "set": {
+    "description": "A New Year's Day race meeting at Meydan Racecourse, with nine races on the card to open 2027."
+   },
+   "expect": "Meydan"
+  },
+  {
+   "table": "events",
+   "id": "d1812f38-6b9e-4ee5-bef2-3e67d237eeaf",
+   "set": {
+    "description": "Qabila brings its global music night to Be Beach on New Year's Day, with an international headliner topping the bill."
+   },
+   "expect": "Qabila"
+  },
+  {
+   "table": "events",
+   "id": "eff75bb9-d009-48a4-a4f1-242388dae948",
+   "set": {
+    "description": "Rock band Arkangels Official return to play live in the licensed area of DXB Winter Festival, by the South Gate entrance of Dubai Festival City Mall."
+   },
+   "expect": "Arkangels"
+  },
+  {
+   "table": "events",
+   "id": "c49a5b28-38df-4a56-b459-4cb598743c66",
+   "set": {
+    "description": "A weekly Friday evening of indoor badminton games at Nord Anglia School on Reem Island, run by the Abu Dhabi Badminton Group."
+   },
+   "expect": "Badminton"
+  },
+  {
+   "table": "events",
+   "id": "95fc3b10-4979-43f2-9fce-d9196186f7bb",
+   "set": {
+    "price_text": null
+   },
+   "expect": "FBMA Ladies"
+  },
+  {
+   "table": "events",
+   "id": "f2a4cdcc-cc7f-4b3b-afde-6b3afce527a0",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "Adults (13+) AED 10 · children 2–12 AED 5"
+   },
+   "expect": "Entwined"
+  },
+  {
+   "table": "places",
+   "id": "e4f16211-67b2-40f8-82fc-fb7a6c905e0a",
+   "set": {
+    "kid_friendly": true
+   },
+   "expect": "TrainYAS"
+  },
+  {
+   "table": "places",
+   "id": "cd13eb94-4b5e-497d-9de4-9f6b9bc92888",
+   "set": {
+    "kid_friendly": true
+   },
+   "expect": "NYU Abu Dhabi"
+  },
+  {
+   "table": "places",
+   "id": "3567cc60-6fb0-43f0-b247-74b0abb6f9e1",
+   "set": {
+    "hours_text": "Hotel pick-up at 16:00; about 4 hours"
+   },
+   "expect": "Sunset desert safari"
+  },
+  {
+   "table": "events",
+   "id": "0edb4e84-1599-4833-ba17-5c603caccecc",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "price_text": "From AED 499 (non-alcoholic package, indoor) · premium from AED 849"
+   },
+   "expect": "Gala"
+  },
+  {
+   "table": "events",
+   "id": "1e4541be-9397-400e-ac7f-96ec03b945cd",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "21:00"
+   },
+   "expect": "Night School"
+  },
+  {
+   "table": "events",
+   "id": "21694510-e6fc-4ce9-8c06-470cb4090932",
+   "set": {
+    "description": "A community fun run for families and friends of all levels, from absolute beginners to seasoned runners. Every participant gets a T-shirt, a finisher medal and a post-run snack."
+   },
+   "expect": "Spinneys"
+  },
+  {
+   "table": "events",
+   "id": "79846732-04ce-43c0-a344-3c8118ec23be",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "New Year 2027"
+  },
+  {
+   "table": "events",
+   "id": "133670ef-3b6d-490a-86cc-f7dce508f984",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Cove Beach JBR"
+  },
+  {
+   "table": "events",
+   "id": "04369816-c773-4662-9104-3891decd3707",
+   "set": {
+    "venue": "Cove Beach, La Vie – JBR"
+   },
+   "expect": "COVEBEACH"
+  },
+  {
+   "table": "events",
+   "id": "b41276f9-cb8f-4b4c-9788-a58fbb31f136",
+   "set": {
+    "status": "rejected"
+   },
+   "expect": "Bioxial"
+  },
+  {
+   "table": "events",
+   "id": "7d4c634f-afd1-45c9-9f9f-b29d879ab9aa",
+   "set": {
+    "description": "Ibiza-born collective Bioxal play a live set at Bâoli's Euphoria afternoon, blending electronic sounds, live instruments and soulful vocals, from laid-back daytime grooves to dancefloor energy at sunset."
+   },
+   "expect": "BIOXAL"
+  }
+ ]
+}
