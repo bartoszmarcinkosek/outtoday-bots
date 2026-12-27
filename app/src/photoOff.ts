@@ -493,4 +493,6 @@ export const PHOTO_OFF = new Set<string>([
   '7d4c634f-afd1-45c9-9f9f-b29d879ab9aa', // BIOXAL At Euphoria – AI 2026-12-26: Clearly night picture for a 14:00 daytime event. (było concert-50)
   'd1021c0d-92a7-4fe8-8aaa-c2456cbfdd68', // Season of Joy: Ring Toss Challenge, Kid's Craft Corner, Balloon Pop Ch – AI 2026-12-27: Office or studio meeting scene doesn't match a children's games and craft event at a mall. (było workshop-80)
   '494c0d3f-8510-41ee-8ffa-4ee9dbe76fc8', // Speed Interval Session (Running) – AI 2026-12-27: Shows a seafront with water, but Zabeel Park is an inland park venue. (było running-1)
+  '995db59f-ad8f-437b-b961-8fe3686bb1b9', // Aljada New Year's Eve Celebration – AI 2026-12-27: Alcohol is visible on a card in Sharjah, and the scene is a formal gala rather than a family festival. (było nye-50)
+  'f06d08d9-bb8b-45e1-b7c0-d16b0397e97b', // Business Lunch at Da Vinci's – AI 2026-12-27: Shows healthy bowls and smoothies, not an Italian business lunch at Da Vinci's (było lunch-4)
 ]);
