@@ -2253,3 +2253,4 @@
 2026-12-27 | event | 5bdd2f12-4b53-41ff-8d75-0fe0e118529f | The Hidden Table: Restaurant Pine at Ras Al Khaimah Art Festival 2027 | ig:start_time | brak na karcie, źródło podaje: 19:00 on 29–30 Jan; 13:00 on 31 Jan [post: „Friday & Saturday Dinner / 7:00 pm; Sunday Lunch / 1:00 pm”] | open
 2026-12-27 | event | 5bdd2f12-4b53-41ff-8d75-0fe0e118529f | The Hidden Table: Restaurant Pine at Ras Al Khaimah Art Festival 2027 | ig:days_of_week | brak na karcie, źródło podaje: [5, 6, 0] [post: „January 29-30, 2027 Friday & Saturday; January 31, 2027 Sunday”] | open
 2026-12-27 | event | e7017ba0-5f18-41b7-af66-686e9b3c495d | The Hidden Table: Flamingo Room by tashas at Ras Al Khaimah Art Festival 2027 | ig:days_of_week | brak na karcie, źródło podaje: [5, 6, 0] [post: „Friday – Sunday”] | open
+2026-12-27 | event | 8e42898f-470c-4bd2-8f92-9523eb3f16df | New Year's Eve at Global Village: Seven Countdowns | sample | brak linku | open
