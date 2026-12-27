@@ -492,4 +492,5 @@ export const PHOTO_OFF = new Set<string>([
   '6de79aa1-80e4-4789-a9cb-342e0dd79590', // Marsana Sunset Waves – AI 2026-12-26: Card is a beach sunset event, but the photo shows inland desert dunes with no sea or beach. (było nature-1)
   'a19b67b0-f8f8-49ed-b6c8-645a65842997', // Latin Jazz – AI 2026-12-26: Shows a live jazz performance by men, not a ladies-only dance class. (było jazz-1)
   '7d4c634f-afd1-45c9-9f9f-b29d879ab9aa', // BIOXAL At Euphoria – AI 2026-12-26: Clearly night picture for a 14:00 daytime event. (było concert-50)
+  'd1021c0d-92a7-4fe8-8aaa-c2456cbfdd68', // Season of Joy: Ring Toss Challenge, Kid's Craft Corner, Balloon Pop Ch – AI 2026-12-27: Office or studio meeting scene doesn't match a children's games and craft event at a mall. (było workshop-80)
 ]);

@@ -11525,7 +11525,7 @@
 "verdict": "OK"
 },
 "6e664b75-bfc0-4f24-80b8-d820b75df084": {
-"date": "2026-12-26",
+"date": "2026-12-27",
 "photo": "nye-50",
 "verdict": "OK"
 },
@@ -21568,6 +21568,11 @@
 "date": "2026-12-26",
 "photo": "brunch-7",
 "verdict": "OK"
+},
+"d1021c0d-92a7-4fe8-8aaa-c2456cbfdd68": {
+"date": "2026-12-27",
+"photo": "workshop-80",
+"verdict": "BAD"
 },
 "d1033c8e-ee94-4e12-8097-08827a46c465": {
 "date": "2026-11-29",

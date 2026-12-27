@@ -555,13 +555,4 @@
 2026-12-26 | event | 6de79aa1-80e4-4789-a9cb-342e0dd79590 | Marsana Sunset Waves | got nature-1 | AI: Card is a beach sunset event, but the photo shows inland desert dunes with no sea or beach.
 2026-12-26 | event | a19b67b0-f8f8-49ed-b6c8-645a65842997 | Latin Jazz | got jazz-1 | AI: Shows a live jazz performance by men, not a ladies-only dance class.
 2026-12-26 | event | 7d4c634f-afd1-45c9-9f9f-b29d879ab9aa | BIOXAL At Euphoria | got concert-50 | AI: Clearly night picture for a 14:00 daytime event.
-2026-12-26 | event | 609ceee2-f37a-415b-a91c-49b1656f89fc | Winter Spectacular | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a merchandise shop detail, not the park or the Winter Spectacular event itself
-2026-12-26 | event | 0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b | Festive Buffet Dinner at LEGOLAND Hotel | got legoland-1 | AI WEAK: Shows the park grounds, not the hotel dining or buffet setting the card describes.
-2026-12-26 | place | 97d5a3df-d242-4105-93e6-ca3222caf2a9 | Al Sadeem Observatory | got desert-33 | AI WEAK: Fits a desert night setting, but shows tents and mostly sand, not an observatory, and it is dim.
-2026-12-26 | place | 6165dfd1-2db2-4166-b984-41df957d1bf1 | Corniche promenade and parks | got lm_corniche-31 | AI WEAK: Shows a beach, not the Corniche promenade or parks the card is about.
-2026-12-26 | place | 75c9535d-a1fc-4b4e-a9fa-2e568a995d56 | Fun World Boats | got lm_al_majaz-1 | AI WEAK: Shows a night cityscape with no water or boats, not the waterfront boating activity.
-2026-12-26 | place | 375fbfce-ebd0-4bf1-93fb-c7c790883122 | Gold Souk | got lm_p_gold_souk-30 | AI WEAK: Shows one shop's display case instead of the souk lanes or market itself.
-2026-12-26 | place | 2a3538a9-f408-41a0-b03e-7665a7eb0e71 | Jet Ski in the Desert - Desert e-jET | got desert-31 | AI WEAK: Fits the desert setting, but mostly empty sand and no jet ski or activity visible.
-2026-12-26 | place | 6855bc3e-7b66-4e10-83a1-bc7fe213d30f | Lake of Expo | got lm_p_expo_lake-1 | AI WEAK: The lake fits the place, but the parking lot takes up the bottom of the frame and distracts from it.
-2026-12-26 | place | 0946a6d5-c5ea-4843-ac7e-ec0fa0dd179d | Warner Bros. World Abu Dhabi | got lm_p_warner_bros_world_abu_dhabi-1 | AI WEAK: Shows a shop corner rather than the theme park or venue itself
-2026-12-26 | deal | f9f796b5-9aac-409f-8b33-8a51ad8f02d8 | Draught Beer All Day | got happy_hour-52 | AI WEAK: Shows cocktail preparation, not draught beer; the bar setting fits but the drink doesn't.
+2026-12-27 | event | d1021c0d-92a7-4fe8-8aaa-c2456cbfdd68 | Season of Joy: Ring Toss Challenge, Kid's Craft Corner, Balloon Pop Ch | got workshop-80 | AI: Office or studio meeting scene doesn't match a children's games and craft event at a mall.
