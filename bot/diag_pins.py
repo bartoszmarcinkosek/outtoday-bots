@@ -15,7 +15,9 @@ if os.path.exists(_pf):
     NAMES = _n or NAMES
 
 for t in ("places", "events", "deals"):
-    rows = db.get(t, {"select": "*", "status": "eq.approved", "limit": "9000"})
+    # 27.12.2026: tylko potrzebne kolumny (limit transferu Supabase; z "*" jedno uruchomienie = 6,5 MB)
+    cols = "id,name,city,area,lat,lng,official_url,url" if t == "places" else "id,title,venue,city,area,lat,lng,official_url,url"
+    rows = db.get(t, {"select": cols, "status": "eq.approved", "limit": "9000"})
     for r in rows:
         name = r.get("name") or r.get("title") or ""
         venue = " / ".join(str(r.get(k)) for k in ("venue", "venue_name", "place_name", "address", "location") if r.get(k))
