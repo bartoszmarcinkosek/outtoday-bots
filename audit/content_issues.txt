@@ -2282,3 +2282,7 @@
 2026-12-27 | place | ff569a1c-f52d-48a4-8785-778c85ae3e44 | Sakamkam Fort and Village | is_free | Open 24-hour historic fort and village is a public site, yet is_free is false with no price stated. | open
 2026-12-27 | place | c9479a1c-02f8-40da-894e-51aa74fd7e81 | Khuzam Family Park | is_free | Public family park open daily with no price stated, yet is_free is false. | open
 2026-12-27 | place | f142d53e-7c0e-48b4-aa31-280d96170a15 | Al Bataeh Public Park | is_free | Public park with no price stated is marked is_free false; should be true or a price given. | open
+2026-12-28 | deal | b5657f6c-27cc-4331-87af-64ae222ca095 | Day pass: Conrad Abu Dhabi Etihad Towers | price_text | Price text says AED 250 weekdays and AED 350 weekends, but details say AED 150 and AED 200 redeemable. Numbers conflict. | open
+2026-12-28 | deal | a01dafbb-2374-436f-957f-f1d0a969c51c | Day pass: The Abu Dhabi EDITION | days_of_week | Days list all seven days, but price_text says "AED 150 (Mon to Fri)", so the days contradict each other. | open
+2026-12-28 | deal | 4263aa62-69c4-46c9-b8a5-fe1be368f4e3 | Day Pass Only - Weekend & Public Holidays | price_text | Details say the pass covers adults and children, but the price lists only an adult fare. | open
+2026-12-28 | event | fb564ded-b0a7-4fb4-a7a0-6fbac638451f | Local Flavours Food Festival at MOTN | is_free | Set to false with no price stated for a festival on the open Abu Dhabi Corniche; entry cost is unclear. | open
