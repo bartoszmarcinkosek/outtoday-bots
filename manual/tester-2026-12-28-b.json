@@ -1,0 +1,117 @@
+{
+ "note": "Tester B 28.12.2026: 140 kart (wydarzenia z najbliższych 7 dni, stare oferty i miejsca). Odrzucone: Youth Matinées (Abu Dhabi Festival – bez miejsca, strona festiwalu nie podaje takich spektakli w grudniu), Ladies' Night bez miejsca z komunikatu prasowego McGettigan's z 2023 r. Uzupełnione miejsca i tytuły 10 ofert z pustym polem miejsca (z postów i stron lokali): CÉ LA VI, TAPASAKE, Josette, City Social, The Copperhead, Brass Monkey, Amazónico, The Guild, Asia Asia (Yas Bay), Royal Beach (Dibba). Poprawione ceny wielkimi literami / powtórzone (CH3, Splash 'n' Party), opis Drone Shows at Global Village i oferty Pebbles.",
+ "update_event_ids": [
+  {
+   "id": "b35c2a6a-334a-445d-af2a-15a3b4b53a3a",
+   "set": {
+    "price_text": "AED 270 per session"
+   }
+  },
+  {
+   "id": "927ed06f-9fe6-4ab0-b112-f97b53961632",
+   "set": {
+    "price_text": "AED 50 for kids and adults"
+   }
+  },
+  {
+   "id": "a084a6a7-07c8-4e17-8bc5-f79d3ec3bc94",
+   "set": {
+    "description": "Drone shows light up the sky over Global Village in the evenings from 19 to 30 December, as part of its festive season."
+   }
+  },
+  {
+   "id": "b98ab279-cf7f-48d8-9cea-abc74205f643",
+   "set": {
+    "venue": "Sharjah (venue to be announced)"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "23a394b3-8e1f-412b-a26f-85cad981cb56"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "1c998ef1-05b0-43c3-af60-9fceb4acb448",
+   "set": {
+    "title": "Wednesday Night Out at City Social",
+    "venue": "City Social, Grosvenor House – Dubai Marina"
+   }
+  },
+  {
+   "id": "367a93d0-2ee9-4597-9ca6-ef12386436a7",
+   "set": {
+    "title": "Tuesday Ladies' Night at Josette",
+    "venue": "Josette, DIFC"
+   }
+  },
+  {
+   "id": "54d018bf-fb17-4d28-a40d-952d9f7f8f08",
+   "set": {
+    "title": "Set Lunch at TAPASAKE",
+    "venue": "TAPASAKE, One&Only One Za'abeel"
+   }
+  },
+  {
+   "id": "6a28e660-b89a-4d0a-8b09-4efa4203d979",
+   "set": {
+    "title": "Lunch Set Menu at CÉ LA VI",
+    "venue": "CÉ LA VI, Address Sky View (Level 54)"
+   }
+  },
+  {
+   "id": "77a75751-a6b4-48f6-a660-3fa65237914a",
+   "set": {
+    "title": "Daily Happy Hour at The Copperhead",
+    "venue": "The Copperhead, Marriott Marquis Dubai Creek (Jewel of the Creek)"
+   }
+  },
+  {
+   "id": "9e286afb-5ea0-41c5-9360-a77928bf3b3a",
+   "set": {
+    "title": "Saturday Brunch at Brass Monkey",
+    "venue": "Brass Monkey – Bluewaters, City Walk, Motor City"
+   }
+  },
+  {
+   "id": "bd98a832-32ce-4ff9-af2a-7d1c1554ec48",
+   "set": {
+    "title": "Business Lunch at Amazónico",
+    "venue": "Amazónico, DIFC"
+   }
+  },
+  {
+   "id": "cb257244-6350-4928-8962-8f9016d25560",
+   "set": {
+    "title": "Business Lunch at The Guild",
+    "venue": "The Guild, ICD Brookfield Place, DIFC"
+   }
+  },
+  {
+   "id": "cbb95765-48b7-4d84-9d56-687256a2d2c4",
+   "set": {
+    "title": "Friday Night Brunch at Asia Asia",
+    "venue": "Asia Asia, Yas Bay"
+   }
+  },
+  {
+   "id": "cb1c81a7-6b72-4639-a558-d6b787feb71f",
+   "set": {
+    "venue": "Royal Beach Hotel & Resort, Dibba"
+   }
+  },
+  {
+   "id": "c8bc8418-3aed-4e20-9bb9-f6598a73367c",
+   "set": {
+    "details": "Two hours of unlimited selected house drinks for AED 99 (unlimited antipasti AED 59 extra) at Pebbles Sports Bar, with live sports, live music and pub games."
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "c51fba5a-fe65-4467-9a33-c29be628bc19"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
