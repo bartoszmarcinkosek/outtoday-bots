@@ -563,3 +563,8 @@
 2026-12-27 | place | 50e770ca-5193-4162-807d-687cd7bafd93 | Night Crab Hunting at Flamingo Beach Hotel | got lm_p_uaq_mangrove-3 | AI: Daytime photo for a night crab-hunting activity.
 2026-12-28 | event | 559d6c28-036e-4b1e-b7fe-bbc5d47c3424 | Season of Joy: Ring Toss, Kids Craft Corner, Balloon Pop & Games Zone | got workshop-80 | AI: Shows adult professionals at a desk, not kids' activities or a mall family event
 2026-12-28 | event | 44ecfe50-3e5a-4f04-8124-38985fcdb136 | Arab Cup Taekwondo Championships 2027 | got sport-1 | AI: Shows a football stadium pitch, not a taekwondo championship venue or combat sport.
+2026-12-28 | event | 9a2055ef-26fc-4799-9373-8bc0a2422226 | Ghaf Tree Pruning Participation | got community-1 | AI: Indoor board game cafe scene doesn't match outdoor Ghaf tree pruning in Al Ain.
+2026-12-28 | event | 0b5f04bb-0681-4243-b754-09a59d72091c | New Year Celebration at Emirates Park Zoo | got nye-3 | AI: Shows a seafront city at night, but the venue is an inland desert zoo and resort.
+2026-12-28 | event | 2ddaa91a-6a69-4818-a4c6-b1ce619a61ec | New Year Under the Stars | got nye-1 | AI: Shows a city waterfront skyline, not the Mleiha desert; the raised glasses suggest alcohol, which is not allowed in Sharjah.
+2026-12-28 | event | 10978191-08dd-4eff-af8e-4bb08879eba9 | The New Year Funzone | got nye-50 | AI: Adult New Year gala photo doesn't match a family winter funzone at a mall.
+2026-12-28 | event | 90e2bb77-a2e1-4287-b6f3-244258bbdd16 | Be Beach's First Saturday 2027 with maxstyler | got beaches-60 | AI: Daytime beach photo for a 20:00 nightlife event

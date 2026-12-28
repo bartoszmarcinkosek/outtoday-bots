@@ -499,4 +499,9 @@ export const PHOTO_OFF = new Set<string>([
   '50e770ca-5193-4162-807d-687cd7bafd93', // Night Crab Hunting at Flamingo Beach Hotel – AI 2026-12-27: Daytime photo for a night crab-hunting activity. (było lm_p_uaq_mangrove-3)
   '559d6c28-036e-4b1e-b7fe-bbc5d47c3424', // Season of Joy: Ring Toss, Kids Craft Corner, Balloon Pop & Games Zone – AI 2026-12-28: Shows adult professionals at a desk, not kids' activities or a mall family event (było workshop-80)
   '44ecfe50-3e5a-4f04-8124-38985fcdb136', // Arab Cup Taekwondo Championships 2027 – AI 2026-12-28: Shows a football stadium pitch, not a taekwondo championship venue or combat sport. (było sport-1)
+  '9a2055ef-26fc-4799-9373-8bc0a2422226', // Ghaf Tree Pruning Participation – AI 2026-12-28: Indoor board game cafe scene doesn't match outdoor Ghaf tree pruning in Al Ain. (było community-1)
+  '0b5f04bb-0681-4243-b754-09a59d72091c', // New Year Celebration at Emirates Park Zoo – AI 2026-12-28: Shows a seafront city at night, but the venue is an inland desert zoo and resort. (było nye-3)
+  '2ddaa91a-6a69-4818-a4c6-b1ce619a61ec', // New Year Under the Stars – AI 2026-12-28: Shows a city waterfront skyline, not the Mleiha desert; the raised glasses suggest alcohol, which is not allow (było nye-1)
+  '10978191-08dd-4eff-af8e-4bb08879eba9', // The New Year Funzone – AI 2026-12-28: Adult New Year gala photo doesn't match a family winter funzone at a mall. (było nye-50)
+  '90e2bb77-a2e1-4287-b6f3-244258bbdd16', // Be Beach's First Saturday 2027 with maxstyler – AI 2026-12-28: Daytime beach photo for a 20:00 nightlife event (było beaches-60)
 ]);

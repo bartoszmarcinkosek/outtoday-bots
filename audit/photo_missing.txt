@@ -1,1 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-29 00:43 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-29 01:46 Dubaj – nadpisywane po każdym przebiegu
+PA|event|22498a06-1dab-4701-a6f9-59e645674250|Dubai|festivals|-|Reform Carnival Garden Takeover|Reform Social & Grill
+PA|event|6a7edf7e-3eae-4a93-b188-156317e163db|Dubai|food|-|New Year's Day Brunch at Bisou|Bisou
