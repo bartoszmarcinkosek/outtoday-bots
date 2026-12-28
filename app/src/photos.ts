@@ -1880,6 +1880,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['22498a06-1dab-4701-a6f9-59e645674250', ['facepaint-2']],  // Reform Carnival Garden Takeover – karnawał w ogrodzie: stoisko z malowaniem buzi, chorągiewki, plener
+  ['6a7edf7e-3eae-4a93-b188-156317e163db', ['brunch-2']],  // New Year's Day Brunch at Bisou – stół brunchowy w restauracji (bez basenu i morza)
+  ['210173e9-9c37-445d-a59c-78bca5c3a64b', ['fitness-1']],  // Fitness Warrior Bootcamp, Corniche Family Park – trening grupowy na trawie nad wybrzeżem
+  ['51d93228-94bd-477e-a617-97c2293ac00d', ['kids_indoor-1']],  // Fun Day Tuesday, Funworks – kryty park zabaw z karuzelą i autkami
   ['01135ccb-5dda-4c3b-b63f-edb23fc5b4eb', ['diving-80']],  // Extreme Water Sports Fujairah – centrum nurkowe w Al Bidyah, nie SUP (tester B 29.12)
   ['2a0afc41-df18-4195-8210-1706a723da48', ['desert-50']],  // Bassata Village – obóz na pustyni RAK, nie fort z armatą (tester A 29.12)
   ['3fb0e436-c677-4741-b1b3-6906ae4f8abb', ['trail_mountain-1']],  // Introduction To Climbing, Al Tuwiyain – wspinaczka w górach Fudżajry, nie ścianka w hali (tester A 29.12)
