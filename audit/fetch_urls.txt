@@ -1,4 +1,3 @@
-https://www.siddhartalounge-abudhabi.com/
-https://www.siddhartalounge-abudhabi.com/currentpromotions
-https://abu-dhabi.platinumlist.net/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri
-https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers
+sid1 | https://www.siddhartalounge-abudhabi.com/
+sid2 | https://www.siddhartalounge-abudhabi.com/currentpromotions
+cove | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers
