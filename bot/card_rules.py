@@ -15,6 +15,7 @@ Używane przez bramkę nowych kart (qa_after_add.py) i przez nocną kontrolę ca
   20.12 (11:07): NOTE_PAT „Tickets are listed from…”, NOTE_CLAUSE „…, listed as new on the page” (źródło: Platinumlist Dubai).
   18.12: NOTE_PAT + notatki o Meetup / ocenach / „listed by”; DANGLING – urwana końcówka zdania („ringing in.”); not_outing(title).
   18.12 (11:07): race_part(title) – pojedyncza gonitwa; dup_date_pairs – ten sam link i tytuł, inna data.
+  28.12 (11:07): trials_day(title, desc) – dzień samych prób koni zapisany jako „Race Meeting”.
   region_city(...)   – 17.12: Al Dhafra / Liwa / Ghayathi… to emirat Abu Zabi (karta „Al Dhafra Falconer Programme” miała Ras Al Khaimah)."""
 import re
 
@@ -247,6 +248,19 @@ RACE_PART = re.compile(r"\(\s*race\s*\d{1,2}\s*\)\s*$|^\s*race\s*\d{1,2}\s*[-–
 def race_part(title):
     """Powód (tekst), gdy tytuł to pojedyncza gonitwa z programu dnia wyścigowego; inaczej None."""
     return "pojedyncza gonitwa z programu dnia wyścigowego – kartą jest cały dzień wyścigów, nie jedna gonitwa" if RACE_PART.search(title or "") else None
+
+
+# 28.12.2026 (kontrola 11:07): kalendarz wyścigów dał kartę „Jebel Ali Race Meeting” na 30.12, a strona tego dnia ma same próby
+# („Trial 1–7”, 10:15–11:45, bez gonitw). Pojedyncze próby były już zdejmowane 1.12, 9.12 i 16.12 – dzień samych prób to nie wyjście.
+TRIALS_DAY = re.compile(r"\b(programme|program|card|session|morning|day|series|set) of (\w+ )?trials\b|\bbarrier trials\b|\btrials (only|on the (dirt|turf))", re.I)
+
+
+def trials_day(title, desc):
+    """Powód (tekst), gdy karta z toru wyścigowego opisuje dzień samych prób koni (trials), a nie gonitwy; inaczej None."""
+    d = desc or ""
+    if TRIALS_DAY.search(d) and re.search(r"\b(thoroughbred|purebred|racecourse|race meeting)\b", f"{title or ''} {d}", re.I):
+        return "dzień prób koni (trials) bez gonitw – to nie dzień wyścigowy"
+    return None
 
 
 def not_outing(title):

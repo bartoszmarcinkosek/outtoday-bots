@@ -168,7 +168,7 @@ for _k in range(0, len(_ids), 100):
 # 16.12.2026 (kontrola jakości, część I): notatki robocze w opisie („The page gives no start time”, „link in the organiser's bio”,
 # „Tickets are sold via Platinumlist”, „according to the title”) – drugi raz w tygodniu. Zdanie z notatką wypada, gdy reszta opisu
 # ma co najmniej 60 znaków; inaczej kartę zatrzymuje warunek FAIL niżej (ten sam wzorzec).
-from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, bare_price, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, stay_pack, bad_venue_city, not_english, skel  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
+from card_rules import DANGLING, NOTE_PAT, NOTE_SENT, NOTE_CLAUSE, bare_price, child_price, strip_notes, clean_title, fix_venue, region_city, race_part, trials_day, stay_pack, bad_venue_city, not_english, skel  # noqa: E402 – wspólne z nocną kontrolą całej bazy (quality_free.py)
 # 17.12.2026 (część I): pewne poprawki przy wejściu – emoji w tytule, zlepek adresu z Meetup jako miejsce („Dubai Dubai, Dubai United
 # Arab Emirates” – 2 karty w tygodniu), region Al Dhafra/Liwa wpisany pod innym emiratem („Al Dhafra Falconer Programme” jako Ras Al Khaimah).
 for x in events:
@@ -257,7 +257,7 @@ _out = out
 
 
 # 15.12.2026: powody, przy których karta na pewno nie wejdzie – nowa karta (bramka) od razu odrzucona zamiast czekać w kolejce.
-SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|to samo co stała oferta|minęło|już minął", re.I)
+SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|dzień prób koni|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|to samo co stała oferta|minęło|już minął", re.I)
 MEETUP_OLD_ID = 315000000  # 25.12.2026: numery wydarzeń Meetup sprzed ok. połowy 2026 r. (patrz reguła „stary numer wydarzenia Meetup”)
 autorej = set()
 
@@ -742,6 +742,8 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], "Gitano w Tulum (Meksyk) – nie w ZEA; odrzuć")
     if race_part(e["title"]):   # 18.12.2026: 6 kart „… (Race 7)” z jednego wieczoru na Meydan
         out("FAIL", "event", e["id"], e["title"], race_part(e["title"]))
+    if trials_day(e["title"], e.get("description")):   # 28.12.2026: „Jebel Ali Race Meeting” 30.12 – same próby (Trial 1–7), bez gonitw
+        out("FAIL", "event", e["id"], e["title"], trials_day(e["title"], e.get("description")))
     # 20.12.2026: „delivery” nie dotyczy tytułu filmu „Kiki's Delivery Service” (pokaz w Cinema Akil odrzucony od razu jako „produkt na wynos”)
     if re.search(r"\b(take ?away|takeout|delivery(?! service\b)|hampers?|extended (park |opening )?hours|opening hours|pop-?up (shop|store|exhibition))\b", e["title"], re.I):
         out("FAIL", "event", e["id"], e["title"], "produkt na wynos / godziny otwarcia / sklep pop-up, nie wydarzenie")

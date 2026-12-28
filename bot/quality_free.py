@@ -133,6 +133,8 @@ if os.environ.get("AUTOFIX", "1") != "0":
                     continue
                 if _t == "events" and C.not_outing(r.get("title")):   # 18.12.2026: stare karty-produkty (bramka widzi tylko nowe)
                     out("NOT_OUTING", _t, r, C.not_outing(r.get("title")))
+                elif _t == "events" and C.trials_day(r.get("title"), r.get(_f)):   # 28.12.2026: dzień samych prób koni na STAREJ karcie
+                    out("NOT_OUTING", _t, r, C.trials_day(r.get("title"), r.get(_f)) + " – sprawdzić i zdjąć")
                 elif _t == "events" and C.stay_pack(r.get("title"), r.get(_f)):   # 20.12.2026: pakiet pobytu w hotelu na STAREJ karcie
                     out("NOT_OUTING", _t, r, C.stay_pack(r.get("title"), r.get(_f)) + " – sprawdzić i zdjąć")
                 _n = C.strip_notes(r.get(_f), 60 if _t == "events" else 30)
