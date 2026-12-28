@@ -1,0 +1,12 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2a789390-e74e-41f0-bc06-04c3d58b0922",
+   "expect": "Ye Concert",
+   "set": {
+    "venue": "Zayed Sports City Stadium"
+   }
+  }
+ ]
+}

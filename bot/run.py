@@ -782,7 +782,13 @@ def check_item(raw: dict, page_norm: str, link_urls: set[str], source: dict, pag
     offsite = bool(OFFSITE_EVENT.search(item.get("title") or raw.get("title") or ""))
     if venue and quote_on_page(vq, page_norm):
         # sala w obiekcie (np. "Main Auditorium") -> "Main Auditorium, Dubai Opera, Downtown Dubai"
-        if source.get("single_venue") and default_venue and not offsite and not titles_match(venue, default_venue) \
+        # 29.12.2026 03:07 (kontrola jakości, część I): post konta o wydarzeniu w INNYM, samodzielnym obiekcie dostawał doklejone
+        # miejsce konta – „Zayed Sports City Stadium, Aloft Abu Dhabi” (koncert Ye, post hotelu), „The Petshop Megastore, Stray Dogs
+        # Center UAQ” (adopcja w sklepie w Dubaju). Stadion, arena, centrum handlowe, hotel, muzeum itp. bez wspólnego słowa z miejscem
+        # źródła to osobne miejsce, nie sala w obiekcie – nie doklejamy.
+        _standalone = bool(re.search(r"\b(stadium|arena|mall|megastore|hotel|resort|island|museum|university|airport|racecourse|circuit)\b", venue, re.I)) \
+            and not ((set(_tokens(venue)) & set(_tokens(default_venue or ""))) - {"the", "al", "dubai", "abu", "dhabi", "hotel", "resort", "mall", "by", "at", "and"})
+        if source.get("single_venue") and default_venue and not offsite and not _standalone and not titles_match(venue, default_venue) \
                 and not set(_tokens(default_venue.split(",")[0])) <= set(_tokens(venue)):
             venue = f"{venue}, {default_venue}"
         item["venue"] = venue
