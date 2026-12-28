@@ -562,3 +562,4 @@
 2026-12-27 | event | 40905661-5aea-4e31-9a11-db4bf127bff6 | Umm Al Quwain Carnival 2027 | got culture-6 | AI: Clearly night scene, but the card describes daytime events (3:30 PM procession, 4 PM showcase).
 2026-12-27 | place | 50e770ca-5193-4162-807d-687cd7bafd93 | Night Crab Hunting at Flamingo Beach Hotel | got lm_p_uaq_mangrove-3 | AI: Daytime photo for a night crab-hunting activity.
 2026-12-28 | event | 559d6c28-036e-4b1e-b7fe-bbc5d47c3424 | Season of Joy: Ring Toss, Kids Craft Corner, Balloon Pop & Games Zone | got workshop-80 | AI: Shows adult professionals at a desk, not kids' activities or a mall family event
+2026-12-28 | event | 44ecfe50-3e5a-4f04-8124-38985fcdb136 | Arab Cup Taekwondo Championships 2027 | got sport-1 | AI: Shows a football stadium pitch, not a taekwondo championship venue or combat sport.
