@@ -1,0 +1,10 @@
+{
+ "note": "Test filtrow 28.12: Meetup free -> standardowy tekst; rodzinne wydarzenia (kategoria family) do Kids",
+ "update_event_ids": [
+  {"id":"5413617a-27ab-4bdb-8c00-57faf8e9c336","set":{"price_text":"Free to join on Meetup; venue or activity costs may apply"}},
+  {"id":"c3f73395-a367-4f76-8beb-0ae5957fcbd0","set":{"price_text":"Free to join on Meetup; venue or activity costs may apply"}},
+  {"id":"db279a66-1bb6-4401-9d90-c66d0e93d914","set":{"price_text":"Free to join on Meetup; venue or activity costs may apply"}},
+  {"id":"abcf3de2-a196-4c71-9e0a-6a9e48ec95b2","set":{"kid_friendly":true}},
+  {"id":"c15ed72f-9945-405a-9384-76c9a8299bc5","set":{"kid_friendly":true}}
+ ]
+}

@@ -2,3 +2,4 @@
 2026-12-07 | tests 173 (x2 TZ: Dubai, Warsaw) | bugs found 0 | fixed 0; nowe: recommend.test.ts (For you, widelki dat, oferty days_of_week); otwarte jak 30.11: telefon w innej strefie liczy Today/On now wg zegara telefonu
 2026-12-14 | tests 474 (237 x2 TZ: Dubai, Warsaw) | bugs found 0 | fixed 0; otwarte jak 07.12: telefon w innej strefie liczy Today/On now wg zegara telefonu
 2026-12-21 | tests 518 (259 x2 TZ: Dubai, Warsaw) | bugs found 0 | fixed 0; nowe: yearend.test.ts (przelom roku/Sylwester: Weekend, Today, Remind me po polnocy 31.12->1.01); otwarte jak 14.12: telefon w innej strefie liczy Today/On now wg zegara telefonu
+2026-12-28 | tests 578 (289 x2 TZ: Dubai, Warsaw) | bugs found 0 | fixed 0; filtry real data: 11 flag, poprawiono 5; otwarte jak 21.12: telefon w innej strefie liczy Today/On now wg zegara telefonu
