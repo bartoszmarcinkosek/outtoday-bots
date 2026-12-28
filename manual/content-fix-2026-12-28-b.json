@@ -1,6 +1,6 @@
 {
- "note": "28.12.2026 11:07 – „Jebel Ali Race Meeting” 30.12: strona kalendarza ma tego dnia same próby koni (Trial 1–7, 10:15–11:45), bez gonitw. Na czas testu nowej reguły bramki karta czeka (pending); po teście zdjęta.",
+ "note": "28.12.2026 11:07 – „Jebel Ali Race Meeting” 30.12: strona kalendarza ma tego dnia same próby koni (Trial 1–7, 10:15–11:45), bez gonitw. Karta zdjęta (test nowej reguły bramki przeszedł: QA|AUTOREJECT).",
  "fix_ids": [
-  {"table": "events", "id": "8b0fdd15-aea1-46ac-aa39-f77cf16e68f4", "set": {"status": "pending"}}
+  {"table": "events", "id": "8b0fdd15-aea1-46ac-aa39-f77cf16e68f4", "set": {"status": "rejected"}}
  ]
 }
