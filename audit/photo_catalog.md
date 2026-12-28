@@ -1191,3 +1191,5 @@ taekwondo-1 | (zdalne Unsplash) zawodnik w białym dobok (sztuki walki)
 turkish_tea-1 | (zdalne Unsplash) baklawa i herbata po turecku w szklankach na stoliku na zewnątrz
 wheat_festival-70 | festiwal pszenicy: dojrzałe pole zboża, kosze i snopy, rolnik przy pracy, kobiety i dzieci w kapeluszach, góry w tle
 lm_p_arte_museum-1 | ARTE Museum Dubai, sala Garden „Life of UAE”: projekcje palm i Dubaju, dwie osoby tyłem; zdjęcie partnera, tylko karta 04e99c0b
+lm_p_bull_butting-1 | prawdziwe zdjęcie: czarno-biała krowa prowadzona na arenie z piaskiem, palma, mężczyzna w kanturze (pokaz bydła, nie walka byków)
+tactical-1 | (zdalne Unsplash) żołnierze w mundurach wspinają się na ścianę, tworząc ludzką drabinę (tor przeszkód / zawody taktyczne)

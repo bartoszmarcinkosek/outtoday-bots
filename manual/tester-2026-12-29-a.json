@@ -1,0 +1,88 @@
+{
+ "note": "Tester A 29.12.2026: 140 kart (2 miejsca bez odznaki, 46 nowych, reszta najdawniej oglądane). Zdjęcia: Arab Cup Taekwondo miał stadion piłkarski, koncert Kasta w ToDA tunel LED, Bassata Village fort, wspinaczka w Al Tawyeen ściankę w hali – reguły + PHOTO_PICK. Dwa wieczory jednego spektaklu w Theatre by QE2 (26 i 27.02) połączone, tytuł bez sensu poprawiony. Brakujące miejsca: Week of the Stars, Saluki, RAK Triathlon, Al Salam Elite Men; miejsca z samym emiratem dostały obszar (Adventure Sports RAK, Escapology, Flipped Park Sharjah, Bassata, Night Crab Hunting). Verified: Fujairah Bull Butting (tourism.fujairah.ae).",
+ "update_event_ids": [
+  {
+   "id": "1ce4126a-3beb-4b0d-9c87-d7de51f5d981",
+   "set": {
+    "title": "English-Language Play at Theatre by QE2",
+    "end_date": "2027-02-27",
+    "description": "An English-language theatre production at Theatre by QE2 in Mina Rashid, on 26 and 27 February 2027 at 8 pm."
+   }
+  },
+  {
+   "id": "90201da4-9e99-4ab5-a08b-eb0c2af02df0",
+   "set": {
+    "venue": "Sharjah – venues to be announced"
+   }
+  },
+  {
+   "id": "3a834aa9-3002-42bf-b47f-360d33c32dfb",
+   "set": {
+    "venue": "Al Ain – venue to be announced"
+   }
+  },
+  {
+   "id": "3c9f71a3-536f-4235-be8c-309046030bd6",
+   "set": {
+    "venue": "Ras Al Khaimah – host hotel beach (see the PremierOnline page)"
+   }
+  },
+  {
+   "id": "def28199-e2a8-49a7-b6e7-c22d2743612e",
+   "set": {
+    "venue": "From the Ruler's Court to Saih Al Salam (Al Qudra)"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "5ab9a81d-33de-4edc-95e8-68c9250fa5d7"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "5dbf3d59-4633-464f-ade1-cf3e8c97e8e6",
+   "set": {
+    "title": "Weekday Happy Hours at Ushna",
+    "venue": "Ushna, Souk Qaryat Al Beri"
+   }
+  }
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "140d60b8-0dcd-4e18-83cf-0616bf273cd1",
+   "set": {
+    "area": "DoubleTree by Hilton, Al Marjan Island"
+   }
+  },
+  {
+   "id": "eff637c7-41dc-43b1-b26f-b47e39fbdc42",
+   "set": {
+    "area": "Sharjah Golf & Shooting Club"
+   }
+  },
+  {
+   "id": "9437b695-b01a-43da-be3b-5a9a12ab022c",
+   "set": {
+    "area": "Sahara Centre, Al Nahda"
+   }
+  },
+  {
+   "id": "2a0afc41-df18-4195-8210-1706a723da48",
+   "set": {
+    "area": "Ras Al Khaimah desert"
+   }
+  },
+  {
+   "id": "50e770ca-5193-4162-807d-687cd7bafd93",
+   "set": {
+    "area": "Flamingo Beach Resort, Umm Al Quwain"
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [
+  "6fdc57bf-59f0-42fa-b457-94a77570b3ee"
+ ],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

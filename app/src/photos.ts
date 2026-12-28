@@ -1794,6 +1794,9 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   // rozmowy i wykłady
   [/night school \d{4} |cybersecurity of|through ruby's eyes|ai leadership/i, /^event/, ['talk-1', 'talk-50', 'talk-51']],
   [/honouring the authors/i, /^event/, ['books-61']],
+  [/\btaekwondo\b/i, /^event:sport/, ['taekwondo-1']],
+  [/@ al (tawyeen|tuwiyain)\b/i, /^event/, ['trail_mountain-1']],  // tester A 29.12: zajęcia Fujairah Adventures w górach Al Tawyeen dostawały ściankę w hali  // tester A 29.12: Arab Cup Taekwondo dostawał stadion piłkarski (sport-1)
+  [/\blive at toda\b/i, /^event:music/, ['concert-51', 'concert-1']],  // tester A 29.12: koncert Kasta w ToDA dostawał tunel LED (immersive)
   [/^this room @|^show on \d+ \w+ \d{4}.*@ theatre/i, /^event/, ['theatre-4', 'theatre-40']],
   // sport, zwierzęta, rodzina
   [/ertijaal/i, /^event/, ['horse-1']],
@@ -1877,6 +1880,11 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['2a0afc41-df18-4195-8210-1706a723da48', ['desert-50']],  // Bassata Village – obóz na pustyni RAK, nie fort z armatą (tester A 29.12)
+  ['3fb0e436-c677-4741-b1b3-6906ae4f8abb', ['trail_mountain-1']],  // Introduction To Climbing, Al Tuwiyain – wspinaczka w górach Fudżajry, nie ścianka w hali (tester A 29.12)
+  ['07a2b408-68c5-4343-9411-f0698c0a726d', ['trail_mountain-1']],  // Rock Skills Introduction, Al Tawyeen – j.w.
+  ['44ecfe50-3e5a-4f04-8124-38985fcdb136', ['taekwondo-1']],  // Arab Cup Taekwondo Championships 2027 – zamiast stadionu piłkarskiego (tester A 29.12)
+  ['2f621caf-4f5b-46e6-9ad7-3c19e2a27b6a', ['concert-51']],  // Kasta Live at TODA – koncert zespołu, nie tunel LED (tester A 29.12)
   ['a2d25277-cd45-4086-ba11-371ba706616c', ['lunch-5']],  // New Year's Day Lunch at Shang Palace – chiński lunch (dim sum, herbata), w dzień
   ['dcb3e870-ba37-4328-81b2-11975f99b2d0', ['hike_rocks-40']],  // Yibir Caves Hike (loop) – grupa na skalistym szlaku w górach
   ['90201da4-9e99-4ab5-a08b-eb0c2af02df0', ['football-1']],  // Sharjah Week of the Stars 2027 – mecz piłkarski na stadionie
