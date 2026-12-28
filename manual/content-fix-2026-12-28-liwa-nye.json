@@ -1,0 +1,18 @@
+{
+ "note": "28.12.2026 (Bartosz „Tak”): Majid Al Mohandis & Hamad Al Ameri – NYE Liwa Village. Karta miała godzinę 17:00, cenę AED 200 i główny link do wycieczki grupy Meetup. Według strony biletów Platinumlist (event 110519): Doors 21:00, Hamad Al Ameri 21:45–22:45, Majid Al Mohandis 23:00–00:30, od 195 AED. Główny link = Platinumlist.",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "expect": "Majid Al Mohandis & Hamad Al Ameri",
+   "set": {
+    "start_time": "21:00:00",
+    "end_time": "00:30:00",
+    "price_text": "From AED 195",
+    "price_min_aed": 195,
+    "official_url": "https://abu-dhabi.platinumlist.net/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri",
+    "source_name": "Platinumlist"
+   }
+  }
+ ]
+}
