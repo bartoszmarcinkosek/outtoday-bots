@@ -176,3 +176,12 @@ art_uaq | Umm Al Quwain | ART UAQ (festiwal sztuki na żywo, Casa Mikoko) | http
 # 21.12: strona bez dat w HTML – nie dodane; ajman_stud | Ajman | Ajman Stud (Ajman Arabian Horse Show) | https://ajmanstud.com
 # 21.12: tylko stałe wieczory tygodniowe bez dat – nie dodane; radisson_marjan_whatson | Ras Al Khaimah | Radisson Resort Ras Al Khaimah Marjan Island what's on | https://www.radissonhotels.com/en-us/hotels/radisson-resort-marjan-island/whats-on
 # 21.12: puste / nieczytelne – Fujairah Government all events (fujairah.ae/en/Pages/allev.aspx), Fujairah Chamber (fujcci.ae), UAQ Municipality (md.uaq.ae), Oberoi Al Zorah events, Ajman DED food festival page (edycja 2024)
+# 28.12.2026 – cotygodniowy przegląd (źródeł jest ponad 250 → tylko organizatorzy i urzędy działający w małych emiratach)
+uae_national_orchestra | Abu Dhabi | UAE National Orchestra – concerts (trasy: Ajman, Fujairah, Ras Al Khaimah, Al Ain) | https://uaenationalorchestra.ae/concerts/
+fujairah_open_tkd | Fujairah | Fujairah Open & Arab Cup Taekwondo (Fujairah Martial Arts Club) | https://fujopen.com/en/
+emirates_villages_games | Al Ain | Emirates Villages Games (Emirates Council for Balanced Development) | https://www.emiratesvillagesgames.ae/
+emirates_villages_run | Ajman | Emirates Villages Run Series (Masfout, Falaj Al Mualla, Qidfa, Al Rams, Al Shuwaib) | https://emiratesvillagesrunseries.ae/
+ajman_media_office | Ajman | Ajman Media Office – news and Ajman Events | https://ajmanmedia.ae/en
+adm_alain_heritage_festival | Al Ain | Al Ain Heritage Festival – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/al-ain-heritage-festival/
+adm_emirates_villages_games | Al Ain | Emirates Villages Games – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/emirates-villages-games/
+sported_masfout | Ajman | Sported – events in Ajman / Masfout (Endurance Sports Services) | https://www.sported.ae/event-location/ajman-masfout/
