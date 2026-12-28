@@ -105,9 +105,9 @@ for path in files:
     ev_ids -= rejected; dl_ids -= rejected; pl_ids -= rejected
 
 # wiersze z bazy: poprawiane po id, nowe po tytule
-events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
+events = db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,end_time,official_url,status,category,description,price_text", "id": f"in.({','.join(ev_ids)})"}) if ev_ids else []
 for e in new_ev:
-    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text",
+    events += [r for r in db.get("events", {"select": "id,title,city,venue,start_date,end_date,start_time,end_time,official_url,status,category,description,price_text",
                "title": f"eq.{e['title']}", "start_date": f"eq.{e['start_date']}"})]
 deals = db.get("deals", {"select": "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until", "id": f"in.({','.join(dl_ids)})"}) if dl_ids else []
 for e in new_dl:
@@ -116,7 +116,7 @@ places = db.get("places", {"select": "id,name,city,official_url,status,category,
 for p in new_pl:
     places += db.get("places", {"select": "id,name,city,official_url,status,category,description,source_name", "name": f"eq.{p['name']}"})
 
-EV_COLS = "id,title,city,venue,start_date,end_date,official_url,status,category,description,price_text"
+EV_COLS = "id,title,city,venue,start_date,end_date,start_time,end_time,official_url,status,category,description,price_text"  # 29.12.2026: + godziny (reguły duplikatów)
 if SINCE:
     events, deals, places = changed("events", EV_COLS), changed("deals", "id,title,city,venue,price_text,start_time,official_url,status,source_name,details"), \
         changed("places", "id,name,city,official_url,status,category,description,source_name")
@@ -136,7 +136,7 @@ GATE_IDS = {i for ids in GATE.values() for i in ids}
 # 23.12.2026 (część I): id z pliku bramki, którego nie ma wśród wczytanych wierszy (np. czekająca karta wysłana do ponownej
 # kontroli przez run.py gate_recheck), było na końcu zatwierdzane BEZ kontroli. Brakujące wiersze są dociągane po id.
 _have = {x["id"] for x in events + deals + places}
-for _t, _rows, _cols in (("events", events, "id,title,city,venue,start_date,end_date,start_time,official_url,status,category,description,price_text"),
+for _t, _rows, _cols in (("events", events, "id,title,city,venue,start_date,end_date,start_time,end_time,official_url,status,category,description,price_text"),
                          ("deals", deals, "id,title,city,venue,price_text,start_time,official_url,status,source_name,details,valid_until"),
                          ("places", places, "id,name,city,official_url,status,category,description,source_name")):
     _miss = [i for i in GATE.get(_t, []) if i not in _have]
@@ -448,7 +448,7 @@ for e in {x["id"]: x for x in events}.values():
     if e.get("city") not in CITIES:
         out("FAIL", "event", e["id"], e["title"], f"miasto spoza listy: {e.get('city')}")
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
-    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,official_url,price_text", "status": "eq.approved", "city": f"eq.{e['city']}",
+    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,end_time,official_url,price_text", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
     # 24.12.2026 11:07 (część I): dwie karty tego samego wydarzenia z JEDNEJ partii bramki nie były ze sobą porównywane (obie czekały,
     # a porównanie brało tylko zatwierdzone) – „MoBlack at Nammos Dubai” i „Afro House Afternoon with MoBlack” (2.01, dwa posty tego
@@ -512,6 +512,17 @@ for e in {x["id"]: x for x in events}.values():
                        and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i okazja): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 29.12.2026 03:07 (część I): ta sama impreza dwa razy pod zupełnie innym tytułem – „The Comedy Lab at Easy Tiger” i „The Roast
+        # of 2026” (29.12, 20:00–23:30, dwie podstrony organizatora) oraz „Season of Joy at Al Wahda Mall” i „Season of Joy: Ring Toss…”
+        # (19.12–3.01, 16:00–22:00, dwa posty). Reguły wyżej wymagają wspólnego słowa, linku albo okazji. To samo miejsce + ten sam
+        # termin (start i koniec) + ta sama godzina początku ORAZ końca = karta czeka. Dwa różne wydarzenia w jednym miejscu o identycznych
+        # godzinach od–do są rzadkie; prawdziwą parę dopisuje się do audit/qa_not_dupes.txt.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"]
+              and (o.get("end_date") or o["start_date"]) == ed.isoformat() and _same_venue(o.get("venue"), e.get("venue"))
+              and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
+              and o.get("end_time") and e.get("end_time") and o["end_time"][:5] == e["end_time"][:5]
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, termin i godziny od–do): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
         # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
         # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu

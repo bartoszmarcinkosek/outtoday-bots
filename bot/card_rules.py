@@ -81,7 +81,13 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             # fixtures page.”, „Tickets are booked through the link in the festival's bio.”, „Tables are reserved by phone.”
             r"|\bthe (page|post|caption|listing) (describes it as|asks (people|guests|attendees|members|you|everyone))\b"
             r"|\bon the club['’]s fixtures page\b"
-            r"|\b(tickets?|tables?|seats|places|spots|bookings?) (are|is|can be) (booked|reserved|sold|made|taken) (through|via|by|on|over) (the |a )?(link in [^.!?]{0,40}\bbio|phone|whatsapp|dm|direct message)\b")
+            r"|\b(tickets?|tables?|seats|places|spots|bookings?) (are|is|can be) (booked|reserved|sold|made|taken) (through|via|by|on|over) (the |a )?(link in [^.!?]{0,40}\bbio|phone|whatsapp|dm|direct message)\b"
+            # 29.12.2026 03:07 (część I): notatki, które przeszły (5 kart): „Reservations are made through the link in the restaurant's
+            # bio.”, „Reservations are required by phone (or email).”, „Tables must be reserved.”, „Booking a spot is required.”,
+            # „…performs at Coca-Cola Arena on the date listed on the arena's upcoming events page.”
+            r"|\breservations? (are|is) (made|required|taken|accepted|essential)( (through|via|by|on|over) [^.!?]{0,60})?(?=\s*[.!?])"
+            r"|\btables? must be (reserved|booked)\b|\bbooking (a spot|a table|a seat|ahead) is required\b"
+            r"|\bon the date listed on\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -237,7 +243,10 @@ NOT_OUTING = re.compile(r"\b(take ?away|takeout|hampers?|yule log|b[ûu]che de n
                         r"|invitation holders|by invit(e|ation) only|invitation[- ]only"
                         # 22.12.2026 03:07 (część I): „Sharjah Sports Club Season Cards 2026 - 2027” (Platinumlist) – karnet na sezon to produkt,
                         # nie wydarzenie; bramka zatwierdziła kartę z terminem 19.08–28.05 (pokazywałaby się codziennie przez 9 miesięcy)
-                        r"|season (cards?|tickets?))\b", re.I)
+                        r"|season (cards?|tickets?))\b"
+                        # 29.12.2026 03:07 (część I): „New Year's Eve Parking” (Coca-Cola Arena) – miejsce parkingowe to usługa, nie wyjście.
+                        # Tylko tytuł KOŃCZĄCY się słowem „Parking” („Car Park Cinema”, „Parking Lot Party” przechodzą).
+                        r"|\bparking\s*$", re.I)
 
 
 # 18.12.2026 (kontrola 11:07): kalendarz wyścigów konnych dał 6 kart „… Sponsored by Emaar (Race 7)” – każda gonitwa jednego wieczoru

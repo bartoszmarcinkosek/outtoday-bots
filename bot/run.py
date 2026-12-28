@@ -1561,6 +1561,14 @@ def main() -> int:
                     _other_place = bool(_oc and _nc and _oc != _nc) or bool(_ov and _nv and not ((set(_tokens(_ov)) & set(_tokens(_nv))) - _GENERIC_PLACE) and not titles_match(_ov, _nv))
                     if _other_place:
                         print(f"   [organizator] {it['title']}: inne miasto/miejsce ({_ov}, {_oc} / {_nv}, {_nc}) – link bez zmian")
+                    # 29.12.2026 03:07 (kontrola jakości, część I): wyjście GRUPY Meetup na cudzą imprezę („Liwa new year's eve”, „2027 New
+                    # year desert party”) podmieniało link biletu na stronę grupy – koncert Majida Al Mohandisa w Liwa i sylwester w Siddharta
+                    # Lounge dostały link, godzinę zbiórki i źródło Meetup. Grupa Meetup nie jest organizatorem cudzego wydarzenia, a strona
+                    # bez miejsca („Location visible to members”) niczego nie potwierdza: bez miejsca albo z Meetup linku nie podmieniamy.
+                    _community = any(h in urlparse(org_page or "").netloc.lower() for h in ("meetup.com", "facebook.com", "eventbrite."))
+                    if not _other_place and (_community or not _nv.strip()):
+                        _other_place = True
+                        print(f"   [organizator] {it['title']}: strona grupy / brak miejsca ({org_page}) – link bez zmian")
                     if not _other_place and match["status"] == "approved" and low(match.get("official_url")) and not low(org_page) and not low(src["urls"][0]) and not src.get("gov_tourism"):
                         upd["official_url"] = org_page
                         upd["source_name"] = src["name"]

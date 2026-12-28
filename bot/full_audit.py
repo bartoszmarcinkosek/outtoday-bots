@@ -289,7 +289,9 @@ def ig_nightly():
             continue  # nieprzeczytane z powodu limitu – wróci następnej nocy
         st[r["id"]] = TODAY
         h = r.get("h") or {}
-        for q in (h.get("problems") or []) + [{"field": m["field"], "source": f"brak na karcie, źródło podaje: {m.get('value')}", "quote": m.get("quote")} for m in h.get("missing") or []]:
+        for q in (h.get("problems") or []) + [{"field": m["field"], "source": f"brak na karcie, źródło podaje: {m.get('value')}", "quote": m.get("quote")} for m in h.get("missing") or []
+                                                   # 29.12.2026 (kontrola, część I): wydarzenie z datą nie ma dni tygodnia – 19 fałszywych zgłoszeń „ig:days_of_week”
+                                                   if not (r["t"] == "events" and m.get("field") == "days_of_week")]:
             n += 1
             c = lambda v: re.sub(r"[|\n]", "/", str(v or ""))  # noqa: E731
             out.append(f"{TODAY} | {r['t'][:-1]} | {r['id']} | {c(r['name'])} | ig:{c(q.get('field'))} | {c(q.get('source'))[:200]} [post: „{c(q.get('quote'))[:120]}”] | open")
