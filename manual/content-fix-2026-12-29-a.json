@@ -1,0 +1,216 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "339325c9-8bd3-4d05-94d5-042ab0e71726",
+   "set": {
+    "start_date": "2027-03-28"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2f3263e5-bd86-49d0-b6ac-1e767a2f50e7",
+   "set": {
+    "start_time": "16:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a054b132-f28d-48ac-a5a0-61bcf009cd0f",
+   "set": {
+    "start_time": "06:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e2ec7f2b-23cb-4392-b67a-69b17fcf4f44",
+   "set": {
+    "start_time": "21:30",
+    "description": "Egyptian singer Ramy Sabry performs live at Coca-Cola Arena, an evening of Arabic pop from an artist known for his expressive voice and heartfelt lyrics."
+   }
+  },
+  {
+   "table": "events",
+   "id": "685fbef5-64ad-4b0f-848f-bf7248e52393",
+   "expect": "Comedy Lab",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "expect": "Liwa Village",
+   "set": {
+    "official_url": "https://abu-dhabi.platinumlist.net/aed/event-tickets/110519/the-voice-of-love-majid-al-mohandis-and-the-incredible-hamad-al-ameri",
+    "start_time": "19:00",
+    "description": "New Year's Eve concert in the desert at Liwa Village's Grand Arena, with Gulf singers Majid Al Mohandis and Hamad Al Ameri on stage on the last night of the year."
+   }
+  },
+  {
+   "table": "events",
+   "id": "c9f4d2a1-047d-49e4-89c7-229987993418",
+   "expect": "Gatsby",
+   "set": {
+    "official_url": "https://www.siddhartalounge-abudhabi.com/new-years-eve-2027",
+    "start_time": "20:00",
+    "title": "The Gatsby Night – New Year's Eve at Siddharta Lounge",
+    "venue": "Siddharta Lounge by Buddha-Bar, Yas Bay Waterfront",
+    "area": "Yas Bay Waterfront",
+    "price_text": "Soft package AED 649; house package AED 849; champagne package AED 1,049",
+    "description": "A Gatsby-themed New Year's Eve on the rooftop above Yas Bay: a sharing set menu with a drinks package, a live DJ, saxophonist and drummer, and the Yas Bay fireworks at midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4192b596-ca6f-43af-91a4-4588b7cd90c4",
+   "expect": "Desi New Year",
+   "set": {
+    "official_url": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "bad952b1-bfa7-4542-ba9f-11f90820f897",
+   "expect": "Prime68",
+   "set": {
+    "venue": "Prime68, JW Marriott Marquis Hotel Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b9ae92ac-ec90-4e4b-8588-df2375989278",
+   "expect": "Blizzard",
+   "set": {
+    "venue": "The Petshop Megastore, Dubai Investments Park",
+    "area": "Dubai Investments Park"
+   }
+  },
+  {
+   "table": "events",
+   "id": "792ad6c7-5c30-482d-95cf-bf6632792b91",
+   "expect": "Fireworks and Drone",
+   "set": {
+    "start_time": null,
+    "venue": "Ajman Corniche and the exhibition grounds next to City Centre Ajman",
+    "description": "Ajman welcomes the new year with fireworks and drone shows at midnight, launched opposite the Ajman Corniche hotels and at the exhibition grounds next to City Centre Ajman."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6a7edf7e-3eae-4a93-b188-156317e163db",
+   "set": {
+    "price_text": "AED 225 for four courses",
+    "description": "A New Year's Day brunch at Bisou, next to Dubai Opera: a four-course menu with Olivier salad, soup, omelette and cake, with an optional two hours of free-flow drinks."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f06d08d9-bb8b-45e1-b7c0-d16b0397e97b",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "16:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b06514-30b5-4747-a3cf-899c42d3bca9",
+   "set": {
+    "description": "A solo exhibition of oil paintings by Shooq AlShawi at Hunna Art, including the triptych How Much Can Be Known. Open Tuesday to Sunday; closed on Mondays."
+   }
+  },
+  {
+   "table": "events",
+   "id": "1e211a45-8393-485e-a542-564985b08d27",
+   "set": {
+    "start_time": "19:00",
+    "end_time": "21:00",
+    "description": "One last toast to the festive season at McGettigan's Souk Madinat: two hours of unlimited spritz and pass-around bites, pitched as a get-together with friends."
+   }
+  },
+  {
+   "table": "events",
+   "id": "5f5c6110-6252-49de-afa3-ba404d0044e2",
+   "expect": "Parking",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2ded3ca7-a411-401e-ae58-82f0857b7f3f",
+   "expect": "Slawn",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "559d6c28-036e-4b1e-b7fe-bbc5d47c3424",
+   "expect": "Season of Joy",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1ce4126a-3beb-4b0d-9c87-d7de51f5d981",
+   "expect": "English-Language Play",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d5f4a8ec-7292-4030-8bc1-7ab7069ccbb1",
+   "expect": "Night School",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3fc5a560-1bd6-49e3-89b6-fdbf4b23d3a2",
+   "expect": "Christmas Afternoon Tea",
+   "set": {
+    "venue": "Shangri-La Qaryat Al Beri, Abu Dhabi",
+    "description": "A festive afternoon tea at Shangri-La Abu Dhabi with cinnamon and orange scones, mince pies, finger sandwiches and mini Yule logs, served with tea, coffee and 0.0% cocktails."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "7f78bf28-9f09-42d6-9888-2a3d18a23287",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "a3765a05-2911-4910-afe2-24c210dca260",
+   "set": {
+    "price_text": "AED 99 Mon–Thu (incl. AED 89 food and drink credit); AED 175 Fri–Sun and public holidays (incl. AED 150 credit); kids AED 99, redeemable on food and drinks"
+   }
+  },
+  {
+   "table": "places",
+   "id": "7f9e5b7c-43d4-46a8-aea5-1d1d92f21096",
+   "set": {
+    "price_text": "From AED 59 plus VAT (full-day access)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "c938a236-246a-4614-a865-4de345f1fb92",
+   "set": {
+    "price_text": "Day pass AED 236.25 incl. VAT (same price for adults and children)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "24b91ad6-73e4-43af-bc71-1a010081312c",
+   "set": {
+    "hours_text": "Daily 11:00–20:30"
+   }
+  }
+ ]
+}
