@@ -1,0 +1,83 @@
+{
+ "note": "28.12.2026: turnieje Mina Cup z maila organizatora (Bartosz „Tak”).",
+ "events": [
+  {
+   "title": "Mini Mina 2027: Boys' Youth Football Tournament (U10 & U11)",
+   "category": "sport",
+   "start_date": "2027-01-22",
+   "end_date": "2027-01-23",
+   "city": "Dubai",
+   "description": "Two days of matches for boys' football teams in the Under 10 and Under 11 age groups, organised by Mina Cup.",
+   "is_free": false,
+   "kid_friendly": true,
+   "official_url": "https://theminacup.com/mina-cup-season/",
+   "status": "approved",
+   "source_name": "Mina Cup (organiser)",
+   "venue": "JA Sports and Shooting Club"
+  },
+  {
+   "title": "Mini Mina 2027: Girls' Youth Football Tournament (U10 & U12)",
+   "category": "sport",
+   "start_date": "2027-02-12",
+   "end_date": "2027-02-12",
+   "city": "Dubai",
+   "description": "A one-day tournament for girls' football teams in the Under 10 and Under 12 age groups, organised by Mina Cup.",
+   "is_free": false,
+   "kid_friendly": true,
+   "official_url": "https://theminacup.com/mina-cup-season/",
+   "status": "approved",
+   "source_name": "Mina Cup (organiser)",
+   "venue": "Precision Football"
+  },
+  {
+   "title": "Mina Girls 2027: Girls' Youth Football Tournament (U13 & U15)",
+   "category": "sport",
+   "start_date": "2027-03-12",
+   "end_date": "2027-03-13",
+   "city": "Dubai",
+   "description": "Girls' football teams in the Under 13 and Under 15 age groups meet for a two-day tournament organised by Mina Cup.",
+   "is_free": false,
+   "kid_friendly": true,
+   "official_url": "https://theminacup.com/mina-cup-season/",
+   "status": "approved",
+   "source_name": "Mina Cup (organiser)",
+   "venue": "Dubai (venue to be confirmed)"
+  },
+  {
+   "title": "Mina Cup 2027: Boys' Youth Football Tournament (U12–U16)",
+   "category": "sport",
+   "start_date": "2027-04-01",
+   "end_date": "2027-04-05",
+   "city": "Dubai",
+   "description": "Boys' football teams from Under 12 to Under 16 play the five-day main tournament of the Mina Cup season.",
+   "is_free": false,
+   "kid_friendly": true,
+   "official_url": "https://theminacup.com/mina-cup-season/",
+   "status": "approved",
+   "source_name": "Mina Cup (organiser)",
+   "venue": "JA Sports and Shooting Club"
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "7d953620-c417-44c7-af05-fd908893737b",
+   "expect": "Mini Mina",
+   "set": {
+    "title": "Mini Mina 2027: Boys' Youth Football Tournament (U8 & U9)",
+    "category": "sport",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "venue": "JA Sports and Shooting Club",
+    "city": "Dubai",
+    "is_free": false,
+    "kid_friendly": true,
+    "official_url": "https://theminacup.com/mina-cup-season/",
+    "description": "Two days of matches for boys' football teams in the Under 8 and Under 9 age groups, organised by Mina Cup."
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "7d953620-c417-44c7-af05-fd908893737b"
+ ]
+}
