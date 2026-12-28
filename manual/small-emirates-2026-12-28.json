@@ -1,0 +1,45 @@
+{
+ "note": "28.12.2026 – cotygodniowy przegląd małych emiratów. Arab Cup: strona organizatora fujopen.com/en/arab-cup/ (Fujairah Martial Arts Club) – 30.01–1.02.2027, Zayed Sport Complex, godziny TBA. Fajerwerki w Al Ain: visitabudhabi.ae (New Year in Abu Dhabi – Al Ain: Hazza bin Zayed Stadium, o północy 31.12). Koncert w Ajmanie: uaenationalorchestra.ae/composed-in-the-uae/ – 17.01.2027, 18:30, Ajman Cultural Center Theatre, bez sprzedaży biletów (rejestracja zainteresowania). Duplikaty sprawdzone (diag_small_all + diag_kw 28.12). Nie dodane: Sajaya Exhibition 7–10.01 i Jewels of Emirates (są w bazie jako odrzucone), Emirates Villages Games i Al Ain AI (już są), Al Ain Xtrail Run 31.12 (brak szczegółów na stronie zapisów), fajerwerki na Corniche w Ajmanie (brak oficjalnego potwierdzenia na 2027).",
+ "events": [
+  {
+   "title": "Arab Cup Taekwondo Championships 2027",
+   "category": "sport",
+   "start_date": "2027-01-30",
+   "end_date": "2027-02-01",
+   "venue": "Zayed Sports Complex, Fujairah",
+   "city": "Fujairah",
+   "description": "Three days of international taekwondo at Zayed Sports Complex, organised by Fujairah Martial Arts Club right after the Fujairah Open: seniors compete on 30 January, juniors on 31 January and cadets on 1 February. Session times have not been published yet.",
+   "status": "approved",
+   "source_name": "fujopen.com (Fujairah Martial Arts Club)",
+   "official_url": "https://fujopen.com/en/arab-cup/"
+  },
+  {
+   "title": "New Year's Eve Fireworks at Hazza Bin Zayed Stadium, Al Ain",
+   "category": "festivals",
+   "start_date": "2026-12-31",
+   "start_time": "23:59",
+   "venue": "Hazza Bin Zayed Stadium",
+   "city": "Al Ain",
+   "description": "Al Ain's official New Year's Eve fireworks light up the sky over Hazza bin Zayed Stadium at midnight, one of the displays held across all three regions of Abu Dhabi emirate to welcome 2027.",
+   "kid_friendly": true,
+   "status": "approved",
+   "source_name": "visitabudhabi.ae (New Year in Abu Dhabi)",
+   "official_url": "https://visitabudhabi.ae/en/campaign/new-year-in-abu-dhabi"
+  },
+  {
+   "title": "Composed in the UAE: UAE National Orchestra in Ajman",
+   "category": "music",
+   "start_date": "2027-01-17",
+   "start_time": "18:30",
+   "venue": "Ajman Cultural Center Theatre",
+   "city": "Ajman",
+   "description": "The UAE National Orchestra's Arabic ensemble, percussion, chorus and soloists perform sixteen Emirati and Gulf songs in tribute to composers Eid Al Faraj and Ibrahim Jumaa. Doors open at 18:00; places are requested through the orchestra's website.",
+   "status": "approved",
+   "source_name": "uaenationalorchestra.ae",
+   "official_url": "https://uaenationalorchestra.ae/composed-in-the-uae/"
+  }
+ ],
+ "reject_event_ids": [
+  "5d2a0ffe-6bd5-49fa-8adf-b29d8973690b"
+ ]
+}
