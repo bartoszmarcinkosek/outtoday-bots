@@ -497,4 +497,5 @@ export const PHOTO_OFF = new Set<string>([
   'f06d08d9-bb8b-45e1-b7c0-d16b0397e97b', // Business Lunch at Da Vinci's – AI 2026-12-27: Shows healthy bowls and smoothies, not an Italian business lunch at Da Vinci's (było lunch-4)
   '40905661-5aea-4e31-9a11-db4bf127bff6', // Umm Al Quwain Carnival 2027 – AI 2026-12-27: Clearly night scene, but the card describes daytime events (3:30 PM procession, 4 PM showcase). (było culture-6)
   '50e770ca-5193-4162-807d-687cd7bafd93', // Night Crab Hunting at Flamingo Beach Hotel – AI 2026-12-27: Daytime photo for a night crab-hunting activity. (było lm_p_uaq_mangrove-3)
+  '559d6c28-036e-4b1e-b7fe-bbc5d47c3424', // Season of Joy: Ring Toss, Kids Craft Corner, Balloon Pop & Games Zone – AI 2026-12-28: Shows adult professionals at a desk, not kids' activities or a mall family event (było workshop-80)
 ]);
