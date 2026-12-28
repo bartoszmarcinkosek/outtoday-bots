@@ -1,6 +1,1 @@
-n1 | https://www.siddhartalounge-abudhabi.com/new-years-eve-2027
-n2 | https://www.siddhartalounge-abudhabi.com/new-year-s-eve-2027
-n3 | https://www.siddhartalounge-abudhabi.com/nye-2027
-n4 | https://www.siddhartalounge-abudhabi.com/newyearseve2027
-n5 | https://www.siddhartalounge-abudhabi.com/nye
-bus | https://www.dubaigolf.com/dining/
+bus | https://www.dubaigolf.com/jge/promotions-events/business-lunch-at-bussola

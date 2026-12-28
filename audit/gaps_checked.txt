@@ -846,3 +846,12 @@
 2026-12-28 | ed973b54-cf7c-49ce-854a-6233eb995461 | pin none (cała Hatta)
 2026-12-28 | bead590d-98c5-45e4-bbdb-62d0a5b1aac2 | pin none (OSM nie zna, strona zamknięta)
 2026-12-28 | 21694510-e6fc-4ce9-8c06-470cb4090932 | desc set
+2026-12-29 | 24611a1f-5080-4971-a6cd-a3791b724243 | pin set
+2026-12-29 | f812e211-b54b-474d-83f4-66bc4c19f8ef | pin set
+2026-12-29 | 3fc5a560-1bd6-49e3-89b6-fdbf4b23d3a2 | pin set
+2026-12-29 | 3d185dfe-2e30-4872-828e-5b9079aa63ad | pin none
+2026-12-29 | 3a834aa9-3002-42bf-b47f-360d33c32dfb | pin none
+2026-12-29 | 90201da4-9e99-4ab5-a08b-eb0c2af02df0 | pin none
+2026-12-29 | e974c40b-7e58-4ced-896f-39aaa0b03343 | pin none
+2026-12-29 | 7ce6634f-75e5-4967-a46e-5e1c7f6d7f5e | pin none
+2026-12-29 | 34aca54f-c515-4856-bf54-7702a552ab2e | desc none

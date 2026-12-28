@@ -1,0 +1,32 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "3fc5a560-1bd6-49e3-89b6-fdbf4b23d3a2",
+   "set": {
+    "lat": 24.406631,
+    "lng": 54.490538
+   }
+  },
+  {
+   "table": "events",
+   "id": "24611a1f-5080-4971-a6cd-a3791b724243",
+   "expect": "Space for a Sustainable",
+   "set": {
+    "venue": "The Institute at NYU Abu Dhabi, Saadiyat Island",
+    "lat": 24.523497,
+    "lng": 54.433629
+   }
+  },
+  {
+   "table": "events",
+   "id": "f812e211-b54b-474d-83f4-66bc4c19f8ef",
+   "expect": "Economics of Influence",
+   "set": {
+    "venue": "The Institute at NYU Abu Dhabi, Saadiyat Island",
+    "lat": 24.523497,
+    "lng": 54.433629
+   }
+  }
+ ]
+}
