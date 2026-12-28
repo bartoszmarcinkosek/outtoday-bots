@@ -1,9 +1,19 @@
-Umm Al Quwain | FL1 | https://flamingobeachhotel.wa.profitroom.com
-Umm Al Quwain | FL2 | https://www.flamingobeachhotel.ae/
-Ajman | COR | https://wow-ajman.com/events/new-years-eve-fireworks-ajman-corniche/
-Ajman | UPC | https://wow-ajman.com/upcoming-events-in-ajman/
-Umm Al Quwain | WIN | https://aktubot.com/whats-on/winter-district-umm-al-quwain-2026
-Umm Al Quwain | DFLUAQ | https://dubaifastliving.com/new-year-umm-al-quwain/
-Fujairah | DFLFUJ | https://dubaifastliving.com/new-year-fujairah/
-Ajman | DFLAJ | https://dubaifastliving.com/new-year-ajman/
-Fujairah | END | https://www.umbrella-beach.com/events
+# 28.12.2026 – cotygodniowy przegląd małych emiratów (potwierdzanie na stronach oficjalnych)
+Al Ain | adnec_list | https://www.adnecalain.ae/en/eventlisting
+Al Ain | adnec_sajaya | https://www.adnecalain.ae/en/eventlisting/sajaya-exhibition-2027
+Al Ain | adnec_heritage | https://www.adnecalain.ae/en/eventlisting/al-ain-heritage-festival
+Al Ain | alain_fc | https://alainclub.ae/fc/fixtures-results-2/
+Al Ain | aam_events | https://www.dmt.gov.ae/en/aam/Media-Centre/Events
+Al Ain | va_newyear | https://visitabudhabi.ae/en/campaign/new-year-in-abu-dhabi
+Ajman | visit_ajman_up | https://visit-ajman.ae/en/activities/upcoming-events
+Ajman | hopa_ajman | https://www.hopasports.com/ajmantourism
+Umm Al Quwain | hopa_uaq | https://www.hopasports.com/en/tad
+Umm Al Quwain | vida_uaq | https://www.vidahotels.com/en/offers/?hotel=vida-beach-resort-umm-al-quwain
+Dubai | premier | https://www.premieronline.com/
+Ras Al Khaimah | heartofrak | https://heartofrak.com/en/calendar
+Ras Al Khaimah | visitrak_events | https://visitrasalkhaimah.com/events/
+Fujairah | fuj_adv | https://fujairahadventures.ae/events
+Fujairah | fuj_advpark | https://fujairahadventurepark.ae/events/
+Fujairah | fcma | https://www.fcma.gov.ae/our-events
+Fujairah | fimc | https://fimc.ae/
+Ras Al Khaimah | ajah | https://www.ajah.ae/events
