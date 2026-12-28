@@ -3274,6 +3274,11 @@
 "photo": "brunch-61",
 "verdict": "OK"
 },
+"1e4314fe-793c-45bf-95fa-244189af3bfc": {
+"date": "2026-12-28",
+"photo": "day_pass-4",
+"verdict": "OK"
+},
 "1e4541be-9397-400e-ac7f-96ec03b945cd": {
 "date": "2026-12-27",
 "photo": "talk-51",
@@ -4598,6 +4603,11 @@
 "date": "2026-12-11",
 "photo": "comedy-40",
 "verdict": "OK"
+},
+"2a789390-e74e-41f0-bc06-04c3d58b0922": {
+"date": "2026-12-28",
+"photo": "concert-51",
+"verdict": "WEAK"
 },
 "2a8855bd-892e-4d46-888f-59118bcbcc60": {
 "date": "2026-12-26",
@@ -6058,6 +6068,11 @@
 "date": "2026-12-26",
 "photo": "lm_grand_mosque-31",
 "verdict": "OK"
+},
+"380cecf6-450e-4052-a037-64cabae3d95a": {
+"date": "2026-12-28",
+"photo": "culture-4",
+"verdict": "BAD"
 },
 "380f5109-accb-4769-b664-052639b35d0c": {
 "date": "2026-12-26",
@@ -8758,6 +8773,11 @@
 "date": "2026-12-26",
 "photo": "nightlife-1",
 "verdict": "OK"
+},
+"51d93228-94bd-477e-a617-97c2293ac00d": {
+"date": "2026-12-28",
+"photo": "day_pass-60",
+"verdict": "BAD"
 },
 "51e4c34a-f608-454e-8149-73035e02f425": {
 "date": "2026-12-26",
@@ -17664,6 +17684,11 @@
 "photo": "happy_hour-9",
 "verdict": "OK"
 },
+"a749d99e-f462-4190-bab8-4be690dbe524": {
+"date": "2026-12-28",
+"photo": "night_out-51",
+"verdict": "OK"
+},
 "a752b3f5-b15f-4171-932a-0cee22489168": {
 "date": "2026-12-02",
 "photo": "dj-1",
@@ -18492,6 +18517,11 @@
 "afe7a3c8-9c7e-4e8c-984b-9ef494d301ff": {
 "date": "2026-12-22",
 "photo": "kids_indoor-1",
+"verdict": "OK"
+},
+"afedf722-481d-4224-97e0-871916d7c9f9": {
+"date": "2026-12-28",
+"photo": "comedy-50",
 "verdict": "OK"
 },
 "afef8904-9a5e-4230-8fba-d0cdcfcd6082": {
@@ -21962,6 +21992,11 @@
 "d0bf474e-92c2-49aa-8630-3cf83fbaa0f2": {
 "date": "2026-12-09",
 "photo": "lm_p_mushrif_park-1",
+"verdict": "OK"
+},
+"d0c0cdc6-8409-434f-86c2-6813095dffee": {
+"date": "2026-12-28",
+"photo": "nye-50",
 "verdict": "OK"
 },
 "d0e3596f-ba3f-46ee-a4ac-0a2d7057ab9d": {
@@ -25552,6 +25587,11 @@
 "f23001bc-1590-4f8e-a9b0-a4dce922b283": {
 "date": "2026-12-13",
 "photo": "yoga-50",
+"verdict": "OK"
+},
+"f237df4c-5ab5-4a93-be42-f358e10ce895": {
+"date": "2026-12-28",
+"photo": "night_out-51",
 "verdict": "OK"
 },
 "f2487856-490e-4ef9-ae8a-7db01716489d": {

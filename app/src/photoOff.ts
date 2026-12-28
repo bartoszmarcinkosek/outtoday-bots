@@ -504,4 +504,6 @@ export const PHOTO_OFF = new Set<string>([
   '2ddaa91a-6a69-4818-a4c6-b1ce619a61ec', // New Year Under the Stars – AI 2026-12-28: Shows a city waterfront skyline, not the Mleiha desert; the raised glasses suggest alcohol, which is not allow (było nye-1)
   '10978191-08dd-4eff-af8e-4bb08879eba9', // The New Year Funzone – AI 2026-12-28: Adult New Year gala photo doesn't match a family winter funzone at a mall. (było nye-50)
   '90e2bb77-a2e1-4287-b6f3-244258bbdd16', // Be Beach's First Saturday 2027 with maxstyler – AI 2026-12-28: Daytime beach photo for a 20:00 nightlife event (było beaches-60)
+  '380cecf6-450e-4052-a037-64cabae3d95a', // Winter Glow Ritual – AI 2026-12-28: Shows an art gallery, but the card is a spa candle massage treatment. (było culture-4)
+  '51d93228-94bd-477e-a617-97c2293ac00d', // Fun Day Tuesday – AI 2026-12-28: Shows a resort pool, not an amusement venue with rides and video games. (było day_pass-60)
 ]);
