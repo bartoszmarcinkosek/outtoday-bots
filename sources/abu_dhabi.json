@@ -894,6 +894,28 @@
    "trusted": true,
    "note": "11.12.2026: strona wydarzeń lokalu z naszej bazy (diag_whatson_db, sprawdzona diag_srcprobe – są nadchodzące daty)",
    "default_venue": "JazzBar Abu Dhabi"
+  },
+  {
+   "id": "uae_national_orchestra",
+   "name": "UAE National Orchestra – concerts",
+   "city": "Abu Dhabi",
+   "single_venue": false,
+   "urls": [
+    "https://uaenationalorchestra.ae/concerts/"
+   ],
+   "trusted": true,
+   "note": "28.12.2026: organizator; koncerty także w Ajmanie, Fudżajrze, Ras Al Khaimah i Al Ain – miasto brać z miejsca koncertu. Lista bez roku (sezon 26/27)."
+  },
+  {
+   "id": "emirates_villages_games",
+   "name": "Emirates Villages Games (Emirates Council for Balanced Development)",
+   "city": "Al Ain",
+   "single_venue": false,
+   "urls": [
+    "https://www.emiratesvillagesgames.ae/"
+   ],
+   "trusted": true,
+   "note": "28.12.2026: oficjalna strona zawodów w Al Shuwaib (23–24.01.2027)."
   }
  ]
 }

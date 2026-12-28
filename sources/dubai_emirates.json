@@ -2667,6 +2667,39 @@
    "trusted": true,
    "note": "24.12.2026 (kontrola czwartkowa): lista wydarzeń hotelu z datami (Christmas Day 25.12 w Open Sesame, NYE 31.12 w Orange Feels; diag_pagetext 200). Pomijać jedzenie na wynos (Turkey Takeaway).",
    "default_venue": "Hotel Indigo Dubai Downtown"
+  },
+  {
+   "id": "fujairah_open_tkd",
+   "name": "Fujairah Open & Arab Cup Taekwondo (Fujairah Martial Arts Club)",
+   "city": "Fujairah",
+   "single_venue": false,
+   "urls": [
+    "https://fujopen.com/en/"
+   ],
+   "trusted": true,
+   "note": "28.12.2026: strona organizatora; Fujairah Open 24–28.01.2027 i Arab Cup 30.01–1.02.2027, Zayed Sports Complex."
+  },
+  {
+   "id": "emirates_villages_run",
+   "name": "Emirates Villages Run Series",
+   "city": "Ajman",
+   "single_venue": false,
+   "urls": [
+    "https://emiratesvillagesrunseries.ae/"
+   ],
+   "trusted": true,
+   "note": "28.12.2026: seria biegów w wioskach (Masfout – Ajman, Falaj Al Mualla – UAQ, Qidfa – Fujairah, Al Rams – RAK, Al Shuwaib – Al Ain, także Lahbab i Wadi Al Helo) – miasto brać z miejsca biegu."
+  },
+  {
+   "id": "ajman_media_office",
+   "name": "Ajman Media Office – news and Ajman Events",
+   "city": "Ajman",
+   "single_venue": false,
+   "urls": [
+    "https://ajmanmedia.ae/en"
+   ],
+   "trusted": true,
+   "note": "28.12.2026: rządowe biuro mediów Ajmanu (wzór: Heart of RAK); sekcja Ajman Events + komunikaty o festiwalach i zawodach."
   }
  ],
  "trump_golf_dubai_festive": {

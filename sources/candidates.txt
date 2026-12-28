@@ -182,6 +182,6 @@ fujairah_open_tkd | Fujairah | Fujairah Open & Arab Cup Taekwondo (Fujairah Mart
 emirates_villages_games | Al Ain | Emirates Villages Games (Emirates Council for Balanced Development) | https://www.emiratesvillagesgames.ae/
 emirates_villages_run | Ajman | Emirates Villages Run Series (Masfout, Falaj Al Mualla, Qidfa, Al Rams, Al Shuwaib) | https://emiratesvillagesrunseries.ae/
 ajman_media_office | Ajman | Ajman Media Office – news and Ajman Events | https://ajmanmedia.ae/en
-adm_alain_heritage_festival | Al Ain | Al Ain Heritage Festival – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/al-ain-heritage-festival/
-adm_emirates_villages_games | Al Ain | Emirates Villages Games – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/emirates-villages-games/
-sported_masfout | Ajman | Sported – events in Ajman / Masfout (Endurance Sports Services) | https://www.sported.ae/event-location/ajman-masfout/
+# 28.12: ConnectTimeout z diag_candidates (cała domena mediaoffice.abudhabi) – nie dodane, sprawdzić ponownie; adm_alain_heritage_festival | Al Ain | Al Ain Heritage Festival – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/al-ain-heritage-festival/
+# 28.12: ConnectTimeout – nie dodane (jest strona organizatora emirates_villages_games); adm_emirates_villages_games | Al Ain | Emirates Villages Games – Abu Dhabi Media Office topic | https://www.mediaoffice.abudhabi/en/topic/emirates-villages-games/
+# 28.12: blokada robotów ("One moment, please") – nie dodane; organizator Endurance Sports Services jest już źródłem (hopa_endurance, @endurance_ss); sported_masfout | Ajman | Sported – events in Ajman / Masfout (Endurance Sports Services) | https://www.sported.ae/event-location/ajman-masfout/
