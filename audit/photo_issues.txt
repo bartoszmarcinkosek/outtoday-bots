@@ -571,4 +571,4 @@
 2026-12-28 | event | 2a789390-e74e-41f0-bc06-04c3d58b0922 | Ye Concert at Zayed Sports City Stadium | got concert-51 | AI WEAK: Fits a concert, but it is dark and the performers are tiny, with silhouettes filling the foreground.
 2026-12-28 | event | 380cecf6-450e-4052-a037-64cabae3d95a | Winter Glow Ritual | got culture-4 | AI: Shows an art gallery, but the card is a spa candle massage treatment.
 2026-12-28 | deal | 51d93228-94bd-477e-a617-97c2293ac00d | Fun Day Tuesday | got day_pass-60 | AI: Shows a resort pool, not an amusement venue with rides and video games.
-2026-12-28 | event | 2685ad29-7e91-43fb-b7fb-f8fb16c39bc6 | Kids New Year’s Eve Countdown at Expo City Dubai - 2027 | got nye-50 | AI: Adult formal party photo doesn't match a kids' family countdown event.
+2026-12-28 | event | 2685ad29-7e91-43fb-b7fb-f8fb16c39bc6 | Kids New Year’s Eve Countdown at Expo City Dubai - 2027 | got nye-50 | AI: Adult gala party with champagne does not match a kids' family countdown.

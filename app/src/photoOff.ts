@@ -506,5 +506,5 @@ export const PHOTO_OFF = new Set<string>([
   '90e2bb77-a2e1-4287-b6f3-244258bbdd16', // Be Beach's First Saturday 2027 with maxstyler – AI 2026-12-28: Daytime beach photo for a 20:00 nightlife event (było beaches-60)
   '380cecf6-450e-4052-a037-64cabae3d95a', // Winter Glow Ritual – AI 2026-12-28: Shows an art gallery, but the card is a spa candle massage treatment. (było culture-4)
   '51d93228-94bd-477e-a617-97c2293ac00d', // Fun Day Tuesday – AI 2026-12-28: Shows a resort pool, not an amusement venue with rides and video games. (było day_pass-60)
-  '2685ad29-7e91-43fb-b7fb-f8fb16c39bc6', // Kids New Year’s Eve Countdown at Expo City Dubai - 2027 – AI 2026-12-28: Adult formal party photo doesn't match a kids' family countdown event. (było nye-50)
+  '2685ad29-7e91-43fb-b7fb-f8fb16c39bc6', // Kids New Year’s Eve Countdown at Expo City Dubai - 2027 – AI 2026-12-28: Adult gala party with champagne does not match a kids' family countdown. (było nye-50)
 ]);
