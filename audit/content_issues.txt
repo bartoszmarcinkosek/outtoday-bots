@@ -2348,3 +2348,15 @@
 2026-12-28 | event | b1ebb41c-4dc6-4434-af99-af782eaa7398 | Artificial Movie Screening at Reem Mall | ig:is_free | true [post: „We’re giving 5 lucky winners 2 tickets each to catch Artificial”] | open
 2026-12-28 | event | 6bf6df54-29f4-4c1f-95b5-16dfdc81154a | The Great Gatsby | ig:price_text | brak na karcie, źródło podaje: Early bird offer: 20% off selected VIP & Platinum tickets [post: „THE EARLY BIRD OFFER: 20% OFF! Selected VIP & Platinum tickets”] | open
 2026-12-28 | deal | 736c79ac-1376-4219-bcbf-3b55c2e4dfe6 | Business Lunch at Jumeirah Al Qasr | sample | brak linku | open
+2026-12-28 | deal | b66c6d63-a421-4cb5-b5e7-073e2279fcc9 | Bubbly Afternoon Tea | deal_type | Title and details describe afternoon tea starting at 15:00, but the deal is filed as lunch. | open
+2026-12-28 | event | c15ed72f-9945-405a-9384-76c9a8299bc5 | Roaming Festive Performers at Yas Bay Waterfront | is_free | Set to false with no price stated, for free roaming performers on an open public waterfront; likely should be true. | open
+2026-12-28 | event | 7c06a5ea-4156-4b65-915a-9385e604daba | Stand-Up Comedy Course (four-week workshop) | category | Stand-up comedy is filed under classes; comedy content belongs in music per the category rules. | open
+2026-12-28 | event | 32068087-5dff-4f4e-ba90-68fa93855261 | Reel Palestine Social | description | Describes a social media post announcing the date rather than what people will do at the event. | open
+2026-12-28 | event | e2ec7f2b-23cb-4392-b67a-69b17fcf4f44 | Ramy Sabry | description | Refers to the arena's events page for the date instead of describing the event. | open
+2026-12-28 | event | 7ce6634f-75e5-4967-a46e-5e1c7f6d7f5e | Mina Girls 2027: Girls' Youth Football Tournament (U13 & U15) | venue | Venue is a placeholder, "venue to be confirmed", not a real location. | open
+2026-12-28 | event | 16954434-c3ff-4186-abb6-76c08c590bcb | Library Circles: Rend Beiruti | category | A research display on the baqala belongs under culture, not classes. | open
+2026-12-28 | event | b35c2a6a-334a-445d-af2a-15a3b4b53a3a | CH3 Winter Camp – Junior Development Program (Ages 9-13) | title | Title says ages 9-13, but the description says children aged 5 to 13. | open
+2026-12-28 | event | f3fcbfed-a78e-49c3-a731-8ca6af1575f7 | Ladies' Night at Kitesurf Beach Center | city | Kite Beach Center is in Dubai's Kite Beach area, not Umm Al Quwain. | open
+2026-12-28 | place | 6fdc57bf-59f0-42fa-b457-94a77570b3ee | Fujairah Bull Butting | hours_text | "Confirm first" is placeholder-style text instead of usable opening hours. | open
+2026-12-28 | place | 50e770ca-5193-4162-807d-687cd7bafd93 | Night Crab Hunting at Flamingo Beach Hotel | description | Ends with a placeholder-style instruction to ask about time and price instead of stating them. | open
+2026-12-28 | place | 50e770ca-5193-4162-807d-687cd7bafd93 | Night Crab Hunting at Flamingo Beach Hotel | price_text | No actual price given; 'Ask the hotel' is a placeholder rather than a price. | open
