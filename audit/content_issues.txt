@@ -2347,3 +2347,4 @@
 2026-12-28 | event | 7c06a5ea-4156-4b65-915a-9385e604daba | Stand-Up Comedy Course (four-week workshop) | ig:start_time | brak na karcie, źródło podaje: 17:00 [post: „⏰ 5–7 PM”] | open
 2026-12-28 | event | b1ebb41c-4dc6-4434-af99-af782eaa7398 | Artificial Movie Screening at Reem Mall | ig:is_free | true [post: „We’re giving 5 lucky winners 2 tickets each to catch Artificial”] | open
 2026-12-28 | event | 6bf6df54-29f4-4c1f-95b5-16dfdc81154a | The Great Gatsby | ig:price_text | brak na karcie, źródło podaje: Early bird offer: 20% off selected VIP & Platinum tickets [post: „THE EARLY BIRD OFFER: 20% OFF! Selected VIP & Platinum tickets”] | open
+2026-12-28 | deal | 736c79ac-1376-4219-bcbf-3b55c2e4dfe6 | Business Lunch at Jumeirah Al Qasr | sample | brak linku | open
