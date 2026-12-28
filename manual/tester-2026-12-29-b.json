@@ -1,0 +1,59 @@
+{
+ "note": "Tester B 29.12.2026: 140 kart (najdawniej oglądane, głównie miejsca). Odrzucone: GITEX Global 2027 (targi branżowe B2B, jak IDEX/ATM 26.12). Zdjęcia: Bida Bint Saud dostawał dhow na morzu (zdjęcie miejsca wyłączone, PICK wskazywał wyłączony plik) → ruins-1; Extreme Water Sports Fujairah → nurkowanie. Uzupełnione miejsca: Nabati Poetry Festival, Sharjah Old Cars Festival, ADNOC Abu Dhabi Marathon (Corniche); obszary miejsc: Action Park (Last Exit E11), Lane 88 (Mirdif), Adrenark (Al Qana), Extreme Water Sports (Al Bidyah, opis poprawiony – to centrum nurkowe).",
+ "update_event_ids": [
+  {
+   "id": "23ec71ee-174b-41cb-8796-1453b2b1f699",
+   "set": {
+    "venue": "Sharjah, Al Dhaid and Kalba (several venues)"
+   }
+  },
+  {
+   "id": "a1fe7596-04ee-4e4a-9007-e3d113ed9913",
+   "set": {
+    "venue": "Sharjah – organised by the Sharjah Old Cars Club"
+   }
+  },
+  {
+   "id": "ce26fb89-b144-4fe0-98a2-e9d782945103",
+   "set": {
+    "venue": "Corniche, Abu Dhabi"
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "32d120d2-c1eb-4ec6-9e9f-715110d69841"
+ ],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [
+  {
+   "id": "78b81524-8a51-4a9c-b11b-f27d8939184e",
+   "set": {
+    "area": "Last Exit, E11 (Sheikh Zayed Road)"
+   }
+  },
+  {
+   "id": "b68cc5c1-1e00-4781-bccd-1da2802850d3",
+   "set": {
+    "area": "Mirdif"
+   }
+  },
+  {
+   "id": "e3eca934-9908-485c-b09c-f6a8794b2eb4",
+   "set": {
+    "area": "Al Qana"
+   }
+  },
+  {
+   "id": "01135ccb-5dda-4c3b-b63f-edb23fc5b4eb",
+   "set": {
+    "area": "Al Bidyah",
+    "description": "Dive centre in Al Bidyah on the Fujairah coast with guided dives, snorkelling trips and diving courses from beginner to technical level."
+   }
+  }
+ ],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

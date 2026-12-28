@@ -1880,6 +1880,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['01135ccb-5dda-4c3b-b63f-edb23fc5b4eb', ['diving-80']],  // Extreme Water Sports Fujairah – centrum nurkowe w Al Bidyah, nie SUP (tester B 29.12)
   ['2a0afc41-df18-4195-8210-1706a723da48', ['desert-50']],  // Bassata Village – obóz na pustyni RAK, nie fort z armatą (tester A 29.12)
   ['3fb0e436-c677-4741-b1b3-6906ae4f8abb', ['trail_mountain-1']],  // Introduction To Climbing, Al Tuwiyain – wspinaczka w górach Fudżajry, nie ścianka w hali (tester A 29.12)
   ['07a2b408-68c5-4343-9411-f0698c0a726d', ['trail_mountain-1']],  // Rock Skills Introduction, Al Tawyeen – j.w.
@@ -2090,7 +2091,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6c02735f-bcf9-45a8-81ab-538e30b6b0c3', ['market-51']],  // Winter District – pełny przegląd 23.12
   ['87ec4430-aea7-4da7-9f70-9b1bf5d23c44', ['running-2']],  // Mushrif Park Run 2: 16km/10km/5km/3km – pełny przegląd 23.12
   ['22a08180-ba05-4d28-ad1f-afdbb0ea70e3', ['lm_jazeera_hamra-2']],  // RAK Art Festival 2027 – pełny przegląd 23.12
-  ['551d09b7-ba1e-4155-ad44-10d8f07e4816', ['lm_p_bida_bint_saud-1']],  // Bida Bint Saud – pełny przegląd 23.12
+  ['551d09b7-ba1e-4155-ad44-10d8f07e4816', ['ruins-1']],  // Bida Bint Saud – lm_p_bida_bint_saud-1 wyłączone, zapas dawał dhow na morzu (tester B 29.12)
   ['6f902435-3e5d-4862-96ab-68cf5e5b2028', ['lm_p_fujairah_museum-2']],  // Fujairah Museum – pełny przegląd 23.12
   ['9f6ca0c0-8c15-4ee8-9d43-9a60dd384793', ['lm_p_qasr_al_hosn_fort_museum-1']],  // Qasr Al Hosn fort museum – pełny przegląd 23.12
   ['02296d61-46d8-4ca4-b7d5-530f2d52123a', ['happy_hour-52']],  // Classic Tuesday – pełny przegląd 23.12
