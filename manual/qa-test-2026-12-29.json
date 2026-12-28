@@ -4,21 +4,21 @@
    "table": "events",
    "id": "685fbef5-64ad-4b0f-848f-bf7248e52393",
    "set": {
-    "status": "pending"
+    "status": "rejected"
    }
   },
   {
    "table": "events",
    "id": "559d6c28-036e-4b1e-b7fe-bbc5d47c3424",
    "set": {
-    "status": "pending"
+    "status": "rejected"
    }
   },
   {
    "table": "events",
    "id": "5f5c6110-6252-49de-afa3-ba404d0044e2",
    "set": {
-    "status": "pending"
+    "status": "rejected"
    }
   }
  ]
