@@ -1,0 +1,41 @@
+{
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "4d55a517-b4e7-489d-bcbc-f71ac001bf49",
+   "set": {
+    "official_url": "https://www.dubaigolf.com/jge/promotions-events/business-lunch-at-bussola"
+   }
+  }
+ ],
+ "verified_deal_ids": [
+  {
+   "id": "4d55a517-b4e7-489d-bcbc-f71ac001bf49",
+   "date": "2026-12-29"
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "c9f4d2a1-047d-49e4-89c7-229987993418",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "1e211a45-8393-485e-a542-564985b08d27",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "e2ec7f2b-23cb-4392-b67a-69b17fcf4f44",
+   "date": "2026-12-29"
+  },
+  {
+   "id": "a054b132-f28d-48ac-a5a0-61bcf009cd0f",
+   "date": "2026-12-29"
+  }
+ ],
+ "verified_place_ids": [
+  {
+   "id": "c938a236-246a-4614-a865-4de345f1fb92",
+   "date": "2026-12-29"
+  }
+ ]
+}
