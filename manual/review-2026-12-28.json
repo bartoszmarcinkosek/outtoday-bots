@@ -1,0 +1,86 @@
+{
+ "note": "Przegląd dzienny 28.12.2026: nocne boty ruszyły same, odczyt zwrotny bez braków (jedno RB celowo zmienione przez kontrolę treści), brak oczekujących wydarzeń i zmian; 19 ofert ukrytych do potwierdzenia u lokalu zostaje; samozatwierdzone odrzucone: impreza na jachcie i kolacja Avani tylko z kont-przewodników/okazji, spotkanie z jednym psem do adopcji, spotkania networkingowe Meetup (Investment Ready, Skills of the Future Professional), Deep Connections (znów wróciło), zwykłe premiery kinowe (Mamsoos, Boomah, Artificial w Reem Mall – wróciło), Calentura bez miejsca (adres tylko na WhatsApp), Minifootball World Cup z datami edycji 2023; poprawione miasta (Yibir Caves i Sal Shaha → RAK, Al Quaa → Al Ain), kategorie dwóch gal sylwestrowych, cena forum artystów w Fujairze (opłata dla artystów, nie dla widzów), dni Sunday Roast, typ oferty afternoon tea; spójność: pisownia Orange Wheels, pinezka jogi na Sunset Beach (Jumeirah 3).",
+ "reject_event_ids": [
+  "e6eb095f-7ac9-4ce5-9410-7f067e19a102",
+  "aeaf083c-4c52-4843-8122-fece8a58b9c2",
+  "0b1dc209-bfe3-4090-afbd-10c261046fbe",
+  "256be469-ea0c-4f0a-b765-f6768c78ce43",
+  "9b49af3e-006d-4cff-a6e6-824f4ea95ca1",
+  "c0601b3e-1992-4b15-ae2c-7113e2db0ccf",
+  "12b940a6-19bb-4a28-a2bf-85aee4cb5517",
+  "007cf88f-e65e-47d4-9ddc-8bdc5d8db8c4",
+  "b1ebb41c-4dc6-4434-af99-af782eaa7398",
+  "2da5d658-4552-4ece-aa8a-ff9600f05e83",
+  "860f4635-58ea-4832-b839-7630f07b1442"
+ ],
+ "update_event_ids": [
+  {
+   "id": "dcb3e870-ba37-4328-81b2-11975f99b2d0",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "22ced873-2ea4-44f4-9d54-4a8d6de1676a",
+   "set": {
+    "city": "Ras Al Khaimah"
+   }
+  },
+  {
+   "id": "19f124c3-1cd8-43fa-b03f-b86ed2411f0f",
+   "set": {
+    "city": "Al Ain"
+   }
+  },
+  {
+   "id": "0edb4e84-1599-4833-ba17-5c603caccecc",
+   "set": {
+    "category": "food"
+   }
+  },
+  {
+   "id": "6bfc7889-8e4e-4fb9-b039-ac01867eb609",
+   "set": {
+    "category": "nightlife"
+   }
+  },
+  {
+   "id": "dc1faecc-53ae-4f52-8830-7fd4cc4d590c",
+   "set": {
+    "price_text": null
+   }
+  },
+  {
+   "id": "8bf7bf45-ce66-4803-b6bc-35589a8ea949",
+   "set": {
+    "venue": "Orange Wheels (Reem Mall, Al Wahda Mall, Al Raha Mall)"
+   }
+  }
+ ],
+ "update_deal_ids": [
+  {
+   "id": "d71ad99f-4bfe-4338-be81-fd88052e3ad0",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "b66c6d63-a421-4cb5-b5e7-073e2279fcc9",
+   "set": {
+    "deal_type": "lunch"
+   }
+  }
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2236971e-4ec8-493a-bb12-40781a3b8e8f",
+   "set": {
+    "lat": 25.1481,
+    "lng": 55.1941
+   }
+  }
+ ]
+}

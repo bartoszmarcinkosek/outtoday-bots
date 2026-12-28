@@ -529,3 +529,9 @@ PRICE_SAYS_FREE c49a5b28-38df-4a56-b459-4cb598743c66  # 27.12: Meetup standard t
 PRICE_SAYS_FREE c6bad711-e2b3-4000-8b0c-6e3829bf6a7a  # 27.12: Meetup standard text, venue/activity costs may apply – not free
 PRICE_SAYS_FREE cf77e8f0-a584-4bc3-b904-16695eea483c  # 27.12: Meetup standard text, venue/activity costs may apply – not free
 CAME_BACK b13f3be3-a3a8-496a-aff6-c3cdffe75d32  # 27.12: official @visitrasalkhaimah listing with dates; the rejected 18.11 entry was an earlier undated version
+CAME_BACK 6bfc7889-8e4e-4fb9-b039-ac01867eb609  # gala w CÉ LA VI, inny lokal niż odrzucona gala w TODA
+CUT_TEXT 444933ab-8ff4-4c39-a64b-69eaa973b7c9  # pełne zdanie
+GEO_OTHER_EMIRATE d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7  # Hatta należy do Dubaju
+PRICE_SAYS_FREE 1ad837da-3cbe-4c43-b7b4-2dbc0529c014  # standardowy tekst Meetup, opłata za kort osobno
+PRICE_SAYS_FREE d1cfc6b8-9d40-4d85-b1f0-9358ce0fe24f  # standardowy tekst Meetup
+PIN_MISMATCH 583aa87f-98d3-447b-b5f2-cb738796bbe6  # pinezka miejsca dobra (Umm Suqeim); poprawiono pinezkę wydarzenia 2236971e
