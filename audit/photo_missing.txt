@@ -1,5 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-29 03:46 Dubaj – nadpisywane po każdym przebiegu
-PA|event|22498a06-1dab-4701-a6f9-59e645674250|Dubai|festivals|-|Reform Carnival Garden Takeover|Reform Social & Grill
-PA|event|6a7edf7e-3eae-4a93-b188-156317e163db|Dubai|food|-|New Year's Day Brunch at Bisou|Bisou
-PA|event|210173e9-9c37-445d-a59c-78bca5c3a64b|Abu Dhabi|sport|-|Try Fitness Warrior Bootcamp Book One Session with Lions Sports|Corniche Family Park
-PA|deal|51d93228-94bd-477e-a617-97c2293ac00d|Abu Dhabi|day_pass|-|Fun Day Tuesday|Funworks
+# Karty bez zdjęcia (ikonka), stan 2026-12-29 03:49 Dubaj – nadpisywane po każdym przebiegu
