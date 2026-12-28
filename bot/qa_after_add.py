@@ -257,7 +257,7 @@ _out = out
 
 
 # 15.12.2026: powody, przy których karta na pewno nie wejdzie – nowa karta (bramka) od razu odrzucona zamiast czekać w kolejce.
-SURE_REJECT = re.compile(r"wyprzedane|pojedyncza gonitwa|dzień prób koni|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|to samo co stała oferta|minęło|już minął", re.I)
+SURE_REJECT = re.compile(r"wyprzedane|sama usługa|pojedyncza gonitwa|dzień prób koni|poza ZEA|zakupowe targi|produkt na wynos|pakiet pobytu|otwarcie lokalu|to samo co stałe miejsce|to samo co stała oferta|minęło|już minął", re.I)
 MEETUP_OLD_ID = 315000000  # 25.12.2026: numery wydarzeń Meetup sprzed ok. połowy 2026 r. (patrz reguła „stary numer wydarzenia Meetup”)
 autorej = set()
 
@@ -753,6 +753,8 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], "Gitano w Tulum (Meksyk) – nie w ZEA; odrzuć")
     if race_part(e["title"]):   # 18.12.2026: 6 kart „… (Race 7)” z jednego wieczoru na Meydan
         out("FAIL", "event", e["id"], e["title"], race_part(e["title"]))
+    if re.search(r"\bparking\s*$", e["title"] or "", re.I):   # 29.12.2026: „New Year's Eve Parking” (Coca-Cola Arena) – miejsce parkingowe to nie wyjście
+        out("FAIL", "event", e["id"], e["title"], "sama usługa (parking), nie wydarzenie")
     if trials_day(e["title"], e.get("description")):   # 28.12.2026: „Jebel Ali Race Meeting” 30.12 – same próby (Trial 1–7), bez gonitw
         out("FAIL", "event", e["id"], e["title"], trials_day(e["title"], e.get("description")))
     # 20.12.2026: „delivery” nie dotyczy tytułu filmu „Kiki's Delivery Service” (pokaz w Cinema Akil odrzucony od razu jako „produkt na wynos”)
