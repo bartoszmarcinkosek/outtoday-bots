@@ -1,0 +1,8 @@
+{
+ "note": "28.12: 3 wydarzenia z manual/small-emirates-2026-12-28.json (potwierdzone: fujopen.com, visitabudhabi.ae, uaenationalorchestra.ae; duplikaty sprawdzone diag_kw) – bramka zostawiła je jako pending („checked 0”), wpuszczam przez kontrolę jakości.",
+ "approve_event_ids": [
+  "44ecfe50-3e5a-4f04-8124-38985fcdb136",
+  "6c22dbee-3330-4246-a884-9a0a78344e38",
+  "9899b678-0217-4b01-9040-131ab80fd5d3"
+ ]
+}
