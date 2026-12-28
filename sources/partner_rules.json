@@ -1,0 +1,14 @@
+{
+ "_opis": "Życzenia partnerów na stałe (Bartosz 28.12.2026: „na zawsze niech tak zostanie”). locked = pola karty, których żaden bot ani plik manual/ nie zmieni; no_reseller = nowe karty tego partnera z linkiem do pośrednika biletów nie wchodzą do apki. Zmiana tylko za zgodą Bartosza.",
+ "locked": {
+  "places": {
+   "04e99c0b-3477-47f3-bd64-c5dfd02f20e8": {
+    "category": "kids",
+    "price_text": null,
+    "url": null,
+    "official_url": "https://dubai.artemuseum.com/"
+   }
+  }
+ },
+ "no_reseller": ["arte museum"]
+}

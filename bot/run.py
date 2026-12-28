@@ -919,6 +919,32 @@ QA_GATE_WORKFLOWS = {"Events bot", "Hotel offers (all UAE)", "Instagram (officia
                      "Fill descriptions", "Opening hours table (Open now)"}
 
 
+# --- ŻYCZENIA PARTNERÓW NA STAŁE (Bartosz 28.12.2026) --- sources/partner_rules.json
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "partner_rules.json"), encoding="utf-8") as _fh:
+        PARTNER_RULES = json.load(_fh)
+except Exception as _e:
+    PARTNER_RULES = {}
+    print(f"[partnerzy] nie udało się wczytać sources/partner_rules.json ({_e})")
+RESELLERS = ("platinumlist.", "tiqets.", "viator.", "getyourguide.", "gyg.me", "klook.", "headout.", "feverup.", "ticketmaster.", "vi.me")
+
+
+def partner_lock(table: str, ident, values: dict) -> dict:
+    """Pola ustalone z partnerem mają zawsze ustaloną wartość, bez względu na to, co chce wpisać bot."""
+    lock = ((PARTNER_RULES.get("locked") or {}).get(table) or {}).get(str(ident)) or {}
+    bad = [k for k in values if k in lock and values[k] != lock[k]]
+    if bad:
+        print(f"PARTNER|{table}|{ident}|pola ustalone z partnerem zostają bez zmian: {','.join(bad)}")
+    return {k: (lock[k] if k in lock else v) for k, v in values.items()}
+
+
+def partner_reseller(row: dict) -> bool:
+    """Nowa karta partnera, który nie chce linków do pośredników biletów."""
+    name = " ".join(str(row.get(k) or "") for k in ("title", "name", "venue")).lower()
+    links = " ".join(str(row.get(k) or "") for k in ("official_url", "url")).lower()
+    return any(p in name for p in PARTNER_RULES.get("no_reseller") or []) and any(r in links for r in RESELLERS)
+
+
 class DB:
     moved = 0
 
@@ -1000,6 +1026,9 @@ class DB:
         return self._prob
 
     def _guard(self, table: str, row: dict) -> dict:
+        if table in ("events", "places", "deals") and row.get("status") != "rejected" and partner_reseller(row):
+            print(f"PARTNER|{table}|nowa karta z linkiem do pośrednika odrzucona: {row.get('title') or row.get('name')}")
+            row = {**row, "status": "rejected"}
         # tytuł ze strony z wyciętym separatorem („RAFAEL   Skyline Saturdays”, „PAWSA   New Year's Eve”, tester 26.11.2026):
         # kilka spacji w środku → „ – ”, spacje na końcach precz
         for k in ("title", "name"):
@@ -1047,6 +1076,8 @@ class DB:
         return r.json()
 
     def update(self, table: str, match: dict, values: dict) -> None:
+        if match.get("id"):
+            values = partner_lock(table, match["id"], values)
         params = {k: f"eq.{v}" for k, v in match.items()}
         r = self._retry(lambda: requests.patch(f"{self.base}/{table}", headers=self.h, params=params, json=values, timeout=30))
         if r.status_code >= 400:

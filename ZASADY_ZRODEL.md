@@ -48,3 +48,6 @@ Dane tylko z plakatu (bez dopisków z przewodników). Gdy brak strony wydarzenia
 
 ## Godziny otwarcia: oficjalna strona zawsze wygrywa (Bartosz 22.12.2026, na stałe)
 Godziny z Google Maps wchodzą tylko, gdy oficjalna strona karty ich nie zaprzecza. „Open 24 hours” z Google wymaga strony, którą da się przeczytać i która nie podaje innych godzin; inaczej karta zostaje bez godzin. Sprzeczność trafia do audit/content_issues.txt i wygrywa strona. Kod: bot/hours_official.py.
+
+## Życzenia partnerów na stałe (Bartosz 28.12.2026)
+`sources/partner_rules.json`: pola w `locked` pilnuje `DB.update` w bot/run.py (każdy bot i manual_add), a `no_reseller` blokuje nowe karty partnera z linkiem do pośrednika. Nie obchodzić; zmiana tylko za zgodą Bartosza. ARTE Museum Dubai: Family & Kids, bez cen, link tylko do dubai.artemuseum.com, zdjęcie partnera tylko na tej karcie.

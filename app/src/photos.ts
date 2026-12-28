@@ -3296,6 +3296,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['795c6b1c-f11a-4cc3-83ee-a81d0f871231', ['nye-51']],  // NYE Lotus Royale – fajerwerki nad morzem, goście – 26.12, obejrzane
   ['ac27dfdf-fa17-4936-ad98-78363c6bbd3e', ['food-51']],  // BrewDog – 26.12, obejrzane
   ['b307b09a-e2d0-4ced-a2cf-3184a04c00d9', ['dinner-50']],  // RIVA – stolik przy plaży – 26.12, obejrzane
+  ['04e99c0b-3477-47f3-bd64-c5dfd02f20e8', ['lm_p_arte_museum-1']],  // ARTE Museum Dubai – zdjęcie od partnera, TYLKO do tej karty (zgoda 27.12.2026; Garden „Life of UAE”, bez twarzy, obejrzane)
   ['02e55977-223e-4659-8c1e-c5adb1b7c57f', ['desert-32']],  // Private Desert Sunrise and Wildlife (Al Qudra) – oryks na wydmach, bez twarzy (kontrola 24.12)
   ['93fb08d5-ae8a-45b1-ba47-b52365442ba1', ['jetski-1']],  // Dubai Jet Ski 1-Hour Burj Al Arab & Atlantis – skuter wodny na morzu (wycieczka po wybrzeżu)
   ['ab43538a-2985-49d2-a7f4-d614fa3d1e93', ['quad_bike-2']],  // Yamaha 350 CC Quad Bike (Lahbab) – samotny quad na wydmach z daleka (Unsplash 4oLgMhbnUOA), inne niż karta 90 CC tego samego obozu

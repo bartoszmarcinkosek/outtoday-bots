@@ -1,0 +1,16 @@
+{
+ "note": "28.12.2026 (Bartosz „ok, zrob oba i na zawsze niech tak zostanie”): Arte Museum według życzeń partnera (Family & Kids, bez cen, link tylko do ich strony; stała blokada w sources/partner_rules.json); Youth Cup Dubai 2027 zatwierdzony według danych organizatora.",
+ "fix_ids": [
+  {"table": "places", "id": "04e99c0b-3477-47f3-bd64-c5dfd02f20e8", "expect": "ARTE Museum",
+   "set": {"category": "kids", "price_text": null, "url": null, "official_url": "https://dubai.artemuseum.com/"}},
+  {"table": "events", "id": "e974c40b-7e58-4ced-896f-39aaa0b03343", "expect": "Youth Cup Dubai 2027",
+   "set": {"category": "sport", "start_date": "2027-04-03", "end_date": "2027-04-11", "venue": "Multiple venues, Dubai", "kid_friendly": true, "is_free": false,
+    "official_url": "https://www.youthcupdubai.com",
+    "description": "Youth football teams from more than 30 countries, boys and girls from U8 to U18, meet in Dubai for group matches, knockout rounds and finals. Opening day is 3 April, matches run 4–10 April, and the finals and awards are on 11 April."}}
+ ],
+ "update_place_ids": [
+  {"id": "04e99c0b-3477-47f3-bd64-c5dfd02f20e8", "set": {"hours_text": "Daily 10:00–24:00 (last admission 23:00)",
+   "hours": {"0": [["10:00","24:00"]], "1": [["10:00","24:00"]], "2": [["10:00","24:00"]], "3": [["10:00","24:00"]], "4": [["10:00","24:00"]], "5": [["10:00","24:00"]], "6": [["10:00","24:00"]]}}}
+ ],
+ "approve_event_ids": ["e974c40b-7e58-4ced-896f-39aaa0b03343"]
+}
