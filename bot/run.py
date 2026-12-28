@@ -945,6 +945,13 @@ def partner_reseller(row: dict) -> bool:
     return any(p in name for p in PARTNER_RULES.get("no_reseller") or []) and any(r in links for r in RESELLERS)
 
 
+def partner_blocked(row: dict) -> bool:
+    """Lokal, który poprosił o usunięcie z apki (28.12.2026, Rixos The Palm Dubai): nazwa, miejsce lub link."""
+    txt = " ".join(str(row.get(k) or "") for k in ("title", "name", "venue", "official_url", "url")).lower()
+    txt = re.sub(r"[^a-z0-9]+", " ", txt)
+    return any(p in txt for p in PARTNER_RULES.get("blocked") or [])
+
+
 class DB:
     moved = 0
 
@@ -1028,6 +1035,9 @@ class DB:
     def _guard(self, table: str, row: dict) -> dict:
         if table in ("events", "places", "deals") and row.get("status") != "rejected" and partner_reseller(row):
             print(f"PARTNER|{table}|nowa karta z linkiem do pośrednika odrzucona: {row.get('title') or row.get('name')}")
+            row = {**row, "status": "rejected"}
+        if table in ("events", "places", "deals") and row.get("status") != "rejected" and partner_blocked(row):
+            print(f"PARTNER|{table}|lokal nie zgadza się na obecność w apce, karta odrzucona: {row.get('title') or row.get('name')}")
             row = {**row, "status": "rejected"}
         # tytuł ze strony z wyciętym separatorem („RAFAEL   Skyline Saturdays”, „PAWSA   New Year's Eve”, tester 26.11.2026):
         # kilka spacji w środku → „ – ”, spacje na końcach precz

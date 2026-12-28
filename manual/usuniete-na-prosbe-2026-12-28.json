@@ -1,0 +1,10 @@
+{
+ "note": "28.12.2026: lokal poprosił o usunięcie (decyzja Bartosza)",
+ "reject_event_ids": [
+  "eb61c118-42a8-42e3-90ef-5619d068a6bc"
+ ],
+ "reject_deal_ids": [
+  "6bb2022a-fe77-4865-89fe-4a8b58b3c715",
+  "c1024973-f473-4c52-bde0-0663b54476aa"
+ ]
+}

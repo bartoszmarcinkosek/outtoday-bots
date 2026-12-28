@@ -1,5 +1,5 @@
 {
- "_opis": "Życzenia partnerów na stałe (Bartosz 28.12.2026: „na zawsze niech tak zostanie”). locked = pola karty, których żaden bot ani plik manual/ nie zmieni; no_reseller = nowe karty tego partnera z linkiem do pośrednika biletów nie wchodzą do apki. Zmiana tylko za zgodą Bartosza.",
+ "_opis": "Życzenia partnerów na stałe (Bartosz 28.12.2026: „na zawsze niech tak zostanie”). locked = pola karty, których żaden bot ani plik manual/ nie zmieni; no_reseller = nowe karty tego partnera z linkiem do pośrednika biletów nie wchodzą do apki. blocked = lokal poprosił o usunięcie z apki: żadna nowa karta z tą nazwą lub linkiem nie wchodzi. Zmiana tylko za zgodą Bartosza.",
  "locked": {
   "places": {
    "04e99c0b-3477-47f3-bd64-c5dfd02f20e8": {
@@ -8,7 +8,26 @@
     "url": null,
     "official_url": "https://dubai.artemuseum.com/"
    }
+  },
+  "events": {
+   "eb61c118-42a8-42e3-90ef-5619d068a6bc": {
+    "status": "rejected"
+   }
+  },
+  "deals": {
+   "6bb2022a-fe77-4865-89fe-4a8b58b3c715": {
+    "status": "rejected"
+   },
+   "c1024973-f473-4c52-bde0-0663b54476aa": {
+    "status": "rejected"
+   }
   }
  },
- "no_reseller": ["arte museum"]
+ "no_reseller": [
+  "arte museum"
+ ],
+ "blocked": [
+  "rixos the palm",
+  "rixos palm"
+ ]
 }
