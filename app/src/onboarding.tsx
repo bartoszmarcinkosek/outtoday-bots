@@ -1,17 +1,16 @@
 // Pierwsze uruchomienie (Bartosz 1.12.2026: „ma być spektakularne”, prototyp: claude.ai/artifact/RnyBFfaYPYMqjtLX9hNicT).
-// Kroki: logo → powitanie z wyborem miasta i licznikiem → zainteresowania → „Tonight for you” (karty do przesuwania) → „You're all set”.
+// Kroki: logo → powitanie z wyborem miasta i licznikiem → zainteresowania → apka.
+// 29.12.2026 (Bartosz): „Tylko wybór miasta i zainteresowań. Bez kart” – karty „Tonight for you” i ekran „You're all set” usunięte, nie przywracać.
 // Lokalizacja tylko na żądanie (chip „Near me”), nie przy starcie.
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  ActivityIndicator, Animated, Dimensions, Easing, Image, ImageBackground, PanResponder, Pressable, ScrollView, StyleSheet, Text, View,
+  ActivityIndicator, Animated, Easing, Image, ImageBackground, Pressable, ScrollView, StyleSheet, Text, View,
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { Item, todayIso } from './logic';
-import { photoFor, photoSource } from './photos';
+import { photoSource } from './photos';
 import { PHOTO_FILES } from './photos.gen';
 import { colors, fonts } from './theme';
-import { fmtTime } from './dates';
 
 export type CityStats = { events: number; deals: number; places: number };
 
@@ -43,16 +42,14 @@ type Props = {
   ready: boolean;                       // dane wczytane (i sprawdzona aktualizacja)
   initialCity: string;
   stats: (city: string) => CityStats;
-  tonight: (city: string, interests: string[]) => Item[];
   askLocation: () => Promise<string | null>;   // zwraca najbliższe miasto albo null
-  onDone: (r: { city: string; interests: string[]; saved: string[] }) => void;
+  onDone: (r: { city: string; interests: string[] }) => void;
 };
 
 export function Onboarding(p: Props) {
-  const [step, setStep] = useState<'intro' | 'welcome' | 'interests' | 'tonight' | 'done'>('intro');
+  const [step, setStep] = useState<'intro' | 'welcome' | 'interests'>('intro');
   const [city, setCity] = useState(CITY_ORDER.includes(p.initialCity) ? p.initialCity : 'Dubai');
   const [ints, setInts] = useState<string[]>([]);
-  const [saved, setSaved] = useState<string[]>([]);
   const [minIntro, setMinIntro] = useState(false);
   const fade = useRef(new Animated.Value(1)).current;
 
@@ -66,9 +63,7 @@ export function Onboarding(p: Props) {
     });
   };
   const ended = useRef(false);
-  const finish = (sv: string[]) => { if (ended.current) return; ended.current = true; p.onDone({ city, interests: ints, saved: sv }); };
-
-  const [cards, setCards] = useState<Item[]>([]);
+  const finish = () => { if (ended.current) return; ended.current = true; p.onDone({ city, interests: ints }); };
 
   return (
     <View style={{ flex: 1, backgroundColor: colors.bg }}>
@@ -78,16 +73,8 @@ export function Onboarding(p: Props) {
           <Welcome city={city} setCity={setCity} stats={p.stats} askLocation={p.askLocation} onNext={() => go('interests')} />
         )}
         {step === 'interests' && (
-          <Interests sel={ints} setSel={setInts} onNext={() => {
-            const cs = p.tonight(city, ints).slice(0, 5);
-            setCards(cs);
-            go(cs.length ? 'tonight' : 'done');
-          }} />
+          <Interests sel={ints} setSel={setInts} onNext={finish} />
         )}
-        {step === 'tonight' && (
-          <Tonight city={city} cards={cards} onEnd={(sv) => { setSaved(sv); go('done'); }} />
-        )}
-        {step === 'done' && <Done saved={saved} cards={cards} onEnd={() => finish(saved)} />}
       </Animated.View>
     </View>
   );
@@ -240,7 +227,7 @@ function Interests(p: { sel: string[]; setSel: (s: string[]) => void; onNext: ()
         ))}
       </ScrollView>
       <Pressable onPress={p.onNext} style={[st.btn, { marginBottom: 8 }]}>
-        <Text style={st.btnTxt}>{p.sel.length ? `Show my picks (${p.sel.length})` : 'Show my picks'}</Text>
+        <Text style={st.btnTxt}>{p.sel.length ? `Done (${p.sel.length})` : 'Done'}</Text>
       </Pressable>
     </SafeAreaView>
   );
@@ -263,120 +250,6 @@ function Tile(p: { on: boolean; title: string; desc: string; photo: string; onPr
           </Animated.View>
         </ImageBackground>
       </Animated.View>
-    </Pressable>
-  );
-}
-
-// ——— 4. „Tonight for you”: karty do przesuwania ———
-function Tonight(p: { city: string; cards: Item[]; onEnd: (saved: string[]) => void }) {
-  const [i, setI] = useState(0);
-  const saved = useRef<string[]>([]);
-  const pos = useRef(new Animated.ValueXY()).current;
-  const W = Dimensions.get('window').width;
-  const next = (dir: number) => {
-    const it = p.cards[i];
-    if (dir > 0 && it) saved.current.push(it.key);
-    Animated.timing(pos, { toValue: { x: dir * W * 1.4, y: -30 }, duration: 280, useNativeDriver: true }).start(() => {
-      pos.setValue({ x: 0, y: 0 });
-      if (i + 1 >= p.cards.length) p.onEnd(saved.current); else setI(i + 1);
-    });
-  };
-  const nextRef = useRef(next); nextRef.current = next;
-  const pan = useRef(PanResponder.create({
-    onMoveShouldSetPanResponder: (_, g) => Math.abs(g.dx) > 6,
-    onPanResponderMove: (_, g) => pos.setValue({ x: g.dx, y: g.dy * 0.3 }),
-    onPanResponderRelease: (_, g) => {
-      if (Math.abs(g.dx) > 100 || Math.abs(g.vx) > 0.8) nextRef.current(Math.sign(g.dx));
-      else Animated.spring(pos, { toValue: { x: 0, y: 0 }, friction: 6, useNativeDriver: true }).start();
-    },
-  })).current;
-  const rot = pos.x.interpolate({ inputRange: [-300, 0, 300], outputRange: ['-18deg', '0deg', '18deg'] });
-  const yes = pos.x.interpolate({ inputRange: [0, 100], outputRange: [0, 1], extrapolate: 'clamp' });
-  const no = pos.x.interpolate({ inputRange: [-100, 0], outputRange: [1, 0], extrapolate: 'clamp' });
-  const nextScale = pos.x.interpolate({ inputRange: [-200, 0, 200], outputRange: [1, 0.94, 1], extrapolate: 'clamp' });
-  // po wieczornych wydarzeniach App podaje jutrzejsze – wtedy „Tomorrow for you”
-  const tmrw = !!p.cards[0]?.event && p.cards[0].event.start_date > todayIso();
-  const d = new Date(); if (tmrw) d.setDate(d.getDate() + 1);
-  const day = d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
-  const card = (it: Item, top: boolean) => {
-    const ph = photoFor(it);
-    const when = [fmtTime(it.event?.start_time ?? null) ?? 'Today', it.event?.venue].filter(Boolean).join(' · ');
-    return (
-      <ImageBackground source={(ph ? photoSource(ph, true) : undefined) as any} style={st.card} imageStyle={{ borderRadius: 24 }} resizeMode="cover">
-        <View style={[st.tileShade, { borderRadius: 24 }]} />
-        {top && <Animated.Text style={[st.stamp, { left: 18, color: colors.free, borderColor: colors.free, opacity: yes, transform: [{ rotate: '-12deg' }] }]}>SAVE</Animated.Text>}
-        {top && <Animated.Text style={[st.stamp, { right: 18, color: '#FF8FA3', borderColor: '#FF8FA3', opacity: no, transform: [{ rotate: '12deg' }] }]}>NOPE</Animated.Text>}
-        <View style={{ position: 'absolute', left: 18, right: 18, bottom: 18 }}>
-          {it.free && <Text style={st.free}>FREE</Text>}
-          <Text style={st.cardT} numberOfLines={3}>{it.title}</Text>
-          {!!when && <Text style={st.cardD} numberOfLines={2}>{when}</Text>}
-        </View>
-      </ImageBackground>
-    );
-  };
-  const it = p.cards[i];
-  const after = p.cards[i + 1];
-  return (
-    <SafeAreaView style={{ flex: 1, paddingHorizontal: 20 }} edges={['top', 'bottom']}>
-      <Pop><Text style={[st.muted, { marginTop: 10 }]}>{day} · {p.city}</Text></Pop>
-      <View style={{ flexDirection: 'row', alignItems: 'baseline', justifyContent: 'space-between' }}>
-        <Pop delay={60}><Text style={st.h2}>{tmrw ? 'Tomorrow for you' : 'Tonight for you'}</Text></Pop>
-        <Text style={st.muted}>{Math.min(i + 1, p.cards.length)} / {p.cards.length}</Text>
-      </View>
-      <View style={{ flex: 1, marginVertical: 14 }}>
-        {after && <Animated.View style={[StyleSheet.absoluteFill, { transform: [{ scale: nextScale }] }]}>{card(after, false)}</Animated.View>}
-        {it && (
-          <Animated.View {...pan.panHandlers} key={it.key}
-            style={[StyleSheet.absoluteFill, { transform: [{ translateX: pos.x }, { translateY: pos.y }, { rotate: rot }] }]}>
-            {card(it, true)}
-          </Animated.View>
-        )}
-      </View>
-      <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'center', gap: 20, marginBottom: 10 }}>
-        <Pressable onPress={() => next(-1)} style={st.rb} accessibilityLabel="Skip"><Ionicons name="close" size={26} color={colors.text} /></Pressable>
-        <Pressable onPress={() => next(1)} style={[st.rb, st.rbSave]} accessibilityLabel="Save"><Ionicons name="heart" size={28} color={colors.bg} /></Pressable>
-        <Pressable onPress={() => p.onEnd(saved.current)} style={st.rb} accessibilityLabel="Done"><Ionicons name="arrow-forward" size={24} color={colors.text} /></Pressable>
-      </View>
-    </SafeAreaView>
-  );
-}
-
-// ——— 5. „You're all set” + konfetti ———
-const CONF = ['#8FB4FF', '#7CF0C0', '#FFD27A', '#FF8FA3', '#EAF1FF'];
-function Done(p: { saved: string[]; cards: Item[]; onEnd: () => void }) {
-  const chk = useRef(new Animated.Value(0)).current;
-  const parts = useRef(Array.from({ length: 36 }, (_, k) => ({
-    v: new Animated.Value(0), a: Math.random() * Math.PI * 2, r: 110 + Math.random() * 200, rot: Math.random() * 720, c: CONF[k % 5],
-  }))).current;
-  useEffect(() => {
-    Animated.spring(chk, { toValue: 1, friction: 4, tension: 80, useNativeDriver: true }).start();
-    Animated.parallel(parts.map((q) => Animated.timing(q.v, { toValue: 1, duration: 1300 + Math.random() * 600, delay: 150, easing: Easing.out(Easing.cubic), useNativeDriver: true }))).start();
-    const t = setTimeout(p.onEnd, 2600);
-    return () => clearTimeout(t);
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const n = p.saved.length;
-  const thumbs = p.cards.filter((c) => p.saved.includes(c.key)).slice(0, 4);
-  return (
-    <Pressable style={[st.center, { flex: 1 }]} onPress={p.onEnd}>
-      {parts.map((q, k) => (
-        <Animated.View key={k} style={{ position: 'absolute', top: '42%', left: '50%', width: 8, height: 14, borderRadius: 2, backgroundColor: q.c,
-          opacity: q.v.interpolate({ inputRange: [0, 0.8, 1], outputRange: [1, 1, 0] }),
-          transform: [
-            { translateX: q.v.interpolate({ inputRange: [0, 1], outputRange: [0, Math.cos(q.a) * q.r] }) },
-            { translateY: q.v.interpolate({ inputRange: [0, 1], outputRange: [0, Math.sin(q.a) * q.r + 140] }) },
-            { rotate: q.v.interpolate({ inputRange: [0, 1], outputRange: ['0deg', `${q.rot}deg`] }) },
-          ] }} />
-      ))}
-      <Animated.View style={[st.bigCheck, { transform: [{ scale: chk }] }]}><Ionicons name="checkmark" size={52} color="#06281b" /></Animated.View>
-      <Pop delay={400}><Text style={[st.h2, { textAlign: 'center', marginTop: 20 }]}>You're all set</Text></Pop>
-      <Pop delay={500}>
-        <Text style={[st.muted, { textAlign: 'center', paddingHorizontal: 30 }]}>
-          {n ? `${n} saved. Find them under the heart.` : 'Your feed is tuned. Here is today.'}
-        </Text>
-      </Pop>
-      <Pop delay={600} style={{ flexDirection: 'row', marginTop: 14 }}>
-        {thumbs.map((c) => { const ph = photoFor(c); return ph ? <Image key={c.key} source={photoSource(ph, false) as any} style={st.thumb} /> : null; })}
-      </Pop>
     </Pressable>
   );
 }
@@ -404,13 +277,4 @@ const st = StyleSheet.create({
   tileT: { color: colors.text, fontWeight: '700', fontSize: 14 },
   tileD: { color: '#c8d6ef', fontSize: 11 },
   check: { position: 'absolute', top: 8, right: 8, width: 26, height: 26, borderRadius: 13, borderWidth: 2, borderColor: colors.outline, alignItems: 'center', justifyContent: 'center' },
-  card: { flex: 1, borderRadius: 24, overflow: 'hidden', backgroundColor: colors.surface },
-  cardT: { color: colors.text, fontSize: 24, fontWeight: '800', lineHeight: 28, marginTop: 8 },
-  cardD: { color: '#c8d6ef', fontSize: 14, marginTop: 6 },
-  free: { alignSelf: 'flex-start', backgroundColor: colors.free, color: '#06281b', fontWeight: '800', fontSize: 12, paddingHorizontal: 10, paddingVertical: 3, borderRadius: 999, overflow: 'hidden' },
-  stamp: { position: 'absolute', top: 22, borderWidth: 3, borderRadius: 10, paddingHorizontal: 10, paddingVertical: 4, fontSize: 22, fontWeight: '800' },
-  rb: { width: 60, height: 60, borderRadius: 30, backgroundColor: colors.surface, alignItems: 'center', justifyContent: 'center' },
-  rbSave: { width: 72, height: 72, borderRadius: 36, backgroundColor: colors.primary },
-  bigCheck: { width: 96, height: 96, borderRadius: 48, backgroundColor: colors.free, alignItems: 'center', justifyContent: 'center' },
-  thumb: { width: 54, height: 54, borderRadius: 14, marginHorizontal: -5, borderWidth: 2, borderColor: colors.bg },
 });

@@ -773,40 +773,19 @@ function Main({ fresh }: { fresh: boolean }) {
         places: xs.filter((i) => i.kind === 'place').length,
       };
     };
-    // karty „Tonight for you”: dzisiejsze jednodniowe wydarzenia, które jeszcze się nie zaczęły (najpierw wybrane zainteresowania)
-    const tonightFor = (c: string, ints: string[]) => {
-      const hm = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
-      let ev = rankToday(sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === today && !endedToday(i, now)
-        && (!i.event.start_time || i.event.start_time.slice(0, 5) >= hm || !!i.event.end_date)), 'default'), now);
-      // 1.12.2026: późnym wieczorem (mniej niż 3 karty na dziś) – jutrzejsze wydarzenia
-      const withPh = ev.filter((i) => photoFor(i) !== null).length;
-      if (withPh === 0 || (now.getHours() >= 20 && withPh < 3)) {
-        const t = new Date(now); t.setDate(t.getDate() + 1);
-        const tm = todayIso(t);
-        const next = sortItems(all.filter((i) => i.city === c && i.event && i.event.start_date === tm), 'default');
-        if (next.filter((i) => photoFor(i) !== null).length > withPh) ev = next;
-      }
-      const liked = (i: Item) => (ints.includes(i.catKey) ? 0 : 1);
-      // 1.12.2026 (Bartosz): karta bez zdjęcia i bez godziny wygląda pusto – najpierw jednodniowe z godziną, bez zdjęcia wcale
-      const timed = (i: Item) => (i.event!.start_time && !i.event!.end_date ? 0 : 1);
-      return ev.filter((i) => photoFor(i) !== null).map((it, k) => ({ it, k }))
-        .sort((a, b) => timed(a.it) - timed(b.it) || liked(a.it) - liked(b.it) || a.k - b.k).map((x) => x.it);
-    };
     return (
       <>
         <StatusBar style="light" />
-        <Onboarding ready={fresh && (all.length > 0 || !!error)} initialCity={city} stats={stats} tonight={tonightFor} askLocation={askLocation}
-          onDone={({ city: c, interests: ints, saved }) => {
+        <Onboarding ready={fresh && (all.length > 0 || !!error)} initialCity={city} stats={stats} askLocation={askLocation}
+          onDone={({ city: c, interests: ints }) => {
             changeWhere(c, []);
             setInterests(ints); setStrip(false);
             AsyncStorage.setItem(INTERESTS_KEY, JSON.stringify(ints)).catch(() => undefined);
-            for (const k of saved) if (!favs.includes(k)) toggleFav(k);
             AsyncStorage.setItem(ONBOARD_KEY, '1').catch(() => undefined);
             AsyncStorage.setItem(ONBOARD_ANDROID_KEY, '1').catch(() => undefined);
-            count('interests', `onboard:${c}|${ints.join(',') || 'none'}|${saved.length}`);
+            count('interests', `onboard:${c}|${ints.join(',') || 'none'}|0`);
             setTab('today');
             setOnboard(false);
-            if (saved.length) setTimeout(offerReminders, 2500);
           }} />
       </>
     );
