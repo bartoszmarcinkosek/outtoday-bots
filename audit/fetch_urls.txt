@@ -1,1 +1,5 @@
-bus | https://www.dubaigolf.com/jge/promotions-events/business-lunch-at-bussola
+mub | https://www.mubadalaabudhabiopen.com/
+mubt | https://www.mubadalaabudhabiopen.com/tickets
+esc | https://almayauae.com/offers/island-escape/
+sat | https://almayauae.com/offers/saturday-pool-party/
+th8 | https://th8palmdubai.com/en/hotel/events
