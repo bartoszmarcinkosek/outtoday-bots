@@ -2429,3 +2429,4 @@
 2026-12-29 | event | e145183c-2492-4056-9c18-33e2c0b83a1b | Mont Rouge at Gigi | ig:start_time | brak na karcie, źródło podaje: sunset [post: „January 10 sunset”] | false
 2026-12-29 | event | e145183c-2492-4056-9c18-33e2c0b83a1b | Mont Rouge at Gigi | ig:days_of_week | brak na karcie, źródło podaje: [0] [post: „SUNDAY MONT ROUGE January 10”] | false
 2026-12-29 | event | 604624d0-8dbf-4847-855b-f716a0bcabe1 | masoncollective at Bohemia Presents | ig:days_of_week | brak na karcie, źródło podaje: [6] [post: „Saturday, 10 April, from 7PM”] | false
+2026-12-29 | event | fea721d0-bb36-4c1e-b5d9-634f6d0efd1a | Retro New Year's Eve Gala | sample | brak linku | open
