@@ -511,4 +511,9 @@ export const PHOTO_OFF = new Set<string>([
   'd623c476-fba7-4000-a039-f7feeeefae9b', // Soleil Pool Day Pass with BBQ and DJ – AI 2026-12-29: Sunset nightlife scene doesn't match an 11:00 daytime poolside pass with BBQ (było dj-50)
   'cdae358d-8d6f-4bf3-a01b-8915a8a4250a', // Winter, with Love New Year Celebration – AI 2026-12-29: Shows a seafront beach celebration, but the event is at an inland mall. (było nye-4)
   '28069678-1aab-4c6d-92d8-4daf27292f62', // Secret Ladies Day at Praia – AI 2026-12-29: Ladies-only event, but the photo shows a couple and a man at the pool (było day_pass-60)
+  'fc048c77-235d-4a8d-9287-887de668ed1a', // Hatta Winter Festivals (in Arabic) – AI 2026-12-29: Dune-bashing desert safari picture, not a winter festival with honey and livestock auctions (było daytrips-61)
+  'fe035bc7-3abe-4c67-a76b-c494bf8a8895', // Wellness at Al Qana with Burjeel Medical City – AI 2026-12-29: Art gallery photo for a medical wellness event with health checks (było culture-1)
+  '88f8499f-8434-4ffa-8ed4-f838e5203389', // United vs Al Ain (ADNOC Pro League) – AI 2026-12-29: Clearly night picture for a daytime item; the card lists a 4:55 pm kick-off. (było football-1)
+  '299e3365-1a35-4e41-9566-a993e1527d08', // Introduction to the Darkroom: Black-and-White Film Processing – AI 2026-12-29: A cinema auditorium does not fit a darkroom film-processing workshop. (było cinema_indoor-2)
+  '72675579-ce43-4d29-860c-a437ef4532af', // Topgolf Dubai New Year's Eve Party – AI 2026-12-29: Bright daytime golf course, but the card is a New Year's Eve nightlife party. (było golf-53)
 ]);
