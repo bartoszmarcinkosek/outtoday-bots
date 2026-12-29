@@ -1,13 +1,9 @@
-UB | umbrellabeach.fuj | 2027
-UB2 | umbrellabeach.fuj | ألعاب
-UB3 | umbrellabeach.fuj | firework
-FFAA | fujairahfineartsacademy | شارع
-FLAM | flamingo_resort | crab
-IC | intercontinentalfujairah | new year
-JAZ | jazmiramaralaqah | new year
-RAD | radissonblufujairah | new year
-AJ | visitajman | new year
-AJ2 | visitajman | رأس السنة
-AJM | ajmanmun | رأس السنة
-IAU | iauaq | carnival
-FUJ | fujairah_tourism | مناطحة
+IBN | ibnalbahr.ae | perla
+IBN2 | ibnalbahr.ae | countdown
+WF | dxbwinterfestival | new year
+WF2 | dxbwinterfestival | licensed
+FJV | fivejumeirahvillage | sloth
+FJV2 | fivejumeirahvillage | soul st
+LIWA | liwafest | new year
+AJ | visitajman | firework
+UAQ | uaqmunicipality | رأس السنة
