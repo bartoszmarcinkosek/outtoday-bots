@@ -178,9 +178,15 @@ def main() -> int:
             if r["table"] == "places" and "hours_text" in fix:   # 23.12.2026: razem z tekstem zmienia się pole „otwarte teraz”
                 import hours_sync as _hs
                 fix["hours"] = _hs.parse(fix["hours_text"])       # None = tekst nietypowy, przeliczy go hours.py
+            if r["table"] == "deals" and "is_free" in fix:   # 30.12.2026: oferty nie mają kolumny is_free – jedno takie pole wywracało cały plik poprawek
+                fix.pop("is_free")
+                print(f"FIX|SKIP|deals|{r['id']}|pola nieobsługiwane: is_free (oferty nie mają tej kolumny)")
             if fix and _row:
-                db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
-                print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
+                try:
+                    db.update(r["table"], {"id": r["id"]}, {**fix, "updated_at": now})
+                    print(f"FIX|{r['table']}|{r['id']}|{','.join(fix)}")
+                except RuntimeError as _e:   # 30.12.2026: błąd jednej poprawki (np. nieznana kolumna) nie zatrzymuje pozostałych
+                    print(f"FIX|SKIP|{r['table']}|{r['id']}|błąd bazy: {str(_e)[:160]}")
         # "update_deals": [{"title":..., "venue":..., "set": {...}}] – poprawki z oficjalnej strony.
         for r in data.get("update_deals", []):
             fix = {k: v for k, v in (r.get("set") or {}).items() if k in ("price_text", "details", "official_url", "start_time", "end_time", "days_of_week")}
