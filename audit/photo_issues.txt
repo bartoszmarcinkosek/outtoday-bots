@@ -581,3 +581,5 @@
 2026-12-29 | event | 88f8499f-8434-4ffa-8ed4-f838e5203389 | United vs Al Ain (ADNOC Pro League) | got football-1 | AI: Clearly night picture for a daytime item; the card lists a 4:55 pm kick-off.
 2026-12-29 | event | 299e3365-1a35-4e41-9566-a993e1527d08 | Introduction to the Darkroom: Black-and-White Film Processing | got cinema_indoor-2 | AI: A cinema auditorium does not fit a darkroom film-processing workshop.
 2026-12-29 | event | 72675579-ce43-4d29-860c-a437ef4532af | Topgolf Dubai New Year's Eve Party | got golf-53 | AI: Bright daytime golf course, but the card is a New Year's Eve nightlife party.
+2026-12-29 | event | 117c56cf-f59f-40d5-b8ed-31fd9a8c9865 | (Women Only) The Pretty Little Evening | got dj-2 | AI: Women-only event shows a man as the central figure, which contradicts the ladies-only card.
+2026-12-29 | event | 45c55cd2-1441-44aa-9906-8ffc81a17ac3 | The Big Heart Foundation Race | got artfair-1 | AI: Shows an art gallery, but the card is a running race.

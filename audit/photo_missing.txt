@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-30 01:52 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-30 02:06 Dubaj – nadpisywane po każdym przebiegu
 PA|event|c307c5f7-7845-4ff7-a272-6ae977ec004a|Dubai|food|-|New Year's Day Lunch at Brasserie Boulud|Brasserie Boulud, Sofitel Dubai The Obelisk
 PA|event|a1e7bd64-f262-43fa-979c-1769e7609341|Dubai|sport|-|Autism in Racing Sponsored Race|Meydan Racecourse
 PA|event|27dcd897-87a4-44dd-a015-f6c03e4c5b87|Dubai|sport|-|Autism-Friendly Emirates Super Saturday|Meydan Racecourse
