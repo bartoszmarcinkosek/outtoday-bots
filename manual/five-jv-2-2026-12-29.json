@@ -1,0 +1,33 @@
+{
+ "note": "29.12.2026: FIVE JV cz. 2",
+ "reject_event_ids": [
+  "4d6d8e06-f5dd-4590-ab96-06c9b01222e7"
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "expect": "Cinque",
+   "set": {
+    "venue": "Cinque Trattoria, FIVE Jumeirah Village",
+    "start_time": "20:00",
+    "end_time": "23:30",
+    "price_text": "AED 799 per adult; AED 299 per child",
+    "price_min_aed": 799,
+    "description": "An Italian gala dinner at FIVE Jumeirah Village with live food stations and bottomless drinks. Booking with full prepayment is needed: +971 4 455 9989."
+   }
+  },
+  {
+   "table": "events",
+   "id": "fc42bbb6-e9cf-4457-9c6e-99edc6d3596f",
+   "expect": "Goose Island",
+   "set": {
+    "lat": 25.054305,
+    "lng": 55.206882
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "fc42bbb6-e9cf-4457-9c6e-99edc6d3596f"
+ ]
+}
