@@ -1880,6 +1880,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c26290ff-087c-4c5e-a124-b0373dcb572e', ['breakfast-7']],  // bufet noworoczny IC RAK (7:00–15:30), było: kolacja z lampionami (29.12)
   ['22498a06-1dab-4701-a6f9-59e645674250', ['facepaint-2']],  // Reform Carnival Garden Takeover – karnawał w ogrodzie: stoisko z malowaniem buzi, chorągiewki, plener
   ['6a7edf7e-3eae-4a93-b188-156317e163db', ['brunch-2']],  // New Year's Day Brunch at Bisou – stół brunchowy w restauracji (bez basenu i morza)
   ['210173e9-9c37-445d-a59c-78bca5c3a64b', ['fitness-1']],  // Fitness Warrior Bootcamp, Corniche Family Park – trening grupowy na trawie nad wybrzeżem
