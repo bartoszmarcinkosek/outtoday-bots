@@ -4384,6 +4384,11 @@
 "photo": "golf-50",
 "verdict": "OK"
 },
+"27dcd897-87a4-44dd-a015-f6c03e4c5b87": {
+"date": "2026-12-29",
+"photo": "horse-1",
+"verdict": "OK"
+},
 "27f6c89f-a331-4be8-9070-54dc33b61402": {
 "date": "2026-12-26",
 "photo": "lm_p_seaworld_yas_island-2",
@@ -9452,6 +9457,11 @@
 "5779bd7d-9413-4e71-aa6a-bcd4ff4136a3": {
 "date": "2026-12-29",
 "photo": "lm_global_village-16",
+"verdict": "OK"
+},
+"5781c588-c608-4006-b6c4-d89333bb91f2": {
+"date": "2026-12-29",
+"photo": "market-80",
 "verdict": "OK"
 },
 "578c7084-4b3e-42e1-b77d-5fbb6d3c299c": {
@@ -20937,6 +20947,11 @@
 "c2fc82ad-23f1-4232-931f-7135b9f77e0b": {
 "date": "2026-12-23",
 "photo": "brunch-60",
+"verdict": "OK"
+},
+"c307c5f7-7845-4ff7-a272-6ae977ec004a": {
+"date": "2026-12-29",
+"photo": "lunch-1",
 "verdict": "OK"
 },
 "c308faf4-932f-4352-a7da-dddb434013ad": {

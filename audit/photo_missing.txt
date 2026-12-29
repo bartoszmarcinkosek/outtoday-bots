@@ -1,7 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-30 03:38 Dubaj – nadpisywane po każdym przebiegu
-PA|event|c307c5f7-7845-4ff7-a272-6ae977ec004a|Dubai|food|-|New Year's Day Lunch at Brasserie Boulud|Brasserie Boulud, Sofitel Dubai The Obelisk
-PA|event|a1e7bd64-f262-43fa-979c-1769e7609341|Dubai|sport|-|Autism in Racing Sponsored Race|Meydan Racecourse
-PA|event|117c56cf-f59f-40d5-b8ed-31fd9a8c9865|Dubai|nightlife|-|(Women Only) The Pretty Little Evening|Dubai – meeting point shared by the organiser
-PA|event|45c55cd2-1441-44aa-9906-8ffc81a17ac3|Sharjah|sport|-|The Big Heart Foundation Race|University City, Sharjah
-PA|event|5781c588-c608-4006-b6c4-d89333bb91f2|Dubai|market|-|The MINT Mix|The Plaza, The Sustainable City
-PA|event|27dcd897-87a4-44dd-a015-f6c03e4c5b87|Dubai|sport|-|Autism-Friendly Emirates Super Saturday|Meydan Racecourse
+# Karty bez zdjęcia (ikonka), stan 2026-12-30 03:42 Dubaj – nadpisywane po każdym przebiegu
