@@ -1,0 +1,14 @@
+{
+ "note": "Tester B 30.12.2026: 140 kart (18 wydarzeń na styczeń–grudzień 2027, 122 miejsca najdawniej oglądane). Evanescence (Etihad Live, 9.12.2027) – data potwierdzona w poście Yasalam; dopisane, że tylko dla posiadaczy biletów na Grand Prix. Zdjęcia: pokaz piękności koni arabskich miał przejażdżkę po wydmach, minigolf z czarnym światłem – automaty do gier, rodzinna komedia muzyczna – publiczność z piwem (PHOTO_PICK ×3). Reszta miejsc bez uwag.",
+ "update_event_ids": [
+  {"id": "c8bea190-842a-409c-bf9e-b3da266f4a50", "set": {"price_text": "For Abu Dhabi Grand Prix ticket holders only"}}
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

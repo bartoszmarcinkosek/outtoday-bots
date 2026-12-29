@@ -1914,6 +1914,9 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['7fde142f-2d72-45ec-8ae9-3c4119b46b0b', ['dj-2']],  // Skyline Thursdays (The Penthouse, FIVE Palm) – klub z DJ-em, nie zespół w pubie z cegły (tester A 30.12)
   ['1c6b74eb-e5ac-4154-8479-396bc4dde1a2', ['arabic-1']],  // Hani El Omary, Layal Abboud & Hala Kassir – arabski koncert w hotelu, nie fajerwerki nad nabrzeżem (tester A 30.12)
   ['a4710c98-e951-4350-b0a9-aecd46ad2b35', ['lm_khorfakkan_amph-30']],  // Hussain Al Jassmi & Adam – koncert w amfiteatrze Khor Fakkan: zdjęcie tego miejsca (tester A 30.12)
+  ['d7429683-e826-4746-8b3f-4b936fca0d55', ['horse_stable-1']],  // Ajman Arabian Horse Beauty Championship – pokaz koni arabskich, nie przejażdżka po wydmach (tester B 30.12)
+  ['09c8188c-807c-435d-b7ac-a34261df1f3e', ['crazy_golf-40']],  // 3D Blacklight Minigolf Dubai – minigolf, nie automaty do gier (tester B 30.12)
+  ['7efdacb3-4253-4cb2-b995-e897cc27daa7', ['theatre-1']],  // Afrobysara – Family of the Year: rodzinna komedia muzyczna w teatrze, nie klub z piwem (tester B 30.12)
   ['a2d25277-cd45-4086-ba11-371ba706616c', ['lunch-5']],  // New Year's Day Lunch at Shang Palace – chiński lunch (dim sum, herbata), w dzień
   ['dcb3e870-ba37-4328-81b2-11975f99b2d0', ['hike_rocks-40']],  // Yibir Caves Hike (loop) – grupa na skalistym szlaku w górach
   ['90201da4-9e99-4ab5-a08b-eb0c2af02df0', ['football-1']],  // Sharjah Week of the Stars 2027 – mecz piłkarski na stadionie
