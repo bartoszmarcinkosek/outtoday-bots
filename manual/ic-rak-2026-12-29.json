@@ -1,0 +1,33 @@
+{
+ "note": "29.12.2026: InterContinental RAK – broszura hotelu",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "5d5e9f44-8469-46e5-9641-be937fa5cc42",
+   "expect": "Royal Soir",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "02:00",
+    "price_text": "AED 1,950 per adult with drinks; AED 550 per child aged 6–11",
+    "price_min_aed": 1950,
+    "description": "A New Year's Eve gala dinner at InterContinental Ras Al Khaimah with a five-piece live band, then a DJ and the midnight countdown. The dress code is elegant. Booking: +971 50 572 1204."
+   }
+  }
+ ],
+ "events": [
+  {
+   "title": "New Year's Day Buffet at Saffar Kitchen Collective",
+   "description": "A relaxed international buffet on New Year's Day at InterContinental Ras Al Khaimah: breakfast from 7 to 11 AM and lunch from 11 AM to 3:30 PM. Booking: +971 50 572 1204.",
+   "category": "food",
+   "start_date": "2027-01-01",
+   "start_time": "07:00",
+   "end_time": "15:30",
+   "venue": "Saffar Kitchen Collective, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "city": "Ras Al Khaimah",
+   "price_text": "Breakfast AED 125, lunch AED 135; children 6–11 half price",
+   "kid_friendly": true,
+   "official_url": "https://www.ihg.com/intercontinental/hotels/us/en/ras-al-khaimah/rktha/hoteldetail",
+   "source_name": "InterContinental Ras Al Khaimah Mina Al Arab"
+  }
+ ]
+}
