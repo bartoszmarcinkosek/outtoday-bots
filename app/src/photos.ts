@@ -1892,7 +1892,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['d623c476-fba7-4000-a039-f7feeeefae9b', ['dj-40']],  // 29.12: Soleil Pool + DJ od 11:00, było: zachód na plaży
   ['a19b67b0-f8f8-49ed-b6c8-645a65842997', ['dance_ladies-60']],  // 29.12: Latin Jazz, było: biuro
   ['28069678-1aab-4c6d-92d8-4daf27292f62', ['day_pass-60']],  // 29.12: Ladies Day przy basenie, Praia
-  ['0b5f04bb-0681-4243-b754-09a59d72091c', ['lm_p_emirates_park_zoo-2']],  // 29.12: Emirates Park Zoo, było: piknik nad morzem
+  ['0b5f04bb-0681-4243-b754-09a59d72091c', ['petting-80']],  // 29.12: Emirates Park Zoo, było: piknik nad morzem
   ['e49b3881-31ba-4c05-8280-986372fa970f', ['lm_ain_dubai-31']],  // 29.12: parada na Bluewaters, było: piknik nad morzem
   ['b693a9ba-394c-4923-86b5-c9b920f9e64a', ['nye-3']],  // 29.12: Al Noor Island – fajerwerki nad wodą, było: pustynia
   ['6f8514a0-b114-43e3-97f8-364e4b46211f', ['sushi-80']],  // Stargaze Evening Brunch – sushi i koktajle wieczorem nad mariną (jak na ulotce hotelu)
