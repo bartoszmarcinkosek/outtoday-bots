@@ -3,7 +3,7 @@ import glob, json, os, sys, time, requests
 sys.path.insert(0, os.path.dirname(__file__))
 import run as R
 db = R.DB(os.environ["SUPABASE_URL"].strip(), os.environ["SUPABASE_SECRET_KEY"].strip())
-d = json.load(open(sorted(glob.glob("manual/male-emiraty*.json"))[0], encoding="utf-8"))
+d = json.load(open(os.environ.get("NM_FILE") or open("audit/nm_file.txt").read().strip(), encoding="utf-8"))
 for t, n, k in (("events", "title", "events"), ("places", "name", "places")):
     for e in d.get(k, []):
         for r in db.get(t, {"select": f"id,{n},status,lat,lng,city", n: f"eq.{e[n]}"}):
