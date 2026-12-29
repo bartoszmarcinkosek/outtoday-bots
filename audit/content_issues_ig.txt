@@ -384,5 +384,5 @@
 2026-12-27 | event | 1dac0951-d275-4153-a7c2-9811134318de | New Year's Eve at M Studio – A Creek-Side Countdown | src:time | post @atelier_m_dubai podaje godzinę 19:00, karta 20:00 [https://www.instagram.com/reel/DhX1fa0yBTS/] | false
 2026-12-27 | event | fbbc8822-2ac4-4c9a-a585-48b88319b148 | Ajman FC vs Al Wasl FC | src:date | post @ajmanclub podaje datę 2026-12-29 19:45, karta 2026-12-23 [https://www.instagram.com/p/DhXrHSsADp3/] | false
 2026-12-27 | event | 8a70f06a-1f6c-4363-8db9-3853a2a87890 | Home Alone | src:time | post @cinemaakil podaje godzinę 20:15, karta 18:00 [https://www.instagram.com/p/Dhan84MCHf3/] | false
-2026-12-29 | event | c8507c70-8a7d-4ae4-b90c-e150e13532d2 | Secret Ladies Day – Christmas Special at Praia | src:date | post @secretpartiesdxb podaje datę 2026-12-30 13:00, karta 2026-12-24 [https://www.instagram.com/p/DhfWI01GT2U/] | open
-2026-12-29 | event | 16a72710-5d54-4a67-9515-baf3355ce360 | Sharjah FC vs Al Ain FC | src:date | post @megamallsharjah podaje datę 2026-12-29 16:55, karta 2026-12-24 [https://www.instagram.com/p/DhfTM-Cjb6c/] | open
+2026-12-29 | event | c8507c70-8a7d-4ae4-b90c-e150e13532d2 | Secret Ladies Day – Christmas Special at Praia | src:date | post @secretpartiesdxb podaje datę 2026-12-30 13:00, karta 2026-12-24 [https://www.instagram.com/p/DhfWI01GT2U/] | false
+2026-12-29 | event | 16a72710-5d54-4a67-9515-baf3355ce360 | Sharjah FC vs Al Ain FC | src:date | post @megamallsharjah podaje datę 2026-12-29 16:55, karta 2026-12-24 [https://www.instagram.com/p/DhfTM-Cjb6c/] | false

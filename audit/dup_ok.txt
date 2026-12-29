@@ -37,3 +37,5 @@ dcd2db5b eae703e6 # 27.12: Kidz Factory – Galleria i Dalma Mall to dwa oddzia�
 aa4b050c bb31fc36 # 27.12: Burj Khalifa At the Top i At the Top SKY – dwa bilety
 6e664b75 931f1001 # 27.12: sylwester w Marcella i w Hunter & Barrel – dwie restauracje z jednego posta
 00a2b4e3 09bf2a89 # 28.12: Peaksy 29.12 – płatne popołudnie z lunchem i Mikołajem (AED 350) oraz darmowy program w cenie biletu, dwa posty
+14170977 bb4b1a41 # 30.12: sylwester Bisou Bisou (Tête-à-Tête) i Ronin – dwie restauracje FIVE LUXE
+c629a50b e747f1d1 # 30.12: 421 Arts Campus – dwie różne wystawy (Juma Alhaj / Archipelago of Whispers)

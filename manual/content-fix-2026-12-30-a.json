@@ -1,0 +1,310 @@
+{
+ "fix_ids": [
+  {
+   "table": "deals",
+   "id": "4303154b-b92d-4ace-867b-7ba74e1df98e",
+   "set": {
+    "price_text": "Free entry",
+    "is_free": true
+   }
+  },
+  {
+   "table": "deals",
+   "id": "8410e9ca-0bbc-4555-a5b4-f3619c87a82b",
+   "set": {
+    "end_time": "20:00"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "531a40e4-52e8-4c90-a22e-1fba718f2e22",
+   "set": {
+    "start_time": "15:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "527b06db-8493-4efd-963d-017338cf345b",
+   "set": {
+    "start_time": "20:00",
+    "end_time": "00:00",
+    "price_text": "Soft package AED 449 · Premium indoor AED 649 · Premium terrace AED 899"
+   }
+  },
+  {
+   "table": "events",
+   "id": "16954434-c3ff-4186-abb6-76c08c590bcb",
+   "set": {
+    "category": "culture",
+    "end_date": "2027-02-01"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c15ed72f-9945-405a-9384-76c9a8299bc5",
+   "set": {
+    "is_free": true,
+    "price_text": "Free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "32068087-5dff-4f4e-ba90-68fa93855261",
+   "set": {
+    "description": "A social gathering hosted by Reel Palestine, the team behind the annual Palestinian film festival, at Cinema Akil."
+   }
+  },
+  {
+   "table": "places",
+   "id": "50e770ca-5193-4162-807d-687cd7bafd93",
+   "set": {
+    "description": "An evening boat trip to the mangrove islands of Umm Al Quwain, where a guide helps you look for blue crabs in shallow water with lights and spears. Dinner is part of the usual package.",
+    "price_text": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "210173e9-9c37-445d-a59c-78bca5c3a64b",
+   "expect": "Fitness Warrior",
+   "set": {
+    "title": "Fitness Warrior Bootcamp Trial Session with Lions Sports",
+    "end_time": "20:15",
+    "description": "A group fitness session inspired by military and warrior training, led by Lions Sports at Corniche Family Park. Open to men and women of all fitness levels; the first session is a trial."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6466d4b4-dc57-4997-aaa8-46d5a0e8fb4c",
+   "set": {
+    "description": "Fideles headline New Year's Eve at WHITE Abu Dhabi, with a large-scale production and a countdown to 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "24611a1f-5080-4971-a6cd-a3791b724243",
+   "set": {
+    "description": "Simonetta Di Pippo, former director of the UN Office for Outer Space Affairs, explains how satellites and space technology help tackle climate change, natural disasters and food and water security. Open to the public; registration is needed for campus access."
+   }
+  },
+  {
+   "table": "events",
+   "id": "e9854a01-5716-4062-b9be-47698de4d3d8",
+   "expect": "Burj2Burj",
+   "set": {
+    "venue": "Coca-Cola Arena to Sunset Beach"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1e211a45-8393-485e-a542-564985b08d27",
+   "set": {
+    "description": "One last toast to the festive season at McGettigan's Souk Madinat, held with Dubai Irish Mums: two hours of unlimited spritz and pass-around bites by the Madinat waterways."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4712d82d-6849-4b2a-a960-75a8c3b1e971",
+   "set": {
+    "price_text": "Indoor AED 1,500 · Outdoor AED 1,800 · Children 6–12 AED 800",
+    "kid_friendly": true,
+    "description": "A New Year's Eve evening with an international buffet, live food stations and seasonal desserts, plus midnight fireworks over the city skyline. Indoor and outdoor seating come with house beverages, and there is a children's package for ages 6–12."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b6cc2108-6c5c-4a56-bba9-3b04dbb3682f",
+   "set": {
+    "price_text": "Indoor at Jade AED 950 · First-floor outdoor AED 1,500 · Rooftop terrace AED 2,500 · Children 5–12 AED 800",
+    "kid_friendly": true,
+    "description": "Maiden Shanghai's Naughty Noodles night in a New Year's Eve edition at FIVE Palm Jumeirah, with indoor, outdoor and rooftop terrace seating. Outdoor and rooftop tables include access to the Jade afterparty, and there is a children's package."
+   }
+  },
+  {
+   "table": "events",
+   "id": "41b06514-30b5-4747-a3cf-899c42d3bca9",
+   "expect": "Shooq",
+   "set": {
+    "venue": "Hunna Art, WH 49A, Alserkal Avenue, Al Quoz"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3c9f71a3-536f-4235-be8c-309046030bd6",
+   "expect": "Triathlon",
+   "set": {
+    "venue": "Ras Al Khaimah",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "3e9a0115-9835-400f-b971-b043c11c5fef",
+   "set": {
+    "description": "A kids' New Year party with play area access, a treasure hunt, spoon race, dance performance, costume show and confetti shower. Guests get four hours of celebrations and a goodie bag."
+   }
+  },
+  {
+   "table": "places",
+   "id": "24b91ad6-73e4-43af-bc71-1a010081312c",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "31d2799a-ca98-496e-8c08-1fbd77046340",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "Classic AED 2,700 · Premium AED 4,000 · Children 5–11 half price, under 5 free"
+   }
+  },
+  {
+   "table": "events",
+   "id": "40dbcab0-d807-47a1-9316-07d0265fa8be",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "90610ecf-6323-4759-a374-674d70ea5a32",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "places",
+   "id": "5f8a93a2-e318-4584-ae55-83abaf6526e9",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "4b7b1083-c107-40ee-bf61-a05d87842112",
+   "expect": "Mubadala",
+   "set": {
+    "official_url": "https://www.mubadalaabudhabiopen.com/"
+   }
+  },
+  {
+   "table": "events",
+   "id": "604624d0-8dbf-4847-855b-f716a0bcabe1",
+   "expect": "masoncollective",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c19bf7eb-336b-4ee0-a958-3218bf362395",
+   "expect": "Diljit",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "72675579-ce43-4d29-860c-a437ef4532af",
+   "expect": "Topgolf Dubai New Year",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7e87c557-9526-4b78-810f-126de931deb2",
+   "expect": "Impressionists",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "32e3f382-f3ab-4823-aa57-24b1475eef07",
+   "expect": "Dylan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a183ac3c-1de8-4bc0-9bbf-790bf0996493",
+   "expect": "Dylan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6aa0a36c-5972-46dc-95d2-964a2a431d6c",
+   "expect": "Dylan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d3a3f933-c0b7-45b1-a536-fe32dd0d6d18",
+   "expect": "Dylan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e30a85bc-6bff-44fb-8442-4badc561a5bf",
+   "expect": "Dylan",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45e560ca-b53e-4885-aa5a-e12e1034d732",
+   "set": {
+    "days_of_week": [
+     0
+    ]
+   }
+  },
+  {
+   "table": "events",
+   "id": "d1fcd50c-4c19-4f89-a205-5cebc2262ae4",
+   "set": {
+    "start_time": "20:00"
+   }
+  }
+ ],
+ "hide_deal_ids": [
+  "2353a38d-fa08-4720-9c8c-0955c394276a",
+  "ccc59222-ea52-4565-afeb-8a6e73392ef4"
+ ],
+ "verified_event_ids": [
+  {
+   "id": "527b06db-8493-4efd-963d-017338cf345b",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "24611a1f-5080-4971-a6cd-a3791b724243",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "1e211a45-8393-485e-a542-564985b08d27",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "31d2799a-ca98-496e-8c08-1fbd77046340",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "41b06514-30b5-4747-a3cf-899c42d3bca9",
+   "date": "2026-12-30"
+  },
+  {
+   "id": "4b7b1083-c107-40ee-bf61-a05d87842112",
+   "date": "2026-12-30"
+  }
+ ]
+}
