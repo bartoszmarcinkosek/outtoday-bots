@@ -1,0 +1,55 @@
+{
+ "note": "29.12.2026: FIVE Jumeirah Village – dane z maila hotelu",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "5561c3e9-90bc-4d2a-814b-43056df1e829",
+   "expect": "Charlie Sloth",
+   "set": {
+    "price_text": "AED 250 standing entry · gala package AED 999 with food and drinks",
+    "price_min_aed": 250,
+    "description": "Hip hop artist Charlie Sloth, known as the voice behind Fire in the Booth, performs live on New Year's Eve at Soul St. The AED 250 ticket is standing only, with no table or seat. The gala package runs from 8 PM to 11 PM with live food stations, unlimited drinks and a live DJ."
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e8bf163-292d-4a91-b297-b691db830dfb",
+   "expect": "ToyRoom",
+   "set": {
+    "venue": "The Mansion, FIVE Jumeirah Village",
+    "end_time": "04:00",
+    "price_text": "AED 300 with 3 drinks (standing) · tables from AED 2,500 for up to 4",
+    "price_min_aed": 300,
+    "description": "A New Year's Eve club night with ToyRoom at The Mansion in FIVE Jumeirah Village, from 9 PM to 4 AM. Entry is standing only, and tables can be booked separately."
+   }
+  }
+ ],
+ "events": [
+  {
+   "title": "New Year's Eve Italian Gala Dinner at Cinque Trattoria",
+   "description": "An Italian gala dinner at FIVE Jumeirah Village with live food stations and bottomless drinks. Booking with full prepayment is needed: +971 4 455 9989.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "end_time": "23:30",
+   "venue": "Cinque Trattoria, FIVE Jumeirah Village",
+   "city": "Dubai",
+   "price_text": "AED 799 per adult; AED 299 per child",
+   "official_url": "https://jumeirahvillage.fivehotelsandresorts.com/",
+   "source_name": "FIVE Jumeirah Village"
+  },
+  {
+   "title": "New Year's Eve Celebration at Goose Island Tap House",
+   "description": "New Year's Eve at Goose Island in FIVE Jumeirah Village with bottomless drinks, a starter and dessert buffet and one main course from the menu. Booking with full prepayment is needed: +971 4 455 9989.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "end_time": "01:00",
+   "venue": "Goose Island Tap House, FIVE Jumeirah Village",
+   "city": "Dubai",
+   "price_text": "AED 599 per adult",
+   "official_url": "https://jumeirahvillage.fivehotelsandresorts.com/",
+   "source_name": "FIVE Jumeirah Village"
+  }
+ ]
+}
