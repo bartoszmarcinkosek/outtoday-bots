@@ -1,0 +1,20 @@
+{
+ "note": "Tester A 30.12.2026: 140 kart (17 miejsc bez odznaki, 54 nowe, reszta wydarzenia najbliższego tygodnia – głównie sylwester). Odrzucone: Kaelyn's Quiz Night (post nie podaje miejsca – karta nie mówi, gdzie), Fun Day Tuesday (jednorazowa promocja Fun City „this Tuesday” 29.12, już minęła, a karta jako cotygodniowa), Rosé All Day ×2 (dopłata do day passu Soleil, nie osobne wyjście – karta day passu zostaje). Poprawione tytuły: Tremendous Thursday 35aed Badminton…@Springdales, Kids NYE Countdown … - 2027, Ajman NYE 2027. Miejsce: Flipped Popup (Sahara Centre, bez „Flipped Park RAK”), badminton (Springdales Indian School, Al Quoz 4). Cena: Dog Adoption – wstęp wolny, 1 900 AED to opłata za adopcję. Odznaki: Verified – Children's City (dm.gov.ae), Masaar Skate Park (arada.com); Checked by OutToday – Wadi Al Hayl Dam, Rashideya Ladies Park (OSM ≤0,1 km).",
+ "update_event_ids": [
+  {"id": "287baa44-a011-44b6-ab6a-e235bb87404c", "set": {"title": "Thursday Badminton at Springdales School", "venue": "Springdales Indian School, Al Quoz 4"}},
+  {"id": "2685ad29-7e91-43fb-b7fb-f8fb16c39bc6", "set": {"title": "Kids' New Year's Eve Countdown at Expo City Dubai"}},
+  {"id": "792ad6c7-5c30-482d-95cf-bf6632792b91", "set": {"title": "Ajman New Year's Eve Fireworks and Drone Shows"}},
+  {"id": "3e9a0115-9835-400f-b971-b043c11c5fef", "set": {"title": "Flipped Popup New Year Party", "venue": "Flipped Popup, Sahara Centre"}},
+  {"id": "b209a4d2-2f2f-4fef-bbd5-cb5129418c8e", "set": {"price_text": "Free entry; adoption fee AED 1,900 if you adopt", "is_free": true}}
+ ],
+ "reject_event_ids": ["5877a4cd-7981-4f88-bba1-d561ba20f29b", "ab19d7de-ce09-41e6-8580-a61b7f7f90ff"],
+ "update_deal_ids": [],
+ "reject_deal_ids": ["51d93228-94bd-477e-a617-97c2293ac00d", "1e4314fe-793c-45bf-95fa-244189af3bfc"],
+ "update_place_ids": [
+  {"id": "f06c5bac-7f05-4886-9789-c6c9af6c83ed", "set": {"area": "Masaar, Tilal (Sharjah)", "official_url": "https://www.arada.com/en/latest-news/arada-opens-zad-food-truck-park-at-sharjahs-forest-community-masaar-alongside-weekend-and-new-years-festivities/"}}
+ ],
+ "reject_places": [],
+ "verified_place_ids": ["f7f75857-1095-4133-8787-02828f39e290", "f06c5bac-7f05-4886-9789-c6c9af6c83ed"],
+ "checked_place_ids": [{"id": "a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2", "date": "2026-12-30"}, {"id": "2713ecf4-01bc-4fd4-b95b-42ee93156d48", "date": "2026-12-30"}],
+ "fix_ids": []
+}

@@ -1907,6 +1907,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['07a2b408-68c5-4343-9411-f0698c0a726d', ['trail_mountain-1']],  // Rock Skills Introduction, Al Tawyeen – j.w.
   ['44ecfe50-3e5a-4f04-8124-38985fcdb136', ['taekwondo-1']],  // Arab Cup Taekwondo Championships 2027 – zamiast stadionu piłkarskiego (tester A 29.12)
   ['2f621caf-4f5b-46e6-9ad7-3c19e2a27b6a', ['concert-51']],  // Kasta Live at TODA – koncert zespołu, nie tunel LED (tester A 29.12)
+  ['b4941023-b504-4d6e-8a8e-29080760b829', ['happy_hour-40']],  // BDP Sunsets (Bar du Port, Yas Marina) – drinki o zachodzie, nie stek w steakhouse (tester A 30.12)
+  ['1e211a45-8393-485e-a542-564985b08d27', ['happy_hour-80']],  // Little Christmas (McGettigan's Souk Madinat) – spritz i przekąski, nie zespół w pubie (tester A 30.12)
+  ['cacd2e96-0506-4e8e-8361-1cd07c2b4303', ['books-61']],  // Sharjah Literature Festival 2027 – spotkania autorskie, nie dwaj mężczyźni w galerii obrazów (tester A 30.12)
+  ['a749d99e-f462-4190-bab8-4be690dbe524', ['dj-41']],  // Thursday DJ Night at West Bay Lounge – DJ, nie otwarta kuchnia z ogniem (tester A 30.12)
+  ['7fde142f-2d72-45ec-8ae9-3c4119b46b0b', ['dj-2']],  // Skyline Thursdays (The Penthouse, FIVE Palm) – klub z DJ-em, nie zespół w pubie z cegły (tester A 30.12)
+  ['1c6b74eb-e5ac-4154-8479-396bc4dde1a2', ['arabic-1']],  // Hani El Omary, Layal Abboud & Hala Kassir – arabski koncert w hotelu, nie fajerwerki nad nabrzeżem (tester A 30.12)
+  ['a4710c98-e951-4350-b0a9-aecd46ad2b35', ['lm_khorfakkan_amph-30']],  // Hussain Al Jassmi & Adam – koncert w amfiteatrze Khor Fakkan: zdjęcie tego miejsca (tester A 30.12)
   ['a2d25277-cd45-4086-ba11-371ba706616c', ['lunch-5']],  // New Year's Day Lunch at Shang Palace – chiński lunch (dim sum, herbata), w dzień
   ['dcb3e870-ba37-4328-81b2-11975f99b2d0', ['hike_rocks-40']],  // Yibir Caves Hike (loop) – grupa na skalistym szlaku w górach
   ['90201da4-9e99-4ab5-a08b-eb0c2af02df0', ['football-1']],  // Sharjah Week of the Stars 2027 – mecz piłkarski na stadionie
