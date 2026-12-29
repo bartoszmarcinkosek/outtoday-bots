@@ -4379,6 +4379,11 @@
 "photo": "ladies_night-1",
 "verdict": "OK"
 },
+"28069678-1aab-4c6d-92d8-4daf27292f62": {
+"date": "2026-12-29",
+"photo": "day_pass-60",
+"verdict": "BAD"
+},
 "2808b5b1-5b6d-4319-aba7-06d6848336ed": {
 "date": "2026-12-26",
 "photo": "dinner-83",
@@ -5332,6 +5337,11 @@
 "30c5ef1f-4b4c-4511-9d12-8a544ec62795": {
 "date": "2026-12-26",
 "photo": "afternoon_tea-50",
+"verdict": "OK"
+},
+"30c945f5-d213-4858-b5c4-4dc0a14d25f3": {
+"date": "2026-12-29",
+"photo": "roast-1",
 "verdict": "OK"
 },
 "30d1f7bb-1e7b-413a-8999-f1fa029ee768": {
@@ -6876,7 +6886,7 @@
 },
 "3e9a0115-9835-400f-b971-b043c11c5fef": {
 "date": "2026-12-29",
-"photo": "family-1",
+"photo": "kids_indoor-1",
 "verdict": "OK"
 },
 "3e9f7cfd-6ae5-4cf8-9521-f0c01946bdb5": {
@@ -18241,7 +18251,7 @@
 },
 "ab19d7de-ce09-41e6-8580-a61b7f7f90ff": {
 "date": "2026-12-29",
-"photo": "food-2",
+"photo": "day_pass-40",
 "verdict": "OK"
 },
 "ab21c00a-a494-4f8a-8eb4-2c40687dd33f": {

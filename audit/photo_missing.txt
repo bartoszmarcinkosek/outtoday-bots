@@ -1,3 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-29 15:05 Dubaj – nadpisywane po każdym przebiegu
-PA|event|28069678-1aab-4c6d-92d8-4daf27292f62|Dubai|nightlife|-|Secret Ladies Day at Praia|Praia, Five Palm Jumeirah
-PA|event|30c945f5-d213-4858-b5c4-4dc0a14d25f3|Dubai|food|-|New Year's Day at The Nine Gastropub|The Nine, Sofitel Dubai The Obelisk
+# Karty bez zdjęcia (ikonka), stan 2026-12-29 16:29 Dubaj – nadpisywane po każdym przebiegu
