@@ -87,7 +87,12 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             # „…performs at Coca-Cola Arena on the date listed on the arena's upcoming events page.”
             r"|\breservations? (are|is) (made|required|taken|accepted|essential)( (through|via|by|on|over) [^.!?]{0,60})?(?=\s*[.!?])"
             r"|\btables? must be (reserved|booked)\b|\bbooking (a spot|a table|a seat|ahead) is required\b"
-            r"|\bon the date listed on\b")
+            r"|\bon the date listed on\b"
+            # 30.12.2026 03:07 (część I): notatki, które przeszły (6 kart): „The post only announces the date for now.”, „Tickets are sold
+            # through Platinum List.”, „Book with the resort: +971…” / „Book with the hotel and ask about the time and price.”
+            r"|\bthe (post|page|caption|listing) (only|just|simply) announces\b"
+            r"|\btickets (are|can be) (sold|bought|booked) (through|via) [^.!?]{0,60}(?=\s*[.!?])"
+            r"|\bbook with the (hotel|resort|venue|restaurant|club|organi[sz]er)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -107,7 +112,9 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|w
 # 22.12.2026 03:07 (część I): dopisek o cenie albo zapisach na końcu zdania – „…at Mleiha in Sharjah, priced from 850 AED.”,
 # „…for 2026-2027, priced at 300 AED.”, „…returns on Saturday 18 December 2027, with registrations now open.”, „…at Yas Links in
 # Abu Dhabi, with registration of interest open for the 2027 edition.” – wypada sam dopisek, zdanie zostaje.
-PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:guests are advised to book\b|(?:with )?tickets (?:are )?(?:booked|sold) (?:through|via) (?:the )?[\w'’ -]{2,40}?(?=\s*[.!?])|described as (?:a|an|the)\b|priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
+# 30.12.2026 03:07 (część I): dopiski „…, with more details to follow”, „…, and can book spots by direct message”, „…, and booking is
+# done via WhatsApp or phone”, „…, pitched as a get-together with friends” (Reel Palestine, Flipped Popup, Wadi Wurayah, Little Christmas).
+PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:guests are advised to book\b|with more details to (?:follow|come)\b|pitched as (?:a|an|the)\b|(?:can|may) book (?:spots?|tables?|seats?|places?|tickets?)?\s*(?:by|via|through|over)\b|booking is (?:done|made|taken) (?:via|by|through|over)\b|(?:with )?tickets (?:are )?(?:booked|sold) (?:through|via) (?:the )?[\w'’ -]{2,40}?(?=\s*[.!?])|described as (?:a|an|the)\b|priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
 DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
 
 
@@ -256,7 +263,8 @@ NOT_OUTING = re.compile(r"\b(take ?away|takeout|hampers?|yule log|b[ûu]che de n
 
 # 18.12.2026 (kontrola 11:07): kalendarz wyścigów konnych dał 6 kart „… Sponsored by Emaar (Race 7)” – każda gonitwa jednego wieczoru
 # jako osobne wydarzenie (wcześniej 9.12 „Trial 1 - Thoroughbred (Maiden)”). Wyjściem jest cały dzień wyścigowy, nie jedna gonitwa.
-RACE_PART = re.compile(r"\(\s*race\s*\d{1,2}\s*\)\s*$|^\s*race\s*\d{1,2}\s*[-–:]|^\s*trial\s*\d{1,2}\s*[-–:]\s*(thoroughbred|purebred)", re.I)
+# 30.12.2026 03:07 (część I): „Autism in Racing Sponsored Race” (post Meydan, 1.01) – jedna sponsorowana gonitwa; tytuł KOŃCZĄCY się na „Sponsored Race”.
+RACE_PART = re.compile(r"\(\s*race\s*\d{1,2}\s*\)\s*$|^\s*race\s*\d{1,2}\s*[-–:]|^\s*trial\s*\d{1,2}\s*[-–:]\s*(thoroughbred|purebred)|\bsponsored race\s*$", re.I)
 
 
 def race_part(title):

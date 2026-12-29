@@ -379,6 +379,18 @@ def _near_word(t1, t2, v):
     return False
 
 
+def _joined_word(t1, t2, v):
+    """30.12.2026 03:07 (część I): ta sama nazwa raz pisana łącznie, raz osobno – „masoncollective at Bohemia Presents” (Instagram) i
+    „Bohemia Presents Mason Collective” (strona klubu), 10.04, ta sama godzina. Nietypowe słowo jednego tytułu (8+ liter) równe
+    sklejce dwóch sąsiednich słów drugiego."""
+    for a, b in ((t1, t2), (t2, t1)):
+        ws = re.findall(r"[a-z]+", (b or "").lower())
+        pairs = {ws[i] + ws[i + 1] for i in range(len(ws) - 1)}
+        if any(len(w) >= 8 and w in pairs for w in _twords(a, v)):
+            return True
+    return False
+
+
 def _occasion(t):
     """Okazja z tytułu: sylwester / Nowy Rok / Wigilia / Boże Narodzenie (ogólne „festive” to nie okazja – w jednym miejscu bywa ich kilka)."""
     t = (t or "").lower().replace("’", "'")
@@ -471,7 +483,8 @@ for e in {x["id"]: x for x in events}.values():
                    # 26.12.2026 03:07 (część I): ta sama nazwa w innej transliteracji – „Majed Al Muhandis Concert” (Instagram areny)
                    # obok „Majid Al Mohandis Live in Dubai” (Platinumlist), Coca-Cola Arena 16.01. Porównanie szkieletów spółgłoskowych (5+ znaków).
                    or (_tskel(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _tskel(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
-                   or _near_word(o["title"], e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))  # 28.12.2026: Bioxal / Bioxial
+                   or _near_word(o["title"], e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}")  # 28.12.2026: Bioxal / Bioxial
+                   or _joined_word(o["title"], e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))  # 30.12.2026: masoncollective / Mason Collective
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i słowo w tytule): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 21.12.2026 03:07 (część I): „RAK NYE Festival and Sky Show” weszło obok „Ras Al Khaimah New Year's Eve festival (RAKNYE)” –
@@ -523,6 +536,15 @@ for e in {x["id"]: x for x in events}.values():
               and o.get("end_time") and e.get("end_time") and o["end_time"][:5] == e["end_time"][:5]
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, termin i godziny od–do): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 30.12.2026 03:07 (część I): „Dylan & Dillon Sunday Family Fun” (post Yas Bay, karta na jedną niedzielę) weszło obok „Sunday Funday
+        # is Back” (strona Yas Bay, 3–31.01) – to samo miejsce i te same godziny 16:00–18:00, ale termin jednej karty leży W terminie
+        # drugiej, więc reguła wyżej (identyczny start i koniec) jej nie widziała. To samo miejsce + ta sama godzina początku ORAZ końca
+        # + nachodzące terminy = karta czeka (prawdziwa para → audit/qa_not_dupes.txt).
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and _same_venue(o.get("venue"), e.get("venue"))
+              and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
+              and o.get("end_time") and e.get("end_time") and o["end_time"][:5] == e["end_time"][:5]
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, godziny od–do, nachodzące terminy): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o.get('end_date')}")
         # 18.12.2026 03:07 (część I): to samo kilkudniowe wydarzenie drugi raz z INNYM dniem startu – „Ice Skating Winter Camp” 14–25.12
         # i 18–25.12 (dwa posty tego samego konta), „Art Dubai Fair 2027” 7–11.04 i „Art Dubai 2027” 9–11.04 (strona i Instagram).
         # Warunki: oba kilkudniowe, to samo miejsce, podobny tytuł, wspólne dni to co najmniej połowa DŁUŻSZEGO terminu
@@ -810,6 +832,22 @@ for e in {x["id"]: x for x in events}.values():
     # 25.12.2026 03:07 (część I): źródło „UAE Weekend Lovers (Meetup)” podało MINIONE wycieczki z 2026 r. (lista grupy pokazuje też stare),
     # a bot dopisał im rok 2027 – 4 weszły do apki, 6 czekało. Numery wydarzeń Meetup rosną z czasem: w grudniu 2026 nowe mają 316–318 mln,
     # tamte 312–314 mln. Stary numer + data za ponad 14 dni = karta czeka na sprawdzenie roku (cykliczne mają numer literowy – nie dotyczy).
+    # 30.12.2026 03:07 (część I): post z Instagrama z grudnia 2026 („Topgolf Dubai / 31 December”, „21–23 December”) dostał rok 2027 –
+    # „Topgolf Dubai New Year's Eve Party” 31.12.2027 i „Learning from the Impressionists” 21–23.12.2027 wisiały w apce (druga już minęła).
+    # Konta zapowiadają najbliższe tygodnie: data za ponad 300 dni przy linku do posta = karta czeka na sprawdzenie roku.
+    if re.search(r"instagram\.com/(p|reel|tv)/", e.get("official_url") or "") and (sd - today).days > 300 and (SINCE or e["id"] in GATE_IDS):
+        out("FAIL", "event", e["id"], e["title"], f"data {e['start_date']} za ponad 300 dni przy poście z Instagrama – to może być tegoroczne albo minione wydarzenie z dopisanym rokiem; sprawdź datę w poście")
+    # 30.12.2026 03:07 (część I): koncert Diljita Dosanjha przeniesiony z 31.12.2026 na 27.11.2027 wrócił ze starą datą ze strony Visit
+    # Abu Dhabi (karta z nowym terminem już była). Ten sam tytuł w tym samym mieście + istniejąca karta mówi o przeniesieniu = stara data.
+    if SINCE or e["id"] in GATE_IDS:
+        try:
+            _same_t = db.get("events", {"select": "id,title,start_date,description", "status": "eq.approved", "city": f"eq.{e['city']}", "title": f"eq.{e['title']}", "limit": "5"})
+        except Exception:
+            _same_t = []
+        for _o in _same_t:
+            if (_o["id"] != e["id"] and _o["start_date"] > e["start_date"]
+                    and re.search(r"\b(moved from|postponed from|rescheduled from|originally (planned|scheduled|set) for|new date)\b", _o.get("description") or "", re.I)):
+                out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat: {_o['id']} '{_o['title'][:50]}' {_o['start_date']} – wydarzenie przeniesione, ta karta ma starą datę")
     _mu = re.search(r"meetup\.com/[^/]+/events/(\d{9})\b", e.get("official_url") or "")
     if _mu and int(_mu.group(1)) < MEETUP_OLD_ID and (sd - today).days > 14 and (SINCE or e["id"] in GATE_IDS):
         out("FAIL", "event", e["id"], e["title"], f"stary numer wydarzenia Meetup ({_mu.group(1)}) przy dacie {e['start_date']} – to może być minione wydarzenie z dopisanym rokiem; sprawdź datę na stronie")

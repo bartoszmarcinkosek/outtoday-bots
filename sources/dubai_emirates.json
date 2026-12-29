@@ -861,7 +861,8 @@
     "https://tickets.virginmegastore.me/ae"
    ],
    "trusted": true,
-   "note": "Sprzedawca biletów, całe ZEA – miasto brać z wydarzenia."
+   "note": "Sprzedawca biletów, całe ZEA – miasto brać z wydarzenia. 30.12.2026: hint o cenie – „From AED 800” w nagłówku to bywa bilet dziecięcy (NUMÂ, Naughty Noodles).",
+   "hint": "Prices: the 'From AED X' figure in the page header is often the CHILD ticket. Read the 'Categories & Sections' list instead: give the adult categories as the price (e.g. 'Indoor AED 950 · Outdoor AED 1,500'), list a children's price separately and then set kid_friendly. Do not copy category label wording (such as 'Bottomless Brunch') into the description of a dinner or party."
   },
   {
    "id": "miracle_garden",

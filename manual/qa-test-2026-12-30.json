@@ -1,0 +1,44 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "604624d0-8dbf-4847-855b-f716a0bcabe1",
+   "expect": "masoncollective",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c19bf7eb-336b-4ee0-a958-3218bf362395",
+   "expect": "Diljit",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "72675579-ce43-4d29-860c-a437ef4532af",
+   "expect": "Topgolf",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "32e3f382-f3ab-4823-aa57-24b1475eef07",
+   "expect": "Dylan",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a1e7bd64-f262-43fa-979c-1769e7609341",
+   "expect": "Sponsored Race",
+   "set": {
+    "status": "pending"
+   }
+  }
+ ]
+}
