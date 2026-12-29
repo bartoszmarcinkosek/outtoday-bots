@@ -1,0 +1,27 @@
+{
+  "note": "Tuesday 29.12.2026 – full check + 30-day comparison. Rejected: same-event duplicates (RAKArt 2027 = RAK Art Festival 2027; Ibrahim Ferrer Jr. concert = Buena Vista Social Club Legacy, Dubai Opera 24.01) and programme parts shown next to the main card (Night of the Stars meet & greet; SB17 opening week inside Sharjah Biennial 17). Hidden: event duplicating the permanent place Dinosaurs: The Immersive Odyssey; 7 hotel staycation packages (QA: staycation, not an outing). Updates from organiser pages / press. Sharjah Literature Festival (added today) stayed pending because the gate did not see it – approved here.",
+  "reject_event_ids": [
+    "b13f3be3-a3a8-496a-aff6-c3cdffe75d32",
+    "cdd83bac-e576-4ea1-9551-ef20d01e9dd2",
+    "639e180f-5d47-4cb5-9152-efa37065f748",
+    "a524ca3b-0f5e-4430-8692-ba4fd603b7da"
+  ],
+  "hide_event_ids": ["59f9dcf3-c022-48cf-9935-a22510ef2b12"],
+  "hide_deal_ids": [
+    "1622ff0e-ec6f-4d3f-bc8b-e8a40f6f29fb",
+    "32fd705b-2909-45a9-88d6-6c7a6ead150f",
+    "834c2929-9a95-48dd-acea-429577f3646e",
+    "904d3084-dc2d-4200-a1d3-27253b3e81ea",
+    "997cbe97-38fc-4c4b-8d41-66bf99c9a038",
+    "eeae370c-8560-4f37-8b4b-859e88e6a810",
+    "f1494ffe-a5a8-4827-afe6-b67a4fa5373a"
+  ],
+  "approve_event_ids": ["cacd2e96-0506-4e8e-8361-1cd07c2b4303"],
+  "update_event_ids": [
+    {"id": "35eea5c5-13f9-47cc-a137-e329bf752328", "set": {"title": "Akhras Live at City Walk", "venue": "Fountain Area, City Walk"}},
+    {"id": "3a8f1073-0cd0-48dc-9bcc-d71362b2a917", "set": {"end_time": "21:00", "price_text": "Free entry to the show (Safa Park entry AED 3)"}},
+    {"id": "5854e278-9f21-4530-9bac-e3479d5ca58f", "set": {"price_text": "AED 99 includes one drink"}},
+    {"id": "e9854a01-5716-4062-b9be-47698de4d3d8", "set": {"start_date": "2027-01-24", "venue": "Burj Khalifa to Sunset Beach", "price_text": "AED 350 (last-minute entry)"}},
+    {"id": "5c5ea8b1-5ebd-4fe1-b430-c261233d1773", "set": {"start_date": "2027-01-08"}}
+  ]
+}
