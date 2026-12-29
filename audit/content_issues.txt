@@ -2474,3 +2474,10 @@
 2026-12-30 | deal | d42faec5-ee76-4143-ae2e-c7a62cd3cfc0 | Afternoon Tea at La Farine | src:kids | Page promotes a kids-dine-free offer at La Farine, but the card has kid_friendly false. [strona: „An experience designed for families to savor. Available in Aqua, Izakaya, La Farine, and Tong Thai.”] | open
 2026-12-30 | deal | c7295faa-8bf4-4527-9853-19e238e92ae5 | TardeoMar | src:kids | Page says children are welcome, but card has kid_friendly false. [strona: „Children are welcome, but must be accompanied by an adult when in and around the pool.”] | open
 2026-12-30 | deal | 809f5e01-f077-4413-9995-eea35bd5a453 | Tomahawk & Wine | src:kids | Page says children are welcome, but the card has kid_friendly set to false. [strona: „children are more than welcome”] | open
+2026-12-30 | deal | 531a40e4-52e8-4c90-a22e-1fba718f2e22 | Don't Go Back to Work Afternoon Offer | ig:start_time | brak na karcie, źródło podaje: 15:00 [post: „Monday to Friday • 3–6 PM”] | open
+2026-12-30 | event | 98e5d3a3-739c-4cf3-b3b4-ebc495d06e9e | Guided Hiking Adventure through Wadi Wurayah | ig:start_date | 2027-01-02 [post: „Upcoming trips: 2, 10, 16, 23 & 31 January 2027.”] | open
+2026-12-30 | event | 32e3f382-f3ab-4823-aa57-24b1475eef07 | Dylan & Dillon Sunday Family Fun: Music Bingo and Dancing | ig:start_date | 2027-01-03 (first of the five Sundays) [post: „📅 3, 10, 17, 24 & 31 January 2027”] | open
+2026-12-30 | event | 7e87c557-9526-4b78-810f-126de931deb2 | Learning from the Impressionists | ig:start_date | 2026-12-21 [post: „21 – 23 ديسمبر / 21–23 December”] | open
+2026-12-30 | event | 7e87c557-9526-4b78-810f-126de931deb2 | Learning from the Impressionists | ig:end_date | 2026-12-23 [post: „21–23 December”] | open
+2026-12-30 | event | 7e87c557-9526-4b78-810f-126de931deb2 | Learning from the Impressionists | ig:start_time | brak na karcie, źródło podaje: 17:00 [post: „5:00PM-7:30PM”] | open
+2026-12-30 | event | 72675579-ce43-4d29-860c-a437ef4532af | Topgolf Dubai New Year's Eve Party | ig:start_date | 2026-12-31 [post: „Topgolf Dubai / 31 December”] | open
