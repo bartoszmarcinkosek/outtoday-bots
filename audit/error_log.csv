@@ -292,3 +292,5 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-29;brak pinezki / brak miejsca;Instagram, NYUAD;3fc5a560, 24611a1f, f812e211;miejsce i pinezka (Shangri-La Qaryat Al Beri, NYU Abu Dhabi);brak – pojedyncze przypadki
 2026-12-29;karta bez zdjęcia (ikonka);apka (reguły doboru w photos.ts);22498a06, 6a7edf7e, 210173e9, 51d93228;4 zdjęcia dobrane ręcznie z paczki;brak – zmiana reguł w photos.ts czeka na decyzję Bartosza (10. dzień z rzędu)
 2026-12-29;fałszywe alarmy botów: długość wycieczki w godzinach (29), dni tygodnia przy wydarzeniu (19), linie powtórzone po scaleniu pliku (27);bot treści, bot Instagrama;–;75 linii zamkniętych;polecenie bota treści: długość wycieczki to nie błąd, full_audit nie zgłasza days_of_week dla wydarzeń
+29.12.2026;duplikat miejsca (nazwa z odstępem / bez);Tiqets + Platinumlist;e199f28f;Play DXB – zostaje 8905b9e2, dane wg Emaar;quality_free QF|DUP dla miejsc o tej samej nazwie
+29.12.2026;zdjęcie nie pasuje do karty;pula family/festivals/nightlife;13 wydarzeń 30.12–1.01;dobrane ręcznie (PHOTO_PICK);photos.ts: family-1/-4 nie dla galerii, zoo i wędrówek

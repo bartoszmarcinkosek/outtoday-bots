@@ -1,0 +1,27 @@
+{
+ "note": "29.12 kontrola na prośbę Bartosza: duplikat Play DXB, dane wg Emaar",
+ "fix_ids": [
+  {
+   "table": "places",
+   "id": "e199f28f-f6e5-4b0f-8dcc-9b92989c5bea",
+   "expect": "Play DXB",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "8905b9e2-8ddd-4ccc-b8e3-a215057c2863",
+   "expect": "PlayDXB",
+   "set": {
+    "name": "Play DXB",
+    "area": "Dubai Mall, Downtown Dubai",
+    "price_text": "AED 250 (Pay & Play)",
+    "hours_text": "Sun–Wed 10:00–23:00; Thu–Sat 10:00–01:00",
+    "official_url": "https://entertainment.emaar.com/attraction/play-dxb",
+    "url": "https://dubai.platinumlist.net/event-tickets/playdxb",
+    "description": "Two-level virtual reality park on level 2 of Dubai Mall, with VR rides, multiplayer games and simulators. The Pay & Play ticket is credit you spend on the games you choose."
+   }
+  }
+ ]
+}

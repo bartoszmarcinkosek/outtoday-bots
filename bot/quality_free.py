@@ -165,6 +165,12 @@ if os.environ.get("AUTOFIX", "1") != "0":
             if r.get("is_free") is not True and C.free_place(r.get("name"), r.get("category"), r.get("price_text"), r.get("description")):
                 db.update("places", {"id": r["id"]}, {"is_free": True})
                 out("AUTOFIX_FREE", "places", r, "miejsce ogólnodostępne bez opłaty – włączone „Free”")
+        _nm = {}   # 29.12.2026: to samo miejsce dwa razy, nazwa z odstępem albo bez („Play DXB” / „PlayDXB”)
+        for r in db.get("places", {"select": "id,name,city,created_at", "status": "eq.approved", "order": "created_at.asc", "limit": "20000"}):
+            _k = (re.sub(r"[\W_]+", "", (r.get("name") or "").lower()), r.get("city"))
+            if _k[0] and _k in _nm:
+                out("DUP", "places", r, f"ta sama nazwa co {_nm[_k]} – zostawić jedną kartę")
+            _nm.setdefault(_k, r["id"])
         import hours_sync as HS   # 23.12.2026: tekst godzin poprawiony, a pole „otwarte teraz” zostawało stare (36 miejsc)
         for r in db.get("places", {"select": "id,name,city,hours_text,hours", "status": "eq.approved", "limit": "20000"}):
             _h = HS.parse(r.get("hours_text"))

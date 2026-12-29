@@ -1083,6 +1083,8 @@ function allowed(f: number, item: Item, text: string, chosen = false): boolean {
   // 7.12 Bartosz: klub plażowy bez basenu (Kai Beach, Mamsha/Soul Beach) dostawał basen – zdjęcie basenu tylko gdy karta nie jest „samą plażą”
   if (POOL_ONLY.has(n) && /beach|sand|\bsea\b|sunbed|lounger/i.test(text) && !/pool|swim|resort|hotel|water ?park/i.test(text)) return false;
   // 22.12 Bartosz: 25 Minutes to Tulum (sama plaża, bez basenu) dostawał basen – tytuł i nazwa nie mówią „beach”, mówi to dopiero opis
+  // 29.12: rodzina z latawcem na trawie / nad morzem nie pasuje do galerii handlowej, zoo ani wędrówki
+  if (/^family-[14]$/.test(n) && /\bmall\b|cent(re|er)\b|\bzoo\b|\bhik(e|ing)\b|\bwadi\b|indoor/i.test(text)) return false;
   if (POOL_ONLY.has(n) && NO_POOL.test(text)) return false;
   if (POOL_ONLY.has(n) && item.kind === 'deal') {
     const full = `${text} ${item.deal?.details ?? ''}`;
@@ -1880,6 +1882,19 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['30c945f5-d213-4858-b5c4-4dc0a14d25f3', ['roast-1']],  // 29.12: The Nine – brytyjski gastropub
+  ['3e9a0115-9835-400f-b971-b043c11c5fef', ['kids_indoor-1']],  // 29.12: Flipped Popup w galerii, było: latawiec na trawie
+  ['7b3213dd-09ed-4842-b754-e0f244188a0d', ['facepaint-2']],  // 29.12: Fujairah Mall – malowanie twarzy, było: latawiec
+  ['19eb6d49-649c-42f5-a7d2-714268a3b1b3', ['hike_rocks-40']],  // 29.12: Wadi Al Hayl – wędrówka, było: piknik nad morzem
+  ['10978191-08dd-4eff-af8e-4bb08879eba9', ['kids_indoor-50']],  // 29.12: Hili Mall Funzone, było: piknik nad morzem
+  ['dd2fee1b-0c95-4513-867e-3069e74c3142', ['happy_hour-61']],  // 29.12: Bar Du Port – drinki o zachodzie, było: mezze
+  ['ab19d7de-ce09-41e6-8580-a61b7f7f90ff', ['day_pass-40']],  // 29.12: Rosé All Day przy basenie, było: kebab
+  ['d623c476-fba7-4000-a039-f7feeeefae9b', ['dj-40']],  // 29.12: Soleil Pool + DJ od 11:00, było: zachód na plaży
+  ['a19b67b0-f8f8-49ed-b6c8-645a65842997', ['dance_ladies-60']],  // 29.12: Latin Jazz, było: biuro
+  ['28069678-1aab-4c6d-92d8-4daf27292f62', ['day_pass-60']],  // 29.12: Ladies Day przy basenie, Praia
+  ['0b5f04bb-0681-4243-b754-09a59d72091c', ['lm_p_emirates_park_zoo-2']],  // 29.12: Emirates Park Zoo, było: piknik nad morzem
+  ['e49b3881-31ba-4c05-8280-986372fa970f', ['lm_ain_dubai-31']],  // 29.12: parada na Bluewaters, było: piknik nad morzem
+  ['b693a9ba-394c-4923-86b5-c9b920f9e64a', ['nye-3']],  // 29.12: Al Noor Island – fajerwerki nad wodą, było: pustynia
   ['6f8514a0-b114-43e3-97f8-364e4b46211f', ['sushi-80']],  // Stargaze Evening Brunch – sushi i koktajle wieczorem nad mariną (jak na ulotce hotelu)
   ['c26290ff-087c-4c5e-a124-b0373dcb572e', ['breakfast-7']],  // bufet noworoczny IC RAK (7:00–15:30), było: kolacja z lampionami (29.12)
   ['22498a06-1dab-4701-a6f9-59e645674250', ['facepaint-2']],  // Reform Carnival Garden Takeover – karnawał w ogrodzie: stoisko z malowaniem buzi, chorągiewki, plener
