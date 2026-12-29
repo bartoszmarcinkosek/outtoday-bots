@@ -1,0 +1,31 @@
+{
+ "note": "Przegląd dzienny 29.12.2026: nocne boty ruszyły same; odczyt zwrotny – 1 brak (opis gali sylwestrowej w Laguna, Millennium Atria) ponowiony; brak oczekujących wydarzeń i zmian w zestawieniu; oferty oczekujące – 19 ukrytych celowo do potwierdzenia u lokalu zostaje, 2 nowe z oficjalnych kont IG zatwierdzone (Josette afternoon offer, Reform quiz happy hour – teraz z ceną i godziną); samozatwierdzone odrzucone: zabieg w spa (Winter Glow Ritual), akcja gminy Al Ain przycinania drzew ghaf, Festive Pass Ski Dubai (pakiet biletów – wróciło), spotkanie z psem do adopcji (wróciło), Meetup Women Only Pretty Little Evening, konkurs fotograficzny Ajman (2 wpisy), India's Got Talent w Dubai Opera (strona: wydarzenie zakończone, kategoria balet), koncert Ye z konta hotelu (karta zdjęta celowo 19.12); poprawione: Beginners Run to Al Marjan Island w RAK (miasto + pinezka ze strony), miejsce Ciné-goûter (Alliance Française Dubai), nazwa lokalu w Fujairze; cena forum artystów w Fujairze ponownie usunięta (opłata dla artystów); spójność: pinezka Sal Shaha usunięta (wskazywała Dubaj), fałszywe alarmy zapisane.",
+ "reject_event_ids": [
+  "380cecf6-450e-4052-a037-64cabae3d95a",
+  "9a2055ef-26fc-4799-9373-8bc0a2422226",
+  "106595db-a7b9-4284-9414-f594c4c5210a",
+  "b9ae92ac-ec90-4e4b-8588-df2375989278",
+  "87bd69ad-2572-42d8-bd73-91f587bfb6a5",
+  "a2a1842c-af36-43d7-bdfd-0330737372b0",
+  "4eea3ac8-9139-470a-b2f7-dc52f763a6b4",
+  "3fb62bd0-2397-4ff9-9b0f-3921886125bd",
+  "2a789390-e74e-41f0-bc06-04c3d58b0922"
+ ],
+ "approve_deal_ids": [
+  "531a40e4-52e8-4c90-a22e-1fba718f2e22",
+  "2f01705e-6a2f-4999-a91a-758559736225"
+ ],
+ "update_event_ids": [
+  {"id": "8af7a5ff-b341-4ae1-9afa-3c1d331bcac0", "set": {"description": "A New Year's Eve gala dinner at Laguna Restaurant, Millennium Atria Business Bay, to welcome 2027. Tables are reserved by phone."}},
+  {"id": "dc1faecc-53ae-4f52-8830-7fd4cc4d590c", "set": {"price_text": null}},
+  {"id": "7d28387d-d7b4-43d8-bb48-d7331569a77d", "set": {"city": "Ras Al Khaimah", "venue": "Al Marjan Island running track"}},
+  {"id": "9604eb55-f0c1-4244-ab23-5908dc2ea5d5", "set": {"venue": "Alliance Française Dubai, Oud Metha", "description": "A children's film session in French with a snack, held at Alliance Française Dubai."}}
+ ],
+ "update_deal_ids": [
+  {"id": "f237df4c-5ab5-4a93-be42-f358e10ce895", "set": {"venue": "The Bar, Nour Arjaan by Rotana"}}
+ ],
+ "fix_ids": [
+  {"table": "events", "id": "7d28387d-d7b4-43d8-bb48-d7331569a77d", "set": {"lat": 25.66911, "lng": 55.74083}},
+  {"table": "events", "id": "22ced873-2ea4-44f4-9d54-4a8d6de1676a", "set": {"lat": null, "lng": null}}
+ ]
+}
