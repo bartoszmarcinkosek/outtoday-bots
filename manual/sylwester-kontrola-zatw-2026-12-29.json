@@ -1,0 +1,27 @@
+{
+ "note": "29.12.2026: pinezki i zatwierdzenie dwóch sylwestrów (zdjęcia obejrzane)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "ec94c9a1-4dbe-419d-b624-6fda7c24a2e0",
+   "expect": "Ibn AlBahr",
+   "set": {
+    "lat": 25.115174,
+    "lng": 55.142634
+   }
+  },
+  {
+   "table": "events",
+   "id": "63ee0d33-0e54-4c00-b6b1-1f2cba376dbc",
+   "expect": "UBK New Ye",
+   "set": {
+    "lat": 25.117773,
+    "lng": 55.110166
+   }
+  }
+ ],
+ "approve_event_ids": [
+  "ec94c9a1-4dbe-419d-b624-6fda7c24a2e0",
+  "63ee0d33-0e54-4c00-b6b1-1f2cba376dbc"
+ ]
+}
