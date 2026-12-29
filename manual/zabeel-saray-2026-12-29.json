@@ -1,0 +1,3 @@
+{"note":"29.12.2026: potwierdzenie hotelu Jumeirah Zabeel Saray (cena, godzina); opis: fajerwerki widać w stronę Atlantis, hotel nie ma własnego pokazu.",
+"fix_ids":[{"table":"events","id":"66efaf5c-6602-4510-bb8c-f47b52e96ea5","expect":"New Year Gala Dinner","set":{"description":"A welcome cocktail reception in the lobby from 7 to 8 PM, then a poolside gala buffet with a live performer and a DJ after-party. Free-flowing sparkling drinks and cocktails are included, and the terrace looks towards Atlantis, The Palm for the midnight fireworks."}}],
+"verified_event_ids":[{"id":"66efaf5c-6602-4510-bb8c-f47b52e96ea5","date":"2026-12-29"}]}
