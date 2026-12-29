@@ -1,0 +1,12 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "a1e7bd64-f262-43fa-979c-1769e7609341",
+   "expect": "Sponsored Race",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}

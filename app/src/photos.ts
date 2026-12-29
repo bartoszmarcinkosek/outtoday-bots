@@ -1882,6 +1882,11 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['c307c5f7-7845-4ff7-a272-6ae977ec004a', ['lunch-1']],  // 30.12: New Year's Day Lunch at Brasserie Boulud – elegancki lunch przy białym obrusie
+  ['27dcd897-87a4-44dd-a015-f6c03e4c5b87', ['horse-1']],  // 30.12: Autism-Friendly Emirates Super Saturday – wyścigi konne, jak inne karty Meydan
+  ['117c56cf-f59f-40d5-b8ed-31fd9a8c9865', ['ladies_night-1']],  // 30.12: (Women Only) The Pretty Little Evening – same kobiety, było: DJ mężczyzna
+  ['45c55cd2-1441-44aa-9906-8ffc81a17ac3', ['fun_run_park-60']],  // 30.12: The Big Heart Foundation Race – bieg w parku, było: galeria sztuki
+  ['5781c588-c608-4006-b6c4-d89333bb91f2', ['market-80']],  // 30.12: The MINT Mix – dzienny targ pod gołym niebem
   ['30c945f5-d213-4858-b5c4-4dc0a14d25f3', ['roast-1']],  // 29.12: The Nine – brytyjski gastropub
   ['3e9a0115-9835-400f-b971-b043c11c5fef', ['kids_indoor-1']],  // 29.12: Flipped Popup w galerii, było: latawiec na trawie
   ['7b3213dd-09ed-4842-b754-e0f244188a0d', ['facepaint-2']],  // 29.12: Fujairah Mall – malowanie twarzy, było: latawiec
