@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-30 03:36 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-30 03:38 Dubaj – nadpisywane po każdym przebiegu
 PA|event|c307c5f7-7845-4ff7-a272-6ae977ec004a|Dubai|food|-|New Year's Day Lunch at Brasserie Boulud|Brasserie Boulud, Sofitel Dubai The Obelisk
 PA|event|a1e7bd64-f262-43fa-979c-1769e7609341|Dubai|sport|-|Autism in Racing Sponsored Race|Meydan Racecourse
 PA|event|117c56cf-f59f-40d5-b8ed-31fd9a8c9865|Dubai|nightlife|-|(Women Only) The Pretty Little Evening|Dubai – meeting point shared by the organiser
