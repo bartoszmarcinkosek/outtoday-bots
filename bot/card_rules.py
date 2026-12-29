@@ -183,7 +183,12 @@ def dup_pairs(events, ok_file=None):
                     continue
                 if frozenset((a["id"][:8], b["id"][:8])) in ok:
                     continue
-                if (ta & tb) - _STOP - (va | vb):
+                # 29.12.2026: karta z samym ogólnym tytułem („New Year's Eve”, „Gala at <lokal>”) albo ten sam link na obu kartach
+                # (Iris Dubai, Soul St., Liwa – 3 pary sylwestrów stały obok siebie, bo tytuły nie miały wspólnego słowa).
+                ua, ub = _url_key(a.get("official_url")), _url_key(b.get("official_url"))
+                _g = _STOP | {"gala", "celebration", "countdown"}  # tylko gdy jedno miejsce zawiera się w drugim (nie: dwie restauracje hotelu)
+                generic = (va <= vb or vb <= va) and (not (ta - _g - va - vb) or not (tb - _g - va - vb))
+                if (ta & tb) - _STOP - (va | vb) or generic or (ua and ua == ub and (va <= vb or vb <= va)):
                     res.append((a, b))
     return res
 
