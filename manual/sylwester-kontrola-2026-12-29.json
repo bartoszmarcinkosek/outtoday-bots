@@ -1,0 +1,107 @@
+{
+ "note": "29.12.2026: kontrola sylwestra – dane z maili hoteli (Marriott Harbour, TH8, Radisson) i postów lokali",
+ "reject_event_ids": [
+  "9838c398-4bc0-41da-9888-aa31ccd12207",
+  "3cbe607d-0fcb-4d61-be7b-31cd927d0250",
+  "3206d948-c4d4-495e-89cf-6bda65339287",
+  "765e055f-36c4-425d-a92d-a973f8ff3266",
+  "9470b6e8-1522-4115-8528-5a4412e56858",
+  "6c7dfdce-4ea2-4ef3-b98a-2a4bffb35b83"
+ ],
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "b27857b4-85a9-48d7-9b36-994ec5946ec6",
+   "expect": "Eclipse",
+   "set": {
+    "venue": "Observatory Lounge & Prime52, Dubai Marriott Harbour Hotel & Suites",
+    "price_text": "From AED 1,000 per person (soft package) · house from AED 1,400 · champagne from AED 1,800",
+    "description": "Observatory Lounge and Prime52 join up for one New Year's Eve gala on the 52nd floor above Dubai Marina, with a live DJ, saxophone and vocals. Tables on the Palm side see the fireworks and cost more.",
+    "price_min_aed": 1000
+   }
+  },
+  {
+   "table": "events",
+   "id": "a093b9bf-f430-478e-ac6e-996ecf477410",
+   "expect": "Grand Finale",
+   "set": {
+    "price_text": "Packages AED 1,388 and AED 1,888",
+    "price_min_aed": 1388
+   }
+  },
+  {
+   "table": "events",
+   "id": "4247a4dc-1d98-495c-8f74-5af6fc4fe09d",
+   "expect": "Star Ballerina",
+   "set": {
+    "price_text": "AED 2,000 per couple",
+    "price_min_aed": 2000
+   }
+  },
+  {
+   "table": "events",
+   "id": "c8795b92-cc74-4dbd-a6bf-74e7b7a8463e",
+   "expect": "NYE Beach Gala",
+   "set": {
+    "price_text": "AED 750 per adult with soft drinks, taxes included",
+    "description": "A New Year's Eve gala dinner at shared tables on the beach, with a view of the RAK NYE Sky Show fireworks and drones. Book ahead; guests get a digital car pass for Marjan Island, and the hotel suggests arriving before 4 PM.",
+    "price_min_aed": 750
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d76d38d-4d4d-4e20-8868-d2522cb90607",
+   "expect": "Majid Al Mohandis",
+   "set": {
+    "description": "New Year's Eve concert in the desert at Liwa Village's Grand Arena, with Gulf singers Majid Al Mohandis and Hamad Al Ameri. The night also has family activities and food, then fireworks, drones and light shows at midnight."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a6911d4a-45b5-438b-81a3-55212a7674ba",
+   "expect": "DXB Winter Festival",
+   "set": {
+    "description": "A New Year's Eve party at DXB Winter Festival in Dubai Festival City Mall, with music, dancing and a countdown in the Licensed Area. Tickets are needed."
+   }
+  },
+  {
+   "table": "events",
+   "id": "b0139e7e-6abe-4300-990d-513fcb49ed6e",
+   "expect": "Ibn AlBahr",
+   "set": {
+    "venue": "Ibn AlBahr, Al Reem Island",
+    "official_url": "https://www.instagram.com/reel/Dg63hBpmbDl/",
+    "price_text": "From AED 495, beverages included",
+    "description": "A New Year's Eve seafood night by the water on Al Reem Island with a midnight countdown. Perla Farhat & the Band play live from 10:30 PM, with DJ El Bash on the decks.",
+    "price_min_aed": 495
+   }
+  }
+ ],
+ "events": [
+  {
+   "title": "New Year's Eve at Ibn AlBahr Dubai",
+   "description": "A New Year's Eve seafood night by the water at Club Vista Mare on Palm Jumeirah, with live entertainment and a midnight countdown.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "19:30",
+   "end_time": "03:00",
+   "venue": "Ibn AlBahr, Club Vista Mare, Palm Jumeirah",
+   "city": "Dubai",
+   "price_text": "From AED 595, beverages included",
+   "official_url": "https://www.instagram.com/reel/Dg63hBpmbDl/",
+   "source_name": "Ibn AlBahr (official Instagram)"
+  },
+  {
+   "title": "UBK New Year's Eve Celebration",
+   "description": "New Year's Eve at Urban Bar + Kitchen in Th8 Palm Dubai Beach Resort on Palm Jumeirah. Three packages are available. Book with the resort: +971 4 525 8888.",
+   "category": "food",
+   "start_date": "2026-12-31",
+   "start_time": "20:00",
+   "venue": "[U]BK - Urban Bar + Kitchen, Th8 Palm Dubai Beach Resort",
+   "city": "Dubai",
+   "price_text": "Packages AED 700, AED 1,100 and AED 1,300",
+   "official_url": "https://th8palmdubai.com/",
+   "source_name": "Th8 Palm Dubai Beach Resort"
+  }
+ ]
+}
