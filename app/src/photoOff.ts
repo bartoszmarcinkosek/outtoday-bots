@@ -507,4 +507,5 @@ export const PHOTO_OFF = new Set<string>([
   '380cecf6-450e-4052-a037-64cabae3d95a', // Winter Glow Ritual – AI 2026-12-28: Shows an art gallery, but the card is a spa candle massage treatment. (było culture-4)
   '51d93228-94bd-477e-a617-97c2293ac00d', // Fun Day Tuesday – AI 2026-12-28: Shows a resort pool, not an amusement venue with rides and video games. (było day_pass-60)
   '2685ad29-7e91-43fb-b7fb-f8fb16c39bc6', // Kids New Year’s Eve Countdown at Expo City Dubai - 2027 – AI 2026-12-28: Adult gala party with champagne does not match a kids' family countdown. (było nye-50)
+  'cacd2e96-0506-4e8e-8361-1cd07c2b4303', // Sharjah Literature Festival 2027 – AI 2026-12-29: Shows a visual art gallery, not a literature festival with talks and readings. (było culture-1)
 ]);
