@@ -1,4 +1,4 @@
-# 2026-12-27 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
+# 2026-12-30 – braki względem list wzorcowych (tylko podpowiedź: sprawdzić u źródła przed dodaniem)
 # rodzaj | miasto | nazwa | url
 place | Ajman | Masfout Hiking Routes Safety | https://visit-ajman.ae/en/destinations/masfout/masfout-hiking-routes-safety/
 place | Abu Dhabi | Go dune bashing on a desert safari | https://visitabudhabi.ae/en/things-to-do/adventure/desert/dune-bashing
@@ -14,6 +14,7 @@ place | Sharjah | Bait Khalid Bin Ibrahim | https://www.visitsharjah.com/activit
 place | Sharjah | Majlis Al Midfa | https://www.visitsharjah.com/activities/heritage/majlis-al-midfa/
 place | Sharjah | Al Rafisah Hiking Trail | https://www.visitsharjah.com/activities/hiking-trails/al-rafisah-hiking-trail/
 place | Dubai | Ain Dubai | ref:dubai:ain-dubai
+event | Dubai | EXCLUSIVE JILLIAN AND ELIAS JTV BAND LIVE IN DUBAI Gate 3, Zabeel Park, Dubai. B | https://events.q-tickets.com/uae/eventdetails/6553042242/jillian-and-elias-jtv-band-live-in-dubai
 event | Dubai | BHAVAA SAURABH BHOSALE SPECIALS Sheikh Rashid Auditorium - Indian High School BO | https://events.q-tickets.com/uae/eventdetails/6585972100/bhavaa-saurabh-bhosale-specials
 event | Dubai | Exclusive HEARTS OF VEERAMANI 28-03-2027 DUBAI FOLKLORE THEATRE, DUBAI, UAE BOOK | https://events.q-tickets.com/uae/eventdetails/6510595084/hearts-of-veeramani
 event | Dubai | THAI PONGAL KONDATTAM 24-01-2027 CRESCENT ENGLISH SCHOOL, AL QUASIS, DUBAI , UAE | https://events.q-tickets.com/uae/eventdetails/6596250784/thai-pongal-kondattam
@@ -25,19 +26,19 @@ event | Dubai | 336725 | https://feverup.com/m/336725
 event | Dubai | 336724 | https://feverup.com/m/336724
 event | Dubai | 532964 | https://feverup.com/m/532964
 event | Dubai | Recap Festival 2027 at El Gouna - Red Sea - El Gouna | https://feverup.com/m/810679
-event | Dubai | 520840 | https://feverup.com/m/520840
 event | Dubai | 133866 | https://feverup.com/m/133866
-event | Dubai | Plaza Premium Lounge Dubai - Plaza Premium Lounge Dubai | https://feverup.com/m/133830
+event | Dubai | 520840 | https://feverup.com/m/520840
 event | Dubai | 2-Hour Dubai Sea Escape, Swim, Tan & Sightseeing - Sea Escape DXB | https://feverup.com/m/178443
 event | Dubai | XLine Dubai Marina Zip Line with Photos & Videos - XLine Dubai | https://feverup.com/m/134066
-event | Dubai | 137704 | https://feverup.com/m/137704
 event | Dubai | Quiz Room: UAE’s First Immersive Game Show Experience - Dubai - Quiz Room Dubai | https://feverup.com/m/405895
-event | Dubai | Dubai Ice Rink: Beat the Heat with Indoor Ice Skating - Dubai Mall | https://feverup.com/m/114590
-event | Dubai | 528885 | https://feverup.com/m/528885
+event | Dubai | 137704 | https://feverup.com/m/137704
+event | Dubai | 520842 | https://feverup.com/m/520842
 event | Dubai | Golden Hours - Room 44 Dubai | https://feverup.com/m/543798
+event | Dubai | 528885 | https://feverup.com/m/528885
+event | Dubai | Dubai Ice Rink: Beat the Heat with Indoor Ice Skating - Dubai Mall | https://feverup.com/m/114590
+event | Dubai | 177912 | https://feverup.com/m/177912
 event | Dubai | Ski Dubai: Ski Slope - 2 hour or full day access - Ski Dubai | https://feverup.com/m/111928
 event | Dubai | Atlas Village - Dolphin Experiences - Atlantis The Palm | https://feverup.com/m/135855
-event | Dubai | Snorkeling at Deep Dive Dubai - Deep Dive Dubai | https://feverup.com/m/133849
 event | Dubai | 500274 | https://feverup.com/m/500274
 event | Dubai | Dubai Play DXB - Virtual Reality park Dubai Mall | https://feverup.com/m/134077
 event | Dubai | Atlantis Aquaventure - Atlantis The Palm | https://feverup.com/m/173750
@@ -46,38 +47,39 @@ event | Dubai | 660811 | https://feverup.com/m/660811
 event | Dubai | Dubai Murder Mystery: Solve the case! - Roxy Cinemas The Beach JBR | https://feverup.com/m/487795
 event | Dubai | Secrets of Old Dubai: Sand Whispers Outdoor Exploration Game - Al Fahidi Fort | https://feverup.com/m/643274
 event | Dubai | Game Space - Video Gaming Lounge in Dubai - Airport Terminal 3 | https://feverup.com/m/173765
-event | Dubai | 520842 | https://feverup.com/m/520842
 event | Dubai | 500270 | https://feverup.com/m/500270
+event | Dubai | 336723 | https://feverup.com/m/336723
 event | Dubai | 336689 | https://feverup.com/m/336689
 event | Dubai | 336721 | https://feverup.com/m/336721
 event | Dubai | 336722 | https://feverup.com/m/336722
 event | Dubai | 802123 | https://feverup.com/m/802123
-event | Dubai | 336723 | https://feverup.com/m/336723
 event | Dubai | 336720 | https://feverup.com/m/336720
-event | Abu Dhabi | - 20% 3 3 Chaos Karts Dubai: The Immersive Karting Experience | https://feverup.com/m/147816
+event | Abu Dhabi | Chaos Karts Dubai: The Immersive Karting Experience - Dubai | https://feverup.com/m/147816
 event | Abu Dhabi | Hyper Tag: The Future of Laser Tag - Dubai | https://feverup.com/m/498560
 event | Abu Dhabi | Quiz Room: UAE’s First Immersive Game Show Experience - Abu Dhabi - Quiz Room Ab | https://feverup.com/m/554043
 event | Abu Dhabi | - 20% 9 9 Pac-Man: The Live Immersive Experience | https://feverup.com/m/298751
 event | Abu Dhabi | 336719 | https://feverup.com/m/336719
 event | Abu Dhabi | 137990 | https://feverup.com/m/137990
 event | Abu Dhabi | 336728 | https://feverup.com/m/336728
-event | Abu Dhabi | 336726 | https://feverup.com/m/336726
 event | Abu Dhabi | 336730 | https://feverup.com/m/336730
+event | Abu Dhabi | 336726 | https://feverup.com/m/336726
 event | Abu Dhabi | 336727 | https://feverup.com/m/336727
 event | Abu Dhabi | Recap Festival 2027 at El Gouna - Red Sea - El Gouna | https://feverup.com/m/810679
 event | Abu Dhabi | Louvre Abu Dhabi: Skip The Line - Louvre Abu Dhabi | https://feverup.com/m/118699
 event | Abu Dhabi | Etihad Tower Observation Deck - Etihad Towers | https://feverup.com/m/135771
 event | Abu Dhabi | 2 Parks in Yas Island Abu Dhabi - Ferrari World Abu Dhabi | https://feverup.com/m/177932
 event | Abu Dhabi | Cube Challenges Experience Abu Dhabi | Official Ticketing App - CUBE Challenges  | https://feverup.com/m/257959
-event | Abu Dhabi | Yas Marina Circuit: Driving Experience - Yas Marina Circuit | https://feverup.com/m/118691
-event | Abu Dhabi | Pixoul Gaming Hub - Story Mode (10 Virtual Games) - Pixoul Gaming | https://feverup.com/m/135796
 event | Abu Dhabi | Kayaking in the Louvre Abu Dhabi - Louvre Abu Dhabi | https://feverup.com/m/118703
+event | Abu Dhabi | Yas Marina Circuit: Driving Experience - Yas Marina Circuit | https://feverup.com/m/118691
 event | Abu Dhabi | Qasr Al Hosn: Fast Track - Qasr Al Hosn | https://feverup.com/m/137702
 event | Abu Dhabi | 122992 | https://feverup.com/m/122992
 event | Abu Dhabi | Abu Dhabi: Day Trip from Dubai with Sheikh Zayed Mosque and Ferrari World - Shei | https://feverup.com/m/135827
 event | Abu Dhabi | 122994 | https://feverup.com/m/122994
+event | Abu Dhabi | Pixoul Gaming Hub - Story Mode (10 Virtual Games) - Pixoul Gaming | https://feverup.com/m/135796
 event | Abu Dhabi | Abu Dhabi: Premium Day Trip from Dubai with Sheikh Zayed Mosque and Gulf Coast - | https://feverup.com/m/135851
 event | Abu Dhabi | 135772 | https://feverup.com/m/135772
 event | Abu Dhabi | 126381 | https://feverup.com/m/126381
+event | Abu Dhabi | 2-Hour Dubai Sea Escape, Swim, Tan & Sightseeing - Dubai | https://feverup.com/m/178443
+event | Abu Dhabi | 177432 | https://feverup.com/m/177432
 event | Abu Dhabi | 336729 | https://feverup.com/m/336729
 event | Abu Dhabi | 336731 | https://feverup.com/m/336731
