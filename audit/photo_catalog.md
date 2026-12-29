@@ -1193,3 +1193,6 @@ wheat_festival-70 | festiwal pszenicy: dojrzałe pole zboża, kosze i snopy, rol
 lm_p_arte_museum-1 | ARTE Museum Dubai, sala Garden „Life of UAE”: projekcje palm i Dubaju, dwie osoby tyłem; zdjęcie partnera, tylko karta 04e99c0b
 lm_p_bull_butting-1 | prawdziwe zdjęcie: czarno-biała krowa prowadzona na arenie z piaskiem, palma, mężczyzna w kanturze (pokaz bydła, nie walka byków)
 tactical-1 | (zdalne Unsplash) żołnierze w mundurach wspinają się na ścianę, tworząc ludzką drabinę (tor przeszkód / zawody taktyczne)
+breakfast-7 | śniadanie na stole przy oknie z widokiem na palmy i morze: croissanty, dallah z kawą arabską, jajka z pomidorami, owoce, sok pomarańczowy; bez ludzi
+lm_jebel_jais-11 | widok z góry na kręte drogi serpentyny Jebel Jais wśród szarych gór, mgła w dolinach; bez ludzi
+lm_p_fujairah_museum-2 | wnętrze muzeum: sala z gablotami i żyrandolami, zdobiony sufit; bez ludzi
