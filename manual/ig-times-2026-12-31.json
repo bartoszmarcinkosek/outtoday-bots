@@ -1,0 +1,48 @@
+{
+ "note": "Godziny i ceny wydarzeń z grafik postów oficjalnych kont Instagram (bot ig_time_image, cytat w logu)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "98bba8d3-8bc5-46b9-9f38-cf45b2eb663a",
+   "set": {
+    "start_time": "15:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd30af8d-6871-4b7b-833d-c1d2414408e2",
+   "set": {
+    "start_time": "15:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "792ad6c7-5c30-482d-95cf-bf6632792b91",
+   "set": {
+    "start_time": "00:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b69552a0-af9f-4bb5-8f41-01cd35b23a44",
+   "set": {
+    "start_time": "14:00",
+    "end_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c5466075-bc55-4e5e-938b-50b1ca35d782",
+   "set": {
+    "start_time": "18:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b5d842b3-2f09-41f5-bb5a-31b4b3cd906e",
+   "set": {
+    "start_time": "18:00"
+   }
+  }
+ ]
+}
