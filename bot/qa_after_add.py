@@ -559,6 +559,16 @@ for e in {x["id"]: x for x in events}.values():
                        and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i okazja): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 31.12.2026 03:07 (część I): „Schalk Bezuidenhout Live at The Laughter Factory” (post, 29.01, 20:30) weszło obok karty trasy
+        # „Schalk Bezuidenhout: Hey Hey Divorcé” (29–30.01, 20:30, dwa miejsca w polu venue) – reguła wspólnego słowa wymagała identycznego
+        # początku i końca. To samo miejsce + ten sam dzień startu + ta sama godzina + wspólne nietypowe słowo tytułu (min. 7 liter)
+        # = karta czeka, także gdy jedna karta obejmuje więcej dni.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"]
+              and _same_venue(o.get("venue"), e.get("venue"))
+              and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
+              and any(len(w) >= 7 for w in _twords(e["title"], e.get("venue")) & _twords(o["title"], e.get("venue")))
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień, godzina i słowo w tytule; inna długość terminu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 31.12.2026 03:07 (część I): noworoczna impreza centrum handlowego wchodziła 2–3 razy z kolejnych postów tego samego konta –
         # Hili Mall 1–3.01 („The New Year Funzone”, „New Year Family Celebration…”, „Winter Wonderland 2027”) i Dalma Mall 1.01 („Hello 2027
         # New Year's Celebration”, „Winter, with Love New Year Celebration”). Reguła okazji z 28.12 wymagała jednego dnia i tej samej
