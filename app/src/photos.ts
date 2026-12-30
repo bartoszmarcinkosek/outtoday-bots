@@ -1882,6 +1882,13 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['98bba8d3-8bc5-46b9-9f38-cf45b2eb663a', ['festivals-1']],  // Zayed Festival New Year's Eve Drone and Fireworks Show – fajerwerki nad festiwalem dziedzictwa (Al Wathba, bez morza) (31.12)
+  ['dd30af8d-6871-4b7b-833d-c1d2414408e2', ['festivals-1']],  // Drone Show, Sheikh Zayed Festival – jw., droneshow-1 pokazuje wybrzeże
+  ['98c2fb03-da5a-4c1a-84b3-c9ccab0ee189', ['martial_arts-1']],  // Weekly Competitions at Fujairah Martial Arts Club – walka na macie przed widownią (Unsplash)
+  ['4d492853-f0da-44ed-90b4-7412a42d05d9', ['lunch-50']],  // New Year's Day Three-Course Lunch, CÉ LA VI – dania na białym obrusie
+  ['ce0967d6-6d9c-4d51-87f2-0bcef21211c8', ['sports_bar-60']],  // New Year's Day Brunch, Buffalo Wings & Rings – bar sportowy z jedzeniem
+  ['7a6b293c-f4fe-4f2f-a151-daa8f1d491d1', ['lunch-1']],  // New Year's Day Peruvian Lunch, COYA Abu Dhabi – lunch przy oknie
+  ['8df13c6c-9809-46ce-89ac-c5c32260cfa6', ['airsoft-1']],  // World Airsoft Games 2027, Al Ain – gracze airsoft w terenie (Unsplash)
   ['c307c5f7-7845-4ff7-a272-6ae977ec004a', ['lunch-1']],  // 30.12: New Year's Day Lunch at Brasserie Boulud – elegancki lunch przy białym obrusie
   ['27dcd897-87a4-44dd-a015-f6c03e4c5b87', ['horse-1']],  // 30.12: Autism-Friendly Emirates Super Saturday – wyścigi konne, jak inne karty Meydan
   ['117c56cf-f59f-40d5-b8ed-31fd9a8c9865', ['ladies_night-1']],  // 30.12: (Women Only) The Pretty Little Evening – same kobiety, było: DJ mężczyzna
