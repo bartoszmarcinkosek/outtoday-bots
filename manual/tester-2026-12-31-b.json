@@ -1,0 +1,18 @@
+{
+ "note": "Tester B 31.12.2026: 140 kart (najdawniej oglądane: miejsca, oferty, wydarzenia 2027). Odrzucone: Surfex 2027 (targi branżowe B2B), International Education Show (targi edukacyjne – nie wyjście). Oferty bez miejsca na karcie – nazwa lokalu dopisana ze strony lokalu: Set Business Lunch (Hutong, DIFC), Ladies Night (McG's Al Barsha), Ladies' Night (Bar Du Port RAK), Happy Hour (Mamazonia), Wings Wednesday (Buffalo Wings & Rings).",
+ "update_event_ids": [],
+ "reject_event_ids": ["71c8d836-a46d-4aa9-af30-2eade68ee084", "dfb23dfe-1f1b-41e8-bbdd-51c5e79482db"],
+ "update_deal_ids": [
+  {"id": "5d45b2e2-d621-48f7-8f7a-fe6449824ba6", "set": {"title": "Set Business Lunch at Hutong", "venue": "Hutong, DIFC"}},
+  {"id": "5cd21727-152b-43e9-9f08-67af38bb76d3", "set": {"title": "Ladies Night at McG's Al Barsha", "venue": "McG's by McGettigan's Al Barsha"}},
+  {"id": "55b8409b-1d43-4a0c-8dd9-2318f1599f07", "set": {"title": "Ladies' Night at Bar Du Port RAK", "venue": "Bar Du Port (BDP Beach), Ras Al Khaimah"}},
+  {"id": "5e1e5d5c-f8e5-46fb-87a6-9fafc9d995ef", "set": {"title": "Happy Hour at Mamazonia", "venue": "Mamazonia"}},
+  {"id": "587ca82b-9c48-4428-939d-41340910965e", "set": {"title": "Wings Wednesday at Buffalo Wings & Rings", "venue": "Buffalo Wings & Rings (Dubai branches)"}}
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
