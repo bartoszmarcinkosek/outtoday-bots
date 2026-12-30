@@ -1,0 +1,60 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7",
+   "set": {
+    "lat": 24.803918,
+    "lng": 56.148476
+   }
+  },
+  {
+   "table": "places",
+   "id": "2710faf6-8990-4371-934a-04b47885c96a",
+   "set": {
+    "lat": 25.234617,
+    "lng": 55.32679
+   }
+  },
+  {
+   "table": "places",
+   "id": "1d79fab2-4fd4-4d8b-a9f3-de4be1196b25",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "24b9b1a4-7a86-4e64-a7e8-35cc4874b98e",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "2f81b70d-8990-4371-934a-04b47885c96a",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "ae22c12c-3073-4230-8c0e-926c3083d342",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  },
+  {
+   "table": "places",
+   "id": "b181bb55-adf6-42f3-b990-e21bba35dcdc",
+   "set": {
+    "lat": 25.125632,
+    "lng": 55.857053
+   }
+  }
+ ]
+}

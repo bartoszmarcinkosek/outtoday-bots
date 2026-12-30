@@ -1,0 +1,11 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "95fc3b10-4979-43f2-9fce-d9196186f7bb",
+   "set": {
+    "start_time": "10:00"
+   }
+  }
+ ]
+}
