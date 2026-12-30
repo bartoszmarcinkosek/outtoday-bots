@@ -540,3 +540,7 @@ PRICE_SAYS_FREE 5b12db7f-3f80-4c58-b551-72b94a357234  # standardowy tekst Meetup
 PRICE_SAYS_FREE 7d28387d-d7b4-43d8-bb48-d7331569a77d  # standardowy tekst Meetup, 29.12
 PRICE_SAYS_FREE 8dc7d3dc-3b6f-4599-9f1f-90fc16ad6ae9  # standardowy tekst Meetup, 29.12
 PRICE_MISMATCH d0c0cdc6-8409-434f-86c2-6813095dffee  # cena od AED 1,000 zgodna z price_text; 1500 to wyższy pakiet, 29.12
+LONG_EVENT 16954434-c3ff-4186-abb6-76c08c590bcb  # wystawa badawcza Jameel Library do 1.02.2027 (strona), 30.12
+LONG_EVENT 98e16cc6-aeac-4a16-854b-e3e0acb45d33  # stałe zajęcia Drawing at the Museum, Louvre AD, 30.12
+PRICE_SAYS_FREE f24885b9-a597-4c25-bc43-0d4e048e010c  # standardowy tekst Meetup, 30.12
+TIME_MISMATCH 30c945f5-d213-4858-b5c4-4dc0a14d25f3  # godziny 12–19 ustawione wg posta, 30.12

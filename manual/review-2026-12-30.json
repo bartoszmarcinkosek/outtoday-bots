@@ -1,0 +1,60 @@
+{
+ "note": "Przegląd dzienny 30.12.2026: nocne boty ruszyły same; odczyt zwrotny – 3 rozbieżności celowe (późniejsze poprawki kontroli treści / autopoprawka opisu), nic do ponowienia; brak oczekujących wydarzeń i zmian; 28 ofert oczekujących ukrytych celowo do potwierdzenia u lokalu zostaje; samozatwierdzone odrzucone: jacht NYE z konta przewodnika (agregator), Meetup Women Only Pretty Little Evening (wróciło), Ski Club Ski Dubai (program z zapisami – wróciło), Meetup Coffee Meets Conversations, gra z kośćmi Nour Arjaan (promocja bez dnia i godziny); poprawione: Drawing at the Museum (Louvre AD – tytuł, kategoria, link), godziny The Nine na 1.01, bez godziny 00:00 dla fajerwerków w Ajmanie, miejsca: Hampton by Hilton Marjan Island, Yas Marina, Madinat Zayed (Al Dhafra), kategoria Wellness at Al Qana.",
+ "reject_event_ids": [
+  "855953a7-f234-4477-a18a-c5613e319ef3",
+  "117c56cf-f59f-40d5-b8ed-31fd9a8c9865",
+  "b0ac84e3-0b11-413d-9a67-3adffe178155",
+  "a2a7b504-a6b7-4459-b43a-a46f0c33808e"
+ ],
+ "reject_deal_ids": [
+  "f237df4c-5ab5-4a93-be42-f358e10ce895"
+ ],
+ "update_event_ids": [
+  {
+   "id": "98e16cc6-aeac-4a16-854b-e3e0acb45d33",
+   "set": {
+    "title": "Drawing at the Museum",
+    "category": "classes",
+    "official_url": "https://www.louvreabudhabi.ae/en/whats-on/drawing-at-the-museum",
+    "description": "A recurring drawing session at Louvre Abu Dhabi, where visitors sketch in the museum's galleries."
+   }
+  },
+  {
+   "id": "30c945f5-d213-4858-b5c4-4dc0a14d25f3",
+   "set": {
+    "start_time": "12:00",
+    "end_time": "19:00"
+   }
+  },
+  {
+   "id": "792ad6c7-5c30-482d-95cf-bf6632792b91",
+   "set": {
+    "start_time": null
+   }
+  },
+  {
+   "id": "5a2edca8-c9a2-4388-a94f-dadc29e6e121",
+   "set": {
+    "venue": "Yas Marina"
+   }
+  },
+  {
+   "id": "630ef8a3-564e-4c7c-9c38-974186f114c6",
+   "set": {
+    "venue": "Hampton by Hilton Marjan Island"
+   }
+  },
+  {
+   "id": "904a957f-39ca-4e87-94da-e69e2cb057f8",
+   "set": {
+    "venue": "Madinat Zayed, Al Dhafra Region"
+   }
+  },
+  {
+   "id": "fe035bc7-3abe-4c67-a76b-c494bf8a8895",
+   "set": {
+    "category": "community"
+   }
+  }
+ ]
+}
