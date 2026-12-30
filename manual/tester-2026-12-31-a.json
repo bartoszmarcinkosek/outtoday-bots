@@ -1,0 +1,17 @@
+{
+ "note": "Tester A 31.12.2026: 140 kart (20 miejsc bez odznaki, 43 nowe, 36 wydarzeń najbliższego tygodnia, reszta najdawniej oglądane). Odrzucone: Under the Stars NYE (Desi Night) – ten sam wieczór w Zabeel Park co karta z Platinumlist z pełnymi godzinami; Hatta Winter Festivals (in Arabic) – to samo co 11th Hatta Honey & 4th Agricultural Festival, a miejsce z innej części emiratu (Al Marmoom); Friday Quiz Night – karta nie mówi, w którym barze. Poprawione tytuły: Gala Dinner – Flavours, Race Programme (Ski Dubai), Sunday Funday is Back, NYE 2026 Dinner at Movie Club. Typ oferty: Classic Afternoon Tea (Bloom & Brew) day_pass → lunch. Odznaka Verified: XPark (xdubai.com – Kite Beach, Umm Suqeim).",
+ "update_event_ids": [
+  {"id": "06491a5b-9d11-4e24-ab9c-3a2c936668c3", "set": {"title": "New Year's Eve Gala Dinner at Flavours, Radisson Blu Al Ain"}},
+  {"id": "f9597937-5ea6-4f8f-b214-3185523e10d1", "set": {"title": "Kids' Ski Race Programme at Ski Dubai"}},
+  {"id": "45e560ca-b53e-4885-aa5a-e12e1034d732", "set": {"title": "Sunday Funday Music Bingo at Yas Bay"}},
+  {"id": "a117ad59-0ac9-4e3c-b150-07c3f7fe4897", "set": {"title": "New Year's Eve Dinner with Fireworks Views at Movie Club Restaurant & Lounge"}}
+ ],
+ "reject_event_ids": ["24e4af54-8c15-486e-9c16-ccfd10f352cc", "fc048c77-235d-4a8d-9287-887de668ed1a"],
+ "update_deal_ids": [{"id": "b828f28a-806d-400e-8a29-252326ee5024", "set": {"deal_type": "lunch"}}],
+ "reject_deal_ids": ["abbe9dc2-ba15-41ac-bec3-c6f4014bbc4f"],
+ "update_place_ids": [{"id": "7f5c2c36-e09c-4957-86fa-d10c741a36e2", "set": {"official_url": "https://www.xdubai.com/x-park-dubai", "area": "Kite Beach, Umm Suqeim"}}],
+ "reject_places": [],
+ "verified_place_ids": ["7f5c2c36-e09c-4957-86fa-d10c741a36e2"],
+ "checked_place_ids": [],
+ "fix_ids": []
+}

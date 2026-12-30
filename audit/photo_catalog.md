@@ -1197,3 +1197,6 @@ tactical-1 | (zdalne Unsplash) żołnierze w mundurach wspinają się na ścian�
 breakfast-7 | śniadanie na stole przy oknie z widokiem na palmy i morze: croissanty, dallah z kawą arabską, jajka z pomidorami, owoce, sok pomarańczowy; bez ludzi
 lm_jebel_jais-11 | widok z góry na kręte drogi serpentyny Jebel Jais wśród szarych gór, mgła w dolinach; bez ludzi
 lm_p_fujairah_museum-2 | wnętrze muzeum: sala z gablotami i żyrandolami, zdobiony sufit; bez ludzi
+lm_global_village-16 | Global Village nocą: pawilon z kopułami i wieżami podświetlony na zielono
+winter_fest-70 | zimowa dekoracja w centrum handlowym: niebieskie pufy-przejście, choinki, bałwan, dzieci i rodzice
+lm_v_rove_marjan-31 | lobby hotelu Rove (Al Marjan): drewniany sufit-instalacja, fotele, sofy
