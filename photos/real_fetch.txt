@@ -20,4 +20,3 @@
 # 3.12 – zamienniki po przeglądzie wyglądu (obejrzane arkusze)
 # 6.12 – Al Fahidi Fort Museum (nowe miejsce, prawdziwe zdjęcia fortu)
 # 30.12 – Hindu Temple Dubai (Jebel Ali), real-search, obejrzane: wejście świątyni, ludzie tyłem
-lm_p_hindu_temple_dubai-1 | https://upload.wikimedia.org/wikipedia/commons/2/2e/Jebel_Ali_Hindu_temple%2C_Dubai.jpg | Rohitshiv, CC BY-SA 4.0 | center
