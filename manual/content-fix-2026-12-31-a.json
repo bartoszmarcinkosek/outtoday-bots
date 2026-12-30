@@ -1,0 +1,371 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "88f8499f-8434-4ffa-8ed4-f838e5203389",
+   "set": {
+    "start_time": "16:55",
+    "description": "Al Ain FC's ADNOC Pro League fixture away to United, played at Al Maktoum Stadium in Dubai."
+   }
+  },
+  {
+   "table": "events",
+   "id": "01a6ffe8-be94-43f2-ad5d-944b30bdd029",
+   "set": {
+    "start_time": "21:30",
+    "end_time": "00:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f0a53356-8ca5-4d17-8fff-0d08776677db",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eaffa045-aa89-4a5e-929b-da6dfb83ad5a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4247a4dc-1d98-495c-8f74-5af6fc4fe09d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "42bd96e9-178c-4c4b-b8f3-8728f1f46e8f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45f0c797-54f5-4460-bdd3-9a8c3d8b8b04",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "59301fee-c8f3-442c-a997-1cc789e4b462",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8a40f71d-618f-47b2-9549-807f82cf443b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a4a1ac7a-ce49-4086-a296-0892239cd35e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b8633096-7cc7-4c58-b1ca-464765571c2b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e131dbd-0aef-4e12-9373-9065f4d8d789",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6ce18520-d0b2-4e68-9e39-e775d8b89628",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "10978191-08dd-4eff-af8e-4bb08879eba9",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ea88f5c0-a108-439f-8438-2294db8c8028",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "878e7e4c-7082-427d-a52d-a26f29838c4a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8e5646a8-6ff9-4bf0-8231-6bc46a52a54f",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5a2edca8-c9a2-4388-a94f-dadc29e6e121",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a233061-9ce5-4f69-84d1-0e0b7dfff19b",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "cdae358d-8d6f-4bf3-a01b-8915a8a4250a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1f892c77-eb50-4220-be98-9dc5fa723e3b",
+   "set": {
+    "price_text": "From AED 700"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ef72edaa-c4cc-430d-8e1c-6d1ab77c6600",
+   "set": {
+    "price_text": "From AED 750"
+   }
+  },
+  {
+   "table": "events",
+   "id": "599b708b-da52-42d2-bfb9-76bb005a54ed",
+   "set": {
+    "price_text": "From AED 349"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9ee66873-b235-4f4a-8373-de27cd4771b2",
+   "set": {
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-10",
+    "description": "A festive seasonal celebration at SeaWorld Yas Island with live shows and holiday fun for families."
+   }
+  },
+  {
+   "table": "events",
+   "id": "6d24f02e-e891-441c-868a-cc92eada7f8e",
+   "set": {
+    "venue": "COCO Dubai, Al Murooj, Downtown Dubai",
+    "price_text": "AED 400 minimum spend per adult · AED 150 per child under 12",
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b61688c-e397-4f4d-9824-61052bf30633",
+   "set": {
+    "description": "The Bay marks World Spaghetti Day with four pasta dishes from the chef, from a creamy carbonara to a seafood-packed frutti di mare."
+   }
+  },
+  {
+   "table": "events",
+   "id": "11687d82-c8a0-4aee-8125-e0b2c118bdbf",
+   "set": {
+    "price_text": "AED 99",
+    "venue": "Kidz Factory (Dalma Mall, Galleria Mall, Yas Mall)",
+    "kid_friendly": true,
+    "description": "A January play offer for children at Kidz Factory: 90 minutes of play yard access with wall and balloon splat, teddy fluid art and neon art."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a2c6232c-7bea-4772-bcfd-aa4ca020b450",
+   "set": {
+    "price_text": "AED 399 with soft drinks · AED 549 with house beverages"
+   }
+  },
+  {
+   "table": "events",
+   "id": "9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1",
+   "set": {
+    "price_text": "From AED 150"
+   }
+  },
+  {
+   "table": "events",
+   "id": "30c945f5-d213-4858-b5c4-4dc0a14d25f3",
+   "set": {
+    "end_time": null
+   }
+  },
+  {
+   "table": "events",
+   "id": "fe035bc7-3abe-4c67-a76b-c494bf8a8895",
+   "set": {
+    "is_free": true,
+    "price_text": "Free",
+    "description": "Burjeel Medical City brings a wellness week to Al Qana with complimentary VO₂ Max testing, lung health checks, on-site consultations with visiting doctors and interactive challenges."
+   }
+  },
+  {
+   "table": "events",
+   "id": "06491a5b-9d11-4e24-ab9c-3a2c936668c3",
+   "set": {
+    "description": "Gala dinner at Flavours in Radisson Blu Hotel & Resort, Al Ain, with fresh oysters, carving stations and live performances as guests dance into 2027."
+   }
+  },
+  {
+   "table": "events",
+   "id": "4d04f591-ac5d-4ed9-9b70-f581db4a7b0d",
+   "set": {
+    "description": "Valeron brings the signature sound of Mykonos to Nammos Dubai for a single day of music and island atmosphere."
+   }
+  },
+  {
+   "table": "events",
+   "id": "af3eb621-8607-4ef1-ad8a-7da1c5849b03",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "f1c0df95-76fa-4f1f-b261-a4134b4e4587",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "From AED 545 adult (13+) · AED 225 child (6–12)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a505ba65-4e9b-4a1d-82a9-a3d6c95f974b",
+   "set": {
+    "kid_friendly": true,
+    "price_text": "From AED 1,399 adult · AED 1,299 child (3–11)"
+   }
+  },
+  {
+   "table": "events",
+   "id": "45c55cd2-1441-44aa-9906-8ffc81a17ac3",
+   "set": {
+    "kid_friendly": true,
+    "description": "A charity run for children and young people aged 5 to 18 at University City, Sharjah, raising funds for The Big Heart Foundation's work with vulnerable children and families."
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3588333-ae26-43d2-9e9d-fc1a7c8d0dcf",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "bf5e18e7-6699-4bf4-8046-cb035f06f182",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "1607ae36-2253-49ef-8f94-1cf10f12721c",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "8ad449ad-b623-40c1-9056-c8337f74416d",
+   "set": {
+    "title": "Hello 2027: Glitter, Glam & Groove at Dalma Mall",
+    "description": "A New Year's Day celebration at Dalma Mall with golden-era music, retro dance performances and live singing by Emirati artist Abdulla Al Shamshi, known as Not So Human."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2228105e-a2f1-47ad-bf73-9100a2439bb5",
+   "set": {
+    "description": "Egyptian presenter Ahmed El-Ghandour, known as El Daheeh, returns to Dubai with a new live special about marriage and relationships, presented by Kalam Fadi. For ages 16 and over."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3e3ab71a-bd90-4241-b19b-41ed8c6503d6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "b828f28a-806d-400e-8a29-252326ee5024",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "292f0caa-5851-4ce7-84e2-258a37170ddd",
+   "set": {
+    "valid_until": "2027-02-28"
+   }
+  }
+ ],
+ "verified_event_ids": [
+  {
+   "id": "01a6ffe8-be94-43f2-ad5d-944b30bdd029",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "1f892c77-eb50-4220-be98-9dc5fa723e3b",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "ef72edaa-c4cc-430d-8e1c-6d1ab77c6600",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "599b708b-da52-42d2-bfb9-76bb005a54ed",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "f1c0df95-76fa-4f1f-b261-a4134b4e4587",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "a505ba65-4e9b-4a1d-82a9-a3d6c95f974b",
+   "date": "2026-12-31"
+  },
+  {
+   "id": "af3eb621-8607-4ef1-ad8a-7da1c5849b03",
+   "date": "2026-12-31"
+  }
+ ]
+}

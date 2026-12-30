@@ -1,0 +1,68 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "fe035bc7-3abe-4c67-a76b-c494bf8a8895",
+   "set": {
+    "lat": 24.4023,
+    "lng": 54.4977
+   }
+  },
+  {
+   "table": "events",
+   "id": "0d2a3987-9a5e-4b44-88e0-9ccb32bde5fc",
+   "set": {
+    "lat": 25.769184,
+    "lng": 55.938551
+   }
+  },
+  {
+   "table": "events",
+   "id": "e6194225-3de1-4165-abb4-16ef33e94c6c",
+   "set": {
+    "lat": 24.971331,
+    "lng": 55.184972
+   }
+  },
+  {
+   "table": "events",
+   "id": "c17ef0c5-2b39-44a0-a869-52b5b3adccda",
+   "set": {
+    "lat": 25.099875,
+    "lng": 55.154914
+   }
+  },
+  {
+   "table": "places",
+   "id": "59e9ff63-c94a-4ce3-a58e-eec0e1fb92cb",
+   "set": {
+    "lat": 24.406324,
+    "lng": 54.543376
+   }
+  },
+  {
+   "table": "places",
+   "id": "b6ac999e-be50-44c6-bc6e-9f5f4029881f",
+   "set": {
+    "lat": 24.919855,
+    "lng": 55.00868
+   }
+  },
+  {
+   "table": "deals",
+   "id": "e0a91f84-ceff-4364-963b-fb4399bd0f63",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  },
+  {
+   "table": "deals",
+   "id": "f278a12e-a692-4bd2-be21-18f9bbcf67a4",
+   "set": {
+    "lat": null,
+    "lng": null
+   }
+  }
+ ]
+}
