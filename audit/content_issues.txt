@@ -2496,3 +2496,40 @@
 2026-12-30 | event | 9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1 | New Year's Eve with Argy at Ushuaïa Dubai Harbour | price_text | Upper price of AED 75000 for a New Year's Eve ticket is implausible; likely a table or bottle package or a currency error. | open
 2026-12-30 | event | 24e4af54-8c15-486e-9c16-ccfd10f352cc | Under the Stars: New Year's Eve (Desi Night) | kid_friendly | Marked not kid-friendly, but the description calls it a family-friendly event with a VIP option and festive food. | open
 2026-12-30 | event | 98e5d3a3-739c-4cf3-b3b4-ebc495d06e9e | Guided Hiking Adventure through Wadi Wurayah | title | Duplicate of the Wadi Wurayah hiking card dated 2027-01-10; same trip, same description, listed twice. | open
+2026-12-31 | place | 0e10e40e-352d-431a-8a9b-945b6be18b71 | The Royal Stables | ladies_only | Description says lessons from age 12 are for ladies only, but the card is not marked ladies_only. | open
+2026-12-31 | place | 29f6c88d-ac5d-46d7-b3d6-04592e903e16 | Mangrove National Park | hours_text | Lists only Monday and Tuesday with a 'not listed' note; 12:00 AM closing is implausible and the hours are incomplete. | open
+2026-12-31 | place | 29f6c88d-ac5d-46d7-b3d6-04592e903e16 | Mangrove National Park | description | Duplicates the Eastern Mangroves boardwalk card, which describes the same Mangrove National Park kayaking and boardwalk experience. | open
+2026-12-31 | place | 419b1b74-bcd1-4495-a691-fdfe081c1848 | Souk Qaryat Al Beri | description | Describes a studio-like experience rather than what visitors do; reads as the venue's mission statement. | open
+2026-12-31 | place | 4a87d9cf-4e1d-44fb-a65c-a9f8dc798bee | Hassa Buweid Castle | is_free | Open hilltop fort with views and no stated admission price; is_free false looks unsupported. | open
+2026-12-31 | place | d5191b33-4fb2-413f-828e-6fb6b56f8b8d | Masfout Castle | is_free | Open hilltop watchtower with wide views and no stated price; is_free false looks unsupported. | open
+2026-12-31 | place | 3428afed-2a9a-481b-9066-f5db2b17b20c | Al Boma Tower (Masfut) | is_free | Open hilltop watchtower with a viewpoint and no stated price; is_free false looks unsupported. | open
+2026-12-31 | place | 8f9d6d1c-82fb-434e-8665-291eefc4bec3 | Al Ain Adventure | is_free | Hours are listed, but no price is given for the rafting, kayaking and surf activities; price status is unclear. | open
+2026-12-31 | place | cc1d4af3-d6b0-4037-bb57-adffa3ebf74a | Al Hili Oasis | is_free | is_free is false on an open public oasis with no price given; should be free or a price stated. | open
+2026-12-31 | place | 238dbcb9-2fe8-4ce9-b3b7-f6b91fc83f63 | Al Qattara Oasis | is_free | is_free is false on an open public oasis with no price given; should be free or a price stated. | open
+2026-12-31 | place | cdc7e56e-357d-4969-9a77-cc9466ffc1a2 | Al Barsha Pond Park | is_free | Open public neighbourhood park with no price stated, yet marked not free. | open
+2026-12-31 | place | b7e7326e-e8f6-4f7a-b5d4-b8b2f60bc839 | The Courtyard Playhouse | category | A community theatre for improv and comedy is filed under museums. | open
+2026-12-31 | place | 3f38136d-2629-4ab1-b50c-2ff03fefa590 | Cinema Akil | category | An arthouse cinema is filed under museums rather than a cinema or film category. | open
+2026-12-31 | place | 6f5ca938-ddbd-4872-93f1-39358833f80f | Historical Documents Centre | hours_text | Friday 8 AM – 11:30 PM is implausible for this centre; the closing time is likely 11:30 AM. | open
+2026-12-31 | place | 3791580f-3c8e-4a6c-a4bd-be284e2bb25c | Hindi Lane | is_free | Open public alley and market with no price stated, yet marked is_free false. | open
+2026-12-31 | place | a8186e03-32c5-4829-8d4e-f56e1a8544f9 | Creek Park | is_free | Open public park with no price stated, yet marked is_free false. | open
+2026-12-31 | place | 780e9451-0c40-410d-9f8e-320bf6188513 | Dubai Municipality Museum | hours_text | Friday is listed with two different hours, and Sunday is both open 9–5 and closed. | open
+2026-12-31 | place | fa2d33bd-387e-4118-bfda-845fd09302e0 | Dubai Opera | category | Dubai Opera is a performing arts venue, not a museum; category should be arts or similar. | open
+2026-12-31 | place | 835a735d-fe79-4398-9203-f5057fa88ba9 | Hatta | is_free | Hatta is an open mountain area with a dam and villages, yet is_free is false with no price stated. | open
+2026-12-31 | place | e8554278-d060-48ef-bad8-49d5188f02b9 | Mohammed Bin Rashid Library | is_free | Set to paid with no price stated; a public library like this is normally free to enter. | open
+2026-12-31 | place | 11d073f8-67c8-46e0-a9a0-9cf6691e9a02 | Jumeirah Mosque | is_free | Marked paid with no price, but a mosque open for guided visits is a free public place. | open
+2026-12-31 | place | 7cb62b39-66d3-4ac1-aaa3-8a541334f284 | Mushrif Park | is_free | Marked paid with no price, but Mushrif Park is an open public park with no stated entry fee. | open
+2026-12-31 | place | a537fdbd-89b6-48e3-9911-0bc83c41fc5b | Zabeel Park | is_free | Zabeel Park is an open public park with no price stated, yet is_free is false. | open
+2026-12-31 | place | b3023289-6f64-4bac-9369-524d77c55a27 | Al Aqah Beach | is_free | Al Aqah Beach is an open public beach with no price stated, yet is_free is false. | open
+2026-12-31 | place | fc3ec583-9b8e-4d3f-b416-ce38541275a8 | Madha & Nahwa (Omani exclave) | description | Madha is an Omani exclave, so the place lies outside the UAE, yet the card is filed as a Fujairah day trip. | open
+2026-12-31 | place | f81fe899-f261-414d-838b-3c10ca0a8448 | Wadi Dahir Sulphur Pools | is_free | Open natural wadi with no stated price, yet is_free is false. Likely free to access. | open
+2026-12-31 | place | 40d72064-a0af-4837-b7ad-87e8bb867ca6 | Jebel Faya (Faya Palaeolandscape) | is_free | Marked as paid with no price, but this is an open desert archaeological site, which should be free. | open
+2026-12-31 | place | 3948ce64-f089-48ec-b93c-961fa5952455 | Al Hamriyah Beach | is_free | Marked as paid with no price, but the text describes a family public beach. | open
+2026-12-31 | place | bd4b1ae8-7916-4e1c-9164-5332e8cc60ee | Al Qasba | is_free | Marked as paid with no price, but a canal-side promenade is an open public place. | open
+2026-12-31 | place | f3c8ef89-ade6-4e76-ae6c-ae456ff1fbd1 | Kalba Clock Tower | is_free | Marked as paid with no price, but this is an open public viewpoint on the corniche. | open
+2026-12-31 | place | 177d1175-252e-4af1-a331-dc094d35db8b | Heart of Sharjah | is_free | Historic quarter with open souqs is an open public area, yet is_free is false with no price stated. | open
+2026-12-31 | place | b5b65fe1-65e2-49fe-af56-f0abe095650e | Al Hefaiyah Lake | is_free | Open lake with walking path and picnic spots marked paid with no price stated; entry cost is unclear. | open
+2026-12-31 | place | f6e54a8b-47b4-46aa-8bd5-03f41d0a1006 | Flag Island | is_free | Open public island with no stated entry fee, yet is_free is false. | open
+2026-12-31 | place | 3a6d2fe7-38a3-4f56-9d2a-e746da3535ed | Souk Sharq | is_free | Open public souk with no stated price, yet is_free is false. | open
+2026-12-31 | place | 7f2dd42e-56c0-4bc3-a7ec-0286b4b394df | Shees Village | is_free | Open mountain village with no stated price, yet is_free is false. | open
+2026-12-31 | place | ad82cf62-be40-4b97-89aa-686e023ffc7a | Al Luluyah Beach | is_free | Public beach with no stated price, yet is_free is false. | open
+2026-12-31 | place | a4a41f29-b56f-4306-8289-df81a59de0ee | UAQ Ghost Village | is_free | Open old quarter you walk around for photos, with no price stated, yet is_free is false. | open
