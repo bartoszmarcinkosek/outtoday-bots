@@ -519,4 +519,5 @@ export const PHOTO_OFF = new Set<string>([
   '117c56cf-f59f-40d5-b8ed-31fd9a8c9865', // (Women Only) The Pretty Little Evening – AI 2026-12-29: Women-only event shows a man as the central figure, which contradicts the ladies-only card. (było dj-2)
   '45c55cd2-1441-44aa-9906-8ffc81a17ac3', // The Big Heart Foundation Race – AI 2026-12-29: Shows an art gallery, but the card is a running race. (było artfair-1)
   'f9597937-5ea6-4f8f-b214-3185523e10d1', // Race Programme – AI 2026-12-30: Seaside promenade at sunset doesn't fit an indoor ski-slope race programme at Ski Dubai. (było family-50)
+  '6c3f9a1d-2ead-470f-a9fd-6c1962ad76ee', // New Year's Eve at The Rage Oasis – AI 2026-12-30: The venue is an inland desert site in Liwa, but the photo shows a sea or beach. (było nye-4)
 ]);
