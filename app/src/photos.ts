@@ -213,7 +213,6 @@ const LANDMARKS: [RegExp, string][] = [
   [/al qa?ss?imi palace/i, 'lm_p_al_qassimi_palace'],
   [/hatta heritage village/i, 'lm_p_hatta_heritage_village'],
   [/fili fort/i, 'lm_p_fili_fort'],
-  [/hindu temple dubai|jebel ali hindu temple/i, 'lm_p_hindu_temple_dubai'],  // 30.12: prawdziwe zdjęcie (Wikimedia)
   [/moreeb/i, 'lm_p_tel_moreeb'],
   [/arabia.?s wildlife/i, 'lm_p_arabias_wildlife'],
   [/al qurm protected/i, 'lm_p_al_qurm_kalba'],
@@ -2940,7 +2939,7 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['3fb592c6-6302-4b8f-bfb2-5c9a81b40c02', ['lightfest-1']],  // Chinese New Year
   ['cc1db7cb-6147-40f1-860c-dbc197bd60b1', ['dibba_coast-60']],  // Abandoned Masjid Dibba – wybrzeże Dibby, do czasu prawdziwego zdjęcia meczetu
   ['c1f87478-2500-47a7-9cd6-a2a1ea26f1ef', ['parks-63']],  // Dolphin Park
-  ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['lm_p_hindu_temple_dubai-1']],  // Hindu Temple Dubai – prawdziwe zdjęcie wejścia (Wikimedia, 30.12)
+  ['c96cb8d8-780a-4364-836f-a4bbd542ae42', ['ragas-60']],  // Hindu Temple Dubai – do czasu prawdziwego zdjęcia świątyni (30.12: jedyne wolne zdjęcie z Wikimedia ma kolejkę i barierki – wyłączone 3.12)
   // 8.12 słabe zdjęcia z kontroli AI – zamienniki obejrzane w powiększeniu
   ['6dc0f4f6-5cf5-4c2e-922e-27d1576c9134', ['exhibition-53']],  // Yusuf – Line As Witness (1x1 Art Gallery): biała galeria zamiast tramwaju
   ['f755dc52-9e71-4131-9d62-5746f4a13656', ['exhibition-40']],  // The Worlds We Carry (Firetti Contemporary): galeria z obrazami
@@ -3359,14 +3358,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['366d6249-c482-48e5-a012-a496bb476429', ['kids_market-70']],  // 30.12 środa: Little Merchant Kids Market – stoiska dzieci w galerii (GPT 28.12, obejrzane)
   ['49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b', ['science_show-70']],  // 30.12 środa: Tesla Science Show (TODA) – cewka Tesli w kopule, było: promenada (GPT 28.12, obejrzane)
   ['375d82a7-217a-4deb-8256-dbb49985d6f4', ['hike_rocks-40']],  // 30.12 środa: Kebdah Canyon Bouldering Sunset Hike – szlak w górach, było: ścianka w hali
-  ['fe035bc7-3abe-4c67-a76b-c494bf8a8895', ['yoga-51']],  // 30.12 środa: Wellness at Al Qana – joga, było: gra planszowa
   ['f9597937-5ea6-4f8f-b214-3185523e10d1', ['snow-1', 'snow-80']],  // 30.12 środa: Race Programme (Ski Dubai) – stok, było: promenada nad morzem
   ['6ff3cb45-248f-4acb-b092-8a160f83c1a7', ['expo-1']],  // 30.12 środa: Abu Dhabi Autonomous Week – hala targowa, było: arabski festiwal z fajerwerkami
   ['b309643e-9030-43e1-99b4-8280800a4fa7', ['comiccon-1']],  // 30.12 środa: Animenia – konwent z cosplayerami, było: scena EDM
   ['bd9dbf55-c1b3-4fed-9e94-b56460b3291b', ['bee_garden-80']],  // 30.12 środa: Hatta Honey Festival – pszczelarz z plastrem miodu, było: scena EDM
   ['fc048c77-235d-4a8d-9287-887de668ed1a', ['festivals-1']],  // 30.12 środa: Hatta Winter Festivals – festiwal w stylu arabskim, było: scena EDM
   ['f9f796b5-9aac-409f-8b33-8a51ad8f02d8', ['happy_hour-5']],  // 30.12 środa: Draught Beer All Day – piwo z nalewaka, było: koktajl z shakera
-  ['0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b', ['brunch-5']],  // 30.12 środa: Festive Buffet Dinner at LEGOLAND Hotel – bufet, było: park z klockami
   ['a4710c98-e951-4350-b0a9-aecd46ad2b35', ['music-3']],  // 30.12 środa: Hussain Al Jassmi – koncert, scena z laserami (lm_khorfakkan_amph-2 wyłączone – AI), było: plac w dzień
   ['7328af86-4258-4663-a3e7-263448919333', ['yacht_night-1']],  // 30.12 środa: Evening 4 Hour Yacht Cruise – jacht wieczorem, było: Marina w dzień
   ['d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', ['desert_nye-1']],  // 30.12 środa: NYE Fireworks at the Hatta Sign – fajerwerki nad górami, było: napis w dzień
@@ -3376,6 +3373,13 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['97d5a3df-d242-4105-93e6-ca3222caf2a9', ['stars_desert-1']],  // 30.12 środa: Al Sadeem Observatory – Droga Mleczna nad wydmami, było: namioty tipi
   ['591a377d-7475-4525-bc92-650c207a072e', ['stars_desert-1']],  // 30.12 środa: Dubai Night Desert Safari with Stargazing – niebo nocą, było: wydmy w dzień
   ['2a3538a9-f408-41a0-b03e-7665a7eb0e71', ['jetski-1']],  // 30.12 środa: Jet Ski in the Desert – skuter wodny, było: pusta pustynia
+  ['6ce18520-d0b2-4e68-9e39-e775d8b89628', ['winter_fest-70']],  // 30.12 środa (przegląd Home): Winter Wonderland 2027 (Hili Mall) – zimowe atrakcje w galerii, było: scena EDM
+  ['630ef8a3-564e-4c7c-9c38-974186f114c6', ['nye-51']],  // 30.12 środa (przegląd Home): A Gala Under the Stars (Hampton Marjan) – fajerwerki nad morzem, było: scena EDM
+  ['24703bcd-8470-48e8-a26d-4d67de09a445', ['improv-70']],  // 30.12 środa (przegląd Home): Free Trial Class for Kids (Courtyard Playhouse) – zajęcia teatralne, było: latawiec w parku
+  ['15aa4902-9279-441c-8bd8-4ef50bae8815', ['desert_tent-1']],  // 30.12 środa (przegląd Home): Overnight Desert Glamping at Mleiha – namiot nocą, było: pusta wydma
+  ['69226ee5-b83a-4514-93fa-a2581518f4bb', ['xmas_kids_party-60']],  // 30.12 środa (przegląd Home): Season of Joy: Santa at Lulu Mall Fujairah – Mikołaj z dziećmi, było: choinka na plaży nocą
+  ['fe035bc7-3abe-4c67-a76b-c494bf8a8895', ['fitness-1']],  // 30.12 środa (przegląd Home): Wellness at Al Qana – trening grupowy (yoga-51: odkryte plecy na pierwszym planie)
+  ['0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b', ['brunch-4']],  // 30.12 środa (przegląd Home): Festive Buffet Dinner at LEGOLAND Hotel – bufet bez alkoholu (rodzinny hotel)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
