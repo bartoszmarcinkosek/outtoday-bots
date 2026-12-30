@@ -1,3 +1,4 @@
+# ZASADA 30.12.2026: nie robić nowych zdjęć z symbolami ZEA (flaga, godło, kandura/strój emiracki, portrety władców) – ani do apki, ani do postów.
 # Katalog zdjęć: co naprawdę widać na każdym pliku (uzupełnia nocny tester; jeden plik = jedna linia)
 # <plik> | co pokazuje zdjęcie (ludzie, miejsce, przedmioty)
 arabic-1 | trzech muzyków (oud, kanun, bęben) na scenie z arabskimi łukami, publiczność od tyłu

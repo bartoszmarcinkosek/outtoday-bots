@@ -71,10 +71,28 @@ def load():
     return j, pm
 
 
+def _symbols():
+    """ZASADA Bartosza (30.12.2026): w postach żadnych zdjęć z symbolami ZEA – flaga, godło, kandura/strój emiracki.
+    Nazwy z audit/photo_catalog.md (opis każdego zdjęcia); resztę łapie photo_ok."""
+    rx = re.compile(r"kandur|kanadur|gutr|abaj|abai|emirackich|emiraccy|emiratcz|flag\w* zea|flagi zea|z flagą|ayy?al|godł|portret (szejk|władc)", re.I)
+    out = set()
+    for line in open(os.path.join(ROOT, "audit/photo_catalog.md"), encoding="utf-8"):
+        if "|" in line and not line.startswith("#"):
+            name, desc = [t.strip() for t in line.split("|", 1)]
+            if rx.search(desc): out.add(name)
+    return out
+
+
+SYMBOLS = _symbols()
+
+
 def photo_for(pm, kind, rid):
     name = pm.get(f"{kind}:{rid}")
     if not name:
         return None
+    if name in SYMBOLS:   # zamiennik z tej samej puli, bez symboli; brak → pozycja bez zdjęcia
+        alt = photo_group(os.path.join(PHOTOS, name + ".jpg"))
+        return alt[0] if alt else None
     p = os.path.join(PHOTOS, name + ".jpg")
     return p if os.path.exists(p) else None
 
@@ -92,7 +110,8 @@ def photo_group(path):
     """Pula zdjęć tego samego tematu: brunch-40.jpg → wszystkie brunch-*.jpg."""
     import glob
     pre = re.sub(r"-\d+$", "", os.path.splitext(os.path.basename(path))[0])
-    return sorted(glob.glob(os.path.join(PHOTOS, pre + "-*.jpg")) + glob.glob(os.path.join(PHOTOS, pre + ".jpg")))
+    ps = sorted(glob.glob(os.path.join(PHOTOS, pre + "-*.jpg")) + glob.glob(os.path.join(PHOTOS, pre + ".jpg")))
+    return [q for q in ps if os.path.splitext(os.path.basename(q))[0] not in SYMBOLS]
 
 
 def unique_photos(items, recent, check=None):
@@ -282,7 +301,7 @@ def photo_ok(path):
     im = Image.open(path).convert("RGB"); im.thumbnail((768, 768)); b = io.BytesIO(); im.save(b, "JPEG", quality=85)
     key = os.environ["ANTHROPIC_API_KEY"].strip()
     q = ("This photo will be posted by a family-friendly UAE events account. Reply ONLY JSON {\"ok\": true/false, \"reason\": \"max 10 words\"}. "
-         "ok=false if: people in swimwear/bikini or revealing clothes are prominent; a child's face is clearly visible; readable text, brand logos or watermarks; "
+         "ok=false if: people in swimwear/bikini or revealing clothes are prominent; a child's face is clearly visible; the UAE flag, emblem or other national symbols, or people in Emirati national dress (kandura, ghutra, abaya) are visible; readable text, brand logos or watermarks; "
          "the photo is blurry, dark/grey or unattractive.")
     try:
         r = requests.post("https://api.anthropic.com/v1/messages", timeout=90, headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},

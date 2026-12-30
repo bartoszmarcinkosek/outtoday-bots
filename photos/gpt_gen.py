@@ -6,6 +6,7 @@ Zmienne: OPENAI_API_KEY (sekret), LIMIT (domyślnie 10, max 200), QUALITY (low/m
 import base64
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
@@ -18,6 +19,10 @@ MODEL = os.environ.get("MODEL") or "gpt-image-2.5-flare"
 OUT = os.environ.get("OUT") or "/tmp/gpt_out"
 ONLY = {x.strip() for x in (os.environ.get("ONLY") or "").split(",") if x.strip()}
 SUFFIX = ", natural colours, candid documentary photography, no text, no logos"
+
+# ZASADA Bartosza (30.12.2026): żadnych nowych zdjęć z symbolami ZEA (flaga, godło, kandura, portrety władców).
+NO_SYMBOLS = ", no flags, no national emblems or symbols, no kandura, ghutra or other Emirati national dress, no portraits of rulers"
+SYMBOL_RX = re.compile(r"\bflags?\b|kandura|kandoora|ghutra|abaya|ayy?ala|national day|emirati (men|man|woman|women|famil|people)|sheikh", re.I)
 
 if not KEY:
     print("BRAK sekretu OPENAI_API_KEY – nic nie generuję.")
@@ -32,6 +37,9 @@ for line in open(os.path.join(ROOT, "photos/lista_gpt.txt"), encoding="utf-8"):
     if ONLY and name not in ONLY:
         continue
     if name in have and not ONLY:
+        continue
+    if SYMBOL_RX.search(prompt):
+        print(f"POMIJAM (symbole ZEA) {name}")
         continue
     todo.append((name, prompt))
 # 3.12.2026 (Bartosz: „1 2 3 włączyć”): kolejka kart bez pasującego zdjęcia (photoOff.ts) – QUEUE_OFF=1.
@@ -62,6 +70,7 @@ for name, prompt in todo:
         text += SUFFIX
     if "Burj" not in text:
         text += ", no Burj Khalifa, no recognisable landmarks or skylines, no visible children's faces"
+    text += NO_SYMBOLS
     body = json.dumps({"model": MODEL, "prompt": text, "size": "1024x1536", "quality": QUALITY, "n": 1}).encode()
     req = urllib.request.Request("https://api.openai.com/v1/images/generations", data=body,
                                  headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
