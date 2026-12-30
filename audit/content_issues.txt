@@ -2483,3 +2483,16 @@
 2026-12-30 | event | 72675579-ce43-4d29-860c-a437ef4532af | Topgolf Dubai New Year's Eve Party | ig:start_date | 2026-12-31 [post: „Topgolf Dubai / 31 December”] | fixed
 2026-12-30 | event | 4192b596-ca6f-43af-91a4-4588b7cd90c4 | Desi New Year's Eve Celebration 2027 | sample | brak linku | open
 2026-12-30 | event | 29e0c9b6-cc48-430e-8267-3b59ae8bc173 | New Year's Eve Party at Courtyard | sample | brak linku | open
+2026-12-30 | event | fe035bc7-3abe-4c67-a76b-c494bf8a8895 | Wellness at Al Qana with Burjeel Medical City | is_free | Marked not free, but the description says the testing and checks are complimentary, so the card contradicts itself. | open
+2026-12-30 | event | a2c6232c-7bea-4772-bcfd-aa4ca020b450 | New Year's Eve Gala Dinner | price_text | "AED 399 soft" is unclear and garbled; probably means soft beverages, not a clear price label. | open
+2026-12-30 | event | 6ce18520-d0b2-4e68-9e39-e775d8b89628 | Winter Wonderland 2027 | description | Describes a listing rather than the event; says nothing about what visitors do at Winter Wonderland. | open
+2026-12-30 | event | 06491a5b-9d11-4e24-ab9c-3a2c936668c3 | Gala Dinner – Flavours | description | Description is cut mid-sentence at 'guests dance into'. | open
+2026-12-30 | event | 5e131dbd-0aef-4e12-9373-9065f4d8d789 | Eid Al Adha at Bluewaters | start_date | Eid Al Adha 2027 falls around mid-May, not late May; the dates look wrong. | open
+2026-12-30 | event | fc048c77-235d-4a8d-9287-887de668ed1a | Hatta Winter Festivals (in Arabic) | title | The title includes a page-language note "(in Arabic)", which is not part of the event name. | open
+2026-12-30 | event | 4d04f591-ac5d-4ed9-9b70-f581db4a7b0d | Valeron at Nammos Dubai | description | Refers to an Instagram bio link, which is a note about a post rather than a description of the event. | open
+2026-12-30 | event | 30c945f5-d213-4858-b5c4-4dc0a14d25f3 | New Year's Day at The Nine Gastropub | end_time | End time 19:00 conflicts with the description, where the quiz night closes the day after the 7pm happy hour ends. | open
+2026-12-30 | event | 30c945f5-d213-4858-b5c4-4dc0a14d25f3 | New Year's Day at The Nine Gastropub | kid_friendly | Marked kid-friendly, but it is a gastropub with happy hours and no child price or children's offer is stated. | open
+2026-12-30 | event | 5781c588-c608-4006-b6c4-d89333bb91f2 | The MINT Mix | is_free | Marked paid with no price_text, at an open public market plaza; the card gives no cost, so the flag is unsupported. | open
+2026-12-30 | event | 9a8944d4-5a5b-40eb-a33c-5fe5bd5f6bd1 | New Year's Eve with Argy at Ushuaïa Dubai Harbour | price_text | Upper price of AED 75000 for a New Year's Eve ticket is implausible; likely a table or bottle package or a currency error. | open
+2026-12-30 | event | 24e4af54-8c15-486e-9c16-ccfd10f352cc | Under the Stars: New Year's Eve (Desi Night) | kid_friendly | Marked not kid-friendly, but the description calls it a family-friendly event with a VIP option and festive food. | open
+2026-12-30 | event | 98e5d3a3-739c-4cf3-b3b4-ebc495d06e9e | Guided Hiking Adventure through Wadi Wurayah | title | Duplicate of the Wadi Wurayah hiking card dated 2027-01-10; same trip, same description, listed twice. | open
