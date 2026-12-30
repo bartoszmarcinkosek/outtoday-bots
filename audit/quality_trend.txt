@@ -20,3 +20,4 @@
 2026-12-28 | bez pinezki 179 (stare 178) | krótki opis 28 (stare 27) | miejsca bez godzin 111 (stare 110)
 2026-12-29 | bez pinezki 180 (stare 179) | krótki opis 27 (stare 27) | miejsca bez godzin 111 (stare 111)
 2026-12-30 | bez pinezki 175 (stare 174) | krótki opis 27 (stare 27) | miejsca bez godzin 111 (stare 111)
+2026-12-31 | bez pinezki 237 (stare 232) | krótki opis 27 (stare 27) | miejsca bez godzin 111 (stare 111)
