@@ -527,4 +527,9 @@ export const PHOTO_OFF = new Set<string>([
   '7b0f8866-f49d-40b6-ac12-411fca186097', // Quadrantids Meteor Shower Night in Al Qudra – AI 2026-12-30: Daytime sunset scene for a 23:00 overnight stargazing event (było lakes-1)
   'b69552a0-af9f-4bb5-8f41-01cd35b23a44', // Discover Old Dubai Teen Afternoon – AI 2026-12-30: Beach picnic doesn't match an urban Old Dubai souk and heritage walk for teens. (było family-4)
   'e529ee68-d64d-4f1d-a217-03842a53b32e', // The Fascia Fix 03: Resonant Breath – AI 2026-12-30: Shows a design meeting, not a breathwork and movement wellness class. (było workshop-80)
+  '11687d82-c8a0-4aee-8125-e0b2c118bdbf', // Super Splat & Play – AI 2026-12-30: Card is a children's soft-play venue; photo shows a theatre performance, a different kind of venue. (było theatre-40)
+  '858bf462-1e69-4961-bc8b-12a19c8ace5a', // EVA Volley Term 2 Volleyball Programme – AI 2026-12-30: Office or studio meeting scene, not a volleyball training class or any sport. (było workshop-80)
+  '8e303daa-ebbd-41ad-bc2f-14c01900846f', // Chocolate Rendezvous – AI 2026-12-30: Savoury fish dish, but the card is a chocolate pastry and crêpe breakfast. (było breakfast-31)
+  '4744e5fc-ef8e-4d4e-b758-1e26a56a6301', // Funcity Monthly Pass – AI 2026-12-30: Funcity is an indoor entertainment venue in a mall; this shows a beach resort pool. (było day_pass-6)
+  '59dfc716-38f7-479e-818c-1617df856bec', // Sunday Unlimited BBQ – AI 2026-12-30: Evening beach dinner picture for a noon Sunday BBQ lunch card (było dinner-50)
 ]);
