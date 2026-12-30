@@ -1031,10 +1031,10 @@ const NIGHT = new Set(['dj-1', 'dj-2', 'dj-41', 'nightlife-61',  // 27.12: nocny
   'nightlife-1', 'nightlife-2', 'happy_hour-6', 'happy_hour_dubai-1', 'lm_marina-1', 'food-3', 'food-4', 'food-5', 'food-6', 'market-1', 'market-2',
   'festivals-1', 'festivals-2', 'festivals-3', 'cinema-1', 'cinema-2', 'xmas-3', 'xmas-4', 'xmas-6', 'xmas-7', 'nye-1', 'nye-2', 'nye-3', 'nye-4', 'night_out-7', 'night_out-8', 'football-1', 'horse-1', 'motorsport-1',
   'padel-1', 'candlelight-1', 'candlelight-5', 'lm_p_dubai_garden_glow-1', 'lm_p_dubai_garden_glow-2', 'lm_palm-4', 'lm_marina-1', 'happy_hour-6']);
-const ALCOHOL_FILES = new Set(['xmas-121', 'xmas-122', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-111', 'xmas-114', 'pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4']);
+const ALCOHOL_FILES = new Set(['xmas-121', 'xmas-122', 'xmas-102', 'xmas-105', 'xmas-109', 'xmas-111', 'xmas-114', 'pizza_beer-80', 'dinner-9', 'brunch-1', 'brunch-5', 'brunch-8', 'dinner-1', 'dinner-4', 'nye-2', 'nye_italian-60']);  // 30.12: szampan na stole
 const SEA_STRICT = new Set(['xmas-9', 'xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'happy_hour-2', 'yoga-1', 'dinner-9', 'dinner-3', 'happy_hour-9', 'xmas-34', 'ladies_night-4', 'day_pass-2', 'fitness-2', 'breakfast-33', 'dinner-50', 'day_pass-50', 'happy_hour-40', 'happy_hour-51', 'nye-51', 'nye-52', 'dj-51', 'yoga-50', 'running-40', 'running-60', 'bbq-60', 'coastal_park-60']);  // + GPT partia 2: morze w kadrze – tylko gdy karta wspomina wybrzeże
 const COAST = /beach|seaside|sea view|marina|the palm|palm jumeirah|\bjbr\b|waterfront|corniche|island|creek|shore|coast|harbour|bluewaters|saadiyat|la mer|\bpier\b|lagoon|marjan|\bmina\b|madinat|dibba|fujairah|kalba|khor ?fakkan|al hamra/i;
-const SEA_FILES = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51']);  // + GPT partia 2: morze w tle
+const SEA_FILES = new Set(['xmas-100', 'xmas-102', 'xmas-104', 'xmas-116', 'happy_hour-61', 'italian-2', 'staycation-1', 'staycation-2', 'staycation-5', 'running-1', 'yoga-1', 'day_pass-6', 'happy_hour-2', 'happy_hour-9', 'ladies_night-4', 'fitness-2', 'running-60', 'beaches-51', 'day_pass-50', 'dinner-50', 'happy_hour-40', 'happy_hour-51', 'running-40', 'yoga-50', 'nye-40', 'nye-51', 'nye-52', 'dj-51', 'moon_beach-70']);  // + GPT partia 2: morze w tle
 // Metki rodzajów zdjęć: co na pewno jest w plenerze, a co pod dachem.
 const OUTDOOR_KEYS = new Set(['skydive', 'balloon', 'desert', 'camel', 'rally', 'kitesurf', 'beaches', 'sailing', 'boat', 'watersports', 'flying', 'zipline', 'bungee',
   'running', 'cycling', 'golf', 'trail_mountain', 'horse', 'horseriding', 'parks', 'nature', 'mangrove', 'lakes', 'surfpark', 'waterpark', 'daytrips', 'farm', 'cropfarm',
@@ -1890,7 +1890,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['30c945f5-d213-4858-b5c4-4dc0a14d25f3', ['roast-1']],  // 29.12: The Nine – brytyjski gastropub
   ['3e9a0115-9835-400f-b971-b043c11c5fef', ['kids_indoor-1']],  // 29.12: Flipped Popup w galerii, było: latawiec na trawie
   ['7b3213dd-09ed-4842-b754-e0f244188a0d', ['facepaint-2']],  // 29.12: Fujairah Mall – malowanie twarzy, było: latawiec
-  ['19eb6d49-649c-42f5-a7d2-714268a3b1b3', ['hike_rocks-40']],  // 29.12: Wadi Al Hayl – wędrówka, było: piknik nad morzem
   ['10978191-08dd-4eff-af8e-4bb08879eba9', ['kids_indoor-50']],  // 29.12: Hili Mall Funzone, było: piknik nad morzem
   ['dd2fee1b-0c95-4513-867e-3069e74c3142', ['happy_hour-61']],  // 29.12: Bar Du Port – drinki o zachodzie, było: mezze
   ['ab19d7de-ce09-41e6-8580-a61b7f7f90ff', ['day_pass-40']],  // 29.12: Rosé All Day przy basenie, było: kebab
@@ -1918,7 +1917,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a749d99e-f462-4190-bab8-4be690dbe524', ['dj-41']],  // Thursday DJ Night at West Bay Lounge – DJ, nie otwarta kuchnia z ogniem (tester A 30.12)
   ['7fde142f-2d72-45ec-8ae9-3c4119b46b0b', ['dj-2']],  // Skyline Thursdays (The Penthouse, FIVE Palm) – klub z DJ-em, nie zespół w pubie z cegły (tester A 30.12)
   ['1c6b74eb-e5ac-4154-8479-396bc4dde1a2', ['arabic-1']],  // Hani El Omary, Layal Abboud & Hala Kassir – arabski koncert w hotelu, nie fajerwerki nad nabrzeżem (tester A 30.12)
-  ['a4710c98-e951-4350-b0a9-aecd46ad2b35', ['lm_khorfakkan_amph-30']],  // Hussain Al Jassmi & Adam – koncert w amfiteatrze Khor Fakkan: zdjęcie tego miejsca (tester A 30.12)
   ['d7429683-e826-4746-8b3f-4b936fca0d55', ['horse_stable-1']],  // Ajman Arabian Horse Beauty Championship – pokaz koni arabskich, nie przejażdżka po wydmach (tester B 30.12)
   ['09c8188c-807c-435d-b7ac-a34261df1f3e', ['crazy_golf-40']],  // 3D Blacklight Minigolf Dubai – minigolf, nie automaty do gier (tester B 30.12)
   ['7efdacb3-4253-4cb2-b995-e897cc27daa7', ['theatre-1']],  // Afrobysara – Family of the Year: rodzinna komedia muzyczna w teatrze, nie klub z piwem (tester B 30.12)
@@ -1944,7 +1942,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c22f3c96-d558-44d5-8b08-a14466d5f16c', ['holi-1']],  // Rang Barse Holi 2027 – tłum w kolorowym proszku (Unsplash, obejrzane 27.12); żadne zdjęcie z paczki nie pokazywało Holi
   ['3a8f1073-0cd0-48dc-9bcc-d71362b2a917', ['classic_moto-1']],  // Classic Retro Moto Show – zabytkowy motocykl na zlocie (Unsplash, obejrzane 27.12); w paczce były tylko samochody i motocross
   ['5d2a0ffe-6bd5-49fa-8adf-b29d8973690b', ['taekwondo-1']],  // Fujairah Open 2027 (PULSE) – turniej taekwondo w hali (kontrola 27.12)
-  ['d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', ['lm_p_hatta-2']],  // New Year's Eve Fireworks at the Hatta Sign (sylwestry 26.12, obejrzane)
   ['37361863-94f6-44f3-a0ba-2b6509cb731b', ['nye-52']],  // New Year's Eve Beach Gala at Sandy Beach Hotel (sylwestry 26.12, obejrzane)
   ['37dd6d0d-8efa-4509-ab3e-50c3417f47d0', ['nye-50']],  // New Year's Eve at The Els Club (sylwestry 26.12, obejrzane)
   ['b1714eeb-622e-4d97-8bee-7eabfbe31806', ['nye-2']],  // MYA's Grand Opera New Year's Eve (sylwestry 26.12, obejrzane)
@@ -2090,7 +2087,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a5d49e03-6325-49e7-b59c-72e4a8951106', ['speedboat-1']],  // The Yellow Boats Dubai 99-Minute Tour (wycieczki partnerskie 24.12, obejrzane)
   ['12123265-c29e-4be2-83b2-9747aca04cb7', ['lm_downtown-13']],  // Dubai by Night City Tour (wycieczki partnerskie 24.12, obejrzane)
   ['63eb2a94-45ee-4074-92cc-6bd058498d5f', ['lm_al_fahidi-2']],  // Culture on Wheels – Old Dubai Trolley Tour (wycieczki partnerskie 24.12, obejrzane)
-  ['591a377d-7475-4525-bc92-650c207a072e', ['nature-1']],  // Dubai Night Desert Safari with Stargazing (wycieczki partnerskie 24.12, obejrzane)
   ['95745d71-54af-4bee-98d7-bb2580ec57c2', ['supercar-1']],  // Supercar Drive with Photo & Video Shoot (wycieczki partnerskie 24.12, obejrzane)
   ['53e2d0fe-e04c-400e-ae2c-0394b127e867', ['kayak_sea-1']],  // Kayak & Paddle Board Rental on Palm Jumeirah (wycieczki partnerskie 24.12, obejrzane)
   ['4c2579ce-0a98-4ed3-a911-f8fe79ffd0b5', ['quad_bike-1']],  // Guided Quad Bike Tour in Ras Al Khaimah (wycieczki partnerskie 24.12, obejrzane)
@@ -2325,7 +2321,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c7d50768-8ab4-49a1-99e1-12167b6b115c', ['walking_tour-1']],  // tester 18.12: rzeźby plenerowe, nie galeria w hali
   ['676a0583-cbfc-4538-88ef-0de00bbb7bf9', ['salsa_ladies-70']],  // Ladies Night: Cool Latin Moves (Réunion, Sofitel RAK) – Bartosz 20.12: Unsplash słaby → GPT salsa_ladies-70 (same kobiety, sukienki)
   ['87a270bc-aed3-4f95-91dc-fa65e41f809d', ['flowerfarm-1']],  // The Second Winter Farmers' Gathering (RAK) – ogród z grządkami zamiast gry planszowej
-  ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-4']],  // NYE Welcome Dinner, Links Restaurant (RAK) – fajerwerki bez panoramy wieżowców
   ['4abf83b0-95e5-48c0-a190-ba0c1afbedc8', ['brunch-11']],  // Starlight Brunch (CÉ LA VI Dubai) – wieczorny brunch z widokiem na Downtown, nie dzienne śniadanie (kontrola 17.12)
   ['3cdb9079-500a-4a7f-b20a-7e674bc67da6', ['dinner-50']],  // Romantic Dinner at the Beach (Fairmont Ajman) – stolik na plaży o zachodzie
   ['0e3c2ae8-a852-4ed2-a5d9-2b1ec39cc409', ['happy_hour-8']],  // Wine and Dine at Bar Muda – wino i deska serów
@@ -2497,7 +2492,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['d4d15cbc-4657-4929-a1a2-5f39f051e2e0', ['ice_rink-1']], // 14.12 Skate Gate
   ['711a33f1-9f10-4fbd-8e25-c70ac7da6761', ['waterpark-91']], // 14.12 Jungle Bay Waterpark
   ['b716f4b9-1ff2-41f7-b699-eef1581e92b9', ['horse_stable-1']], // 14.12 Kaber Stables
-  ['97d5a3df-d242-4105-93e6-ca3222caf2a9', ['desert-33']], // 14.12 Al Sadeem Observatory
   ['e813ee5e-fb77-4ef4-94a2-f9dd6b189a21', ['arcade-90']], // 14.12 Magic Planet City Centre Ajman
   ['e6c35a82-bbc8-4dc9-8374-95b18b99b85e', ['beaches-6']], // 14.12 Longbeach Campground
   ['a1afa7e2-ce8b-4c76-bcc8-a6fae868c2f2', ['dam-1']], // 14.12 Wadi Al Hayl Dam
@@ -3042,7 +3036,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['5cb2a3a1-f985-4a15-ad14-e217b119b68a', ['lm_marina-3']],  // Dubai Marina Three-Hour Yacht Tour with Lunch – jachty w Marinie
   ['636d231e-2fc5-4076-b0f8-78921a34538e', ['lm_marina-7']],  // Dubai Marina Dinner Cruise – rejs: statek wycieczkowy w Marinie (zasada nocnej pracy 10.12: rejs → zdjęcie łodzi; Ain Dubai nocą nie pokazywało łodzi)
   ['6a84175e-6272-4b0e-ae57-7f5dc4f2c4a8', ['lm_marina-5']],  // 2 Hour Yacht Tour in Burj Coastline – jachty w porcie
-  ['7328af86-4258-4663-a3e7-263448919333', ['lm_marina-3']],  // Evening 4 Hour Yacht Cruise – jachty w Marinie
   ['89920ab9-b3bd-4c40-af1b-84b1e01c5aaa', ['speedboat-1']],  // Black Boats Atlantis Tour – rejs motorówką zamiast widoku Palmy z góry
   ['9a70bb1a-b52f-4351-bb59-c1bdf2ab6be8', ['lm_marina-5']],  // Dubai Harbour Superyacht Experience – jachty w porcie
   ['a3445e35-7bb3-47d0-8533-b3aeed1bc270', ['speedboat-1']],  // 75-minute Yas Island Sightseeing Boat Tour (Abu Zabi) – łódź bez panoramy Dubaju (lm_yas-1 wyłączone: wymyślony budynek)
@@ -3081,7 +3074,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['a03700d2-733e-4782-9af2-7127b3b1ab93', ['lm_burj_khalifa-34']],  // Modern Dubai City Tour – Burj Khalifa, jak dotąd
   ['e4828e41-31e7-4af1-bbb7-7f468db4c027', ['lm_burj_khalifa-33']],  // Dubai City Tour With Blue Mosque And Burj Khalifa – Burj Khalifa za dnia (inne niż Modern Dubai City Tour)
   ['2af1e080-46a3-4f49-8be6-8469a140c2ab', ['lm_yas_marina_circuit-1']],  // Yas Marina Circuit Venue Tour – tor nocą z hotelem W (lm_yas_marina_circuit-13 miało banery z logo ADNOC)
-  ['2a3538a9-f408-41a0-b03e-7665a7eb0e71', ['desert-31']],  // Jet Ski in the Desert (Al Badayer) – wydmy o zachodzie, jak dotąd
   ['49bf657e-6c9b-4878-ac41-2605485c8a20', ['balloon-1']],  // Rising Sun Hot Air Balloon Ride (RAK) – balony nad wydmami, jak dotąd
   ['58db8e2d-285a-4aba-b6d7-68b1ab1e4d8d', ['lm_p_al_ain_oasis-2']],  // Private Al Ain City Tour – oaza Al Ain, jak dotąd
   ['5ed3c9ff-c04f-4e42-b1a6-04159bdb1911', ['lm_p_al_qasba-1']],  // Hop-On Hop-Off Sharjah – Al Qasba z kołem (inne niż Private Sharjah City Tour)
@@ -3356,6 +3348,33 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['c9479a1c-02f8-40da-894e-51aa74fd7e81', ['parks-50']],  // Khuzam Family Park (RAK) – alejka i trawniki, bez ludzi z bliska (inne miasto niż Mankhool)
   ['f1513d21-3602-4619-bff4-df231b67d5ad', ['parks-50']],  // Saadiyat Cooled Walkway (Bartosz 26.12) – zacieniona alejka wśród drzew, nie plaża Saadiyat
   ['dcd2db5b-3045-4344-80d3-7ebd87e076a4', ['softplay-92']],  // Kidz Factory Galleria – basen z piłkami, bez dzieci (inne niż Al Jimi i Al Hamra)
+  ['1907a535-e17f-47f9-bb92-68ee9539f86d', ['horseshow-70']],  // 30.12 środa: Furusiyya (ADREA) – jeźdźcy na koniach arabskich, było: galeria (GPT 28.12, obejrzane)
+  ['04d1808c-07a5-44dd-bd33-b70e1a5cf71f', ['winter_camp-70']],  // 30.12 środa: Terra Winter Camp – dzieci od tyłu na ścieżce przyrodniczej (GPT 28.12, obejrzane)
+  ['19eb6d49-649c-42f5-a7d2-714268a3b1b3', ['wadi_camp-70']],  // 30.12 środa: Wadi Al Hayl – wędrówka w wadi i biwak (GPT 28.12, obejrzane)
+  ['23833923-f949-4465-8ac0-011b38fd7bb8', ['moon_beach-70']],  // 30.12 środa: Moonrise at Marsana – księżyc nad plażą wieczorem, było: wydmy (GPT 28.12, obejrzane)
+  ['2623c687-37b8-4657-854f-638db12a7fd9', ['fencing-70']],  // 30.12 środa: Junior Foil Fencing – szermierka w hali, było: stadion (GPT 28.12, obejrzane)
+  ['323afbd0-206f-4ce3-8ba9-c2c169cdf058', ['winter_fest-70']],  // 30.12 środa: Winter Funfest (Dalma Mall) – zimowe gry w galerii (GPT 28.12, obejrzane)
+  ['a48b1075-cdf3-4e3f-8f98-f980e4c13558', ['winter_fest-70']],  // 30.12 środa: Season of Joy Winter Shows (Barari Outlet Mall) – zimowe atrakcje w galerii, było: promenada nad morzem
+  ['366d6249-c482-48e5-a012-a496bb476429', ['kids_market-70']],  // 30.12 środa: Little Merchant Kids Market – stoiska dzieci w galerii (GPT 28.12, obejrzane)
+  ['49cc4b0e-c483-4a29-9bf8-3a4a6f228d0b', ['science_show-70']],  // 30.12 środa: Tesla Science Show (TODA) – cewka Tesli w kopule, było: promenada (GPT 28.12, obejrzane)
+  ['375d82a7-217a-4deb-8256-dbb49985d6f4', ['hike_rocks-40']],  // 30.12 środa: Kebdah Canyon Bouldering Sunset Hike – szlak w górach, było: ścianka w hali
+  ['fe035bc7-3abe-4c67-a76b-c494bf8a8895', ['yoga-51']],  // 30.12 środa: Wellness at Al Qana – joga, było: gra planszowa
+  ['f9597937-5ea6-4f8f-b214-3185523e10d1', ['snow-2']],  // 30.12 środa: Race Programme (Ski Dubai) – stok, było: promenada nad morzem
+  ['6ff3cb45-248f-4acb-b092-8a160f83c1a7', ['expo-1']],  // 30.12 środa: Abu Dhabi Autonomous Week – hala targowa, było: arabski festiwal z fajerwerkami
+  ['b309643e-9030-43e1-99b4-8280800a4fa7', ['comiccon-1']],  // 30.12 środa: Animenia – konwent z cosplayerami, było: scena EDM
+  ['bd9dbf55-c1b3-4fed-9e94-b56460b3291b', ['bee_garden-80']],  // 30.12 środa: Hatta Honey Festival – pszczelarz z plastrem miodu, było: scena EDM
+  ['fc048c77-235d-4a8d-9287-887de668ed1a', ['festivals-1']],  // 30.12 środa: Hatta Winter Festivals – festiwal w stylu arabskim, było: scena EDM
+  ['f9f796b5-9aac-409f-8b33-8a51ad8f02d8', ['happy_hour-5']],  // 30.12 środa: Draught Beer All Day – piwo z nalewaka, było: koktajl z shakera
+  ['0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b', ['brunch-5']],  // 30.12 środa: Festive Buffet Dinner at LEGOLAND Hotel – bufet, było: park z klockami
+  ['a4710c98-e951-4350-b0a9-aecd46ad2b35', ['lm_khorfakkan_amph-2']],  // 30.12 środa: Hussain Al Jassmi – amfiteatr o zmierzchu (koncert wieczorem), było: plac w dzień
+  ['7328af86-4258-4663-a3e7-263448919333', ['yacht_night-1']],  // 30.12 środa: Evening 4 Hour Yacht Cruise – jacht wieczorem, było: Marina w dzień
+  ['d6ae84ea-5c3c-40c6-b7ca-dda9a74dbdd7', ['desert_nye-1']],  // 30.12 środa: NYE Fireworks at the Hatta Sign – fajerwerki nad górami, było: napis w dzień
+  ['6de79aa1-80e4-4789-a9cb-342e0dd79590', ['beaches-51']],  // 30.12 środa: Marsana Sunset Waves – plaża o zachodzie, było: wydmy
+  ['e1153a83-71bb-41ad-ac74-97ff19b72d68', ['nye-2']],  // 30.12 środa: NYE Welcome Dinner at Links Restaurant – stół sylwestrowy, było: tłum na plaży
+  ['fe4af716-770a-48f3-a357-86ba4177e3e8', ['nye-2']],  // 30.12 środa: NYE at Tong Thai – kolacja sylwestrowa, było: tłum na plaży
+  ['97d5a3df-d242-4105-93e6-ca3222caf2a9', ['stars_desert-1']],  // 30.12 środa: Al Sadeem Observatory – Droga Mleczna nad wydmami, było: namioty tipi
+  ['591a377d-7475-4525-bc92-650c207a072e', ['stars_desert-1']],  // 30.12 środa: Dubai Night Desert Safari with Stargazing – niebo nocą, było: wydmy w dzień
+  ['2a3538a9-f408-41a0-b03e-7665a7eb0e71', ['jetski-1']],  // 30.12 środa: Jet Ski in the Desert – skuter wodny, było: pusta pustynia
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
