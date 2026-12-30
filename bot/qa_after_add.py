@@ -391,6 +391,38 @@ def _joined_word(t1, t2, v):
     return False
 
 
+_DESC_CACHE = {}
+
+
+def _title_in_desc(e, o):
+    """31.12.2026: co najmniej 2 nietypowe słowa tytułu jednej karty występują w opisie drugiej (koncert w ramach gali, występ w ramach festiwalu)."""
+    if o["id"] not in _DESC_CACHE:
+        try:
+            r = db.get("events", {"select": "id,description", "id": f"eq.{o['id']}"})
+            _DESC_CACHE[o["id"]] = (r[0].get("description") or "") if r else ""
+        except Exception:
+            _DESC_CACHE[o["id"]] = ""
+    od, edsc = _DESC_CACHE[o["id"]].lower(), (e.get("description") or "").lower()
+    v = e.get("venue") or ""
+    a = [w for w in _twords(e["title"], v) if re.search(rf"\b{re.escape(w)}\b", od)]
+    b = [w for w in _twords(o["title"], v) if re.search(rf"\b{re.escape(w)}\b", edsc)]
+    return len(a) >= 2 or len(b) >= 2
+
+
+# 31.12.2026 03:07 (część I): „Eid Al Adha at Bluewaters” weszło z datą 27–29.05.2027 – strona opisuje zeszłoroczne święto (27.05.2026),
+# bot dopisał bieżący rok. Święta ruchome mają znane okna; data poza oknem = strona z poprzedniej edycji, karta czeka.
+_EID_WINDOWS = {("adha", 2026): ("2026-05-22", "2026-06-02"), ("adha", 2027): ("2027-05-11", "2027-05-23"), ("adha", 2028): ("2028-04-30", "2028-05-12"),
+                ("fitr", 2026): ("2026-03-15", "2026-03-26"), ("fitr", 2027): ("2027-03-05", "2027-03-16"), ("fitr", 2028): ("2028-02-22", "2028-03-04")}
+
+
+def eid_out_of_window(title, start_date):
+    m = re.search(r"\beid[ -]+(?:al|ul|el)[ -]+(adha|fitr)\b", (title or "").lower())
+    if not m or not start_date:
+        return False
+    w = _EID_WINDOWS.get((m.group(1), int(str(start_date)[:4])))
+    return bool(w) and not (w[0] <= str(start_date)[:10] <= w[1])
+
+
 def _occasion(t):
     """Okazja z tytułu: sylwester / Nowy Rok / Wigilia / Boże Narodzenie (ogólne „festive” to nie okazja – w jednym miejscu bywa ich kilka)."""
     t = (t or "").lower().replace("’", "'")
@@ -454,6 +486,8 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], f"wydarzenie już minęło ({e['start_date']}–{e.get('end_date')})")
     if ed < sd:
         out("FAIL", "event", e["id"], e["title"], "koniec przed początkiem")
+    if eid_out_of_window(e["title"], e["start_date"]):
+        out("FAIL", "event", e["id"], e["title"], "data święta Eid poza kalendarzem na ten rok – strona opisuje pewnie poprzednią edycję; sprawdź rok")
     yrs = re.findall(r"\b(20\d\d)\b", e["title"])
     if yrs and str(sd.year) not in yrs and str(ed.year) not in yrs:
         out("WARN", "event", e["id"], e["title"], f"rok w tytule {yrs} ≠ rok wydarzenia {sd.year}")
@@ -525,6 +559,28 @@ for e in {x["id"]: x for x in events}.values():
                        and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i okazja): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 31.12.2026 03:07 (część I): noworoczna impreza centrum handlowego wchodziła 2–3 razy z kolejnych postów tego samego konta –
+        # Hili Mall 1–3.01 („The New Year Funzone”, „New Year Family Celebration…”, „Winter Wonderland 2027”) i Dalma Mall 1.01 („Hello 2027
+        # New Year's Celebration”, „Winter, with Love New Year Celebration”). Reguła okazji z 28.12 wymagała jednego dnia i tej samej
+        # godziny albo tego samego linku. Teraz: centrum handlowe („mall” w miejscu) + ten sam początek i koniec + ta sama okazja
+        # + oba linki to posty Instagrama + brak sprzecznej godziny = karta czeka (prawdziwa para → audit/qa_not_dupes.txt).
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"]
+              and (o.get("end_date") or o["start_date"]) == ed.isoformat() and _same_venue(o.get("venue"), e.get("venue"))
+              and re.search(r"\bmall\b", e.get("venue") or "", re.I) and re.search(r"\bmall\b", o.get("venue") or "", re.I)
+              and _occasion(e["title"]) and _occasion(o["title"]) == _occasion(e["title"])
+              and "instagram.com" in (e.get("official_url") or "") and "instagram.com" in (o.get("official_url") or "")
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo centrum handlowe, termin i okazja, dwa posty): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 31.12.2026 03:07 (część I): koncert w ramach gali wszedł obok karty gali – „Hussain Al Jassmi and Tamer Ashour Live” (post areny,
+        # bez godziny) i „Arab Hope Makers 2027” (strona areny, 3.01, w opisie obaj artyści). Tytuły nie mają wspólnego słowa. Teraz: to
+        # samo miejsce + ten sam jeden dzień + brak sprzecznej godziny + co najmniej 2 nietypowe słowa tytułu jednej karty w OPISIE
+        # drugiej = karta czeka. Opis drugiej karty jest dociągany tylko dla takich kandydatów (limit transferu).
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and ed == sd
+              and (o.get("end_date") or o["start_date"]) == o["start_date"] and _same_venue(o.get("venue"), e.get("venue"))
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES and _title_in_desc(e, o)):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce i dzień, tytuł jednej karty w opisie drugiej): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 29.12.2026 03:07 (część I): ta sama impreza dwa razy pod zupełnie innym tytułem – „The Comedy Lab at Easy Tiger” i „The Roast
         # of 2026” (29.12, 20:00–23:30, dwie podstrony organizatora) oraz „Season of Joy at Al Wahda Mall” i „Season of Joy: Ring Toss…”
         # (19.12–3.01, 16:00–22:00, dwa posty). Reguły wyżej wymagają wspólnego słowa, linku albo okazji. To samo miejsce + ten sam

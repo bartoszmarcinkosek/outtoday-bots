@@ -92,7 +92,13 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             # through Platinum List.”, „Book with the resort: +971…” / „Book with the hotel and ask about the time and price.”
             r"|\bthe (post|page|caption|listing) (only|just|simply) announces\b"
             r"|\btickets (are|can be) (sold|bought|booked) (through|via) [^.!?]{0,60}(?=\s*[.!?])"
-            r"|\bbook with the (hotel|resort|venue|restaurant|club|organi[sz]er)\b")
+            r"|\bbook with the (hotel|resort|venue|restaurant|club|organi[sz]er)\b"
+            # 31.12.2026 03:07 (część I): 4 nowe wzorce z kart Instagrama i strony klubu – „Guests are asked to book a table through
+            # the link in the Instagram bio.” (Nammos), „Guests can check the full menu on the post.” (The Bay), „Bookings are made by
+            # call or WhatsApp, and it is offered at several malls.” (Kidz Factory), „Kick-off is listed at 4:55 pm.” (Al Ain FC).
+            r"|\bguests (are asked|are invited|are encouraged|can|may|should) (to )?(book|reserve|check|see|find)\b[^.!?]{0,60}\b(bio|post|caption|reel|whatsapp|dm)\b"
+            r"|\bbookings? (are|is) (made|taken|done) (by|via|through|over) (call|phone|whatsapp|dm|email)"
+            r"|\b(kick-?off|start|doors?|the time|the date) (is|are) listed (at|as|for)\b")
 NOTE_SENT = re.compile(r"(?:(?<=[.!?])\s+|^)[^.!?]*(?:" + NOTE_PAT + r")[^.!?]*[.!?]", re.I)
 
 
@@ -115,7 +121,7 @@ NOTE_CLAUSE = re.compile(r",?\s+(?:and\s+)?(?:is\s+)?listed (?:with a new date|w
 # 30.12.2026 03:07 (część I): dopiski „…, with more details to follow”, „…, and can book spots by direct message”, „…, and booking is
 # done via WhatsApp or phone”, „…, pitched as a get-together with friends” (Reel Palestine, Flipped Popup, Wadi Wurayah, Little Christmas).
 PROMO_CLAUSE = re.compile(r"[,;]\s*[^,;.!?]*\b(?:guests are advised to book\b|with more details to (?:follow|come)\b|pitched as (?:a|an|the)\b|(?:can|may) book (?:spots?|tables?|seats?|places?|tickets?)?\s*(?:by|via|through|over)\b|booking is (?:done|made|taken) (?:via|by|through|over)\b|(?:with )?tickets (?:are )?(?:booked|sold) (?:through|via) (?:the )?[\w'’ -]{2,40}?(?=\s*[.!?])|described as (?:a|an|the)\b|priced (?:at|from) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|(?:with )?tickets (?:from|at) (?:AED ?)?\d[\d,.]*(?: ?AED)?(?=\s*[.!?])|with registrations?(?: of interest)?(?: now| currently| already)? open\b|early[- ]bird (?:discount|offer|price|pricing|rate|tickets?|deal|savings?)|book(?:ings?|ing)? (?:made |placed )?(?:before|by) (?:the )?\d{1,2}(?:st|nd|rd|th)?\b)[^.!?]*(?=[.!?](?:\s|$))", re.I)
-DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to)(?=\.(?:\s|$))", re.I)
+DANGLING = re.compile(r"(?:,?\s+(?:and\s+)?(?:ringing in|starting(?: at| from| on)?|beginning(?: at| on)?|kicking off(?: at)?)|,?\s+and\s+the (?:race|event|show|run|ride|walk|hike|session|concert|party) (?:starts|begins|kicks off)(?: at| on| from)?|(?<=\bcountdown)\s+to|,?\s+as (?:guests|you|they|we) (?:dance|head|count down|step|move) into)(?=\.(?:\s|$))", re.I)  # 31.12.2026: „…as guests dance into.” (urwane „into 2027”)
 
 
 # 18.12.2026 (przegląd paczki danych przed premierą): 34 opisy miały zdania o stronie źródłowej, których NOTE_PAT nie znał.
