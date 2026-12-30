@@ -1,1 +1,6 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-31 00:42 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-31 01:49 Dubaj – nadpisywane po każdym przebiegu
+PA|event|98c2fb03-da5a-4c1a-84b3-c9ccab0ee189|Fujairah|sport|-|Weekly Competitions at Fujairah Martial Arts Club|Fujairah Martial Arts Club
+PA|event|4d492853-f0da-44ed-90b4-7412a42d05d9|Dubai|food|-|New Year's Day Three-Course Lunch|CÉ LA VI Dubai
+PA|event|ce0967d6-6d9c-4d51-87f2-0bcef21211c8|Dubai|food|-|New Year's Day Brunch|Buffalo Wings & Rings (DIFC branch)
+PA|event|7a6b293c-f4fe-4f2f-a151-daa8f1d491d1|Abu Dhabi|food|-|New Year's Day Peruvian Lunch|COYA Abu Dhabi
+PA|event|8df13c6c-9809-46ce-89ac-c5c32260cfa6|Al Ain|sport|-|World Airsoft Games 2027 – Al Ain|Al Ain Shooting Club

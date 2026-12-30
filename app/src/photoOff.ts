@@ -520,4 +520,11 @@ export const PHOTO_OFF = new Set<string>([
   '45c55cd2-1441-44aa-9906-8ffc81a17ac3', // The Big Heart Foundation Race – AI 2026-12-29: Shows an art gallery, but the card is a running race. (było artfair-1)
   'f9597937-5ea6-4f8f-b214-3185523e10d1', // Race Programme – AI 2026-12-30: Seaside promenade at sunset doesn't fit an indoor ski-slope race programme at Ski Dubai. (było family-50)
   '6c3f9a1d-2ead-470f-a9fd-6c1962ad76ee', // New Year's Eve at The Rage Oasis – AI 2026-12-30: The venue is an inland desert site in Liwa, but the photo shows a sea or beach. (było nye-4)
+  '98bba8d3-8bc5-46b9-9f38-cf45b2eb663a', // Zayed Festival New Year's Eve Drone and Fireworks Show – AI 2026-12-30: Waterfront Dubai-style skyline doesn't match inland Zayed Festival in Al Wathba, Abu Dhabi. (było nye-1)
+  'dd30af8d-6871-4b7b-833d-c1d2414408e2', // Drone Show with Synchronized Phone Light Display – AI 2026-12-30: Dubai-style waterfront skyline and beach for an inland Abu Dhabi festival venue (było droneshow-1)
+  '3aff1b1c-1e95-4587-a727-3d7079b2c675', // New Year Family Celebration at Hili Mall – AI 2026-12-30: Shows an adult gala party, not a family event with kids' activities at a mall (było nye-50)
+  'd0ca94b2-2936-4cf7-9016-6365facfd766', // Khorfakkan FC vs Kalba FC – AI 2026-12-30: Clearly night scene, but the match starts at 16:55, a daytime item. (było football-1)
+  '7b0f8866-f49d-40b6-ac12-411fca186097', // Quadrantids Meteor Shower Night in Al Qudra – AI 2026-12-30: Daytime sunset scene for a 23:00 overnight stargazing event (było lakes-1)
+  'b69552a0-af9f-4bb5-8f41-01cd35b23a44', // Discover Old Dubai Teen Afternoon – AI 2026-12-30: Beach picnic doesn't match an urban Old Dubai souk and heritage walk for teens. (było family-4)
+  'e529ee68-d64d-4f1d-a217-03842a53b32e', // The Fascia Fix 03: Resonant Breath – AI 2026-12-30: Shows a design meeting, not a breathwork and movement wellness class. (było workshop-80)
 ]);

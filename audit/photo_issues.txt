@@ -585,3 +585,10 @@
 2026-12-29 | event | 45c55cd2-1441-44aa-9906-8ffc81a17ac3 | The Big Heart Foundation Race | got artfair-1 | AI: Shows an art gallery, but the card is a running race.
 2026-12-30 | event | f9597937-5ea6-4f8f-b214-3185523e10d1 | Race Programme | got family-50 | AI: Seaside promenade at sunset doesn't fit an indoor ski-slope race programme at Ski Dubai.
 2026-12-30 | event | 6c3f9a1d-2ead-470f-a9fd-6c1962ad76ee | New Year's Eve at The Rage Oasis | got nye-4 | AI: The venue is an inland desert site in Liwa, but the photo shows a sea or beach.
+2026-12-30 | event | 98bba8d3-8bc5-46b9-9f38-cf45b2eb663a | Zayed Festival New Year's Eve Drone and Fireworks Show | got nye-1 | AI: Waterfront Dubai-style skyline doesn't match inland Zayed Festival in Al Wathba, Abu Dhabi.
+2026-12-30 | event | dd30af8d-6871-4b7b-833d-c1d2414408e2 | Drone Show with Synchronized Phone Light Display | got droneshow-1 | AI: Dubai-style waterfront skyline and beach for an inland Abu Dhabi festival venue
+2026-12-30 | event | 3aff1b1c-1e95-4587-a727-3d7079b2c675 | New Year Family Celebration at Hili Mall | got nye-50 | AI: Shows an adult gala party, not a family event with kids' activities at a mall
+2026-12-30 | event | d0ca94b2-2936-4cf7-9016-6365facfd766 | Khorfakkan FC vs Kalba FC | got football-1 | AI: Clearly night scene, but the match starts at 16:55, a daytime item.
+2026-12-30 | event | 7b0f8866-f49d-40b6-ac12-411fca186097 | Quadrantids Meteor Shower Night in Al Qudra | got lakes-1 | AI: Daytime sunset scene for a 23:00 overnight stargazing event
+2026-12-30 | event | b69552a0-af9f-4bb5-8f41-01cd35b23a44 | Discover Old Dubai Teen Afternoon | got family-4 | AI: Beach picnic doesn't match an urban Old Dubai souk and heritage walk for teens.
+2026-12-30 | event | e529ee68-d64d-4f1d-a217-03842a53b32e | The Fascia Fix 03: Resonant Breath | got workshop-80 | AI: Shows a design meeting, not a breathwork and movement wellness class.
