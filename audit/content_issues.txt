@@ -2481,3 +2481,5 @@
 2026-12-30 | event | 7e87c557-9526-4b78-810f-126de931deb2 | Learning from the Impressionists | ig:end_date | 2026-12-23 [post: „21–23 December”] | fixed
 2026-12-30 | event | 7e87c557-9526-4b78-810f-126de931deb2 | Learning from the Impressionists | ig:start_time | brak na karcie, źródło podaje: 17:00 [post: „5:00PM-7:30PM”] | fixed
 2026-12-30 | event | 72675579-ce43-4d29-860c-a437ef4532af | Topgolf Dubai New Year's Eve Party | ig:start_date | 2026-12-31 [post: „Topgolf Dubai / 31 December”] | fixed
+2026-12-30 | event | 4192b596-ca6f-43af-91a4-4588b7cd90c4 | Desi New Year's Eve Celebration 2027 | sample | brak linku | open
+2026-12-30 | event | 29e0c9b6-cc48-430e-8267-3b59ae8bc173 | New Year's Eve Party at Courtyard | sample | brak linku | open
