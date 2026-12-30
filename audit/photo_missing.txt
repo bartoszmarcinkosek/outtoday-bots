@@ -1,4 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-31 03:54 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-31 03:55 Dubaj – nadpisywane po każdym przebiegu
 PA|deal|8e303daa-ebbd-41ad-bc2f-14c01900846f|Dubai|breakfast|-|Chocolate Rendezvous|Josette Dubai
 PA|deal|4744e5fc-ef8e-4d4e-b758-1e26a56a6301|Abu Dhabi|day_pass|-|Funcity Monthly Pass|Funcity Come Play, Marina Mall Abu Dhabi
 PA|deal|59dfc716-38f7-479e-818c-1617df856bec|Ras Al Khaimah|dinner|-|Sunday Unlimited BBQ|Three Bites Later, Al Hamra
