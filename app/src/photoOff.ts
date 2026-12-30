@@ -518,4 +518,5 @@ export const PHOTO_OFF = new Set<string>([
   '72675579-ce43-4d29-860c-a437ef4532af', // Topgolf Dubai New Year's Eve Party – AI 2026-12-29: Bright daytime golf course, but the card is a New Year's Eve nightlife party. (było golf-53)
   '117c56cf-f59f-40d5-b8ed-31fd9a8c9865', // (Women Only) The Pretty Little Evening – AI 2026-12-29: Women-only event shows a man as the central figure, which contradicts the ladies-only card. (było dj-2)
   '45c55cd2-1441-44aa-9906-8ffc81a17ac3', // The Big Heart Foundation Race – AI 2026-12-29: Shows an art gallery, but the card is a running race. (było artfair-1)
+  'f9597937-5ea6-4f8f-b214-3185523e10d1', // Race Programme – AI 2026-12-30: Seaside promenade at sunset doesn't fit an indoor ski-slope race programme at Ski Dubai. (było family-50)
 ]);
