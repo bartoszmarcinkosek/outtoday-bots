@@ -3560,3 +3560,53 @@
 2026-12-31 | de3d879c-7f3c-481f-b9ea-1dc3097bca5a | not stated (Instagram)
 2026-12-31 | 9c984e18-9810-4bf1-b213-be8ba95af98c | not stated (Instagram)
 2026-12-31 | 42e7c370-0c7c-4f0f-b422-3777490ad656 | not stated (Instagram, inna godzina każdego dnia)
+2027-01-01 | 560e58e6-efd9-4835-965a-b8694ef55d85 | not stated (różne godziny klas każdego dnia)
+2027-01-01 | 5531caed-f34a-4693-a9d3-f18843fca8ce | unreadable (weryfikacja antybotowa)
+2027-01-01 | 866ce760-e2b0-4275-9ad3-686c41fa5a1e | not stated
+2027-01-01 | a3e060a2-c1a9-4f51-8d75-924d8dd9047c | not stated
+2027-01-01 | 223c3602-9b47-4448-af68-10d79ffe8049 | not stated
+2027-01-01 | 1b60de1f-6547-4a64-af40-d9934fe593e6 | not stated
+2027-01-01 | a689f637-3b5e-46f2-a29a-f334c54fa2ab | not stated
+2027-01-01 | d7429683-e826-4746-8b3f-4b936fca0d55 | not stated
+2027-01-01 | ec1ad952-dfdb-426f-afa0-1918a2935893 | not stated
+2027-01-01 | ab010786-ca07-46b8-80d3-72a844b7b626 | unreadable (403)
+2027-01-01 | c72326a7-0d21-493e-8490-75f593fe5480 | not stated (różne godziny startów)
+2027-01-01 | e3c1de73-0ab7-4bc1-80dd-1415ecdb8853 | unreadable (weryfikacja antybotowa)
+2027-01-01 | d2287925-151c-4dee-a975-244e80edd881 | not stated
+2027-01-01 | e5cc56f4-541e-4b9c-9c42-22668afb669e | not stated
+2027-01-01 | e864aa10-24e4-4d60-911b-b884c74ed602 | not stated
+2027-01-01 | fd165cb1-1507-497f-9fbb-566d4cebf8f1 | not stated
+2027-01-01 | e9854a01-5716-4062-b9be-47698de4d3d8 | not stated
+2027-01-01 | 31f3650d-5cd1-4477-828b-c9096b0535f1 | set
+2027-01-01 | 727c852c-0f7d-48f8-8f22-a8b84f7196bb | set
+2027-01-01 | c5e7bace-69df-453a-b816-aec6b3ab669f | set
+2027-01-01 | 48adb447-5b80-4087-a9f3-b53c69d1a77a | not stated
+2027-01-01 | 9cbca777-ce17-4f31-8121-bd84b5f2ce6d | set
+2027-01-01 | 8306456c-8bdc-4553-ae30-1615714f7c6c | set
+2027-01-01 | 689a7d3c-7b6f-490a-b0b7-f960c6efe079 | not stated (Instagram)
+2027-01-01 | 3d0a114c-18ed-4208-add2-ecc4db5fa445 | unreadable (Instagram, brak posta)
+2027-01-01 | 930ea6bb-af37-4547-80db-3aad6e87b305 | not stated (Instagram)
+2027-01-01 | ed973b54-cf7c-49ce-854a-6233eb995461 | not stated (Instagram)
+2027-01-01 | f6b0aa00-c414-4001-8e9b-7a32aab3e1c8 | not stated (Instagram)
+2027-01-01 | 4c74138e-98ce-4a2f-9ffb-317f42a80e73 | not stated (Instagram)
+2027-01-01 | fb564ded-b0a7-4fb4-a7a0-6fbac638451f | not stated (Instagram)
+2027-01-01 | 759ed932-7237-4f18-90a1-dc8c5efb505d | not stated (Instagram)
+2027-01-01 | c6eb4e25-9a3e-4f6b-a385-7ab0af70e1d5 | not stated (Instagram)
+2027-01-01 | 0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b | not stated (Instagram)
+2027-01-01 | f8448bb4-fbc6-44bc-8af3-8b929c863ff2 | not stated (Instagram)
+2027-01-01 | 05245e9c-0801-4f97-a56f-c879b1a46132 | not stated (Instagram)
+2027-01-01 | 41b2b41b-d3d5-4541-b11d-b944a0750e04 | not stated (Instagram)
+2027-01-01 | d5f07221-48ba-4f66-801d-43857e6f9d7a | not stated (Instagram)
+2027-01-01 | 323afbd0-206f-4ce3-8ba9-c2c169cdf058 | not stated (Instagram)
+2027-01-01 | 927ed06f-9fe6-4ab0-b112-f97b53961632 | not stated (Instagram)
+2027-01-01 | 1a3c7692-61d3-4b3d-8dfc-4137975913af | not stated (Instagram)
+2027-01-01 | 8f6cc703-970d-4268-a220-d5fbadfdd159 | not stated (Instagram)
+2027-01-01 | c15ed72f-9945-405a-9384-76c9a8299bc5 | not stated (Instagram, dwie tury dziennie)
+2027-01-01 | 9713d705-66b9-45f2-a09c-4e1b3c2221fd | not stated (Instagram)
+2027-01-01 | 75c0ffd6-38f2-4d43-a61e-8be174600d62 | not stated (Instagram)
+2027-01-01 | a3cf8765-15c3-4e54-92b5-61b3cb0f6628 | not stated (Instagram)
+2027-01-01 | 1793a44c-baa7-4415-addf-fc7e031bac37 | unreadable (Instagram, brak posta)
+2027-01-01 | 37578abc-41cb-47f2-b5d3-6c310d0d7901 | not stated (Instagram)
+2027-01-01 | bd31de13-7bd8-4e69-a52d-74433b4218be | unreadable (Instagram, brak posta)
+2027-01-01 | e6f2419b-2a3f-4bed-895e-7e9901145ab8 | not stated (Instagram)
+2027-01-01 | 570d29d0-60c9-404e-9f0a-f441d9fb0c1f | not stated (Instagram)
