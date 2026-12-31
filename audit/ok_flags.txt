@@ -544,3 +544,14 @@ LONG_EVENT 16954434-c3ff-4186-abb6-76c08c590bcb  # wystawa badawcza Jameel Libra
 LONG_EVENT 98e16cc6-aeac-4a16-854b-e3e0acb45d33  # stałe zajęcia Drawing at the Museum, Louvre AD, 30.12
 PRICE_SAYS_FREE f24885b9-a597-4c25-bc43-0d4e048e010c  # standardowy tekst Meetup, 30.12
 TIME_MISMATCH 30c945f5-d213-4858-b5c4-4dc0a14d25f3  # godziny 12–19 ustawione wg posta, 30.12
+VENUE_VARIANT 7b0f8866-f49d-40b6-ac12-411fca186097  # 'Al Qudra Desert' to częstsza, poprawna pisownia (31.12)
+TIME_MISMATCH 76d9f19f-426b-4a0b-9a9f-ecad1c2aaaf6  # 23:00–01:00 w tekście to osobne after party (osobna karta) (31.12)
+PRICE_MISMATCH 76d9f19f-426b-4a0b-9a9f-ecad1c2aaaf6  # AED 199 w tekście to after party, brunch od AED 275 (31.12)
+PRICE_SAYS_FREE 6924cb1b-5f53-4e99-967c-0877817f0c98  # standardowy tekst Meetup (31.12)
+PRICE_SAYS_FREE 317c9da0-2551-4b2c-9ae5-cd765e210795  # standardowy tekst Meetup (31.12)
+MIDNIGHT_START 792ad6c7-5c30-482d-95cf-bf6632792b91  # sylwestrowe fajerwerki naprawdę o północy (31.12)
+LONG_EVENT 73be2a80-825b-4ae0-b7d0-87d1d801bec5  # wystawa (31.12)
+GEO_OTHER_EMIRATE d0ca94b2-2936-4cf7-9016-6365facfd766  # Khorfakkan należy do Szardży (31.12)
+CAME_BACK 599b708b-da52-42d2-bfb9-76bb005a54ed  # inny rejs (Dubai Marina); odrzucony z Al Seef był wyprzedany (31.12)
+CAME_BACK b4c7ad9d-0c7c-40da-a57d-39cd1485c1d5  # inny przewoźnik niż odrzucony Love Boats (wyprzedany) (31.12)
+CAME_BACK 8ad449ad-b623-40c1-9056-c8337f74416d  # kontrola treści 31.12 celowo zostawiła tę kartę z grupy duplikatów (31.12)

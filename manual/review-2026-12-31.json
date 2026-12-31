@@ -1,0 +1,29 @@
+{
+ "note": "Przegląd dzienny 31.12.2026: nocne boty ruszyły same; odczyt zwrotny – 2 rozbieżności celowe (późniejsza poprawka kontroli treści; godzina 00:00 fajerwerków w Ajmanie z posta organizatora), nic do ponowienia; brak oczekujących wydarzeń i zmian; zatwierdzona nowa oferta Fondue and Mulled Wine (Bar du Port, oficjalne konto), 28 ofert ukrytych do potwierdzenia u lokalu zostaje; samozatwierdzone: odrzucone karnet miesięczny Funcity, wewnętrzne zawody klubu w Fujairze, nabór EVA Volley, ogólne spotkanie MINT Circle, menu dnia spaghetti w The Bay, promocja Super Splat & Play; poprawione miejsca (Zayed Festival, Buffalo Wings Town Square, Above Eleven, Discover Old Dubai), cena Dubai Dolphinarium, link Al Dhafra (blog → brak); spójność: wróciły i ponownie odrzucone SB17 Opening Week, Laughter Factory January Tour, Kids' Ski Race Programme; oferta Sheraton po terminie; pisownia Mama Zonia.",
+ "approve_deal_ids": ["6015325f-2015-4e8f-8bf7-18a90fd141ed"],
+ "reject_deal_ids": ["4744e5fc-ef8e-4d4e-b758-1e26a56a6301", "954fd533-7bdf-4da7-bea8-432637062f02"],
+ "reject_event_ids": [
+  "98c2fb03-da5a-4c1a-84b3-c9ccab0ee189",
+  "858bf462-1e69-4961-bc8b-12a19c8ace5a",
+  "8be31fec-d4c8-4d51-9baa-8bce77940188",
+  "6b61688c-e397-4f4d-9824-61052bf30633",
+  "11687d82-c8a0-4aee-8125-e0b2c118bdbf",
+  "62083365-bbe4-445e-98a1-8e20956a5ede",
+  "e91df761-09ce-4424-8847-52c5cee7a186",
+  "f9597937-5ea6-4f8f-b214-3185523e10d1"
+ ],
+ "update_event_ids": [
+  {"id": "98bba8d3-8bc5-46b9-9f38-cf45b2eb663a", "set": {"venue": "Sheikh Zayed Festival, Al Wathba"}},
+  {"id": "18604a75-ed1b-4ebb-b597-79d9d1e48237", "set": {"venue": "Buffalo Wings & Rings, Town Square"}},
+  {"id": "76d9f19f-426b-4a0b-9a9f-ecad1c2aaaf6", "set": {"venue": "Above Eleven, Marriott Resort Palm Jumeirah"}},
+  {"id": "9f2229c2-9321-4e6f-8464-2580fea78bba", "set": {"venue": "Above Eleven, Marriott Resort Palm Jumeirah"}},
+  {"id": "b69552a0-af9f-4bb5-8f41-01cd35b23a44", "set": {"venue": "Al Fahidi Historical Neighbourhood"}},
+  {"id": "1cd72276-df0c-45d8-8f6d-d7c4e262a55a", "set": {"price_text": "Festive family pass AED 215 (2 adults + 1 child)"}}
+ ],
+ "fix_ids": [
+  {"table": "events", "id": "904a957f-39ca-4e87-94da-e69e2cb057f8", "set": {"official_url": null}}
+ ],
+ "update_deal_ids": [
+  {"id": "5e1e5d5c-f8e5-46fb-87a6-9fafc9d995ef", "set": {"venue": "Mama Zonia"}}
+ ]
+}
