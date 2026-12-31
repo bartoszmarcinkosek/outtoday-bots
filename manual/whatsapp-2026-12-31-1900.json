@@ -1,0 +1,119 @@
+{
+ "note": "Newsletter InterContinental RAK styczen 2027 (mail z folderu Drive 30.12.2026). Reszta ofert (Brunch & Nar, Sahar Beach Bar, Island Day Pass) juz byla w bazie. Strony hotelu nie dalo sie otworzyc narzedziami, zrodlo = wlasny newsletter hotelu.",
+ "events": [
+  {
+   "title": "Orthodox Christmas Dinner at Saffar Kitchen Collective",
+   "category": "food",
+   "start_date": "2027-01-07",
+   "start_time": "18:30",
+   "end_time": "22:30",
+   "venue": "Saffar Kitchen Collective, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "city": "Ras Al Khaimah",
+   "description": "A dinner to mark Orthodox Christmas at the resort's all-day dining restaurant. Served on Thursday 7 January from 6:30 pm to 10:30 pm.",
+   "price_text": "AED 195 per person",
+   "is_free": false,
+   "official_url": "https://www.icrasalkhaimah.com",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  },
+  {
+   "title": "Ground & Grow: New Moon in Capricorn Sound Healing & Journalling",
+   "category": "classes",
+   "start_date": "2027-01-08",
+   "start_time": "18:00",
+   "venue": "InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "city": "Ras Al Khaimah",
+   "description": "An evening of sound healing and journalling for the new moon in Capricorn, led by Thomasin Hazelden. Guests are asked to arrive 15 minutes early.",
+   "price_text": "AED 170 per person",
+   "is_free": false,
+   "registration_required": true,
+   "official_url": "https://www.icrasalkhaimah.com",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  }
+ ],
+ "deals": [
+  {
+   "title": "Turkish Afternoon Tea",
+   "venue": "Levant & Nar, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    2,
+    3,
+    4,
+    5,
+    0
+   ],
+   "start_time": "15:30",
+   "end_time": "17:30",
+   "price_text": "AED 65 per person, set for two AED 120",
+   "deal_type": "dinner",
+   "details": "Turkish-style afternoon tea served Tuesday to Friday and Sunday.",
+   "official_url": "https://www.icrasalkhaimah.com",
+   "valid_until": "2027-01-31",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  },
+  {
+   "title": "Sunday Roast at ShaSha Pool Bar",
+   "venue": "ShaSha Pool Bar, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0
+   ],
+   "start_time": "13:00",
+   "end_time": "16:00",
+   "price_text": "AED 95 per person with two drinks",
+   "deal_type": "lunch",
+   "details": "Sunday roast by the pool every Sunday, including two drinks.",
+   "official_url": "https://www.icrasalkhaimah.com",
+   "valid_until": "2027-01-31",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  },
+  {
+   "title": "Poolside Socials",
+   "venue": "ShaSha Pool Bar, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "start_time": "15:00",
+   "end_time": "21:00",
+   "price_text": "AED 95 per person",
+   "deal_type": "happy_hour",
+   "details": "Three drinks and a snack at the pool bar, daily.",
+   "official_url": "https://www.icrasalkhaimah.com",
+   "valid_until": "2027-01-31",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  },
+  {
+   "title": "Pool Party Saturdays",
+   "venue": "ShaSha Pool Bar, InterContinental Ras Al Khaimah Mina Al Arab Resort & Spa",
+   "area": "Mina Al Arab",
+   "city": "Ras Al Khaimah",
+   "days_of_week": [
+    6
+   ],
+   "start_time": "10:00",
+   "end_time": "22:00",
+   "price_text": "Beer bucket AED 100, sangria or mojito pitcher AED 95",
+   "deal_type": "night_out",
+   "details": "Saturday pool party at ShaSha Pool Bar with drink buckets and pitchers.",
+   "official_url": "https://www.icrasalkhaimah.com",
+   "valid_until": "2027-01-31",
+   "status": "approved",
+   "source_name": "InterContinental Ras Al Khaimah (January 2027 newsletter)"
+  }
+ ]
+}
