@@ -1885,7 +1885,7 @@ function photoPoolStrict(item: Item): number[] {
 const PHOTO_PICK = new Map<string, string[]>([
   ['b69552a0-af9f-4bb5-8f41-01cd35b23a44', ['lm_al_fahidi-12']],  // 31.12: Al Fahidi, było: piknik nad oceanem
   ['45e560ca-b53e-4885-aa5a-e12e1034d732', ['family-50']],  // 31.12: Yas Bay – promenada, było: piknik nad oceanem
-  ['0245d066-91a9-48ba-8dda-09080423a734', ['kids-2']],  // 31.12: Orange Wheels – sala zabaw, było: piknik nad oceanem
+  ['0245d066-91a9-48ba-8dda-09080423a734', ['kids_indoor-50']],  // 31.12: Orange Wheels – sala zabaw, było: piknik nad oceanem
   ['4fd3071f-6d94-4683-a3a0-4dca8090a0f7', ['kids-4']],  // 31.12: Orange Wheels – sala zabaw, było: piknik nad oceanem
   ['de3d879c-7f3c-481f-b9ea-1dc3097bca5a', ['powerboat-1']],  // UIM F1H2O World Championship – 2027 Season Opener (Abu Dhabi) – wyścigowa łódź motorowa na wodzie (31.12 11:07)
   ['8e303daa-ebbd-41ad-bc2f-14c01900846f', ['chocolate-80']],  // Chocolate Rendezvous, Josette – czekolada na marmurowym blacie (oferta czekoladowa, wnętrze)
