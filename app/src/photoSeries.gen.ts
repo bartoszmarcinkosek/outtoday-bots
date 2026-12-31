@@ -231,6 +231,7 @@ export const PHOTO_SERIES = new Map<string, string[]>([
   ["guinness world record attempt largest lego brick flag|mall of the emirates|Dubai", ["lego-1"]],
   ["hala mohanlal the complete lalettan show|coca cola arena city walk|Dubai", ["lm_coca_cola_arena_in-1"]],
   ["hallucito winter camp session|children s library mohammed bin rashid library|Dubai", ["lm_p_mohammed_bin_rashid_library-30"]],
+  ["hand building ceramics workshop mug making|manarat al saadiyat|Abu Dhabi", ["workshop-50"]],
   ["happy holiday camp|sharjah museums|Sharjah", ["museums-60"]],
   ["hatta cultural nights th edition|hatta heritage village|Dubai", ["lm_p_hatta_heritage_village-2"]],
   ["hatta fc vs united fc|hamdan bin rashid al maktoum stadium hatta|Dubai", ["football-1"]],
