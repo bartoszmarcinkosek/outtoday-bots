@@ -436,6 +436,7 @@ export const PHOTO_SERIES = new Map<string, string[]>([
   ["season of joy at al wahda mall|al wahda mall|Abu Dhabi", ["kids_indoor-1"]],
   ["season of joy santa elves and friends at lulu mall fujairah|lulu mall fujairah|Fujairah", ["xmas_kids_party-60"]],
   ["season of joy winter shows at barari outlet mall|barari outlet mall|Al Ain", ["winter_fest-70"]],
+  ["season opener abu dhabi racing event||Abu Dhabi", ["powerboat-1"]],
   ["sebastien leger at baoli dubai|baoli dubai|Dubai", ["dj-51"]],
   ["secret ladies day at praia|praia five palm jumeirah|Dubai", ["day_pass-60"]],
   ["secret ladies day christmas special at praia|praia five palm jumeirah|Dubai", ["day_pass-40"]],
