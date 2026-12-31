@@ -24,6 +24,7 @@ import {
 } from './src/logic';
 import { ZoneMap } from './src/map';
 import { CityStats, Onboarding } from './src/onboarding';
+import { NewYearOnce } from './src/newyear';
 import { notifyAsk, notifyAsked, notifyAvailable, onNotificationTap, syncReminders, syncWeekend } from './src/notify';
 import { deepLinkId, newBanner, newSince, pickedDateFor, planText } from './src/actions';
 import { SuggestSheet } from './src/suggest';
@@ -1234,6 +1235,7 @@ function Main({ fresh }: { fresh: boolean }) {
         onFav={() => selected && toggleFav(selected.key)} photo={selPhoto} onClose={() => setSelected(null)}
             nearby={nearDeals} onPick={(n) => { setSelPhoto(photoFor(n)); setSelected(n); }}
         pickedDate={pickedDateFor(tab, day)} />
+      {fresh && <NewYearOnce />}
     </SafeAreaView>
   );
 }
