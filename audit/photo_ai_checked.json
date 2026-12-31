@@ -5494,6 +5494,11 @@
 "photo": "happy_hour-7",
 "verdict": "OK"
 },
+"317c9da0-2551-4b2c-9ae5-cd765e210795": {
+"date": "2026-12-31",
+"photo": "padel-1",
+"verdict": "OK"
+},
 "318d4712-6e74-4169-aa06-dec8d40a9b4f": {
 "date": "2026-12-26",
 "photo": "concert-2",
@@ -10534,6 +10539,11 @@
 "photo": "concert-8",
 "verdict": "OK"
 },
+"6015325f-2015-4e8f-8bf7-18a90fd141ed": {
+"date": "2026-12-31",
+"photo": "dinner-4",
+"verdict": "BAD"
+},
 "602c63bc-4a49-4ebb-b6ed-3580c1787ddb": {
 "date": "2026-12-06",
 "photo": "padel-4",
@@ -11492,6 +11502,11 @@
 "69227039-8435-4605-b526-6a6e9a290f98": {
 "date": "2026-12-26",
 "photo": "daytrips-61",
+"verdict": "OK"
+},
+"6924cb1b-5f53-4e99-967c-0877817f0c98": {
+"date": "2026-12-31",
+"photo": "workshop-81",
 "verdict": "OK"
 },
 "69441ecc-5854-47bf-8644-e7bb08325861": {
@@ -12523,6 +12538,11 @@
 "date": "2026-12-29",
 "photo": "golf-53",
 "verdict": "BAD"
+},
+"727c852c-0f7d-48f8-8f22-a8b84f7196bb": {
+"date": "2026-12-31",
+"photo": "workshop-81",
+"verdict": "OK"
 },
 "727ecd4e-fa00-4d35-a7db-64eda012697c": {
 "date": "2026-12-13",
@@ -15754,6 +15774,11 @@
 "photo": "exhibition-53",
 "verdict": "OK"
 },
+"9108a6e3-7ab3-4f2e-bf43-16f44ee5013d": {
+"date": "2026-12-31",
+"photo": "fitness-1",
+"verdict": "OK"
+},
 "910c75e4-53c5-44d1-af82-330171c3afc8": {
 "date": "2026-12-23",
 "photo": "xmas-121",
@@ -17175,8 +17200,8 @@
 "verdict": "OK"
 },
 "9f2229c2-9321-4e6f-8464-2580fea78bba": {
-"date": "2026-12-30",
-"photo": "dj-2",
+"date": "2026-12-31",
+"photo": "dj-41",
 "verdict": "OK"
 },
 "9f2a3adf-eb6b-4343-9893-157cb02e0073": {
@@ -17847,6 +17872,11 @@
 "a4e14ced-1ac8-4675-90ef-fd54c9bef337": {
 "date": "2026-12-26",
 "photo": "lm_p_souq_al_kabeer-2",
+"verdict": "OK"
+},
+"a4ea2b76-6321-48d3-857b-8c7d3155bc33": {
+"date": "2026-12-31",
+"photo": "badminton-1",
 "verdict": "OK"
 },
 "a4eac614-00b3-4d11-ae65-e5a471272212": {
@@ -19509,6 +19539,11 @@
 "photo": "lm_p_fujairah_heritage_village-2",
 "verdict": "OK"
 },
+"b463f4a2-876c-40c4-ae92-32460bd414dc": {
+"date": "2026-12-31",
+"photo": "badminton-1",
+"verdict": "OK"
+},
 "b46f7da9-9987-40cc-a683-ea4c2a06e8fd": {
 "date": "2026-12-26",
 "photo": "beaches-60",
@@ -19982,6 +20017,11 @@
 "b856d772-9c77-40af-a1cf-5f8fb946274f": {
 "date": "2026-11-30",
 "photo": "lm_expo_city-31",
+"verdict": "OK"
+},
+"b85bdd5f-d6ce-4f3e-a173-2b6b0946fa3d": {
+"date": "2026-12-31",
+"photo": "badminton-1",
 "verdict": "OK"
 },
 "b8633096-7cc7-4c58-b1ca-464765571c2b": {
@@ -21422,6 +21462,11 @@
 "c5e5af7b-3751-44c9-852a-e910420091c1": {
 "date": "2026-12-23",
 "photo": "xmas-6",
+"verdict": "OK"
+},
+"c5e7bace-69df-453a-b816-aec6b3ab669f": {
+"date": "2026-12-31",
+"photo": "workshop-81",
 "verdict": "OK"
 },
 "c5eef5fa-950a-44d1-8fb6-d2b5f417ecd3": {
@@ -24582,6 +24627,11 @@
 "e39d497d-2a96-4c7c-bd2f-5ff972c6da83": {
 "date": "2026-12-23",
 "photo": "dinner-10",
+"verdict": "OK"
+},
+"e3a59d38-47e2-471b-a132-0648ada90b12": {
+"date": "2026-12-31",
+"photo": "fitness-1",
 "verdict": "OK"
 },
 "e3ace58c-26d7-49bb-95c9-f83eb965fa2a": {

@@ -532,4 +532,5 @@ export const PHOTO_OFF = new Set<string>([
   '8e303daa-ebbd-41ad-bc2f-14c01900846f', // Chocolate Rendezvous – AI 2026-12-30: Savoury fish dish, but the card is a chocolate pastry and crêpe breakfast. (było breakfast-31)
   '4744e5fc-ef8e-4d4e-b758-1e26a56a6301', // Funcity Monthly Pass – AI 2026-12-30: Funcity is an indoor entertainment venue in a mall; this shows a beach resort pool. (było day_pass-6)
   '59dfc716-38f7-479e-818c-1617df856bec', // Sunday Unlimited BBQ – AI 2026-12-30: Evening beach dinner picture for a noon Sunday BBQ lunch card (było dinner-50)
+  '6015325f-2015-4e8f-8bf7-18a90fd141ed', // Fondue and Mulled Wine – AI 2026-12-31: Shows a steak dinner, not fondue; the card is a fondue and mulled wine deal. (było dinner-4)
 ]);

@@ -597,3 +597,4 @@
 2026-12-30 | deal | 8e303daa-ebbd-41ad-bc2f-14c01900846f | Chocolate Rendezvous | got breakfast-31 | AI: Savoury fish dish, but the card is a chocolate pastry and crêpe breakfast.
 2026-12-30 | deal | 4744e5fc-ef8e-4d4e-b758-1e26a56a6301 | Funcity Monthly Pass | got day_pass-6 | AI: Funcity is an indoor entertainment venue in a mall; this shows a beach resort pool.
 2026-12-30 | deal | 59dfc716-38f7-479e-818c-1617df856bec | Sunday Unlimited BBQ | got dinner-50 | AI: Evening beach dinner picture for a noon Sunday BBQ lunch card
+2026-12-31 | deal | 6015325f-2015-4e8f-8bf7-18a90fd141ed | Fondue and Mulled Wine | got dinner-4 | AI: Shows a steak dinner, not fondue; the card is a fondue and mulled wine deal.
