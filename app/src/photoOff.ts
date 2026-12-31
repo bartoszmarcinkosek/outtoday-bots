@@ -538,4 +538,9 @@ export const PHOTO_OFF = new Set<string>([
   '248270ef-1d5f-4d25-a424-ec6102414123', // Baniyas FC vs Sharjah FC – AI 2026-12-31: Night picture for a 16:55 afternoon kickoff (było football-1)
   '0245d066-91a9-48ba-8dda-09080423a734', // Tinker Tots – AI 2026-12-31: Beach picnic doesn't match an indoor play session for little explorers at Orange Wheels. (było family-4)
   '4fd3071f-6d94-4683-a3a0-4dca8090a0f7', // 5 PM Club – AI 2026-12-31: Beach picnic scene doesn't match an indoor children's play session at Orange Wheels. (było family-4)
+  '82256f52-89c0-44e4-91bb-de664a0f527d', // Hand-Building Ceramics Workshop (13+): Mug Making – AI 2026-12-31: Shows a design meeting, not a hand-building ceramics workshop; no clay or pottery visible. (było workshop-80)
+  '4b681e76-61e2-469d-b19b-18c4e7a15f66', // Linocut Printmaking Workshop: Session 2 – AI 2026-12-31: Shows watercolour painting, not a linocut printmaking workshop. (było painting-51)
+  '9c0f240a-c482-4ab8-a70a-7b2a617cc776', // Bella's Big Emotion Playdate at The Junction in Dubai – AI 2026-12-31: Adult art gallery doesn't match a children's musical theatre playdate (było culture-1)
+  '722c1db3-9ceb-41be-8546-08d36cf0b387', // Silver Cup 2027 in Dubai – AI 2026-12-31: Art gallery scene doesn't match a polo event at a resort club. (było culture-1)
+  '3927b4b8-481d-4027-9ecd-06efd4c177d0', // Dubai Polo Gold Cup 2027 – AI 2026-12-31: Art gallery viewing is not a polo tournament at a resort club. (było culture-1)
 ]);

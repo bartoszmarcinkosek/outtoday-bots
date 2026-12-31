@@ -603,3 +603,8 @@
 2026-12-31 | event | 248270ef-1d5f-4d25-a424-ec6102414123 | Baniyas FC vs Sharjah FC | got football-1 | AI: Night picture for a 16:55 afternoon kickoff
 2026-12-31 | event | 0245d066-91a9-48ba-8dda-09080423a734 | Tinker Tots | got family-4 | AI: Beach picnic doesn't match an indoor play session for little explorers at Orange Wheels.
 2026-12-31 | event | 4fd3071f-6d94-4683-a3a0-4dca8090a0f7 | 5 PM Club | got family-4 | AI: Beach picnic scene doesn't match an indoor children's play session at Orange Wheels.
+2026-12-31 | event | 82256f52-89c0-44e4-91bb-de664a0f527d | Hand-Building Ceramics Workshop (13+): Mug Making | got workshop-80 | AI: Shows a design meeting, not a hand-building ceramics workshop; no clay or pottery visible.
+2026-12-31 | event | 4b681e76-61e2-469d-b19b-18c4e7a15f66 | Linocut Printmaking Workshop: Session 2 | got painting-51 | AI: Shows watercolour painting, not a linocut printmaking workshop.
+2026-12-31 | event | 9c0f240a-c482-4ab8-a70a-7b2a617cc776 | Bella's Big Emotion Playdate at The Junction in Dubai | got culture-1 | AI: Adult art gallery doesn't match a children's musical theatre playdate
+2026-12-31 | event | 722c1db3-9ceb-41be-8546-08d36cf0b387 | Silver Cup 2027 in Dubai | got culture-1 | AI: Art gallery scene doesn't match a polo event at a resort club.
+2026-12-31 | event | 3927b4b8-481d-4027-9ecd-06efd4c177d0 | Dubai Polo Gold Cup 2027 | got culture-1 | AI: Art gallery viewing is not a polo tournament at a resort club.
