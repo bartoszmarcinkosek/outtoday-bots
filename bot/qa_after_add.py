@@ -328,7 +328,7 @@ STATUS = {x["id"]: x["status"] for x in events + deals + places}
 _nd = os.path.join(os.path.dirname(__file__), "..", "audit", "qa_not_dupes.txt")
 NOT_DUPES = {frozenset(l.split()[:2]) for l in (open(_nd) if os.path.exists(_nd) else []) if len(l.split()) >= 2 and not l.startswith("#")}
 # miejsca za granicą w tytule / miejscu wydarzenia; globalni organizatorzy wędrówek (dają wydarzenia z całego świata)
-FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|al buraimi|buraimi|jabal al akhdar|jebel akhdar|salalah|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
+FOREIGN_RE = r"\b(australia|melbourne|sydney|\bvic\b|lebanon|beirut|ehmej|macedon|amman|wadi rum|egypt|cairo|sinai|saudi|riyadh|jeddah|alula|bahrain|manama(?!,? ?ajman)|kuwait|tbilisi|armenia|yerevan|nepal|kathmandu|kilimanjaro|tanzania|kenya|morocco|marrakech|atlas mountains|istanbul|cappadocia|croatia|zagreb|giza|pyramids|sharm el sheikh|sharm|hurghada|el gouna|oman|muscat|al buraimi|buraimi|jabal al akhdar|jebel akhdar|salalah|jebel shams|jabal shams|nizwa|wadi shab|uganda|rwanda|slovenia|julian alps|\\balps\\b|kyrgyzstan|kazakhstan|uzbekistan|sri lanka|maldives|zanzibar|socotra|georgia trip|trip to georgia|kazbegi)\b"
 GLOBAL_ORG_RE = r"highlanderadventure\.com"
 US_PLACE_RE = r"\b(arizona|phoenix|scottsdale|tempe|des[ -]moines|iowa)\b|\bphx|\baz(?=emerging|[- ]social)"
 FOREIGN_TRIP_MORE = r"|colombia|peru|machu picchu|bolivia|patagonia|everest|annapurna|k2 base camp|iceland|petra|azerbaijan|baku|bosnia|albania|montenegro|seychelles|mauritius|madagascar"
@@ -544,6 +544,22 @@ for e in {x["id"]: x for x in events}.values():
               and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])  # kolacja 19:00 i after-party 23:00 z jednego posta to dwie karty
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam post Instagrama, miejsce i dzień): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 31.12.2026 11:07 (część I): ten sam post Instagrama dał dwie karty bez miejsca – „Discover Old Dubai with Teenovation” i
+        # „Discover Old Dubai Teen Afternoon” (3.01); reguła wyżej wymaga miejsca na obu kartach, więc pary nie widziała, a nocny przegląd
+        # czekających zatwierdził obie. Ten sam post + ten sam dzień startu i końca + brak miejsca na co najmniej jednej karcie + wspólne
+        # nietypowe słowo tytułu (bez sprzecznej godziny) = druga karta tego samego. Post z kilkoma różnymi wydarzeniami przechodzi,
+        # bo tytuły nie mają wspólnego słowa.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"]
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", e.get("official_url") or "")
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", o.get("official_url") or "")
+              and re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", e["official_url"]).group(1)
+              == re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|tv)/([\w-]+)", o["official_url"]).group(1)
+              and (not (o.get("venue") or "").strip() or not (e.get("venue") or "").strip())
+              and (o.get("end_date") or o["start_date"]) == ed.isoformat()
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and (_twords(e["title"], "") & _twords(o["title"], ""))
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam post Instagrama i dzień, karta bez miejsca, wspólne słowo tytułu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # 28.12.2026 03:07 (część I): sylwester tego samego lokalu wchodził dwa razy pod tytułami z samych słów świątecznych –
         # „New Year's Eve at COVEBEACH” i „New Year's Eve at Cove Beach JBR” (dwa posty konta, 31.12, 19:00) oraz „New Year 2027” i
         # „New Year's Eve at Banan Beach” (ta sama strona, obie bez godziny). Reguły wyżej tego nie widzą: tytuły nie mają wspólnego

@@ -1882,6 +1882,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['de3d879c-7f3c-481f-b9ea-1dc3097bca5a', ['powerboat-1']],  // UIM F1H2O World Championship – 2027 Season Opener (Abu Dhabi) – wyścigowa łódź motorowa na wodzie (31.12 11:07)
+  ['8e303daa-ebbd-41ad-bc2f-14c01900846f', ['chocolate-80']],  // Chocolate Rendezvous, Josette – czekolada na marmurowym blacie (oferta czekoladowa, wnętrze)
+  ['6015325f-2015-4e8f-8bf7-18a90fd141ed', ['raclette-71']],  // Fondue and Mulled Wine, Bar du Port Abu Dhabi – roztopiony ser i grzane wino przy marinie
+  ['59dfc716-38f7-479e-818c-1617df856bec', ['bbq-60']],  // Sunday Unlimited BBQ, Three Bites Later (Al Hamra, RAK) – grill na świeżym powietrzu
   ['98bba8d3-8bc5-46b9-9f38-cf45b2eb663a', ['festivals-1']],  // Zayed Festival New Year's Eve Drone and Fireworks Show – fajerwerki nad festiwalem dziedzictwa (Al Wathba, bez morza) (31.12)
   ['dd30af8d-6871-4b7b-833d-c1d2414408e2', ['festivals-1']],  // Drone Show, Sheikh Zayed Festival – jw., droneshow-1 pokazuje wybrzeże
   ['98c2fb03-da5a-4c1a-84b3-c9ccab0ee189', ['martial_arts-1']],  // Weekly Competitions at Fujairah Martial Arts Club – walka na macie przed widownią (Unsplash)
