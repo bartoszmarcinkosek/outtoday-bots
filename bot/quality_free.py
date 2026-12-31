@@ -171,6 +171,14 @@ if os.environ.get("AUTOFIX", "1") != "0":
             if _k[0] and _k in _nm:
                 out("DUP", "places", r, f"ta sama nazwa co {_nm[_k]} – zostawić jedną kartę")
             _nm.setdefault(_k, r["id"])
+        _mt = {}   # 31.12.2026: ten sam mecz z różną pisownią drużyn („Bani Yas FC” / „Baniyas FC”)
+        for r in db.get("events", {"select": "id,title,city,start_date", "status": "eq.approved", "start_date": f"gte.{dt.date.today().isoformat()}", "limit": "20000"}):
+            _p = re.split(r"\s+vs?\.?\s+", re.sub(r"\(.*?\)|\b(fc|club|sc)\b", " ", (r.get("title") or "").lower()))
+            if len(_p) == 2:
+                _k = (r["start_date"], *sorted(re.sub(r"[\W_]+", "", x) for x in _p))
+                if _k in _mt:
+                    out("DUP", "events", r, f"ten sam mecz co {_mt[_k]} – zostawić jedną kartę")
+                _mt.setdefault(_k, r["id"])
         import hours_sync as HS   # 23.12.2026: tekst godzin poprawiony, a pole „otwarte teraz” zostawało stare (36 miejsc)
         for r in db.get("places", {"select": "id,name,city,hours_text,hours", "status": "eq.approved", "limit": "20000"}):
             _h = HS.parse(r.get("hours_text"))

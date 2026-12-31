@@ -1,0 +1,29 @@
+{
+ "note": "31.12: duplikat meczu, miejsce Orange Wheels",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "248270ef-1d5f-4d25-a424-ec6102414123",
+   "expect": "Baniyas FC",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0245d066-91a9-48ba-8dda-09080423a734",
+   "expect": "Tinker",
+   "set": {
+    "venue": "Orange Wheels"
+   }
+  },
+  {
+   "table": "events",
+   "id": "4fd3071f-6d94-4683-a3a0-4dca8090a0f7",
+   "expect": "5 PM",
+   "set": {
+    "venue": "Orange Wheels"
+   }
+  }
+ ]
+}

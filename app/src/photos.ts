@@ -15,6 +15,7 @@ import { REMOTE_PHOTOS, RemotePhoto } from './photos_remote.gen';
 // Konkretne miejsca (lm_*): gdy jest prawdziwe zdjęcie z Unsplash, zdjęcia z AI tego miejsca nie są już pokazywane.
 // Zdjęcia wyłączone bez usuwania plików (nie pasują / spoza ZEA / słabe). Na górze, bo korzysta z tego blok startowy poniżej.
 const DISABLED = new Set([
+  'family-4',  // 31.12: sosna, trawa i ocean – nie wygląda jak ZEA, trafiało do sal zabaw i starego miasta
   'lm_jebel_jais-31',  // 23.12: czerwona tablica z napisem i kodem QR zamiast góry
   'nye-40',  // 22.12.2026: panorama Hongkongu przy kartach z ZEA – kontrola AI odrzuciła ją 11 razy, więc zdjęcie znika na stałe
   'xmas-60',  // przegląd 16.12: ludzie w płaszczach i szalikach, europejski jarmark – nie klimat ZEA
@@ -1882,6 +1883,10 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['b69552a0-af9f-4bb5-8f41-01cd35b23a44', ['lm_al_fahidi-12']],  // 31.12: Al Fahidi, było: piknik nad oceanem
+  ['45e560ca-b53e-4885-aa5a-e12e1034d732', ['family-50']],  // 31.12: Yas Bay – promenada, było: piknik nad oceanem
+  ['0245d066-91a9-48ba-8dda-09080423a734', ['kids-2']],  // 31.12: Orange Wheels – sala zabaw, było: piknik nad oceanem
+  ['4fd3071f-6d94-4683-a3a0-4dca8090a0f7', ['kids-4']],  // 31.12: Orange Wheels – sala zabaw, było: piknik nad oceanem
   ['de3d879c-7f3c-481f-b9ea-1dc3097bca5a', ['powerboat-1']],  // UIM F1H2O World Championship – 2027 Season Opener (Abu Dhabi) – wyścigowa łódź motorowa na wodzie (31.12 11:07)
   ['8e303daa-ebbd-41ad-bc2f-14c01900846f', ['chocolate-80']],  // Chocolate Rendezvous, Josette – czekolada na marmurowym blacie (oferta czekoladowa, wnętrze)
   ['6015325f-2015-4e8f-8bf7-18a90fd141ed', ['raclette-71']],  // Fondue and Mulled Wine, Bar du Port Abu Dhabi – roztopiony ser i grzane wino przy marinie
@@ -2891,7 +2896,6 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['6598c402-7edc-42ba-8b3c-d13b5562928f', ['cinema_indoor-1']],  // Ciné-goûter – sala kinowa (30.11 – karty z ikonką)
   ['d69315f1-a896-429d-9cbb-25f1d718501b', ['xmas-72']],  // Christmas Tree Lighting Swissôtel – choinka w hotelowym lobby (30.11 – karty z ikonką)
   ['e12fb032-125c-48b8-b65d-df984f1f11ff', ['kids-4']],  // Boo Boo Laand – sala zabaw (30.11 – karty z ikonką)
-  ['f2a2836c-f1b3-45d0-ad4f-7b8f53839191', ['family-4']],  // Family Fun Day Al Maya – rodzina na plaży (30.11 – karty z ikonką)
   ['fb451528-75ed-4312-98d6-058dee9af117', ['xmas-1']],  // Christmas Day Jumeirah Golf Estates – świąteczny stół (30.11 – karty z ikonką)
   ['15a54ed4-432c-4479-81ab-58c119d752ce', ['droneshow-1']],  // Drone, lights and laser shows The Beach JBR – pokaz dronów (30.11 – karty z ikonką)
   ['1793a44c-baa7-4415-addf-fc7e031bac37', ['lm_p_al_shindagha_museum-1']],  // Sikka w Al Shindagha – dzielnica Al Shindagha (30.11 – karty z ikonką)
