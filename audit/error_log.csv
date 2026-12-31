@@ -335,3 +335,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 31.12.2026;odwołane;Meetup;c2306a68;badminton w Szardży zdjęty;linkcheck: CANCELLED dla Meetup
 31.12.2026;duplikat o innym tytule;Instagram;6e4a9589, 98bba8d3, dd30af8d, 7f262129;Maiden Shanghai, Zayed Festival ×2, FBMA;brak – inne konta i miejsca zapisane inaczej, wyłapane ręcznie
 31.12.2026;godzina 00:00 jako start;ig_time_image;792ad6c7;Ajman – godzina usunięta (drugi raz);ig_time_image nie wpisuje 00:00
+31.12.2026;wyprzedane;Platinumlist;20 sylwestrów;zdjęte (manual/wyprzedane-2026-12-31.json);diag_linkcheck_today: kontrola biletów w ciągu dnia (przebieg 11:07)

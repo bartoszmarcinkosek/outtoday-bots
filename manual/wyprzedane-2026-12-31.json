@@ -1,0 +1,165 @@
+{
+ "note": "31.12: wyprzedane na stronie biletowej (kontrola na żywo ok. 14:45 Dubaj)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "01a6ffe8-be94-43f2-ad5d-944b30bdd029",
+   "expect": "New Year's Eve Creek Dinn",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "14170977-e53b-478f-b9e9-9bb1fb399cd4",
+   "expect": "Bisou Bisou: New Year's E",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1a870bcc-b23e-4610-9248-46d4ba1db236",
+   "expect": "A Surreal New Year's Eve ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1dac0951-d275-4153-a7c2-9811134318de",
+   "expect": "New Year's Eve at M Studi",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "3325109c-66d7-47f1-92b1-3a457d1d69d4",
+   "expect": "New Year's Eve Dinner 43 ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "405d9ef5-32f8-45ca-8fc0-1033943b6d56",
+   "expect": "The Star Ballerina Soirée",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "48185eac-7dc1-4014-bffa-15f4e78322be",
+   "expect": "Cielo Beachside New Year'",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "52e5d4bc-72b8-4be4-acee-0c73b4d79c72",
+   "expect": "New Year’s Eve Gala Dinne",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "599b708b-da52-42d2-bfb9-76bb005a54ed",
+   "expect": "New Year's Eve Al Wasl Dh",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5e35690b-98d6-4599-b958-68f57752e688",
+   "expect": "New Year's Eve at DOORS D",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5f0908ac-84ca-4f76-8018-9fdb04f0ec61",
+   "expect": "New Year's Eve Gala Dinne",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "65bad5e5-28f7-4a9a-af27-b600c7a42e57",
+   "expect": "New Year's Eve Italian Ga",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "86c16df1-7d91-45af-b85c-9d3286c586f2",
+   "expect": "New Year’s Eve Gala Dinne",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a093b9bf-f430-478e-ac6e-996ecf477410",
+   "expect": "The Grand Finale Gala - N",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a117ad59-0ac9-4e3c-b150-07c3f7fe4897",
+   "expect": "New Year's Eve Dinner wit",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a3588333-ae26-43d2-9e9d-fc1a7c8d0dcf",
+   "expect": "NYE House Boat Cruise at ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "abb2cd9f-21c6-455c-85ca-51ee560fc300",
+   "expect": "New Year's Eve The Final ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "bb4b1a41-0a42-40af-8e60-ad00741fc5a8",
+   "expect": "New Year's Eve at Ronin",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "ddfc1497-b85c-4266-b66b-06e6777166a3",
+   "expect": "New Year Eve at Coco – To",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e7196493-2d30-40d4-908f-eb592408a5d9",
+   "expect": "Around the World in One N",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
