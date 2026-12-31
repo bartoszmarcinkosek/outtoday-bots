@@ -1,0 +1,13 @@
+{
+ "note": "Ceny znalezione przez bot price_finder (strona organizatora/miejsca/sprzedawcy biletów, kwota sprawdzona na stronie, bez przeliczania walut)",
+ "update_event_ids": [
+  {
+   "id": "9108a6e3-7ab3-4f2e-bf43-16f44ee5013d",
+   "set": {
+    "is_free": false,
+    "price_text": "From AED 45",
+    "price_min_aed": 45.0
+   }
+  }
+ ]
+}
