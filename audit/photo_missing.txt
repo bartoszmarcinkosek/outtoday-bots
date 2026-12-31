@@ -1,3 +1,4 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-31 06:28 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2026-12-31 07:25 Dubaj – nadpisywane po każdym przebiegu
 PA|deal|8e303daa-ebbd-41ad-bc2f-14c01900846f|Dubai|breakfast|-|Chocolate Rendezvous|Josette Dubai
+PA|deal|6015325f-2015-4e8f-8bf7-18a90fd141ed|Abu Dhabi|dinner|-|Fondue and Mulled Wine|Bar du Port Abu Dhabi
 PA|deal|59dfc716-38f7-479e-818c-1617df856bec|Ras Al Khaimah|dinner|-|Sunday Unlimited BBQ|Three Bites Later, Al Hamra
