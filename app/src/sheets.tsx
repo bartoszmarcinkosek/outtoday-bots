@@ -254,6 +254,8 @@ export function placeNoHours(catKey: string): string {
   if (catKey === 'daytrips') return 'Times set when you book';
   return 'Check with the venue';
 }
+// 31.12.2026 (Cycle Safe Dubai): prośba o sprawdzenie strony organizatora – wyróżniona ramka zamiast końca opisu.
+const REMIND = /\s*(Check the official (?:\w+ )?page before travell?ing[^.]*\.)\s*$/;
 export function linkLabel(url: string, ticketing: boolean): string {
   const soc = SOCIAL.find(([re]) => re.test(url));
   if (soc) return `Open on ${soc[1]}`;
@@ -372,7 +374,13 @@ export function DetailSheet(props: { item: Item | null; photo?: number | null; f
         {item.free && <Pill text="FREE" color={colors.free} solid />}
         {badgesFor(item).map((b) => <Pill key={b} text={b} color={c.accent} solid />)}
       </View>
-      {!!item.description && <Text style={styles.desc}>{item.description}</Text>}
+      {!!item.description && <Text style={styles.desc}>{item.description.replace(REMIND, '')}</Text>}
+      {!!item.description?.match(REMIND) && (
+        <View style={styles.remind}>
+          <Ionicons name="alert-circle-outline" size={20} color="#112141" />
+          <Text style={styles.remindText}>{item.description.match(REMIND)![1]}</Text>
+        </View>
+      )}
       {facts.filter(([, v]) => !!v).map(([k, v]) => (
         <View key={k} style={styles.fact}>
           <Text style={styles.factKey}>{k}</Text>
@@ -504,6 +512,8 @@ const styles = StyleSheet.create({
     borderColor: colors.border, paddingHorizontal: 12, paddingVertical: 10, marginRight: 8, marginBottom: 8,
   },
   actionText: { color: colors.text, fontSize: 14, marginLeft: 7 },
+  remind: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFD98A', borderRadius: 12, padding: 12, marginBottom: 12 },
+  remindText: { flex: 1, marginLeft: 8, color: '#112141', fontSize: 15, fontWeight: '700', lineHeight: 20 },
   note: { color: colors.muted, fontSize: 12, marginTop: 12, lineHeight: 17 },
   nudge: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 10, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 12, backgroundColor: colors.chip },
   nudgeText: { flex: 1, color: colors.text, fontSize: 14 },

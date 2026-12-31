@@ -2,7 +2,7 @@ import type { Ionicons } from '@expo/vector-icons';
 import type { ComponentProps } from 'react';
 import type { AppData, DealRow, EventRow, PlaceRow } from './api';
 import { NEW_BASELINE } from './config';
-import { fmtCardWhen, fmtDate, fmtDays, fmtTime, fmtWhen, isLongRunning } from './dates';
+import { fmtCardWhen, fmtDate, fmtDays, fmtTime, fmtWeekly, fmtWhen, isLongRunning } from './dates';
 import { CategoryStyle, cat, dealStyle } from './theme';
 import { ZONE_CENTER, distanceKm, isOtherZone, placeFor } from './zones';
 import { topRank } from './top10';
@@ -119,6 +119,7 @@ const LADIES_RE = /\b(ladies|women|woman|girls)[' ]*(only|night|day|evening|morn
 
 // Pierwsza kwota w tekście ceny. "Free" daje 0, brak kwoty daje null.
 export function parsePrice(text: string | null | undefined): number | null {
+  if (/free trial/i.test(text ?? '')) return null; // 31.12.2026 (Cycle Safe Dubai): darmowy okres próbny to nie „FREE”
   if (!text) return null;
   const m = text.match(/AED\s*([\d,]+(?:\.\d+)?)/i);
   // "Free" tylko gdy darmowe dla wszystkich: "Free for ladies…", "Free before 9pm", "Free with…" + kwota AED to NIE jest darmowe.
@@ -188,7 +189,7 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
     if (end < today || eventOverToday(e, now)) continue;
     out.push({
       key: `event:${e.id}`, kind: 'event', title: e.title, catKey: e.category === 'markets' ? 'market' : e.category, look: cat(e.category === 'markets' ? 'market' : e.category),  // 4.12 Bartosz: „Markets” i „Markets & Malls” dublowały się w filtrach wydarzeń
-      icon: iconFor(e.category), when: fmtCardWhen(e, now), whenFull: fmtWhen(e),
+      icon: iconFor(e.category), when: fmtCardWhen(e, now), whenFull: fmtWeekly(e) ?? fmtWhen(e),
       where: placeLine(e.venue, e.area), mapQuery: `${e.venue ?? e.area ?? e.title}, ${e.city}`,
       description: e.description, priceText: e.price_text, price, free: e.is_free || price === 0,
       kid: e.kid_friendly === true, pet: e.pet_friendly === true, ladies: e.ladies_only === true || LADIES_RE.test(`${e.title} ${e.description ?? ''}`),

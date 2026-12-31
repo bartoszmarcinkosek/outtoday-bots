@@ -110,6 +110,14 @@ export function fmtWhen(e: EventRow): string {
   return date;
 }
 
+// 31.12.2026 (Cycle Safe Dubai): wydarzenie w 1–2 stałe dni tygodnia – w szczegółach „Every Saturday” i najbliższy termin.
+const DAYS_FULL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+export function fmtWeekly(e: EventRow): string | null {
+  const days = [...new Set(e.days_of_week ?? [])].sort();
+  if (days.length < 1 || days.length > 2) return null;
+  return `Every ${days.map((d) => DAYS_FULL[d]).join(' and ')} · next: ${fmtWhen(e)}`;
+}
+
 export function fmtDays(days: number[] | null): string {
   if (!days || days.length === 0) return 'Days to confirm';
   if (days.length === 7) return 'Every day';

@@ -313,7 +313,7 @@ def get(table: str, cols: str, extra: str = "") -> list:
         off += 1000
 
 
-ev = get("events", "id,title,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,description,official_url,url",
+ev = get("events", "id,title,category,start_date,end_date,start_time,end_time,venue,area,city,price_text,is_free,kid_friendly,description,official_url,url,days_of_week",
          f"&or=(end_date.gte.{today},and(end_date.is.null,start_date.gte.{today}))")
 pl = get("places", "id,name,category,area,city,hours_text,price_text,is_free,description,official_url,url")
 dl = get("deals", "id,title,deal_type,venue,area,city,price_text,details,start_time,end_time,official_url,days_of_week")
@@ -417,6 +417,28 @@ def fmt(d: str | None) -> str:
     return dt.date.fromisoformat(d).strftime("%a %d %b %Y").replace(" 0", " ") if d else ""
 
 
+DAY_NAMES = ("Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday")
+
+
+def weekly(x: dict) -> str:
+    """31.12.2026 (Cycle Safe Dubai): wydarzenie w 1–2 stałe dni tygodnia = „Every Saturday” zamiast zakresu dat."""
+    days = sorted(set(x.get("days_of_week") or []))
+    return "Every " + " and ".join(DAY_NAMES[d] for d in days) if 1 <= len(days) <= 2 and x.get("end_date") and x["end_date"] != x["start_date"] else ""
+
+
+REMIND = re.compile(r"\s*(Check the official (?:\w+ )?page before travell?ing[^.]*\.)\s*$")
+
+
+def desc_html(desc: str) -> str:
+    """31.12.2026: prośba o sprawdzenie strony organizatora – osobna, wyróżniona ramka zamiast końca opisu."""
+    if not desc:
+        return ""
+    m = REMIND.search(desc)
+    body = desc[:m.start()] if m else desc
+    box = f'<p class="remind" style="margin:14px 0 0;padding:12px 14px;border-radius:12px;background:#FFD98A;color:#112141;font-weight:700">{html.escape(m.group(1))}</p>' if m else ""
+    return (f'<p class="desc">{html.escape(body, quote=True)}</p>' if body else "") + box
+
+
 def hm(t: str | None) -> str:
     return (t or "")[:5]
 
@@ -434,7 +456,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
         cat = x.get("category") or x.get("deal_type") or ""
         where = " · ".join(v for v in (x.get("venue"), x.get("area"), x.get("city")) if v)
         if kind == "event":
-            when = fmt(x["start_date"]) + (f" – {fmt(x['end_date'])}" if x.get("end_date") and x["end_date"] != x["start_date"] else "")
+            when = weekly(x) or fmt(x["start_date"]) + (f" – {fmt(x['end_date'])}" if x.get("end_date") and x["end_date"] != x["start_date"] else "")
             if x.get("start_time"):
                 when += f" · {hm(x['start_time'])}" + (f"–{hm(x['end_time'])}" if x.get("end_time") else "")
         elif kind == "place":
@@ -454,7 +476,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
                 .replace("{{OG_IMAGE}}", f"{SITE}/img/og-{img}" if img else f"{SITE}/img/og-default.jpg")
                 .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(theme(cat)["label"] if cat else "OutToday"))  # 5.12: te same nazwy kategorii co w apce
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
-                .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
+                .replace("{{ROWS}}", rows_html).replace("{{DESC}}", desc_html(desc))
                 .replace("{{OFFICIAL}}", (f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">{off_label(off)}</a>' if off.startswith("http") else "") + tix_btn(x, off)))
         # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
         url_ = f"{SITE}/e/{kind}-{x['id']}.html"
@@ -501,7 +523,8 @@ wk = [d for d in (fri + dt.timedelta(days=i) for i in range(3)) if d.weekday() i
 
 
 def on(x: dict, day: dt.date) -> bool:
-    return x["start_date"] <= day.isoformat() <= (x.get("end_date") or x["start_date"])
+    days = x.get("days_of_week") or []  # 31.12.2026: wydarzenie cotygodniowe tylko w swoje dni (0 = niedziela), jak w apce
+    return x["start_date"] <= day.isoformat() <= (x.get("end_date") or x["start_date"]) and (not days or (day.weekday() + 1) % 7 in days)
 
 
 def rank(x: dict) -> tuple:
@@ -521,7 +544,7 @@ def card(x: dict) -> str:
     prev_img = img
     if img:
         used.add(img)
-    when = fmt(x["start_date"]) if not x.get("end_date") or x["end_date"] == x["start_date"] else f"{fmt(x['start_date'])} – {fmt(x['end_date'])}"
+    when = weekly(x) or fmt(x["start_date"]) if weekly(x) or not x.get("end_date") or x["end_date"] == x["start_date"] else f"{fmt(x['start_date'])} – {fmt(x['end_date'])}"
     if x.get("start_time"):
         when += f" · {hm(x['start_time'])}"
     price = (x.get("price_text") or "Free") if x.get("is_free") else (x.get("price_text") or "")
