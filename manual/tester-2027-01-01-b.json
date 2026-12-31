@@ -1,0 +1,96 @@
+{
+ "note": "Tester B 1.01.2027: 140 kart (36 miejsc i 104 oferty najdawniej oglądane). Oferty bez nazwy lokalu na karcie – lokal dopisany do tytułu i miejsca ze strony w official_url: Saturday Brunch (McGettigan's Ajman), Day Pass Beach Access (Sandy Beach, Al Aqah), Saturday Day Pass (Al Maya Island), Monday & Thursday Specials (Sheraton JBR), Adventure Pass (Al Ain Adventure), Day Pass Weekdays (Telal Resort), Day Pass Only (Coral Beach Sharjah), Adult Adventure Pass (Fujairah Adventure Park), Weekend Pool Day Pass (Saadiyat Beach Club), Brunch Du Port (Bar Du Port). Padel & Pilates – miejsce z nazwy konta Instagram → 321 Sports. Chocolate Creation Experience – typ day_pass → other. Odrzucona: Play & Pamper (Kids Zone) – ważna do 31.12.2026, minęła. Do sprawdzenia: San Enertech Farm (RAK) bez obszaru – to zakład biotechnologii SAN Group w RAKEZ, nie wiadomo, czy przyjmuje gości.",
+ "update_event_ids": [],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {
+   "id": "6864c691-278b-4835-a5ad-929e0e40c9b8",
+   "set": {
+    "title": "Saturday Brunch at McGettigan's Ajman",
+    "venue": "McGettigan's Ajman"
+   }
+  },
+  {
+   "id": "803b84cc-c021-40fd-b89c-43f7451459d7",
+   "set": {
+    "title": "Day Pass Beach Access at Sandy Beach",
+    "venue": "Sandy Beach Hotel & Resort, Al Aqah"
+   }
+  },
+  {
+   "id": "8410e9ca-0bbc-4555-a5b4-f3619c87a82b",
+   "set": {
+    "title": "Saturday Day Pass at Al Maya Island",
+    "venue": "Al Maya Island & Resort"
+   }
+  },
+  {
+   "id": "87271428-0ab8-4f4b-a063-74e776e3e107",
+   "set": {
+    "title": "Monday & Thursday Pool and Beach Pass at Sheraton Jumeirah Beach",
+    "venue": "Sheraton Jumeirah Beach Resort, JBR"
+   }
+  },
+  {
+   "id": "8d0dc0a1-e975-42c2-991b-2959a468c0f0",
+   "set": {
+    "title": "Adventure Pass at Al Ain Adventure",
+    "venue": "Al Ain Adventure, Jebel Hafeet"
+   }
+  },
+  {
+   "id": "9e127025-aa10-4306-a49f-d719ed994dd9",
+   "set": {
+    "title": "Telal Resort Day Pass (Weekdays)",
+    "venue": "Telal Resort, Al Ain"
+   }
+  },
+  {
+   "id": "a93c50d0-dc95-41f1-940b-9e274ce95c98",
+   "set": {
+    "title": "Coral Beach Resort Day Pass (Weekdays)",
+    "venue": "Coral Beach Resort Sharjah"
+   }
+  },
+  {
+   "id": "b0b05d58-0931-42e6-9e1f-fb2ac0419d99",
+   "set": {
+    "title": "Adult Adventure Pass at Fujairah Adventure Park",
+    "venue": "Fujairah Adventure Park"
+   }
+  },
+  {
+   "id": "b68da17c-03a2-4a67-b87d-02fc9789fbe0",
+   "set": {
+    "title": "Saadiyat Beach Club Weekend Pool Day Pass",
+    "venue": "Saadiyat Beach Club, Saadiyat Island"
+   }
+  },
+  {
+   "id": "d0f98b91-ce01-444f-a3d0-0cf55e2bb7d2",
+   "set": {
+    "venue": "Bar Du Port"
+   }
+  },
+  {
+   "id": "9acac3e0-eec9-4431-a16d-a3602e58dbdf",
+   "set": {
+    "venue": "321 Sports, Hudayriyat Island"
+   }
+  },
+  {
+   "id": "9c72f3a7-4b31-4f3d-8c95-bf88758e26e1",
+   "set": {
+    "deal_type": "other"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "6caaa10f-d401-45ff-b488-17419643c02a"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
