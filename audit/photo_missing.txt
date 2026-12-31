@@ -1,5 +1,1 @@
-# Karty bez zdjęcia (ikonka), stan 2026-12-31 07:55 Dubaj – nadpisywane po każdym przebiegu
-PA|event|de3d879c-7f3c-481f-b9ea-1dc3097bca5a|Abu Dhabi|sport|-|2027 Season Opener (Abu Dhabi racing event)|
-PA|deal|8e303daa-ebbd-41ad-bc2f-14c01900846f|Dubai|breakfast|-|Chocolate Rendezvous|Josette Dubai
-PA|deal|6015325f-2015-4e8f-8bf7-18a90fd141ed|Abu Dhabi|dinner|-|Fondue and Mulled Wine|Bar du Port Abu Dhabi
-PA|deal|59dfc716-38f7-479e-818c-1617df856bec|Ras Al Khaimah|dinner|-|Sunday Unlimited BBQ|Three Bites Later, Al Hamra
+# Karty bez zdjęcia (ikonka), stan 2026-12-31 11:33 Dubaj – nadpisywane po każdym przebiegu
