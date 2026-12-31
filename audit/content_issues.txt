@@ -2602,3 +2602,11 @@
 2026-12-31 | place | 00fb5000-acd9-4602-8005-03bce35afd8d | Al Muteena Park | is_free | Public park with no stated price, yet is_free is false. | open
 2026-12-31 | place | b5d4e97a-6621-4360-8398-bc350cfdecb4 | Mirdif Park | is_free | Public neighbourhood park with no stated price, yet is_free is false. | open
 2026-12-31 | place | 8ad3ac5e-9407-4bbd-9885-409861463591 | Abu Shagara Park | is_free | Public park with no stated price, yet is_free is false. | open
+2027-01-01 | deal | 894fa971-1439-4468-8971-580a641ec3a1 | Pizza & Brew | start_time | Start time 15:00 contradicts details, which give weekend hours starting at 12NN. | open
+2027-01-01 | deal | 7d79e36d-5029-4c6b-ade9-937c5dc827ba | Happy Hour | start_time | Start time 16:00 conflicts with details saying Friday to Sunday starts at 2pm; the card runs every day. | open
+2027-01-01 | deal | 1d76d208-baa3-4613-bd21-3f8cbc27bc70 | Friday Free Entry Night | details | Title promises free entry, but details only describe the venue and never mention the free-entry offer. | open
+2027-01-01 | deal | fa3053fc-4598-431a-878c-87b4857e2d44 | Kanpai Hours | start_time | Start time 17:00 applies only to weekdays; price_text says weekends run from 3pm, and days_of_week includes weekends. | open
+2027-01-01 | deal | de9ad05a-be0e-4fb4-bec8-9aacbd33e41c | Unlimited Pizza and Beer | days_of_week | Details say weekends, but days 0, 5 and 6 include Friday (5), which is not a UAE weekend day. | open
+2027-01-01 | deal | 5bf0e530-c9dc-4fc6-9b55-e328e7b115b6 | Sundown Society Brunch | end_time | Details say a three-hour sitting, but 17:00 to 23:00 is six hours. | open
+2027-01-01 | deal | 0809bd7e-fbae-43d9-afd6-5468e8e9803f | BDP Sunsets | days_of_week | Days are Sunday to Thursday, but details say live DJ on weekdays; Friday is missing and Sunday is a weekend day. | open
+2027-01-01 | event | d508474c-d720-4998-a906-066c4148d9f0 | Souq Al Freej (Al Warqa Park) | is_free | Open public market at Al Warqa Park is marked paid, but no price is given anywhere on the card. | open
