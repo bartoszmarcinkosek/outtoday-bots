@@ -1883,6 +1883,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['82256f52-89c0-44e4-91bb-de664a0f527d', ['workshop-50']],  // Hand-Building Ceramics Workshop: Mug Making (Manarat Al Saadiyat) – pracownia ceramiki z gliną; dobór dawał spotkanie przy stole (workshop-80), kontrola zdjęć zamieniała je na ikonkę
   ['3aff1b1c-1e95-4587-a727-3d7079b2c675', ['kids_indoor-1']],  // tester A 1.01: New Year Family Celebration at Hili Mall (Al Ain, bez morza) – sala zabaw w galerii, było: promenada nad morzem (family-50)
   ['b69552a0-af9f-4bb5-8f41-01cd35b23a44', ['lm_al_fahidi-12']],  // 31.12: Al Fahidi, było: piknik nad oceanem
   ['45e560ca-b53e-4885-aa5a-e12e1034d732', ['family-50']],  // 31.12: Yas Bay – promenada, było: piknik nad oceanem
