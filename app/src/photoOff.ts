@@ -543,4 +543,6 @@ export const PHOTO_OFF = new Set<string>([
   '9c0f240a-c482-4ab8-a70a-7b2a617cc776', // Bella's Big Emotion Playdate at The Junction in Dubai – AI 2026-12-31: Adult art gallery doesn't match a children's musical theatre playdate (było culture-1)
   '722c1db3-9ceb-41be-8546-08d36cf0b387', // Silver Cup 2027 in Dubai – AI 2026-12-31: Art gallery scene doesn't match a polo event at a resort club. (było culture-1)
   '3927b4b8-481d-4027-9ecd-06efd4c177d0', // Dubai Polo Gold Cup 2027 – AI 2026-12-31: Art gallery viewing is not a polo tournament at a resort club. (było culture-1)
+  '4a65270e-2c1f-4517-be89-b88b2d1fe5a2', // Dubai Flea Market at Discovery Gardens Park – AI 2026-12-31: Clearly night scene for an event starting at 16:00 in daylight. (było market-2)
+  '296b2f44-c1ab-4fe1-af04-af7c921ad9f5', // Pilates & Brunch – AI 2026-12-31: Sunset evening scene for an 11:00 morning brunch class. (było yoga-51)
 ]);
