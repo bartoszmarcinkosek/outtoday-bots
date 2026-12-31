@@ -1,0 +1,58 @@
+{
+ "note": "Tester A 1.01.2027: 140 kart (54 miejsca bez odznaki, 47 nowe, 19 wydarzeń najbliższego tygodnia, reszta najdawniej oglądane). Poprawki: First Aid Training bez miejsca (post: Deira), Thrissur Pooram – kategoria festiwal i opis ze strony biletów, sound bath – miejsce = Crystalline Equine Horse Sanctuary (Al Ruwayyah), F1H2O – puste miejsce, Latin party z Meetup oznaczona jako darmowa. Zdjęcie: Hili Mall (Al Ain) z promenadą nad morzem → sala zabaw. Checked by OutToday: 3 parki miejskie (OSM w promieniu 0,5 km, brak wiadomości o zamknięciu).",
+ "update_event_ids": [
+  {
+   "id": "0bd1e8b6-ae9b-4c23-8050-2b03161ba1a6",
+   "set": {
+    "venue": "Deira, Dubai (Teenovation)"
+   }
+  },
+  {
+   "id": "5695dbeb-ba24-472b-b674-97470811118e",
+   "set": {
+    "category": "festivals",
+    "description": "Season 7 of MMDE Thrissur Pooram in Dubai, a recreation of Kerala's temple festival with Panchavadyam percussion, the Kudamattam umbrella exchange and life-size robotic elephants. Doors open at 8 AM."
+   }
+  },
+  {
+   "id": "9cbca777-ce17-4f31-8121-bd84b5f2ce6d",
+   "set": {
+    "venue": "Crystalline Equine Horse Sanctuary, Al Ruwayyah",
+    "description": "A slow evening at a horse sanctuary: guests meet the horses, then settle onto mats with blankets for a guided meditation and sound bath. Sessions run in January and February 2027."
+   }
+  },
+  {
+   "id": "de3d879c-7f3c-481f-b9ea-1dc3097bca5a",
+   "set": {
+    "venue": "Abu Dhabi Marine Sports Club"
+   }
+  },
+  {
+   "id": "c3f73395-a367-4f76-8beb-0ae5957fcbd0",
+   "set": {
+    "is_free": false
+   }
+  }
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [
+  {
+   "id": "b5d4e97a-6621-4360-8398-bc350cfdecb4",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "00fb5000-acd9-4602-8005-03bce35afd8d",
+   "date": "2027-01-01"
+  },
+  {
+   "id": "8ad3ac5e-9407-4bbd-9885-409861463591",
+   "date": "2027-01-01"
+  }
+ ],
+ "fix_ids": []
+}

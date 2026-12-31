@@ -1200,3 +1200,8 @@ lm_p_fujairah_museum-2 | wnętrze muzeum: sala z gablotami i żyrandolami, zdobi
 lm_global_village-16 | Global Village nocą: pawilon z kopułami i wieżami podświetlony na zielono
 winter_fest-70 | zimowa dekoracja w centrum handlowym: niebieskie pufy-przejście, choinki, bałwan, dzieci i rodzice
 lm_v_rove_marjan-31 | lobby hotelu Rove (Al Marjan): drewniany sufit-instalacja, fotele, sofy
+wadi_camp-70 | wieczór w wadi: obóz z namiotem, krzesła turystyczne i kociołek na ognisku, grupa z dziećmi idzie korytem między górami o zachodzie
+fencing-70 | zawody szermiercze w hali sportowej: dwie szermierki w bieli na planszach, sędziowie, widzowie na trybunie w przodzie
+padel-3 | dwa korty padla z niebieską nawierzchnią i palmami, gra mieszana debla, za kortami budynek w stylu arabskim
+lm_al_fahidi-12 | wąska uliczka starej dzielnicy Al Fahidi: ściany z gliny, niebieska ławka, girlandy żarówek, kamienna kostka
+airsoft-1 | (zdjęcie zdalne Unsplash) gracze airsoft w moro idą polną drogą
