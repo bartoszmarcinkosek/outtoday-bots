@@ -1,0 +1,29 @@
+{
+ "_note": "1.01.2027 kontrola jakości F1: pinezki z innej zatwierdzonej karty tego samego miejsca (Efie Gallery WH 61; WH 31A Alserkal Avenue; Grand Millennium Dubai – Lucky Voice w tym hotelu)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "07e6f191-2081-42fc-938f-85baf2c486de",
+   "set": {
+    "lat": 25.142631,
+    "lng": 55.225139
+   }
+  },
+  {
+   "table": "events",
+   "id": "7355ff06-508d-430f-8e0d-b64f0e403767",
+   "set": {
+    "lat": 25.141329,
+    "lng": 55.226358
+   }
+  },
+  {
+   "table": "events",
+   "id": "c91d07af-b4d0-4880-9acc-e3e70794b26d",
+   "set": {
+    "lat": 25.101281,
+    "lng": 55.177535
+   }
+  }
+ ]
+}

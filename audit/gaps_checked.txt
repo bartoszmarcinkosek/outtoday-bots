@@ -917,3 +917,31 @@
 2026-12-31 | da47cb63-7ff6-4165-b131-4c5718ebe11e | pin none
 2026-12-31 | ec821f45-5ed5-41df-a8af-82d8b2663a41 | pin none
 2026-12-31 | b7c43a32-15ef-488a-ba8e-688092391b91 | pin none
+2027-01-01 | 2316005e-1d0d-4298-8d4e-d9512d28cb57 | pin ok (PIN_FAR: pinezka dobra – Bani Yas; słowo „Yas” w nazwie stadionu)
+2027-01-01 | 49fb3a7b-0fbc-489b-b5d7-6bfaaa38baca | pin ok (PIN_FAR: pinezka dobra – Zayed City, Al Dhafra)
+2027-01-01 | 07e6f191-2081-42fc-938f-85baf2c486de | pin set
+2027-01-01 | 7355ff06-508d-430f-8e0d-b64f0e403767 | pin set
+2027-01-01 | c91d07af-b4d0-4880-9acc-e3e70794b26d | pin set
+2027-01-01 | 166700b4-ce4d-4a0f-9b57-f840e4190b13 | pin none (dwa różne punkty w JGE)
+2027-01-01 | 41b06514-30b5-4747-a3cf-899c42d3bca9 | pin none
+2027-01-01 | b5d842b3-2f09-41f5-bb5a-31b4b3cd906e | pin none (Tashkeel ma dwa adresy)
+2027-01-01 | c5466075-bc55-4e5e-938b-50b1ca35d782 | pin none (OSM nie zna)
+2027-01-01 | 59dfc716-38f7-479e-818c-1617df856bec | pin none (OSM nie zna)
+2027-01-01 | 71116ad3-4500-4cf5-a8df-f12262cc59df | pin none (OSM zwraca inny lokal)
+2027-01-01 | 14faf6bf-3a5d-4a50-9bf9-ac001dd179fd | pin none (szlak)
+2027-01-01 | 168adf60-ab54-4adc-8de3-6072bfe295f4 | pin none (wycieczka)
+2027-01-01 | 25459daf-a56f-45cd-872b-191ea2433135 | pin none (sama dzielnica)
+2027-01-01 | 2dd0c005-b1b6-4b35-abe5-6f27897ae748 | pin none (sama dzielnica)
+2027-01-01 | 2f749fff-8a91-47e7-8ca4-4bd44a458cc5 | pin none (wycieczka)
+2027-01-01 | 47a65c95-2066-43bf-b386-87e37f40ae26 | pin none (OSM nie zna)
+2027-01-01 | 50562b3b-48ba-4977-8f4f-320935b2ea03 | pin none (adres niejednoznaczny)
+2027-01-01 | 591a377d-7475-4525-bc92-650c207a072e | pin none (wycieczka)
+2027-01-01 | 59c499bd-7f4f-4db9-9cd7-eeb9fa5ab562 | pin none (sama dzielnica)
+2027-01-01 | 5ed3c9ff-c04f-4e42-b1a6-04159bdb1911 | pin none (trasa)
+2027-01-01 | 6a23182b-335e-42dd-88af-034fc675bf37 | pin none (trasa)
+2027-01-01 | 6e1de641-7a84-4087-8657-6fdecae0dc51 | pin none (wycieczka)
+2027-01-01 | 748de401-0d81-4810-b5eb-3d3d15bf8a67 | pin none (sama dzielnica)
+2027-01-01 | 835a735d-fe79-4398-9203-f5057fa88ba9 | pin none (cały region)
+2027-01-01 | 328f3ccb-b4a4-4921-a36a-0ec1b51982a6 | desc ok (już uzupełniony)
+2027-01-01 | 49fb3a7b-0fbc-489b-b5d7-6bfaaa38baca | desc ok (już uzupełniony)
+2027-01-01 | 8df13c6c-9809-46ce-89ac-c5c32260cfa6 | desc set
