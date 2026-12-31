@@ -16,13 +16,17 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
 STOP = set("the a an at in of and with for to by on from live show night day special edition dubai abu dhabi sharjah ajman uae al ras khaimah "
            "fujairah hotel resort restaurant bar lounge club beach offer deal brunch happy hour ladies breakfast lunch dinner pass pool 2026 2027".split())
 items = []
-for r in db.get("events", {"select": "id,title,venue,city,official_url", "status": "eq.approved", "or": f"(end_date.gte.{T},start_date.gte.{T})", "limit": "5000"}):
+for r in db.get("events", {"select": "id,title,venue,city,official_url,start_date", "status": "eq.approved", "or": f"(end_date.gte.{T},start_date.gte.{T})", "limit": "5000"}):
     items.append(("events", r, r["title"], r.get("venue") or ""))
 for r in db.get("deals", {"select": "id,title,venue,city,official_url", "status": "eq.approved", "limit": "5000"}):
     items.append(("deals", r, r.get("title") or "", r.get("venue") or ""))
 for r in db.get("places", {"select": "id,name,city,official_url", "status": "eq.approved", "limit": "5000"}):
     items.append(("places", r, r["name"], ""))
 items = [i for i in items if (i[1].get("official_url") or "").startswith("http")]
+if os.environ.get("LK_DAYS"):   # 31.12.2026: szybka kontrola w dniu imprezy – tylko wydarzenia startujące dziś .. dziś+N (diag_linkcheck_today)
+    import datetime as _dt
+    _to = (R.today_uae() + _dt.timedelta(days=int(os.environ["LK_DAYS"]))).isoformat()
+    items = [i for i in items if i[0] == "events" and T <= (i[1].get("start_date") or "") <= _to]
 urls = sorted({i[1]["official_url"] for i in items if not any(s in urlparse(i[1]["official_url"]).netloc for s in SKIP)})
 print(f"LA|items with link {len(items)} | unique urls to fetch {len(urls)}")
 
@@ -79,6 +83,10 @@ def judge(table, title, venue, u, st, fin, txt):
     elif "platinumlist" in p1.netloc and (bad := SOLD.search(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)))):
         w0 = bad.group(1).lower()
         code, detail = ("CANCELLED" if "cancel" in w0 else "POSTPONED" if "postp" in w0 else "ENDED" if "ended" in w0 else "SOLD_OUT"), bad.group(1)
+    elif "meetup.com" in p1.netloc and re.search(r"This event (was|has been) cancell?ed", re.sub(r"<[^>]+>", " ", txt)[:20000], re.I):
+        code, detail = "CANCELLED", "Meetup: event canceled"   # 31.12.2026: odwołany badminton wisiał w apce
+    elif "discovershurooq.ae" in p1.netloc and "/p/" in p1.path and re.search(r"\bsold[ -]?out\b", re.sub(r"<[^>]+>", " ", txt), re.I):
+        code, detail = "SOLD_OUT", "Discover Shurooq: sold out"   # 31.12.2026: sylwester na Al Noor Island
     elif "feverup.com" in p1.netloc and "/m/" in p1.path and re.search(r"no tickets (are )?(currently )?available at the moment", re.sub(r"<[^>]+>", " ", txt), re.I):
         code, detail = "SOLD_OUT", "Fever: no tickets available"   # 16.12.2026: Candlelight Christmas Classics wisiał w apce bez biletów
     else:

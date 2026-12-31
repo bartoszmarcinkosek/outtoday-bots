@@ -106,6 +106,8 @@ def main() -> int:
                                        messages=[{"role": "user", "content": content}])
             d = next((b.input for b in m.content if b.type == "tool_use"), {})
             st, en = (d.get("start_time") or "").strip(), (d.get("end_time") or "").strip()
+            if st in ("00:00", "24:00", "0:00"):   # 31.12.2026: „o północy” 31.12 to koniec dnia – 00:00 wygląda jak początek i chowa kartę (Ajman, dwa razy)
+                st = ""
             # 11.12.2026: „4:00–6:00 مساءً” (arabskie „wieczorem/po południu” = PM) model wpisał jako 04:00–06:00.
             # Gdy cytat ma PM/مساء, a godzina < 12 – dodajemy 12 h; gdy ma صباح/AM – zostaje.
             q = d.get("quote") or ""

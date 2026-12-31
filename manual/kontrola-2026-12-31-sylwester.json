@@ -1,0 +1,61 @@
+{
+ "note": "31.12 kontrola na prośbę Bartosza (sylwester)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "b693a9ba-394c-4923-86b5-c9b920f9e64a",
+   "expect": "Al Noor Island",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "c2306a68-f50d-46a7-90a4-b4bf418f0dd9",
+   "expect": "Thursday Badminton",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6e4a9589-3fb7-4b3e-ac4d-a420c7b3c7c4",
+   "expect": "Naughty Noodles",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "98bba8d3-8bc5-46b9-9f38-cf45b2eb663a",
+   "expect": "Zayed Festival",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "dd30af8d-6871-4b7b-833d-c1d2414408e2",
+   "expect": "Drone Show",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "7f262129-0a31-4af9-ae30-69a6ee647193",
+   "expect": "FBMA",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "792ad6c7-5c30-482d-95cf-bf6632792b91",
+   "expect": "Ajman",
+   "set": {
+    "start_time": null
+   }
+  }
+ ]
+}

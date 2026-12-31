@@ -331,3 +331,7 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2026-12-31;duplikat o innym tytule (ten sam post Instagrama, karty bez miejsca);Instagram (@teenovation.uae);776daf14;karta zdjęta (zostaje „Discover Old Dubai Teen Afternoon” z godziną i miejscem);bramka: ten sam post + ten sam dzień + brak miejsca na jednej z kart + wspólne nietypowe słowo tytułu → karta czeka
 2026-12-31;tytuł roboczy bez nazwy wydarzenia;Instagram (@admsc.ae, repost bez nazwy serii);de3d879c;tytuł i opis: UIM F1H2O World Championship – 2027 Season Opener;brak – pojedynczy przypadek
 2026-12-31;karta bez zdjęcia (ikonka);Instagram (4 karty: 1 wydarzenie, 3 oferty);de3d879c, 8e303daa, 6015325f, 59dfc716;4 wpisy PHOTO_PICK (istniejące: powerboat-1, chocolate-80, raclette-71, bbq-60);brak – 12. dzień, zmiana reguł w photos.ts czeka na decyzję Bartosza
+31.12.2026;wyprzedane;Discover Shurooq;b693a9ba;Al Noor Island NYE zdjęte;linkcheck: SOLD_OUT dla discovershurooq.ae/p/
+31.12.2026;odwołane;Meetup;c2306a68;badminton w Szardży zdjęty;linkcheck: CANCELLED dla Meetup
+31.12.2026;duplikat o innym tytule;Instagram;6e4a9589, 98bba8d3, dd30af8d, 7f262129;Maiden Shanghai, Zayed Festival ×2, FBMA;brak – inne konta i miejsca zapisane inaczej, wyłapane ręcznie
+31.12.2026;godzina 00:00 jako start;ig_time_image;792ad6c7;Ajman – godzina usunięta (drugi raz);ig_time_image nie wpisuje 00:00
