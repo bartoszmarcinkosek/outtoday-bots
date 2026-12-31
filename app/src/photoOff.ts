@@ -533,4 +533,9 @@ export const PHOTO_OFF = new Set<string>([
   '4744e5fc-ef8e-4d4e-b758-1e26a56a6301', // Funcity Monthly Pass – AI 2026-12-30: Funcity is an indoor entertainment venue in a mall; this shows a beach resort pool. (było day_pass-6)
   '59dfc716-38f7-479e-818c-1617df856bec', // Sunday Unlimited BBQ – AI 2026-12-30: Evening beach dinner picture for a noon Sunday BBQ lunch card (było dinner-50)
   '6015325f-2015-4e8f-8bf7-18a90fd141ed', // Fondue and Mulled Wine – AI 2026-12-31: Shows a steak dinner, not fondue; the card is a fondue and mulled wine deal. (było dinner-4)
+  '49fb3a7b-0fbc-489b-b5d7-6bfaaa38baca', // Al Dhafra FC vs Ajman FC – AI 2026-12-31: Night picture for a 16:55 afternoon match. (było football-1)
+  '2316005e-1d0d-4298-8d4e-d9512d28cb57', // Bani Yas FC vs Sharjah FC – AI 2026-12-31: Clearly night picture for a 16:55 afternoon match (było football-1)
+  '248270ef-1d5f-4d25-a424-ec6102414123', // Baniyas FC vs Sharjah FC – AI 2026-12-31: Night picture for a 16:55 afternoon kickoff (było football-1)
+  '0245d066-91a9-48ba-8dda-09080423a734', // Tinker Tots – AI 2026-12-31: Beach picnic doesn't match an indoor play session for little explorers at Orange Wheels. (było family-4)
+  '4fd3071f-6d94-4683-a3a0-4dca8090a0f7', // 5 PM Club – AI 2026-12-31: Beach picnic scene doesn't match an indoor children's play session at Orange Wheels. (było family-4)
 ]);
