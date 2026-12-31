@@ -1,2 +1,2 @@
-https://www.camelicious.ae/pages/farm-tour
-https://www.uaeproleague.ae/en/fixtures
+camel | https://www.camelicious.ae/pages/farm-tour
+upl | https://www.uaeproleague.ae/en/fixtures
