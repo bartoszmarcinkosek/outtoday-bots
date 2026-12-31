@@ -83,6 +83,8 @@ def judge(table, title, venue, u, st, fin, txt):
     elif "platinumlist" in p1.netloc and (bad := SOLD.search(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt)))):
         w0 = bad.group(1).lower()
         code, detail = ("CANCELLED" if "cancel" in w0 else "POSTPONED" if "postp" in w0 else "ENDED" if "ended" in w0 else "SOLD_OUT"), bad.group(1)
+    elif re.search(r"\b(this )?offer is no longer (valid|available)\b", re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", txt))[:20000], re.I):
+        code, detail = "ENDED", "offer no longer valid"   # 1.01.2027: „Unlimited Pizza and Beer” w ikandy (Shangri-La) wisiało, choć strona hotelu: „This offer is no longer valid”
     elif "meetup.com" in p1.netloc and re.search(r"This event (was|has been) cancell?ed", re.sub(r"<[^>]+>", " ", txt)[:20000], re.I):
         code, detail = "CANCELLED", "Meetup: event canceled"   # 31.12.2026: odwołany badminton wisiał w apce
     elif "discovershurooq.ae" in p1.netloc and "/p/" in p1.path and re.search(r"\bsold[ -]?out\b", re.sub(r"<[^>]+>", " ", txt), re.I):

@@ -466,6 +466,17 @@ def _price1(t):
     return n if n >= 50 else None
 
 
+_BG_STOP = set("new year years eve day christmas night the and with for from live show party brunch dinner lunch edition season festival dubai abu dhabi sharjah".split())
+
+
+def _bigrams(t, v):
+    """1.01.2027 03:07 (część I): pary sąsiednich słów tytułu (3+ litery, spoza nazwy miejsca); para liczy się, gdy choć jedno słowo
+    nie jest z krótkiej listy słów okazji/świąt – „community run”, „quiz night”, ale nie „new year” ani „christmas dinner”."""
+    vw = set(re.findall(r"[a-z]{3,}", (v or "").lower()))
+    w = [x for x in re.findall(r"[a-z]{3,}", (t or "").lower()) if x not in vw]
+    return {(a, b) for a, b in zip(w, w[1:]) if a not in _BG_STOP and b not in _BG_STOP}
+
+
 def _first_word(t):
     w = re.findall(r"[a-z]{4,}", (t or "").lower()[:40])
     return w[0] if w and (t or "").lower().lstrip().startswith(w[0]) and w[0] not in _GENERIC and w[0] not in ("live", "the", "with", "from", "candlelight", "dubai", "abu") else None
@@ -654,6 +665,16 @@ for e in {x["id"]: x for x in events}.values():
               and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i pierwsze słowo tytułu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 1.01.2027 03:07 (część I): „Community Run Series: First Evening Run of the Season” (Instagram The Ripe Market) weszło obok
+        # „Community Run at The Ripe Market” (Premier Online), 10.01 17:00 – jedyne wspólne słowa („community”, „run”) są ogólne albo za
+        # krótkie, więc żadna reguła słów nie zadziałała. To samo miejsce + ten sam jeden dzień + ta sama godzina (albo jedna karta bez
+        # godziny) + wspólna PARA sąsiednich słów tytułu (obie spoza słów okazji) = karta czeka.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and ed == sd and (o.get("end_date") or o["start_date"]) == o["start_date"]
+              and _same_venue(o.get("venue"), e.get("venue"))
+              and (not o.get("start_time") or not e.get("start_time") or o["start_time"][:5] == e["start_time"][:5])
+              and (_bigrams(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _bigrams(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i para słów tytułu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # „Little Entrepreneur Market” w Deerfields Mall 18–27.12 i drugi raz 25–27.12 (drugi post konta): identyczny tytuł i miejsce,
         # nachodzące daty, a wspólne dni to mniej niż połowa dłuższego terminu, więc reguła wyżej przepuszczała.
         elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] != e["start_date"] and _nt(o["title"]) == _nt(e["title"]) and len(_nt(e["title"])) >= 10

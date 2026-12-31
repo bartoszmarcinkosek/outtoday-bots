@@ -1029,7 +1029,7 @@
     "https://www.uaeproleague.ae/en/fixtures"
    ],
    "trusted": true,
-   "hint": "Title format: '<home team> FC vs <away team> FC'. Take the city from the stadium, not from the default city: Al Ain = Al Ain, Sharjah/Kalba/Khorfakkan = Sharjah, Ajman = Ajman, Al Wahda/Al Jazira/Baniyas/Al Dhafra home games = Abu Dhabi, others = Dubai.",
+   "hint": "Title format: '<home team> FC vs <away team> FC'. Take the city from the stadium, not from the default city: Al Ain = Al Ain, Sharjah/Kalba/Khorfakkan = Sharjah, Ajman = Ajman, Al Wahda/Al Jazira/Baniyas/Al Dhafra home games = Abu Dhabi, others = Dubai. Take the date and kick-off time exactly as printed in the fixture row (e.g. 'GW13 19:45 Sat 02 Jan 2027' = 2 January, 19:45; '16:55' stays 16:55) – never round to the full hour and never assume 20:00.",
    "note": "Dodane 15.12.2026 (czego brakuje): mecze były tylko z Platinumlist, z opóźnieniem. Miasto brać ze stadionu, nie z tego wpisu."
   },
   {
