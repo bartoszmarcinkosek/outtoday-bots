@@ -1,0 +1,15 @@
+{
+ "note": "31.12.2026 kontrola czwartkowa: 6 miejsc z Google po obejrzanym zdjęciu (PHOTO_PICK, OTA run 52894112767 success). Fun Block – link sprawdzony botem (200). Parki i Jump World bez linku (brak własnej strony). Jump World: opis bez trampolin (Google nie podaje, co jest w środku).",
+ "fix_ids": [
+  {"table": "places", "id": "5b3a0bbb-e297-424a-8be7-6f85eb3b9b68", "set": {"official_url": "https://funblock.ae/en-ae"}},
+  {"table": "places", "id": "f047a9b1-f9dd-4d2a-a065-f5efab5cb88e", "set": {"description": "Indoor children's play and entertainment centre on Maleha Street in Sharjah, a place for kids to play and burn off energy out of the heat."}}
+ ],
+ "approve_place_ids": [
+  "b490daf6-078e-418a-8ed8-8fe544c169f6",
+  "00fb5000-acd9-4602-8005-03bce35afd8d",
+  "b5d4e97a-6621-4360-8398-bc350cfdecb4",
+  "8ad3ac5e-9407-4bbd-9885-409861463591",
+  "5b3a0bbb-e297-424a-8be7-6f85eb3b9b68",
+  "f047a9b1-f9dd-4d2a-a065-f5efab5cb88e"
+ ]
+}
