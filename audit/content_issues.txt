@@ -2593,3 +2593,12 @@
 2026-12-31 | event | 858bf462-1e69-4961-bc8b-12a19c8ace5a | EVA Volley Term 2 Volleyball Programme | ig:city | Dubai & Abu Dhabi [post: „📍 14 venues across Dubai & Abu Dhabi”] | false
 2026-12-31 | event | b5d842b3-2f09-41f5-bb5a-31b4b3cd906e | Between Us | ig:start_time | brak na karcie, źródło podaje: 18:00 [post: „Opening Reception Tashkeel, Nad Al Sheba 1 6:00 pm, Saturday 9 January 2027”] | fixed
 2026-12-31 | event | 9ee66873-b235-4f4a-8373-de27cd4771b2 | SeaWonder Celebration | ig:start_date | The event is already running: the post dated 2026-12-19 advertises it as current, and the card's start should not be the final day. [post: „Catch SeaWonder Celebration until 10 JAN for live shows”] | fixed
+2026-12-31 | event | 6a2388b8-2a5a-4a8c-af76-0230021cca77 | Atrangi NYE by Plush at Nalu | kid_friendly | Set to true for a nightlife New Year's Eve party with alcohol-focused venue; should be false. | open
+2026-12-31 | event | 8306456c-8bdc-4553-ae30-1615714f7c6c | Sunset Pegasus Pilates | start_time | Title and description describe a golden-hour sunset class, but the start time 09:30 is a morning slot. | open
+2026-12-31 | event | 5695dbeb-ba24-472b-b674-97470811118e | MMDE Thrissur Pooram Dubai 2027 - Season 7 | description | Description is a note about the listing ("listed as a music festival") rather than saying what people do there. | open
+2026-12-31 | event | 30c945f5-d213-4858-b5c4-4dc0a14d25f3 | New Year's Day at The Nine Gastropub | kid_friendly | Gastropub with alcohol happy hours and a Brains on Tap quiz night is nightlife; kid_friendly true looks wrong. | open
+2026-12-31 | event | b3cf0cc0-1af5-41d5-9e71-7420377a0c53 | Guided Hiking Adventure through Wadi Wurayah | title | Same title, venue and description as card 8b701148 'Guided Hiking Adventure through Wadi Wurayah'; looks like a duplicate listing. | open
+2026-12-31 | place | b490daf6-078e-418a-8ed8-8fe544c169f6 | Al Karama Park | is_free | Public neighbourhood park with no stated price, yet is_free is false. | open
+2026-12-31 | place | 00fb5000-acd9-4602-8005-03bce35afd8d | Al Muteena Park | is_free | Public park with no stated price, yet is_free is false. | open
+2026-12-31 | place | b5d4e97a-6621-4360-8398-bc350cfdecb4 | Mirdif Park | is_free | Public neighbourhood park with no stated price, yet is_free is false. | open
+2026-12-31 | place | 8ad3ac5e-9407-4bbd-9885-409861463591 | Abu Shagara Park | is_free | Public park with no stated price, yet is_free is false. | open
