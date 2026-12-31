@@ -3387,6 +3387,12 @@ const PHOTO_PICK = new Map<string, string[]>([
   ['69226ee5-b83a-4514-93fa-a2581518f4bb', ['xmas_kids_party-60']],  // 30.12 środa (przegląd Home): Season of Joy: Santa at Lulu Mall Fujairah – Mikołaj z dziećmi, było: choinka na plaży nocą
   ['fe035bc7-3abe-4c67-a76b-c494bf8a8895', ['fitness-1']],  // 30.12 środa (przegląd Home): Wellness at Al Qana – trening grupowy (yoga-51: odkryte plecy na pierwszym planie)
   ['0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b', ['brunch-4']],  // 30.12 środa (przegląd Home): Festive Buffet Dinner at LEGOLAND Hotel – bufet bez alkoholu (rodzinny hotel)
+  ['b490daf6-078e-418a-8ed8-8fe544c169f6', ['parks-64']],  // 31.12 czwartek: Al Karama Park – trawnik, palmy, zadaszenia nad placem zabaw (osiedlowy park)
+  ['00fb5000-acd9-4602-8005-03bce35afd8d', ['parks-62']],  // 31.12 czwartek: Al Muteena Park – rodziny na trawie o zmierzchu (park osiedlowy w Deira)
+  ['b5d4e97a-6621-4360-8398-bc350cfdecb4', ['parks-63']],  // 31.12 czwartek: Mirdif Park – ścieżka, ławka, palmy (spokojny park osiedlowy)
+  ['8ad3ac5e-9407-4bbd-9885-409861463591', ['parks-61']],  // 31.12 czwartek: Abu Shagara Park (Szardża) – aleja z palmami i meczetem w tle, spacerowicze w skromnych strojach
+  ['5b3a0bbb-e297-424a-8be7-6f85eb3b9b68', ['softplay_room-1']],  // 31.12 czwartek: Fun Block 06 Mall – sala zabaw dla dzieci, bez ludzi
+  ['f047a9b1-f9dd-4d2a-a065-f5efab5cb88e', ['softplay-90']],  // 31.12 czwartek: Jump World Sharjah – zjeżdżalnie i basen z kulkami, bez ludzi (inne zdjęcie niż Fun Block obok)
 ]);
 
 const FALLBACK_TYPE: [RegExp, RegExp, string[]][] = [
