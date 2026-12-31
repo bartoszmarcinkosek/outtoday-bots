@@ -87,6 +87,11 @@ def aff(url):
 TIX = re.compile(r"https://(?:(?:[a-z-]+\.)?platinumlist\.net|(?:www\.)?getyourguide\.com|(?:www\.)?viator\.com|(?:www\.)?tiqets\.com)/", re.I)
 
 
+def off_label(off):
+    """31.12.2026 (uwaga Cycle Safe Dubai): „& tickets” tylko przy sprzedawcach biletów; strona organizatora = samo „Official page”."""
+    return "Official page &amp; tickets" if TIX.match(off) or re.search(r"platinumlist|feverup|eventbrite|sevenrooms|ticketmaster|virginmegastore", off, re.I) else "Official page"
+
+
 def tix_btn(x, off):
     """24.12.2026: drugi przycisk „Tickets” jak w apce – gdy pole url to bilet partnera, a główny link to strona oficjalna."""
     t = x.get("url") or ""
@@ -450,7 +455,7 @@ for kind, rows in (("event", ev), ("place", pl), ("deal", dl)):
                 .replace("{{URL}}", f"{SITE}/e/{kind}-{x['id']}.html").replace("{{LABEL}}", e(theme(cat)["label"] if cat else "OutToday"))  # 5.12: te same nazwy kategorii co w apce
                 .replace("{{IMG}}", f'<img class="photo" src="../img/{img}" alt="">' if img else "")
                 .replace("{{ROWS}}", rows_html).replace("{{DESC}}", f'<p class="desc">{e(desc)}</p>' if desc else "")
-                .replace("{{OFFICIAL}}", (f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">Official page &amp; tickets</a>' if off.startswith("http") else "") + tix_btn(x, off)))
+                .replace("{{OFFICIAL}}", (f'<a class="btn ghost" href="{e(aff(off))}" target="_blank" rel="{rel_of(off)}">{off_label(off)}</a>' if off.startswith("http") else "") + tix_btn(x, off)))
         # 1.12.2026: dane strukturalne – Google pokazuje wydarzenia w wynikach („Events” w wyszukiwarce)
         url_ = f"{SITE}/e/{kind}-{x['id']}.html"
         img_url = f"{SITE}/img/{img}" if img else f"{SITE}/img/og-default.jpg"
