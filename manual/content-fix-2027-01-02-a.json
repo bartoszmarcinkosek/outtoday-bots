@@ -1,0 +1,270 @@
+{
+ "note": "Nocna kontrola treści 2.01.2027 03:07 – poprawki sprawdzone na stronach organizatorów",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "e16fab75-d571-4e65-9fc3-c77370a610d2",
+   "set": {
+    "end_date": "2027-03-09"
+   }
+  },
+  {
+   "table": "events",
+   "id": "296b2f44-c1ab-4fe1-af04-af7c921ad9f5",
+   "set": {
+    "start_time": "09:00"
+   }
+  },
+  {
+   "table": "events",
+   "id": "d68e06eb-e2d9-492e-959e-0f0a929424b2",
+   "set": {
+    "price_text": "AED 200–330"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e08642c6-9c42-428f-bf04-fc71f11255f5",
+   "set": {
+    "price_text": "AED 180–295"
+   }
+  },
+  {
+   "table": "events",
+   "id": "8451e674-5520-4947-ad97-37fe63e213cf",
+   "set": {
+    "price_text": "Adult AED 75 until 3 Jan, AED 55 from 4 Jan · child from AED 40 · family pass from AED 165"
+   }
+  },
+  {
+   "table": "events",
+   "id": "2bf99271-cafe-4873-a526-1544579d94cc",
+   "set": {
+    "venue": "Emirates Palace Mandarin Oriental",
+    "price_text": "From AED 245"
+   }
+  },
+  {
+   "table": "events",
+   "id": "e162da7d-d758-443c-8c6e-00443ed89331",
+   "set": {
+    "price_text": "From AED 250"
+   }
+  },
+  {
+   "table": "events",
+   "id": "722c1db3-9ceb-41be-8546-08d36cf0b387",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "3927b4b8-481d-4027-9ecd-06efd4c177d0",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "9c0f240a-c482-4ab8-a70a-7b2a617cc776",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "8241dbea-a97e-4d2a-9c4a-e2f694b7a5b2",
+   "set": {
+    "kid_friendly": true
+   }
+  },
+  {
+   "table": "events",
+   "id": "ab67fbfb-24dc-43e2-a190-06c21dbf2159",
+   "set": {
+    "end_time": "22:30"
+   }
+  },
+  {
+   "table": "events",
+   "id": "72183dff-d084-4c02-bc30-5517584ddf37",
+   "set": {
+    "start_date": "2027-01-08",
+    "description": "Jan Blomqvist plays WHITE Abu Dhabi on the second night of the club's January lineup."
+   }
+  },
+  {
+   "table": "events",
+   "id": "2efcf006-69c2-4040-b72d-510271a2a208",
+   "set": {
+    "days_of_week": [
+     6
+    ],
+    "venue": "HUSHH, Downtown Dubai"
+   }
+  },
+  {
+   "table": "events",
+   "id": "68782bbd-f28c-448b-984c-579bdbfaf45c",
+   "set": {
+    "price_text": "Minimum spend AED 150 for workshops"
+   }
+  },
+  {
+   "table": "events",
+   "id": "454abc05-6e92-48b3-8b83-c75aafddbdf1",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "events",
+   "id": "432d7238-5dfe-47fe-871f-6dfd35076e9a",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry"
+   }
+  },
+  {
+   "table": "events",
+   "id": "33a438e2-cb97-4981-9297-d790ad13322c",
+   "set": {
+    "description": "Ciné Voyage is a themed Saturday night event at Mi Amie in DIFC."
+   }
+  },
+  {
+   "table": "events",
+   "id": "448c4ec0-3c75-4753-bcab-31b34405e921",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "02273f28-073a-466a-9d06-785e86ec5d16",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "90779684-2dc3-4795-88ca-aff9d724d47e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "75c0ffd6-38f2-4d43-a61e-8be174600d62",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1b6f8e2f-4c0b-4bd6-a076-fd21da997074",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0eeee174-166a-4c8f-b367-3f33fc10d92d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "884078ce-181d-4c0a-a887-baecec20e5c5",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "de3d879c-7f3c-481f-b9ea-1dc3097bca5a",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "b78386f8-b62a-4529-b8a5-32aa8c8ded31",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "d0ee4f93-c34f-46fa-963a-3e93d99483e7",
+   "set": {
+    "title": "Weekend BBQ by the Sea – Breakers",
+    "days_of_week": [
+     5,
+     6
+    ],
+    "details": "Beachside BBQ night at Breakers with live entertainment, every Friday and Saturday. In-house guests get exclusive rates. Reservations +971 50 463 7216 or fb.cove@rotana.com."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "dcb37181-62d0-4601-bfa1-bb342c37cf78",
+   "set": {
+    "venue": "Art Studio, Manarat Al Saadiyat",
+    "details": "Kids' art sessions at the Art Studio, including clay play and mixed media, offered in January."
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2ef25660-9b56-4574-a290-1dce8fb457ca",
+   "set": {
+    "deal_type": "lunch"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2564c36e-fe29-4850-b567-38a09980b12d",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "2a9ff285-b871-43a9-95c5-ed9e3309b96e",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "13cb51aa-2eba-49b1-8256-a10264adddee",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "places",
+   "id": "29f6c88d-ac5d-46d7-b3d6-04592e903e16",
+   "set": {
+    "hours_text": "Daily 10:00 AM – 12:00 AM"
+   }
+  },
+  {
+   "table": "places",
+   "id": "78b9e36c-ae86-4563-87f6-45b5f9288398",
+   "set": {
+    "hours_text": "Tour 10:30 AM – 2:30 PM (4 hours)"
+   }
+  },
+  {
+   "table": "places",
+   "id": "2710faf6-8990-4371-934a-04b47885c96a",
+   "set": {
+    "hours_text": "Wed–Mon: sessions at 09:45, 10:45, 13:30, 14:30 and 16:15; Tue closed"
+   }
+  }
+ ]
+}

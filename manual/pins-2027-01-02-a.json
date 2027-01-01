@@ -1,0 +1,61 @@
+{
+ "note": "Pinezki z innych zatwierdzonych kart tego samego miejsca (2.01.2027)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "2bf99271-cafe-4873-a526-1544579d94cc",
+   "set": {
+    "lat": 24.461238,
+    "lng": 54.318019
+   }
+  },
+  {
+   "table": "events",
+   "id": "33a438e2-cb97-4981-9297-d790ad13322c",
+   "set": {
+    "lat": 25.217827,
+    "lng": 55.282041
+   }
+  },
+  {
+   "table": "events",
+   "id": "fa7db434-726e-43f6-94c3-a6b0c2563046",
+   "set": {
+    "lat": 25.091516,
+    "lng": 55.127812
+   }
+  },
+  {
+   "table": "events",
+   "id": "95c936ec-2dc7-4a4d-9ad5-cae978b890ab",
+   "set": {
+    "lat": 25.199202,
+    "lng": 55.247361
+   }
+  },
+  {
+   "table": "events",
+   "id": "99399235-6090-4f8e-8b58-ee0903fb32d0",
+   "set": {
+    "lat": 25.199202,
+    "lng": 55.247361
+   }
+  },
+  {
+   "table": "events",
+   "id": "cb3bf7f8-1f38-4334-87d8-43d4cbabba65",
+   "set": {
+    "lat": 25.199202,
+    "lng": 55.247361
+   }
+  },
+  {
+   "table": "events",
+   "id": "da89e20a-c481-44e5-b359-04a63b8fc15f",
+   "set": {
+    "lat": 25.199202,
+    "lng": 55.247361
+   }
+  }
+ ]
+}
