@@ -2454,6 +2454,11 @@
 "photo": "dinner-1",
 "verdict": "BAD"
 },
+"15910877-fe51-4bbc-9a60-a3c7914d6776": {
+"date": "2027-01-01",
+"photo": "food-2",
+"verdict": "OK"
+},
 "15a54ed4-432c-4479-81ab-58c119d752ce": {
 "date": "2026-11-30",
 "photo": "droneshow-1",
@@ -3687,6 +3692,11 @@
 "20a86ffe-e3b8-4062-8bd7-655df03d4588": {
 "date": "2026-12-13",
 "photo": "ladies_night-1",
+"verdict": "OK"
+},
+"20b18e8d-7bc9-4c7e-926a-40cf87954a8e": {
+"date": "2027-01-01",
+"photo": "concert-2",
 "verdict": "OK"
 },
 "20b84c8b-ffd7-41bd-a5ab-b737f57d71eb": {
@@ -5877,6 +5887,11 @@
 "33a3a4f0-c750-484c-a736-f757e8700e35": {
 "date": "2026-12-13",
 "photo": "concert-51",
+"verdict": "OK"
+},
+"33a438e2-cb97-4981-9297-d790ad13322c": {
+"date": "2027-01-01",
+"photo": "culture-1",
 "verdict": "OK"
 },
 "33b0540c-0f6c-4e28-bad9-706c0805d597": {
@@ -10134,6 +10149,11 @@
 "photo": "parks-64",
 "verdict": "OK"
 },
+"5af0a43b-8db9-4656-ae0c-19c5e81275e7": {
+"date": "2027-01-01",
+"photo": "lm_p_cinema_akil-1",
+"verdict": "OK"
+},
 "5af33c96-6ee5-4733-b85b-8eea21c482ee": {
 "date": "2026-12-26",
 "photo": "brunch-8",
@@ -13414,6 +13434,11 @@
 "photo": "museums-1",
 "verdict": "OK"
 },
+"780ff77f-7d19-4a7e-87d9-5b980991fb4e": {
+"date": "2027-01-01",
+"photo": "lm_p_cinema_akil-1",
+"verdict": "OK"
+},
 "7811a04a-f623-4637-b7f8-df9a39a4f9ad": {
 "date": "2026-12-14",
 "photo": "sport-50",
@@ -15327,6 +15352,11 @@
 "89a00895-f261-479f-a00c-1eec7ae33d42": {
 "date": "2026-12-19",
 "photo": "cinema_indoor-2",
+"verdict": "OK"
+},
+"89a6dc14-dd10-4ed7-8ce2-15b331dad708": {
+"date": "2027-01-01",
+"photo": "comedy-40",
 "verdict": "OK"
 },
 "89b6f62d-a783-4588-a406-ccc430b3df09": {
@@ -21609,6 +21639,11 @@
 "photo": "comedy-40",
 "verdict": "OK"
 },
+"c2cf1c6e-fbb1-4ba6-9a99-70d161297210": {
+"date": "2027-01-01",
+"photo": "powerboat-1",
+"verdict": "OK"
+},
 "c2d5098c-e536-450e-a6bd-a9bde322d75f": {
 "date": "2026-12-12",
 "photo": "market-2",
@@ -24914,6 +24949,11 @@
 "photo": "concert-51",
 "verdict": "OK"
 },
+"e166054f-a1b4-4d8b-b430-663e23356f34": {
+"date": "2027-01-01",
+"photo": "workshop-50",
+"verdict": "OK"
+},
 "e16fab75-d571-4e65-9fc3-c77370a610d2": {
 "date": "2026-12-31",
 "photo": "golf-52",
@@ -25592,6 +25632,11 @@
 "e774c794-c48d-4c8d-8d50-d0684ad08f45": {
 "date": "2026-12-13",
 "photo": "exhibition-50",
+"verdict": "OK"
+},
+"e77949f2-da20-4bc6-a3c5-02c260e7bca0": {
+"date": "2027-01-01",
+"photo": "lm_p_cinema_akil-1",
 "verdict": "OK"
 },
 "e77fa3cf-5c8f-4667-bde9-0706e78ba8e3": {
@@ -27858,6 +27903,11 @@
 "date": "2026-12-26",
 "photo": "dinner-1",
 "verdict": "OK"
+},
+"fb2ebb8d-007f-4f21-bb44-1907c677a63e": {
+"date": "2027-01-01",
+"photo": "family-50",
+"verdict": "BAD"
 },
 "fb3e6815-7892-49eb-8bd7-5c289b8a1c64": {
 "date": "2026-12-31",
