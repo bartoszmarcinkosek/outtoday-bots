@@ -922,7 +922,7 @@
 2027-01-01 | 07e6f191-2081-42fc-938f-85baf2c486de | pin set
 2027-01-01 | 7355ff06-508d-430f-8e0d-b64f0e403767 | pin set
 2027-01-01 | c91d07af-b4d0-4880-9acc-e3e70794b26d | pin set
-2027-01-01 | 166700b4-ce4d-4a0f-9b57-f840e4190b13 | pin none (dwa różne punkty w JGE)
+2027-01-01 | 166700b4-ce4d-4a0f-9b57-f840e4190b13 | pin set (Ballroom – wg strony biletów)
 2027-01-01 | 41b06514-30b5-4747-a3cf-899c42d3bca9 | pin none
 2027-01-01 | b5d842b3-2f09-41f5-bb5a-31b4b3cd906e | pin none (Tashkeel ma dwa adresy)
 2027-01-01 | c5466075-bc55-4e5e-938b-50b1ca35d782 | pin none (OSM nie zna)

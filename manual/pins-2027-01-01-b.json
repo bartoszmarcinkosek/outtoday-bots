@@ -1,0 +1,3 @@
+{"_note": "1.01.2027: trasa The Laughter Factory (Emmanuel Sonubi) – trzy prawdziwe terminy w trzech miejscach (strona biletów: 15.01 Grand Millennium, 16.01 Jumeirah Golf Estates – Ballroom, 17.01 The Club). Bramka cofnęła kartę 15.01 po dopisaniu pinezki („ten sam bilet”) – przywrócona; pary w audit/qa_not_dupes.txt. Pinezka JGE z karty „Jumeirah Golf Estates - Ballroom”.",
+ "approve_event_ids": ["c91d07af-b4d0-4880-9acc-e3e70794b26d"],
+ "fix_ids": [{"table": "events", "id": "166700b4-ce4d-4a0f-9b57-f840e4190b13", "set": {"lat": 25.027044, "lng": 55.206548}}]}
