@@ -5314,6 +5314,11 @@
 "photo": "brunch-7",
 "verdict": "OK"
 },
+"2ef25660-9b56-4574-a290-1dce8fb457ca": {
+"date": "2027-01-01",
+"photo": "afternoon_tea-30",
+"verdict": "OK"
+},
 "2ef795ac-2192-492e-a9a0-74144d7a1ce8": {
 "date": "2026-12-13",
 "photo": "concert-2",
@@ -6655,8 +6660,8 @@
 "verdict": "OK"
 },
 "3b571990-260a-42c5-b753-1600dee92acd": {
-"date": "2026-12-31",
-"photo": "culture-2",
+"date": "2027-01-01",
+"photo": "comedy-50",
 "verdict": "OK"
 },
 "3b59a557-6830-4219-b97f-e100ce067ad6": {
@@ -11244,6 +11249,11 @@
 "photo": "candlelight-1",
 "verdict": "OK"
 },
+"64cd80c1-95ea-453c-84fb-e59b5a3d9c07": {
+"date": "2027-01-01",
+"photo": "lunch-50",
+"verdict": "OK"
+},
 "64cdd308-3946-4e13-b375-4627548922d5": {
 "date": "2026-12-31",
 "photo": "concert-7",
@@ -12902,6 +12912,11 @@
 "73f8a2ea-8c25-41d4-8258-8931780ad278": {
 "date": "2026-12-26",
 "photo": "dinner-1",
+"verdict": "OK"
+},
+"73fde24a-ed7e-498a-8f17-ac82a965184e": {
+"date": "2027-01-01",
+"photo": "happy_hour-30",
 "verdict": "OK"
 },
 "740c16bf-5dc4-48ca-9672-aff45a7cd73d": {
@@ -20629,6 +20644,11 @@
 "photo": "community-1",
 "verdict": "OK"
 },
+"bac21d50-9c5f-4460-9966-169a645bb833": {
+"date": "2027-01-01",
+"photo": "night_out-50",
+"verdict": "BAD"
+},
 "bacb8a85-fe2d-4a29-9313-25e029117397": {
 "date": "2026-12-25",
 "photo": "running-2",
@@ -23169,6 +23189,11 @@
 "photo": "golf-50",
 "verdict": "OK"
 },
+"d234948e-0674-4c5b-9617-7d3f24a52b5c": {
+"date": "2027-01-01",
+"photo": "dinner-50",
+"verdict": "OK"
+},
 "d242298a-8c8b-4391-83df-0bcb3ca56142": {
 "date": "2026-12-26",
 "photo": "lunch-50",
@@ -23354,6 +23379,11 @@
 "photo": "concert-50",
 "verdict": "OK"
 },
+"d3d9e286-3ae2-4818-93dc-d2fd9ee1549a": {
+"date": "2027-01-01",
+"photo": "night_out-50",
+"verdict": "OK"
+},
 "d3f79568-8b8a-42cb-9763-60d854fa2562": {
 "date": "2026-12-26",
 "photo": "day_pass-60",
@@ -23537,6 +23567,11 @@
 "d58f7091-2c75-49b8-80a2-e41d04eb7b60": {
 "date": "2026-12-26",
 "photo": "ladies_night-1",
+"verdict": "OK"
+},
+"d598f029-5e22-4166-a1f1-3880d89d1899": {
+"date": "2027-01-01",
+"photo": "roast-51",
 "verdict": "OK"
 },
 "d59b02be-6f95-4395-9f3d-dcbf3194caae": {
@@ -24248,6 +24283,11 @@
 "date": "2026-12-09",
 "photo": "workshop-80",
 "verdict": "OK"
+},
+"dcb37181-62d0-4601-bfa1-bb342c37cf78": {
+"date": "2027-01-01",
+"photo": "day_pass-2",
+"verdict": "BAD"
 },
 "dcb3e870-ba37-4328-81b2-11975f99b2d0": {
 "date": "2026-12-27",

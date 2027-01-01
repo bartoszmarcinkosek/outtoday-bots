@@ -545,4 +545,6 @@ export const PHOTO_OFF = new Set<string>([
   '3927b4b8-481d-4027-9ecd-06efd4c177d0', // Dubai Polo Gold Cup 2027 – AI 2026-12-31: Art gallery viewing is not a polo tournament at a resort club. (było culture-1)
   '4a65270e-2c1f-4517-be89-b88b2d1fe5a2', // Dubai Flea Market at Discovery Gardens Park – AI 2026-12-31: Clearly night scene for an event starting at 16:00 in daylight. (było market-2)
   '296b2f44-c1ab-4fe1-af04-af7c921ad9f5', // Pilates & Brunch – AI 2026-12-31: Sunset evening scene for an 11:00 morning brunch class. (było yoga-51)
+  'dcb37181-62d0-4601-bfa1-bb342c37cf78', // Children's Art Workshops – AI 2027-01-01: Resort pool and beach scene does not match a children's art studio workshop. (było day_pass-2)
+  'bac21d50-9c5f-4460-9966-169a645bb833', // Pool Party Saturdays – AI 2027-01-01: Shows an indoor lounge bar, not a poolside party at a daytime pool bar. (było night_out-50)
 ]);
