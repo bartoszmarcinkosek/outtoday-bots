@@ -986,6 +986,23 @@ for e in {x["id"]: x for x in events}.values():
                 if _sameoffer:  # do sprawdzenia → karta czeka
                     out("FAIL", "event", e["id"], e["title"], f"możliwy powrót stałej oferty jako wydarzenie: {o['id']} '{(o.get('title') or '')[:50]}' (ten sam rodzaj, nazwa lokalu i miejsce) – sprawdź, czy to nie cotygodniowa oferta")
                     break
+    # 1.01.2027 11:07 (część I): cotygodniowa oferta wróciła jako JEDNODNIOWE wydarzenie – „Lost at Bohemia: Ladies Day” (piątek 1.01,
+    # strona FIVE: „Every Friday from 1PM”), choć oferta „LOST at Bohemia Ladies Day” (piątki) była w apce. Reguły z 25–26.12 patrzą
+    # tylko na wydarzenia trwające 14+ dni. Teraz: wydarzenie 1-dniowe w dniu tygodnia zatwierdzonej oferty z tego samego miasta
+    # i tym samym tytułem (bez znaków) → „to samo co stała oferta” (odrzucane od razu); tytuł tylko zaczynający się jak tytuł oferty
+    # → karta czeka. Wydania specjalne („LOST at Bohemia – Christmas Special”) mają inny tytuł i przechodzą.
+    if (ed - sd).days <= 1 and (SINCE or e["id"] in GATE_IDS):
+        _dow, _et = (sd.weekday() + 1) % 7, _nt(e["title"])
+        for o in _deals_full(e["city"]):
+            _dt = _nt(o.get("title"))
+            if len(_dt) < 14 or _dow not in (o.get("days_of_week") or []) or frozenset((o["id"], e["id"])) in NOT_DUPES:
+                continue
+            if _et == _dt:
+                out("FAIL", "event", e["id"], e["title"], f"to samo co stała oferta: {o['id']} '{(o.get('title') or '')[:50]}' – cotygodniowa oferta jest już w ofertach (ten sam tytuł, dzień tygodnia oferty)")
+                break
+            if _et.startswith(_dt) or (len(_et) >= 14 and _dt.startswith(_et)):
+                out("FAIL", "event", e["id"], e["title"], f"możliwy powrót stałej oferty jako wydarzenie: {o['id']} '{(o.get('title') or '')[:50]}' (podobny tytuł w dniu tygodnia oferty) – sprawdź, czy to nie cotygodniowa oferta")
+                break
     # długie wydarzenie, które jest stałym miejscem z apki (La Perle jako miejsce i jako „wydarzenie do 31.12”, zgłoszenie 26.11.2026)
     if (ed - sd).days >= 14:
         for o in _city("places", "id,name", e["city"]):
