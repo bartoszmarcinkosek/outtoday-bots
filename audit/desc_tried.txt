@@ -163,3 +163,4 @@ d0ca94b2-2936-4cf7-9016-6365facfd766 | events | 2026-12-31
 9108a6e3-7ab3-4f2e-bf43-16f44ee5013d | events | 2026-12-31
 49fb3a7b-0fbc-489b-b5d7-6bfaaa38baca | events | 2027-01-01
 328f3ccb-b4a4-4921-a36a-0ec1b51982a6 | events | 2027-01-01
+eafa8287-7639-4fec-88ef-a178bf10f00a | events | 2027-01-01
