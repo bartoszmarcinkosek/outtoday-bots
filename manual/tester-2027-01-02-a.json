@@ -1,0 +1,84 @@
+{
+ "note": "Tester A 2.01.2027: 140 kart (11 miejsc bez odznaki spoza pośredników + 49 wycieczek z linkiem pośrednika, 83 nowe z 31.12–1.01, reszta wydarzenia najbliższego tygodnia). Odrzucone: 12 kart z 31.12 z datą grudzień 2027 – miniony sylwester 31.12.2026 (Platinumlist: Atrangi NYE Nalu, Edward Maya Ilios, Marsa Boulevard, Hani El Omary, Majid Al Mohandis, Cavo, Wael Kfoury, Argy Ushuaia) i zimowe atrakcje Dubai Mall z grudnia (Winter Carnival Boo Boo Laand, Winter Wonderland, Winter Village KidZania, Winter Wonderverse) – nowa reguła qa_after_add; Ariana's Iftar w styczniu (Ramadan 2027 od ok. 8.02 – strona z zeszłego roku) i zwykłe menu lunchowe Ariana's; oferta Ember & Cellar (jedna data 30.12). Poprawki: miejsce HUSHH Latino Nights (Downtown Dubai, 21:00–01:00), Al Rams Heritage Festival (Al Rams Corniche), tytuł Lunch Package → z nazwą lokalu, Turkish Afternoon Tea typ dinner → lunch, tytuły Textile Art bez powtórzenia. Checked by OutToday: Al Khazan Park (OSM 0,02 km), Al Ghafia Park (OSM 0,01 km).",
+ "update_event_ids": [
+  {
+   "id": "1b6f8e2f-4c0b-4bd6-a076-fd21da997074",
+   "set": {
+    "venue": "HUSHH, Downtown Dubai",
+    "start_time": "21:00",
+    "end_time": "01:00"
+   }
+  },
+  {
+   "id": "c9452493-7faf-4abd-b4a9-15f169f33d2c",
+   "set": {
+    "venue": "Al Rams Corniche"
+   }
+  },
+  {
+   "id": "23268944-360a-456c-9530-ba8e32ae3ff6",
+   "set": {
+    "title": "Textile Art Workshop (15+)"
+   }
+  },
+  {
+   "id": "87e734bd-5658-4f9c-b7c5-458682a4c2ed",
+   "set": {
+    "title": "Textile Art Workshop (15+)"
+   }
+  },
+  {
+   "id": "b9b92157-0e22-4051-a673-40e93a6fbe85",
+   "set": {
+    "description": "A women-only day hike organised by Girls Who Explore UAE to the Hatta Sign in the Hajar Mountains, meeting at BurJuman Metro Station."
+   }
+  }
+ ],
+ "reject_event_ids": [
+  "05865249-9207-4b04-94de-31c7d70a6274",
+  "06e34278-8752-463a-b9f3-3ab304bec7af",
+  "0921d849-8f60-4ad0-a5e8-e845fc7fa33d",
+  "1459fa2a-6b6e-42cc-8107-0ec6a7c3c035",
+  "21160d3d-4a60-45bd-8f95-bf09ab0a5aa6",
+  "2b3acbb0-1b54-4abd-a2a0-62b3ebe016cf",
+  "2e9487ad-7500-45c1-8c46-aeb0a6cb44b3",
+  "5bb1b261-1158-4a6a-accf-068eac95e903",
+  "7c00d96c-671c-458a-a9c4-16fa2fa07af6",
+  "9b2ea88f-7652-44af-96c8-c758e4324615",
+  "b36f8b5d-3f56-4e31-9a91-d80c42236bde",
+  "eb61e831-782b-479a-a4c0-255db4e579fb",
+  "f230a2be-f205-48ab-9c03-6b327fa73233",
+  "811a836d-6b7f-4ecd-9ebb-3a6a7b5fa204"
+ ],
+ "update_deal_ids": [
+  {
+   "id": "64cd80c1-95ea-453c-84fb-e59b5a3d9c07",
+   "set": {
+    "title": "Lunch Package at Craft by Side Hustle"
+   }
+  },
+  {
+   "id": "2ef25660-9b56-4574-a290-1dce8fb457ca",
+   "set": {
+    "deal_type": "lunch"
+   }
+  }
+ ],
+ "reject_deal_ids": [
+  "d234948e-0674-4c5b-9617-7d3f24a52b5c"
+ ],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [
+  {
+   "id": "d4196b86-38ed-43f9-b2b6-798b0811c517",
+   "date": "2027-01-02"
+  },
+  {
+   "id": "e9a11145-198d-400d-bc63-2d5dbef1fd55",
+   "date": "2027-01-02"
+  }
+ ],
+ "fix_ids": []
+}

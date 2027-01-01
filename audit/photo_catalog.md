@@ -1205,3 +1205,6 @@ fencing-70 | zawody szermiercze w hali sportowej: dwie szermierki w bieli na pla
 padel-3 | dwa korty padla z niebieską nawierzchnią i palmami, gra mieszana debla, za kortami budynek w stylu arabskim
 lm_al_fahidi-12 | wąska uliczka starej dzielnicy Al Fahidi: ściany z gliny, niebieska ławka, girlandy żarówek, kamienna kostka
 airsoft-1 | (zdjęcie zdalne Unsplash) gracze airsoft w moro idą polną drogą
+golf-52 | piłka golfowa na tee przed kijem, pole golfowe z palmami o zachodzie
+rugby-1 | mecz rugby 7: wyskok w aucie, gracze w żółtych i czerwonych strojach, pełne trybuny pod zadaszeniem
+polo_match-1 | (zdalne, Unsplash) gracz polo na białym koniu na boisku

@@ -499,6 +499,11 @@ for e in {x["id"]: x for x in events}.values():
         out("FAIL", "event", e["id"], e["title"], "koniec przed początkiem")
     if eid_out_of_window(e["title"], e["start_date"]):
         out("FAIL", "event", e["id"], e["title"], "data święta Eid poza kalendarzem na ten rok – strona opisuje pewnie poprzednią edycję; sprawdź rok")
+    # 2.01.2027 (tester A): 12 kart z 31.12/1.01 (Platinumlist, thedubaimall.com) – sylwestry 31.12.2026 i zimowe atrakcje Dubai Mall z grudnia
+    # weszły z datą grudzień 2027 (bot po Nowym Roku dopisał następny rok do minionej daty). Sezonowa okazja (sylwester / święta / zima)
+    # ponad 270 dni naprzód = strona opisuje minioną edycję.
+    if (sd - today).days > 270 and re.search(r"new year|\bnye\b|countdown|christmas|xmas|festive|winter|noël|noel", e["title"] or "", re.I):
+        out("FAIL", "event", e["id"], e["title"], f"sezonowe wydarzenie prawie rok naprzód ({e['start_date']}) – strona opisuje pewnie minioną edycję; sprawdź rok")
     yrs = re.findall(r"\b(20\d\d)\b", e["title"])
     if yrs and str(sd.year) not in yrs and str(ed.year) not in yrs:
         out("WARN", "event", e["id"], e["title"], f"rok w tytule {yrs} ≠ rok wydarzenia {sd.year}")

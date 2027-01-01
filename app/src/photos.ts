@@ -1883,6 +1883,15 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['2808b5b1-5b6d-4319-aba7-06d6848336ed', ['dhow_dinner-1']],  // tester A 2.01: Rose Royale Dinner Cruise (Yas Bay) – kolacja na statku, a dostawał bufet w plenerze pod palmami
+  ['3b2d9833-ca55-4bbe-83d1-f97e9a0cf74c', ['orchestra-80']],  // tester A 2.01: The Grand Voyage – Music of One Piece – koncert orkiestrowy, a dostawał scenę festiwalu EDM
+  ['5b427dde-c703-47e4-a4ff-22137aa89213', ['comedy-40']],  // tester A 2.01: AbdelRahman Mohamed Live (ToDA) – stand-up, a dostawał koncert z laserami
+  ['5fd99bfb-555f-47da-81fa-c1d81ddcadc0', ['talk-51']],  // tester A 2.01: Travels with Pozner and Urgant – rozmowa dwóch prowadzących na scenie, a dostawał galerię obrazów
+  ['70dabf91-9b4d-4fec-93b5-18ce2f85305b', ['theatre-40']],  // tester A 2.01: Every Brilliant Thing (The Junction) – spektakl, a dostawał rzeźbę w galerii
+  ['9c0f240a-c482-4ab8-a70a-7b2a617cc776', ['theatre-2']],  // tester A 2.01: Bella's Big Emotion Playdate – musical dla dzieci, a dostawał dwóch mężczyzn w galerii
+  ['33a438e2-cb97-4981-9297-d790ad13322c', ['cinema_indoor-93']],  // tester A 2.01: Ciné Voyage at Mi Amie – wieczór filmowy, a dostawał galerię obrazów
+  ['570d29d0-60c9-404e-9f0a-f441d9fb0c1f', ['festivals-1']],  // tester A 2.01: Winter Festival Al Wagan Park (Al Ain) – rodzinny festiwal gminy, a dostawał scenę EDM z laserami
+  ['e16fab75-d571-4e65-9fc3-c77370a610d2', ['dinner-80']],  // tester A 2.01: Royal Iftar at Emirates Golf Club – iftar przy stole z daniami arabskimi, a dostawał piłkę golfową na tee
   ['4a65270e-2c1f-4517-be89-b88b2d1fe5a2', ['market-80']],  // 1.01: Dubai Flea Market at Discovery Gardens Park – dzienny targ rzeczy używanych pod gołym niebem (start 16:00, dostawał nocny jarmark)
   ['89b86aff-0ffb-4cb2-a84c-1f1ddc981b24', ['expo-51']],  // 1.01: Made of Umm Al Quwain Exhibition – stoiska wystawców z produktami w hali
   ['722c1db3-9ceb-41be-8546-08d36cf0b387', ['polo_match-1']],  // 1.01: Silver Cup 2027 (Al Habtoor Polo) – gracz polo na koniu, a dostawał galerię sztuki
