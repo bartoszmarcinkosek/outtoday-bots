@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "list = tylko odczyt, add = dołóż pliki z app/store/play"
+        description: "list = tylko odczyt, replace = podmień wszystkie na pliki z app/store/play"
         type: choice
-        options: [list, add]
+        options: [list, replace]
         default: list
 permissions:
   contents: read

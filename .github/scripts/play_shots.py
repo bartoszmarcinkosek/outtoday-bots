@@ -1,4 +1,4 @@
-# Zrzuty telefonu w Google Play. MODE=list: tylko odczyt (edycja robocza jest kasowana). MODE=add: dokłada pliki z app/store/play.
+# Zrzuty telefonu w Google Play. MODE=list: tylko odczyt (edycja robocza jest kasowana). MODE=replace: podmienia wszystkie na pliki z app/store/play.
 import glob, hashlib, json, os, sys
 import requests
 from google.oauth2 import service_account
@@ -20,14 +20,14 @@ try:
         im = call("GET", f"{B}/{E}/listings/{l}/phoneScreenshots").get("images", [])
         print("LANG", l, "zrzutów:", len(im))
         for i in im: print("IMG", l, i["id"], i.get("sha256", "")[:12], i.get("url"))
-        if MODE == "add":
-            have = {i.get("sha256") for i in im}; new = [f for f in files if hashlib.sha256(open(f, "rb").read()).hexdigest() not in have]
-            if len(im) + len(new) > LIMIT:
-                print(f"STOP {l}: {len(im)} + {len(new)} > {LIMIT}"); sys.exit(1)
-            for f in new:
+        if MODE == "replace":
+            if not 2 <= len(files) <= LIMIT:
+                print("STOP: plików", len(files)); sys.exit(1)
+            call("DELETE", f"{B}/{E}/listings/{l}/phoneScreenshots")
+            for f in files:
                 call("POST", f"https://androidpublisher.googleapis.com/upload/androidpublisher/v3/applications/{PKG}/edits/{E}/listings/{l}/phoneScreenshots?uploadType=media", data=open(f, "rb").read(), headers={"Content-Type": "image/png"})
                 print("DODANO", l, f)
-    if MODE == "add":
+    if MODE == "replace":
         call("POST", f"{B}/{E}:commit"); done = True; print("COMMIT OK")
 finally:
     if not done: requests.delete(f"{B}/{E}", headers=H, timeout=60)
