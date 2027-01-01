@@ -15,3 +15,4 @@
 2026-12-29 | sprawdzone 50 | bez błędu 36 | z błędem 1 | niepewne 13 | bez godziny 5 | bez pinezki 2
 2026-12-30 | sprawdzone 50 | bez błędu 35 | z błędem 2 | niepewne 13 | bez godziny 5 | bez pinezki 5
 2026-12-31 | sprawdzone 50 | bez błędu 40 | z błędem 0 | niepewne 10 | bez godziny 8 | bez pinezki 5
+2027-01-01 | sprawdzone 50 | bez błędu 39 | z błędem 0 | niepewne 11 | bez godziny 8 | bez pinezki 5
