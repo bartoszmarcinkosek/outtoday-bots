@@ -1,0 +1,50 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c11eb3c9-3342-49a7-aeba-764329917961",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1fea45f9-9243-4b0d-acee-a3489f9dba50",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "af6e04c9-240a-48b8-a1e7-c6ba45acb7bb",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5124e60c-0dfe-4efb-9202-a654dfd79c65",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5b427dde-c703-47e4-a4ff-22137aa89213",
+   "set": {
+    "start_time": "20:30",
+    "venue": "Theatre of Digital Art (ToDA)",
+    "area": "Souk Madinat Jumeirah",
+    "price_text": "From AED 150",
+    "description": "Stand-up comedy special by Abdelrahman Mohamed in the 360° hall of the Theatre of Digital Art, with storytelling, crowd interaction and digital visuals around the stage. Doors open an hour before the show."
+   }
+  },
+  {
+   "table": "events",
+   "id": "89b86aff-0ffb-4cb2-a84c-1f1ddc981b24",
+   "set": {
+    "description": "Second edition of the Umm Al Quwain Chamber of Commerce exhibition, where local manufacturers display their products and industrial capabilities."
+   }
+  }
+ ]
+}
