@@ -1883,6 +1883,12 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['4a65270e-2c1f-4517-be89-b88b2d1fe5a2', ['market-80']],  // 1.01: Dubai Flea Market at Discovery Gardens Park – dzienny targ rzeczy używanych pod gołym niebem (start 16:00, dostawał nocny jarmark)
+  ['89b86aff-0ffb-4cb2-a84c-1f1ddc981b24', ['expo-51']],  // 1.01: Made of Umm Al Quwain Exhibition – stoiska wystawców z produktami w hali
+  ['722c1db3-9ceb-41be-8546-08d36cf0b387', ['polo_match-1']],  // 1.01: Silver Cup 2027 (Al Habtoor Polo) – gracz polo na koniu, a dostawał galerię sztuki
+  ['3927b4b8-481d-4027-9ecd-06efd4c177d0', ['polo_match-1']],  // 1.01: Dubai Polo Gold Cup 2027 (Al Habtoor Polo) – gracz polo na koniu, a dostawał galerię sztuki
+  ['dcb37181-62d0-4601-bfa1-bb342c37cf78', ['workshop-81']],  // 1.01: Children's Art Workshops (Manarat Al Saadiyat) – zajęcia plastyczne przy stole w pracowni, a dostawał basen
+  ['bac21d50-9c5f-4460-9966-169a645bb833', ['day_pass_rak-2']],  // 1.01: Pool Party Saturdays (ShaSha Pool Bar, RAK) – basen w dzień z górami RAK, a dostawał bar we wnętrzu
   ['82256f52-89c0-44e4-91bb-de664a0f527d', ['workshop-50']],  // Hand-Building Ceramics Workshop: Mug Making (Manarat Al Saadiyat) – pracownia ceramiki z gliną; dobór dawał spotkanie przy stole (workshop-80), kontrola zdjęć zamieniała je na ikonkę
   ['3aff1b1c-1e95-4587-a727-3d7079b2c675', ['kids_indoor-1']],  // tester A 1.01: New Year Family Celebration at Hili Mall (Al Ain, bez morza) – sala zabaw w galerii, było: promenada nad morzem (family-50)
   ['b69552a0-af9f-4bb5-8f41-01cd35b23a44', ['lm_al_fahidi-12']],  // 31.12: Al Fahidi, było: piknik nad oceanem
