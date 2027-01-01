@@ -146,7 +146,7 @@ def main() -> int:
     print(f"Platinumlist API: {len(evs)} pozycji, w ZEA {len(uae)}")
 
     existing = db.get("events", {"select": "id,title,venue,start_date,end_date,start_time,price_text,url,official_url,bot_key,status",
-                                 "start_date": f"gte.{today}", "limit": "10000"})
+                                 "or": f"(start_date.gte.{today},end_date.gte.{today})", "limit": "10000"})  # 2.01.2027: także trwające (patrz „cover” niżej)
     by_slug: dict[str, list[dict]] = {}
     for e in existing:
         for s in {slug(u) for u in (e.get("url"), e.get("official_url")) if u and "platinumlist" in u} - {None}:
@@ -188,6 +188,12 @@ def main() -> int:
                         db.update("events", {"id": e["id"]}, {**fix, "updated_at": now_iso})
             continue
 
+        # 2.01.2027 03:07 (część I): cotygodniowa pozycja („HUSHH Latino Nights, Every Saturday”) przesuwa w API „start” na najbliższy
+        # termin; karta z tym samym linkiem już trwała (19.12–30.01), ale lista „existing” brała tylko karty startujące od dziś, więc
+        # weszła druga z datą 2.01. Ten sam link + data w środku terminu istniejącej karty = ta sama pozycja, nic nie dodajemy.
+        if any(e["start_date"] <= sd <= (e.get("end_date") or e["start_date"]) and e.get("status") in ("approved", "pending") for e in by_slug.get(s or "", [])):
+            stats["duplikaty"] += 1
+            continue
         # 1. nowa karta
         bk = f"platinumlist:{ev['id']}:{sd}"
         if bk in keys:

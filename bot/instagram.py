@@ -35,7 +35,13 @@ HINT = re.compile(r"\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b|
 
 # Oszczędność: jeden odczyt AI na post. Event tylko przy konkretnej dacie; oferta stała (co tydzień itp.) – tylko oferty.
 _M = r"(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*"
+# 2.01.2027: miasto za granicą jako miejsce wydarzenia w poście („📍 Cinema Ain, Amman”, „…, Amman” na końcu linii)
+_ABROAD_CITY = r"(amman|beirut|cairo|riyadh|jeddah|doha|muscat|kuwait city|manama(?!,? ?ajman)|istanbul|london|paris|mumbai|karachi)"
+ABROAD_LOC = re.compile(r"(📍[^\n]{0,60}\b" + _ABROAD_CITY + r"\b|,[ \t]*" + _ABROAD_CITY + r"[ \t]*(\n|$|[.!]))", re.I)
+UAE_WORD = re.compile(r"\b(dubai|abu dhabi|sharjah|ajman|fujairah|ras al khaimah|umm al quwain|al ain|uae|emirates|alserkal|saadiyat|yas island|khor ?fakkan|kalba|hatta)\b", re.I)
 DATE_HINT = re.compile(r"\b\d{1,2}(st|nd|rd|th)?\s*(-|–|to|&)?\s*(\d{1,2}(st|nd|rd|th)?\s*)?" + _M + r"\b|\b" + _M +
+
+
                        r"\.?\s+\d{1,2}(st|nd|rd|th)?\b|\b\d{1,2}[./]\d{1,2}([./]\d{2,4})?\b|\btonight\b|\btomorrow\b|this (weekend|friday|saturday|sunday)", re.I)
 RECUR = re.compile(r"\bevery\b|\bweekly\b|\bdaily\b|\beach\b|\b(mon|tues|wednes|thurs|fri|satur|sun)days\b|all week|7 days", re.I)
 
@@ -371,6 +377,21 @@ def main() -> int:
                     continue
                 if not item.get("start_date"):
                     report.append((u, item["title"], "odrzucone: brak daty w poście"))
+                    continue
+                # 2.01.2027 03:07 (część I): po Nowym Roku grudniowe posty (sylwestry, brunche świąteczne) wracały z rokiem 2027 –
+                # data już minęła, więc model dopisał następny rok (40 kart w jedną dobę; bramka je zatrzymywała). Post zapowiada
+                # najbliższe tygodnie: gdy ta sama data rok wcześniej wypada między (dzień posta − 30 dni) a dziś, to miniony termin.
+                try:
+                    _prev = item["start_date"].replace(year=item["start_date"].year - 1)
+                except ValueError:
+                    _prev = item["start_date"] - dt.timedelta(days=365)
+                if (item["start_date"] - posted).days > 300 and posted - dt.timedelta(days=30) <= _prev <= today:
+                    report.append((u, item["title"], f"odrzucone: miniony termin z dopisanym rokiem ({item['start_date'].isoformat()}, post z {posted.isoformat()})"))
+                    continue
+                # 2.01.2027 03:07 (część I): post @cinemaakil o pokazie w Ammanie („Cinema Ain, Amman”) wszedł jako Dubaj z miejscem
+                # konta. Miasto za granicą podane jako MIEJSCE (po pinezce albo po przecinku na końcu linii) i brak nazwy z ZEA w poście.
+                if ABROAD_LOC.search(cap) and not UAE_WORD.search(cap):
+                    report.append((u, item["title"], "odrzucone: miejsce za granicą w poście"))
                     continue
                 key = R.bot_key(src["id"], item)
                 sd = item["start_date"].isoformat()

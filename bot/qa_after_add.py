@@ -477,6 +477,25 @@ def _bigrams(t, v):
     return {(a, b) for a, b in zip(w, w[1:]) if a not in _BG_STOP and b not in _BG_STOP}
 
 
+_RUN_STOP = set("candlelight tribute the of at in a an and with for to by on new year years eve day christmas night nights ladies quiz comedy live music brunch dinner lunch happy hour party show special edition adnoc pro league cup championship round race series season festival dubai abu dhabi sharjah ajman fujairah".split())
+
+
+def _common_run(a, b):
+    """2.01.2027 03:07 (część I): najdłuższy wspólny ciąg KOLEJNYCH słów dwóch tytułów – liczy się przy 3+ słowach, z których
+    co najmniej 2 nie są ogólne („week of the stars”, nie „ladies night at”, nie „(ADNOC Pro League)”)."""
+    wa = re.findall(r"[a-z0-9]+", (a or "").lower().replace("’", "").replace("'", ""))
+    wb = re.findall(r"[a-z0-9]+", (b or "").lower().replace("’", "").replace("'", ""))
+    best = []
+    for i in range(len(wa)):
+        for j in range(len(wb)):
+            k = 0
+            while i + k < len(wa) and j + k < len(wb) and wa[i + k] == wb[j + k]:
+                k += 1
+            if k > len(best):
+                best = wa[i:i + k]
+    return len(best) >= 3 and len([w for w in best if len(w) >= 4 and w not in _RUN_STOP and not w.isdigit()]) >= 2
+
+
 def _first_word(t):
     w = re.findall(r"[a-z]{4,}", (t or "").lower()[:40])
     return w[0] if w and (t or "").lower().lstrip().startswith(w[0]) and w[0] not in _GENERIC and w[0] not in ("live", "the", "with", "from", "candlelight", "dubai", "abu") else None
@@ -510,7 +529,7 @@ for e in {x["id"]: x for x in events}.values():
     if e.get("city") not in CITIES:
         out("FAIL", "event", e["id"], e["title"], f"miasto spoza listy: {e.get('city')}")
     # duplikaty: zatwierdzone wydarzenia w tym samym mieście, nachodzące daty, podobny tytuł
-    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,end_time,official_url,price_text", "status": "eq.approved", "city": f"eq.{e['city']}",
+    near = db.get("events", {"select": "id,title,start_date,end_date,venue,start_time,end_time,official_url,price_text,category", "status": "eq.approved", "city": f"eq.{e['city']}",
                              "start_date": f"lte.{ed.isoformat()}", "or": f"(end_date.gte.{sd.isoformat()},and(end_date.is.null,start_date.gte.{sd.isoformat()}))", "limit": "500"})
     # 24.12.2026 11:07 (część I): dwie karty tego samego wydarzenia z JEDNEJ partii bramki nie były ze sobą porównywane (obie czekały,
     # a porównanie brało tylko zatwierdzone) – „MoBlack at Nammos Dubai” i „Afro House Afternoon with MoBlack” (2.01, dwa posty tego
@@ -680,6 +699,23 @@ for e in {x["id"]: x for x in events}.values():
               and (_bigrams(o["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}") & _bigrams(e["title"], f"{o.get('venue') or ''} {e.get('venue') or ''}"))
               and frozenset((o["id"], e["id"])) not in NOT_DUPES):
             out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (to samo miejsce, dzień i para słów tytułu): {o['id']} '{o['title'][:50]}' {o['start_date']}")
+        # 2.01.2027 03:07 (część I): repost konta @admsc.ae bez nazwy serii i bez miejsca („2027 Season Kick-off Race in Abu Dhabi”,
+        # 15–17.01) wszedł trzeci raz obok karty „UIM F1H2O World Championship 2027 Opening Round” – tytuły nie mają wspólnych słów.
+        # Nowa karta z posta BEZ MIEJSCA + ten sam kilkudniowy termin (od–do) + ta sama kategoria w tym samym mieście = karta czeka.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and ed > sd and o["start_date"] == e["start_date"] and (o.get("end_date") or "") == ed.isoformat()
+              and not (e.get("venue") or "").strip() and re.search(r"instagram\.com/", e.get("official_url") or "")
+              and e.get("category") and o.get("category") == e.get("category")
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (karta z posta bez miejsca, ten sam kilkudniowy termin i kategoria): {o['id']} '{o['title'][:50]}' {o['start_date']}..{o.get('end_date')}")
+        # 2.01.2027 03:07 (część I): „Week of the Stars 2027: Team Kalba match” (Instagram, „Sharjah Sports Club”) obok „Sharjah's Week
+        # of the Stars - Night of the Stars” (Platinumlist, „Sharjah Football Stadium”), 9.01 20:30 – to samo wydarzenie, a miejsce
+        # zapisane inaczej, więc reguły „to samo miejsce” go nie widziały. Ten sam jeden dzień + ta sama godzina (na obu kartach) +
+        # wspólny ciąg 3+ kolejnych słów tytułu z 2 nieogólnymi = karta czeka, także przy innym zapisie miejsca.
+        elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] == e["start_date"] and ed == sd and (o.get("end_date") or o["start_date"]) == o["start_date"]
+              and o.get("start_time") and e.get("start_time") and o["start_time"][:5] == e["start_time"][:5]
+              and not _same_venue(o.get("venue"), e.get("venue")) and _common_run(o["title"], e["title"])
+              and frozenset((o["id"], e["id"])) not in NOT_DUPES):
+            out("FAIL", "event", e["id"], e["title"], f"możliwy duplikat (ten sam dzień i godzina, wspólny ciąg słów tytułu, miejsce zapisane inaczej): {o['id']} '{o['title'][:50]}' {o['start_date']}")
         # „Little Entrepreneur Market” w Deerfields Mall 18–27.12 i drugi raz 25–27.12 (drugi post konta): identyczny tytuł i miejsce,
         # nachodzące daty, a wspólne dni to mniej niż połowa dłuższego terminu, więc reguła wyżej przepuszczała.
         elif (e["id"] in GATE_IDS and o["id"] != e["id"] and o["start_date"] != e["start_date"] and _nt(o["title"]) == _nt(e["title"]) and len(_nt(e["title"])) >= 10
@@ -877,6 +913,10 @@ for e in {x["id"]: x for x in events}.values():
     # opis o podpisie pod postem zamiast o wydarzeniu (tester 14.12 i 16.12.2026: „The caption is mostly atmospheric…”)
     if re.search(r"\bthe (caption|post|listing) (is|was|says|does|mentions|promises|invites|gives)\b", e.get("description") or "", re.I):
         out("WARN", "event", e["id"], e["title"], "opis mówi o poście / podpisie zamiast o wydarzeniu – przepisz")
+    # 2.01.2027 03:07 (część I): „EVA Volley Term 2 Training Season” (4.01–4.07, 14 sal) – zapisy na semestr zajęć akademii to nie
+    # wydarzenie, na które można pójść. Tytuł z „Term 2” / „Training Season” / „Academy Term” + termin dłuższy niż 60 dni = karta czeka.
+    if re.search(r"\bterm \d\b|\btraining season\b|\bacademy (season|term)\b", e["title"] or "", re.I) and (ed - sd).days > 60 and (SINCE or e["id"] in GATE_IDS):
+        out("FAIL", "event", e["id"], e["title"], "zapisy na semestr zajęć (akademia / szkółka) – nie wydarzenie; odrzuć")
     # tester A 19.12.2026: dzień otwarty uczelni (rekrutacja), targi B2B (Arabian Travel Market), karta z ogólnej listy kalendarza bez miejsca
     # (heartofrak.com/en/calendar: Festive Treasures, A World of Wonder, Little Makers' Recycled Tree, Light On The Silk Road), impreza w Tulum (Gitano)
     if re.search(r"\b(university|college|school|campus)\b.*\bopen day\b|\bopen day\b.*\b(university|college|campus)\b|\barabian travel market\b|^atm dubai\b|\b(idex|navdex|gulfood|arab health)\b|\bleadership\b.*\bseminar\b|\bseminar\b.*\bleadership\b", e["title"], re.I):  # tester A 26.12: IDEX/NAVDEX, seminarium AIM
@@ -1028,6 +1068,11 @@ for d in {x["id"]: x for x in deals}.values():
     # 25.12.2026 03:07 (część I): „Urban Staycation” (Anantara Downtown) – pakiet noclegowy jako oferta; pobyt w hotelu to nie wyjście z domu
     if re.search(r"\bstaycations?\b|\bstay package\b|\bovernight stay\b", d["title"], re.I) and (SINCE or d["id"] in GATE_IDS):
         out("FAIL", "deal", d["id"], d["title"], "pakiet pobytu w hotelu (staycation) – nie oferta na wyjście (odrzuć)")
+    # 2.01.2027 03:07 (część I): „Half-Board Dine Around Package” (NH Collection Ibn Battuta: „Hotel stay with daily breakfast…”) –
+    # pakiet noclegowy bez słowa „staycation” w tytule. Wyżywienie w cenie pokoju albo „hotel stay” w opisie = pobyt, nie wyjście.
+    if (re.search(r"\bhalf[- ]board\b|\bfull[- ]board\b|\bdine[- ]around package\b", d["title"] or "", re.I)
+            or re.search(r"\bhotel stay\b|\bper room per night\b", d.get("details") or "", re.I)) and (SINCE or d["id"] in GATE_IDS):
+        out("FAIL", "deal", d["id"], d["title"], "pakiet pobytu w hotelu (wyżywienie w cenie pokoju) – nie oferta na wyjście (odrzuć)")
     # brak miejsca albo urwana nazwa („Dubai Marina)”): karta nie mówi, gdzie to jest (tester A 28.11 – Cargo, Crafty Fox, Nuri)
     _v = (d.get("venue") or "").strip()
     if not _v or _v.count("(") != _v.count(")"):
@@ -1070,6 +1115,11 @@ for p in {x["id"]: x for x in places}.values():
         check_link("place", p["id"], p["name"], p.get("official_url"), False)
     elif link_state(p["official_url"]) in (404, 410):
         out("FAIL", "place", p["id"], p["name"], f"martwy link: {p['official_url']}")
+    # 2.01.2027 03:07 (część I): „Bedouin Oasis Desert Chalets for Two” (Ticket Fairy: „Spend a night in the desert in a chalet…”) –
+    # nocleg sprzedawany jak wycieczka. Nazwa z domkiem/willą + nocleg w opisie = pakiet pobytu, nie miejsce na wyjście.
+    if re.search(r"\b(chalets?|villas?|cabins?|lodges?)\b", p.get("name") or "", re.I) and re.search(r"\bspend a night\b|\bovernight\b|\bper night\b|\bcheck-?in\b", p.get("description") or "", re.I) \
+            and (SINCE or p["id"] in GATE_IDS):
+        out("FAIL", "place", p["id"], p["name"], "pakiet pobytu (nocleg w domku / willi) – nie miejsce na wyjście (odrzuć)")
     # wycieczka szkolna (Arabian Adventures „/school-trips/”) jako miejsce dla zwiedzających – tester A 10.12.2026
     if re.search(r"/school-trips?/", p.get("official_url") or "", re.I):
         out("FAIL" if SINCE or p["id"] in GATE_IDS else "WARN", "place", p["id"], p["name"], "wycieczka szkolna (School Trips) – nie dla zwiedzających")
