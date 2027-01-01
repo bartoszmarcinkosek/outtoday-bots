@@ -1,0 +1,21 @@
+name: Google Play – zrzuty ekranu
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list = tylko odczyt, add = dołóż pliki z app/store/play"
+        type: choice
+        options: [list, add]
+        default: list
+permissions:
+  contents: read
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q google-auth requests
+      - env:
+          SA: ${{ secrets.GOOGLE_PLAY_SA_JSON }}
+          MODE: ${{ inputs.mode }}
+        run: python3 .github/scripts/play_shots.py
