@@ -1,0 +1,9 @@
+{
+ "note": "Tester B 2.01.2027 (poprawka po QA|FAIL): dwie sesje Textile Art Workshop (Manarat Al Saadiyat, poniedziałki 18 i 25.01) połączone w jedną kartę 18–25.01, druga odrzucona.",
+ "update_event_ids": [
+  {"id": "23268944-360a-456c-9530-ba8e32ae3ff6", "set": {"title": "Textile Art Workshop (15+)", "start_date": "2027-01-18", "end_date": "2027-01-25", "description": "Textile art workshop for adults and teens aged 15+ at the Art Studio, Manarat Al Saadiyat, on Mondays 18 and 25 January, 11:00–13:00, part of the January adult and teen programme."}}
+ ],
+ "reject_event_ids": ["87e734bd-5658-4f9c-b7c5-458682a4c2ed"],
+ "update_deal_ids": [], "reject_deal_ids": [], "update_place_ids": [], "reject_places": [],
+ "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []
+}
