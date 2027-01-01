@@ -945,3 +945,16 @@
 2027-01-01 | 328f3ccb-b4a4-4921-a36a-0ec1b51982a6 | desc ok (już uzupełniony)
 2027-01-01 | 49fb3a7b-0fbc-489b-b5d7-6bfaaa38baca | desc ok (już uzupełniony)
 2027-01-01 | 8df13c6c-9809-46ce-89ac-c5c32260cfa6 | desc set
+2027-01-01 | 8a7091f2-e76c-4529-9179-98575bed4f2c | pin none
+2027-01-01 | a359866d-bd1a-4323-8f47-dc8de90c73ee | pin none
+2027-01-01 | a497ecfd-b9b8-4919-90c2-ee77f3effd6e | pin none
+2027-01-01 | a4a41f29-b56f-4306-8289-df81a59de0ee | pin none
+2027-01-01 | a7154d06-ef1e-48b4-8172-1a32e47c3444 | pin none
+2027-01-01 | ab43538a-2985-49d2-a7f4-d614fa3d1e93 | pin none
+2027-01-01 | c712000e-81c3-4e42-a372-34910e4ade06 | pin none
+2027-01-01 | e3b84bd0-faf5-4c37-b5b4-6991bf5ea3ea | pin none
+2027-01-01 | f4b75363-70f3-493e-9b67-6f51a149d49e | pin none
+2027-01-01 | f7c52c33-b080-40f2-a4ce-0bb56a84a1f7 | pin none
+2027-01-01 | fb84c31c-3524-44e4-864d-a7585c7e5e8f | pin none
+2027-01-01 | fc3ec583-9b8e-4d3f-b416-ce38541275a8 | pin none
+2027-01-01 | 5b427dde-c703-47e4-a4ff-22137aa89213 | pin set
