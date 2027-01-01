@@ -1,0 +1,19 @@
+{
+ "note": "2.01.2027 03:07: „Stairways to Heaven (Ras Al Gash)” – prywatna grupa Meetup, jedno wydarzenie wpisane dwa razy (23 i 24.01); zdjęte po teście bramki",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "4b1f5d7a-30c8-45bb-9f70-e63f60b95647",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "a67ecea6-8bdd-4d75-8b3a-9a5bb65d1d09",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
