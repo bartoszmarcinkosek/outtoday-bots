@@ -1,0 +1,53 @@
+{
+ "note": "Przegląd dzienny 1.01.2027: nocne boty ruszyły same, wszystkie harmonogramy i zadania działały; odczyt zwrotny – 1 opis z tester-2027-01-01-a ponowiony; brak oczekujących wydarzeń i zmian; zatwierdzone 4 oferty InterContinental RAK z własnego newslettera hotelu (ShaSha Pool Bar x3, Levant & Nar). Samozatwierdzone: odrzucone 7 wydarzeń z grudnia 2026 przeniesionych przez bota na grudzień 2027 (sylwester Emirates Golf Club x2, McGettigan's Souk Madinat, BLOND:ISH Surf Club, Winter City & Disney+, Expo City Winter Camp, joga SLC), Ludovico Einaudi (Kuwejt), codzienny bufet śniadaniowy Gastronomy, klub książki Warren Buffett Way (wrócił); kategorie: stand-up Emotional Crisis i Pritish Narula -> music, polo Silver Cup i Gold Cup -> sport.",
+ "approve_deal_ids": [
+  "d598f029-5e22-4166-a1f1-3880d89d1899",
+  "bac21d50-9c5f-4460-9966-169a645bb833",
+  "2ef25660-9b56-4574-a290-1dce8fb457ca",
+  "73fde24a-ed7e-498a-8f17-ac82a965184e"
+ ],
+ "reject_event_ids": [
+  "64057bdf-e5d6-4f44-ba54-fc4c1c5a6679",
+  "341ae227-333b-4a33-9e1e-fc92c9a6e87c",
+  "e1a75a01-fbdb-4c2f-b821-f46bcda13d55",
+  "8956fc34-876d-424f-8a36-01d33ff6f72d",
+  "eee952df-ac7d-4fdb-9fe0-a34999d4f14f",
+  "ab1b3873-fc91-4187-8d3e-4fe9f07397e1",
+  "daf2315f-5224-4166-9edd-0038b804a526",
+  "08bc3695-c9c0-484a-9520-fe617ef0c793",
+  "33a36c3d-ccd6-492e-9be6-ab319191627a",
+  "112e76e2-f0eb-4ce8-af00-f6d69028556d"
+ ],
+ "update_event_ids": [
+  {
+   "id": "9cbca777-ce17-4f31-8121-bd84b5f2ce6d",
+   "set": {
+    "description": "A slow evening at a horse sanctuary: guests meet the horses, then settle onto mats with blankets for a guided meditation and sound bath. Sessions run in January and February 2027."
+   }
+  },
+  {
+   "id": "38441edf-c628-4e8b-8070-5ab188b2d404",
+   "set": {
+    "category": "music"
+   }
+  },
+  {
+   "id": "3b571990-260a-42c5-b753-1600dee92acd",
+   "set": {
+    "category": "music"
+   }
+  },
+  {
+   "id": "722c1db3-9ceb-41be-8546-08d36cf0b387",
+   "set": {
+    "category": "sport"
+   }
+  },
+  {
+   "id": "3927b4b8-481d-4027-9ecd-06efd4c177d0",
+   "set": {
+    "category": "sport"
+   }
+  }
+ ]
+}
