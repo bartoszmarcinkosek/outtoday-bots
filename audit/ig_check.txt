@@ -1,9 +1,8 @@
-IBN | ibnalbahr.ae | perla
-IBN2 | ibnalbahr.ae | countdown
-WF | dxbwinterfestival | new year
-WF2 | dxbwinterfestival | licensed
-FJV | fivejumeirahvillage | sloth
-FJV2 | fivejumeirahvillage | soul st
-LIWA | liwafest | new year
-AJ | visitajman | firework
-UAQ | uaqmunicipality | رأس السنة
+manarat | manaratalsaadiyat | MONDAYS
+white | whiteabudhabi | BLOMQVIST
+akil | cinemaakil | Fujifilm
+znm | zayednationalmuseum | Ambition
+shj | shjtourism | Kalba
+admsc | admsc.ae | season
+eva | evavolleyuae | Term 2
+alain | alainmun | 5:00

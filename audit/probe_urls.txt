@@ -1,8 +1,12 @@
-Dubai | hellopark | https://hellokids.ae/events/
-Ajman | festivalland | https://festivalland.ae/events.php
-Sharjah | shjocc | https://www.shjocc.com/ar/media-center/event
-Dubai | phobia | https://phobia.ae/events/
-Abu Dhabi | warrior | https://thewarriorgrp.com/warrior-events-en/
-Dubai | mudhouse | https://www.themudhousestudio.com/copy-of-events
-Dubai | bowlingdubai | https://bowlingdubai.com/events-deals/
-Abu Dhabi | rosewood | https://www.rosewoodhotels.com/en/events
+Ras Al Khaimah | cove31503 | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/31503
+Ras Al Khaimah | cove31467 | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/31467
+Ras Al Khaimah | cove31450 | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/31450
+Ras Al Khaimah | cove19554 | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/19554
+Ras Al Khaimah | cove26483 | https://www.rotana.com/rotanahotelandresorts/unitedarabemirates/rasalkhaimah/thecoverotanaresort/offers/26483
+Abu Dhabi | tf_rose | https://www.ticketfairy.com/event/rose-royale-from-abu-dhabi-shared-dinner-cruise-with-soft-drinks-108689
+Abu Dhabi | tf_butinah | https://www.ticketfairy.com/event/bu-tinah-dhow-47577
+Ras Al Khaimah | tf_camel | https://www.ticketfairy.com/event/gulf-tours-camel-trekking-at-bedouin-oasis-camp-26024
+Dubai | tf_abra | https://www.ticketfairy.com/event/abr-tours-marina-promenade-cruise-54651
+Abu Dhabi | fever_cvi | https://feverup.com/m/636039
+Abu Dhabi | fever_es | https://feverup.com/m/418215
+Sharjah | mleiha_hack | https://sharjah.platinumlist.net/event-tickets/horse-back-riding-desert-hack
