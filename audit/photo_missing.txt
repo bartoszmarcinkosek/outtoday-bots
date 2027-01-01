@@ -1,3 +1,3 @@
-# Karty bez zdjęcia (ikonka), stan 2027-01-01 04:02 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2027-01-01 04:03 Dubaj – nadpisywane po każdym przebiegu
 PA|event|5124e60c-0dfe-4efb-9202-a654dfd79c65|Dubai|nightlife|-|Lost at Bohemia: Ladies Day|FIVE Palm Jumeirah
 PA|event|4a65270e-2c1f-4517-be89-b88b2d1fe5a2|Dubai|market|-|Dubai Flea Market at Discovery Gardens Park|Discovery Gardens Park
