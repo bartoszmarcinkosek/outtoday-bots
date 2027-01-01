@@ -551,4 +551,5 @@ export const PHOTO_OFF = new Set<string>([
   'ab18dd74-ed74-40fc-b0ea-dbbefde813dd', // Linocut Printmaking Workshop: Session 1 – AI 2027-01-01: Shows painting at easels, not linocut printmaking, a different art craft. (było painting-50)
   '1459fa2a-6b6e-42cc-8107-0ec6a7c3c035', // Winter Village at KidZania – AI 2027-01-01: Indoor KidZania venue in Dubai Mall shown with an outdoor seafront, not the venue. (było family-50)
   '05865249-9207-4b04-94de-31c7d70a6274', // Winter Carnival at Boo Boo Laand – AI 2027-01-01: Outdoor waterfront scene; the card is an indoor kids' venue inside The Dubai Mall. (było family-50)
+  '5b427dde-c703-47e4-a4ff-22137aa89213', // AbdelRahaman Mohamed Live in Dubai - Man3an lelEhrag – AI 2027-01-01: Daytime outdoor dining scene for an indoor evening comedy show at a theatre (było lm_madinat-32)
 ]);

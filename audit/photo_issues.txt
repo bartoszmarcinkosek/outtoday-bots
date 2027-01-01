@@ -616,3 +616,4 @@
 2027-01-01 | event | ab18dd74-ed74-40fc-b0ea-dbbefde813dd | Linocut Printmaking Workshop: Session 1 | got painting-50 | AI: Shows painting at easels, not linocut printmaking, a different art craft.
 2027-01-01 | event | 1459fa2a-6b6e-42cc-8107-0ec6a7c3c035 | Winter Village at KidZania | got family-50 | AI: Indoor KidZania venue in Dubai Mall shown with an outdoor seafront, not the venue.
 2027-01-01 | event | 05865249-9207-4b04-94de-31c7d70a6274 | Winter Carnival at Boo Boo Laand | got family-50 | AI: Outdoor waterfront scene; the card is an indoor kids' venue inside The Dubai Mall.
+2027-01-01 | event | 5b427dde-c703-47e4-a4ff-22137aa89213 | AbdelRahaman Mohamed Live in Dubai - Man3an lelEhrag | got lm_madinat-32 | AI: Daytime outdoor dining scene for an indoor evening comedy show at a theatre
