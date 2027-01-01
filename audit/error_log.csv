@@ -356,3 +356,5 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2027-01-01;karta bez miejsca i godziny mimo danych na stronie biletu;Platinumlist Dubai;5b427dde;AbdelRahaman Mohamed 16.01: godzina 20:30, miejsce ToDA, cena od AED 150, opis, pinezka;brak – pojedynczy przypadek
 2027-01-01;notatka dla wystawców w opisie;Instagram @uaqchamber;89b86aff;Made of Umm Al Quwain Exhibition: usunięte zdanie o rejestracji wystawców;brak – pojedynczy przypadek (NOTE_PAT łapie „Registration … is open”, nie „is required to take part”)
 2027-01-01;karta bez zdjęcia (ikonka);dobór zdjęć (nocny jarmark przy targu od 16:00, galeria przy polo, basen przy warsztatach, bar we wnętrzu przy basenie);4a65270e, 89b86aff, 722c1db3, 3927b4b8, dcb37181, bac21d50;6 kart z przypiętym zdjęciem (PHOTO_PICK);brak – czeka na decyzję o photos.ts (14. dzień)
+01.01.2027;data: jeden dzień zamiast okresu;apka (weeklyNext);f222dea8 i 31 innych z dniami tygodnia;termin „Until…”, filtr daty, wieczorne znikanie;logic.ts nextDay/isDaily + scripts/test_daily.ts
+01.01.2027;brak „wstęp wolny”;Waterfront Market;f222dea8;is_free, opis;brak – pojedynczy przypadek

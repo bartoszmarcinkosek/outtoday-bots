@@ -1,0 +1,15 @@
+{
+ "note": "1.01.2027 zrzut Bartosza: wstęp wolny, pełny okres (strona targu: 10.12–7.01, codziennie 16–21)",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "f222dea8-171a-4cb5-a415-e22a7dcf4020",
+   "expect": "Seafood Festival",
+   "set": {
+    "is_free": true,
+    "price_text": "Free entry",
+    "description": "Waterfront Market's Seafood Festival, with a festive tree made of sea creatures, a fresh catch showcase and market-to-table seafood at the restaurants. Free arts and crafts workshops for children, plus family entertainment at weekends. Daily until 7 January."
+   }
+  }
+ ]
+}

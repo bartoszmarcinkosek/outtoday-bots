@@ -178,8 +178,11 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
   const out: Item[] = [];
 
   for (const e0 of data.events) {
-    const e = weeklyNext(e0, now);
+    const e = nextDay(e0, now);
     if (!e) continue;
+    // 1.01.2027 (Bartosz, Waterfront Market): termin na karcie liczymy z pełnego okresu, gdy wydarzenie trwa codziennie
+    const daily = isDaily(e0);
+    const show = daily ? e0 : e;
     // Dzielnica: adres → pinezka → nazwa źródła (np. "WH 3" u źródła "Alserkal Avenue") → „Other areas”.
     const { city: itemCity, zone } = placeFor(e.city, geoOf(e), [e.venue, e.area], [e.source_name]);
     const price = e.is_free ? 0 : e.price_min_aed ?? parsePrice(e.price_text);
@@ -188,14 +191,14 @@ export function buildItems(data: AppData, me: [number, number] | null, now: Date
     if (end < today || eventOverToday(e, now)) continue;
     out.push({
       key: `event:${e.id}`, kind: 'event', title: e.title, catKey: e.category === 'markets' ? 'market' : e.category, look: cat(e.category === 'markets' ? 'market' : e.category),  // 4.12 Bartosz: „Markets” i „Markets & Malls” dublowały się w filtrach wydarzeń
-      icon: iconFor(e.category), when: fmtCardWhen(e, now), whenFull: fmtWhen(e),
+      icon: iconFor(e.category), when: fmtCardWhen(show, now), whenFull: fmtWhen(show) + runsUntil(e0, e),
       where: placeLine(e.venue, e.area), mapQuery: `${e.venue ?? e.area ?? e.title}, ${e.city}`,
       description: e.description, priceText: e.price_text, price, free: e.is_free || price === 0,
       kid: e.kid_friendly === true, pet: e.pet_friendly === true, ladies: e.ladies_only === true || LADIES_RE.test(`${e.title} ${e.description ?? ''}`),
       indoor: null, top: null, zone, city: itemCity, km: kmFor(zone, me, geoOf(e)), geo: geoOf(e),
       officialUrl: e.official_url ?? null, phone: e.phone ?? null, sourceName: e.source_name,
       checked: monthYear(e.verified_at ?? e.updated_at ?? e.created_at), verified: !!e.verified_at, isNew: isNew(e.created_at, now), created: e.created_at ?? null,
-      endsSoon: isLongRunning(e) && end >= today && end <= soon, booking: e.registration_required, event: e,
+      endsSoon: isLongRunning(show) && end >= today && end <= soon, booking: e.registration_required, event: e,
     });
   }
 
@@ -295,6 +298,26 @@ export function weeklyNext(e: EventRow, now: Date = new Date()): EventRow | null
     d = x.toISOString().slice(0, 10);
   }
   return null;
+}
+
+/** Wielodniowe i codzienne: brak dni tygodnia albo wszystkie 7 (1.01.2027 – 7 dni pokazywało tylko dzisiejszą datę). */
+export function isDaily(e: EventRow): boolean {
+  return new Set(e.days_of_week ?? []).size % 7 === 0;
+}
+/** Najbliższy termin: codzienne zachowuje datę końca, a po dzisiejszym zamknięciu zaczyna się od jutra (nie znika z apki do północy). */
+export function nextDay(e: EventRow, now: Date = new Date()): EventRow | null {
+  if (!isDaily(e)) {
+    const one = weeklyNext(e, now);
+    return one && new Set(e.days_of_week ?? []).size >= 3 ? { ...one, series_end: e.end_date } : one;
+  }
+  const last = e.end_date ?? e.start_date;
+  if (last > todayIso(now) && eventOverToday(e, now)) return { ...e, start_date: addDaysIso(1, now) };
+  return e;
+}
+/** 3–6 dni w tygodniu (wystawa zamknięta w poniedziałki): obok najbliższego dnia także koniec okresu. */
+function runsUntil(e0: EventRow, e: EventRow): string {
+  const n = new Set(e0.days_of_week ?? []).size;
+  return n >= 3 && n <= 6 && e0.end_date && e0.end_date > e.start_date ? ` · runs until ${fmtDate(e0.end_date)}` : '';
 }
 
 export function eventOverToday(e: EventRow, now: Date = new Date()): boolean {

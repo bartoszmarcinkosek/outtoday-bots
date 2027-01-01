@@ -18,6 +18,7 @@ export type EventRow = {
   is_free: boolean;
   kid_friendly?: boolean;
   price_min_aed?: number | null;
+  series_end?: string | null; // 1.01.2027: tylko w apce (logic.ts nextDay) – koniec okresu, gdy karta pokazuje najbliższy z 3–6 dni w tygodniu
   days_of_week?: number[] | null; // 16.12.2026: wydarzenie cotygodniowe – tylko te dni tygodnia (0 = niedziela); puste = codziennie od startu do końca
   pet_friendly?: boolean;
   ladies_only?: boolean;

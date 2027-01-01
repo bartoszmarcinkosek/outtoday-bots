@@ -38,7 +38,19 @@ export function rangeFor(filter: DayFilter, now: Date = new Date()): [string, st
 export function inRange(e: EventRow, range: [string, string]): boolean {
   const start = e.start_date;
   const end = e.end_date ?? e.start_date;
-  return start <= range[1] && end >= range[0];
+  return (start <= range[1] && end >= range[0]) || laterDay(e, range);
+}
+
+// 1.01.2027: wybrana data u wydarzenia otwartego 3–6 dni w tygodniu (wystawa zamknięta w poniedziałki) – liczą się też dalsze dni, nie tylko najbliższy
+function laterDay(e: EventRow, range: [string, string]): boolean {
+  if (!e.series_end || range[1] === '9999-12-31') return false;
+  for (let d = e.start_date > range[0] ? e.start_date : range[0], k = 0; k < 7 && d <= range[1] && d <= e.series_end; k++) {
+    const x = new Date(`${d}T12:00:00Z`);
+    if ((e.days_of_week ?? []).includes(x.getUTCDay())) return true;
+    x.setUTCDate(x.getUTCDate() + 1);
+    d = x.toISOString().slice(0, 10);
+  }
+  return false;
 }
 
 export function isLongRunning(e: EventRow): boolean {
