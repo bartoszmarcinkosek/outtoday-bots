@@ -387,3 +387,4 @@
 2026-12-29 | event | c8507c70-8a7d-4ae4-b90c-e150e13532d2 | Secret Ladies Day – Christmas Special at Praia | src:date | post @secretpartiesdxb podaje datę 2026-12-30 13:00, karta 2026-12-24 [https://www.instagram.com/p/DhfWI01GT2U/] | false
 2026-12-29 | event | 16a72710-5d54-4a67-9515-baf3355ce360 | Sharjah FC vs Al Ain FC | src:date | post @megamallsharjah podaje datę 2026-12-29 16:55, karta 2026-12-24 [https://www.instagram.com/p/DhfTM-Cjb6c/] | false
 2026-12-30 | event | 9f982798-215a-4d06-9757-8030d5c127b0 | Politically Incorrect Comedy at The Clavichord | src:date | post @madcatcomedy podaje datę 2027-01-01 20:00, karta 2026-12-25 [https://www.instagram.com/p/DhkJzkTCWXK/] | false
+2027-01-01 | event | f1202d5c-7114-4f95-a50f-647f342929d6 | G.O.A.T. Ultra Trail Race 2027 | src:date | post @rak_guide_tour podaje datę 2027-01-29 07:00, karta 2027-01-30 [https://www.instagram.com/p/Dhm8CkcxByJ/] | open
