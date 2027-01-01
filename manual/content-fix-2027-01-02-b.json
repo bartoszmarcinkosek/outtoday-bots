@@ -1,0 +1,15 @@
+{
+ "note": "2.01.2027 03:07: karty z nocnego przeglądu czekających – prywatna grupa Meetup (2 karty tego samego wydarzenia) zdjęta; kręgle: miejsce i godzina końca wg strony wydarzenia",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "c3c5543b-65fe-4675-9dd7-43c0b38e2bfa",
+   "expect": "Yallah Bowling",
+   "set": {
+    "venue": "Dubai International Bowling Centre",
+    "end_time": "23:00",
+    "price_text": "AED 60–80 per player"
+   }
+  }
+ ]
+}

@@ -203,6 +203,7 @@ for x in events:
 _MEETUP_CITY = {"dubai": "Dubai", "abu dhabi": "Abu Dhabi", "sharjah": "Sharjah", "ajman": "Ajman", "fujairah": "Fujairah", "al fujairah": "Fujairah",
                 "ras al khaimah": "Ras Al Khaimah", "ras al-khaimah": "Ras Al Khaimah", "umm al quwain": "Umm Al Quwain", "al ain": "Al Ain"}
 MEETUP_ABROAD = set()
+MEETUP_PRIVATE = set()
 
 
 def meetup_place(url):
@@ -211,6 +212,10 @@ def meetup_place(url):
         r = requests.get(url.split("?")[0], headers=UA, timeout=15)
         if r.status_code != 200:
             return None, None
+        # 2.01.2027 03:07 (część I): „Stairways to Heaven (Ras Al Gash)” grupy Alpine Trekkers – strona pokazuje tylko „This content is
+        # available only to members” (prywatna grupa, miejsce ukryte); karta weszła dwa razy, z miastem Dubaj i złą datą.
+        if re.search(r"This content is available only to members", r.text):
+            MEETUP_PRIVATE.add(url.split("?")[0])
         c = re.search(r'"addressCountry"\s*:\s*"([^"]{2,40})"', r.text)
         l = re.search(r'"addressLocality"\s*:\s*"([^"]{2,60})"', r.text)
         return (c.group(1).strip() if c else None), (l.group(1).strip() if l else None)
@@ -758,6 +763,8 @@ for e in {x["id"]: x for x in events}.values():
     if (e["id"] in GATE_IDS and _mg and re.search(r"(^|-)dubai(-|$)|^dubai", _mg.group(1), re.I) and e.get("city") in ("Sharjah", "Ajman")
             and not re.search(r"sharjah|ajman", f"{e.get('venue') or ''} {e.get('title') or ''} {_mg.group(1)}", re.I)):
         out("FAIL", "event", e["id"], e["title"], f"Meetup: grupa z Dubaju („{_mg.group(1)[:40]}”), a karta ma miasto {e['city']} – sprawdź adres na stronie wydarzenia")
+    if (e.get("official_url") or "").split("?")[0] in MEETUP_PRIVATE:
+        out("FAIL", "event", e["id"], e["title"], "wydarzenie prywatnej grupy Meetup – szczegóły i miejsce widzą tylko członkowie; nie dla każdego (odrzuć)")
     if e["id"] in MEETUP_ABROAD:
         out("FAIL", "event", e["id"], e["title"], "wydarzenie poza ZEA (adres na stronie Meetup jest w innym kraju)")
     # wydarzenie za granicą (Highlander: Mount Macedon w Australii, Ehmej w Libanie, wpisane jako Ras Al Khaimah – tester 26.11.2026)
