@@ -1,0 +1,19 @@
+{
+ "note": "Tester B 2.01.2027: 140 kart (40 wydarzeń najbliższego tygodnia i nowych, 41 miejsc i 30 ofert najdawniej oglądanych, reszta wydarzeń). Sprawdzone: Vienna Philharmonic 12–13.12.2027 – strona Platinumlist podaje niedzielę 12 grudnia = 2027, data prawidłowa. Poprawki: oferty bez nazwy lokalu na karcie – Brunch on Tap (The Tap House, Club Vista Mare), Lounge Brunch (Atelier M, Pier 7) – lokal dopisany do tytułu; dwie sesje Textile Art Workshop – data w tytule (bramka QA: ten sam tytuł, to samo miejsce); Schalk Bezuidenhout – cena bez nieaktualnego „early bird do 31 grudnia”.",
+ "update_event_ids": [
+  {"id": "23268944-360a-456c-9530-ba8e32ae3ff6", "set": {"title": "Textile Art Workshop (15+) (18 Jan)"}},
+  {"id": "87e734bd-5658-4f9c-b7c5-458682a4c2ed", "set": {"title": "Textile Art Workshop (15+) (25 Jan)"}},
+  {"id": "c3b32102-914d-47f3-8f9b-0e1205731f57", "set": {"price_text": "Tickets from AED 155"}}
+ ],
+ "reject_event_ids": [],
+ "update_deal_ids": [
+  {"id": "f1129947-0ff8-4a40-8764-270e00d42ccc", "set": {"title": "Brunch on Tap at The Tap House, Club Vista Mare"}},
+  {"id": "e880d5d3-bb64-43ea-a456-147c610888e8", "set": {"title": "Lounge Brunch at Atelier M", "venue": "Atelier M, Pier 7, Dubai Marina"}}
+ ],
+ "reject_deal_ids": [],
+ "update_place_ids": [],
+ "reject_places": [],
+ "verified_place_ids": [],
+ "checked_place_ids": [],
+ "fix_ids": []
+}
