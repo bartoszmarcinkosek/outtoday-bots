@@ -2864,6 +2864,11 @@
 "photo": "lm_p_al_ain_museum-1",
 "verdict": "OK"
 },
+"198c12ab-d159-4fe5-ae00-0559ec478d22": {
+"date": "2027-01-01",
+"photo": "exhibition-41",
+"verdict": "OK"
+},
 "19982ac0-d186-4ac9-b71d-22c89eefecfa": {
 "date": "2026-12-22",
 "photo": "food-5",
@@ -4232,6 +4237,11 @@
 "24d0234d-684f-4b9e-a18a-faae581da9d7": {
 "date": "2026-12-01",
 "photo": "folklore-2",
+"verdict": "OK"
+},
+"24d1b915-fbf5-4a9e-a40f-b047d5ddd2a7": {
+"date": "2027-01-01",
+"photo": "market-61",
 "verdict": "OK"
 },
 "24e4af54-8c15-486e-9c16-ccfd10f352cc": {
@@ -6509,6 +6519,11 @@
 "photo": "day_pass-7",
 "verdict": "OK"
 },
+"3998819f-40a0-440d-946e-af60157fe3c5": {
+"date": "2027-01-01",
+"photo": "family-50",
+"verdict": "OK"
+},
 "399ca660-8212-4945-8d2e-ded124ecb20a": {
 "date": "2026-12-26",
 "photo": "petting-80",
@@ -7714,6 +7729,11 @@
 "photo": "golf_kids-50",
 "verdict": "OK"
 },
+"432d7238-5dfe-47fe-871f-6dfd35076e9a": {
+"date": "2027-01-01",
+"photo": "golf-51",
+"verdict": "OK"
+},
 "432e14ae-087b-40f3-acb1-fe87a7d59745": {
 "date": "2026-12-26",
 "photo": "theatre-50",
@@ -7917,6 +7937,11 @@
 "453a2b26-435b-47ba-adf8-40d7f4aec9aa": {
 "date": "2026-12-06",
 "photo": "cricket-1",
+"verdict": "OK"
+},
+"454abc05-6e92-48b3-8b83-c75aafddbdf1": {
+"date": "2027-01-01",
+"photo": "padel-3",
 "verdict": "OK"
 },
 "454c5235-a241-4011-b52f-ffa134fa95bf": {
@@ -11684,6 +11709,11 @@
 "photo": "kids-1",
 "verdict": "OK"
 },
+"68782bbd-f28c-448b-984c-579bdbfaf45c": {
+"date": "2027-01-01",
+"photo": "workshop-81",
+"verdict": "OK"
+},
 "6878b754-bf33-4ef0-9e26-d2076b35df07": {
 "date": "2026-12-23",
 "photo": "xmas-8",
@@ -13238,6 +13268,11 @@
 "date": "2026-12-22",
 "photo": "sport-3",
 "verdict": "BAD"
+},
+"768accd4-3bc6-40d3-baa9-347cdecddecc": {
+"date": "2027-01-01",
+"photo": "lm_p_souk_al_bahar-2",
+"verdict": "WEAK"
 },
 "768b15d4-a312-456e-b66c-3b920be66b82": {
 "date": "2026-11-30",
@@ -14909,6 +14944,11 @@
 "photo": "dance_ladies-61",
 "verdict": "OK"
 },
+"857e4598-e650-4103-8377-001158f7e90d": {
+"date": "2027-01-01",
+"photo": "culture-1",
+"verdict": "OK"
+},
 "85894e79-84fa-480f-bc2a-324afa27b46a": {
 "date": "2026-12-02",
 "photo": "xmas-33",
@@ -15519,6 +15559,11 @@
 "photo": "dj-1",
 "verdict": "OK"
 },
+"8ad9b4ad-c700-4f6e-8c5b-2256d1e3e360": {
+"date": "2027-01-01",
+"photo": "artfair-1",
+"verdict": "OK"
+},
 "8adde3f6-2757-47a6-9421-bea2c79216bb": {
 "date": "2026-12-26",
 "photo": "mangrove-61",
@@ -15942,6 +15987,11 @@
 "8eded69a-5eec-4176-a217-a3dc2e695a10": {
 "date": "2026-12-26",
 "photo": "kids_indoor-51",
+"verdict": "OK"
+},
+"8ee89fa7-7a1d-4349-b772-21a7418ddc81": {
+"date": "2027-01-01",
+"photo": "dj-51",
 "verdict": "OK"
 },
 "8f13461f-6090-47be-a6ca-9bc3ac5627fc": {
@@ -18339,6 +18389,11 @@
 "photo": "lm_p_zabeel_park-2",
 "verdict": "OK"
 },
+"a5501c95-fc0e-4852-9528-97c0c3ae78ae": {
+"date": "2027-01-01",
+"photo": "workshop-81",
+"verdict": "OK"
+},
 "a550f345-454a-4746-b3bb-38104d47594b": {
 "date": "2026-12-09",
 "photo": "sport-3",
@@ -19314,6 +19369,11 @@
 "photo": "day_pass-7",
 "verdict": "OK"
 },
+"ae7fe1f7-0ff7-4896-b04a-6edddb3c38ee": {
+"date": "2027-01-01",
+"photo": "concert-50",
+"verdict": "OK"
+},
 "ae9378d3-ff57-4d1d-bbd8-235999bcc73a": {
 "date": "2026-12-27",
 "photo": "brunch-51",
@@ -20149,6 +20209,11 @@
 "photo": "ladies_night-40",
 "verdict": "OK"
 },
+"b618ad71-2446-4952-9900-6e63b7e48673": {
+"date": "2027-01-01",
+"photo": "nightlife-2",
+"verdict": "OK"
+},
 "b6192241-8cd4-48dd-ab9b-727e280fa61d": {
 "date": "2026-12-26",
 "photo": "lm_p_sky_views-32",
@@ -20617,6 +20682,11 @@
 "b9207dc6-7f6d-49c5-9dad-068bb38d570c": {
 "date": "2026-12-30",
 "photo": "droneshow-1",
+"verdict": "OK"
+},
+"b9567a0f-4bcd-47eb-b869-23cbdf2bc39e": {
+"date": "2027-01-01",
+"photo": "workshop-81",
 "verdict": "OK"
 },
 "b9789eb8-6769-419e-b69c-2544a29b0c51": {
@@ -22974,6 +23044,11 @@
 "photo": "ladies_night-1",
 "verdict": "OK"
 },
+"cf76620c-44f8-4832-8fcc-8c2e3929855d": {
+"date": "2027-01-01",
+"photo": "exhibition-50",
+"verdict": "OK"
+},
 "cf77e8f0-a584-4bc3-b904-16695eea483c": {
 "date": "2026-12-26",
 "photo": "books-2",
@@ -25027,6 +25102,11 @@
 "e243cabe-72dd-4d45-bd1b-6c1d5525ffb9": {
 "date": "2026-12-23",
 "photo": "lm_p_uaq_mangrove-3",
+"verdict": "OK"
+},
+"e264133d-16b5-4ae5-b6e4-adc9b3c02d15": {
+"date": "2027-01-01",
+"photo": "concert-6",
 "verdict": "OK"
 },
 "e265a27b-5d49-4987-ae7f-1657f4bbe052": {
