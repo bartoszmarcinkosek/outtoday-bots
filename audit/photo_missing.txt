@@ -1,6 +1,8 @@
-# Karty bez zdjęcia (ikonka), stan 2027-01-01 06:29 Dubaj – nadpisywane po każdym przebiegu
+# Karty bez zdjęcia (ikonka), stan 2027-01-01 08:03 Dubaj – nadpisywane po każdym przebiegu
 PA|event|5124e60c-0dfe-4efb-9202-a654dfd79c65|Dubai|nightlife|-|Lost at Bohemia: Ladies Day|FIVE Palm Jumeirah
 PA|event|4a65270e-2c1f-4517-be89-b88b2d1fe5a2|Dubai|market|-|Dubai Flea Market at Discovery Gardens Park|Discovery Gardens Park
 PA|event|89b86aff-0ffb-4cb2-a84c-1f1ddc981b24|Umm Al Quwain|market|-|Made of Umm Al Quwain Exhibition - Second Edition|UAQ Chamber Hall, UAQ Chamber of Commerce
 PA|event|722c1db3-9ceb-41be-8546-08d36cf0b387|Dubai|sport|-|Silver Cup 2027 in Dubai|Al Habtoor Polo Resort and Club
 PA|event|3927b4b8-481d-4027-9ecd-06efd4c177d0|Dubai|sport|-|Dubai Polo Gold Cup 2027|Al Habtoor Polo Resort and Club
+PA|deal|dcb37181-62d0-4601-bfa1-bb342c37cf78|Abu Dhabi|day_pass|-|Children's Art Workshops|Art Studio at Manarat Al Saadiyat, Manarat Al Saadiyat
+PA|deal|bac21d50-9c5f-4460-9966-169a645bb833|Ras Al Khaimah|night_out|-|Pool Party Saturdays|ShaSha Pool Bar, InterContinental Ras Al Khaimah Mina Al Arab Resort &

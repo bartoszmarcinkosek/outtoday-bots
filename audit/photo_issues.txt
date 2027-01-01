@@ -612,3 +612,7 @@
 2026-12-31 | event | 296b2f44-c1ab-4fe1-af04-af7c921ad9f5 | Pilates & Brunch | got yoga-51 | AI: Sunset evening scene for an 11:00 morning brunch class.
 2027-01-01 | deal | dcb37181-62d0-4601-bfa1-bb342c37cf78 | Children's Art Workshops | got day_pass-2 | AI: Resort pool and beach scene does not match a children's art studio workshop.
 2027-01-01 | deal | bac21d50-9c5f-4460-9966-169a645bb833 | Pool Party Saturdays | got night_out-50 | AI: Shows an indoor lounge bar, not a poolside party at a daytime pool bar.
+2027-01-01 | event | f230a2be-f205-48ab-9c03-6b327fa73233 | Ariana's Persian Kitchen - Iftar 3 Course Set Menu | got dinner-1 | AI: Shows steak, pasta and wine, not a Persian Iftar set menu; wrong cuisine.
+2027-01-01 | event | ab18dd74-ed74-40fc-b0ea-dbbefde813dd | Linocut Printmaking Workshop: Session 1 | got painting-50 | AI: Shows painting at easels, not linocut printmaking, a different art craft.
+2027-01-01 | event | 1459fa2a-6b6e-42cc-8107-0ec6a7c3c035 | Winter Village at KidZania | got family-50 | AI: Indoor KidZania venue in Dubai Mall shown with an outdoor seafront, not the venue.
+2027-01-01 | event | 05865249-9207-4b04-94de-31c7d70a6274 | Winter Carnival at Boo Boo Laand | got family-50 | AI: Outdoor waterfront scene; the card is an indoor kids' venue inside The Dubai Mall.

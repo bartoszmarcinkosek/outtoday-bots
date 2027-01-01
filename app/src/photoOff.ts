@@ -547,4 +547,8 @@ export const PHOTO_OFF = new Set<string>([
   '296b2f44-c1ab-4fe1-af04-af7c921ad9f5', // Pilates & Brunch – AI 2026-12-31: Sunset evening scene for an 11:00 morning brunch class. (było yoga-51)
   'dcb37181-62d0-4601-bfa1-bb342c37cf78', // Children's Art Workshops – AI 2027-01-01: Resort pool and beach scene does not match a children's art studio workshop. (było day_pass-2)
   'bac21d50-9c5f-4460-9966-169a645bb833', // Pool Party Saturdays – AI 2027-01-01: Shows an indoor lounge bar, not a poolside party at a daytime pool bar. (było night_out-50)
+  'f230a2be-f205-48ab-9c03-6b327fa73233', // Ariana's Persian Kitchen - Iftar 3 Course Set Menu – AI 2027-01-01: Shows steak, pasta and wine, not a Persian Iftar set menu; wrong cuisine. (było dinner-1)
+  'ab18dd74-ed74-40fc-b0ea-dbbefde813dd', // Linocut Printmaking Workshop: Session 1 – AI 2027-01-01: Shows painting at easels, not linocut printmaking, a different art craft. (było painting-50)
+  '1459fa2a-6b6e-42cc-8107-0ec6a7c3c035', // Winter Village at KidZania – AI 2027-01-01: Indoor KidZania venue in Dubai Mall shown with an outdoor seafront, not the venue. (było family-50)
+  '05865249-9207-4b04-94de-31c7d70a6274', // Winter Carnival at Boo Boo Laand – AI 2027-01-01: Outdoor waterfront scene; the card is an indoor kids' venue inside The Dubai Mall. (było family-50)
 ]);
