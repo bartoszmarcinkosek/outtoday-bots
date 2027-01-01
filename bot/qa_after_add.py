@@ -690,8 +690,8 @@ for e in {x["id"]: x for x in events}.values():
         # 24.12.2026 11:07 (część I): ten sam bilet Platinumlist bywa zapisany z numerem i bez („/event-tickets/110617/elvis-…” i
         # „/event-tickets/elvis-…”) – porównanie całego adresu tego nie widziało („Elvis, Opera & Christmas Magic” 27.12 i 9.01).
         _pls = re.search(r"platinumlist\.net/event-tickets/(?:\d+/)?([a-z0-9-]{6,})/?(?:[?#].*)?$", e["official_url"], re.I)
-        _same_ticket = (db.get("events", {"select": "id,title,start_date,official_url", "status": "eq.approved", "official_url": f"like.*platinumlist.net/event-tickets/*{_pls.group(1)}*", "limit": "20"})
-                        if _pls else db.get("events", {"select": "id,title,start_date", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}))
+        _same_ticket = (db.get("events", {"select": "id,title,start_date,official_url,venue", "status": "eq.approved", "official_url": f"like.*platinumlist.net/event-tickets/*{_pls.group(1)}*", "limit": "20"})
+                        if _pls else db.get("events", {"select": "id,title,start_date,venue", "status": "eq.approved", "official_url": f"eq.{e['official_url']}", "limit": "20"}))
         if _pls:
             _same_ticket = [o for o in _same_ticket if re.search(r"/event-tickets/(?:\d+/)?" + re.escape(_pls.group(1)) + r"/?(?:[?#].*)?$", o.get("official_url") or "", re.I)]
         for o in _same_ticket:
@@ -703,7 +703,11 @@ for e in {x["id"]: x for x in events}.values():
                 continue
             if o["id"] != e["id"] and o["start_date"] != e["start_date"] and (R.titles_match(o["title"], e["title"]) or (
                     e["id"] in GATE_IDS and re.search(r"/event-tickets/|/event/\d+/|/m/\d+", e["official_url"]) and (_twords(o["title"], e.get("venue")) & _twords(e["title"], e.get("venue"))))) \
-                    and frozenset((o["id"], e["id"])) not in NOT_DUPES:
+                    and frozenset((o["id"], e["id"])) not in NOT_DUPES \
+                    and (not o.get("venue") or not e.get("venue") or _same_venue(o.get("venue"), e.get("venue"))):
+                # 1.01.2027 03:07 (część I): trasa The Laughter Factory (Emmanuel Sonubi) – jeden bilet Platinumlist, trzy terminy w trzech
+                # RÓŻNYCH miejscach (Grand Millennium 15.01, Jumeirah Golf Estates 16.01, The Club 17.01). Po dopisaniu pinezki bramka
+                # cofnęła z apki dobrą kartę 15.01. Inny dzień w INNYM miejscu to kolejny przystanek trasy, nie błąd daty.
                 out("FAIL", "event", e["id"], e["title"], f"ten sam bilet co {o['id']} ({o['start_date']}) – jedna z dat jest błędna albo połącz w jedną kartę")
                 break
     # 18.12.2026 03:07 (część I): strony „Meetup Sharjah / Ajman” pokazują wydarzenia grup z Dubaju – karta dostawała miasto strony
