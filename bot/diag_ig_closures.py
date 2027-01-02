@@ -21,6 +21,7 @@ for a in (acc if isinstance(acc, list) else acc.get("accounts", [])):
     u = (a.get("username") or "").lower()
     if u and u not in order:
         order.append(u)
+order = order[int(os.environ.get("SKIP") or 0):]   # druga połowa kont: diag_ig_closures_b
 tok = os.environ["IG_ACCESS_TOKEN"].strip(); ig = ig_user_id(tok)
 since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=HOURS)
 done = hit = 0
