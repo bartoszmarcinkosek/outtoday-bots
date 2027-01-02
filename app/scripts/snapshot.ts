@@ -18,7 +18,9 @@ declare const process: { argv: string[]; exit: (c: number) => never };
     }
   }
   if (raw.events.length < 100 || raw.places.length < 100) { console.error('SNAP|za mało danych – plik NIE zapisany'); process.exit(1); }
-  const body = JSON.stringify({ v: 1, generatedAt: new Date().toISOString(), ...raw });
+  let notice = ''; // 2.01.2027: ramka na górze apki, treść w app/notice.json
+  try { notice = JSON.parse(fs.readFileSync('notice.json', 'utf8')).text ?? ''; } catch { /* brak pliku = brak ramki */ }
+  const body = JSON.stringify({ v: 1, generatedAt: new Date().toISOString(), notice, ...raw });
   fs.writeFileSync(out, body);
   console.log(`SNAP|events ${raw.events.length} | places ${raw.places.length} | deals ${raw.deals.length} | ${(body.length / 1e6).toFixed(2)} MB`);
 })();

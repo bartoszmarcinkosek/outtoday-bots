@@ -91,7 +91,7 @@ export type DealRow = {
   source_name: string | null;
 };
 
-export type AppData = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[]; fetchedAt: string };
+export type AppData = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[]; fetchedAt: string; notice?: string | null }; // notice: ramka na górze apki (app/notice.json → snapshot)
 
 const CACHE_KEY = 'outtoday.data.v1';
 
@@ -160,7 +160,7 @@ export const SNAPSHOT_URLS = [
   'https://cdn.jsdelivr.net/gh/bartoszmarcinkosek/outtoday-bots@data/snapshot.json',
 ];
 export const SNAPSHOT_URL = SNAPSHOT_URLS[1];
-type Raw = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[] };
+type Raw = { events: EventRow[]; places: PlaceRow[]; deals: DealRow[]; notice?: string | null };
 
 async function fetchSnapshotFrom(url: string): Promise<Raw | null> {
   try {
@@ -176,7 +176,7 @@ async function fetchSnapshotFrom(url: string): Promise<Raw | null> {
     if (j.events.length < 100 || j.places.length < 100) return null; // pusty/uszkodzony plik – lepiej baza
     const today = todayUae();
     const events = j.events.filter((e) => (e.end_date ?? e.start_date) >= today); // jak filtr w zapytaniu do bazy
-    return { events, places: j.places, deals: j.deals };
+    return { events, places: j.places, deals: j.deals, notice: typeof j.notice === 'string' && j.notice.trim() ? j.notice.trim() : null };
   } catch {
     return null;
   }
@@ -203,9 +203,9 @@ export async function fetchFromDb(): Promise<Raw> {
 }
 
 export async function fetchAll(): Promise<AppData> {
-  const { events, places, deals } = (await fetchSnapshot()) ?? (await fetchFromDb());
+  const { events, places, deals, notice } = (await fetchSnapshot()) ?? (await fetchFromDb());
   // Bramka kompletności (src/gate.ts): świeże karty z brakami czekają, aż nocne boty je uzupełnią.
-  const data: AppData = applyGate({ events, places, deals, fetchedAt: new Date().toISOString() });
+  const data: AppData = applyGate({ events, places, deals, fetchedAt: new Date().toISOString(), notice: notice ?? null });
   try {
     await saveCache(data);
   } catch {

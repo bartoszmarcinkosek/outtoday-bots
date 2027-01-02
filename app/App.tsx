@@ -833,6 +833,14 @@ function Main({ fresh }: { fresh: boolean }) {
         </View>
       </View>
 
+      {/* 2.01.2027 Bartosz: informacja o możliwych odwołaniach – treść w app/notice.json, pusta = brak ramki */}
+      {!!data?.notice && (
+        <View style={styles.noticeBox} accessibilityRole="alert">
+          <Ionicons name="alert-circle-outline" size={20} color="#112141" />
+          <Text style={styles.noticeText}>{data.notice}</Text>
+        </View>
+      )}
+
       {error && (
         <View style={styles.errorBox}>
           <Text style={styles.errorText}>{data?.fetchedAt ? `Offline – showing data from ${savedAt(data.fetchedAt)}. Pull down to refresh.` : `Could not load. Pull down to try again.`}</Text>
@@ -1652,6 +1660,8 @@ const styles = StyleSheet.create({
     marginHorizontal: 16, marginBottom: 8, paddingVertical: 10, paddingHorizontal: 14, borderRadius: 12,
   },
   newBannerText: { flex: 1, color: colors.text, fontSize: 15, fontWeight: '600' },
+  noticeBox: { flexDirection: 'row', alignItems: 'center', backgroundColor: '#FFD98A', marginHorizontal: 16, marginBottom: 8, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 12 },
+  noticeText: { flex: 1, marginLeft: 8, color: '#112141', fontSize: 15, fontWeight: '700', lineHeight: 20 },
   errorText: { color: colors.errorText, fontSize: 13 },
   chipRow: { height: 44, flexGrow: 0, flexShrink: 0 },
   catRow: { height: 74, flexGrow: 0, flexShrink: 0, marginBottom: 4 },

@@ -77,6 +77,20 @@
    "title": "Monday Day Pass at Wild Wadi Waterpark",
    "end": null,
    "powod": "zamknięte / odwołane / przełożone"
+  },
+  {
+   "table": "events",
+   "id": "59b56405-9dc2-4be8-b397-44f8fd7806cc",
+   "title": "Souq Al Freej (Al Barsha Pond Park)",
+   "end": "2027-01-03",
+   "powod": "Dubai Municipality: zamknięte do odwołania"
+  },
+  {
+   "table": "events",
+   "id": "f74b2a8d-997e-4087-9cb3-901c8c63a49f",
+   "title": "Dubai Flea Market at Zabeel Park",
+   "end": "2027-01-02",
+   "powod": "Dubai Municipality: zamknięte do odwołania"
   }
  ],
  "miejsca_poprzednie_godziny": [
@@ -439,6 +453,11 @@
   "riverland",
   "wild wadi",
   "(sheikh )?zayed festival",
-  "liwa (international )?festival"
+  "liwa (international )?festival",
+  "flea market.*zabeel",
+  "al freej.*barsha",
+  "farmers.? market.*quranic",
+  "winter camp.*ruwayyah",
+  "al nakheel park"
  ]
 }
