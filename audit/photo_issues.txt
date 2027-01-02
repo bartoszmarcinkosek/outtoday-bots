@@ -619,3 +619,7 @@
 2027-01-01 | event | 5b427dde-c703-47e4-a4ff-22137aa89213 | AbdelRahaman Mohamed Live in Dubai - Man3an lelEhrag | got lm_madinat-32 | AI: Daytime outdoor dining scene for an indoor evening comedy show at a theatre
 2027-01-01 | event | fb2ebb8d-007f-4f21-bb44-1907c677a63e | Balloon Bubble Boom | got family-50 | AI: Outdoor seafront scene; the card is an indoor kids' party at a play venue.
 2027-01-01 | event | 768accd4-3bc6-40d3-baa9-347cdecddecc | Winter Wonderland Glow Party | got lm_p_souk_al_bahar-2 | AI WEAK: Shows the waterfront, not the Kids Zone venue or any children's event setting.
+2027-01-02 | event | ec820f4f-ee8f-43bb-9408-52a50135d8ad | Morning Cycling Adventure along Jumeirah | got cycling-1 | AI WEAK: Fits cycling, but the card describes a coastal Jumeirah ride with sea views; no sea is shown.
+2027-01-02 | event | b5d75b3b-e2ed-4900-9a81-b1953cdd8b8f | Lecture de contes (Knowledge Park) | got talk-1 | AI: Shows an adult conference, not a children's fairy-tale reading session for families.
+2027-01-02 | event | c9092e52-2f99-4817-9ebf-0efe02e3564c | Hand-Building Ceramics Workshop (13+): Jewellery Box | got workshop-80 | AI: Shows a design or office meeting, with no clay, pottery or ceramics activity
+2027-01-02 | event | 6b4043f2-6e39-434f-9156-ff2c30452a85 | Snowflake Masquerade Kids Celebration | got family-1 | AI: Daytime outdoor kite flying, not an indoor kids club New Year's celebration.

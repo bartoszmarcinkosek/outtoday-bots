@@ -553,4 +553,7 @@ export const PHOTO_OFF = new Set<string>([
   '05865249-9207-4b04-94de-31c7d70a6274', // Winter Carnival at Boo Boo Laand – AI 2027-01-01: Outdoor waterfront scene; the card is an indoor kids' venue inside The Dubai Mall. (było family-50)
   '5b427dde-c703-47e4-a4ff-22137aa89213', // AbdelRahaman Mohamed Live in Dubai - Man3an lelEhrag – AI 2027-01-01: Daytime outdoor dining scene for an indoor evening comedy show at a theatre (było lm_madinat-32)
   'fb2ebb8d-007f-4f21-bb44-1907c677a63e', // Balloon Bubble Boom – AI 2027-01-01: Outdoor seafront scene; the card is an indoor kids' party at a play venue. (było family-50)
+  'b5d75b3b-e2ed-4900-9a81-b1953cdd8b8f', // Lecture de contes (Knowledge Park) – AI 2027-01-02: Shows an adult conference, not a children's fairy-tale reading session for families. (było talk-1)
+  'c9092e52-2f99-4817-9ebf-0efe02e3564c', // Hand-Building Ceramics Workshop (13+): Jewellery Box – AI 2027-01-02: Shows a design or office meeting, with no clay, pottery or ceramics activity (było workshop-80)
+  '6b4043f2-6e39-434f-9156-ff2c30452a85', // Snowflake Masquerade Kids Celebration – AI 2027-01-02: Daytime outdoor kite flying, not an indoor kids club New Year's celebration. (było family-1)
 ]);
