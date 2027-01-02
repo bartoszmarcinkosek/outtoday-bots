@@ -386,3 +386,4 @@ data;rodzaj;źródło;id;co poprawiono;reguła
 2027-01-02;karta bez zdjęcia (ikonka);Instagram (@manaratalsaadiyat);c9092e52;Hand-Building Ceramics Workshop: Jewellery Box – przypięte zdjęcie pracowni ceramiki (workshop-50);czeka na decyzję o photos.ts (16. dzień)
 02.01.2027;zamknięte / odwołane (sytuacja bezpieczeństwa);prasa + organizatorzy;11 kart, 9 miejsc;manual/konflikt-2027-01-02.json;audit/konflikt_2027-01.json (lista do przywrócenia), diag_ig_closures + diag_linkcheck_week
 02.01.2027;wydarzenie odwołane;Gulf News / Dubai Municipality;59b56405, f74b2a8d;zdjęte: Souq Al Freej (Al Barsha Pond Park), Dubai Flea Market Zabeel Park;audit/konflikt_2027-01.json + ramka na górze apki (app/notice.json)
+02.01.2027;miejsce zamknięte;Gulf News 19:22;b3d9114d, 7886a325;BAPS: z „2.01” na „do odwołania”;audit/konflikt_2027-01.json

@@ -1,0 +1,19 @@
+{
+ "note": "2.01.2027 19:22 (Gulf News, ANI): BAPS zamknięta do odwołania, nie tylko 2.01",
+ "update_place_ids": [
+  {
+   "id": "b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "7886a325-a13f-410b-8027-c8e39405b9cc",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  }
+ ]
+}
