@@ -349,10 +349,10 @@
    "city": "Abu Dhabi",
    "single_venue": false,
    "urls": [
-    "https://www.zsc.ae/en/events"
+    "https://www.zsc.ae/en/whats-on"
    ],
    "trusted": true,
-   "note": "Dodane 25.11.2026 przy poszerzaniu listy źródeł."
+   "note": "Dodane 25.11.2026 przy poszerzaniu listy źródeł. Adres naprawiony automatycznie 2027-01-02 (stary: https://www.zsc.ae/en/events)."
   },
   {
    "id": "ad_art",
