@@ -3159,6 +3159,11 @@
 "photo": "lm_dubai_opera_in-1",
 "verdict": "OK"
 },
+"1bb7e0ec-0cee-4ee7-af39-83de5c779826": {
+"date": "2027-01-02",
+"photo": "carshow-80",
+"verdict": "OK"
+},
 "1bcf1a25-26dd-45a2-9509-dc0188ae1e5b": {
 "date": "2026-12-13",
 "photo": "beaches-6",
@@ -19374,6 +19379,11 @@
 "photo": "family-4",
 "verdict": "OK"
 },
+"ace7de80-627e-443b-b10d-ee8c1a7f272d": {
+"date": "2027-01-02",
+"photo": "farm-1",
+"verdict": "OK"
+},
 "acf34c1c-4a38-4605-a612-8dd6080b90cb": {
 "date": "2026-12-26",
 "photo": "parks-64",
@@ -21119,6 +21129,11 @@
 "photo": "lm_p_wadi_wurayah_national_park-1",
 "verdict": "OK"
 },
+"bc3d2ced-1505-4fba-8f3a-97e3ffd13f11": {
+"date": "2027-01-02",
+"photo": "family-50",
+"verdict": "BAD"
+},
 "bc624a27-cdeb-4b82-ba04-4530d14e4d53": {
 "date": "2026-12-22",
 "photo": "yoga-51",
@@ -21887,6 +21902,11 @@
 "c328d9c8-b18a-4892-b0d4-4bb0cbfc8dad": {
 "date": "2026-12-23",
 "photo": "xmas-123",
+"verdict": "OK"
+},
+"c3446897-20ed-4e21-a3a0-0d29b2069602": {
+"date": "2027-01-02",
+"photo": "artfair-1",
 "verdict": "OK"
 },
 "c3498339-1331-49a2-90f8-6f72e1cd74c7": {
@@ -23662,6 +23682,11 @@
 "d3266102-fdd5-436b-aded-39a210ffa715": {
 "date": "2026-12-21",
 "photo": "fitness-1",
+"verdict": "BAD"
+},
+"d32b1e0d-2433-4093-b443-71c43f87244b": {
+"date": "2027-01-02",
+"photo": "nye-50",
 "verdict": "BAD"
 },
 "d3419435-7245-42e9-b2de-0b4fe252027b": {
@@ -27272,6 +27297,11 @@
 "f355bf24-5c9e-42f5-91bc-c556a239c887": {
 "date": "2026-12-26",
 "photo": "nye-1",
+"verdict": "OK"
+},
+"f37d93c2-e902-4e94-b6df-93ccd17aa209": {
+"date": "2027-01-02",
+"photo": "desert-31",
 "verdict": "OK"
 },
 "f38bccf3-10ec-4562-bbc0-13246ead0f1d": {

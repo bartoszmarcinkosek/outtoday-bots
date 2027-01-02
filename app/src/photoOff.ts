@@ -556,4 +556,6 @@ export const PHOTO_OFF = new Set<string>([
   'b5d75b3b-e2ed-4900-9a81-b1953cdd8b8f', // Lecture de contes (Knowledge Park) – AI 2027-01-02: Shows an adult conference, not a children's fairy-tale reading session for families. (było talk-1)
   'c9092e52-2f99-4817-9ebf-0efe02e3564c', // Hand-Building Ceramics Workshop (13+): Jewellery Box – AI 2027-01-02: Shows a design or office meeting, with no clay, pottery or ceramics activity (było workshop-80)
   '6b4043f2-6e39-434f-9156-ff2c30452a85', // Snowflake Masquerade Kids Celebration – AI 2027-01-02: Daytime outdoor kite flying, not an indoor kids club New Year's celebration. (było family-1)
+  'd32b1e0d-2433-4093-b443-71c43f87244b', // New Year Recovery Brunch – AI 2027-01-02: Dark night party scene doesn't fit a 12:30 daytime brunch. (było nye-50)
+  'bc3d2ced-1505-4fba-8f3a-97e3ffd13f11', // Winter Season of Joy Shows at Barari Outlet Mall – AI 2027-01-02: Seaside promenade shown for an inland Al Ain outlet mall event (było family-50)
 ]);
