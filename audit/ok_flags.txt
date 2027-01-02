@@ -566,3 +566,8 @@ CUT_TEXT 57cdb56a-5779-4784-999b-3bedc7c4a7c0  # pełne zdanie (1.01)
 CUT_TEXT 70dabf91-9b4d-4fec-93b5-18ce2f85305b  # pełne zdanie (1.01)
 CUT_TEXT 722c1db3-9ceb-41be-8546-08d36cf0b387  # pełne zdanie (1.01)
 CUT_TEXT f4363871-d5ff-4dc3-9a1f-b7368406da7f  # pełne zdanie (1.01)
+OLD_YEAR_IN_TITLE 780ff77f-7d19-4a7e-87d9-5b980991fb4e  # 2.01: film title "2001: A Space Odyssey"
+PRICE_SAYS_FREE 1ecd8c24-f730-4355-98d1-2f9d24bed0d8  # 2.01: Meetup standard text, venue costs may apply
+PRICE_SAYS_FREE 61989993-b9d6-430f-ab57-414b5345edec  # 2.01: Meetup standard text, venue costs may apply
+PRICE_SAYS_FREE 9ed0009c-83ae-4dca-b528-c5f480c2d6b6  # 2.01: Meetup standard text, venue costs may apply
+PRICE_SAYS_FREE eb1852d3-3fa5-4336-9eb4-d5db773aa036  # 2.01: Meetup standard text, venue costs may apply

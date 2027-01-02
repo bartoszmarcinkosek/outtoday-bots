@@ -1,0 +1,13 @@
+{
+ "note": "Przegląd dzienny 2.01.2027: nocne boty ruszyły same, harmonogramy i zadania działały, odczyt zwrotny bez braków, brak błędów apki, brak oczekujących wydarzeń i zmian. Samozatwierdzone: odrzucone JazzBar 'Special Saturday Nights' z datą 12.12.2027 (niedziela – przeniesione o rok; edycja była 12.12.2026), meetup 'Deep Connections Dubai' (ogólne poznawanie ludzi) i 'The Festive Season at The Copperhead' (zwykłe menu świąteczne); Juma Alhaj: Revelation – daty 4.10.2026–10.01.2027 wg strony 421 (bot dał rok 2027–2028). Spójność: ujednolicona pisownia Be Beach Dubai i The Blacksmith Bar & Eatery Business Bay.",
+ "reject_event_ids": [
+  "25a06de4-3d91-4cdf-8bce-a7a98f52d713",
+  "8aa694c9-0b60-4cd7-b239-bfc6a85a7c47",
+  "3fdf099c-ecab-40c7-9f7a-2b92758b0280"
+ ],
+ "update_event_ids": [
+  {"id": "e77dee50-9e9c-48ed-a1ab-13964a4fe011", "set": {"start_date": "2026-10-04", "end_date": "2027-01-10"}},
+  {"id": "89a6dc14-dd10-4ed7-8ce2-15b331dad708", "set": {"venue": "The Blacksmith Bar & Eatery Business Bay"}},
+  {"id": "8ee89fa7-7a1d-4349-b772-21a7418ddc81", "set": {"venue": "Be Beach Dubai"}}
+ ]
+}
