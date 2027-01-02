@@ -1,0 +1,13 @@
+{
+ "note": "3.01.2027: Platinumlist pokazuje „Event cancelled”",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "409ade71-aadc-4149-a00d-ffa69edbfbfc",
+   "expect": "Ghayal",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ]
+}
