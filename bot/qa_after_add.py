@@ -508,6 +508,11 @@ def _first_word(t):
 
 # numer terminu na końcu tytułu: „29/1”, „(9–10 Dec)”, „– 12 Dec”, „(Day 2)”, „Show 2”, „Ripe Market -4”
 SESSION_RE = re.compile(r"\s*(\(\s*\d{1,2}(\s*[–-]\s*\d{1,2})?\s*[a-z]{3,9}\.?\s*\)|\(\s*[a-z]{3,9}\s+\d{1,2}(\s*[–-]\s*\d{1,2})?\s*\)|\b\d{1,2}/\d{1,2}(/\d{2,4})?|[–-]\s*\d{1,2}\s+[a-z]{3,9}|\(?\b(day|show|session|part)\s*\d\)?|\s[–-]\s?\d{1,2}|(?<=[a-z])[–-]\s\d{1,2})\s*$", re.I)
+# 2.01.2027: miejsca zamknięte do odwołania (sytuacja bezpieczeństwa) – wzorzec w polu „zamkniete”; po otwarciu usunąć nazwę z pliku
+try:
+    CLOSED_NOW = "|".join(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "audit", "konflikt_2027-01.json"), encoding="utf-8")).get("zamkniete") or [])
+except Exception:  # noqa: BLE001
+    CLOSED_NOW = ""
 for e in {x["id"]: x for x in events}.values():
     if e["status"] not in ("approved", "pending") or (not SINCE and e["status"] != "approved"):
         continue
@@ -515,6 +520,8 @@ for e in {x["id"]: x for x in events}.values():
         sd = dt.date.fromisoformat(e["start_date"]); ed = dt.date.fromisoformat(e["end_date"]) if e.get("end_date") else sd
     except Exception:
         out("FAIL", "event", e["id"], e["title"], "zła data"); continue
+    if CLOSED_NOW and sd <= today + dt.timedelta(days=30) and re.search(CLOSED_NOW, f"{e['title']} {e.get('venue') or ''}", re.I):
+        out("FAIL", "event", e["id"], e["title"], "miejsce zamknięte do odwołania (audit/konflikt_2027-01.json) – czeka na oficjalne otwarcie"); continue
     if ed < today and os.environ.get("QA_SKIP_PAST"):  # pełna kontrola bazy (diag_qa_all): minionych apka nie pokazuje
         continue
     if ed < today:
