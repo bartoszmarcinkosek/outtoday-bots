@@ -1,2 +1,2 @@
-camel | https://www.camelicious.ae/pages/farm-tour
-upl | https://www.uaeproleague.ae/en/fixtures
+cal361 | https://uaeerf.ae/en/GetCalendar?Id=361
+eec | https://uaeerf.ae/en/Content/Jumping/ShowInfo/5483
