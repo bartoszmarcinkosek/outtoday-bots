@@ -649,7 +649,7 @@
    "default_venue": "Expo Centre Sharjah",
    "trusted": true,
    "urls": [
-    "https://www.sibf.com/en/"
+    "https://sibf.com/en/"
    ]
   },
   {
@@ -2488,8 +2488,7 @@
    "city": "Ras Al Khaimah",
    "single_venue": true,
    "urls": [
-    "https://www.alhamramall.com/en/events/",
-    "https://www.alhamramall.com/en/events/festive2026/"
+    "https://www.alhamramall.com/en/events/"
    ],
    "trusted": true,
    "note": "11.12.2026: małe emiraty (zadanie nocne) – strona sezonu świątecznego 10–24.12.2026 czytelna (diag_srcprobe 200); lista /events krótka",

@@ -1,87 +1,102 @@
 ADNEC Centre Al Ain
 ADNEC events
-Alliance Française Dubai
-Alpine Trekkers (Meetup)
+Abu Dhabi Festival
+Ajman Saray – holiday events
+Bluewaters Dubai
 Bookends Dubai (Meetup)
 Discover Shurooq
-Dubai Board Gamers (Meetup)
 Dubai Social Chess Club (Meetup)
 Dubai World Trade Centre events
-Eid Al Etihad (official)
 Eid Al Etihad 2026 posters (WhatsApp)
 Emirates Golf Federation tournaments
 Emirates Racing Authority season calendar
-Etihad Arena
 Eventbrite
 Expo Centre Sharjah
+Expo City Dubai
 FIVE Palm Jumeirah
+Fairmont Ajman offers and events
 Fever (coverage bot)
+Fever / Candlelight (Al Ain)
 Fever / Candlelight (Dubai)
 Heart of RAK (RAK Government Media Office) calendar
 Highlander Adventure
+Hopasports (biegi i zawody)
 Live Nation Middle East
 Louvre Abu Dhabi
 Manarat Al Saadiyat
 Meetup Dubai – games
 Meetup Dubai – outdoor activities
 Meetup Dubai – social activities
+Meetup Dubai – sports and hobbies
+Meetup Ras Al Khaimah – social activities
+Meetup Sharjah – outdoor activities
 Meetup Sharjah – social activities
 Meetup – book clubs Dubai
 Meetup – make friends Abu Dhabi
 Meetup – make friends Dubai
 Meetup – social activities Abu Dhabi
 Meetup – sports & hobbies Abu Dhabi
-MyDubai Communities
 NYU Abu Dhabi Public Programs
 OutToday hotel bot (search result, to verify)
+Platinumlist
+Platinumlist (missing check)
 Platinumlist Abu Dhabi
 Platinumlist Dubai
 Platinumlist Sharjah
-Ras Al Khaimah Chamber poster (WhatsApp)
 Reem Mall
 Rixos Bab Al Bahr – festive season
-Sharjah Museums Authority
 The Dubai Mall
 The National
 Theatre by QE2
+Tiqets
 UAE Equestrian & Racing Federation – show jumping calendar
-Virgin Megastore Tickets
+UAE Weekend Lovers (Meetup)
 Visit Abu Dhabi
-Visit Dubai – Dubai Calendar
+What's On
 Yalla Abu Dhabi
 Yas Bay Waterfront
 Zrzut ekranu
-ig:aboveelevendubai
+anantara.com
 ig:abu_dhabi_uncovered
-ig:abudhabifestival
 ig:abudhabisc
 ig:adhousemovement
+ig:admediaoffice
 ig:afabudhabi
 ig:ajman.tourism
+ig:alainmun
 ig:albandarrotana
 ig:alqana_ae
 ig:alserkalavenue
-ig:baoli.dubai
+ig:alwahdamall
+ig:artemuseum_dubai
 ig:barduportabudhabi
-ig:bawadimallalain
-ig:carltondowntowndxb
+ig:bohemiabyfive
+ig:bookendsae
+ig:clawbbqrak
 ig:cocacolaarena
-ig:craft_by_sidehustle
-ig:craftyfox.dubai
+ig:deerfieldsmall
+ig:dolphinariumdubai
 ig:dubai_calendar
 ig:dubaidailydeals
 ig:dubaimediaoffice
+ig:dubaimunicipality
 ig:dubaiopera
 ig:fairmontajman
 ig:fujairah.ma
-ig:fujairahholidays
+ig:fujairahmalluae
 ig:gitex_global
+ig:globalvillageuae
+ig:heartofrak
+ig:ibnalbahr.ae
+ig:iicabudhab
 ig:ilios.abudhabi
 ig:insidedubaiguide
-ig:josettedubai
-ig:just_football_dubai
+ig:legolanddubai
 ig:livenationme
+ig:mintmarket.ae
+ig:monkeybardubai
 ig:motnfestival
+ig:nourarjaan
 ig:palazzoversacedubai
 ig:qe2dubai
 ig:racingdubai
@@ -89,25 +104,28 @@ ig:rak_guide_tour
 ig:reelcinemas
 ig:reemmall
 ig:reformdubai
-ig:saadiyatbeachclub
+ig:ripemarket
 ig:seaworldyasisland
+ig:sharjah24
 ig:sharjahart
 ig:sharjahevents
+ig:shjtourism
 ig:skidxb
+ig:sofiteltheobelisk
+ig:straydogscenter
 ig:surfclubdubai
+ig:teenovation.uae
 ig:the_walking_lens_
-ig:thebeachdubai
-ig:thegalleriauae
 ig:thegreenplanetdubai
 ig:thelaughterfactory
 ig:timessquaredxb
-ig:ummalemaratpark
 ig:virginmegastoreme
 ig:visitrasalkhaimah
+ig:viyarewards
 ig:waficitydubai
 ig:whiteabudhabi
 ig:yasalamae
-ig:yasmallad
+ig:yasbayuae
 ig:ymcofficial
+ig:zayedfestival
 ig:zayedsportscity
-ig:znmuae

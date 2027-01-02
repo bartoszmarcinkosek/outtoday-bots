@@ -1,13 +1,3 @@
-2026-11-28 | Mall of the Emirates events | robots.txt nie odpowiada, dziś pomijam
-2026-11-28 | Mleiha National Park | HTTP 404, 634 znaków (pusta lub błąd)
-2026-11-28 | Super Sports Run Series | HTTP 403, 100 znaków (pusta lub błąd)
-2026-11-28 | The Galleria Al Maryah Island | HTTP 200, 51 znaków (pusta lub błąd)
-2026-11-28 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
-2026-11-28 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
-2026-12-01 | Etihad Arena (etihad_arena) | lista /en/events pokazuje Hekayat Soutain 26.12, a bot go nie dodał – sprawdzić odczyt pozycji bez opisu
-2026-12-05 | Abu Dhabi Culture (DCT) events | robots.txt ZABRANIA
-2026-12-05 | Al Qasba events | robots.txt nie odpowiada, dziś pomijam
-2026-12-05 | Cultural Foundation | robots.txt ZABRANIA
 2026-12-05 | Dubai Creek Striders Half Marathon (official) | robots.txt nie odpowiada, dziś pomijam
 2026-12-05 | Dubai Sports Council | HTTP 403, 683 znaków (pusta lub błąd)
 2026-12-05 | Global Village – Eid Al Etihad | błąd pobierania: TimeoutError
@@ -59,3 +49,12 @@
 2026-12-19 | Ticketmaster UAE | HTTP 403, 0 znaków (pusta lub błąd)
 2026-12-19 | Warehouse421 | robots.txt błąd serwera (522), dziś pomijam
 2026-12-22 | platinumlist_dxb | karty z godziną „Doors” zamiast „Start” i tytułem z „in Dubai” (Cavo, Rock Bottom, Bad Weather, Real Madrid gala) – reguła z 1.12 wciąż niewdrożona w bocie list
+2027-01-02 | Dubai Opera | HTTP 403 (ig:dubaiopera jest)
+2027-01-02 | EMSO UAE motorsports calendar | HTTP 403 (ig:emsouaeofficial jest)
+2027-01-02 | Nikki Beach Dubai | HTTP 403 (ig jest)
+2027-01-02 | RaceME | HTTP 403 (ig:racemeevents jest)
+2027-01-02 | Super Sports Run Series | HTTP 403 – brak konta IG potwierdzonego na stronie oficjalnej
+2027-01-02 | The Courtyard Playhouse | HTTP 403 (ig:courtyardplayhouse jest)
+2027-01-02 | Ticketmaster UAE | HTTP 403 (sprzedawca biletów, bez IG)
+2027-01-02 | Dubai Creek Golf & Yacht Club, Dubai Creek Striders, Madinat Theatre, Mall of the Emirates, Super 22 | robots.txt nie odpowiada (1x)
+2027-01-02 | Global Village | TimeoutError (2. sobota z rzędu)
