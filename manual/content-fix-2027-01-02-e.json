@@ -1,0 +1,9 @@
+{
+ "fix_ids": [
+  {"table": "events", "id": "6b4043f2-6e39-434f-9156-ff2c30452a85", "set": {"status": "rejected"}},
+  {"table": "events", "id": "b29a2ee9-29a5-4260-9500-940c4b21cd79", "set": {"status": "rejected"}},
+  {"table": "events", "id": "6aeb8bbd-e73d-42db-abc2-ebc991f3ca23", "set": {"status": "rejected"}},
+  {"table": "events", "id": "9cc55933-a5b1-46da-9c8d-bbb8b9538cb1", "set": {"status": "rejected"}},
+  {"table": "events", "id": "54d10108-e53d-41ce-8a16-8b7263c9e81d", "set": {"status": "rejected"}}
+ ]
+}
