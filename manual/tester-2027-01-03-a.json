@@ -1,0 +1,15 @@
+{"note": "Tester A 3.01.2027: 140 kart (60 miejsc bez odznaki – wszystkie to wycieczki z linkiem pośrednika Viator/GetYourGuide/Platinumlist, bez strony organizatora i nie do „Checked by OutToday”; 56 nowych; reszta najdawniej oglądane). Odrzucone: dwie wędrówki prywatnej grupy Meetup Alpine Trekkers (Rainbow Valley Full Loop 16.01 z miastem Dubaj, Wadi Dahir Blue Pools 3.01 – strona: „This content is available only to members”), „Already Here with Akari Yasuda” (post usunięty, miejsce sprzeczne: Umbrella Beach w Fujairah + Guggenheim Abu Dhabi). Poprawki: oferty bez nazwy lokalu w tytule (Coral Beach Sharjah, The Bay Al Hamra, PizzaExpress – typ dinner zamiast happy hour, Cargo, The Tap House, FANZONE), miejsce gongbath (Mardoof Building, Al Safa 1), tytuł spotkania ItsHerWay. Zdjęcia: reguły TITLE_FIRST – storytelling/Lecture de contes → spotkanie w bibliotece, pokaz iluzji → scena teatru.",
+ "update_event_ids": [
+  {"id": "f1ecdad5-42fa-424b-9d91-be96b23fc2f4", "set": {"venue": "Mardoof Building, Al Safa 1"}},
+  {"id": "ef26fd67-6701-47ea-a674-1c8674105d37", "set": {"title": "ItsHerWay Members Morning Meet-up"}}
+ ],
+ "reject_event_ids": ["350999e4-bff0-4a99-87c3-46ae1dad6398", "7e697469-34cd-43ca-a333-76ae05021653", "6b8f1693-4743-47f7-b905-d60efbec8988"],
+ "update_deal_ids": [
+  {"id": "d312d8bf-631e-4785-ab1d-436678dcb20c", "set": {"title": "Beach & Lunch at Coral Beach Resort – Weekdays", "venue": "Coral Beach Resort Sharjah"}},
+  {"id": "735b76bb-fc7d-4158-b955-4cd8bdd153d3", "set": {"title": "Business Lunch at The Bay, Al Hamra Golf Club"}},
+  {"id": "a4112846-3817-4aaa-a07b-e6262b778cf8", "set": {"title": "Bottomless Pizza at PizzaExpress Live Bay Square", "deal_type": "dinner"}},
+  {"id": "bda8c1a7-7a0d-49a2-943e-6d21b13b4cca", "set": {"title": "After Work at Cargo"}},
+  {"id": "764b12e9-e0ad-4a76-8bcb-17638b73a324", "set": {"title": "Almost Friday at The Tap House"}},
+  {"id": "728736cd-c4f1-4b63-b924-969b3ca4edf2", "set": {"title": "Bingo Night at FANZONE Sports Bar"}}
+ ],
+ "reject_deal_ids": [], "update_place_ids": [], "reject_places": [], "verified_place_ids": [], "checked_place_ids": [], "fix_ids": []}

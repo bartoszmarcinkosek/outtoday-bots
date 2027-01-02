@@ -1836,6 +1836,10 @@ const TITLE_FIRST: [RegExp, RegExp, string[]][] = [
   [/new year'?s eve.*(liwa village|al wathba|sheikh zayed festival)/i, /^event/, ['festivals-1']],
   // GPT 21.12: lekcja kaligrafii arabskiej (dawniej akwarela z puli „painting”)
   [/calligraph(y|ic)/i, /^event:(?!music)/, ['calligraphy-70']],
+  // tester A 3.01.2027: bajki po francusku (Lecture de contes) dostawały muzyków z oudem, sesje storytellingu w 421 – obsadę musicalu
+  [/lecture de contes|story ?time|storytelling (session|with)|melodies (&|and) musings/i, /^event/, ['books-61', 'books-1']],
+  // tester A 3.01.2027: pokaz iluzji (Joe Labero) w kategorii culture dostawał mężczyzn w galerii obrazów
+  [/illusion(ist)? show|illusionist|magic show/i, /^event/, ['theatre-1']],
 ];
 function titleFirst(item: Item): number[] {
   if (item.kind === 'place') return [];
