@@ -38,6 +38,7 @@ export const PHOTO_SERIES = new Map<string, string[]>([
   ["al qasimia university ramadan majlis|al qasimia university|Sharjah", ["books-1"]],
   ["al rams heritage market|al rams|Ras Al Khaimah", ["market-2"]],
   ["al sadu weaving workshop with sawada alkhyeli|arts campus|Abu Dhabi", ["weaving-2"]],
+  ["alfred basbous sculpting the line|bassam freiha art foundation|Abu Dhabi", ["exhibition-40"]],
   ["an introduction to arabic calligraphy|house of wisdom|Sharjah", ["calligraphy-70"]],
   ["animenia abu dhabi|manarat al saadiyat|Abu Dhabi", ["comiccon-1"]],
   ["arab cup taekwondo championships|zayed sports complex fujairah|Fujairah", ["taekwondo-1"]],
