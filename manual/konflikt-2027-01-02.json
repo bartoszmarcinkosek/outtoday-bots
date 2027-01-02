@@ -1,0 +1,158 @@
+{
+ "note": "2.01.2027 zamknięcia i odwołania (Dubai Holding / organizatorzy; Gulf News, The National, What's On). PRZYWRACANIE: audit/konflikt_2027-01.json",
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "fb5397fd-245e-4f2d-8a04-27098728f7f8",
+   "expect": "Sheikh Zayed Festival",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "429835e8-769c-40ef-b371-1cd26f263d1c",
+   "expect": "Liwa International Fes",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "1bb7e0ec-0cee-4ee7-af39-83de5c779826",
+   "expect": "GWM Car Showcase at LI",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f37d93c2-e902-4e94-b6df-93ccd17aa209",
+   "expect": "Lotus AGMC Experience ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "f8448bb4-fbc6-44bc-8af3-8b929c863ff2",
+   "expect": "Winter at LEGOLAND Dub",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "46c08848-7c0d-46a5-ad04-1755604e1928",
+   "expect": "Drone Show at Dubai Pa",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "0a9f1b5e-8cfd-4f1c-803a-c7a947ac6f4b",
+   "expect": "Festive Buffet Dinner ",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "627302d2-b800-4911-a585-041ef97ccb39",
+   "expect": "Arab Hope Makers 2027",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "eb8dff2f-6f19-4ee5-8128-875815c53727",
+   "expect": "Russian Kids Christmas",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "5779bd7d-9413-4e71-aa6a-bcd4ff4136a3",
+   "expect": "Jackson 5, Janet Jacks",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "deals",
+   "id": "3d68af20-a22c-47f1-a748-a7faa110978e",
+   "expect": "Monday Day Pass at Wil",
+   "set": {
+    "status": "rejected"
+   }
+  }
+ ],
+ "update_place_ids": [
+  {
+   "id": "dc3730bc-05e3-41fa-963b-2e0841331fa7",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "b6ac999e-be50-44c6-bc6e-9f5f4029881f",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "db06b863-1813-4fb9-b476-f7c895f27fcf",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "cf59e64c-f665-4f90-9885-2dfc466159a5",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "cfc63a0e-28a8-46f9-b61c-373349c7fa2c",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "6e702850-4de0-4f5a-ab81-1969c2772b20",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "13631161-9f0b-489e-b0a3-d6c716b86344",
+   "set": {
+    "hours_text": "Temporarily closed until further notice – check the official site",
+    "hours": {}
+   }
+  },
+  {
+   "id": "b3d9114d-4aa6-4d6c-bdab-47adc5f6d98d",
+   "set": {
+    "hours_text": "Closed on 2 January – check the official site before visiting",
+    "hours": {}
+   }
+  },
+  {
+   "id": "7886a325-a13f-410b-8027-c8e39405b9cc",
+   "set": {
+    "hours_text": "Closed on 2 January – check the official site before visiting",
+    "hours": {}
+   }
+  }
+ ]
+}
