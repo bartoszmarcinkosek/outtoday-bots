@@ -1883,6 +1883,7 @@ function photoPoolStrict(item: Item): number[] {
 
 // 29.11: karty wcześniej wyłączone (photoOff), dla których jest już pasujące zdjęcie – wybór ręczny, sprawdzony
 const PHOTO_PICK = new Map<string, string[]>([
+  ['7ba0eaff-e570-4590-82e2-1fc07e3af435', ['exhibition-40']],  // Alfred Basbous: Sculpting the Line – wystawa rzeźb z brązu; było zdjęcie z wystawy fotografii, takie samo jak przy sąsiedniej karcie (Bartosz 2.01)
   ['c9092e52-2f99-4817-9ebf-0efe02e3564c', ['workshop-50']],  // Hand-Building Ceramics Workshop (13+): Jewellery Box (Manarat Al Saadiyat) – pracownia ceramiki jak przy pozostałych warsztatach z tej serii; dobór dawał ikonkę
   ['c3c5543b-65fe-4675-9dd7-43c0b38e2bfa', ['bowling-1']],  // Yallah Bowling Sunday (Dubai International Bowling Centre) – tor i kule do kręgli; karta miała ikonkę
   ['78eb1764-064f-4a7c-a362-8dc01cce536d', ['market-80']],  // The MINT Market at The Springs Souk – dzienny targ ze stoiskami (ubrania, dekoracje); karta miała ikonkę
