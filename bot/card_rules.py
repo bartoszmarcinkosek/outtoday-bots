@@ -23,6 +23,8 @@ NOTE_PAT = (r"\bthe (page|post|caption|listing) (also |only |just |simply )?(giv
             # 20.12.2026 03:07 (część I): notatki, których wzorzec nie znał (9 kart z Instagrama i stron): „The page presents it as…”,
             # „The page also mentions…”, „The caption also lists…”, „The post invites followers…”, „Booking is done online.”,
             # „(Further) details are on the event page.”, „…with an Instagram post sharing what attendees need to know…”
+            # 2.01.2027 11:07 (część I): „…listed in the Dubai Calendar for early January. Further details are not given on this page.” (Visit Dubai)
+            r"|\b(further |more |other |additional )?details are not (given|provided|shown|stated|available)\b|\blisted in the [\w\s]{1,30}calendar\b"
             r"|\bbooking is done online\b|\b(further |more |full )?details are on the (event |ticket |booking )?page\b"
             r"|\b(an|the|this) instagram (post|reel|caption)\b"
             r"|\baccording to the (title|page|listing|post|caption)\b|\blisted under [\w\s]{1,30} on the page\b"

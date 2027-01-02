@@ -1,0 +1,40 @@
+{
+ "fix_ids": [
+  {
+   "table": "events",
+   "id": "048bacea-09c6-4a76-aa95-02ebb75805d6",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "6b4043f2-6e39-434f-9156-ff2c30452a85",
+   "set": {
+    "status": "pending"
+   }
+  },
+  {
+   "table": "events",
+   "id": "fbf91fa1-1c6c-4509-99a5-241364b64106",
+   "set": {
+    "status": "rejected"
+   }
+  },
+  {
+   "table": "events",
+   "id": "540978f4-119a-4fb4-bd69-c09374ba652a",
+   "set": {
+    "description": "Jordanian singer, pianist and producer Aziz Maraka plays his blend of Arabic rock and jazz, known as Razz, in a concert at Festival Bay during Dubai Shopping Festival, presented by Anghami Live."
+   }
+  },
+  {
+   "table": "events",
+   "id": "ec820f4f-ee8f-43bb-9408-52a50135d8ad",
+   "set": {
+    "start_time": "09:00",
+    "end_time": "11:00"
+   }
+  }
+ ]
+}

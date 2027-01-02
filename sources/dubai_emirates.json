@@ -550,7 +550,8 @@
    "trusted": true,
    "urls": [
     "https://www.dwtc.com/en/events/"
-   ]
+   ],
+   "hint": "Skip trade-only events: if the event shows 'AUDIENCE: TRADE ONLY' (or is a B2B exhibition for industry professionals), do not return it. Return only events open to the general public."
   },
   {
    "id": "dubai_festival_city",
@@ -1343,7 +1344,8 @@
     "https://www.rixos.com/festive-season-rixos-al-mairid-ras-al-khaimah"
    ],
    "trusted": true,
-   "note": "dodane 30.11.2026 (przebieg 3) – strona sezonowa; daty bez roku = bieżący sezon"
+   "note": "dodane 30.11.2026 (przebieg 3) – strona sezonowa; daty bez roku = bieżący sezon | 2.01.2027 wyłączone (kontrola 11:07): sezon kończy się 7.01 (karty 6 i 7.01 są w apce), po Nowym Roku strona oddawała minione pozycje z rokiem 2027; włączyć ponownie w listopadzie",
+   "disabled": true
   },
   {
    "id": "raktda_news",
@@ -1413,8 +1415,9 @@
     "https://www.rixos.com/festive-season-rixos-bab-al-bahr"
    ],
    "trusted": true,
-   "note": "dodane 7.12.2026 (cotygodniowy przegląd)",
-   "default_venue": "Rixos Bab Al Bahr"
+   "note": "dodane 7.12.2026 (cotygodniowy przegląd) | 2.01.2027 wyłączone (kontrola 11:07): każda pozycja programu ma dopisek „Exclusively for in-house guests”, a po Nowym Roku strona oddawała minione pozycje z rokiem 2027",
+   "default_venue": "Rixos Bab Al Bahr",
+   "disabled": true
   },
   {
    "id": "ritz_alwadi_holidays",

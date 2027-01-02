@@ -993,6 +993,12 @@ for e in {x["id"]: x for x in events}.values():
     # tamte 312–314 mln. Stary numer + data za ponad 14 dni = karta czeka na sprawdzenie roku (cykliczne mają numer literowy – nie dotyczy).
     # 30.12.2026 03:07 (część I): post z Instagrama z grudnia 2026 („Topgolf Dubai / 31 December”, „21–23 December”) dostał rok 2027 –
     # „Topgolf Dubai New Year's Eve Party” 31.12.2027 i „Learning from the Impressionists” 21–23.12.2027 wisiały w apce (druga już minęła).
+    # 2.01.2027 11:07 (część I): strona sezonu świątecznego hotelu (Rixos Bab Al Bahr, „daty bez roku”) po Nowym Roku oddała minione pozycje
+    # z rokiem 2027 – „Snowflake Masquerade Kids Celebration” 31.12.2027 weszło do apki. Okazja świąteczna + data za ponad 300 dni = karta czeka.
+    if (sd - today).days > 300 and (SINCE or e["id"] in GATE_IDS) and not re.search(r"instagram\.com/(p|reel|tv)/", e.get("official_url") or "") \
+            and re.search(r"\b(christmas|xmas|santa|festive|new year|nye|masquerade|tree lighting|boxing day)\b", f"{e.get('title') or ''} {e.get('description') or ''}", re.I) \
+            and not re.search(r"\b20(2[7-9]|3\d)\b", e.get("title") or ""):
+        out("FAIL", "event", e["id"], e["title"], f"okazja świąteczna z datą {e['start_date']} za ponad 300 dni – to może być minione wydarzenie z dopisanym rokiem (strona sezonowa bez roku); sprawdź rok na stronie")
     # Konta zapowiadają najbliższe tygodnie: data za ponad 300 dni przy linku do posta = karta czeka na sprawdzenie roku.
     if re.search(r"instagram\.com/(p|reel|tv)/", e.get("official_url") or "") and (sd - today).days > 300 and (SINCE or e["id"] in GATE_IDS):
         out("FAIL", "event", e["id"], e["title"], f"data {e['start_date']} za ponad 300 dni przy poście z Instagrama – to może być tegoroczne albo minione wydarzenie z dopisanym rokiem; sprawdź datę w poście")
